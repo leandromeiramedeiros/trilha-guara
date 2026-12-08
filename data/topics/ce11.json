@@ -11,7 +11,7 @@
   "<b>Protendido</b>: tensão na fibra inferior = P/A + P·e/W − M/W (compressão positiva). Pré-tração tem aderência inicial; pós-tração com aderência usa bainha e nata injetada; cordoalha engraxada é pós-tração sem aderência.",
   "<b>Perdas de protensão</b>: imediatas (atrito, escorregamento na ancoragem, encurtamento elástico) e progressivas (retração, fluência, relaxação do aço). Aço CP 190 RB: f<sub>ptk</sub> 1.900 MPa, relaxação baixa.",
   "<b>Durabilidade</b> (Tabelas 7.1 e 7.2): CAA I a IV → a/c ≤ 0,65; 0,60; 0,55; 0,45 e C20, C25, C30, C40. Cobrimento nominal de viga e pilar 25, 30, 40, 50 mm; laje 20, 25, 35, 45 mm (Δc = 10 mm). d<sub>máx</sub> ≤ 1,2 c<sub>nom</sub>.",
-  "<b>Valores soltos</b>: aba colaborante ≤ 10% da distância entre momentos nulos; w<sub>k</sub> de 0,2 a 0,4 mm; pilar com lado ≥ 19 cm; laje maciça de piso ≥ 8 cm. Execução (NBR 14931, itens da edição de 2004): dobra a ≥ 10 φ de solda, amarração de laje a cada 35 cm no máximo, camada manual ≤ 20 cm."
+  "<b>Valores soltos</b>: aba colaborante ≤ 10% da distância entre momentos nulos; pilar com lado ≥ 19 cm; laje maciça de piso ≥ 8 cm. Execução (NBR 14931, itens da edição de 2004): dobra a ≥ 10 φ de solda, amarração de laje a cada 35 cm no máximo, camada manual ≤ 20 cm."
  ],
  "normas": [
   "ABNT NBR 6118:2023 – Projeto de estruturas de concreto",
@@ -234,7 +234,7 @@
     {
      "t": "conceito",
      "titulo": "Perdas e o aço CP",
-     "html": "<p>A força que o macaco aplica não é a que fica. Há perdas:</p><ul><li><b>Imediatas</b>: atrito do cabo na bainha, escorregamento na ancoragem (acomodação das cunhas), encurtamento elástico do concreto.</li><li><b>Progressivas</b> (crescem com o tempo): <b>r</b>etração e <b>f</b>luência do concreto, <b>r</b>elaxação do aço. Mnemônico: <b>RFR</b>.</li></ul><p><code>CP 190 RB 12,7</code> = aço para concreto protendido, f<sub>ptk</sub> de 1.900 MPa, relaxação baixa (RB), 12,7 mm. O aço RB tem relaxação bem menor que a do RN (relaxação normal).</p>"
+     "html": "<p>A força que o macaco aplica não é a que fica. Há perdas:</p><ul><li><b>Imediatas</b>: atrito do cabo na bainha, escorregamento na ancoragem (acomodação das cunhas), encurtamento elástico do concreto.</li><li><b>Progressivas</b> (crescem com o tempo): <b>r</b>etração e <b>f</b>luência do concreto, <b>r</b>elaxação do aço. Mnemônico: <b>RFR</b>.</li></ul><p><code>CP 190 RB 12,7</code> = aço para concreto protendido, f<sub>ptk</sub> de 1.900 MPa, relaxação baixa (RB), 12,7 mm. A sigla RB indica relaxação baixa; RN, relaxação normal.</p>"
     },
     {
      "t": "quiz",
@@ -292,7 +292,7 @@
     {
      "t": "conceito",
      "titulo": "Na obra: a NBR 14931",
-     "html": "<table><thead><tr><th>Regra de execução</th><th>Valor</th></tr></thead><tbody><tr><td>Dobrar barra perto de emenda soldada</td><td>a pelo menos 10 φ</td></tr><tr><td>Pontos de amarração da armadura de laje</td><td>no máximo 35 cm</td></tr><tr><td>Camada no adensamento manual</td><td>até 20 cm</td></tr><tr><td>Camada com vibrador de imersão</td><td>cerca de 3/4 da agulha</td></tr><tr><td>Cura de elementos de superfície</td><td>até f<sub>ck</sub> ≥ 15 MPa</td></tr></tbody></table><p>Fôrma e escoramento só saem quando o concreto resistir às ações: a norma não fixa número de dias.</p><div class=\"callout\">Itens da edição de 2004 (8.1.5.3, 8.1.5.5, 9.6 e 10). A edição de 2023 manteve os 10 φ.</div>"
+     "html": "<table><thead><tr><th>Regra de execução</th><th>Valor</th></tr></thead><tbody><tr><td>Dobrar barra perto de emenda soldada</td><td>a pelo menos 10 φ</td></tr><tr><td>Pontos de amarração da armadura de laje</td><td>no máximo 35 cm</td></tr><tr><td>Camada no adensamento manual</td><td>até 20 cm</td></tr><tr><td>Camada com vibrador de imersão</td><td>cerca de 3/4 da agulha</td></tr><tr><td>Cura de elementos de superfície</td><td>até f<sub>ck</sub> ≥ 15 MPa</td></tr></tbody></table><p>Fôrma e escoramento só saem quando o concreto resistir às ações: a norma não fixa número de dias.</p><div class=\"callout\">Valores da edição de 2004 (a cura está na Seção 10). A edição de 2023 manteve os 10 φ.</div>"
     },
     {
      "t": "quiz",
@@ -304,12 +304,12 @@
       "50 cm"
      ],
      "correta": 0,
-     "explicacao": "NBR 14931:2004, item 8.1.5.5: até 35 cm entre amarrações. O 33 cm é o espaçamento máximo da armadura secundária de laje (projeto, NBR 6118). O 20 cm é a camada máxima do adensamento manual e o espaçamento máximo da armadura principal da laje."
+     "explicacao": "NBR 14931 (edição de 2004): até 35 cm entre amarrações. O 33 cm é o espaçamento máximo da armadura secundária de laje (projeto, NBR 6118). O 20 cm é a camada máxima do adensamento manual e o espaçamento máximo da armadura principal da laje."
     },
     {
      "t": "conceito",
      "titulo": "Em serviço: fissura e flecha",
-     "html": "<p>Estados-limites de serviço: <b>ELS-F</b> (início da fissuração), <b>ELS-W</b> (abertura de fissuras), <b>ELS-DEF</b> (deformações excessivas).</p><table><thead><tr><th>Concreto armado</th><th>w<sub>k</sub> máx.</th></tr></thead><tbody><tr><td>CAA I</td><td>0,4 mm</td></tr><tr><td>CAA II e III</td><td>0,3 mm</td></tr><tr><td>CAA IV</td><td>0,2 mm</td></tr></tbody></table><p>A norma diz que fissuras da ordem de 0,2 a 0,4 mm não afetam a corrosão da armadura passiva (item 13.4.2). Flechas (Tabela 13.3): visual L/250; vibração L/350; alvenaria depois da parede, L/500 e no máximo 10 mm (vale o menor).</p>"
+     "html": "<p>Estados-limites de serviço: <b>ELS-F</b> (início da fissuração), <b>ELS-W</b> (abertura de fissuras igual aos máximos da norma), <b>ELS-DEF</b> (deformações excessivas).</p><table><thead><tr><th>Flecha (Tabela 13.3)</th><th>Limite</th></tr></thead><tbody><tr><td>Aceitabilidade visual</td><td>L/250</td></tr><tr><td>Vibração no piso</td><td>L/350</td></tr><tr><td>Alvenaria, após a parede</td><td>L/500 e no máximo 10 mm</td></tr></tbody></table><p>Na alvenaria vale o menor dos dois limites.</p>"
     },
     {
      "t": "dica",
@@ -396,11 +396,6 @@
    "verso": "Imediatas: atrito, escorregamento na ancoragem, encurtamento elástico. Progressivas: retração, fluência e relaxação do aço."
   },
   {
-   "id": "ce11-f16",
-   "frente": "Níveis de protensão da NBR 6118?",
-   "verso": "Nível 1 (parcial): ELS-W com w<sub>k</sub> ≤ 0,2 mm. Nível 2 (limitada): ELS-F frequente e ELS-D quase permanente. Nível 3 (completa): ELS-F rara e ELS-D frequente."
-  },
-  {
    "id": "ce11-f17",
    "frente": "Cobrimento nominal de viga e pilar de concreto armado por CAA?",
    "verso": "CAA I 25 mm; II 30 mm; III 40 mm; IV 50 mm (Δc = 10 mm). Laje: 20, 25, 35 e 45 mm."
@@ -421,19 +416,9 @@
    "verso": "b<sub>w</sub> + uma aba por lado com laje, cada aba ≤ 10% da distância a entre momentos nulos e ≤ metade da distância até a viga vizinha. Biapoiada: a = vão."
   },
   {
-   "id": "ce11-f21",
-   "frente": "Abertura máxima de fissura em concreto armado?",
-   "verso": "w<sub>k</sub> ≤ 0,4 mm (CAA I), 0,3 mm (CAA II e III), 0,2 mm (CAA IV). Tabela 13.4."
-  },
-  {
    "id": "ce11-f22",
    "frente": "Menor dimensão de pilar?",
    "verso": "19 cm. Entre 14 e 19 cm, só com γ<sub>n</sub> = 1,95 − 0,05b majorando os esforços. Área nunca abaixo de 360 cm²."
-  },
-  {
-   "id": "ce11-f23",
-   "frente": "Comprimento de ancoragem básico ℓ<sub>b</sub>?",
-   "verso": "ℓ<sub>b</sub> = (φ/4)·(f<sub>yd</sub>/f<sub>bd</sub>) ≥ 25φ. Para CA-50, η<sub>1</sub> = 2,25 no cálculo de f<sub>bd</sub>."
   },
   {
    "id": "ce11-f24",
@@ -592,7 +577,7 @@
     "nula"
    ],
    "correta": 4,
-   "explicacao": "Fibra inferior: σ = P/A + P·e/W − M/W (compressão positiva).<br>1) A = 20 × 60 = 1.200 cm²; W = 20 × 60² ÷ 6 = 12.000 cm³.<br>2) P/A = 600 ÷ 1.200 = 0,5 kN/cm².<br>3) P·e/W = 600 × 20 ÷ 12.000 = 1,0 kN/cm².<br>4) M/W = 18.000 kN·cm ÷ 12.000 = 1,5 kN/cm².<br>5) σ = 0,5 + 1,0 − 1,5 = 0.<br>Tensão nula na borda é justamente o estado-limite de descompressão (ELS-D), usado nos níveis de protensão limitada e completa.<br>Distratores: 15 MPa de compressão esquece o momento externo; 30 MPa de compressão soma M/W com sinal trocado; 10 MPa de tração esquece a parcela da excentricidade; 20 MPa de tração troca o sinal de P·e/W.",
+   "explicacao": "Fibra inferior: σ = P/A + P·e/W − M/W (compressão positiva).<br>1) A = 20 × 60 = 1.200 cm²; W = 20 × 60² ÷ 6 = 12.000 cm³.<br>2) P/A = 600 ÷ 1.200 = 0,5 kN/cm².<br>3) P·e/W = 600 × 20 ÷ 12.000 = 1,0 kN/cm².<br>4) M/W = 18.000 kN·cm ÷ 12.000 = 1,5 kN/cm².<br>5) σ = 0,5 + 1,0 − 1,5 = 0.<br>Tensão nula na borda é justamente o estado-limite de descompressão (ELS-D), verificado no concreto protendido.<br>Distratores: 15 MPa de compressão esquece o momento externo; 30 MPa de compressão soma M/W com sinal trocado; 10 MPa de tração esquece a parcela da excentricidade; 20 MPa de tração troca o sinal de P·e/W.",
    "fonte": "NBR 6118:2023, item 3.2 (ELS-D); flexão composta"
   },
   {
@@ -626,7 +611,7 @@
     "atrito, escorregamento e encurtamento elástico"
    ],
    "correta": 0,
-   "explicacao": "A NBR 6118:2023 (9.6.3) separa as perdas em iniciais, imediatas e progressivas.<br>Imediatas (no ato da protensão ou na transferência): atrito do cabo com a bainha, escorregamento dos fios na ancoragem (cravação) e encurtamento elástico do concreto.<br>Progressivas (dependem do tempo): retração e fluência do concreto e relaxação do aço.<br>Assim, só a lista com retração, fluência e relaxação está inteira certa. Os distratores misturam uma ou duas causas imediatas (atrito, escorregamento, encurtamento elástico) com causas progressivas; a lista de atrito, escorregamento e encurtamento é exatamente a das perdas imediatas. Dica: \"progressiva = o que o tempo faz\"; o aço RB perde menos por relaxação que o RN.",
+   "explicacao": "A NBR 6118:2023 (9.6.3) separa as perdas em iniciais, imediatas e progressivas.<br>Imediatas (no ato da protensão ou na transferência): atrito do cabo com a bainha, escorregamento dos fios na ancoragem (cravação) e encurtamento elástico do concreto.<br>Progressivas (dependem do tempo): retração e fluência do concreto e relaxação do aço.<br>Assim, só a lista com retração, fluência e relaxação está inteira certa. Os distratores misturam uma ou duas causas imediatas (atrito, escorregamento, encurtamento elástico) com causas progressivas; a lista de atrito, escorregamento e encurtamento é exatamente a das perdas imediatas. Dica: \"progressiva = o que o tempo faz\".",
    "fonte": "NBR 6118:2023, item 9.6.3"
   },
   {
@@ -698,23 +683,6 @@
    "fonte": "NBR 6118:2023, Tabela 7.2 e item 7.4.7.6"
   },
   {
-   "id": "ce11-q16",
-   "sub": "módulo de elasticidade",
-   "dif": 3,
-   "calc": "papel",
-   "enunciado": "Um concreto C25 é produzido com brita de granito (α<sub>E</sub> = 1,0). Pela NBR 6118:2023, com E<sub>ci</sub> = α<sub>E</sub>·5.600·√f<sub>ck</sub> e E<sub>cs</sub> = α<sub>i</sub>·E<sub>ci</sub>, sendo α<sub>i</sub> = 0,8 + 0,2·f<sub>ck</sub>/80, o módulo de deformação secante vale aproximadamente",
-   "alternativas": [
-    "24,2 GPa",
-    "28,0 GPa",
-    "22,4 GPa",
-    "33,6 GPa",
-    "19,6 GPa"
-   ],
-   "correta": 0,
-   "explicacao": "1) E<sub>ci</sub> = 1,0 × 5.600 × √25 = 5.600 × 5 = 28.000 MPa.<br>2) α<sub>i</sub> = 0,8 + 0,2 × 25 ÷ 80 = 0,8 + 0,0625 = 0,8625 (≤ 1,0, ok).<br>3) E<sub>cs</sub> = 0,8625 × 28.000 = 24.150 MPa ≈ 24,2 GPa.<br>Distratores: 28,0 GPa é o módulo TANGENTE inicial (E<sub>ci</sub>), não o secante; 22,4 GPa usa α<sub>i</sub> = 0,8 e esquece a parcela 0,2·f<sub>ck</sub>/80; 33,6 GPa aplica α<sub>E</sub> = 1,2 (basalto); 19,6 GPa aplica α<sub>E</sub> = 0,7 (arenito). O secante é o usado nas análises elásticas e na verificação dos estados-limites de serviço.",
-   "fonte": "NBR 6118:2023, item 8.2.8"
-  },
-  {
    "id": "ce11-q17",
    "sub": "estados-limites de serviço",
    "dif": 1,
@@ -728,8 +696,8 @@
     "de vibrações excessivas (ELS-VE)"
    ],
    "correta": 2,
-   "explicacao": "A NBR 6118:2023 (3.2) define:<br>ELS-F: início da formação de fissuras (tensão de tração máxima igual à resistência à tração na flexão).<br>ELS-W: fissuras com aberturas iguais aos máximos de 13.4.2; no concreto armado, w<sub>k</sub> de 0,4 mm (CAA I), 0,3 mm (II e III) e 0,2 mm (IV).<br>ELS-DEF: deformações que atingem os limites de 13.3 (flechas).<br>ELS-D: descompressão, tensão nula num ponto da seção, usado no protendido.<br>ELS-VE: vibrações que atingem os limites de conforto.<br>O distrator mais perigoso é o ELS-F, que trata do surgimento das fissuras, não da abertura delas.",
-   "fonte": "NBR 6118:2023, item 3.2 e Tabela 13.4"
+   "explicacao": "A NBR 6118:2023 (3.2) define:<br>ELS-F: início da formação de fissuras (tensão de tração máxima igual à resistência à tração na flexão).<br>ELS-W: fissuras com aberturas iguais aos máximos especificados pela norma.<br>ELS-DEF: deformações que atingem os limites de 13.3 (flechas).<br>ELS-D: descompressão, tensão nula num ponto da seção, usado no protendido.<br>ELS-VE: vibrações que atingem os limites de conforto.<br>O distrator mais perigoso é o ELS-F, que trata do surgimento das fissuras, não da abertura delas.",
+   "fonte": "NBR 6118:2023, item 3.2"
   },
   {
    "id": "ce11-q18",
@@ -933,24 +901,7 @@
    ],
    "correta": 2,
    "explicacao": "Passos:<ol><li>Na direção da menor dimensão, h = 20 cm.</li><li>Excentricidade mínima: 1,5 + 0,03 × 20 = 1,5 + 0,6 = 2,1 cm.</li><li>M = 1.000 kN × 2,1 cm = 2.100 kN·cm.</li><li>Converter: 100 kN·cm = 1 kN·m, então 2.100 kN·cm = <b>21 kN·m</b>.</li></ol>Esse momento mínimo cobre imperfeições de execução: todo pilar é dimensionado para pelo menos ele, mesmo com carga \"centrada\".<br>Distratores: 15 kN·m usa só os 1,5 cm; 30 kN·m usa h = 50 cm (a outra direção: 1,5 + 1,5 = 3,0 cm); 6 kN·m usa só a parcela 0,03h; 210 kN·m erra a conversão de kN·cm para kN·m (divide por 10 em vez de 100).",
-   "fonte": "NBR 6118:2023, pilares (momento mínimo de 1ª ordem)"
-  },
-  {
-   "id": "ce11-q30",
-   "sub": "diâmetro do pino de dobramento",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "No pátio de armação de uma obra de ponte municipal, barras de aço CA-50 com 20 mm de diâmetro serão dobradas. Segundo a NBR 6118:2023, o diâmetro interno mínimo do pino de dobramento é de:",
-   "alternativas": [
-    "10 cm",
-    "8 cm",
-    "12 cm",
-    "20 cm",
-    "16 cm"
-   ],
-   "correta": 4,
-   "explicacao": "A Tabela 9.1 da NBR 6118:2023 dá o diâmetro do pino em múltiplos do diâmetro da barra:<ul><li>φ &lt; 20 mm: CA-25 4φ; CA-50 5φ; CA-60 6φ;</li><li><b>φ ≥ 20 mm</b>: CA-25 5φ; <b>CA-50 8φ</b>.</li></ul>A barra tem exatamente 20 mm, então já entra na segunda linha: 8 × 20 mm = 160 mm = <b>16 cm</b>. A pegadinha é o \"igual a 20\": quem lê \"até 20\" usa 5φ.<br>Distratores: 10 cm aplica 5φ (barra fina de CA-50); 8 cm aplica 4φ (CA-25 fino); 12 cm aplica 6φ (CA-60); 20 cm usa 10φ, confundindo com a distância mínima entre a dobra e uma emenda soldada (NBR 14931).",
-   "fonte": "NBR 6118:2023, Tabela 9.1"
+   "fonte": "NBR 6118:2023, item 11.3.3.4.3"
   },
   {
    "id": "ce11-q31",
@@ -1017,15 +968,15 @@
     "I, II e III"
    ],
    "correta": 2,
-   "explicacao": "<ul><li><b>I – correta.</b> O item 10.1 manda curar os elementos estruturais de superfície até que atinjam resistência característica à compressão igual ou maior que 15 MPa.</li><li><b>II – errada.</b> A NBR 14931 não fixa prazo em dias para a retirada. O critério é de resistência: o concreto deve suportar as ações atuantes. Prazos em dias são referências práticas de obra, não regra desta norma.</li><li><b>III – correta.</b> O item 10.2 condiciona a retirada de fôrmas e escoramentos a o concreto ter resistência suficiente para suportar as cargas, sem deformações acima das tolerâncias.</li></ul>Resposta: I e III. Quem marca as opções com a afirmação II cai na pegadinha do \"prazo fixo\", que a banca adora. Os itens citados são da edição de 2004; consulte a revisão de 2023 para a numeração atual.",
-   "fonte": "NBR 14931:2004, itens 10.1 e 10.2"
+   "explicacao": "<ul><li><b>I – correta.</b> A Seção 10 manda curar os elementos estruturais de superfície até que atinjam resistência característica à compressão igual ou maior que 15 MPa.</li><li><b>II – errada.</b> A NBR 14931 não fixa prazo em dias para a retirada. O critério é de resistência: o concreto deve suportar as ações atuantes. Prazos em dias são referências práticas de obra, não regra desta norma.</li><li><b>III – correta.</b> A norma condiciona a retirada de fôrmas e escoramentos a o concreto ter resistência suficiente para suportar as cargas, sem deformações acima das tolerâncias.</li></ul>Resposta: I e III. Quem marca as opções com a afirmação II cai na pegadinha do \"prazo fixo\", que a banca adora. A numeração citada é da edição de 2004; há revisão de 2023.",
+   "fonte": "NBR 14931:2004, Seção 10 (cura) e retirada de fôrmas e escoramentos"
   },
   {
    "id": "ce11-q35",
-   "sub": "protendido: tipos, níveis de protensão e perdas",
+   "sub": "protendido: tipos e perdas",
    "dif": 2,
    "calc": "mental",
-   "enunciado": "Sobre o concreto protendido de um viaduto municipal, considere:<br>I. Cordoalha engraxada e plastificada caracteriza pós-tração sem aderência.<br>II. Na pré-tração, a armadura é esticada apoiando-se na própria peça já endurecida.<br>III. Na protensão parcial (nível 1), admite-se fissura com w<sub>k</sub> ≤ 0,2 mm.<br>IV. A relaxação do aço é uma perda imediata, que ocorre na transferência.<br>Está correto o que se afirma em:",
+   "enunciado": "Sobre o concreto protendido de um viaduto municipal, considere:<br>I. Cordoalha engraxada e plastificada caracteriza pós-tração sem aderência.<br>II. Na pré-tração, a armadura é esticada apoiando-se na própria peça já endurecida.<br>III. Retração e fluência do concreto causam perdas progressivas de protensão.<br>IV. A relaxação do aço é uma perda imediata, que ocorre na transferência.<br>Está correto o que se afirma em:",
    "alternativas": [
     "I e III, apenas",
     "I e II, apenas",
@@ -1034,8 +985,8 @@
     "I, III e IV, apenas"
    ],
    "correta": 0,
-   "explicacao": "<ul><li><b>I – correta.</b> A cordoalha engraxada, envolta em capa plástica, fica ligada ao concreto só nas ancoragens: é pós-tração sem aderência (NBR 6118:2023, item 3.1.9).</li><li><b>II – errada.</b> Descreve a pós-tração. Na pré-tração, a armadura é esticada em apoios independentes, antes do lançamento do concreto (item 3.1.7).</li><li><b>III – correta.</b> Na protensão parcial (nível 1), o estado-limite verificado é o de abertura de fissuras (ELS-W), com w<sub>k</sub> ≤ 0,2 mm (Tabela 13.4).</li><li><b>IV – errada.</b> A relaxação do aço, com a retração e a fluência do concreto, é perda <b>progressiva</b>, que cresce com o tempo. Imediatas são atrito, escorregamento na ancoragem e encurtamento elástico (item 9.6.3).</li></ul>Resposta: I e III. Os distratores trocam pré por pós-tração ou classificam a relaxação como imediata.",
-   "fonte": "NBR 6118:2023, itens 3.1.7 a 3.1.9, 9.6.3 e Tabela 13.4"
+   "explicacao": "<ul><li><b>I – correta.</b> A cordoalha engraxada, envolta em capa plástica, fica ligada ao concreto só nas ancoragens: é pós-tração sem aderência (NBR 6118:2023, item 3.1.9).</li><li><b>II – errada.</b> Descreve a pós-tração. Na pré-tração, a armadura é esticada em apoios independentes, antes do lançamento do concreto (item 3.1.7).</li><li><b>III – correta.</b> Retração e fluência do concreto crescem com o tempo: são perdas progressivas, junto com a relaxação do aço (item 9.6.3).</li><li><b>IV – errada.</b> A relaxação do aço, com a retração e a fluência do concreto, é perda <b>progressiva</b>, que cresce com o tempo. Imediatas são atrito, escorregamento na ancoragem e encurtamento elástico (item 9.6.3).</li></ul>Resposta: I e III. Os distratores trocam pré por pós-tração ou classificam a relaxação como imediata.",
+   "fonte": "NBR 6118:2023, itens 3.1.7 a 3.1.9 e 9.6.3"
   },
   {
    "id": "ce11-q36",

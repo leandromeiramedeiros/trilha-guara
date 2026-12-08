@@ -8,20 +8,20 @@
   "<b>Concreto 1:a:b:x</b> = cimento:areia:brita:água, em massa. Com o consumo de cimento C (kg/m³), a massa de cada material em 1 m³ é C × sua parcela. O x é a relação água/cimento.",
   "<b>Volume de areia</b> = C × a ÷ massa unitária; se a areia está úmida, multiplique por (1 + inchamento). O inchamento sempre <b>aumenta</b> o volume; esquecê-lo leva à alternativa vizinha.",
   "<b>Consumo de cimento</b> pelo volume absoluto: C = 1.000 ÷ (1/γ<sub>c</sub> + a/γ<sub>a</sub> + b/γ<sub>b</sub> + x), com massas específicas em kg/dm³ (mesmo número em t/m³). A água entra na soma.",
-  "<b>Adensamento</b> (NBR 14931): manual em camadas de no máximo <b>20 cm</b>; com vibrador de imersão, camada com cerca de <b>3/4 do comprimento da agulha</b>.",
+  "<b>Adensamento</b>: manual em camadas de no máximo <b>20 cm</b> (NBR 14931); com vibrador de imersão, a regra prática de obra é camada com cerca de <b>3/4 do comprimento da agulha</b>.",
   "<b>Cimento Portland</b> (NBR 16697:2018): CP I comum, CP I-S comum com adição, CP II-E/Z/F composto com escória/pozolana/fíler, CP III alto-forno, CP IV pozolânico, CP V-ARI. Classe 25, 32 ou 40 = MPa aos 28 dias. RS = resistente a sulfatos; BC = baixo calor de hidratação.",
-  "<b>Resistências-âncora do cimento</b>: CP I aos 7 dias, <b>15 MPa</b> (classe 25); CP V-ARI com 1 dia, <b>14 MPa</b>.",
+  "<b>Resistências-âncora do cimento</b>: CP I aos 7 dias, <b>15 MPa</b> (classe 25); o CP V-ARI é o de <b>alta resistência inicial</b>, já com 1 dia de idade.",
   "<b>Aderência mínima</b>: gesso para revestimento <b>0,20 MPa</b> = 200 kPa (NBR 13207:2017); argamassa colante <b>0,50 MPa</b> nas AC I e AC II e 1,0 MPa na AC III (NBR 14081-1:2012). Gesso e cal são aglomerantes <b>aéreos</b>; o cimento é <b>hidráulico</b>.",
   "<b>Agregados</b>: a peneira de <b>4,75 mm</b> separa miúdo (passa) de graúdo (fica retido). Agregado reciclado de concreto (ARCO, NBR 15116:2021): fração graúda com no mínimo <b>90%</b> em massa de fragmentos à base de cimento Portland ou de rocha."
  ],
  "normas": [
   "ABNT NBR 16697:2018 – Cimento Portland – Requisitos",
-  "ABNT NBR 14931:2023 – Execução de estruturas de concreto armado, protendido e com fibras (as regras de adensamento cobradas pela VUNESP vêm da edição de 2004)",
+  "ABNT NBR 14931:2023 – Execução de estruturas de concreto armado, protendido e com fibras (os 20 cm do adensamento manual vêm do gabarito VUNESP; o texto da edição de 2023 não foi conferido)",
   "ABNT NBR 13207:2017 – Gesso para construção civil – Requisitos",
   "ABNT NBR 14081-1:2012 – Argamassa colante industrializada para assentamento de placas cerâmicas – Requisitos",
   "ABNT NBR 15116:2021 – Agregados reciclados para uso em argamassas e concretos de cimento Portland",
   "ABNT NBR 5738:2015 – Concreto – Procedimento para moldagem e cura de corpos de prova",
-  "ABNT NBR 7211 – Agregados para concreto – Requisitos (confira a edição vigente)",
+  "ABNT NBR 7211:2022 – Agregados para concreto – Requisitos",
   "ABNT NBR 12655:2022 – Concreto de cimento Portland – Preparo, controle, recebimento e aceitação"
  ],
  "licoes": [
@@ -186,7 +186,7 @@
     {
      "t": "conceito",
      "titulo": "Pilar sem vibrador: camadas de quanto?",
-     "html": "<p>Caso de obra: faltou energia e o pilar será adensado <b>à mão</b>, com barra. Qual a altura de cada camada?</p><svg viewBox=\"0 0 320 152\"><rect x=\"30\" y=\"12\" width=\"80\" height=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30\" y1=\"52\" x2=\"110\" y2=\"52\" stroke=\"currentColor\" stroke-dasharray=\"5 4\"/><line x1=\"30\" y1=\"92\" x2=\"110\" y2=\"92\" stroke=\"currentColor\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"92\" x2=\"120\" y2=\"132\" stroke=\"currentColor\"/><line x1=\"115\" y1=\"92\" x2=\"125\" y2=\"92\" stroke=\"currentColor\"/><line x1=\"115\" y1=\"132\" x2=\"125\" y2=\"132\" stroke=\"currentColor\"/><text x=\"128\" y=\"116\" font-size=\"13\" fill=\"currentColor\">20 cm</text><text x=\"70\" y=\"148\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">manual</text><rect x=\"205\" y=\"12\" width=\"80\" height=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"205\" y1=\"72\" x2=\"285\" y2=\"72\" stroke=\"currentColor\" stroke-dasharray=\"5 4\"/><line x1=\"245\" y1=\"2\" x2=\"245\" y2=\"47\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"241\" y=\"47\" width=\"8\" height=\"80\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"245\" y=\"148\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">camada ≈ ¾ da agulha</text></svg><ul><li><b>Manual</b>: camadas de no máximo <b>20 cm</b>.</li><li><b>Vibrador de imersão</b>: camada com cerca de <b>3/4 do comprimento da agulha</b>.</li></ul><p>Adensar é expulsar o ar para o concreto preencher todos os cantos da fôrma. Regra da NBR 14931; a banca cobrou os 20 cm duas vezes.</p>"
+     "html": "<p>Caso de obra: faltou energia e o pilar será adensado <b>à mão</b>, com barra. Qual a altura de cada camada?</p><svg viewBox=\"0 0 320 152\"><rect x=\"30\" y=\"12\" width=\"80\" height=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30\" y1=\"52\" x2=\"110\" y2=\"52\" stroke=\"currentColor\" stroke-dasharray=\"5 4\"/><line x1=\"30\" y1=\"92\" x2=\"110\" y2=\"92\" stroke=\"currentColor\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"92\" x2=\"120\" y2=\"132\" stroke=\"currentColor\"/><line x1=\"115\" y1=\"92\" x2=\"125\" y2=\"92\" stroke=\"currentColor\"/><line x1=\"115\" y1=\"132\" x2=\"125\" y2=\"132\" stroke=\"currentColor\"/><text x=\"128\" y=\"116\" font-size=\"13\" fill=\"currentColor\">20 cm</text><text x=\"70\" y=\"148\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">manual</text><rect x=\"205\" y=\"12\" width=\"80\" height=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"205\" y1=\"72\" x2=\"285\" y2=\"72\" stroke=\"currentColor\" stroke-dasharray=\"5 4\"/><line x1=\"245\" y1=\"2\" x2=\"245\" y2=\"47\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"241\" y=\"47\" width=\"8\" height=\"80\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"245\" y=\"148\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">camada ≈ ¾ da agulha</text></svg><ul><li><b>Manual</b>: camadas de no máximo <b>20 cm</b>.</li><li><b>Vibrador de imersão</b>: camada com cerca de <b>3/4 do comprimento da agulha</b>.</li></ul><p>Adensar é expulsar o ar para o concreto preencher todos os cantos da fôrma. Os 20 cm são da NBR 14931, e a banca os cobrou duas vezes. Os 3/4 da agulha são regra prática de execução.</p>"
     },
     {
      "t": "quiz",
@@ -203,12 +203,12 @@
     {
      "t": "conceito",
      "titulo": "Como ler a sigla do cimento",
-     "html": "<p>NBR 16697:2018 (uma única norma para todos os cimentos Portland):</p><table><thead><tr><th>Sigla</th><th>Nome</th><th>Adição</th></tr></thead><tbody><tr><td>CP I</td><td>comum</td><td>até 5%</td></tr><tr><td>CP I-S</td><td>comum com adição</td><td>6 a 10% de material carbonático</td></tr><tr><td>CP II-E, Z, F</td><td>composto</td><td><b>E</b>scória, po<b>Z</b>olana, <b>F</b>íler</td></tr><tr><td>CP III</td><td>alto-forno</td><td>35 a 75% de escória</td></tr><tr><td>CP IV</td><td>pozolânico</td><td>15 a 50% de pozolana</td></tr><tr><td>CP V-ARI</td><td>alta resistência inicial</td><td>até 10% de material carbonático</td></tr></tbody></table><p>Depois vêm a <b>classe</b> (25, 32 ou 40) e, se houver, <b>RS</b> (resistente a sulfatos) ou <b>BC</b> (baixo calor de hidratação). Exemplo: CP II-E-32 RS.</p>"
+     "html": "<p>NBR 16697:2018 (uma única norma para todos os cimentos Portland):</p><table><thead><tr><th>Sigla</th><th>Nome</th><th>Adição</th></tr></thead><tbody><tr><td>CP I</td><td>comum</td><td>quase só clínquer e gesso</td></tr><tr><td>CP I-S</td><td>comum com adição</td><td>até 10% de material carbonático</td></tr><tr><td>CP II-E, Z, F</td><td>composto</td><td><b>E</b>scória, po<b>Z</b>olana, <b>F</b>íler</td></tr><tr><td>CP III</td><td>alto-forno</td><td>35 a 75% de escória</td></tr><tr><td>CP IV</td><td>pozolânico</td><td>pozolana em teor maior que no CP II-Z</td></tr><tr><td>CP V-ARI</td><td>alta resistência inicial</td><td>até 10% de material carbonático</td></tr></tbody></table><p>Depois vêm a <b>classe</b> (25, 32 ou 40) e, se houver, <b>RS</b> (resistente a sulfatos) ou <b>BC</b> (baixo calor de hidratação). Exemplo: CP II-E-32 RS.</p>"
     },
     {
      "t": "conceito",
      "titulo": "Classe é a resistência aos 28 dias",
-     "html": "<p>O número da classe é a resistência mínima à compressão aos <b>28 dias</b>, em MPa.</p><svg viewBox=\"0 0 320 96\"><line x1=\"20\" y1=\"46\" x2=\"305\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"45\" y1=\"38\" x2=\"45\" y2=\"54\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"130\" y1=\"38\" x2=\"130\" y2=\"54\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"285\" y1=\"38\" x2=\"285\" y2=\"54\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"45\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 dia</text><text x=\"130\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">7 dias</text><text x=\"285\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">28 dias</text><text x=\"45\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">CP V-ARI</text><text x=\"45\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">14 MPa</text><text x=\"130\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">CP I</text><text x=\"130\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">15 MPa</text><text x=\"305\" y=\"72\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">classe</text><text x=\"305\" y=\"88\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">25, 32 ou 40 MPa</text></svg><p>Duas âncoras de idade menor:</p><ul><li><b>CP I aos 7 dias: 15 MPa</b> (classe 25). Já foi gabarito.</li><li><b>CP V-ARI com 1 dia: 14 MPa</b>. É o cimento da desforma rápida e do pré-moldado.</li></ul><div class=\"callout\">Não troque 15 MPa (7 dias) por 25 MPa (28 dias). Os dois aparecem juntos nas alternativas.</div>"
+     "html": "<p>O número da classe é a resistência mínima à compressão aos <b>28 dias</b>, em MPa.</p><svg viewBox=\"0 0 320 96\"><line x1=\"20\" y1=\"46\" x2=\"305\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"45\" y1=\"38\" x2=\"45\" y2=\"54\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"130\" y1=\"38\" x2=\"130\" y2=\"54\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"285\" y1=\"38\" x2=\"285\" y2=\"54\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"45\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 dia</text><text x=\"130\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">7 dias</text><text x=\"285\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">28 dias</text><text x=\"45\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">CP V-ARI</text><text x=\"45\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">alta inicial</text><text x=\"130\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">CP I</text><text x=\"130\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">15 MPa</text><text x=\"305\" y=\"72\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">classe</text><text x=\"305\" y=\"88\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">25, 32 ou 40 MPa</text></svg><p>Idades menores:</p><ul><li><b>CP I aos 7 dias: 15 MPa</b> (classe 25). Já foi gabarito.</li><li><b>CP V-ARI</b>: alta resistência já com 1 dia. É o cimento da desforma rápida e do pré-moldado.</li></ul><div class=\"callout\">Não troque 15 MPa (7 dias) por 25 MPa (28 dias). Os dois aparecem juntos nas alternativas.</div>"
     },
     {
      "t": "quiz",
@@ -220,7 +220,7 @@
       "CP I-S-32"
      ],
      "correta": 1,
-     "explicacao": "\"Composto\" indica CP II, e a letra Z indica pozolana: CP II-Z-32. O CP IV também leva pozolana, mas em teor bem maior (15 a 50%), e seu nome é \"pozolânico\", não \"composto\". CP II-E é o composto com escória. CP I-S é o comum com adição de material carbonático."
+     "explicacao": "\"Composto\" indica CP II, e a letra Z indica pozolana: CP II-Z-32. O CP IV também leva pozolana, mas em teor bem maior, e seu nome é \"pozolânico\", não \"composto\". CP II-E é o composto com escória. CP I-S é o comum com adição de material carbonático."
     },
     {
      "t": "conceito",
@@ -303,7 +303,7 @@
     {
      "t": "dica",
      "titulo": "O que decorar deste tópico",
-     "html": "<ol><li><b>Traço massa → volume</b>: divide pela massa específica e normaliza pelo cimento.</li><li><b>Areia</b>: C × a ÷ massa unitária × (1 + inchamento).</li><li><b>Consumo</b>: 1.000 ÷ soma dos litros por kg de cimento, água incluída.</li><li><b>Adensamento manual</b>: 20 cm. Vibrador: 3/4 da agulha.</li><li><b>Aderência</b>: gesso 0,20 MPa (200 kPa); argamassa colante 0,50 MPa.</li><li><b>Cimento</b>: CP I aos 7 dias, 15 MPa; ARI com 1 dia, 14 MPa; siglas E, Z, F.</li><li><b>Agregado</b>: peneira de 4,75 mm; ARCO com 90%.</li></ol><div class=\"callout\">Ainda não caiu, mas está no edital: slump, relação água/cimento, cura, cal e controle tecnológico. Saiba o conceito de cada um.</div>"
+     "html": "<ol><li><b>Traço massa → volume</b>: divide pela massa específica e normaliza pelo cimento.</li><li><b>Areia</b>: C × a ÷ massa unitária × (1 + inchamento).</li><li><b>Consumo</b>: 1.000 ÷ soma dos litros por kg de cimento, água incluída.</li><li><b>Adensamento manual</b>: 20 cm. Vibrador: 3/4 da agulha.</li><li><b>Aderência</b>: gesso 0,20 MPa (200 kPa); argamassa colante 0,50 MPa.</li><li><b>Cimento</b>: CP I aos 7 dias, 15 MPa; ARI = alta resistência inicial; siglas E, Z, F.</li><li><b>Agregado</b>: peneira de 4,75 mm; ARCO com 90%.</li></ol><div class=\"callout\">Ainda não caiu, mas está no edital: slump, relação água/cimento, cura, cal e controle tecnológico. Saiba o conceito de cada um.</div>"
     }
    ]
   }
@@ -362,7 +362,7 @@
   {
    "id": "ce07-f11",
    "frente": "Com vibrador de imersão, qual a espessura da camada de concreto?",
-   "verso": "Cerca de 3/4 do comprimento da agulha do vibrador (NBR 14931)."
+   "verso": "Cerca de 3/4 do comprimento da agulha do vibrador (regra prática de execução)."
   },
   {
    "id": "ce07-f12",
@@ -386,8 +386,8 @@
   },
   {
    "id": "ce07-f16",
-   "frente": "Qual a resistência mínima do CP V-ARI com 1 dia de idade?",
-   "verso": "14 MPa (NBR 16697:2018)."
+   "frente": "O que caracteriza o cimento CP V-ARI?",
+   "verso": "Alta resistência inicial: ganha resistência já nas primeiras idades. É o cimento do pré-moldado e da desforma rápida (NBR 16697:2018)."
   },
   {
    "id": "ce07-f17",
@@ -397,7 +397,7 @@
   {
    "id": "ce07-f18",
    "frente": "Qual a diferença entre CP I e CP I-S?",
-   "verso": "CP I: cimento Portland comum, com até 5% de adições. CP I-S: comum com adição, com 6 a 10% de material carbonático."
+   "verso": "CP I: cimento Portland comum, quase só clínquer e gesso. CP I-S: comum com adição de material carbonático (até 10%)."
   },
   {
    "id": "ce07-f19",
@@ -407,7 +407,7 @@
   {
    "id": "ce07-f20",
    "frente": "O que são o CP III e o CP IV?",
-   "verso": "CP III: cimento de alto-forno, com 35 a 75% de escória. CP IV: cimento pozolânico, com 15 a 50% de pozolana."
+   "verso": "CP III: cimento de alto-forno, com 35 a 75% de escória. CP IV: cimento pozolânico, com teor de pozolana maior que o do CP II-Z."
   },
   {
    "id": "ce07-f21",
@@ -451,12 +451,12 @@
   },
   {
    "id": "ce07-f29",
-   "frente": "Como se relacionam fcj e fck na dosagem (NBR 12655)?",
+   "frente": "Como se relacionam fcj e fck na dosagem do concreto?",
    "verso": "f<sub>cj</sub> = f<sub>ck</sub> + 1,65 × s<sub>d</sub>. O concreto é dosado para uma resistência média acima do fck, de modo que só 5% dos resultados fiquem abaixo dele."
   },
   {
    "id": "ce07-f30",
-   "frente": "O que é amostragem total e parcial no controle do concreto (NBR 12655)?",
+   "frente": "O que é amostragem total e parcial no controle do concreto?",
    "verso": "Total: todas as betonadas do lote são amostradas (100%). Parcial: só algumas betonadas do lote são amostradas. Em ambos se calcula o fck estimado e compara-se com o fck do projeto para aceitar o lote."
   }
  ],
@@ -594,8 +594,8 @@
     "75 mm"
    ],
    "correta": 3,
-   "explicacao": "A peneira de 4,75 mm é a fronteira: o agregado miúdo (areia) passa por ela e o graúdo (brita, pedregulho) fica retido. É o valor que aparece na redação da VUNESP em questões de agregados. Os distratores são outras peneiras da série normal: 0,15 mm é o limite inferior do agregado miúdo na definição da NBR 7211 (o material pulverulento é o que passa na peneira de 75 µm) e 75 mm é o limite superior do graúdo; 2,36 mm e 9,5 mm são peneiras vizinhas de 4,75 mm, que ajudam a montar a curva granulométrica, mas não definem a classificação.",
-   "fonte": "ABNT NBR 7211 (agregados para concreto), definição de agregado miúdo e graúdo"
+   "explicacao": "A peneira de 4,75 mm é a fronteira: o agregado miúdo (areia) passa por ela e o graúdo (brita, pedregulho) fica retido. Os distratores são aberturas de outras peneiras usadas no ensaio de granulometria: 2,36 mm e 9,5 mm são as vizinhas de 4,75 mm, que ajudam a montar a curva granulométrica, e 0,15 mm e 75 mm estão nos extremos da série. Nenhuma delas define a separação entre miúdo e graúdo.",
+   "fonte": "Tecnologia dos materiais: classificação dos agregados por dimensão"
   },
   {
    "id": "ce07-q9",
@@ -612,7 +612,7 @@
    ],
    "correta": 1,
    "explicacao": "O módulo de finura é a soma das porcentagens retidas acumuladas nas peneiras da série normal, dividida por 100 (o fundo não entra). 1) Acumule: 4,75 mm: 2; 2,36 mm: 2 + 8 = 10; 1,18 mm: 25; 0,60 mm: 50; 0,30 mm: 80; 0,15 mm: 95. Na de 9,5 mm, 0. 2) Soma: 2 + 10 + 25 + 50 + 80 + 95 = 262. 3) MF = 262 ÷ 100 = 2,62. Distratores: 3,62 inclui o fundo como mais uma peneira acumulada (100); 3,38 usa as porcentagens passantes acumuladas (98, 90, 75, 50, 20, 5) em vez das retidas; 0,95 soma as retidas individuais sem acumular; 1,00 faz o mesmo e ainda inclui o fundo. Quanto maior o módulo de finura, mais grossa é a areia.",
-   "fonte": "ABNT NBR 7211 e NBR 17054:2022 (composição granulométrica; substituiu a NBR NM 248; definição de módulo de finura)"
+   "fonte": "Granulometria dos agregados: definição de módulo de finura"
   },
   {
    "id": "ce07-q10",
@@ -663,7 +663,7 @@
    ],
    "correta": 2,
    "explicacao": "I. Correta. A NBR 13207:2017 exige aderência mínima de 0,20 MPa para o gesso de revestimento, e 0,20 MPa = 200 kPa (1 MPa = 1.000 kPa). A VUNESP já cobrou esse valor em MPa e em kPa. II. Errada. O gesso (sulfato de cálcio hemi-hidratado obtido da calcinação da gipsita) é aglomerante aéreo: depois de endurecido, não resiste à água, por isso fica restrito a ambientes internos secos. III. Correta. O gesso para fundição tem pega rápida, porque a peça precisa endurecer logo no molde; o de revestimento tem pega mais lenta, o que dá tempo para espalhar e sarrafear na parede. Quem marca \"I, apenas\" desconfia do item III por não lembrar a diferença de pega; quem inclui o II confunde gesso com cimento.",
-   "fonte": "ABNT NBR 13207:2017 (gesso para construção civil: requisitos)"
+   "fonte": "ABNT NBR 13207:2017 (aderência do gesso para revestimento); tecnologia dos materiais (tipos de gesso)"
   },
   {
    "id": "ce07-q13",
@@ -696,8 +696,8 @@
     "finura máxima de 32% retida na peneira"
    ],
    "correta": 1,
-   "explicacao": "Pela NBR 16697:2018, as classes 25, 32 e 40 indicam a resistência mínima à compressão aos 28 dias, em MPa. Assim, CP II-F-32 é o cimento composto com fíler (material carbonático) de classe 32. Distratores: aos 7 dias os valores exigidos são menores (por exemplo, 15 MPa para a classe 25, valor que já foi gabarito na VUNESP); com 1 dia o requisito existe só para o CP V-ARI (14 MPa); o teor de fíler não aparece na sigla e, no CP II-F, não chega a 32%; a finura também não entra na designação.",
-   "fonte": "ABNT NBR 16697:2018 (cimento Portland: requisitos), classes de resistência"
+   "explicacao": "As classes 25, 32 e 40 indicam a resistência mínima à compressão aos 28 dias, em MPa. Assim, CP II-F-32 é o cimento composto com fíler (material carbonático) de classe 32. Distratores: aos 7 dias os valores exigidos são menores (por exemplo, 15 MPa para a classe 25, valor que já foi gabarito na VUNESP); a resistência com 1 dia é a marca do CP V-ARI (alta resistência inicial), não da classe; o teor de fíler não aparece na sigla e, no CP II-F, não chega a 32%; a finura também não entra na designação.",
+   "fonte": "Designação do cimento Portland: classe de resistência (NBR 16697:2018)"
   },
   {
    "id": "ce07-q15",
@@ -755,7 +755,7 @@
    "sub": "tipos e adições do cimento",
    "dif": 3,
    "calc": "mental",
-   "enunciado": "Sobre os cimentos Portland da NBR 16697:2018, considere: I. O CP I-S tem de 6% a 10% de material carbonático. II. O CP III admite no máximo 70% de escória granulada de alto-forno. III. O CP IV tem de 15% a 50% de material pozolânico. IV. A gipsita é adicionada ao clínquer para acelerar a pega. Está correto o que se afirma em",
+   "enunciado": "Sobre os cimentos Portland da NBR 16697:2018, considere: I. O CP I-S admite até 10% de material carbonático. II. O CP III admite no máximo 70% de escória granulada de alto-forno. III. O CP II-F passou a admitir de 11% a 25% de material carbonático. IV. A gipsita é adicionada ao clínquer para acelerar a pega. Está correto o que se afirma em",
    "alternativas": [
     "I, II e III, apenas",
     "III e IV, apenas",
@@ -764,7 +764,7 @@
     "II e IV, apenas"
    ],
    "correta": 3,
-   "explicacao": "I. Correta: o CP I-S (comum com adição) tem de 6% a 10% de material carbonático; o CP I admite até 5% de adições. II. Errada: 70% era o teto da norma antiga; a NBR 16697:2018 elevou o teor de escória do CP III para a faixa de 35% a 75%. É a pegadinha de quem estudou por material desatualizado. III. Correta: o CP IV tem de 15% a 50% de material pozolânico. IV. Errada: a gipsita (sulfato de cálcio) é adicionada na moagem para regular a pega, retardando-a; sem ela, o clínquer moído endureceria quase de imediato ao receber água. Quem marca \"I, II e III, apenas\" caiu no valor antigo do CP III; quem inclui o IV inverteu o papel da gipsita.",
+   "explicacao": "I. Correta: o CP I-S (comum com adição) admite até 10% de material carbonático. II. Errada: 70% era o teto da norma antiga; a NBR 16697:2018 elevou o teor de escória do CP III para a faixa de 35% a 75%. É a pegadinha de quem estudou por material desatualizado. III. Correta: na revisão de 2018, o CP II-F passou de 6% a 10% para 11% a 25% de material carbonático. IV. Errada: a gipsita (sulfato de cálcio) é adicionada na moagem para regular a pega, retardando-a; sem ela, o clínquer moído endureceria quase de imediato ao receber água. Quem marca \"I, II e III, apenas\" caiu no valor antigo do CP III; quem inclui o IV inverteu o papel da gipsita.",
    "fonte": "ABNT NBR 16697:2018 (cimento Portland: requisitos); ABCP, tipos de cimento"
   },
   {
@@ -951,8 +951,8 @@
     "50 cm"
    ],
    "correta": 0,
-   "explicacao": "Com vibrador de imersão, a camada deve ter cerca de 3/4 do comprimento da agulha: 3/4 × 40 = 30 cm. Assim a agulha atravessa toda a camada nova e ainda alcança a de baixo, costurando as duas, sem deixar a ponta da camada sem vibrar. Distratores: 20 cm é o limite do adensamento manual, outro valor da mesma norma; 40 cm usa a agulha inteira, sem folga para penetrar na camada anterior; 50 cm é maior que a agulha, deixando concreto sem vibração; 10 cm é a profundidade que costuma ser citada para a penetração na camada anterior, não a espessura da camada.",
-   "fonte": "ABNT NBR 14931 (execução de estruturas de concreto), item de adensamento"
+   "explicacao": "Pela regra prática de execução, com vibrador de imersão a camada deve ter cerca de 3/4 do comprimento da agulha: 3/4 × 40 = 30 cm. Assim a agulha atravessa toda a camada nova e ainda alcança a de baixo, costurando as duas. Distratores: 20 cm é o limite do adensamento manual (NBR 14931), outra regra; 40 cm usa a agulha inteira, sem folga para penetrar na camada anterior; 50 cm é maior que a agulha, deixando concreto sem vibração; 10 cm é só um quarto da agulha, camada fina demais para o equipamento.",
+   "fonte": "Prática de execução de estruturas de concreto: adensamento com vibrador de imersão"
   },
   {
    "id": "ce07-q30",
@@ -1002,7 +1002,7 @@
     "CP V-ARI"
    ],
    "correta": 1,
-   "explicacao": "O CP III, cimento Portland de alto-forno, admite de 35% a 75% de escória granulada de alto-forno (o teto subiu de 70% para 75% na revisão de 2018), com clínquer mínimo de 25%. Um teor de 60% está dentro dessa faixa. Distratores: o CP II-E também leva escória, mas é um cimento composto, com teores bem menores; quem associa \"escória\" apenas à sigla do composto cai nele. O CP IV é o pozolânico (15% a 50% de material pozolânico, não escória). O CP I-S é o comum com 6% a 10% de material carbonático. O CP V-ARI é o de alta resistência inicial, com poucas adições.",
+   "explicacao": "O CP III, cimento Portland de alto-forno, admite de 35% a 75% de escória granulada de alto-forno (o teto subiu de 70% para 75% na revisão de 2018). Um teor de 60% está dentro dessa faixa. Distratores: o CP II-E também leva escória, mas é um cimento composto, com teores bem menores; quem associa \"escória\" apenas à sigla do composto cai nele. O CP IV é o pozolânico (material pozolânico, não escória). O CP I-S é o comum com adição de material carbonático (até 10%). O CP V-ARI é o de alta resistência inicial, com poucas adições.",
    "fonte": "ABNT NBR 16697:2018 (composição do CP III)"
   },
   {
@@ -1010,7 +1010,7 @@
    "sub": "NBR 16697: resistências e revisão de 2018",
    "dif": 3,
    "calc": "mental",
-   "enunciado": "Considere as afirmações sobre cimento Portland, segundo a NBR 16697:2018.\nI. Na sigla CP II-Z-40, o número 40 indica a resistência mínima à compressão, em MPa, aos 28 dias.\nII. O CP V-ARI deve atingir resistência à compressão igual ou superior a 14 MPa com 1 dia de idade.\nIII. A revisão de 2018 reduziu o teor máximo de fíler calcário do CP II-F, que passou de 25% para 10%.\nEstá correto o que se afirma em",
+   "enunciado": "Considere as afirmações sobre cimento Portland, segundo a NBR 16697:2018.\nI. Na sigla CP II-Z-40, o número 40 indica a resistência mínima à compressão, em MPa, aos 28 dias.\nII. A revisão de 2018 elevou o teor máximo de escória granulada de alto-forno do CP III de 70% para 75%.\nIII. A revisão de 2018 reduziu o teor máximo de fíler calcário do CP II-F, que passou de 25% para 10%.\nEstá correto o que se afirma em",
    "alternativas": [
     "I, apenas.",
     "II, apenas.",
@@ -1019,15 +1019,15 @@
     "II e III, apenas."
    ],
    "correta": 3,
-   "explicacao": "I – correta: as classes 25, 32 e 40 correspondem à resistência mínima à compressão aos 28 dias, em MPa. II – correta: o CP V-ARI deve ter resistência igual ou superior a 14 MPa com 1 dia, o que justifica o nome \"alta resistência inicial\" e o uso em pré-moldados e desforma rápida. III – incorreta, por inversão: a revisão de 2018 aumentou o teor máximo de fíler calcário do CP II-F, de 10% para 25%, em linha com a redução de clínquer e de emissões de CO₂. A mesma lógica elevou o teto de escória do CP III para 75%. Quem marca opções com III cai na troca da direção da mudança, pegadinha típica de \"revisão da norma\".",
+   "explicacao": "I – correta: as classes 25, 32 e 40 correspondem à resistência mínima à compressão aos 28 dias, em MPa. II – correta: o CP III, de alto-forno, passou a admitir de 35% a 75% de escória; antes o teto era 70%. III – incorreta, por inversão: a revisão de 2018 aumentou o teor de fíler calcário do CP II-F, que passou da faixa de 6% a 10% para 11% a 25%, em linha com a redução de clínquer e de emissões de CO₂. É a mesma lógica que elevou o teto de escória do CP III. Quem marca opções com III cai na troca da direção da mudança, pegadinha típica de \"revisão da norma\".",
    "fonte": "ABNT NBR 16697:2018"
   },
   {
    "id": "ce07-q34",
-   "sub": "gesso: pega e requisitos (NBR 13207)",
+   "sub": "gesso: fundição × revestimento",
    "dif": 3,
    "calc": "mental",
-   "enunciado": "Em uma reforma de escola, o empreiteiro propôs usar, no revestimento de paredes internas, um gesso com início de pega de 8 min e fim de pega de 18 min, alegando que a rapidez aumenta a produtividade. À luz da NBR 13207:2017, o fiscal deve concluir que esse gesso",
+   "enunciado": "Em uma reforma de escola, o empreiteiro propôs usar, no revestimento de paredes internas, o gesso de pega muito rápida que sobrou da fundição de molduras, alegando que a rapidez aumenta a produtividade. O fiscal deve concluir que esse gesso",
    "alternativas": [
     "é adequado, pois a pega rápida é a principal exigência do gesso para revestimento",
     "é adequado, desde que aplicado em parede externa, onde a pega rápida protege da chuva",
@@ -1036,8 +1036,8 @@
     "é inadequado: o gesso para revestimento deve endurecer mais rápido que o de fundição"
    ],
    "correta": 2,
-   "explicacao": "A NBR 13207:2017 separa os gessos pelo uso. O gesso para fundição (placas, molduras) tem pega rápida, porque a peça precisa endurecer logo no molde. O gesso para revestimento tem pega bem mais lenta, porque o gesseiro precisa de tempo para aplicar e sarrafear a pasta na parede. Um gesso que termina a pega em 18 min endureceria no balde: é comportamento de gesso de fundição, inadequado para revestimento. Distratores: \"pega rápida é a principal exigência do revestimento\" e \"revestimento deve endurecer mais rápido que o de fundição\" invertem os dois usos; a parede externa é erro duplo, porque o gesso é aglomerante aéreo e não resiste à água; a norma não proíbe gesso em revestimento, ela traz requisitos específicos para ele, como a aderência mínima de 0,20 MPa.",
-   "fonte": "ABNT NBR 13207:2017"
+   "explicacao": "Os gessos são separados pelo uso. O gesso para fundição (placas, molduras) tem pega rápida, porque a peça precisa endurecer logo no molde. O gesso para revestimento tem pega mais lenta, porque o gesseiro precisa de tempo para aplicar e sarrafear a pasta na parede. Um gesso de pega muito rápida endureceria no balde antes de ser espalhado: é comportamento de gesso de fundição, inadequado para revestimento. Distratores: \"pega rápida é a principal exigência do revestimento\" e \"revestimento deve endurecer mais rápido que o de fundição\" invertem os dois usos; a parede externa é erro duplo, porque o gesso é aglomerante aéreo e não resiste à água; a NBR 13207:2017 não proíbe gesso em revestimento, ela traz requisitos para ele, como a aderência mínima de 0,20 MPa.",
+   "fonte": "Tecnologia dos materiais: tipos de gesso (fundição × revestimento); ABNT NBR 13207:2017 (aderência)"
   },
   {
    "id": "ce07-q35",

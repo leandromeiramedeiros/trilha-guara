@@ -12,12 +12,12 @@
   "<b>Deformações</b>: Lei de Hooke σ = E·ε, com ε = ΔL/L; alongamento de barra ou cabo <b>ΔL = N·L/(E·A)</b>; flecha da biapoiada com P no meio <b>P·L³/(48·E·I)</b> e com carga uniforme 5·q·L<sup>4</sup>/(384·E·I).",
   "<b>Hiperestáticas</b> com carga uniforme: engastada-apoiada tem reações 5·q·L/8 (engaste) e 3·q·L/8 (apoio) e momento q·L²/8 no engaste; biengastada tem q·L²/12 nos engastes e q·L²/24 no meio.",
   "<b>Arco ou pórtico triarticulado</b>: isostático; empuxo H = q·L²/(8·f) com carga uniforme e rótula no meio; no arco atirantado essa é a tração do tirante.",
-  "<b>Sistema estrutural</b>: as cargas descem por laje → viga → pilar → fundação; o contraventamento resiste às ações horizontais. As ações são permanentes, variáveis ou excepcionais (NBR 8681). Carga de uso mínima em dormitórios, salas e cozinhas residenciais: 1,5 kN/m² (NBR 6120:2019); concreto armado: 2.500 kg/m³ (NBR 6118:2023, item 8.2.2)."
+  "<b>Sistema estrutural</b>: as cargas descem por laje → viga → pilar → fundação; o contraventamento resiste às ações horizontais. As ações costumam ser classificadas em permanentes, variáveis e excepcionais. Carga de uso mínima em dormitórios, salas e cozinhas residenciais: 1,5 kN/m² (NBR 6120:2019); concreto armado: 2.500 kg/m³ (NBR 6118:2023, item 8.2.2)."
  ],
  "normas": [
   "ABNT NBR 6120:2019 – Ações para o cálculo de estruturas de edificações",
-  "ABNT NBR 8681 – Ações e segurança nas estruturas – Procedimento (edição de 2003, versão corrigida em 2004; confira no catálogo ABNT se há edição mais recente antes da prova)",
-  "ABNT NBR 6118:2023 – Projeto de estruturas de concreto (itens 8.2.2, 8.2.3 e 8.2.9; seção 11 – Ações)"
+  "ABNT NBR 8681:2025 – Ações e segurança nas estruturas (substituiu a edição de 2003, versão corrigida de 2004)",
+  "ABNT NBR 6118:2023 – Projeto de estruturas de concreto (itens 8.2.2, 8.2.3 e 8.2.9)"
  ],
  "licoes": [
   {
@@ -618,7 +618,7 @@
   },
   {
    "id": "ce10-f30",
-   "frente": "Como se classificam as ações nas estruturas (NBR 8681)?",
+   "frente": "Como se classificam as ações nas estruturas?",
    "verso": "Permanentes (peso próprio, elementos fixos), variáveis (cargas de uso, vento, temperatura) e excepcionais (explosão, choque de veículo, incêndio, sismo)."
   }
  ],
@@ -1097,7 +1097,7 @@
    ],
    "correta": 1,
    "explicacao": "As cargas verticais seguem o caminho laje → viga → pilar → fundação → solo. Já as ações horizontais, sobretudo o vento (e, em menor escala, desaprumos e imperfeições geométricas), precisam de um sistema rígido que as leve até a fundação sem deslocamentos excessivos: é o contraventamento, formado por pórticos, pilares-parede, núcleos rígidos ou diagonais. Ele garante a estabilidade global do edifício.<br>Distratores: levar carga das lajes às vigas é função do apoio das lajes, parte do caminho vertical; flecha de laje se controla com espessura e rigidez da própria laje; retração se trata com juntas e armadura de pele, não com contraventamento; distribuir as cargas no solo é papel da fundação.",
-   "fonte": "Concepção estrutural (caminho das cargas e contraventamento); NBR 6118:2023, seção 15 (estabilidade global)"
+   "fonte": "Concepção estrutural (caminho das cargas e contraventamento); estabilidade global"
   },
   {
    "id": "ce10-q29",
@@ -1130,8 +1130,8 @@
     "Variação uniforme de temperatura: ação permanente."
    ],
    "correta": 2,
-   "explicacao": "Pela NBR 8681 e pela NBR 6118:2023, as ações se dividem em permanentes, variáveis e excepcionais.<br>Permanentes diretas: peso próprio, elementos construtivos fixos (alvenarias, revestimentos), instalações permanentes e empuxos permanentes. Permanentes indiretas: retração, fluência, deslocamentos de apoio, imperfeições geométricas e protensão (item 11.3.3). Por isso a retração está corretamente classificada.<br>Variáveis: cargas de uso, vento, água e variações de temperatura (item 11.4). Excepcionais: duração extremamente curta e probabilidade muito baixa, como choques de veículos, explosões e incêndios.<br>Erros nos distratores: alvenaria fixa é permanente; choque de veículo é excepcional; empuxo permanente é permanente direta; variação de temperatura é ação variável indireta.",
-   "fonte": "NBR 6118:2023, itens 11.3.2, 11.3.3 e 11.4; NBR 8681 (classificação das ações)"
+   "explicacao": "Na classificação usual do cálculo estrutural, as ações se dividem em permanentes, variáveis e excepcionais.<br>Permanentes diretas: peso próprio, elementos construtivos fixos (alvenarias, revestimentos), instalações permanentes e empuxos permanentes. Permanentes indiretas: retração, fluência, deslocamentos de apoio, imperfeições geométricas e protensão. Por isso a retração está corretamente classificada.<br>Variáveis: cargas de uso, vento, água e variações de temperatura. Excepcionais: duração extremamente curta e probabilidade muito baixa, como choques de veículos, explosões e incêndios.<br>Erros nos distratores: alvenaria fixa é permanente; choque de veículo é excepcional; empuxo permanente é permanente direta; variação de temperatura é ação variável indireta.",
+   "fonte": "Classificação das ações nas estruturas (permanentes, variáveis e excepcionais)"
   },
   {
    "id": "ce10-q31",

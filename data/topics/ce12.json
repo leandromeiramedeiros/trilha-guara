@@ -3,24 +3,24 @@
   "materia": "ce",
   "titulo": "Estruturas de aço, madeira, mistas e pré-fabricados",
   "resumo": [
-    "Montagem de pré-moldados (NBR 9062:2017): <b>pilares ±1,0 cm</b> em planta e em elevação; verticalidade ±1/300 da altura; <b>blocos sobre a fundação ±4,0 cm</b>. Fabricação: painel ou laje de 6 m, ±15 mm no comprimento.",
+    "Montagem de pré-moldados (NBR 9062:2017): <b>pilares ±1,0 cm</b> em planta e em elevação; verticalidade ±1/300 da altura, no máximo 2,5 cm; <b>blocos sobre a fundação ±4,0 cm</b>. Fabricação: painel ou laje de 6 m, ±15 mm no comprimento.",
     "<b>Pré-fabricado</b> é o pré-moldado feito em instalação industrial permanente, com controle de qualidade; todo pré-fabricado é pré-moldado.",
-    "Cálice: cavidade do bloco de fundação que recebe o pé do pilar; o <b>colarinho</b> é a parede saliente que contorna essa cavidade. Vigotas, minipainéis e painéis pré-fabricados de laje: concreto no mínimo <b>C20</b> (NBR 14859-1).",
-    "Deslocamentos (NBR 8800:2008, Tabela C.1): <b>viga de piso L/350</b>, viga de cobertura L/250, <b>topo dos pilares H/400</b>, entre pisos h/500.",
+    "Cálice: cavidade do bloco de fundação que recebe o pé do pilar; o <b>colarinho</b> é a parede saliente que contorna essa cavidade, com espessura mínima de <b>15 cm</b> (NBR 9062:2017, item 7.7.5.1). Vigotas, minipainéis e painéis pré-fabricados de laje: concreto no mínimo <b>C20</b> (NBR 14859-1).",
+    "Deslocamentos (NBR 8800:2008, Tabela C.1): <b>viga de piso L/350</b>, viga de cobertura L/250, <b>topo dos pilares H/400</b>, entre pisos h/500. A NBR 8800 ganhou edição nova em 2024, que revisou critérios de deslocamento; esses limites são os da edição de 2008, a cobrada pela VUNESP.",
     "Aço: peso próprio da estrutura metálica × <b>1,25</b>; sobrecarga mínima de cobertura <b>0,25 kN/m²</b>; γa1 = 1,10; seção compacta: <b>MRd = Z · fy ÷ 1,10</b>.",
     "Madeira a 12%: <b>f12 = fU · [1 + 3(U − 12)/100]</b> e <b>E12 = EU · [1 + 2(U − 12)/100]</b>.",
     "Madeira: <b>fd = kmod · fk ÷ γw</b>; NBR 7190:2022: γw = 1,4 (compressão e tração) e 1,8 (cisalhamento); a edição de 1997 usava 1,8 na tração.",
     "Seção mínima de peça principal isolada de madeira (valores da NBR 7190:1997, cobrados pela VUNESP): <b>50 cm² e 5 cm</b>.",
-    "Mistas: conector de cisalhamento (stud) une perfil e laje; steel deck é fôrma que fica e vira armadura. Light steel frame usa perfis formados a frio galvanizados e chapas de <b>OSB</b>; deslocamento horizontal do painel ≤ <b>altura ÷ 400</b> (NBR 16970)."
+    "Mistas: conector de cisalhamento (stud) une perfil e laje; steel deck é fôrma que fica e vira armadura. Light steel frame usa perfis formados a frio galvanizados e chapas de <b>OSB</b>; deslocamento horizontal do painel ≤ <b>altura ÷ 400</b> (NBR 16970-2:2022)."
   ],
   "normas": [
-    "ABNT NBR 8800:2008 – Projeto de estruturas de aço e de estruturas mistas de aço e concreto de edifícios",
+    "ABNT NBR 8800:2024 – Projeto de estruturas de aço e de estruturas mistas de aço e concreto de edificações (substituiu a NBR 8800:2008; os limites deste tópico são os da edição de 2008, cobrados pela VUNESP)",
     "ABNT NBR 7190-1:2022 – Projeto de estruturas de madeira – Parte 1: Critérios de dimensionamento (substitui a NBR 7190:1997)",
     "ABNT NBR 9062:2017 – Projeto e execução de estruturas de concreto pré-moldado",
     "ABNT NBR 14762 – Dimensionamento de estruturas de aço constituídas por perfis formados a frio",
-    "ABNT NBR 14859 – Lajes pré-fabricadas de concreto",
+    "ABNT NBR 14859-1 – Lajes pré-fabricadas de concreto – Parte 1: Vigotas, minipainéis e painéis – Requisitos",
     "ABNT NBR 16055 – Parede de concreto moldada no local para a construção de edificações",
-    "ABNT NBR 16970 – Light steel framing: sistemas construtivos estruturados em perfis leves de aço formados a frio"
+    "ABNT NBR 16970-2:2022 – Light steel framing: sistemas construtivos estruturados em perfis leves de aço formados a frio – Parte 2: projeto estrutural"
   ],
   "licoes": [
     {
@@ -53,7 +53,7 @@
         {
           "t": "conceito",
           "titulo": "A tabela das tolerâncias de montagem",
-          "html": "<p>NBR 9062:2017, tolerâncias de montagem (as cobradas pela VUNESP):</p><table><thead><tr><th>O que se mede</th><th>Tolerância</th></tr></thead><tbody><tr><td>Pilares, em planta e em elevação</td><td><b>±1,0 cm</b></td></tr><tr><td>Verticalidade (prumo) do pilar</td><td>±1/300 da altura</td></tr><tr><td>Blocos pré-moldados sobre a fundação, em planta</td><td><b>±4,0 cm</b></td></tr></tbody></table><p>Na <b>fabricação</b>, a tolerância de comprimento cresce com o tamanho da peça: um painel ou laje de 6 m admite <b>±15 mm</b>.</p><div class=\"callout\">Mnemônico: <b>pilar 1, bloco 4, prumo H/300</b>.</div>"
+          "html": "<p>NBR 9062:2017, item 5.2.2.6, tolerâncias de montagem:</p><table><thead><tr><th>O que se mede</th><th>Tolerância</th></tr></thead><tbody><tr><td>Pilares, em planta e em elevação</td><td><b>±1,0 cm</b></td></tr><tr><td>Verticalidade (prumo) do pilar</td><td>±1/300 da altura, no máximo 2,5 cm</td></tr><tr><td>Blocos pré-moldados sobre a fundação, em planta</td><td><b>±4,0 cm</b></td></tr><tr><td>Justaposição de contornos semelhantes</td><td>±2,0 cm</td></tr></tbody></table><p>Na <b>fabricação</b>, a tolerância de comprimento cresce com o tamanho da peça: um painel ou laje de 6 m admite <b>±15 mm</b>.</p><div class=\"callout\">Mnemônico: <b>pilar 1, bloco 4, prumo H/300</b>.</div>"
         },
         {
           "t": "exemplo",
@@ -63,7 +63,7 @@
             "Regra: ±1/300 da altura do pilar.",
             "Pilar de 4,5 m: 4,5 m = 450 cm. Então 450 ÷ 300 = <b>1,5 cm</b>.",
             "Pilar de 6 m: 6 m = 600 cm. Então 600 ÷ 300 = <b>2,0 cm</b>.",
-            "Atalho: cada 3 m de altura dá 1 cm de tolerância."
+            "Atalho: cada 3 m de altura dá 1 cm de tolerância, até o teto de 2,5 cm (pilar de 7,5 m ou mais)."
           ],
           "resposta": "4,5 m → ±1,5 cm; 6 m → ±2,0 cm. Checagem: 1,5 × 300 = 450 e 2,0 × 300 = 600."
         },
@@ -83,12 +83,12 @@
         {
           "t": "conceito",
           "titulo": "Cálice e colarinho: o encaixe do pilar",
-          "html": "<svg viewBox=\"0 0 320 200\"><path d=\"M40 170 L280 170 L280 110 L200 110 L200 40 L180 40 L180 130 L140 130 L140 40 L120 40 L120 110 L40 110 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"145\" y=\"10\" width=\"30\" height=\"115\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-width=\"2.5\"/><text x=\"160\" y=\"8\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">pilar</text><text x=\"205\" y=\"60\" font-size=\"12\" fill=\"currentColor\">colarinho</text><text x=\"205\" y=\"76\" font-size=\"12\" fill=\"currentColor\">(parede saliente)</text><line x1=\"160\" y1=\"130\" x2=\"160\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"2 2\"/><text x=\"168\" y=\"160\" font-size=\"12\" fill=\"currentColor\">fundo</text><text x=\"215\" y=\"128\" font-size=\"12\" fill=\"currentColor\">bloco</text><text x=\"8\" y=\"60\" font-size=\"12\" fill=\"currentColor\">vazio: preenchido</text><text x=\"8\" y=\"76\" font-size=\"12\" fill=\"currentColor\">após o prumo</text></svg><p>O pé do pilar entra numa cavidade do bloco, o <b>cálice</b>. As paredes que abraçam o pilar formam o <b>colarinho</b>.</p><ul><li>A NBR 9062:2017 fixa espessuras mínimas para a parede do colarinho e para o fundo do cálice.</li><li>Depois de aprumado e escorado, o pilar é fixado pelo preenchimento do vazio entre ele e o colarinho com concreto ou graute.</li><li>A ligação transmite ao bloco a força normal, a força horizontal e o momento do pilar.</li></ul>"
+          "html": "<svg viewBox=\"0 0 320 200\"><path d=\"M40 170 L280 170 L280 110 L200 110 L200 40 L180 40 L180 130 L140 130 L140 40 L120 40 L120 110 L40 110 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"145\" y=\"10\" width=\"30\" height=\"115\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-width=\"2.5\"/><text x=\"160\" y=\"8\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">pilar</text><text x=\"205\" y=\"60\" font-size=\"12\" fill=\"currentColor\">colarinho</text><text x=\"205\" y=\"76\" font-size=\"12\" fill=\"currentColor\">(parede saliente)</text><line x1=\"160\" y1=\"130\" x2=\"160\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"2 2\"/><text x=\"168\" y=\"160\" font-size=\"12\" fill=\"currentColor\">fundo</text><text x=\"215\" y=\"128\" font-size=\"12\" fill=\"currentColor\">bloco</text><text x=\"8\" y=\"60\" font-size=\"12\" fill=\"currentColor\">vazio: preenchido</text><text x=\"8\" y=\"76\" font-size=\"12\" fill=\"currentColor\">após o prumo</text></svg><p>O pé do pilar entra numa cavidade do bloco, o <b>cálice</b>. As paredes que abraçam o pilar formam o <b>colarinho</b>.</p><ul><li>A NBR 9062:2017 (item 7.7.5.1) exige parede do colarinho com no mínimo <b>15 cm</b> de espessura (a edição de 2006 pedia 10 cm) e também fixa espessura mínima para o fundo do cálice.</li><li>Depois de aprumado e escorado, o pilar é fixado pelo preenchimento do vazio entre ele e o colarinho com concreto ou graute.</li><li>A ligação transmite ao bloco a força normal, a força horizontal e o momento do pilar.</li></ul>"
         },
         {
           "t": "dica",
           "titulo": "Como a VUNESP cobra pré-moldados",
-          "html": "<ul><li>Pede o valor seco: \"a tolerância de montagem de pilares é de…\". Resposta: <b>±1,0 cm</b>.</li><li>Blocos pré-moldados sobre a fundação: <b>±4,0 cm</b>. Também já caiu.</li><li>Prumo: ±1/300 da altura. Pilar de 6 m → ±2,0 cm.</li><li>Fabricação de painel ou laje de 6 m: ±15 mm no comprimento.</li><li>Colarinho é a parede saliente do cálice. Não confunda com consolo (apoio de viga) nem com capa de laje.</li></ul>"
+          "html": "<ul><li>Pede o valor seco: \"a tolerância de montagem de pilares é de…\". Resposta: <b>±1,0 cm</b>.</li><li>Blocos pré-moldados sobre a fundação: <b>±4,0 cm</b>. Também já caiu.</li><li>Prumo: ±1/300 da altura, no máximo 2,5 cm. Pilar de 6 m → ±2,0 cm.</li><li>Fabricação de painel ou laje de 6 m: ±15 mm no comprimento.</li><li>Colarinho é a parede saliente do cálice. Não confunda com consolo (apoio de viga) nem com capa de laje.</li></ul>"
         }
       ]
     },
@@ -100,7 +100,7 @@
         {
           "t": "conceito",
           "titulo": "Viga de piso sob parede: quanto pode fletir?",
-          "html": "<svg viewBox=\"0 0 320 130\"><line x1=\"30\" y1=\"40\" x2=\"290\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-width=\"3\"/><polygon points=\"30,40 22,56 38,56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"290,40 282,56 298,56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M30 40 Q160 95 290 40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"5 3\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"67\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"166\" y=\"60\" font-size=\"12\" fill=\"currentColor\">δ</text><rect x=\"110\" y=\"14\" width=\"100\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"31\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">parede</text><text x=\"160\" y=\"92\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">L = 7 m</text><text x=\"160\" y=\"112\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">δ ≤ L/350 = 7.000/350 = 20 mm</text></svg><p>A NBR 8800:2008 (Anexo C, Tabela C.1) limita a flecha de <b>vigas de piso</b> a <b>L/350</b>. Com vão de 7 m: 7.000 mm ÷ 350 = <b>20 mm</b>.</p><p>Limite de deslocamento é o molde de aço que a VUNESP mais repete: dá uma divisão de cabeça.</p>"
+          "html": "<svg viewBox=\"0 0 320 130\"><line x1=\"30\" y1=\"40\" x2=\"290\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-width=\"3\"/><polygon points=\"30,40 22,56 38,56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"290,40 282,56 298,56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M30 40 Q160 95 290 40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"5 3\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"67\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"166\" y=\"60\" font-size=\"12\" fill=\"currentColor\">δ</text><rect x=\"110\" y=\"14\" width=\"100\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"31\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">parede</text><text x=\"160\" y=\"92\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">L = 4,2 m</text><text x=\"160\" y=\"112\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">δ ≤ L/350 = 4.200/350 = 12 mm</text></svg><p>A NBR 8800:2008 (Anexo C, Tabela C.1) limita a flecha de <b>vigas de piso</b> a <b>L/350</b>. Com vão de 4,2 m: 4.200 mm ÷ 350 = <b>12 mm</b>, abaixo do teto de 15 mm que vale quando há alvenaria solidarizada à viga. Foi a resposta da VUNESP (Peruíbe 2023).</p><p>Limite de deslocamento é o molde de aço que a VUNESP mais repete: dá uma divisão de cabeça.</p>"
         },
         {
           "t": "conceito",
@@ -163,7 +163,7 @@
         {
           "t": "dica",
           "titulo": "Pegadinhas de aço",
-          "html": "<ul><li>Resistência do aço ao escoamento: divida por <b>1,10</b>. Não use 1,15 (aço da armadura) nem 1,4 (concreto).</li><li><b>0,25 kN/m²</b> é sobrecarga de <b>cobertura</b>, não de piso.</li><li><b>H/400</b> é o topo do prédio inteiro; <b>h/500</b> é entre dois pisos.</li><li>Parafusos: distância entre centros de furos de pelo menos 2,7d (de preferência 3d). O espaçamento máximo depende da <b>espessura da chapa</b> mais fina: 24t, sem passar de 300 mm, em peças pintadas ou protegidas da corrosão.</li></ul>"
+          "html": "<ul><li>Resistência do aço ao escoamento: divida por <b>1,10</b>. Não use 1,15 (aço da armadura) nem 1,4 (concreto).</li><li><b>0,25 kN/m²</b> é sobrecarga de <b>cobertura</b>, não de piso.</li><li><b>H/400</b> é o topo do prédio inteiro; <b>h/500</b> é entre dois pisos.</li><li>Parafusos: distância entre centros de furos de pelo menos 2,7d (de preferência 3d). O espaçamento máximo depende da <b>espessura da chapa</b> mais fina: 24t, sem passar de 300 mm, em peças pintadas ou protegidas da corrosão.</li><li>Edição: a NBR 8800 foi revista em <b>2024</b> (substituiu a de 2008). A nova edição revisou critérios de deslocamento; as questões da VUNESP até aqui usaram os valores de 2008, e os limites desta lição são os de 2008; γ<sub>a1</sub> = 1,10 e γ<sub>a2</sub> = 1,35 continuam na de 2024.</li></ul>"
         }
       ]
     },
@@ -210,7 +210,7 @@
         {
           "t": "conceito",
           "titulo": "Valor de cálculo: kmod e γw",
-          "html": "<div class=\"formula\">f<sub>d</sub> = k<sub>mod</sub> · f<sub>k</sub> ÷ γ<sub>w</sub></div><ul><li><b>k<sub>mod</sub></b> reduz a resistência pela duração da carga e pela umidade. Na NBR 7190:2022, k<sub>mod</sub> = k<sub>mod1</sub> × k<sub>mod2</sub> (o k<sub>mod3</sub> de 1997 saiu).</li><li>Carga mais longa, k<sub>mod1</sub> menor: carga permanente usa 0,60.</li><li><b>γ<sub>w</sub></b> na NBR 7190:2022: <b>1,4</b> para compressão e tração; <b>1,8</b> para cisalhamento.</li></ul><div class=\"callout\">Na edição de 1997 a tração usava γ<sub>wt</sub> = 1,8. A VUNESP já cobrou com 1,8 na tração: leia o que o enunciado manda usar.</div>"
+          "html": "<div class=\"formula\">f<sub>d</sub> = k<sub>mod</sub> · f<sub>k</sub> ÷ γ<sub>w</sub></div><ul><li><b>k<sub>mod</sub></b> reduz a resistência pela duração da carga e pela umidade. Na NBR 7190:2022, k<sub>mod</sub> = k<sub>mod1</sub> × k<sub>mod2</sub> (o k<sub>mod3</sub> de 1997 saiu).</li><li>Carga mais longa, k<sub>mod1</sub> menor: a carga permanente tem o menor k<sub>mod1</sub>.</li><li><b>γ<sub>w</sub></b> na NBR 7190:2022: <b>1,4</b> para compressão e tração; <b>1,8</b> para cisalhamento.</li></ul><div class=\"callout\">Na edição de 1997 a tração usava γ<sub>wt</sub> = 1,8. A VUNESP já cobrou com 1,8 na tração: leia o que o enunciado manda usar.</div>"
         },
         {
           "t": "exemplo",
@@ -255,7 +255,7 @@
         {
           "t": "conceito",
           "titulo": "Sistemas industrializados: quem é estrutura?",
-          "html": "<table><thead><tr><th>Sistema</th><th>Como é</th><th>Estrutural?</th></tr></thead><tbody><tr><td>Light steel frame</td><td>perfis de aço galvanizado formados a frio + chapas (OSB, gesso); painel desloca no máximo altura ÷ 400 (NBR 16970)</td><td>sim</td></tr><tr><td>Wood frame</td><td>montantes de madeira tratada + OSB</td><td>sim</td></tr><tr><td>Drywall</td><td>placas de gesso em perfis de aço</td><td><b>não</b> (vedação)</td></tr><tr><td>Paredes de concreto (NBR 16055)</td><td>paredes moldadas no local com fôrmas</td><td>sim</td></tr><tr><td>Alvenaria estrutural</td><td>blocos que formam a estrutura</td><td>sim</td></tr></tbody></table>"
+          "html": "<table><thead><tr><th>Sistema</th><th>Como é</th><th>Estrutural?</th></tr></thead><tbody><tr><td>Light steel frame</td><td>perfis de aço galvanizado formados a frio + chapas (OSB, gesso); painel desloca no máximo altura ÷ 400 (NBR 16970-2:2022)</td><td>sim</td></tr><tr><td>Wood frame</td><td>montantes de madeira tratada + OSB</td><td>sim</td></tr><tr><td>Drywall</td><td>placas de gesso em perfis de aço</td><td><b>não</b> (vedação)</td></tr><tr><td>Paredes de concreto (NBR 16055)</td><td>paredes moldadas no local com fôrmas</td><td>sim</td></tr><tr><td>Alvenaria estrutural</td><td>blocos que formam a estrutura</td><td>sim</td></tr></tbody></table>"
         },
         {
           "t": "quiz",
@@ -299,7 +299,7 @@
         {
           "t": "dica",
           "titulo": "O que decorar do tópico",
-          "html": "<table><tbody><tr><td>Pilar pré-moldado (NBR 9062)</td><td>±1,0 cm</td></tr><tr><td>Prumo do pilar / bloco sobre fundação</td><td>H/300 / ±4,0 cm</td></tr><tr><td>Painel ou laje de 6 m (fabricação)</td><td>±15 mm</td></tr><tr><td>Vigotas e painéis de laje</td><td>concreto ≥ C20</td></tr><tr><td>Light steel frame: painel</td><td>altura ÷ 400</td></tr><tr><td>Viga de piso (NBR 8800)</td><td>L/350</td></tr><tr><td>Topo dos pilares / entre pisos</td><td>H/400 / h/500</td></tr><tr><td>Cobertura: sobrecarga mínima</td><td>0,25 kN/m²</td></tr><tr><td>Peso próprio do aço / γ<sub>a1</sub></td><td>1,25 / 1,10</td></tr><tr><td>Madeira: correção a 12%</td><td>3 (f) e 2 (E)</td></tr><tr><td>Madeira: γ<sub>w</sub> 2022</td><td>1,4 normais; 1,8 cisalhamento</td></tr><tr><td>Seção mínima, peça principal (1997)</td><td>50 cm² e 5 cm</td></tr></tbody></table>"
+          "html": "<table><tbody><tr><td>Pilar pré-moldado (NBR 9062)</td><td>±1,0 cm</td></tr><tr><td>Prumo do pilar / bloco sobre fundação</td><td>H/300 (máx. 2,5 cm) / ±4,0 cm</td></tr><tr><td>Painel ou laje de 6 m (fabricação)</td><td>±15 mm</td></tr><tr><td>Light steel frame: painel</td><td>altura ÷ 400</td></tr><tr><td>Viga de piso (NBR 8800)</td><td>L/350</td></tr><tr><td>Topo dos pilares / entre pisos</td><td>H/400 / h/500</td></tr><tr><td>Cobertura: sobrecarga mínima</td><td>0,25 kN/m²</td></tr><tr><td>Peso próprio do aço / γ<sub>a1</sub></td><td>1,25 / 1,10</td></tr><tr><td>Madeira: correção a 12%</td><td>3 (f) e 2 (E)</td></tr><tr><td>Madeira: γ<sub>w</sub> 2022</td><td>1,4 normais; 1,8 cisalhamento</td></tr><tr><td>Seção mínima, peça principal (1997)</td><td>50 cm² e 5 cm</td></tr></tbody></table>"
         }
       ]
     }
@@ -313,7 +313,7 @@
     {
       "id": "ce12-f2",
       "frente": "Tolerância de verticalidade de elemento pré-moldado na montagem?",
-      "verso": "±1/300 da altura do pilar (NBR 9062:2017). Pilar de 6 m: ±2,0 cm."
+      "verso": "±1/300 da altura do pilar, até o máximo de 2,5 cm (NBR 9062:2017, item 5.2.2.6). Pilar de 6 m: ±2,0 cm."
     },
     {
       "id": "ce12-f3",
@@ -333,37 +333,22 @@
     {
       "id": "ce12-f6",
       "frente": "O que é o colarinho?",
-      "verso": "A parede saliente do bloco de fundação que contorna a cavidade (cálice) onde se encaixa o pé do pilar pré-moldado (NBR 9062:2017)."
-    },
-    {
-      "id": "ce12-f7",
-      "frente": "Classe mínima do concreto de vigotas, minipainéis e painéis de laje pré-fabricada?",
-      "verso": "C20 (NBR 14859-1)."
+      "verso": "A parede saliente do bloco de fundação que contorna a cavidade (cálice) onde se encaixa o pé do pilar pré-moldado. Espessura mínima da parede: 15 cm (NBR 9062:2017, item 7.7.5.1)."
     },
     {
       "id": "ce12-f8",
       "frente": "Deslocamento horizontal máximo de painel de parede em light steel frame, em relação à base?",
-      "verso": "Altura ÷ 400 (NBR 16970). Painel de 6 m: 1,5 cm."
+      "verso": "Altura ÷ 400 (NBR 16970-2:2022). Painel de 6 m: 1,5 cm."
     },
     {
       "id": "ce12-f9",
       "frente": "Flecha máxima de viga de piso de aço (NBR 8800:2008)?",
-      "verso": "L/350. Com alvenaria solidarizada à viga, também no máximo 15 mm (Tabela C.1)."
-    },
-    {
-      "id": "ce12-f10",
-      "frente": "Flecha máxima de viga de cobertura de aço?",
-      "verso": "L/250 (NBR 8800:2008, Tabela C.1)."
+      "verso": "L/350 (NBR 8800:2008, Tabela C.1)."
     },
     {
       "id": "ce12-f11",
       "frente": "Deslocamento horizontal máximo do topo dos pilares de edifício de aço de 2 ou mais pavimentos?",
       "verso": "H/400, em relação à base (NBR 8800:2008, Tabela C.1)."
-    },
-    {
-      "id": "ce12-f12",
-      "frente": "Deslocamento horizontal relativo máximo entre dois pavimentos (NBR 8800)?",
-      "verso": "h/500, com h a altura entre os pisos."
     },
     {
       "id": "ce12-f13",
@@ -594,7 +579,7 @@
         "3 cm × 20 cm."
       ],
       "correta": 3,
-      "explicacao": "É preciso checar as duas condições ao mesmo tempo.<br>6 × 9: área 54 cm² (≥ 50) e menor lado 6 cm (≥ 5). Atende.<br>4 × 16: área 64 cm², mas espessura 4 cm, abaixo de 5 cm.<br>3 × 20: área 60 cm², espessura 3 cm, muito abaixo.<br>6 × 8: espessura boa, mas área 48 cm².<br>7 × 7: espessura boa, mas área 49 cm².<br>A pegadinha é olhar só a área (e cair nas peças finas) ou só a espessura (e cair nas de área quase suficiente). Para comparação, peça secundária isolada exige 18 cm² e 2,5 cm (valores da NBR 7190:1997, os cobrados pela VUNESP).",
+      "explicacao": "É preciso checar as duas condições ao mesmo tempo.<br>6 × 9: área 54 cm² (≥ 50) e menor lado 6 cm (≥ 5). Atende.<br>4 × 16: área 64 cm², mas espessura 4 cm, abaixo de 5 cm.<br>3 × 20: área 60 cm², espessura 3 cm, muito abaixo.<br>6 × 8: espessura boa, mas área 48 cm².<br>7 × 7: espessura boa, mas área 49 cm².<br>A pegadinha é olhar só a área (e cair nas peças finas) ou só a espessura (e cair nas de área quase suficiente). Valores da NBR 7190:1997, os cobrados pela VUNESP.",
       "fonte": "NBR 7190:1997 (dimensões mínimas das seções transversais)"
     },
     {
@@ -619,7 +604,7 @@
       "sub": "aço: esbeltez-limite de barra comprimida",
       "dif": 3,
       "calc": "mental",
-      "enunciado": "Uma barra de aço comprimida, birrotulada (K = 1,0), tem 5,0 m de comprimento. Pela NBR 8800:2008, o índice de esbeltez KL/r não deve passar de 200. O raio de giração mínimo da seção deve ser",
+      "enunciado": "Uma barra de aço comprimida, birrotulada (K = 1,0), tem 5,0 m de comprimento. O projeto limita o índice de esbeltez KL/r a 200. O raio de giração mínimo da seção deve ser",
       "alternativas": [
         "1,67 cm.",
         "2,0 cm.",
@@ -628,8 +613,8 @@
         "25 cm."
       ],
       "correta": 2,
-      "explicacao": "1) Comprimento de flambagem: KL = 1,0 × 500 cm = 500 cm.<br>2) Condição: KL/r ≤ 200, logo r ≥ 500 ÷ 200 = 2,5 cm.<br>Distratores: 1,67 cm usa o limite 300, que é o recomendado para barras tracionadas, e não para comprimidas; 5,0 cm usa 100; 2,0 cm usa o comprimento de 4,0 m ou dá a esbeltez como 250; 25 cm resulta de erro de unidade (trabalhar com milímetros e ler como centímetros). Quanto menor o raio de giração, mais esbelta e mais sujeita à flambagem global é a barra; o limite 200 evita peças comprimidas exageradamente flexíveis.",
-      "fonte": "NBR 8800:2008, item 5.3.4.1"
+      "explicacao": "1) Comprimento de flambagem: KL = 1,0 × 500 cm = 500 cm.<br>2) Condição dada: KL/r ≤ 200, logo r ≥ 500 ÷ 200 = 2,5 cm.<br>Checagem: 500 ÷ 2,5 = 200.<br>Distratores: 1,67 cm usa 300 no lugar do limite dado (500 ÷ 300); 5,0 cm usa 100; 2,0 cm usa o comprimento de 4,0 m ou dá a esbeltez como 250; 25 cm resulta de erro de unidade (trabalhar com milímetros e ler como centímetros). Quanto menor o raio de giração, mais esbelta e mais sujeita à flambagem global é a barra; limitar a esbeltez evita peças comprimidas exageradamente flexíveis.",
+      "fonte": "Conceito de índice de esbeltez (KL/r); limite dado no enunciado"
     },
     {
       "id": "ce12-q14",
@@ -904,37 +889,20 @@
       "fonte": "NBR 8800:2008, Anexo O (vigas mistas de aço e concreto), conceito"
     },
     {
-      "id": "ce12-q31",
-      "sub": "aço: flecha de viga sob alvenaria",
-      "dif": 3,
-      "calc": "mental",
-      "enunciado": "Na análise do projeto de uma creche com estrutura de aço, uma viga de piso biapoiada com vão de 7 m sustenta uma parede de alvenaria solidarizada a ela. Pela NBR 8800:2008, o deslocamento vertical máximo dessa viga é",
-      "alternativas": [
-        "20 mm",
-        "28 mm",
-        "35 mm",
-        "39 mm",
-        "15 mm"
-      ],
-      "correta": 4,
-      "explicacao": "Molde frequente com uma exceção embutida:<br>1. Regra geral da Tabela C.1 para viga de piso: L/350 = 7.000 ÷ 350 = 20 mm.<br>2. Exceção: quando a viga suporta alvenaria solidarizada (sobre ou sob ela), a nota da tabela limita o deslocamento vertical também a <b>15 mm</b>, para não fissurar a parede.<br>3. Valem as duas condições; governa a menor: <b>15 mm</b>.<br>Erros: 20 mm aplica só L/350 e esquece a nota da alvenaria (o distrator mais perigoso); 28 mm usa L/250, limite de viga de cobertura; 39 mm usa L/180, limite de terças e travessas de fechamento; 35 mm usa L/200, que não é limite de viga de piso nessa tabela.",
-      "fonte": "NBR 8800:2008, Anexo C, Tabela C.1 e nota sobre alvenaria"
-    },
-    {
       "id": "ce12-q32",
       "sub": "madeira: seções mínimas",
       "dif": 2,
       "calc": "mental",
-      "enunciado": "Ao analisar o projeto de uma passarela de madeira em um parque municipal, o fiscal usa as seções mínimas da NBR 7190:1997 para peças isoladas: principal, 50 cm² de área e 5 cm de espessura; secundária, 18 cm² e 2,5 cm. Atende a essas exigências a peça",
+      "enunciado": "Ao analisar o projeto de uma passarela de madeira em um parque municipal, o fiscal usa a seção mínima da NBR 7190:1997 para peça principal isolada: 50 cm² de área e 5 cm de espessura. Atende a essa exigência a peça principal isolada de",
       "alternativas": [
-        "principal isolada de 5 cm × 10 cm",
-        "principal isolada de 4 cm × 16 cm",
-        "principal isolada de 6 cm × 8 cm",
-        "secundária isolada de 2 cm × 10 cm",
-        "secundária isolada de 3 cm × 5 cm"
+        "5 cm × 10 cm",
+        "4 cm × 16 cm",
+        "6 cm × 8 cm",
+        "4,5 cm × 12 cm",
+        "5,5 cm × 9 cm"
       ],
       "correta": 0,
-      "explicacao": "Seções mínimas da NBR 7190:1997, dadas no enunciado:<br>• peça principal isolada: área ≥ <b>50 cm²</b> e espessura ≥ <b>5 cm</b>;<br>• peça secundária isolada: área ≥ <b>18 cm²</b> e espessura ≥ <b>2,5 cm</b>.<br>As duas condições valem juntas. Conferindo:<br>1. 5 × 10 = 50 cm² e espessura 5 cm: atende às duas, no limite.<br>2. 4 × 16 = 64 cm², mas 4 cm < 5 cm: falha na espessura (pegadinha da área sobrando).<br>3. 6 × 8 = 48 cm² < 50 cm²: falha na área.<br>4. Secundária 2 × 10 = 20 cm², mas 2 cm < 2,5 cm: falha na espessura.<br>5. Secundária 3 × 5 = 15 cm² < 18 cm²: falha na área.<br>Quem verifica só a área aprova 4 × 16; quem verifica só a espessura aprova 6 × 8.",
+      "explicacao": "Seção mínima da NBR 7190:1997 para peça principal isolada, dada no enunciado: área ≥ <b>50 cm²</b> e espessura ≥ <b>5 cm</b>. As duas condições valem juntas. Conferindo:<br>1. 5 × 10 = 50 cm² e espessura 5 cm: atende às duas, no limite.<br>2. 4 × 16 = 64 cm², mas 4 cm < 5 cm: falha na espessura (pegadinha da área sobrando).<br>3. 6 × 8 = 48 cm² < 50 cm²: falha na área.<br>4. 4,5 × 12 = 54 cm², mas 4,5 cm < 5 cm: falha na espessura.<br>5. 5,5 × 9 = 49,5 cm² < 50 cm²: falha na área, por pouco.<br>Quem verifica só a área aprova as peças finas; quem verifica só a espessura aprova as de área quase suficiente.",
       "fonte": "NBR 7190:1997 (dimensões mínimas das seções transversais)"
     },
     {
@@ -968,8 +936,8 @@
         "120 kN"
       ],
       "correta": 3,
-      "explicacao": "1. Cada cabo sustenta metade do peso na vertical: 60 ÷ 2 = 30 kN.<br>2. A componente vertical da força no cabo é T · sen 30°. Então T · 0,50 = 30, e <b>T = 60 kN</b>.<br>Leitura física: com o cabo \"deitado\" a 30°, cada cabo já carrega o peso inteiro da viga, e a componente horizontal (60 × 0,87 ≈ 52 kN) comprime a peça. Por isso o içamento deve usar cabos mais próximos da vertical ou balancim, conforme o plano de içamento previsto no projeto.<br>Erros: 30 kN ignora a inclinação; 35 kN usa cosseno no lugar do seno (30 ÷ 0,87); 52 kN é a componente horizontal, não a força no cabo; 120 kN divide o peso total, e não a metade, por 0,50.",
-      "fonte": "Estática (equilíbrio de forças); NBR 9062:2017 trata do manuseio e do içamento"
+      "explicacao": "1. Cada cabo sustenta metade do peso na vertical: 60 ÷ 2 = 30 kN.<br>2. A componente vertical da força no cabo é T · sen 30°. Então T · 0,50 = 30, e <b>T = 60 kN</b>.<br>Leitura física: com o cabo \"deitado\" a 30°, cada cabo já carrega o peso inteiro da viga, e a componente horizontal (60 × 0,87 ≈ 52 kN) comprime a peça. Por isso a NBR 9062:2017 (item 11.2.4) exige que os cabos formem com o elemento um ângulo mínimo de 45°: a 30°, este içamento não atende; use cabos mais próximos da vertical ou balancim.<br>Erros: 30 kN ignora a inclinação; 35 kN usa cosseno no lugar do seno (30 ÷ 0,87); 52 kN é a componente horizontal, não a força no cabo; 120 kN divide o peso total, e não a metade, por 0,50.",
+      "fonte": "Estática (equilíbrio de forças); NBR 9062:2017, item 11.2.4 (ângulo mínimo de 45° entre cabo e elemento)"
     },
     {
       "id": "ce12-q35",
@@ -993,24 +961,24 @@
       "sub": "coordenação modular",
       "dif": 2,
       "calc": "mental",
-      "enunciado": "Para padronizar projetos de unidades básicas de saúde, a prefeitura adotou a coordenação modular. Nela, o módulo básico M vale ______, e um bloco de 39 cm de comprimento, somado a 1 cm de junta, ocupa ______.",
+      "enunciado": "Para padronizar projetos de unidades básicas de saúde, a prefeitura adotou a coordenação modular, com módulo básico M = 10 cm. Um bloco de 39 cm de comprimento, somado a 1 cm de junta, ocupa na malha modular",
       "alternativas": [
-        "20 cm; 2 M",
-        "12,5 cm; 3,2 M",
-        "10 cm; 4 M",
-        "10 cm; 3,9 M",
-        "15 cm; 2,6 M"
+        "3,9 M",
+        "4 M",
+        "3,8 M",
+        "4,1 M",
+        "40 M"
       ],
-      "correta": 2,
-      "explicacao": "Na coordenação modular brasileira (NBR 15873), o <b>módulo básico M = 100 mm = 10 cm</b>. As medidas modulares dos componentes são múltiplos de M.<br>1. Medida modular = medida nominal + junta: 39 + 1 = 40 cm.<br>2. 40 cm ÷ 10 cm = <b>4 M</b>.<br>É por isso que o bloco comum mede 14 × 19 × 39 cm: com 1 cm de junta, ocupa 15 × 20 × 40 cm na malha modular.<br>Erros: 3,9 M esquece a junta e trata a medida nominal como modular; 20 cm é a altura modular do bloco, não o módulo; 12,5 cm e 15 cm não são o módulo básico (15 cm é a largura modular de um bloco de 14 cm).<br>Vantagem da industrialização: com medidas coordenadas, portas, janelas, blocos e painéis se encaixam sem cortes, reduzindo perdas e retrabalho.",
-      "fonte": "NBR 15873 (coordenação modular para edificações)"
+      "correta": 1,
+      "explicacao": "Na coordenação modular, as medidas modulares dos componentes são múltiplos do módulo básico M, aqui dado como 10 cm.<br>1. Medida modular = medida nominal + junta: 39 + 1 = 40 cm.<br>2. 40 cm ÷ 10 cm = <b>4 M</b>.<br>Checagem: 4 × 10 = 40 cm.<br>Erros: 3,9 M esquece a junta e trata a medida nominal como modular; 3,8 M subtrai a junta em vez de somar (39 − 1 = 38); 4,1 M soma a junta duas vezes (39 + 2 = 41); 40 M esquece de dividir por M e fica com a medida em centímetros.<br>Vantagem da industrialização: com medidas coordenadas, portas, janelas, blocos e painéis se encaixam sem cortes, reduzindo perdas e retrabalho.",
+      "fonte": "Coordenação modular (NBR 15873), conceito; módulo dado no enunciado"
     },
     {
       "id": "ce12-q37",
       "sub": "light steel frame: deslocamento horizontal",
       "dif": 2,
       "calc": "mental",
-      "enunciado": "Uma unidade de saúde municipal será construída em light steel frame. Um painel de parede tem 3,0 m de altura. Pela NBR 16970, o deslocamento horizontal máximo do topo desse painel em relação à base é de",
+      "enunciado": "Uma unidade de saúde municipal será construída em light steel frame. Um painel de parede tem 3,0 m de altura. Pela NBR 16970-2:2022, o deslocamento horizontal máximo do topo desse painel em relação à base é de",
       "alternativas": [
         "6,0 mm",
         "10 mm",
@@ -1019,8 +987,8 @@
         "15 mm"
       ],
       "correta": 2,
-      "explicacao": "A NBR 16970 limita o deslocamento horizontal do painel de parede, em relação à base, a <b>altura ÷ 400</b>.<br>1) Passe a altura para milímetros: 3,0 m = 3.000 mm.<br>2) 3.000 ÷ 400 = <b>7,5 mm</b>.<br>Checagem: 7,5 × 400 = 3.000.<br>Erros que levam aos distratores: 6,0 mm usa altura ÷ 500, que lembra o limite h/500 entre pavimentos de edifícios de aço; 10 mm usa altura ÷ 300; 12 mm usa altura ÷ 250; 15 mm usa altura ÷ 200. O mesmo H/400 aparece na NBR 8800 para o topo dos pilares de edifícios de aço de vários pavimentos, o que ajuda a memorizar.",
-      "fonte": "NBR 16970 (light steel framing: desempenho estrutural dos painéis)"
+      "explicacao": "A NBR 16970-2:2022 limita o deslocamento horizontal do painel de parede, em relação à base, a <b>altura ÷ 400</b>.<br>1) Passe a altura para milímetros: 3,0 m = 3.000 mm.<br>2) 3.000 ÷ 400 = <b>7,5 mm</b>.<br>Checagem: 7,5 × 400 = 3.000.<br>Erros que levam aos distratores: 6,0 mm usa altura ÷ 500, que lembra o limite h/500 entre pavimentos de edifícios de aço; 10 mm usa altura ÷ 300; 12 mm usa altura ÷ 250; 15 mm usa altura ÷ 200. O mesmo H/400 aparece na NBR 8800 para o topo dos pilares de edifícios de aço de vários pavimentos, o que ajuda a memorizar.",
+      "fonte": "NBR 16970-2:2022 (projeto estrutural: deslocamento horizontal dos painéis)"
     }
   ]
 }

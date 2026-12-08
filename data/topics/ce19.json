@@ -3,8 +3,8 @@
  "materia": "ce",
  "titulo": "Hidráulica, hidrologia, drenagem e saneamento",
  "resumo": [
-  "<b>Rede coletora de esgoto</b> (NBR 9649:1986) é conduto livre: lâmina máxima de <b>75% do diâmetro</b> para a vazão final (50% se a velocidade final passar da crítica). Vazão mínima de cálculo <b>1,5 L/s</b>; diâmetro mínimo <b>DN 100</b>; tensão trativa mínima <b>1,0 Pa</b>; velocidade final máxima <b>5 m/s</b>; recobrimento mínimo 0,90 m na via e 0,65 m no passeio.",
-  "<b>Rede de distribuição de água</b> (NBR 12218:2017): pressão estática máxima <b>400 kPa</b> (até 500 kPa em topografia acidentada); pressão dinâmica mínima <b>100 kPa</b>; perda de carga distribuída de referência de até <b>10 m/km</b> (valor já cobrado pela banca); diâmetro mínimo DN 50. Conversão: 10 mca = 100 kPa = 0,1 MPa.",
+  "<b>Rede coletora de esgoto</b> (NBR 9649:1986) é conduto livre: lâmina máxima de <b>75% do diâmetro</b> para a vazão final (reduzida se a velocidade final passar da crítica). Vazão mínima de cálculo <b>1,5 L/s</b>; diâmetro mínimo <b>DN 100</b>; tensão trativa mínima <b>1,0 Pa</b>; velocidade final máxima <b>5 m/s</b>; recobrimento mínimo 0,90 m na via e 0,65 m no passeio.",
+  "<b>Rede de distribuição de água</b> (NBR 12218:2017): pressão estática máxima <b>400 kPa</b> (até 500 kPa em topografia acidentada); pressão dinâmica mínima <b>100 kPa</b>; velocidade máxima limitada à que gera perda de carga de até <b>10 m/km</b> (gabarito VUNESP); diâmetro mínimo DN 50. Conversão: 10 mca = 100 kPa = 0,1 MPa.",
   "<b>Vazões de projeto</b>: vazão média = população × consumo per capita ÷ 86.400 s. Até o reservatório (captação, adutora, ETA) multiplique por <b>K1 = 1,2</b>; na rede de distribuição, por <b>K1 × K2</b> (K2 = 1,5). Esgoto = água × <b>coeficiente de retorno 0,8</b>.",
   "<b>Potência de bomba</b> em CV = 1.000 × Q (m³/s) × H (m) ÷ (75 × rendimento). Na <b>turbina</b> o rendimento multiplica. <b>Altura manométrica</b> = desnível geométrico + perda distribuída + perdas localizadas.",
   "<b>Adutora por gravidade</b>: perda de carga unitária J = perda ÷ comprimento; pressão a jusante = desnível até o nível d'água − perda. Bombas em <b>série</b> somam alturas; em <b>paralelo</b> somam vazões. Semelhança: vazão ∝ n, altura ∝ n², potência ∝ n³. Cavitação: exige NPSH disponível maior que o requerido.",
@@ -19,7 +19,7 @@
   "NBR 12218:2017 – Projeto de rede de distribuição de água para abastecimento público",
   "NBR 17015:2023 – Execução de obras lineares para transporte de água, esgoto sanitário e drenagem urbana",
   "NBR 10844:1989 – Instalações prediais de águas pluviais (lâmina de 2/3, usada como distrator)",
-  "NBR 5101:2018 – Iluminação viária (edição citada no edital)",
+  "NBR 5101:2024 – Iluminação viária – Procedimento (substituiu a edição de 2018, citada no edital)",
   "Lei 6.766/1979 – Parcelamento do solo urbano",
   "Lei 11.445/2007 – Diretrizes nacionais para o saneamento básico (alterada pela Lei 14.026/2020)",
   "Portaria GM/MS 888/2021 – Padrão de potabilidade da água"
@@ -38,7 +38,7 @@
     {
      "t": "conceito",
      "titulo": "Os seis números da rede coletora",
-     "html": "<table><thead><tr><th>Critério (NBR 9649:1986)</th><th>Valor</th></tr></thead><tbody><tr><td>Vazão mínima de cálculo</td><td><b>1,5 L/s</b></td></tr><tr><td>Diâmetro mínimo</td><td><b>DN 100</b></td></tr><tr><td>Tensão trativa mínima</td><td><b>1,0 Pa</b></td></tr><tr><td>Velocidade final máxima</td><td><b>5 m/s</b></td></tr><tr><td>Lâmina máxima</td><td><b>75% de D</b></td></tr><tr><td>Recobrimento mínimo</td><td>0,90 m na via; 0,65 m no passeio</td></tr></tbody></table><p>Tensão trativa é a força da água que arrasta o sólido: garante a autolimpeza. Se a velocidade final passar da velocidade crítica, a lâmina máxima cai para 50%.</p>"
+     "html": "<table><thead><tr><th>Critério (NBR 9649:1986)</th><th>Valor</th></tr></thead><tbody><tr><td>Vazão mínima de cálculo</td><td><b>1,5 L/s</b></td></tr><tr><td>Diâmetro mínimo</td><td><b>DN 100</b></td></tr><tr><td>Tensão trativa mínima</td><td><b>1,0 Pa</b></td></tr><tr><td>Velocidade final máxima</td><td><b>5 m/s</b></td></tr><tr><td>Lâmina máxima</td><td><b>75% de D</b></td></tr><tr><td>Recobrimento mínimo</td><td>0,90 m na via; 0,65 m no passeio</td></tr></tbody></table><p>Tensão trativa é a força da água que arrasta o sólido: garante a autolimpeza. Se a velocidade final passar da velocidade crítica, a lâmina máxima é reduzida: o ar arrastado precisa de espaço.</p>"
     },
     {
      "t": "quiz",
@@ -50,12 +50,12 @@
       "240 mm"
      ],
      "correta": 2,
-     "explicacao": "A lâmina máxima é 75% do diâmetro: 0,75 × 300 = 225 mm (NBR 9649:1986). Os outros valores são os distratores de sempre: 150 mm é 50% (só vale quando a velocidade final supera a crítica), 200 mm é 2/3 (regra de água pluvial predial) e 240 mm é 80%."
+     "explicacao": "A lâmina máxima é 75% do diâmetro: 0,75 × 300 = 225 mm (NBR 9649:1986). Os outros valores são os distratores de sempre: 150 mm é 50%, 200 mm é 2/3 (regra de água pluvial predial) e 240 mm é 80%."
     },
     {
      "t": "conceito",
      "titulo": "Rede de água: a pressão tem piso e teto",
-     "html": "<svg viewBox=\"0 0 320 90\"><rect x=\"20\" y=\"34\" width=\"280\" height=\"18\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"76\" y=\"34\" width=\"168\" height=\"18\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\"/><text x=\"76\" y=\"26\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">100 kPa</text><text x=\"244\" y=\"26\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">400 kPa</text><text x=\"160\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">faixa permitida</text><text x=\"76\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">mínima dinâmica</text><text x=\"244\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">máxima estática</text></svg><p>NBR 12218:2017. <b>Piso</b>: pressão dinâmica mínima de 100 kPa, com consumo máximo, para a água chegar à caixa-d'água. <b>Teto</b>: pressão estática máxima de 400 kPa, com consumo zero, para não estourar tubo nem aumentar vazamento. Em topografia acidentada admite-se 500 kPa.</p><p>Também: perda de carga distribuída de referência de até <b>10 m/km</b> (valor que a banca já cobrou) e diâmetro mínimo <b>DN 50</b>.</p><div class=\"callout\">Conversão: 10 mca = 100 kPa. Logo, 400 kPa = 40 m de coluna de água.</div>"
+     "html": "<svg viewBox=\"0 0 320 90\"><rect x=\"20\" y=\"34\" width=\"280\" height=\"18\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"76\" y=\"34\" width=\"168\" height=\"18\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\"/><text x=\"76\" y=\"26\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">100 kPa</text><text x=\"244\" y=\"26\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">400 kPa</text><text x=\"160\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">faixa permitida</text><text x=\"76\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">mínima dinâmica</text><text x=\"244\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">máxima estática</text></svg><p>NBR 12218:2017. <b>Piso</b>: pressão dinâmica mínima de 100 kPa, com consumo máximo, para a água chegar à caixa-d'água. <b>Teto</b>: pressão estática máxima de 400 kPa, com consumo zero, para não estourar tubo nem aumentar vazamento. Em topografia acidentada admite-se 500 kPa.</p><p>Também: a velocidade máxima é a que gera perda de carga de até <b>10 m/km</b> (gabarito VUNESP) e diâmetro mínimo <b>DN 50</b>.</p><div class=\"callout\">Conversão: 10 mca = 100 kPa. Logo, 400 kPa = 40 m de coluna de água.</div>"
     },
     {
      "t": "exemplo",
@@ -85,7 +85,7 @@
     {
      "t": "dica",
      "titulo": "Como a VUNESP cobra",
-     "html": "<ul><li>A banca <b>não escreve \"NBR\"</b>: diz \"norma de projeto de redes coletoras\". Reconheça pelo assunto.</li><li>Os 75% vêm em percentual ou em milímetros. Distratores: 50%, 2/3 e 80%. Os <b>2/3</b> são da água pluvial predial (NBR 10844).</li><li><b>Mínimo × máximo</b>: 1,5 L/s e DN 100 são mínimos; 5 m/s e 75% são máximos.</li><li>Pressão estática: a edição de 2017 fixa 400 kPa. Prova mais antiga já deu 500 kPa como resposta.</li><li>Vala com água e esgoto: gabarito da banca de <b>1,00 m</b> na horizontal e <b>0,20 m</b> na vertical, com a água por cima.</li><li>Distrito de medição e controle: gabarito de até <b>25 km</b> de rede.</li></ul>"
+     "html": "<ul><li>A banca <b>não escreve \"NBR\"</b>: diz \"norma de projeto de redes coletoras\". Reconheça pelo assunto.</li><li>Os 75% vêm em percentual ou em milímetros. Distratores: 50%, 2/3 e 80%. Os <b>2/3</b> são da água pluvial predial (NBR 10844).</li><li><b>Mínimo × máximo</b>: 1,5 L/s e DN 100 são mínimos; 5 m/s e 75% são máximos.</li><li>Pressão estática: gabarito VUNESP de <b>400 kPa</b> para topografia pouco acidentada; 500 kPa só em topografia acidentada.</li><li>Vala com água e esgoto: gabarito da banca de <b>1,00 m</b> na horizontal e <b>0,20 m</b> na vertical, com a água por cima.</li><li>Distrito de medição e controle: gabarito de até <b>25 km</b> de rede.</li></ul>"
     },
     {
      "t": "quiz",
@@ -327,7 +327,7 @@
   {
    "id": "ce19-f1",
    "frente": "Lâmina d'água máxima na rede coletora de esgoto?",
-   "verso": "<b>75% do diâmetro</b>, para a vazão final (NBR 9649:1986). Cai para 50% se a velocidade final superar a velocidade crítica. DN 200 → 150 mm."
+   "verso": "<b>75% do diâmetro</b>, para a vazão final (NBR 9649:1986). É reduzida se a velocidade final superar a velocidade crítica. DN 200 → 150 mm."
   },
   {
    "id": "ce19-f2",
@@ -356,8 +356,8 @@
   },
   {
    "id": "ce19-f7",
-   "frente": "Perda de carga de referência e diâmetro mínimo na rede de distribuição de água?",
-   "verso": "Perda de carga distribuída de até <b>10 m/km</b> (valor já cobrado pela VUNESP); diâmetro mínimo <b>DN 50</b> (NBR 12218:2017)."
+   "frente": "Critério de velocidade máxima e diâmetro mínimo na rede de distribuição de água?",
+   "verso": "Velocidade máxima: a que corresponde a perda de carga de até <b>10 m/km</b> (gabarito VUNESP); diâmetro mínimo <b>DN 50</b> (NBR 12218:2017)."
   },
   {
    "id": "ce19-f8",
@@ -477,7 +477,7 @@
   {
    "id": "ce19-f31",
    "frente": "Rede elétrica aérea perto de edificação: qual norma trata dos afastamentos?",
-   "verso": "A <b>NBR 15688</b> (redes de distribuição aérea com condutores nus) fixa afastamentos mínimos entre os condutores e as edificações. A VUNESP já cobrou esse tema."
+   "verso": "A <b>NBR 15688</b> (redes de distribuição aérea com condutores nus) fixa afastamentos mínimos entre os condutores e as edificações. Gabarito VUNESP (Campinas 2025): poste em frente à parede, rede primária de 15 kV e secundária de baixa tensão, afastamentos mínimos de <b>1.000 mm</b> e <b>1.000 mm</b>."
   }
  ],
  "questoes": [
@@ -631,7 +631,7 @@
     "200 mm."
    ],
    "correta": 3,
-   "explicacao": "A NBR 9649:1986 limita a lâmina d'água a <b>75% do diâmetro</b> para a vazão final, deixando espaço livre para ventilação do coletor e para variações de vazão.<br>1) 0,75 × 200 mm = <b>150 mm</b>.<br>Distratores: 100 mm (50%) é o limite que a norma impõe apenas quando a velocidade final supera a velocidade crítica, caso excluído no enunciado; 133 mm (2/3 do diâmetro) é critério usado em drenagem pluvial, como em condutores horizontais da NBR 10844, e não em esgoto; 160 mm (80%) não é valor normativo; 200 mm é a seção plena, que o coletor de esgoto, conduto livre, não deve atingir.",
+   "explicacao": "A NBR 9649:1986 limita a lâmina d'água a <b>75% do diâmetro</b> para a vazão final, deixando espaço livre para ventilação do coletor e para variações de vazão.<br>1) 0,75 × 200 mm = <b>150 mm</b>.<br>Distratores: 100 mm (50%) não é a regra geral; o enunciado exclui o caso de velocidade final acima da crítica, em que a lâmina é reduzida; 133 mm (2/3 do diâmetro) é critério usado em drenagem pluvial, como em condutores horizontais da NBR 10844, e não em esgoto; 160 mm (80%) não é valor normativo; 200 mm é a seção plena, que o coletor de esgoto, conduto livre, não deve atingir.",
    "fonte": "NBR 9649:1986 – Projeto de redes coletoras de esgoto sanitário"
   },
   {
@@ -911,16 +911,16 @@
    "sub": "lâmina máxima e velocidade crítica",
    "dif": 3,
    "calc": "mental",
-   "enunciado": "Ao analisar o projeto de um coletor de esgoto DN 200, o fiscal verifica que, em um trecho de grande declividade, a velocidade final supera a velocidade crítica. Pela norma de projeto de redes coletoras, a lâmina d'água máxima admitida nesse trecho, para a vazão final, é de:",
+   "enunciado": "Ao analisar o projeto de um coletor de esgoto, o fiscal verifica que, em um trecho de grande declividade, a velocidade final supera a velocidade crítica. Pela norma de projeto de redes coletoras, nesse trecho, a lâmina d'água máxima para a vazão final:",
    "alternativas": [
-    "100 mm.",
-    "150 mm.",
-    "133 mm.",
-    "160 mm.",
-    "200 mm."
+    "deve ser reduzida para menos de 75% do diâmetro.",
+    "pode subir para mais de 75% do diâmetro.",
+    "permanece igual a 75% do diâmetro.",
+    "pode chegar à seção plena do coletor.",
+    "deixa de ser limitada pela norma."
    ],
    "correta": 0,
-   "explicacao": "A regra geral da NBR 9649:1986 limita a lâmina a 75% do diâmetro para a vazão final (no DN 200, 150 mm). A <b>exceção</b>: quando a velocidade final passa da velocidade crítica, v<sub>c</sub> = 6 · √(g · R<sub>H</sub>), o escoamento arrasta ar e forma mistura água-ar, que ocupa mais volume. Para garantir espaço para o ar, a lâmina máxima cai para <b>50% do diâmetro</b>: 0,50 × 200 = 100 mm.<br>Distratores: 150 mm aplica a regra geral e ignora a exceção; 133 mm corresponde a 2/3 do diâmetro, critério de águas pluviais; 160 mm é 80%, valor inventado; 200 mm é seção plena, que nunca se admite em rede coletora, pois ela é conduto livre.",
+   "explicacao": "A regra geral da NBR 9649:1986 limita a lâmina a 75% do diâmetro para a vazão final. A <b>exceção</b>: quando a velocidade final passa da velocidade crítica, o escoamento arrasta ar e forma mistura água-ar, que ocupa mais volume. Para garantir espaço para esse ar, a lâmina máxima admitida <b>fica menor</b> que a da regra geral.<br>Distratores: manter 75% ignora a exceção; subir acima de 75% inverte a lógica, pois a mistura água-ar pede mais folga, não menos; seção plena nunca se admite em rede coletora, que é conduto livre; e a norma não deixa a lâmina sem limite em trecho nenhum.<br>Fixe a ideia: velocidade alta demais, mais ar no tubo, menos água permitida.",
    "fonte": "NBR 9649:1986 (lâmina máxima e velocidade crítica)"
   },
   {

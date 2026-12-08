@@ -10,20 +10,20 @@
   "<b>Dentro do BDI</b> (TCU, Acórdão 2.622/2013): administração central, seguros, riscos, garantias, despesas financeiras, lucro e tributos sobre o faturamento (PIS, COFINS, ISS, CPRB). Só os tributos ficam no denominador (1 − I).",
   "<b>Fora do BDI</b>: administração local, canteiro e mobilização/desmobilização vão na planilha de custos diretos (Acórdão 2.622/2013, item 9.3.2.1); IRPJ e CSLL não podem ser repassados (Súmula TCU 254).",
   "<b>BDI de referência do TCU</b> para construção de edifícios: 20,34% / 22,12% / 25,00%. Mero fornecimento de materiais e equipamentos leva <b>BDI reduzido</b> (Súmula TCU 253): 11,10% / 14,02% / 16,80%.",
-  "<b>Encargos sociais</b>: grupo A (básicos: INSS, FGTS), B (dias pagos sem trabalho, recebe A), C (indenizações da demissão, como aviso prévio e multa do FGTS), D (reincidências, como A sobre B). Horista tem taxa maior que mensalista. Na <b>desoneração</b>, a contribuição sobre a folha é trocada (total ou parcialmente) pela CPRB, que entra no BDI; a Lei 14.973/2024 extingue esse regime aos poucos, de 2025 a 2027.",
+  "<b>Encargos sociais</b>: grupo A (básicos: INSS, FGTS), B (dias pagos sem trabalho, recebe A), C (indenizações da demissão, como aviso prévio e multa do FGTS), D (reincidências, como A sobre B). Horista tem taxa maior que mensalista. Na <b>desoneração</b>, a contribuição sobre a folha é trocada (total ou parcialmente) pela CPRB, que entra no BDI; a Lei 14.973/2024 extingue esse regime aos poucos, de 2025 a 2027; a partir de 2028 volta só a contribuição sobre a folha.",
   "<b>Precisão do orçamento</b> (Ibraop, OT-IBR 004/2012): estimativa ± 30%; preliminar (anteprojeto) ± 20%; analítico (projeto básico) ± 10%; definitivo (projeto executivo) ± 5%.",
   "<b>Referências e quantitativos</b>: SINAPI (Caixa + IBGE) para obras em geral e SICRO (DNIT) para transportes, sempre pela mediana (Lei 14.133/2021, art. 23, § 2º); CUB pela NBR 12721:2006. Na medição, siga o critério do enunciado, vão por vão."
  ],
  "normas": [
   "Lei 14.133/2021 – Licitações e contratos (art. 6º, XXV, f; art. 23, §§ 2º e 3º; art. 56, § 5º)",
   "Decreto 7.983/2013 – Orçamento de referência de obras com recursos da União (arts. 2º, 3º, 4º e 9º)",
-  "Acórdão TCU 2.622/2013 – Plenário – Fórmula, faixas e composição do BDI",
+  "Acórdão TCU 2.622/2013 – Plenário – Faixas e composição do BDI",
   "Súmulas TCU 253, 254 e 258 – BDI reduzido, IRPJ/CSLL fora do BDI, detalhamento do orçamento",
   "Ibraop OT-IBR 004/2012 – Precisão do orçamento de obras públicas",
   "ABNT NBR 12721:2006 – Avaliação de custos unitários de construção (CUB)",
   "Lei 4.591/1964, art. 54 – Divulgação mensal dos custos unitários pelos sindicatos",
   "Lei 12.546/2011 e Lei 14.973/2024 – CPRB (desoneração da folha) e sua extinção gradual",
-  "SINAPI – Metodologias e Conceitos (Caixa) – encargos sociais e complementares"
+  "Encargos sociais (grupos A a D) e encargos complementares – classificação usual em orçamentos"
  ],
  "licoes": [
   {
@@ -137,7 +137,7 @@
     {
      "t": "conceito",
      "titulo": "O que tem dentro do BDI",
-     "html": "<p>Fórmula do TCU (Acórdão 2.622/2013 – Plenário):</p><div class=\"formula\">BDI = <span class=\"frac\"><span>(1+AC+S+R+G)(1+DF)(1+L)</span><span>1 − I</span></span> − 1</div><table><thead><tr><th>sigla</th><th>parcela</th></tr></thead><tbody><tr><td>AC</td><td>administração central (a sede)</td></tr><tr><td>S, R, G</td><td>seguros, riscos, garantias</td></tr><tr><td>DF</td><td>despesas financeiras</td></tr><tr><td>L</td><td>lucro</td></tr><tr><td>I</td><td>tributos sobre o faturamento: PIS, COFINS, ISS, CPRB</td></tr></tbody></table><p>Reforma tributária: a CBS substitui PIS e COFINS a partir de 2027 e o IBS substitui o ISS aos poucos; no BDI continuam como tributos sobre o faturamento.</p><div class=\"callout\">Só os <b>tributos</b> ficam no denominador: incidem sobre o preço. O resto incide sobre o custo.</div>"
+     "html": "<p>Fórmula usual do BDI, adotada nas análises do TCU:</p><div class=\"formula\">BDI = <span class=\"frac\"><span>(1+AC+S+R+G)(1+DF)(1+L)</span><span>1 − I</span></span> − 1</div><table><thead><tr><th>sigla</th><th>parcela</th></tr></thead><tbody><tr><td>AC</td><td>administração central (a sede)</td></tr><tr><td>S, R, G</td><td>seguros, riscos, garantias</td></tr><tr><td>DF</td><td>despesas financeiras</td></tr><tr><td>L</td><td>lucro</td></tr><tr><td>I</td><td>tributos sobre o faturamento: PIS, COFINS, ISS, CPRB</td></tr></tbody></table><p>Reforma tributária: a CBS substitui PIS e COFINS a partir de 2027 e o IBS substitui o ISS aos poucos; no BDI continuam como tributos sobre o faturamento.</p><div class=\"callout\">Só os <b>tributos</b> ficam no denominador: incidem sobre o preço. O resto incide sobre o custo.</div>"
     },
     {
      "t": "conceito",
@@ -278,7 +278,7 @@
     {
      "t": "conceito",
      "titulo": "Tipos de orçamento e precisão",
-     "html": "<table><thead><tr><th>tipo</th><th>fase</th><th>precisão</th></tr></thead><tbody><tr><td>Estimativa de custo</td><td>estudos preliminares</td><td>± 30%</td></tr><tr><td>Preliminar</td><td>anteprojeto</td><td>± 20%</td></tr><tr><td>Analítico (detalhado)</td><td>projeto básico</td><td>± 10%</td></tr><tr><td>Analítico definitivo</td><td>projeto executivo</td><td>± 5%</td></tr></tbody></table><p>Fonte: Ibraop, OT-IBR 004/2012. Quanto mais projeto, menor o erro.</p><p>A <b>estimativa</b> é área × um indicador, como o CUB. O <b>analítico</b> abre cada composição de custo unitário; o <b>sintético</b> mostra só serviço, quantidade e preço. Sintético e analítico são formas de apresentar, não níveis de precisão.</p>"
+     "html": "<table><thead><tr><th>tipo</th><th>fase</th><th>precisão</th></tr></thead><tbody><tr><td>Estimativa de custo</td><td>estudos preliminares</td><td>± 30%</td></tr><tr><td>Preliminar</td><td>anteprojeto</td><td>± 20%</td></tr><tr><td>Analítico (detalhado)</td><td>projeto básico</td><td>± 10%</td></tr><tr><td>Analítico definitivo</td><td>projeto executivo</td><td>± 5%</td></tr></tbody></table><p>Fonte: Ibraop, OT-IBR 004/2012. Quanto mais projeto, menor o erro.</p><p>A <b>estimativa</b> é área × um indicador, como o CUB. O <b>analítico</b> abre cada composição de custo unitário; o <b>sintético</b> mostra só serviço, unidade, quantidade e preço. Pela OT-IBR 004/2012, o orçamento preliminar é um orçamento sintético dos principais serviços.</p>"
     },
     {
      "t": "quiz",
@@ -343,7 +343,7 @@
   },
   {
    "id": "ce02-f8",
-   "frente": "Qual é a fórmula do BDI adotada pelo TCU (Acórdão 2.622/2013)?",
+   "frente": "Qual é a fórmula usual do BDI, adotada nas análises do TCU?",
    "verso": "BDI = (1 + AC + S + R + G) × (1 + DF) × (1 + L) ÷ (1 − I) − 1. Só os tributos (I) ficam no denominador, porque incidem sobre o preço."
   },
   {
@@ -394,7 +394,7 @@
   {
    "id": "ce02-f18",
    "frente": "O que é a desoneração da folha e onde ela aparece no orçamento?",
-   "verso": "Troca da contribuição de 20% sobre a folha pela CPRB (4,5% da receita bruta na construção). Encargos sociais caem; a CPRB entra nos tributos do BDI. A Lei 14.973/2024 extingue o regime aos poucos (2025 a 2027)."
+   "verso": "Troca dos 20% sobre a folha pela CPRB (4,5% da receita bruta na construção); a CPRB vai para os tributos do BDI. Lei 14.973/2024: CPRB a 80%, 60% e 40% em 2025, 2026 e 2027, com a folha voltando aos poucos; em 2028, só a folha."
   },
   {
    "id": "ce02-f19",
@@ -754,7 +754,7 @@
    "sub": "tributos no BDI (IRPJ e CSLL)",
    "dif": 2,
    "calc": "mental",
-   "enunciado": "Uma construtora informou, para a parcela de tributos do BDI de uma obra municipal, os percentuais sobre o preço: PIS 0,65%; COFINS 3,00%; ISS 3,00%; CPRB 4,50%; IRPJ 1,20%; CSLL 1,08%. Seguindo a jurisprudência do TCU, a parcela de tributos admissível no BDI é de",
+   "enunciado": "Na elaboração do orçamento-base de uma obra municipal, a planilha de BDI trazia, para a parcela de tributos, os percentuais sobre o preço: PIS 0,65%; COFINS 3,00%; ISS 3,00%; CPRB 4,50%; IRPJ 1,20%; CSLL 1,08% (valores hipotéticos). Seguindo a jurisprudência do TCU, a parcela de tributos admissível no BDI é de",
    "alternativas": [
     "11,15%.",
     "12,23%.",
@@ -763,7 +763,7 @@
     "6,65%."
    ],
    "correta": 0,
-   "explicacao": "1) Pela Súmula TCU 254, IRPJ e CSLL não podem ser incluídos no BDI do orçamento, porque são tributos de natureza direta e personalística: incidem sobre o lucro da empresa, e não sobre o preço do serviço. 2) Ficam os tributos sobre o faturamento: PIS + COFINS + ISS + CPRB = 0,65 + 3,00 + 3,00 + 4,50 = 11,15%. Erros que levam aos distratores: somar todos os seis tributos dá 13,43%; manter só o IRPJ dá 12,35%; manter só a CSLL dá 12,23%; tirar a CPRB, por achar que ela é encargo social da folha, dá 6,65%. A CPRB, quando a empresa está no regime de desoneração, substitui contribuição sobre a folha por contribuição sobre a receita bruta e por isso entra na parcela de tributos do BDI.",
+   "explicacao": "1) Pela Súmula TCU 254, IRPJ e CSLL não podem ser incluídos no BDI do orçamento, porque são tributos de natureza direta e personalística: incidem sobre o lucro da empresa, e não sobre o preço do serviço. 2) Ficam os tributos sobre o faturamento: PIS + COFINS + ISS + CPRB = 0,65 + 3,00 + 3,00 + 4,50 = 11,15%. Erros que levam aos distratores: somar todos os seis tributos dá 13,43%; manter só o IRPJ dá 12,35%; manter só a CSLL dá 12,23%; tirar a CPRB, por achar que ela é encargo social da folha, dá 6,65%. A CPRB, quando a empresa está no regime de desoneração, substitui contribuição sobre a folha por contribuição sobre a receita bruta e por isso entra na parcela de tributos do BDI. Os 4,50% são a alíquota cheia da construção (Lei 12.546/2011, art. 7º-A); na transição da Lei 14.973/2024 a alíquota efetiva cai (60% em 2026, ou 2,7%), mas aqui vale o percentual dado no enunciado.",
    "fonte": "Súmula TCU 254; TCU, Acórdão 2.622/2013 – Plenário"
   },
   {
@@ -798,7 +798,7 @@
    ],
    "correta": 2,
    "explicacao": "Na fórmula do TCU as parcelas de custo se multiplicam em cascata e só os tributos ficam no denominador, porque incidem sobre o preço de venda. Passos: 1) (1 + 0,05) × (1 + 0) × (1 + 0,08) = 1,05 × 1,08 = 1,134; 2) 1,134 ÷ (1 − 0,10) = 1,134 ÷ 0,90 = 1,26; 3) BDI = 1,26 − 1 = 0,26 = 26,0%. Distratores: somar os percentuais (5 + 8 + 10) dá 23,0%; pôr os tributos no numerador, como 1,10, dá 1,05 × 1,08 × 1,10 − 1 ≈ 24,7%; somar AC e lucro sem cascata, (1 + 0,05 + 0,08) ÷ 0,90 − 1, dá ≈ 25,6%; jogar tudo no denominador, 1 ÷ (1 − 0,23) − 1, dá ≈ 29,9%.",
-   "fonte": "TCU, Acórdão 2.622/2013 – Plenário"
+   "fonte": "Fórmula dada no enunciado"
   },
   {
    "id": "ce02-q23",
@@ -814,8 +814,8 @@
     "o mensalista tem taxa maior que o horista, pois recebe o repouso semanal."
    ],
    "correta": 1,
-   "explicacao": "Na classificação usada nas tabelas de referência (SINAPI): grupo A reúne os encargos básicos sobre a folha (INSS, FGTS e demais contribuições); grupo B, os dias pagos sem trabalho (férias, 13º, feriados, repouso), sobre os quais incide o grupo A; grupo C, as indenizações da demissão (aviso prévio indenizado, multa do FGTS), sem incidência do grupo A; grupo D, as reincidências de um grupo sobre outro. Por isso férias e 13º no grupo B, recebendo A, é a afirmação correta. O aviso prévio indenizado e a multa do FGTS são do grupo C; o FGTS mensal de 8% é básico, do grupo A. Quanto ao horista: sua taxa é maior que a do mensalista, porque o salário mensal já paga domingos e feriados, enquanto a hora do horista não os inclui; a afirmação de que o mensalista tem taxa maior inverte essa relação.",
-   "fonte": "Caixa, SINAPI – Metodologias e Conceitos (encargos sociais); Lei 8.036/1990, art. 15"
+   "explicacao": "Na classificação usual dos encargos sociais em orçamentos: grupo A reúne os encargos básicos sobre a folha (INSS, FGTS e demais contribuições); grupo B, os dias pagos sem trabalho (férias, 13º, feriados, repouso), sobre os quais incide o grupo A; grupo C, as indenizações da demissão (aviso prévio indenizado, multa do FGTS), sem incidência do grupo A; grupo D, as reincidências de um grupo sobre outro. Por isso férias e 13º no grupo B, recebendo A, é a afirmação correta. O aviso prévio indenizado e a multa do FGTS são do grupo C; o FGTS mensal de 8% é básico, do grupo A. Quanto ao horista: sua taxa é maior que a do mensalista, porque o salário mensal já paga domingos e feriados, enquanto a hora do horista não os inclui; a afirmação de que o mensalista tem taxa maior inverte essa relação.",
+   "fonte": "Classificação usual de encargos sociais em orçamentos; Lei 8.036/1990, art. 15 (FGTS de 8%)"
   },
   {
    "id": "ce02-q24",
@@ -832,7 +832,7 @@
    ],
    "correta": 2,
    "explicacao": "Passos: 1) grupo D, como definido no enunciado: 40% × 50% = 20%; 2) total de encargos: 40 + 50 + 10 + 20 = 120%; 3) salário com encargos: 20,00 × (1 + 1,20) = 20,00 × 2,20 = 44,00; 4) soma dos encargos complementares (alimentação, transporte, EPI etc.), que entram como valor por hora: 44,00 + 6,00 = 50,00. Distratores: esquecer o grupo D (total 100%) dá 20 × 2 + 6 = 46,00; esquecer os complementares dá 44,00; aplicar A também sobre C (D = 24%) dá 20 × 2,24 + 6 = 50,80; aplicar os encargos sociais também sobre os complementares dá 26 × 2,20 = 57,20. Atenção: a composição do grupo D varia de tabela para tabela; na prova, siga a definição dada.",
-   "fonte": "Caixa, SINAPI – Metodologias e Conceitos (encargos sociais e complementares)"
+   "fonte": "Dados do enunciado"
   },
   {
    "id": "ce02-q25",
@@ -866,7 +866,7 @@
    ],
    "correta": 3,
    "explicacao": "Alimentação, transporte, EPI, ferramentas e itens semelhantes são chamados de encargos complementares. Eles não são percentual sobre o salário, como os encargos sociais, e por isso entram como valor somado ao custo horário (ou mensal) da mão de obra na composição do serviço. Erros nos distratores: o grupo A é formado por contribuições sobre a folha (INSS, FGTS); o grupo B são dias pagos sem trabalho (férias, 13º, feriados); a administração central é o custo da sede da empresa, rateado no BDI; mobilização é transporte de equipe e equipamentos para a obra, item próprio da planilha de custos diretos.",
-   "fonte": "Caixa, SINAPI – Metodologias e Conceitos (encargos complementares)"
+   "fonte": "Conceito de encargos complementares em orçamentos"
   },
   {
    "id": "ce02-q27",
