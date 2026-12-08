@@ -1,0 +1,1026 @@
+{
+  "id": "ce12",
+  "materia": "ce",
+  "titulo": "Estruturas de aço, madeira, mistas e pré-fabricados",
+  "resumo": [
+    "Montagem de pré-moldados (NBR 9062:2017): <b>pilares ±1,0 cm</b> em planta e em elevação; verticalidade ±1/300 da altura; <b>blocos sobre a fundação ±4,0 cm</b>. Fabricação: painel ou laje de 6 m, ±15 mm no comprimento.",
+    "<b>Pré-fabricado</b> é o pré-moldado feito em instalação industrial permanente, com controle de qualidade; todo pré-fabricado é pré-moldado.",
+    "Cálice: cavidade do bloco de fundação que recebe o pé do pilar; o <b>colarinho</b> é a parede saliente que contorna essa cavidade. Vigotas, minipainéis e painéis pré-fabricados de laje: concreto no mínimo <b>C20</b> (NBR 14859-1).",
+    "Deslocamentos (NBR 8800:2008, Tabela C.1): <b>viga de piso L/350</b>, viga de cobertura L/250, <b>topo dos pilares H/400</b>, entre pisos h/500.",
+    "Aço: peso próprio da estrutura metálica × <b>1,25</b>; sobrecarga mínima de cobertura <b>0,25 kN/m²</b>; γa1 = 1,10; seção compacta: <b>MRd = Z · fy ÷ 1,10</b>.",
+    "Madeira a 12%: <b>f12 = fU · [1 + 3(U − 12)/100]</b> e <b>E12 = EU · [1 + 2(U − 12)/100]</b>.",
+    "Madeira: <b>fd = kmod · fk ÷ γw</b>; NBR 7190:2022: γw = 1,4 (compressão e tração) e 1,8 (cisalhamento); a edição de 1997 usava 1,8 na tração.",
+    "Seção mínima de peça principal isolada de madeira (valores da NBR 7190:1997, cobrados pela VUNESP): <b>50 cm² e 5 cm</b>.",
+    "Mistas: conector de cisalhamento (stud) une perfil e laje; steel deck é fôrma que fica e vira armadura. Light steel frame usa perfis formados a frio galvanizados e chapas de <b>OSB</b>; deslocamento horizontal do painel ≤ <b>altura ÷ 400</b> (NBR 16970)."
+  ],
+  "normas": [
+    "ABNT NBR 8800:2008 – Projeto de estruturas de aço e de estruturas mistas de aço e concreto de edifícios",
+    "ABNT NBR 7190-1:2022 – Projeto de estruturas de madeira – Parte 1: Critérios de dimensionamento (substitui a NBR 7190:1997)",
+    "ABNT NBR 9062:2017 – Projeto e execução de estruturas de concreto pré-moldado",
+    "ABNT NBR 14762 – Dimensionamento de estruturas de aço constituídas por perfis formados a frio",
+    "ABNT NBR 14859 – Lajes pré-fabricadas de concreto",
+    "ABNT NBR 16055 – Parede de concreto moldada no local para a construção de edificações",
+    "ABNT NBR 16970 – Light steel framing: sistemas construtivos estruturados em perfis leves de aço formados a frio"
+  ],
+  "licoes": [
+    {
+      "id": "ce12-l1",
+      "titulo": "Pré-moldados: tolerâncias e cálice (NBR 9062)",
+      "min": 5,
+      "telas": [
+        {
+          "t": "conceito",
+          "titulo": "Pilar 1,5 cm fora do lugar: aceita?",
+          "html": "<p>Na montagem de um galpão, o topógrafo acha um pilar pré-moldado <b>1,5 cm</b> fora da posição de projeto. Aceita ou manda corrigir?</p><svg viewBox=\"0 0 320 150\"><rect x=\"110\" y=\"35\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"130\" y=\"55\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"150\" y=\"40\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-width=\"2.5\"/><text x=\"150\" y=\"25\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">zona de ±1,0 cm</text><text x=\"150\" y=\"132\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">projeto (tracejado interno)</text><text x=\"200\" y=\"62\" font-size=\"12\" fill=\"currentColor\">pilar montado:</text><text x=\"200\" y=\"78\" font-size=\"12\" fill=\"currentColor\">1,5 cm fora</text><text x=\"200\" y=\"94\" font-size=\"12\" fill=\"currentColor\">→ reprovado</text></svg><p>A NBR 9062:2017 fixa <b>±1,0 cm</b> para a montagem de pilares, em planta e em elevação. Então 1,5 cm está fora.</p><div class=\"callout\">Este valor caiu 3 vezes em provas recentes da VUNESP. É o número mais cobrado do tópico.</div>"
+        },
+        {
+          "t": "conceito",
+          "titulo": "Pré-moldado × pré-fabricado",
+          "html": "<p>Os dois são moldados <b>antes</b> e <b>fora</b> do lugar definitivo. A diferença está no controle (NBR 9062:2017, definições).</p><table><thead><tr><th></th><th>Pré-moldado</th><th>Pré-fabricado</th></tr></thead><tbody><tr><td>Onde</td><td>qualquer local, até no canteiro</td><td>instalação industrial permanente</td></tr><tr><td>Controle</td><td>menos rigoroso, sem laboratório obrigatório</td><td>controle de qualidade e ensaios, mão de obra treinada</td></tr></tbody></table><div class=\"callout\">Todo pré-fabricado é pré-moldado. Nem todo pré-moldado é pré-fabricado.</div>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Vigas concretadas num barracão do próprio canteiro, sem controle de laboratório, e depois içadas até os pilares são elementos:",
+          "alternativas": [
+            "pré-fabricados",
+            "pré-moldados",
+            "moldados no local",
+            "protendidos"
+          ],
+          "correta": 1,
+          "explicacao": "Foram moldadas antes e fora da posição final, mas sem instalação industrial permanente nem controle sistemático: são pré-moldadas. Pré-fabricado exige fábrica e controle de qualidade. \"Moldado no local\" seria concretar já na posição definitiva. Protensão é outra coisa: não depende de onde a peça foi feita."
+        },
+        {
+          "t": "conceito",
+          "titulo": "A tabela das tolerâncias de montagem",
+          "html": "<p>NBR 9062:2017, tolerâncias de montagem (as cobradas pela VUNESP):</p><table><thead><tr><th>O que se mede</th><th>Tolerância</th></tr></thead><tbody><tr><td>Pilares, em planta e em elevação</td><td><b>±1,0 cm</b></td></tr><tr><td>Verticalidade (prumo) do pilar</td><td>±1/300 da altura</td></tr><tr><td>Blocos pré-moldados sobre a fundação, em planta</td><td><b>±4,0 cm</b></td></tr></tbody></table><p>Na <b>fabricação</b>, a tolerância de comprimento cresce com o tamanho da peça: um painel ou laje de 6 m admite <b>±15 mm</b>.</p><div class=\"callout\">Mnemônico: <b>pilar 1, bloco 4, prumo H/300</b>.</div>"
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Prumo de dois pilares",
+          "enunciado": "Dois pilares pré-moldados têm 4,5 m e 6 m de altura. Qual o desvio de verticalidade admitido em cada um, pela NBR 9062:2017?",
+          "passos": [
+            "Regra: ±1/300 da altura do pilar.",
+            "Pilar de 4,5 m: 4,5 m = 450 cm. Então 450 ÷ 300 = <b>1,5 cm</b>.",
+            "Pilar de 6 m: 6 m = 600 cm. Então 600 ÷ 300 = <b>2,0 cm</b>.",
+            "Atalho: cada 3 m de altura dá 1 cm de tolerância."
+          ],
+          "resposta": "4,5 m → ±1,5 cm; 6 m → ±2,0 cm. Checagem: 1,5 × 300 = 450 e 2,0 × 300 = 600."
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Pela NBR 9062:2017, a tolerância de montagem de <b>pilares</b> pré-moldados, em planta e em elevação, é:",
+          "alternativas": [
+            "±0,5 cm",
+            "±1,0 cm",
+            "±2,0 cm",
+            "±2,5 cm",
+            "±4,0 cm"
+          ],
+          "correta": 1,
+          "explicacao": "Pilares: ±1,0 cm em planta e em elevação (NBR 9062:2017), valor que a VUNESP cobrou três vezes. ±4,0 cm é a tolerância em planta de blocos pré-moldados sobre a fundação, o vizinho que mais confunde. Os demais valores não são a tolerância de pilares."
+        },
+        {
+          "t": "conceito",
+          "titulo": "Cálice e colarinho: o encaixe do pilar",
+          "html": "<svg viewBox=\"0 0 320 200\"><path d=\"M40 170 L280 170 L280 110 L200 110 L200 40 L180 40 L180 130 L140 130 L140 40 L120 40 L120 110 L40 110 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"145\" y=\"10\" width=\"30\" height=\"115\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-width=\"2.5\"/><text x=\"160\" y=\"8\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">pilar</text><text x=\"205\" y=\"60\" font-size=\"12\" fill=\"currentColor\">colarinho</text><text x=\"205\" y=\"76\" font-size=\"12\" fill=\"currentColor\">(parede saliente)</text><line x1=\"160\" y1=\"130\" x2=\"160\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"2 2\"/><text x=\"168\" y=\"160\" font-size=\"12\" fill=\"currentColor\">fundo</text><text x=\"215\" y=\"128\" font-size=\"12\" fill=\"currentColor\">bloco</text><text x=\"8\" y=\"60\" font-size=\"12\" fill=\"currentColor\">vazio: preenchido</text><text x=\"8\" y=\"76\" font-size=\"12\" fill=\"currentColor\">após o prumo</text></svg><p>O pé do pilar entra numa cavidade do bloco, o <b>cálice</b>. As paredes que abraçam o pilar formam o <b>colarinho</b>.</p><ul><li>A NBR 9062:2017 fixa espessuras mínimas para a parede do colarinho e para o fundo do cálice.</li><li>Depois de aprumado e escorado, o pilar é fixado pelo preenchimento do vazio entre ele e o colarinho com concreto ou graute.</li><li>A ligação transmite ao bloco a força normal, a força horizontal e o momento do pilar.</li></ul>"
+        },
+        {
+          "t": "dica",
+          "titulo": "Como a VUNESP cobra pré-moldados",
+          "html": "<ul><li>Pede o valor seco: \"a tolerância de montagem de pilares é de…\". Resposta: <b>±1,0 cm</b>.</li><li>Blocos pré-moldados sobre a fundação: <b>±4,0 cm</b>. Também já caiu.</li><li>Prumo: ±1/300 da altura. Pilar de 6 m → ±2,0 cm.</li><li>Fabricação de painel ou laje de 6 m: ±15 mm no comprimento.</li><li>Colarinho é a parede saliente do cálice. Não confunda com consolo (apoio de viga) nem com capa de laje.</li></ul>"
+        }
+      ]
+    },
+    {
+      "id": "ce12-l2",
+      "titulo": "Aço (NBR 8800): flechas, ações e momento resistente",
+      "min": 5,
+      "telas": [
+        {
+          "t": "conceito",
+          "titulo": "Viga de piso sob parede: quanto pode fletir?",
+          "html": "<svg viewBox=\"0 0 320 130\"><line x1=\"30\" y1=\"40\" x2=\"290\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-width=\"3\"/><polygon points=\"30,40 22,56 38,56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"290,40 282,56 298,56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M30 40 Q160 95 290 40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"5 3\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"67\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"166\" y=\"60\" font-size=\"12\" fill=\"currentColor\">δ</text><rect x=\"110\" y=\"14\" width=\"100\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"31\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">parede</text><text x=\"160\" y=\"92\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">L = 7 m</text><text x=\"160\" y=\"112\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">δ ≤ L/350 = 7.000/350 = 20 mm</text></svg><p>A NBR 8800:2008 (Anexo C, Tabela C.1) limita a flecha de <b>vigas de piso</b> a <b>L/350</b>. Com vão de 7 m: 7.000 mm ÷ 350 = <b>20 mm</b>.</p><p>Limite de deslocamento é o molde de aço que a VUNESP mais repete: dá uma divisão de cabeça.</p>"
+        },
+        {
+          "t": "conceito",
+          "titulo": "A tabela dos deslocamentos máximos",
+          "html": "<p>NBR 8800:2008, Anexo C, Tabela C.1 (os mais cobrados):</p><table><thead><tr><th>Elemento</th><th>Limite</th></tr></thead><tbody><tr><td>Terças de cobertura</td><td>L/180</td></tr><tr><td>Vigas de cobertura</td><td>L/250</td></tr><tr><td><b>Vigas de piso</b></td><td><b>L/350</b></td></tr><tr><td>Topo dos pilares (edifício de 2 ou mais pavimentos), em relação à base</td><td><b>H/400</b></td></tr><tr><td>Entre dois pavimentos seguidos</td><td>h/500</td></tr></tbody></table><div class=\"callout\">Viga de piso com alvenaria solidarizada sobre ou sob ela: além de L/350, a flecha não pode passar de <b>15 mm</b>.</div>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Viga de aço de piso com vão de 3,5 m. Pela NBR 8800:2008, a flecha máxima é:",
+          "alternativas": [
+            "7 mm",
+            "10 mm",
+            "14 mm",
+            "17,5 mm"
+          ],
+          "correta": 1,
+          "explicacao": "Viga de piso: L/350. 3.500 mm ÷ 350 = 10 mm. Os outros saem de divisores errados: 3.500 ÷ 500 = 7 (limite entre pavimentos), 3.500 ÷ 250 = 14 (viga de cobertura) e 3.500 ÷ 200 = 17,5."
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Deslocamento horizontal de um prédio de aço",
+          "enunciado": "Edifício de aço de 3 pavimentos, com 12 m de altura total e 4 m entre pisos. Quais os deslocamentos horizontais máximos no topo e entre dois pisos?",
+          "passos": [
+            "Topo dos pilares em relação à base: H/400 (Tabela C.1).",
+            "H = 12 m = 12.000 mm. Então 12.000 ÷ 400 = <b>30 mm</b>.",
+            "Entre dois pavimentos seguidos: h/500, com h = 4 m = 4.000 mm.",
+            "4.000 ÷ 500 = <b>8 mm</b>."
+          ],
+          "resposta": "Topo: 30 mm. Entre pisos: 8 mm. Checagem: 30 × 400 = 12.000 e 8 × 500 = 4.000."
+        },
+        {
+          "t": "conceito",
+          "titulo": "Três números do cálculo: 1,25, 0,25 e 1,10",
+          "html": "<table><tbody><tr><td>Peso próprio de estrutura metálica</td><td>γ<sub>g</sub> = <b>1,25</b></td></tr><tr><td>Sobrecarga mínima de cobertura</td><td><b>0,25 kN/m²</b> (projeção horizontal)</td></tr><tr><td>Resistência: escoamento e flambagem</td><td>γ<sub>a1</sub> = <b>1,10</b></td></tr><tr><td>Resistência: ruptura</td><td>γ<sub>a2</sub> = 1,35</td></tr></tbody></table><p>Viga de seção <b>compacta</b>, sem flambagem lateral: o momento de plastificação é M<sub>pl</sub> = Z · f<sub>y</sub> (Z = módulo plástico).</p><div class=\"formula\">M<sub>Rd</sub> = Z · f<sub>y</sub> ÷ 1,10</div>"
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Momento resistente de um perfil compacto",
+          "enunciado": "Perfil I compacto, com módulo plástico Z = 1.100 cm³, aço com f<sub>y</sub> = 250 MPa e flambagem lateral impedida. Qual o M<sub>Rd</sub>?",
+          "passos": [
+            "Converta f<sub>y</sub>: 250 MPa = 25 kN/cm² (divida por 10).",
+            "M<sub>pl</sub> = Z · f<sub>y</sub> = 1.100 × 25 = 27.500 kN·cm.",
+            "M<sub>Rd</sub> = 27.500 ÷ 1,10 = 25.000 kN·cm.",
+            "Passe para kN·m (divida por 100): 250 kN·m."
+          ],
+          "resposta": "M<sub>Rd</sub> = 250 kN·m. Checagem: 25.000 × 1,10 = 27.500."
+        },
+        {
+          "t": "quiz",
+          "pergunta": "O peso próprio característico de uma estrutura metálica é 40 kN. Pela NBR 8800:2008, em combinação normal, o valor de cálculo é:",
+          "alternativas": [
+            "44 kN",
+            "50 kN",
+            "54 kN",
+            "56 kN"
+          ],
+          "correta": 1,
+          "explicacao": "Peso próprio de estrutura metálica: γ<sub>g</sub> = 1,25. Então 1,25 × 40 = 50 kN. 44 kN usa 1,10 (que é coeficiente de resistência do aço, não de ação); 54 kN usa 1,35; 56 kN usa 1,4, valor do concreto armado."
+        },
+        {
+          "t": "dica",
+          "titulo": "Pegadinhas de aço",
+          "html": "<ul><li>Resistência do aço ao escoamento: divida por <b>1,10</b>. Não use 1,15 (aço da armadura) nem 1,4 (concreto).</li><li><b>0,25 kN/m²</b> é sobrecarga de <b>cobertura</b>, não de piso.</li><li><b>H/400</b> é o topo do prédio inteiro; <b>h/500</b> é entre dois pisos.</li><li>Parafusos: distância entre centros de furos de pelo menos 2,7d (de preferência 3d). O espaçamento máximo depende da <b>espessura da chapa</b> mais fina: 24t, sem passar de 300 mm, em peças pintadas ou protegidas da corrosão.</li></ul>"
+        }
+      ]
+    },
+    {
+      "id": "ce12-l3",
+      "titulo": "Madeira (NBR 7190): umidade, kmod e seção mínima",
+      "min": 5,
+      "telas": [
+        {
+          "t": "conceito",
+          "titulo": "Madeira molhada vale mais ou menos?",
+          "html": "<p>Um ensaio deu 50 MPa com a madeira a 20% de umidade. Na umidade-padrão, ela resiste mais ou menos?</p><svg viewBox=\"0 0 320 110\"><line x1=\"30\" y1=\"50\" x2=\"290\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-width=\"2\"/><line x1=\"30\" y1=\"44\" x2=\"30\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"30\" y=\"74\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">10%</text><line x1=\"64.66666666666666\" y1=\"44\" x2=\"64.66666666666666\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"64.66666666666666\" y=\"74\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">12%</text><line x1=\"116.66666666666667\" y1=\"44\" x2=\"116.66666666666667\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"116.66666666666667\" y=\"74\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">15%</text><line x1=\"203.33333333333334\" y1=\"44\" x2=\"203.33333333333334\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"203.33333333333334\" y=\"74\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">20%</text><line x1=\"290\" y1=\"44\" x2=\"290\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"290\" y=\"74\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">25%</text><circle cx=\"64.7\" cy=\"50\" r=\"6\" fill=\"currentColor\"/><text x=\"64.7\" y=\"32\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">padrão 12%</text><circle cx=\"203.3\" cy=\"50\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"203.3\" y=\"32\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">ensaio 20%</text><path d=\"M195 92 L75 92\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"75,92 85,87 85,97\" fill=\"currentColor\"/><text x=\"160\" y=\"106\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">secou → resistência sobe</text></svg><p><b>Mais.</b> Madeira seca é mais resistente e mais rígida. A NBR 7190 refere tudo a <b>12%</b> (classe 1 de umidade), então o resultado do ensaio precisa ser corrigido para 12%.</p>"
+        },
+        {
+          "t": "conceito",
+          "titulo": "A fórmula da correção: 3 e 2",
+          "html": "<div class=\"formula\">f<sub>12</sub> = f<sub>U</sub> · [1 + 3 · (U − 12) ÷ 100]</div><div class=\"formula\">E<sub>12</sub> = E<sub>U</sub> · [1 + 2 · (U − 12) ÷ 100]</div><ul><li><b>3</b> para resistência (f), <b>2</b> para rigidez (E).</li><li>U é a umidade do ensaio, em %.</li><li>Na NBR 7190:2022 vale para ensaios entre 10% e 25% de umidade (a de 1997 ia só até 20%).</li></ul><div class=\"callout\">Mnemônico: \"<b>R3E2</b>\": Resistência 3, Elasticidade 2.</div>"
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Corrigindo um ensaio a 22%",
+          "enunciado": "Ensaio a U = 22% deu f<sub>c</sub> = 50 MPa e E = 10.000 MPa. Quais os valores a 12%?",
+          "passos": [
+            "Diferença de umidade: U − 12 = 22 − 12 = 10.",
+            "Fator da resistência: 1 + 3 × 10 ÷ 100 = 1 + 0,30 = 1,30.",
+            "f<sub>12</sub> = 50 × 1,30 = 65 MPa.",
+            "Fator do módulo: 1 + 2 × 10 ÷ 100 = 1,20.",
+            "E<sub>12</sub> = 10.000 × 1,20 = 12.000 MPa."
+          ],
+          "resposta": "f<sub>12</sub> = 65 MPa e E<sub>12</sub> = 12.000 MPa. Os dois subiram, como esperado: a madeira \"secou\" no cálculo."
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Madeira ensaiada a 17% de umidade teve resistência de 40 MPa. Corrigida para 12%, a resistência é:",
+          "alternativas": [
+            "34 MPa",
+            "44 MPa",
+            "46 MPa",
+            "52 MPa"
+          ],
+          "correta": 2,
+          "explicacao": "U − 12 = 5. Fator: 1 + 3 × 5 ÷ 100 = 1,15. Então 40 × 1,15 = 46 MPa. 44 MPa usa o fator 2, que é do módulo de elasticidade. 34 MPa troca o sinal (reduz em vez de aumentar). 52 MPa usa 30% em vez de 15%."
+        },
+        {
+          "t": "conceito",
+          "titulo": "Valor de cálculo: kmod e γw",
+          "html": "<div class=\"formula\">f<sub>d</sub> = k<sub>mod</sub> · f<sub>k</sub> ÷ γ<sub>w</sub></div><ul><li><b>k<sub>mod</sub></b> reduz a resistência pela duração da carga e pela umidade. Na NBR 7190:2022, k<sub>mod</sub> = k<sub>mod1</sub> × k<sub>mod2</sub> (o k<sub>mod3</sub> de 1997 saiu).</li><li>Carga mais longa, k<sub>mod1</sub> menor: carga permanente usa 0,60.</li><li><b>γ<sub>w</sub></b> na NBR 7190:2022: <b>1,4</b> para compressão e tração; <b>1,8</b> para cisalhamento.</li></ul><div class=\"callout\">Na edição de 1997 a tração usava γ<sub>wt</sub> = 1,8. A VUNESP já cobrou com 1,8 na tração: leia o que o enunciado manda usar.</div>"
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Resistência de cálculo à compressão",
+          "enunciado": "Madeira com f<sub>c0,k</sub> = 40 MPa e k<sub>mod</sub> = 0,70. Qual a resistência de cálculo à compressão paralela às fibras (γ<sub>w</sub> = 1,4)?",
+          "passos": [
+            "Fórmula: f<sub>d</sub> = k<sub>mod</sub> · f<sub>k</sub> ÷ γ<sub>w</sub>.",
+            "Numerador: 0,70 × 40 = 28 MPa.",
+            "Divida por 1,4: 28 ÷ 1,4 = 20 MPa."
+          ],
+          "resposta": "f<sub>c0,d</sub> = 20 MPa. Checagem: 20 × 1,4 = 28 e 28 ÷ 0,70 = 40."
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Uma questão dá f<sub>t0,k</sub> = 54 MPa, k<sub>mod</sub> = 0,7 e manda usar γ<sub>wt</sub> = 1,8 para a tração. A resistência de cálculo à tração é:",
+          "alternativas": [
+            "21 MPa",
+            "27 MPa",
+            "37,8 MPa",
+            "54 MPa"
+          ],
+          "correta": 0,
+          "explicacao": "0,7 × 54 = 37,8; e 37,8 ÷ 1,8 = 21 MPa. 27 MPa sai de dividir por 1,4 (o valor da edição de 2022), mas o enunciado mandou usar 1,8. 37,8 MPa esquece o γ<sub>w</sub>, e 54 MPa é o valor característico."
+        },
+        {
+          "t": "dica",
+          "titulo": "Seção mínima e o resto que cai",
+          "html": "<p>Seções mínimas (valores da NBR 7190:1997, os que a VUNESP cobra):</p><table><thead><tr><th>Peça</th><th>Área</th><th>Espessura</th></tr></thead><tbody><tr><td><b>Principal isolada</b></td><td><b>50 cm²</b></td><td><b>5 cm</b></td></tr><tr><td>Secundária isolada</td><td>18 cm²</td><td>2,5 cm</td></tr><tr><td>Principal múltipla (cada)</td><td>35 cm²</td><td>2,5 cm</td></tr><tr><td>Secundária múltipla (cada)</td><td>18 cm²</td><td>1,8 cm</td></tr></tbody></table><p>Pegadinha: 4 cm × 15 cm tem 60 cm², mas falha na espessura. As duas condições valem juntas.</p><p>Ligações: pinos metálicos (pregos, parafusos), cavilhas, conectores e entalhes.</p>"
+        }
+      ]
+    },
+    {
+      "id": "ce12-l4",
+      "titulo": "Mistas, sistemas leves e lajes pré-fabricadas",
+      "min": 5,
+      "telas": [
+        {
+          "t": "conceito",
+          "titulo": "OSB: que chapa é essa no steel frame?",
+          "html": "<p>Na obra de light steel frame, a parede é fechada com uma chapa de lascas de madeira. Qual é?</p><svg viewBox=\"0 0 320 120\"><rect x=\"20\" y=\"15\" width=\"120\" height=\"25\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"28\" y1=\"20\" x2=\"34\" y2=\"35\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"42\" y1=\"20\" x2=\"48\" y2=\"35\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"56\" y1=\"20\" x2=\"62\" y2=\"35\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"20\" x2=\"76\" y2=\"35\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"84\" y1=\"20\" x2=\"90\" y2=\"35\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"98\" y1=\"20\" x2=\"104\" y2=\"35\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"112\" y1=\"20\" x2=\"118\" y2=\"35\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"126\" y1=\"20\" x2=\"132\" y2=\"35\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"45\" width=\"120\" height=\"25\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"57\" x2=\"32\" y2=\"57\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"35\" y1=\"57\" x2=\"43\" y2=\"57\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"46\" y1=\"57\" x2=\"54\" y2=\"57\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"57\" y1=\"57\" x2=\"65\" y2=\"57\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"68\" y1=\"57\" x2=\"76\" y2=\"57\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"79\" y1=\"57\" x2=\"87\" y2=\"57\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"90\" y1=\"57\" x2=\"98\" y2=\"57\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"101\" y1=\"57\" x2=\"109\" y2=\"57\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"112\" y1=\"57\" x2=\"120\" y2=\"57\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"123\" y1=\"57\" x2=\"131\" y2=\"57\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"134\" y1=\"57\" x2=\"142\" y2=\"57\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"75\" width=\"120\" height=\"25\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"28\" y1=\"80\" x2=\"34\" y2=\"95\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"42\" y1=\"80\" x2=\"48\" y2=\"95\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"56\" y1=\"80\" x2=\"62\" y2=\"95\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"80\" x2=\"76\" y2=\"95\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"84\" y1=\"80\" x2=\"90\" y2=\"95\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"98\" y1=\"80\" x2=\"104\" y2=\"95\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"112\" y1=\"80\" x2=\"118\" y2=\"95\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"126\" y1=\"80\" x2=\"132\" y2=\"95\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"155\" y=\"32\" font-size=\"12\" fill=\"currentColor\">camada externa: tiras</text><text x=\"155\" y=\"48\" font-size=\"12\" fill=\"currentColor\">na direção do painel</text><text x=\"155\" y=\"62\" font-size=\"12\" fill=\"currentColor\">miolo: tiras cruzadas</text><text x=\"155\" y=\"92\" font-size=\"12\" fill=\"currentColor\">tudo prensado com resina</text></svg><p><b>OSB</b> (<i>oriented strand board</i>): painel de tiras finas de madeira, orientadas em camadas cruzadas e prensadas com resina. Fecha a parede e ajuda a contraventá-la.</p><div class=\"callout\">Não confunda com compensado (lâminas inteiras coladas) nem com MDF (fibras, sem tiras).</div>"
+        },
+        {
+          "t": "conceito",
+          "titulo": "Sistemas industrializados: quem é estrutura?",
+          "html": "<table><thead><tr><th>Sistema</th><th>Como é</th><th>Estrutural?</th></tr></thead><tbody><tr><td>Light steel frame</td><td>perfis de aço galvanizado formados a frio + chapas (OSB, gesso); painel desloca no máximo altura ÷ 400 (NBR 16970)</td><td>sim</td></tr><tr><td>Wood frame</td><td>montantes de madeira tratada + OSB</td><td>sim</td></tr><tr><td>Drywall</td><td>placas de gesso em perfis de aço</td><td><b>não</b> (vedação)</td></tr><tr><td>Paredes de concreto (NBR 16055)</td><td>paredes moldadas no local com fôrmas</td><td>sim</td></tr><tr><td>Alvenaria estrutural</td><td>blocos que formam a estrutura</td><td>sim</td></tr></tbody></table>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Sistema em que as paredes são <b>estruturais</b>, feitas de perfis de aço galvanizado formados a frio e fechadas com chapas de OSB:",
+          "alternativas": [
+            "drywall",
+            "light steel frame",
+            "wood frame",
+            "paredes de concreto"
+          ],
+          "correta": 1,
+          "explicacao": "Perfis de aço formados a frio, galvanizados e estruturais: light steel frame. O drywall também usa perfis de aço, mas só como vedação interna. No wood frame os montantes são de madeira; parede de concreto é moldada no local."
+        },
+        {
+          "t": "conceito",
+          "titulo": "Estrutura mista: aço e concreto juntos",
+          "html": "<svg viewBox=\"0 0 320 170\"><path d=\"M20 20 L300 20 L300 70 L20 70 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polyline points=\"20,70 50,70 60,50 90,50 100,70 140,70 150,50 180,50 190,70 230,70 240,50 270,50 280,70 300,70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"110\" y1=\"70\" x2=\"210\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-width=\"3\"/><line x1=\"160\" y1=\"70\" x2=\"160\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-width=\"3\"/><line x1=\"110\" y1=\"140\" x2=\"210\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-width=\"3\"/><line x1=\"145\" y1=\"70\" x2=\"145\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-width=\"2\"/><line x1=\"139\" y1=\"45\" x2=\"151\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-width=\"2\"/><line x1=\"175\" y1=\"70\" x2=\"175\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-width=\"2\"/><line x1=\"169\" y1=\"45\" x2=\"181\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-width=\"2\"/><text x=\"26\" y=\"36\" font-size=\"12\" fill=\"currentColor\">laje de concreto</text><text x=\"214\" y=\"98\" font-size=\"12\" fill=\"currentColor\">perfil I de aço</text><text x=\"214\" y=\"34\" font-size=\"12\" fill=\"currentColor\">conector (stud)</text><text x=\"6\" y=\"92\" font-size=\"12\" fill=\"currentColor\">steel deck (fôrma</text><text x=\"6\" y=\"106\" font-size=\"12\" fill=\"currentColor\">que fica na laje)</text><text x=\"160\" y=\"162\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">aço + concreto trabalhando juntos</text></svg><ul><li><b>Viga mista</b>: perfil de aço + laje de concreto. Os <b>conectores de cisalhamento</b> (pino com cabeça, o <i>stud</i>) impedem o escorregamento entre os dois.</li><li><b>Steel deck</b> (laje mista): a fôrma de aço fica incorporada e funciona como armadura positiva.</li><li><b>Pilar misto</b>: perfil revestido de concreto ou tubo de aço preenchido.</li></ul><p>Projeto: NBR 8800:2008, que trata das mistas.</p>"
+        },
+        {
+          "t": "conceito",
+          "titulo": "Ligações de pré-fabricados de concreto",
+          "html": "<svg viewBox=\"0 0 320 150\"><rect x=\"40\" y=\"10\" width=\"40\" height=\"130\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"80,70 120,70 80,100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"96\" y=\"62\" width=\"22\" height=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-width=\"2\"/><path d=\"M98 40 L300 40 L300 85 L130 85 L130 62 L98 62 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"84\" y=\"134\" font-size=\"12\" fill=\"currentColor\">consolo (sai do pilar)</text><line x1=\"90\" y1=\"96\" x2=\"96\" y2=\"122\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"170\" y=\"34\" font-size=\"12\" fill=\"currentColor\">viga</text><text x=\"178\" y=\"104\" font-size=\"12\" fill=\"currentColor\">dente Gerber (recorte</text><text x=\"178\" y=\"118\" font-size=\"12\" fill=\"currentColor\">na ponta da viga)</text><line x1=\"132\" y1=\"64\" x2=\"176\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"150\" y=\"72\" font-size=\"12\" fill=\"currentColor\">almofada de elastômero</text><text x=\"44\" y=\"148\" font-size=\"12\" fill=\"currentColor\">pilar</text></svg><ul><li><b>Consolo</b>: saliência do pilar onde a viga se apoia.</li><li><b>Dente Gerber</b>: recorte na ponta da viga para apoiá-la no consolo ou em outra viga.</li><li><b>Articulada</b>: almofada de elastômero + pino grauteado; não transmite momento.</li><li><b>Rígida</b>: transmite momento (armadura de continuidade, solda, concretagem local).</li><li><b>Semirrígida</b>: transmite só parte do momento; a rigidez fica entre a da articulada e a da rígida.</li></ul>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Num galpão pré-fabricado, o recorte feito na extremidade da viga, para que ela se apoie no consolo sem aumentar a altura total, chama-se:",
+          "alternativas": [
+            "colarinho",
+            "dente Gerber",
+            "cálice",
+            "almofada de elastômero"
+          ],
+          "correta": 1,
+          "explicacao": "Dente Gerber é o recorte na ponta da viga. Colarinho é a parede do cálice da fundação; cálice é a cavidade do bloco que recebe o pilar; a almofada de elastômero é o aparelho de apoio colocado entre a viga e o consolo."
+        },
+        {
+          "t": "conceito",
+          "titulo": "Lajes pré-fabricadas e perfis de aço",
+          "html": "<p><b>Vigotas</b> de laje pré-fabricada (NBR 14859):</p><ul><li><b>VC</b>: concreto armado, armadura simples;</li><li><b>VP</b>: concreto protendido;</li><li><b>VT</b>: treliçada (armadura em treliça).</li></ul><p>Concreto de vigotas, minipainéis e painéis: no mínimo <b>C20</b> (NBR 14859-1).</p><p><b>Laje alveolar</b>: painel com furos longitudinais, em geral protendido.</p><p><b>Perfis de aço</b>: laminados (saem prontos da usina), soldados (chapas soldadas) e formados a frio (chapa fina dobrada, NBR 14762). Corrosão: galvanização ou pintura. Fogo: tinta intumescente ou argamassa projetada.</p>"
+        },
+        {
+          "t": "dica",
+          "titulo": "O que decorar do tópico",
+          "html": "<table><tbody><tr><td>Pilar pré-moldado (NBR 9062)</td><td>±1,0 cm</td></tr><tr><td>Prumo do pilar / bloco sobre fundação</td><td>H/300 / ±4,0 cm</td></tr><tr><td>Painel ou laje de 6 m (fabricação)</td><td>±15 mm</td></tr><tr><td>Vigotas e painéis de laje</td><td>concreto ≥ C20</td></tr><tr><td>Light steel frame: painel</td><td>altura ÷ 400</td></tr><tr><td>Viga de piso (NBR 8800)</td><td>L/350</td></tr><tr><td>Topo dos pilares / entre pisos</td><td>H/400 / h/500</td></tr><tr><td>Cobertura: sobrecarga mínima</td><td>0,25 kN/m²</td></tr><tr><td>Peso próprio do aço / γ<sub>a1</sub></td><td>1,25 / 1,10</td></tr><tr><td>Madeira: correção a 12%</td><td>3 (f) e 2 (E)</td></tr><tr><td>Madeira: γ<sub>w</sub> 2022</td><td>1,4 normais; 1,8 cisalhamento</td></tr><tr><td>Seção mínima, peça principal (1997)</td><td>50 cm² e 5 cm</td></tr></tbody></table>"
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "ce12-f1",
+      "frente": "Tolerância de montagem de pilares pré-moldados, em planta e em elevação (NBR 9062:2017)?",
+      "verso": "±1,0 cm (NBR 9062:2017). Valor cobrado três vezes pela VUNESP."
+    },
+    {
+      "id": "ce12-f2",
+      "frente": "Tolerância de verticalidade de elemento pré-moldado na montagem?",
+      "verso": "±1/300 da altura do pilar (NBR 9062:2017). Pilar de 6 m: ±2,0 cm."
+    },
+    {
+      "id": "ce12-f3",
+      "frente": "Tolerância em planta para montagem de blocos pré-moldados sobre a fundação?",
+      "verso": "±4,0 cm (NBR 9062:2017)."
+    },
+    {
+      "id": "ce12-f4",
+      "frente": "Tolerância de comprimento, na fabricação, de painel ou laje pré-moldada de 6 m?",
+      "verso": "±15 mm (NBR 9062:2017). A tolerância cresce com o comprimento da peça."
+    },
+    {
+      "id": "ce12-f5",
+      "frente": "Pré-moldado × pré-fabricado?",
+      "verso": "Ambos moldados fora do local definitivo. Pré-fabricado: instalação industrial permanente, com controle de qualidade e ensaios. Pré-moldado: controle menos rigoroso."
+    },
+    {
+      "id": "ce12-f6",
+      "frente": "O que é o colarinho?",
+      "verso": "A parede saliente do bloco de fundação que contorna a cavidade (cálice) onde se encaixa o pé do pilar pré-moldado (NBR 9062:2017)."
+    },
+    {
+      "id": "ce12-f7",
+      "frente": "Classe mínima do concreto de vigotas, minipainéis e painéis de laje pré-fabricada?",
+      "verso": "C20 (NBR 14859-1)."
+    },
+    {
+      "id": "ce12-f8",
+      "frente": "Deslocamento horizontal máximo de painel de parede em light steel frame, em relação à base?",
+      "verso": "Altura ÷ 400 (NBR 16970). Painel de 6 m: 1,5 cm."
+    },
+    {
+      "id": "ce12-f9",
+      "frente": "Flecha máxima de viga de piso de aço (NBR 8800:2008)?",
+      "verso": "L/350. Com alvenaria solidarizada à viga, também no máximo 15 mm (Tabela C.1)."
+    },
+    {
+      "id": "ce12-f10",
+      "frente": "Flecha máxima de viga de cobertura de aço?",
+      "verso": "L/250 (NBR 8800:2008, Tabela C.1)."
+    },
+    {
+      "id": "ce12-f11",
+      "frente": "Deslocamento horizontal máximo do topo dos pilares de edifício de aço de 2 ou mais pavimentos?",
+      "verso": "H/400, em relação à base (NBR 8800:2008, Tabela C.1)."
+    },
+    {
+      "id": "ce12-f12",
+      "frente": "Deslocamento horizontal relativo máximo entre dois pavimentos (NBR 8800)?",
+      "verso": "h/500, com h a altura entre os pisos."
+    },
+    {
+      "id": "ce12-f13",
+      "frente": "Sobrecarga mínima em cobertura comum pela NBR 8800:2008?",
+      "verso": "0,25 kN/m², em projeção horizontal."
+    },
+    {
+      "id": "ce12-f14",
+      "frente": "Coeficiente de ponderação do peso próprio de estrutura metálica (combinação normal)?",
+      "verso": "γg = 1,25 (NBR 8800:2008, Tabela 1)."
+    },
+    {
+      "id": "ce12-f15",
+      "frente": "γa1 e γa2 da NBR 8800:2008?",
+      "verso": "γa1 = 1,10 (escoamento e flambagem); γa2 = 1,35 (ruptura)."
+    },
+    {
+      "id": "ce12-f16",
+      "frente": "Momento resistente de cálculo de viga compacta sem flambagem lateral?",
+      "verso": "MRd = Z · fy ÷ 1,10 (Z = módulo plástico)."
+    },
+    {
+      "id": "ce12-f17",
+      "frente": "Correção da resistência da madeira para 12% de umidade?",
+      "verso": "f12 = fU · [1 + 3 · (U − 12) ÷ 100]."
+    },
+    {
+      "id": "ce12-f18",
+      "frente": "Correção do módulo de elasticidade da madeira para 12%?",
+      "verso": "E12 = EU · [1 + 2 · (U − 12) ÷ 100]."
+    },
+    {
+      "id": "ce12-f19",
+      "frente": "Umidade-padrão de referência da NBR 7190?",
+      "verso": "12% (classe 1 de umidade)."
+    },
+    {
+      "id": "ce12-f20",
+      "frente": "Resistência de cálculo da madeira?",
+      "verso": "fd = kmod · fk ÷ γw. Na NBR 7190:2022, γw = 1,4 para compressão e tração e 1,8 para cisalhamento."
+    },
+    {
+      "id": "ce12-f21",
+      "frente": "γw da tração na edição de 1997 da NBR 7190?",
+      "verso": "1,8 (γwt). Em 2022 passou a 1,4."
+    },
+    {
+      "id": "ce12-f22",
+      "frente": "Seção mínima de peça principal isolada de madeira?",
+      "verso": "Área de 50 cm² e espessura de 5 cm (valores da NBR 7190:1997, cobrados pela VUNESP)."
+    },
+    {
+      "id": "ce12-f23",
+      "frente": "O que é OSB?",
+      "verso": "Oriented strand board: painel de tiras de madeira orientadas em camadas cruzadas, prensadas com resina. Fecha e contraventa paredes de steel frame e wood frame."
+    },
+    {
+      "id": "ce12-f24",
+      "frente": "Vigota VC, VP e VT (NBR 14859)?",
+      "verso": "VC: concreto armado com armadura simples; VP: protendida; VT: treliçada."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "ce12-q1",
+      "sub": "pré-moldados: tolerância de montagem de pilares",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Na montagem de um galpão com pilares pré-moldados de concreto, o fiscal confere a posição de cada pilar. Segundo a NBR 9062:2017, a tolerância de montagem de pilares, em planta e em elevação, é de",
+      "alternativas": [
+        "±0,5 cm.",
+        "±2,0 cm.",
+        "±2,5 cm.",
+        "±4,0 cm.",
+        "±1,0 cm."
+      ],
+      "correta": 4,
+      "explicacao": "A NBR 9062:2017 fixa as tolerâncias de montagem de estruturas pré-moldadas. Para pilares, em planta e em elevação, o valor é ±1,0 cm, o mais cobrado pela VUNESP neste assunto (caiu três vezes).<br>Distratores: ±4,0 cm é a tolerância em planta de blocos pré-moldados sobre a fundação, o vizinho que mais confunde; ±0,5 cm é mais rigoroso que o exigido; ±2,0 cm e ±2,5 cm não são a tolerância de posição do pilar (2,0 cm é, por exemplo, o desvio de prumo admitido num pilar de 6 m, pela regra de 1/300 da altura).<br>Dica para decorar: pilar é a peça que tudo apoia, por isso tem a tolerância mais fechada, 1 cm.",
+      "fonte": "NBR 9062:2017 (tolerâncias de montagem)"
+    },
+    {
+      "id": "ce12-q2",
+      "sub": "pré-moldados: tolerância de verticalidade",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Um pilar pré-moldado de 5,4 m de altura acaba de ser montado. Pela NBR 9062:2017, a tolerância de verticalidade é de ±1/300 da altura do pilar. O desvio máximo admitido no topo desse pilar é de",
+      "alternativas": [
+        "1,0 cm.",
+        "1,8 cm.",
+        "1,35 cm.",
+        "2,7 cm.",
+        "5,4 cm."
+      ],
+      "correta": 1,
+      "explicacao": "1) Passe a altura para centímetros: 5,4 m = 540 cm.<br>2) Aplique a fração: 540 ÷ 300 = 1,8 cm.<br>Checagem: 1,8 × 300 = 540. Atalho: cada 3 m de altura dá 1 cm; 5,4 m dá 1,8 cm.<br>Erros que levam aos distratores: usar 1/400 (540 ÷ 400 = 1,35 cm), confundindo com o limite H/400 de deslocamento horizontal do topo dos pilares de edifícios de aço (NBR 8800, Tabela C.1); usar 1/200 (2,7 cm) ou 1/100 (5,4 cm); ou marcar 1,0 cm, que é a tolerância de posição do pilar em planta e em elevação, e não de prumo.",
+      "fonte": "NBR 9062:2017 (tolerâncias de montagem: verticalidade)"
+    },
+    {
+      "id": "ce12-q3",
+      "sub": "aço: deslocamento máximo de viga de piso",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Uma viga de aço de piso, biapoiada, tem vão de 7,0 m. Segundo a Tabela C.1 da NBR 8800:2008, o deslocamento vertical máximo dessa viga é de",
+      "alternativas": [
+        "20 mm.",
+        "14 mm.",
+        "23 mm.",
+        "28 mm.",
+        "35 mm."
+      ],
+      "correta": 0,
+      "explicacao": "Pela Tabela C.1 da NBR 8800:2008, vigas de piso têm deslocamento máximo de L/350. Conta: 7.000 mm ÷ 350 = 20 mm.<br>Os distratores vêm de limites vizinhos: 28 mm é L/250, limite de vigas de cobertura (troca de linha da tabela, erro mais comum); 35 mm é L/200; 23 mm é L/300; 14 mm é L/500, que lembra o limite h/500 do deslocamento entre pavimentos. Para dividir por 350 de cabeça, use vãos múltiplos de 3,5 m: 3,5 m dá 10 mm, 7,0 m dá 20 mm. Atenção: se houver alvenaria solidarizada à viga, a nota da tabela também limita a flecha a 15 mm.",
+      "fonte": "NBR 8800:2008, Anexo C, Tabela C.1"
+    },
+    {
+      "id": "ce12-q4",
+      "sub": "aço: deslocamento horizontal do edifício",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Um edifício de estrutura metálica tem quatro pavimentos de 3,0 m cada, totalizando 12 m de altura. Pela NBR 8800:2008, o deslocamento horizontal máximo do topo dos pilares em relação à base é de",
+      "alternativas": [
+        "7,5 mm.",
+        "24 mm.",
+        "30 mm.",
+        "40 mm.",
+        "48 mm."
+      ],
+      "correta": 2,
+      "explicacao": "A Tabela C.1 da NBR 8800:2008 limita o deslocamento horizontal do topo dos pilares em relação à base, em edifícios de dois ou mais pavimentos, a H/400, sendo H a altura total. Conta: 12.000 mm ÷ 400 = 30 mm.<br>Distratores: 24 mm sai de usar h/500 com a altura total; o h/500 vale para o deslocamento relativo entre dois pisos consecutivos, com h igual à altura do andar. 7,5 mm aplica H/400 só a um andar de 3,0 m. 40 mm é H/300 e 48 mm é H/250, frações que não se aplicam a este caso. Lembre o par: H/400 para o prédio inteiro, h/500 entre pavimentos.",
+      "fonte": "NBR 8800:2008, Anexo C, Tabela C.1"
+    },
+    {
+      "id": "ce12-q5",
+      "sub": "aço: momento resistente de seção compacta",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Uma viga de aço com seção compacta e contida lateralmente, sem flambagem local nem flambagem lateral com torção, tem módulo plástico Z = 1.100 cm³ e aço com fy = 250 MPa. Pela NBR 8800:2008, com γa1 = 1,10, o momento fletor resistente de cálculo é de",
+      "alternativas": [
+        "204 kN·m.",
+        "275 kN·m.",
+        "302,5 kN·m.",
+        "25 kN·m.",
+        "250 kN·m."
+      ],
+      "correta": 4,
+      "explicacao": "Em seção compacta sem instabilidade, o momento resistente é o de plastificação dividido por γa1: MRd = Z · fy ÷ γa1.<br>1) Converta fy: 250 MPa = 25 kN/cm².<br>2) Mpl = 1.100 cm³ × 25 kN/cm² = 27.500 kN·cm = 275 kN·m.<br>3) MRd = 275 ÷ 1,10 = 250 kN·m.<br>Distratores: 275 kN·m é o Mpl sem o coeficiente; 302,5 kN·m multiplica por 1,10 em vez de dividir; 204 kN·m divide por 1,35 (γa2, que é o coeficiente de ruptura, não de escoamento); 25 kN·m resulta de erro na conversão de kN·cm para kN·m (dividir por 1.000 em vez de 100).",
+      "fonte": "NBR 8800:2008, item 4.8.2.3 e Anexo G"
+    },
+    {
+      "id": "ce12-q6",
+      "sub": "aço: ações e coeficientes de ponderação",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Sobre o projeto de estruturas de aço pela NBR 8800:2008, considere as afirmações.<br>I. Coberturas comuns devem prever sobrecarga característica mínima de 0,25 kN/m², em projeção horizontal.<br>II. Em combinação normal, o peso próprio de estrutura metálica é majorado por 1,25.<br>III. O coeficiente γa1, usado nos estados-limites de escoamento e de instabilidade, vale 1,35.<br>Está correto o que se afirma em",
+      "alternativas": [
+        "I, apenas.",
+        "II, apenas.",
+        "I e II, apenas.",
+        "II e III, apenas.",
+        "I, II e III."
+      ],
+      "correta": 2,
+      "explicacao": "I. Correta. O Anexo B da NBR 8800:2008 manda considerar, em coberturas comuns, sobrecarga característica mínima de 0,25 kN/m² em projeção horizontal, valor já cobrado pela VUNESP.<br>II. Correta. Na Tabela 1 da norma, o peso próprio de estruturas metálicas, em combinação normal, tem γg = 1,25 (um peso próprio característico de 80 kN vira 100 kN de cálculo).<br>III. Errada. γa1 = 1,10 é o coeficiente do escoamento, da flambagem e da instabilidade. O valor 1,35 é o γa2, aplicado aos estados-limites de ruptura (por exemplo, ruptura da seção líquida). A troca entre γa1 e γa2 é a pegadinha.<br>Quem marca as três esquece essa distinção; quem marca só I ou só II desconfia de um valor correto.",
+      "fonte": "NBR 8800:2008, Anexo B, Tabela 1 e item 4.8.2.3"
+    },
+    {
+      "id": "ce12-q7",
+      "sub": "madeira: correção da resistência para 12% de umidade",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Um lote de madeira foi ensaiado com 20% de umidade e apresentou resistência à compressão paralela de 50 MPa. Usando a correção da NBR 7190, f12 = fU · [1 + 3(U − 12)/100], a resistência referida a 12% de umidade é",
+      "alternativas": [
+        "38 MPa.",
+        "50 MPa.",
+        "58 MPa.",
+        "62 MPa.",
+        "80 MPa."
+      ],
+      "correta": 3,
+      "explicacao": "1) Diferença de umidade: U − 12 = 20 − 12 = 8.<br>2) Fator: 1 + 3 × 8 ÷ 100 = 1 + 0,24 = 1,24.<br>3) f12 = 50 × 1,24 = 62 MPa.<br>Faz sentido: madeira mais úmida é menos resistente, então, trazida para a umidade de referência de 12%, a resistência sobe.<br>Distratores: 58 MPa usa o fator 2 (que é o da correção do módulo de elasticidade); 38 MPa subtrai a correção (erro de sinal, achando que secar enfraquece); 80 MPa usa U em vez de U − 12 (1 + 3 × 20/100 = 1,6); 50 MPa ignora a correção. A VUNESP cobrou essa fórmula duas vezes em 2026.",
+      "fonte": "NBR 7190 (correção de umidade para a classe 1, 12%)"
+    },
+    {
+      "id": "ce12-q8",
+      "sub": "madeira: correção do módulo de elasticidade",
+      "dif": 3,
+      "calc": "mental",
+      "enunciado": "Um ensaio de madeira feito com 10% de umidade forneceu módulo de elasticidade de 20.000 MPa. Pela NBR 7190, E12 = EU · [1 + 2(U − 12)/100]. O módulo referido a 12% de umidade é",
+      "alternativas": [
+        "18.800 MPa.",
+        "20.000 MPa.",
+        "20.800 MPa.",
+        "21.200 MPa.",
+        "19.200 MPa."
+      ],
+      "correta": 4,
+      "explicacao": "1) U − 12 = 10 − 12 = −2 (negativo, porque a madeira estava mais seca que a referência).<br>2) Fator: 1 + 2 × (−2) ÷ 100 = 1 − 0,04 = 0,96.<br>3) E12 = 20.000 × 0,96 = 19.200 MPa.<br>A madeira seca é mais rígida; ao levá-la para 12%, o módulo cai. A fórmula vale para umidades entre 10% e 20% (edição de 1997; 10% a 25% na de 2022), então 10% está dentro da faixa.<br>Distratores: 20.800 MPa ignora o sinal negativo; 18.800 MPa usa o fator 3, que é o da resistência; 21.200 MPa junta os dois erros; 20.000 MPa supõe que só se corrige quando U passa de 12%.",
+      "fonte": "NBR 7190 (correção do módulo de elasticidade para 12%)"
+    },
+    {
+      "id": "ce12-q9",
+      "sub": "madeira: resistência de cálculo (kmod e γw)",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Uma peça de madeira tem resistência característica à compressão paralela às fibras de 42 MPa. Com kmod = 0,60 e γwc = 1,4, a resistência de cálculo à compressão, pela NBR 7190, é",
+      "alternativas": [
+        "14 MPa.",
+        "25,2 MPa.",
+        "30 MPa.",
+        "18 MPa.",
+        "35,3 MPa."
+      ],
+      "correta": 3,
+      "explicacao": "O valor de cálculo é fd = kmod · fk ÷ γw.<br>1) kmod · fk = 0,60 × 42 = 25,2 MPa.<br>2) fd = 25,2 ÷ 1,4 = 18 MPa.<br>Distratores: 25,2 MPa esquece o γw; 30 MPa esquece o kmod (42 ÷ 1,4); 14 MPa usa 1,8, que é o coeficiente do cisalhamento (e da tração na edição de 1997), não o da compressão; 35,3 MPa multiplica por 1,4 em vez de dividir. Atalho mental: 42 ÷ 1,4 = 30 e 30 × 0,6 = 18. O kmod reduz a resistência pela duração da carga e pela umidade; o γw cobre a variabilidade do material.",
+      "fonte": "NBR 7190-1:2022 (fd = kmod · fk / γw)"
+    },
+    {
+      "id": "ce12-q10",
+      "sub": "madeira: seção mínima de peça principal",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Pela NBR 7190, uma peça principal isolada de madeira deve ter área mínima de 50 cm² e espessura mínima de 5 cm. Qual seção retangular atende às duas exigências?",
+      "alternativas": [
+        "4 cm × 16 cm.",
+        "6 cm × 8 cm.",
+        "7 cm × 7 cm.",
+        "6 cm × 9 cm.",
+        "3 cm × 20 cm."
+      ],
+      "correta": 3,
+      "explicacao": "É preciso checar as duas condições ao mesmo tempo.<br>6 × 9: área 54 cm² (≥ 50) e menor lado 6 cm (≥ 5). Atende.<br>4 × 16: área 64 cm², mas espessura 4 cm, abaixo de 5 cm.<br>3 × 20: área 60 cm², espessura 3 cm, muito abaixo.<br>6 × 8: espessura boa, mas área 48 cm².<br>7 × 7: espessura boa, mas área 49 cm².<br>A pegadinha é olhar só a área (e cair nas peças finas) ou só a espessura (e cair nas de área quase suficiente). Para comparação, peça secundária isolada exige 18 cm² e 2,5 cm (valores da NBR 7190:1997, os cobrados pela VUNESP).",
+      "fonte": "NBR 7190:1997 (dimensões mínimas das seções transversais)"
+    },
+    {
+      "id": "ce12-q12",
+      "sub": "aço: barra tracionada (seção bruta × líquida)",
+      "dif": 3,
+      "calc": "papel",
+      "enunciado": "Uma barra de aço tracionada tem área bruta Ag = 22 cm² e área líquida efetiva Ae = 18 cm², por causa dos furos da ligação. O aço tem fy = 250 MPa e fu = 400 MPa. Pela NBR 8800:2008, com γa1 = 1,10 e γa2 = 1,35, a força axial de tração resistente de cálculo é",
+      "alternativas": [
+        "409 kN.",
+        "500 kN.",
+        "533 kN.",
+        "550 kN.",
+        "652 kN."
+      ],
+      "correta": 1,
+      "explicacao": "A NBR 8800:2008 verifica dois estados-limites e adota o menor resultado.<br>1) Escoamento da seção bruta: Ag · fy ÷ γa1 = 22 × 25 ÷ 1,10 = 550 ÷ 1,10 = 500 kN (25 kN/cm² = 250 MPa).<br>2) Ruptura da seção líquida efetiva: Ae · fu ÷ γa2 = 18 × 40 ÷ 1,35 = 720 ÷ 1,35 ≈ 533 kN.<br>3) Resistência de cálculo = menor valor = 500 kN.<br>Distratores: 533 kN escolhe o maior (ou só verifica a ruptura); 550 kN esquece γa1; 409 kN aplica o escoamento à área líquida (18 × 25 ÷ 1,10); 652 kN aplica a ruptura à área bruta (22 × 40 ÷ 1,35). Lembre: escoamento usa área bruta e fy; ruptura usa área líquida efetiva e fu.",
+      "fonte": "NBR 8800:2008, item 5.2.2"
+    },
+    {
+      "id": "ce12-q13",
+      "sub": "aço: esbeltez-limite de barra comprimida",
+      "dif": 3,
+      "calc": "mental",
+      "enunciado": "Uma barra de aço comprimida, birrotulada (K = 1,0), tem 5,0 m de comprimento. Pela NBR 8800:2008, o índice de esbeltez KL/r não deve passar de 200. O raio de giração mínimo da seção deve ser",
+      "alternativas": [
+        "1,67 cm.",
+        "2,0 cm.",
+        "2,5 cm.",
+        "5,0 cm.",
+        "25 cm."
+      ],
+      "correta": 2,
+      "explicacao": "1) Comprimento de flambagem: KL = 1,0 × 500 cm = 500 cm.<br>2) Condição: KL/r ≤ 200, logo r ≥ 500 ÷ 200 = 2,5 cm.<br>Distratores: 1,67 cm usa o limite 300, que é o recomendado para barras tracionadas, e não para comprimidas; 5,0 cm usa 100; 2,0 cm usa o comprimento de 4,0 m ou dá a esbeltez como 250; 25 cm resulta de erro de unidade (trabalhar com milímetros e ler como centímetros). Quanto menor o raio de giração, mais esbelta e mais sujeita à flambagem global é a barra; o limite 200 evita peças comprimidas exageradamente flexíveis.",
+      "fonte": "NBR 8800:2008, item 5.3.4.1"
+    },
+    {
+      "id": "ce12-q14",
+      "sub": "aço: flambagem lateral com torção",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Uma viga de aço de perfil I, sem laje que a contenha, apresentou momento resistente limitado pela flambagem lateral com torção. Uma medida que aumenta esse momento resistente é",
+      "alternativas": [
+        "aumentar a distância entre os travamentos laterais.",
+        "travar lateralmente apenas a mesa tracionada.",
+        "reduzir a distância entre travamentos da mesa comprimida.",
+        "trocar o perfil por outro de mesas mais estreitas.",
+        "trocar o perfil por outro de menor rigidez à torção."
+      ],
+      "correta": 2,
+      "explicacao": "A flambagem lateral com torção ocorre quando a mesa comprimida da viga, como uma barra comprimida, tende a se deslocar lateralmente e a seção gira. O parâmetro decisivo é o comprimento destravado Lb, a distância entre pontos em que a mesa comprimida está impedida de se deslocar. Reduzir Lb (mais travamentos, ou uma laje ligada à mesa comprimida) aumenta o momento resistente.<br>Distratores: aumentar a distância entre travamentos faz o oposto; travar só a mesa tracionada pouco ajuda, porque quem instabiliza é a comprimida; mesas mais estreitas reduzem a rigidez lateral; menor rigidez à torção também diminui a resistência à FLT. Perfis com mesas largas e seções fechadas resistem melhor a esse fenômeno.",
+      "fonte": "NBR 8800:2008, item 5.4.2 e Anexo G"
+    },
+    {
+      "id": "ce12-q15",
+      "sub": "aço: ligações parafusadas por contato e por atrito",
+      "dif": 3,
+      "calc": "mental",
+      "enunciado": "Sobre ligações parafusadas em estruturas de aço, assinale a alternativa correta.",
+      "alternativas": [
+        "Na ligação por atrito, parafusos protendidos fazem a força passar pelo atrito entre as chapas.",
+        "Parafusos comuns ASTM A307 são os indicados para ligações por atrito sujeitas a fadiga.",
+        "Na ligação por contato, a força é transmitida principalmente pelo atrito entre as chapas.",
+        "A ligação por atrito dispensa aperto controlado, pois o próprio furo trava o corpo do parafuso.",
+        "Parafusos de alta resistência só podem ser usados em ligações por atrito, nunca por contato."
+      ],
+      "correta": 0,
+      "explicacao": "Na ligação por atrito (deslizamento crítico), parafusos de alta resistência, como ASTM A325 e A490, recebem protensão controlada; a força de aperto comprime as chapas e o esforço passa pelo atrito entre elas, sem deslizamento. É usada quando o deslizamento é indesejável: cargas cíclicas, fadiga, furos alargados.<br>Distratores: o parafuso comum ASTM A307 não admite protensão confiável e trabalha só por contato; na ligação por contato a força passa pelo corpo do parafuso (cisalhamento) e pela parede do furo (pressão de contato), com o atrito desprezado; a ligação por atrito exige justamente aperto controlado; e parafusos de alta resistência também podem trabalhar por contato, sem protensão total.",
+      "fonte": "NBR 8800:2008, item 6.3"
+    },
+    {
+      "id": "ce12-q16",
+      "sub": "aço: espaçamento máximo entre parafusos",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Duas chapas pintadas, de 10 mm e 16 mm de espessura, são unidas por parafusos. Pela NBR 8800:2008, em peças pintadas, o espaçamento máximo entre parafusos é 24 vezes a espessura da parte ligada menos espessa, sem passar de 300 mm. Esse espaçamento máximo é",
+      "alternativas": [
+        "240 mm.",
+        "140 mm.",
+        "300 mm.",
+        "384 mm.",
+        "624 mm."
+      ],
+      "correta": 0,
+      "explicacao": "1) Parte ligada menos espessa: 10 mm.<br>2) 24 × 10 mm = 240 mm.<br>3) Como 240 mm é menor que 300 mm, vale 240 mm.<br>Distratores: 384 mm usa a chapa mais grossa (24 × 16), o erro mais comum; 624 mm soma as espessuras (24 × 26); 300 mm é o teto, que só governa quando 24t passa dele, a partir de chapas de 12,5 mm; 140 mm aplica 14 vezes a espessura, regra para aço resistente à corrosão atmosférica não pintado (com teto de 180 mm). O limite existe para evitar que as chapas se afastem entre parafusos, o que permitiria a entrada de umidade e a flambagem local da chapa.",
+      "fonte": "NBR 8800:2008, item 6.3.11"
+    },
+    {
+      "id": "ce12-q18",
+      "sub": "aço: solda de filete",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Uma solda de filete de pernas iguais a 8 mm une duas chapas em ângulo reto. A espessura da garganta efetiva, usada para calcular a área resistente da solda, é aproximadamente",
+      "alternativas": [
+        "4,0 mm.",
+        "8,0 mm.",
+        "11,3 mm.",
+        "5,6 mm.",
+        "16 mm."
+      ],
+      "correta": 3,
+      "explicacao": "A seção de um filete de pernas iguais é um triângulo retângulo isósceles. A garganta efetiva é a menor distância da raiz à face do filete, ou seja, a altura do triângulo relativa à hipotenusa: perna × cos 45° ≈ 0,7 × perna.<br>Conta: 0,7 × 8 mm ≈ 5,6 mm.<br>Distratores: 8,0 mm confunde garganta com perna; 11,3 mm é a hipotenusa (8 × 1,41), a face do filete; 4,0 mm é metade da perna; 16 mm soma as duas pernas. A área efetiva da solda é garganta × comprimento efetivo. Filete une peças em ângulo (ligações em T, sobrepostas); solda de entalhe preenche um chanfro entre as peças, em geral de topo.",
+      "fonte": "NBR 8800:2008, item 6.2 (soldas)"
+    },
+    {
+      "id": "ce12-q19",
+      "sub": "ligações soldadas: tipos de solda",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Na fiscalização de uma passarela metálica municipal, o engenheiro observa a emenda de topo de duas chapas de mesma espessura: as bordas foram chanfradas e o metal de solda preenche toda a espessura das chapas. Esse tipo de solda é denominado solda",
+      "alternativas": [
+        "de filete contínuo",
+        "de tampão em furo",
+        "de entalhe com penetração total",
+        "de filete intermitente",
+        "de entalhe com penetração parcial"
+      ],
+      "correta": 2,
+      "explicacao": "A NBR 8800:2008 trata de três tipos de solda: <b>entalhe</b>, <b>filete</b> e <b>tampão</b> (em furos ou rasgos).<br>1. Junta de topo com bordas chanfradas: o chanfro é o \"entalhe\" que recebe o metal de solda. Logo, é solda de entalhe.<br>2. O metal preenche toda a espessura das chapas: penetração <b>total</b>.<br>Por que as outras estão erradas: a solda de penetração parcial também é de entalhe, mas não atravessa toda a espessura, o que contraria o enunciado. A solda de filete tem seção aproximadamente triangular e é feita em juntas em ângulo (em T, sobrepostas), sem chanfro; ser contínua ou intermitente só diz se o cordão é corrido ou em trechos. A solda de tampão preenche um furo ou rasgo de uma chapa sobreposta a outra, não uma emenda de topo.<br>Dica: emenda de topo com chanfro = entalhe; canto ou sobreposição = filete.",
+      "fonte": "NBR 8800:2008, item 6.2 (ligações soldadas)"
+    },
+    {
+      "id": "ce12-q20",
+      "sub": "ligações parafusadas: atrito x contato",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "O projeto de reforço de uma passarela de pedestres da prefeitura, sujeita a vibração e inversão de esforços, exige que as chapas emendadas não deslizem entre si em serviço. Para atender a essa exigência, a ligação deve ser feita com",
+      "alternativas": [
+        "parafusos comuns ASTM A307, em ligação por contato",
+        "parafusos de alta resistência protendidos, por atrito",
+        "parafusos de alta resistência sem protensão, por contato",
+        "parafusos comuns ASTM A307 protendidos, por atrito",
+        "parafusos comuns em furos alargados, por contato"
+      ],
+      "correta": 1,
+      "explicacao": "Há dois comportamentos de ligação parafusada submetida a cisalhamento:<br>1. <b>Por contato</b> (apoio): as chapas escorregam até a folga do furo acabar e o fuste do parafuso encostar na parede do furo. A força passa por cisalhamento do parafuso e pressão de contato na chapa. Admite deslizamento.<br>2. <b>Por atrito</b>: o parafuso de <b>alta resistência</b> (ASTM A325 ou A490, por exemplo) é <b>protendido</b> e aperta as chapas; a força passa pelo atrito entre as superfícies, sem escorregar. É a solução quando o deslizamento é indesejável: vibração, impacto, inversão de esforços, fadiga.<br>Erros nos distratores: parafuso comum (A307) não admite protensão controlada, então não serve para ligação por atrito, protendido ou não. Alta resistência <b>sem</b> protensão volta a trabalhar por contato e escorrega. Furos alargados aumentam a folga e favorecem o deslizamento, o oposto do pedido.",
+      "fonte": "NBR 8800:2008, item 6.3 (parafusos e barras redondas rosqueadas; ligações por atrito)"
+    },
+    {
+      "id": "ce12-q21",
+      "sub": "madeira: correção do módulo para 12% de umidade",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Um laboratório contratado pela prefeitura ensaiou peças de madeira com 11% de umidade e obteve módulo de elasticidade de 15.000 MPa. Pela NBR 7190, E<sub>12</sub> = E<sub>U</sub> · [1 + 2 · (U − 12) ÷ 100]. O módulo corrigido para a umidade de referência de 12% vale",
+      "alternativas": [
+        "15.300 MPa",
+        "14.550 MPa",
+        "15.000 MPa",
+        "14.700 MPa",
+        "15.450 MPa"
+      ],
+      "correta": 3,
+      "explicacao": "Fórmula do módulo de elasticidade (fator <b>2</b>; o fator 3 é da resistência):<br>E<sub>12</sub> = E<sub>U</sub> · [1 + 2 · (U − 12) ÷ 100]<br>1. U − 12 = 11 − 12 = −1.<br>2. Fator: 1 + 2 · (−1) ÷ 100 = 1 − 0,02 = 0,98.<br>3. E<sub>12</sub> = 15.000 × 0,98 = <b>14.700 MPa</b>.<br>Leitura física: a madeira ensaiada estava <b>mais seca</b> que a referência. Madeira seca é mais rígida; ao levá-la a 12%, o módulo cai. A correção, que costuma aumentar o valor, aqui o reduz.<br>Erros: 15.300 MPa troca o sinal (soma 2% em vez de subtrair); 14.550 MPa usa o fator 3, que é da resistência; 15.450 MPa junta os dois erros; 15.000 MPa esquece a correção.",
+      "fonte": "NBR 7190:1997 e NBR 7190-1:2022 (correção das propriedades para a umidade de referência de 12%)"
+    },
+    {
+      "id": "ce12-q22",
+      "sub": "proteção contra incêndio do aço",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Em um ginásio municipal com estrutura de aço aparente, o projeto de segurança contra incêndio especifica um revestimento em forma de pintura que, quando aquecido, expande e forma uma camada espessa e isolante sobre o perfil. Trata-se de",
+      "alternativas": [
+        "argamassa projetada cimentícia",
+        "tinta intumescente",
+        "galvanização a fogo",
+        "primer epóxi rico em zinco",
+        "placa de gesso resistente ao fogo"
+      ],
+      "correta": 1,
+      "explicacao": "A <b>tinta intumescente</b> é aplicada como pintura comum, em película fina, e preserva o aspecto do aço aparente. Sob calor, ela reage e <b>incha</b> (intumesce), formando uma espuma carbonizada várias vezes mais espessa, que isola o perfil e retarda seu aquecimento.<br>Por que as outras não servem:<br>• argamassa projetada é proteção contra fogo, mas é um revestimento cimentício espesso desde a aplicação, não uma pintura que expande;<br>• placa de gesso também protege contra fogo, mas é um encamisamento por placas;<br>• galvanização a fogo e primer rico em zinco são proteções contra <b>corrosão</b>, não contra incêndio. A expressão \"a fogo\" da galvanização se refere ao banho de zinco fundido, pegadinha clássica.<br>A verificação de estruturas de aço em situação de incêndio é feita pela NBR 14323.",
+      "fonte": "NBR 14323 (estruturas de aço e mistas em situação de incêndio), noções"
+    },
+    {
+      "id": "ce12-q23",
+      "sub": "incêndio: fator de massividade",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Dois pilares de aço de um prédio público recebem a mesma proteção passiva. O pilar A é um perfil leve, de chapas finas; o B é um perfil pesado, de chapas grossas, com o mesmo perímetro exposto ao fogo. Em situação de incêndio, é correto afirmar que",
+      "alternativas": [
+        "A aquece mais rápido, pois tem maior fator de massividade",
+        "B aquece mais rápido, pois tem maior fator de massividade",
+        "A aquece mais devagar, pois tem menor área de seção",
+        "ambos aquecem igual, pois têm o mesmo perímetro exposto ao fogo",
+        "B aquece mais rápido, pois tem maior massa a aquecer"
+      ],
+      "correta": 0,
+      "explicacao": "O <b>fator de massividade</b> é a razão entre o perímetro exposto ao fogo (u) e a área da seção transversal (A): <b>u/A</b>.<br>1. O perímetro exposto é o mesmo nos dois pilares.<br>2. O perfil leve (A) tem área de seção menor, então u/A é <b>maior</b>.<br>3. Quanto maior u/A, mais superfície recebe calor para pouca massa de aço absorvê-lo: a temperatura sobe mais depressa. Por isso perfis leves pedem proteção mais espessa para o mesmo tempo de resistência ao fogo.<br>Erros nos distratores: dizer que B tem maior fator de massividade inverte a razão (área grande no denominador reduz u/A); \"maior massa a aquecer\" é justamente o que faz B aquecer <b>mais devagar</b>; menor área não retarda o aquecimento, acelera; perímetro igual não basta, porque a massa de aço também conta.",
+      "fonte": "NBR 14323 (fator de massividade), noções"
+    },
+    {
+      "id": "ce12-q24",
+      "sub": "contraventamentos",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Na cobertura de um galpão de aço da garagem municipal, o contraventamento é formado por barras redondas esbeltas dispostas em X entre as tesouras. No cálculo usual desse sistema, sob a ação do vento, considera-se que",
+      "alternativas": [
+        "as duas diagonais trabalham à compressão, dividindo a força",
+        "só a diagonal comprimida trabalha, pois a tracionada afrouxa",
+        "só a diagonal tracionada trabalha; a comprimida flamba",
+        "as diagonais trabalham à flexão, como vigas biapoiadas",
+        "as duas diagonais trabalham à tração, dividindo a força"
+      ],
+      "correta": 2,
+      "explicacao": "Contraventamentos garantem a estabilidade do conjunto: levam as forças horizontais (vento, frenagem de ponte rolante) até as fundações e travam as peças, reduzindo seus comprimentos de flambagem.<br>1. Em um X, a força horizontal estica uma diagonal e encurta a outra.<br>2. Barra redonda esbelta tem índice de esbeltez enorme: sob compressão ela flamba com força muito pequena. Por isso a diagonal comprimida é desprezada no cálculo.<br>3. Toda a força fica com a <b>diagonal tracionada</b>. Quando o vento inverte, os papéis se trocam: por isso o X tem duas barras.<br>Erros: \"as duas comprimidas\" ou \"as duas tracionadas\" ignoram que o X tem uma diagonal de cada tipo; \"só a comprimida\" inverte o raciocínio (é a tracionada que funciona bem em barra esbelta); flexão não é o esforço de uma barra articulada de treliça.",
+      "fonte": "NBR 8800:2008 (estabilidade e contenções), conceito"
+    },
+    {
+      "id": "ce12-q25",
+      "sub": "madeira: durabilidade e preservação",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "A prefeitura vai comprar mourões de eucalipto para cercas de áreas verdes, que ficarão enterrados em solo úmido. Para garantir durabilidade contra fungos e cupins, o termo de referência deve exigir",
+      "alternativas": [
+        "verniz marítimo aplicado após a instalação",
+        "secagem ao ar até 12%, sem preservativo",
+        "tratamento em autoclave com preservativo",
+        "imersão rápida em óleo queimado",
+        "tinta esmalte na parte enterrada"
+      ],
+      "correta": 2,
+      "explicacao": "Madeira enterrada em solo úmido está na condição mais severa: umidade alta permanente, fungos apodrecedores e cupins de solo. O eucalipto comum, sem tratamento, apodrece em poucos anos nessa situação.<br>1. A proteção eficaz é a <b>impregnação profunda</b> com preservativo, feita em <b>autoclave</b> (ciclos de vácuo e pressão), que leva o produto ao interior do alburno.<br>2. Tratamentos superficiais (verniz, tinta, pincelamento ou imersão rápida) penetram poucos milímetros e se rompem com fissuras e abrasão; no solo, são insuficientes.<br>3. Secar a 12% melhora a estabilidade, mas a madeira volta a umedecer no solo e fica vulnerável.<br>4. Óleo queimado é resíduo contaminante, não um preservativo de madeira.<br>Durabilidade é um dos requisitos de projeto da NBR 7190: a madeira deve ser naturalmente durável ou tratada para a classe de exposição.",
+      "fonte": "NBR 7190-1:2022 (durabilidade), conceito"
+    },
+    {
+      "id": "ce12-q26",
+      "sub": "madeira: resistência de cálculo com kmod",
+      "dif": 3,
+      "calc": "papel",
+      "enunciado": "No projeto de um coreto de madeira para uma praça, um pilar curto tem seção quadrada de 10 cm × 10 cm, com f<sub>c0,k</sub> = 40 MPa. O projetista adotou k<sub>mod1</sub> = 0,70 (carga de longa duração), k<sub>mod2</sub> = 0,90 (classe de umidade) e γ<sub>wc</sub> = 1,4. Desprezando a flambagem, a força normal resistente de cálculo à compressão paralela às fibras é",
+      "alternativas": [
+        "252 kN",
+        "200 kN",
+        "140 kN",
+        "286 kN",
+        "180 kN"
+      ],
+      "correta": 4,
+      "explicacao": "Passos encadeados:<br>1. k<sub>mod</sub> = k<sub>mod1</sub> × k<sub>mod2</sub> = 0,70 × 0,90 = 0,63 (na NBR 7190:2022 o k<sub>mod3</sub> deixou de existir).<br>2. f<sub>c0,d</sub> = k<sub>mod</sub> · f<sub>c0,k</sub> ÷ γ<sub>wc</sub> = 0,63 × 40 ÷ 1,4 = 25,2 ÷ 1,4 = <b>18 MPa</b>.<br>3. Área: 10 cm × 10 cm = 100 cm² = 10.000 mm².<br>4. N<sub>Rd</sub> = 18 N/mm² × 10.000 mm² = 180.000 N = <b>180 kN</b>.<br>Erros que levam aos distratores:<br>• 200 kN usa só k<sub>mod1</sub> = 0,70 (esquece k<sub>mod2</sub>);<br>• 252 kN esquece o γ<sub>wc</sub> (25,2 MPa × 10.000 mm²);<br>• 140 kN divide por 1,8, coeficiente do cisalhamento (ou da tração na edição de 1997);<br>• 286 kN esquece o k<sub>mod</sub> inteiro (40 ÷ 1,4 ≈ 28,6 MPa).<br>Truque: 1 MPa em 100 cm² dá 10 kN; então 18 MPa dá 180 kN.",
+      "fonte": "NBR 7190-1:2022 (valores de cálculo: X<sub>d</sub> = k<sub>mod</sub> · X<sub>k</sub> ÷ γ<sub>w</sub>)"
+    },
+    {
+      "id": "ce12-q27",
+      "sub": "madeira: ligações",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Na reforma do telhado de uma escola, o fiscal verifica a ligação entre a perna e a linha de uma tesoura de madeira: a compressão da perna passa para a linha por contato direto entre superfícies recortadas nas próprias peças. Essa ligação é feita",
+      "alternativas": [
+        "por entalhe (encaixe)",
+        "por cavilhas de madeira",
+        "por anéis metálicos",
+        "por pinos metálicos (pregos)",
+        "por chapas com dentes"
+      ],
+      "correta": 0,
+      "explicacao": "A NBR 7190 reconhece ligações por <b>pinos metálicos</b> (pregos, parafusos), <b>cavilhas</b> (pinos de madeira), <b>conectores</b> (anéis metálicos, chapas com dentes estampados) e <b>entalhes</b>.<br>O que define o <b>entalhe</b> é transmitir a força por <b>contato direto entre a própria madeira</b>: recorta-se a linha para formar um dente onde a ponta da perna se apoia. É a ligação clássica perna-linha das tesouras. Um parafuso ou estribo costuma ser colocado só para manter as peças na posição, não para transmitir a compressão.<br>Nos distratores, a força passa por um elemento intermediário: o pino de madeira (cavilha), o anel cravado nas duas peças, a chapa com dentes ou o prego. O enunciado fala em contato entre superfícies recortadas nas próprias peças, o que descarta todos eles.",
+      "fonte": "NBR 7190-1:2022 (ligações), conceito"
+    },
+    {
+      "id": "ce12-q28",
+      "sub": "treliças e tesouras de madeira",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Numa tesoura de madeira da cobertura de um galpão da prefeitura, sob peso próprio e peso do telhado, a peça horizontal inferior que liga os dois apoios chama-se ______ e trabalha predominantemente à ______.",
+      "alternativas": [
+        "perna; tração",
+        "linha; compressão",
+        "frechal; compressão",
+        "linha; tração",
+        "cumeeira; tração"
+      ],
+      "correta": 3,
+      "explicacao": "Nomenclatura da tesoura:<br>• <b>pernas</b> (ou empenas): banzo superior inclinado, que recebe as terças; sob carga vertical, trabalham à <b>compressão</b>;<br>• <b>linha</b> (ou tirante): banzo inferior horizontal, que liga os apoios; trabalha à <b>tração</b>;<br>• pendurais, escoras e diagonais: barras internas.<br>Por quê: as pernas carregadas tendem a abrir os apoios para fora, como um \"V\" invertido que se achata. A linha segura essa abertura, sendo esticada. Por isso as emendas e a ligação perna-linha são pontos críticos: uma linha emendada mal executada deixa a tesoura abrir.<br>Erros: \"linha; compressão\" inverte o esforço; \"perna; tração\" troca o nome e o esforço; frechal é a viga apoiada no topo da parede, que recebe caibros ou tesouras, e cumeeira é a peça no topo do telhado; nenhuma das duas é a peça inferior da tesoura.",
+      "fonte": "Conceito de tesouras de cobertura (NBR 7190 para o dimensionamento)"
+    },
+    {
+      "id": "ce12-q29",
+      "sub": "laje mista (steel deck)",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Em um edifício de aço da nova sede administrativa municipal, as lajes são mistas, com fôrma de aço incorporada (steel deck) e contínuas sobre as vigas. Sobre esse sistema, é correto afirmar que",
+      "alternativas": [
+        "a fôrma é retirada após a cura, como uma fôrma comum",
+        "sobre os apoios ainda é preciso armadura negativa",
+        "a fôrma dispensa armadura negativa sobre os apoios",
+        "a fôrma só passa a trabalhar após o concreto endurecer",
+        "a fôrma dispensa armadura contra fissuras de retração"
+      ],
+      "correta": 1,
+      "explicacao": "A fôrma de aço do steel deck tem duas funções:<br>1. <b>Antes da cura</b>: é fôrma e plataforma de trabalho, suportando o concreto fresco e as cargas de construção (com ou sem escoramento, conforme o vão).<br>2. <b>Depois da cura</b>: fica incorporada e, graças às mossas e saliências que a prendem ao concreto, funciona como <b>armadura positiva</b>, na face inferior.<br>Sobre apoios de lajes contínuas, o momento é <b>negativo</b> e traciona a face <b>superior</b>. A chapa está embaixo, então não resolve: é preciso armadura negativa convencional em cima.<br>Erros: a fôrma não é retirada (é incorporada); ela trabalha também antes da cura, como fôrma; e a laje continua precisando de armadura (em geral tela soldada) para controlar a fissuração por retração e temperatura.",
+      "fonte": "NBR 8800:2008 (lajes mistas de aço e concreto)"
+    },
+    {
+      "id": "ce12-q30",
+      "sub": "viga mista: conectores de cisalhamento",
+      "dif": 3,
+      "calc": "mental",
+      "enunciado": "Numa viga mista biapoiada, com carga distribuída, de um edifício-garagem municipal, a resistência de cálculo do perfil de aço à tração é 900 kN e a da laje de concreto à compressão é 600 kN. Para interação completa, a força a transmitir entre o ponto de momento máximo e cada apoio é a menor delas. Com conectores de 75 kN cada, o total de conectores na viga é",
+      "alternativas": [
+        "12 conectores",
+        "24 conectores",
+        "8 conectores",
+        "20 conectores",
+        "16 conectores"
+      ],
+      "correta": 4,
+      "explicacao": "Os conectores de cisalhamento (pinos com cabeça, os studs) impedem o escorregamento entre a laje e o perfil e fazem os dois trabalharem juntos.<br>1. Força a transmitir em cada trecho: a menor entre 900 kN (aço) e 600 kN (concreto) = <b>600 kN</b>. A seção mista não pode transferir mais do que o elemento mais fraco consegue mobilizar.<br>2. Conectores em cada trecho entre o momento máximo (meio do vão) e o apoio: 600 ÷ 75 = <b>8</b>.<br>3. A viga biapoiada tem dois trechos desses (um de cada lado do meio do vão): 2 × 8 = <b>16 conectores</b>.<br>Erros: 8 é só uma metade da viga (pergunta final deslocada); 12 usa a força do aço (900 ÷ 75) e 24 é esse erro dobrado; 20 soma as duas resistências (1.500 ÷ 75).",
+      "fonte": "NBR 8800:2008, Anexo O (vigas mistas de aço e concreto), conceito"
+    },
+    {
+      "id": "ce12-q31",
+      "sub": "aço: flecha de viga sob alvenaria",
+      "dif": 3,
+      "calc": "mental",
+      "enunciado": "Na análise do projeto de uma creche com estrutura de aço, uma viga de piso biapoiada com vão de 7 m sustenta uma parede de alvenaria solidarizada a ela. Pela NBR 8800:2008, o deslocamento vertical máximo dessa viga é",
+      "alternativas": [
+        "20 mm",
+        "28 mm",
+        "35 mm",
+        "39 mm",
+        "15 mm"
+      ],
+      "correta": 4,
+      "explicacao": "Molde frequente com uma exceção embutida:<br>1. Regra geral da Tabela C.1 para viga de piso: L/350 = 7.000 ÷ 350 = 20 mm.<br>2. Exceção: quando a viga suporta alvenaria solidarizada (sobre ou sob ela), a nota da tabela limita o deslocamento vertical também a <b>15 mm</b>, para não fissurar a parede.<br>3. Valem as duas condições; governa a menor: <b>15 mm</b>.<br>Erros: 20 mm aplica só L/350 e esquece a nota da alvenaria (o distrator mais perigoso); 28 mm usa L/250, limite de viga de cobertura; 39 mm usa L/180, limite de terças e travessas de fechamento; 35 mm usa L/200, que não é limite de viga de piso nessa tabela.",
+      "fonte": "NBR 8800:2008, Anexo C, Tabela C.1 e nota sobre alvenaria"
+    },
+    {
+      "id": "ce12-q32",
+      "sub": "madeira: seções mínimas",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Ao analisar o projeto de uma passarela de madeira em um parque municipal, o fiscal usa as seções mínimas da NBR 7190:1997 para peças isoladas: principal, 50 cm² de área e 5 cm de espessura; secundária, 18 cm² e 2,5 cm. Atende a essas exigências a peça",
+      "alternativas": [
+        "principal isolada de 5 cm × 10 cm",
+        "principal isolada de 4 cm × 16 cm",
+        "principal isolada de 6 cm × 8 cm",
+        "secundária isolada de 2 cm × 10 cm",
+        "secundária isolada de 3 cm × 5 cm"
+      ],
+      "correta": 0,
+      "explicacao": "Seções mínimas da NBR 7190:1997, dadas no enunciado:<br>• peça principal isolada: área ≥ <b>50 cm²</b> e espessura ≥ <b>5 cm</b>;<br>• peça secundária isolada: área ≥ <b>18 cm²</b> e espessura ≥ <b>2,5 cm</b>.<br>As duas condições valem juntas. Conferindo:<br>1. 5 × 10 = 50 cm² e espessura 5 cm: atende às duas, no limite.<br>2. 4 × 16 = 64 cm², mas 4 cm < 5 cm: falha na espessura (pegadinha da área sobrando).<br>3. 6 × 8 = 48 cm² < 50 cm²: falha na área.<br>4. Secundária 2 × 10 = 20 cm², mas 2 cm < 2,5 cm: falha na espessura.<br>5. Secundária 3 × 5 = 15 cm² < 18 cm²: falha na área.<br>Quem verifica só a área aprova 4 × 16; quem verifica só a espessura aprova 6 × 8.",
+      "fonte": "NBR 7190:1997 (dimensões mínimas das seções transversais)"
+    },
+    {
+      "id": "ce12-q33",
+      "sub": "pré-moldados: tolerâncias de montagem",
+      "dif": 3,
+      "calc": "papel",
+      "enunciado": "Na montagem de um galpão pré-fabricado de concreto para a garagem da prefeitura, o fiscal registrou:<br>I. pilar deslocado 0,8 cm em planta em relação ao eixo de projeto;<br>II. bloco pré-moldado sobre a fundação deslocado 4,5 cm em planta;<br>III. pilar de 6 m de altura com desvio de prumo de 1,8 cm;<br>IV. pilar com cota de topo 1,5 cm acima da cota de projeto.<br>Pela NBR 9062:2017, estão dentro da tolerância de montagem os registros",
+      "alternativas": [
+        "I, III e IV, apenas",
+        "I e III, apenas",
+        "I, II e III, apenas",
+        "I, II, III e IV",
+        "II e IV, apenas"
+      ],
+      "correta": 1,
+      "explicacao": "Tolerâncias de montagem da NBR 9062:2017:<br>I. Pilar em planta: ±1,0 cm. 0,8 cm: <b>atende</b>.<br>II. Blocos pré-moldados sobre a fundação, em planta: ±4,0 cm. 4,5 cm: <b>não atende</b>.<br>III. Prumo: ±1/300 da altura. 600 cm ÷ 300 = 2,0 cm. 1,8 cm: <b>atende</b>.<br>IV. Pilar em elevação: ±1,0 cm. 1,5 cm: <b>não atende</b>.<br>Resultado: I e III.<br>Erros: \"I, III e IV\" esquece que a tolerância de ±1,0 cm vale também em elevação; \"I, II e III\" acha que o bloco tem folga maior que 4,0 cm; \"I, II, III e IV\" junta os dois erros; \"II e IV\" inverte o critério.",
+      "fonte": "NBR 9062:2017 (tolerâncias de montagem)"
+    },
+    {
+      "id": "ce12-q34",
+      "sub": "pré-moldados: içamento (força nos cabos)",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Uma viga pré-moldada de 60 kN de uma obra municipal será içada por dois cabos simétricos presos às alças, cada cabo formando 30° com o eixo horizontal da peça. Use sen 30° = 0,50 e cos 30° ≈ 0,87. A força de tração em cada cabo é de, aproximadamente,",
+      "alternativas": [
+        "30 kN",
+        "35 kN",
+        "52 kN",
+        "60 kN",
+        "120 kN"
+      ],
+      "correta": 3,
+      "explicacao": "1. Cada cabo sustenta metade do peso na vertical: 60 ÷ 2 = 30 kN.<br>2. A componente vertical da força no cabo é T · sen 30°. Então T · 0,50 = 30, e <b>T = 60 kN</b>.<br>Leitura física: com o cabo \"deitado\" a 30°, cada cabo já carrega o peso inteiro da viga, e a componente horizontal (60 × 0,87 ≈ 52 kN) comprime a peça. Por isso o içamento deve usar cabos mais próximos da vertical ou balancim, conforme o plano de içamento previsto no projeto.<br>Erros: 30 kN ignora a inclinação; 35 kN usa cosseno no lugar do seno (30 ÷ 0,87); 52 kN é a componente horizontal, não a força no cabo; 120 kN divide o peso total, e não a metade, por 0,50.",
+      "fonte": "Estática (equilíbrio de forças); NBR 9062:2017 trata do manuseio e do içamento"
+    },
+    {
+      "id": "ce12-q35",
+      "sub": "paredes de concreto moldadas no local",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Em um conjunto habitacional da prefeitura, as paredes e as lajes de cada pavimento são concretadas juntas, na posição definitiva, em fôrmas metálicas reaproveitáveis, com telas soldadas como armadura. Esse sistema construtivo é a",
+      "alternativas": [
+        "alvenaria estrutural de blocos de concreto",
+        "estrutura de painéis pré-fabricados montados",
+        "estrutura em light steel frame com placas",
+        "parede tilt-up, moldada no chão e içada",
+        "parede de concreto moldada no local"
+      ],
+      "correta": 4,
+      "explicacao": "O sistema descrito é o de <b>paredes de concreto moldadas no local</b> (NBR 16055): as paredes são a estrutura, concretadas na posição definitiva, junto com a laje, dentro de fôrmas (em geral de alumínio, reaproveitadas dezenas de vezes), com telas soldadas como armadura. As instalações elétricas e hidráulicas são embutidas antes da concretagem. É um sistema industrializado típico de grandes conjuntos repetitivos: ciclo rápido (em geral um pavimento por dia de concretagem), pouca mão de obra e pouco desperdício.<br>Distratores: na alvenaria estrutural os blocos são assentados com argamassa, não concretados em fôrma; painéis pré-fabricados vêm prontos de fábrica; no tilt-up a parede é moldada <b>deitada</b> no canteiro e depois içada, não na posição definitiva; light steel frame usa perfis de aço formados a frio.",
+      "fonte": "NBR 16055 (parede de concreto moldada no local)"
+    },
+    {
+      "id": "ce12-q36",
+      "sub": "coordenação modular",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Para padronizar projetos de unidades básicas de saúde, a prefeitura adotou a coordenação modular. Nela, o módulo básico M vale ______, e um bloco de 39 cm de comprimento, somado a 1 cm de junta, ocupa ______.",
+      "alternativas": [
+        "20 cm; 2 M",
+        "12,5 cm; 3,2 M",
+        "10 cm; 4 M",
+        "10 cm; 3,9 M",
+        "15 cm; 2,6 M"
+      ],
+      "correta": 2,
+      "explicacao": "Na coordenação modular brasileira (NBR 15873), o <b>módulo básico M = 100 mm = 10 cm</b>. As medidas modulares dos componentes são múltiplos de M.<br>1. Medida modular = medida nominal + junta: 39 + 1 = 40 cm.<br>2. 40 cm ÷ 10 cm = <b>4 M</b>.<br>É por isso que o bloco comum mede 14 × 19 × 39 cm: com 1 cm de junta, ocupa 15 × 20 × 40 cm na malha modular.<br>Erros: 3,9 M esquece a junta e trata a medida nominal como modular; 20 cm é a altura modular do bloco, não o módulo; 12,5 cm e 15 cm não são o módulo básico (15 cm é a largura modular de um bloco de 14 cm).<br>Vantagem da industrialização: com medidas coordenadas, portas, janelas, blocos e painéis se encaixam sem cortes, reduzindo perdas e retrabalho.",
+      "fonte": "NBR 15873 (coordenação modular para edificações)"
+    },
+    {
+      "id": "ce12-q37",
+      "sub": "light steel frame: deslocamento horizontal",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Uma unidade de saúde municipal será construída em light steel frame. Um painel de parede tem 3,0 m de altura. Pela NBR 16970, o deslocamento horizontal máximo do topo desse painel em relação à base é de",
+      "alternativas": [
+        "6,0 mm",
+        "10 mm",
+        "7,5 mm",
+        "12 mm",
+        "15 mm"
+      ],
+      "correta": 2,
+      "explicacao": "A NBR 16970 limita o deslocamento horizontal do painel de parede, em relação à base, a <b>altura ÷ 400</b>.<br>1) Passe a altura para milímetros: 3,0 m = 3.000 mm.<br>2) 3.000 ÷ 400 = <b>7,5 mm</b>.<br>Checagem: 7,5 × 400 = 3.000.<br>Erros que levam aos distratores: 6,0 mm usa altura ÷ 500, que lembra o limite h/500 entre pavimentos de edifícios de aço; 10 mm usa altura ÷ 300; 12 mm usa altura ÷ 250; 15 mm usa altura ÷ 200. O mesmo H/400 aparece na NBR 8800 para o topo dos pilares de edifícios de aço de vários pavimentos, o que ajuda a memorizar.",
+      "fonte": "NBR 16970 (light steel framing: desempenho estrutural dos painéis)"
+    }
+  ]
+}

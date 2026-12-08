@@ -1,0 +1,758 @@
+{
+ "id": "i03",
+ "materia": "info",
+ "titulo": "Excel 2016",
+ "resumo": [
+  "<b>SOMASE</b>(intervalo do critério; critério; intervalo da soma): soma só as linhas que passam no critério. O critério com operador vai entre aspas: <code>\"&gt;=6\"</code>. Na <b>SOMASES</b> a ordem muda: o intervalo da soma vem <b>primeiro</b>.",
+  "<b>&gt;</b> não inclui o próprio limite; <b>&gt;=</b> inclui. É a isca preferida da VUNESP: uma alternativa sempre é a soma sem os valores iguais ao limite. Diferente é <code>&lt;&gt;</code>.",
+  "<b>CONT.NÚM</b> conta só números (negativos, zero e datas também) e, num intervalo, ignora texto, vazias e VERDADEIRO/FALSO. <b>CONT.VALORES</b> conta as não vazias. <b>CONTAR.VAZIO</b> conta as vazias. <b>CONT.SE</b>(intervalo; critério) conta as que passam no critério.",
+  "<b>MAIOR</b>(intervalo; k) e <b>MENOR</b>(intervalo; k): k é a <b>posição</b> no ranking (1 = o maior ou o menor), não um valor da tabela. MÁXIMO e MÍNIMO não têm k.",
+  "<b>SE</b>(teste; se verdadeiro; se falso). No SE aninhado o Excel <b>para no primeiro teste verdadeiro</b>; os testes seguintes nem são lidos. <b>E</b> exige todos verdadeiros, <b>OU</b> basta um, <b>NÃO</b> inverte.",
+  "<b>PROCV</b>(valor; tabela; nº da coluna; [procurar_intervalo]). Sem o 4º argumento (ou com VERDADEIRO) a busca é <b>aproximada</b>: devolve a linha do maior valor que não passa do procurado, com a 1ª coluna em ordem crescente. Com FALSO, exata; se não achar, <code>#N/D</code>. <b>PROCH</b> faz o mesmo na horizontal.",
+  "<b>Referências</b>: <code>A1</code> relativa (muda ao copiar), <code>&#36;A&#36;1</code> absoluta (não muda), <code>&#36;A1</code> e <code>A&#36;1</code> mistas (o &#36; trava só o que vem logo depois dele). <b>F4</b> alterna entre as quatro. Outra planilha: <code>=Planilha2!A1</code>.",
+  "<b>Hora</b> é fração do dia: 24:00 = 1; 12:00 = 0,5; 6:00 = 0,25. Para somar 30 minutos use <code>+\"0:30\"</code> ou <code>TEMPO(0;30;0)</code>; somar 30 acrescenta 30 <b>dias</b>. Total acima de 24 h pede o formato <code>[h]:mm</code>.",
+  "<b>\"=\"</b> compara sem diferenciar maiúsculas: <code>=\"Obra\"=\"OBRA\"</code> dá VERDADEIRO. <b>EXATO</b> diferencia maiúsculas e minúsculas (ignora formatação) e daria FALSO. Erros: <code>#DIV/0!</code> divisão por zero, <code>#NOME?</code> nome de função errado, <code>#VALOR!</code> tipo errado, <code>#REF!</code> célula excluída, <code>#N/D</code> não encontrado, <code>#####</code> coluna estreita.",
+  "<b>Interface</b>: Ctrl+clique seleciona células não vizinhas, e a barra de status mostra Média, Contagem e Soma. <b>Dados &gt; Classificar</b> com o intervalo todo selecionado move as linhas inteiras. Macros: arquivo <code>.xlsm</code> (o <code>.xlsx</code> não guarda macro); modelo <code>.xltx</code>."
+ ],
+ "normas": [],
+ "licoes": [
+  {
+   "id": "i03-l1",
+   "titulo": "SOMASE, CONT.SE, CONT.NÚM e MAIOR/MENOR",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Cinco números vizinhos. Só um é o certo.",
+     "html": "<p>A questão de Excel da VUNESP mostra uma planilha pequena, uma fórmula e cinco resultados próximos. Cada errado é uma leitura errada da mesma fórmula.</p><table><thead><tr><th></th><th>A</th><th>B (dias)</th><th>C (custo)</th></tr></thead><tbody><tr><td>2</td><td>Alfa</td><td>4</td><td>10</td></tr><tr><td>3</td><td>Beta</td><td>6</td><td>20</td></tr><tr><td>4</td><td>Gama</td><td>5</td><td>30</td></tr><tr><td>5</td><td>Delta</td><td>6</td><td>40</td></tr><tr><td>6</td><td>Ômega</td><td>3</td><td>50</td></tr></tbody></table><div class=\"formula\">=SOMASE(B2:B6;\"&gt;=6\";C2:C6)</div><p>1º onde testar, 2º o critério (entre aspas), 3º o que somar. B = 6 nas linhas 3 e 5: 20 + 40 = <b>60</b>.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "SOMASE com \"maior ou igual\"",
+     "enunciado": "Na planilha das equipes (B2:B6 = 4, 6, 5, 6, 3 e C2:C6 = 10, 20, 30, 40, 50), qual é o resultado de <code>=SOMASE(B2:B6;\"&gt;=5\";C2:C6)</code>?",
+     "passos": [
+      "Leia a ordem dos argumentos: testa a coluna B, critério \"&gt;=5\", soma a coluna C.",
+      "Teste cada B: 4 não; 6 sim; 5 sim (o \"igual\" inclui o 5); 6 sim; 3 não.",
+      "Passaram as linhas 3, 4 e 5. Na coluna C delas: 20, 30 e 40.",
+      "Some: 20 + 30 + 40 = 90."
+     ],
+     "resposta": "<b>90</b>. Checagem: com \"&gt;5\" o 5 sairia e daria 60, que é exatamente o distrator que a banca põe ao lado."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Mesma planilha (B = 4, 6, 5, 6, 3; C = 10, 20, 30, 40, 50). Quanto dá <code>=SOMASE(B2:B6;\"&gt;5\";C2:C6)</code>?",
+     "alternativas": [
+      "90",
+      "60",
+      "150",
+      "12"
+     ],
+     "correta": 1,
+     "explicacao": "\"&gt;5\" não inclui o 5: só os dois 6 passam, linhas 3 e 5, e C soma 20 + 40 = 60. O 90 é de quem incluiu o 5 (seria \"&gt;=5\"); 150 soma a coluna C inteira; 12 soma a própria coluna B (6 + 6), erro de quem esquece o intervalo da soma."
+    },
+    {
+     "t": "conceito",
+     "titulo": "A família CONT: quem conta o quê",
+     "html": "<p>Intervalo A1:A6 com: <code>5</code> | <code>obra</code> | (vazia) | <code>0</code> | <code>-3</code> | <code>12/05/2026</code></p><table><thead><tr><th>Função</th><th>Conta</th><th>Aqui</th></tr></thead><tbody><tr><td>CONT.NÚM</td><td>só números (data é número)</td><td><b>4</b></td></tr><tr><td>CONT.VALORES</td><td>tudo que não está vazio</td><td><b>5</b></td></tr><tr><td>CONTAR.VAZIO</td><td>só as vazias</td><td><b>1</b></td></tr><tr><td>CONT.SE(A1:A6;\"obra\")</td><td>as que passam no critério</td><td><b>1</b></td></tr></tbody></table><div class=\"callout\">CONT.NÚM conta negativo e zero. Num intervalo, ignora texto, vazia e VERDADEIRO/FALSO.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "O intervalo A1:A5 contém -2, 0, 7, o texto \"sete\" e uma célula vazia. Quanto dá <code>=CONT.NÚM(A1:A5)</code>?",
+     "alternativas": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "correta": 2,
+     "explicacao": "CONT.NÚM conta todo número, de qualquer sinal: -2, 0 e 7 dão 3. \"sete\" é texto e a vazia não conta. Quem dá 1 achou que só positivos contam; quem dá 2 tirou o zero; 4 é o CONT.VALORES (não vazias)."
+    },
+    {
+     "t": "conceito",
+     "titulo": "MAIOR e MENOR: k é a posição no ranking",
+     "html": "<p><code>=MAIOR(C2:C6;2)</code> = o <b>2º maior</b>. Com C = 10, 20, 30, 40, 50, dá <b>40</b>.</p><svg viewBox=\"0 0 320 160\"><text x=\"30\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"currentColor\">MAIOR</text><text x=\"290\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"currentColor\">MENOR</text><text x=\"30\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=1</text><rect x=\"64\" y=\"24\" width=\"150\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"220\" y=\"38\" font-size=\"12\" fill=\"currentColor\">50</text><text x=\"290\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=5</text><text x=\"30\" y=\"65\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=2</text><rect x=\"64\" y=\"51\" width=\"120\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"190\" y=\"65\" font-size=\"12\" fill=\"currentColor\">40</text><text x=\"290\" y=\"65\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=4</text><text x=\"30\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=3</text><rect x=\"64\" y=\"78\" width=\"90\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"92\" font-size=\"12\" fill=\"currentColor\">30</text><text x=\"290\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=3</text><text x=\"30\" y=\"119\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=4</text><rect x=\"64\" y=\"105\" width=\"60\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"130\" y=\"119\" font-size=\"12\" fill=\"currentColor\">20</text><text x=\"290\" y=\"119\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=2</text><text x=\"30\" y=\"146\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=5</text><rect x=\"64\" y=\"132\" width=\"30\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"100\" y=\"146\" font-size=\"12\" fill=\"currentColor\">10</text><text x=\"290\" y=\"146\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=1</text></svg><div class=\"callout\">k é obrigatório e é a posição, não um valor da tabela. Sem k, o Excel nem aceita a fórmula. MÁXIMO e MÍNIMO não têm k.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Com C2:C6 = 10, 20, 30, 40, 50, quanto dá <code>=MENOR(C2:C6;2)</code>?",
+     "alternativas": [
+      "20",
+      "10",
+      "40",
+      "50"
+     ],
+     "correta": 0,
+     "explicacao": "MENOR com k = 2 é o 2º menor: 10 é o 1º, 20 é o 2º. O 10 é o MÍNIMO (k = 1); o 40 seria MAIOR com k = 2 (função trocada); o 50 é o máximo."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP arma os distratores",
+     "html": "<ul><li><b>&gt; contra &gt;=</b>: uma alternativa é sempre a soma sem os valores iguais ao limite.</li><li><b>Ordem trocada</b>: SOMASE é (onde testar; critério; o que somar). SOMASES começa pelo que somar: <code>SOMASES(C2:C6;B2:B6;\"&gt;=5\")</code>.</li><li><b>Texto em ordem alfabética</b>: <code>\"&gt;C\"</code> pega D, E… e não pega o texto \"C\" sozinho; mas \"Cal\" ou \"Casa\" entram, porque vêm depois de \"C\" no dicionário.</li><li><b>Sinal antes da função</b>: <code>=-SOMA(A1:A3)</code> com 5, -2 e 1 dá -4 (soma 4 e inverte).</li><li>Separador de argumentos é <code>;</code> e intervalo é <code>:</code>. <code>A1:B3</code> são 6 células; <code>A1;B3</code> são só 2.</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "i03-l2",
+   "titulo": "SE aninhado, PROCV, erros e EXATO",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "O SE para no primeiro verdadeiro",
+     "html": "<p>B2 = 12 dias de atraso. A fórmula foi escrita na ordem errada:</p><div class=\"formula\">=SE(B2&gt;5;\"Aviso\";SE(B2&gt;10;\"Multa\";\"OK\"))</div><svg viewBox=\"0 0 320 170\"><rect x=\"10\" y=\"10\" width=\"110\" height=\"34\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"65\" y=\"32\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">B2&gt;5 ?</text><line x1=\"120\" y1=\"27\" x2=\"200\" y2=\"27\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"21\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">VERDADEIRO</text><rect x=\"200\" y=\"10\" width=\"110\" height=\"34\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"255\" y=\"32\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">\"Aviso\" (PARA)</text><line x1=\"65\" y1=\"44\" x2=\"65\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"72\" y=\"72\" font-size=\"11\" fill=\"currentColor\">FALSO</text><rect x=\"10\" y=\"90\" width=\"110\" height=\"34\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"65\" y=\"112\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">B2&gt;10 ?</text><line x1=\"120\" y1=\"107\" x2=\"200\" y2=\"107\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"101\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">VERDADEIRO</text><rect x=\"200\" y=\"90\" width=\"110\" height=\"34\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"255\" y=\"112\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">\"Multa\"</text><text x=\"65\" y=\"148\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">FALSO</text><text x=\"65\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">\"OK\"</text></svg><p>12 &gt; 5 já é verdadeiro: sai <b>\"Aviso\"</b>. O teste B2 &gt; 10, também verdadeiro, nunca é lido. É a isca: \"Multa\".</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Lendo um SE aninhado na ordem certa",
+     "enunciado": "B2 = 8. Qual o resultado de <code>=SE(B2&gt;10;\"Multa\";SE(B2&gt;5;\"Aviso\";\"OK\"))</code>?",
+     "passos": [
+      "1º teste: 8 &gt; 10? Falso. Pula o \"Multa\" e vai para o ramo falso, que é outro SE.",
+      "2º teste: 8 &gt; 5? Verdadeiro. Para aqui e devolve \"Aviso\".",
+      "O \"OK\" só sairia se os dois testes fossem falsos (B2 de 5 para baixo)."
+     ],
+     "resposta": "<b>\"Aviso\"</b>. Checagem: com B2 = 12 sairia \"Multa\"; com B2 = 5, \"OK\" (5 &gt; 5 é falso)."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "A célula C1 tem <code>=SE(A1&gt;=10;\"Aprovado\";\"Reprovado\")</code> e mostra \"Reprovado\". Qual valor pode estar em A1?",
+     "alternativas": [
+      "10",
+      "12",
+      "15",
+      "9"
+     ],
+     "correta": 3,
+     "explicacao": "\"Reprovado\" é o ramo falso, então A1 &gt;= 10 precisa ser falso: A1 tem de ser menor que 10. Só o 9 serve. O 10 é a pegadinha: com \"&gt;=\" o próprio 10 é aprovado."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Os erros do Excel e o SEERRO",
+     "html": "<table><thead><tr><th>Erro</th><th>Causa típica</th></tr></thead><tbody><tr><td><code>#DIV/0!</code></td><td>divisão por zero ou por célula vazia</td></tr><tr><td><code>#NOME?</code></td><td>função escrita errado (<code>=SOMAA</code>) ou texto sem aspas</td></tr><tr><td><code>#VALOR!</code></td><td>tipo errado: <code>=\"obra\"+1</code></td></tr><tr><td><code>#REF!</code></td><td>a célula referida foi excluída</td></tr><tr><td><code>#N/D</code></td><td>valor não encontrado (PROCV exato)</td></tr><tr><td><code>#####</code></td><td>coluna estreita para o número ou data</td></tr></tbody></table><p><code>=SEERRO(A1/B1;0)</code> mostra 0 em vez do erro.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "PROCV sem o 4º argumento: busca aproximada",
+     "html": "<table><thead><tr><th></th><th>A (a partir de)</th><th>B (desconto)</th></tr></thead><tbody><tr><td>2</td><td>0</td><td>5%</td></tr><tr><td>3</td><td>100</td><td>8%</td></tr><tr><td>4</td><td>200</td><td>10%</td></tr><tr><td>5</td><td>300</td><td>12%</td></tr></tbody></table><div class=\"formula\">=PROCV(250;A2:B5;2)</div><p>Sem o 4º argumento, o PROCV pega a <b>última linha que não passa de 250</b>: a do 200. Coluna 2 dessa linha: <b>10%</b>.</p><div class=\"callout\">Aproximada exige a 1ª coluna em ordem crescente. Com FALSO a busca é exata: <code>=PROCV(250;A2:B5;2;FALSO)</code> dá <code>#N/D</code>.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Na tabela de descontos (A2:A5 = 0, 100, 200, 300; B2:B5 = 5%, 8%, 10%, 12%), quanto dá <code>=PROCV(150;A2:B5;2)</code>?",
+     "alternativas": [
+      "10%",
+      "5%",
+      "8%",
+      "#N/D"
+     ],
+     "correta": 2,
+     "explicacao": "Sem o 4º argumento a busca é aproximada: a última linha que não passa de 150 é a do 100, e a coluna 2 dela traz 8%. O 10% arredonda para cima (erro comum); 5% é a primeira linha (isca da banca); #N/D só sairia com FALSO no 4º argumento."
+    },
+    {
+     "t": "conceito",
+     "titulo": "\"=\" não liga para maiúsculas. EXATO liga.",
+     "html": "<table><thead><tr><th>A1</th><th>B1</th><th><code>=A1=B1</code></th><th><code>=EXATO(A1;B1)</code></th></tr></thead><tbody><tr><td>Obra</td><td>OBRA</td><td>VERDADEIRO</td><td><b>FALSO</b></td></tr><tr><td>Obra</td><td>Obra</td><td>VERDADEIRO</td><td>VERDADEIRO</td></tr><tr><td>0,1</td><td>10%</td><td>VERDADEIRO</td><td>VERDADEIRO</td></tr></tbody></table><p>EXATO diferencia maiúsculas de minúsculas, mas <b>ignora formatação</b>: 0,1 e 10% são o mesmo valor.</p><p>Concatenar é com <code>&amp;</code>: <code>=\"Bloco \"&amp;\"A\"</code> dá <code>Bloco A</code>.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Em A1 está \"Laje\" e em B1, \"LAJE\". O que mostram, respectivamente, <code>=A1=B1</code> e <code>=EXATO(A1;B1)</code>?",
+     "alternativas": [
+      "VERDADEIRO e VERDADEIRO",
+      "FALSO e FALSO",
+      "VERDADEIRO e FALSO",
+      "FALSO e VERDADEIRO"
+     ],
+     "correta": 2,
+     "explicacao": "O \"=\" compara texto sem diferenciar maiúsculas: VERDADEIRO. EXATO diferencia: \"Laje\" e \"LAJE\" não são idênticos, FALSO. As outras combinações invertem o papel das duas comparações."
+    }
+   ]
+  },
+  {
+   "id": "i03-l3",
+   "titulo": "Referências com &#36;, horas e operações de tela",
+   "min": 6,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Arrastou a fórmula e o preço sumiu",
+     "html": "<p>Em C2: <code>=B2*E1</code>, com o preço do m³ em E1. Ao arrastar para C3 vira <code>=B3*E2</code>, e E2 está vazia: resultado 0. A cura é o <b>&#36;</b>.</p><table><thead><tr><th>Escrita</th><th>Ao copiar</th></tr></thead><tbody><tr><td><code>E1</code></td><td>coluna e linha andam</td></tr><tr><td><code>&#36;E&#36;1</code></td><td>nada anda</td></tr><tr><td><code>&#36;E1</code></td><td>coluna fixa, linha anda</td></tr><tr><td><code>E&#36;1</code></td><td>coluna anda, linha fixa</td></tr></tbody></table><div class=\"callout\">O &#36; trava só o que vem logo depois dele. F4 alterna: E1 → &#36;E&#36;1 → E&#36;1 → &#36;E1 → E1.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Copiando uma fórmula com referências mistas",
+     "enunciado": "D2 contém <code>=A2+B&#36;1+&#36;C2</code>. A fórmula é copiada para F4. Como fica?",
+     "passos": [
+      "Meça o deslocamento: de D para F são 2 colunas; de 2 para 4 são 2 linhas.",
+      "A2 é relativa: anda 2 colunas e 2 linhas e vira C4.",
+      "B&#36;1 tem a linha travada: só a coluna anda, B vira D. Fica D&#36;1.",
+      "&#36;C2 tem a coluna travada: só a linha anda, 2 vira 4. Fica &#36;C4."
+     ],
+     "resposta": "<b>=C4+D&#36;1+&#36;C4</b>. Checagem: tudo que tem &#36; ficou igual na parte travada."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "C3 contém <code>=&#36;A1+B&#36;2</code>. A fórmula é copiada para D5. Como fica?",
+     "alternativas": [
+      "=&#36;A3+C&#36;2",
+      "=&#36;A1+B&#36;2",
+      "=&#36;B3+C&#36;4",
+      "=&#36;A3+C&#36;4"
+     ],
+     "correta": 0,
+     "explicacao": "De C3 para D5: 1 coluna e 2 linhas. &#36;A1: coluna travada, a linha anda 2, vira &#36;A3. B&#36;2: linha travada, a coluna anda 1, vira C&#36;2. Repetir a fórmula é tratar tudo como absoluto; &#36;B3 moveu a coluna travada; C&#36;4 moveu a linha travada."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Hora é pedaço de dia",
+     "html": "<svg viewBox=\"0 0 320 90\"><line x1=\"20\" y1=\"40\" x2=\"300\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"32\" x2=\"20\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"20\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">0:00</text><text x=\"20\" y=\"66\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">0</text><line x1=\"90\" y1=\"32\" x2=\"90\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"90\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">6:00</text><text x=\"90\" y=\"66\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">0,25</text><line x1=\"160\" y1=\"32\" x2=\"160\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">12:00</text><text x=\"160\" y=\"66\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">0,5</text><line x1=\"230\" y1=\"32\" x2=\"230\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"230\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">18:00</text><text x=\"230\" y=\"66\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">0,75</text><line x1=\"300\" y1=\"32\" x2=\"300\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"300\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">24:00</text><text x=\"300\" y=\"66\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">1</text><text x=\"160\" y=\"86\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">valor guardado na célula (fração do dia)</text></svg><p>Para o Excel, 1 = um dia inteiro. Por isso:</p><ul><li><code>=A1+\"0:30\"</code> ou <code>=A1+TEMPO(0;30;0)</code> somam 30 minutos.</li><li><code>=A1+30</code> soma 30 <b>dias</b>.</li><li>Total acima de 24 h: formato <code>[h]:mm</code>.</li></ul>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "A1 mostra 8:00 (início do turno). Qual fórmula mostra 8:30?",
+     "alternativas": [
+      "=A1+30",
+      "=A1+0,30",
+      "=A1+\"0:30\"",
+      "=A1+1800"
+     ],
+     "correta": 2,
+     "explicacao": "Hora entre aspas é convertida em fração do dia, então \"0:30\" soma meia hora. +30 soma 30 dias; +0,30 soma 0,3 de dia (7 h 12 min); +1800 soma 1.800 dias, como se fossem segundos."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Classificar move a linha inteira",
+     "html": "<table><thead><tr><th></th><th>A (material)</th><th>B (qtde)</th></tr></thead><tbody><tr><td>2</td><td>Brita</td><td>4</td></tr><tr><td>3</td><td>Areia</td><td>7</td></tr><tr><td>4</td><td>Cimento</td><td>2</td></tr><tr><td>5</td><td>Tijolo</td><td>9</td></tr></tbody></table><p>Selecione A1:B5 e use <b>Dados &gt; Classificar</b> por Material, de Z a A. A quantidade vai junto com seu material: Tijolo 9, Cimento 2, Brita 4, Areia 7.</p><div class=\"callout\">Ctrl+clique seleciona células não vizinhas. A barra de status mostra Média, Contagem e Soma do que está selecionado.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Com Brita 4, Areia 7, Cimento 2 e Tijolo 9 em A2:B5, o intervalo A1:B5 é classificado por Material de Z a A. Que número fica em B2?",
+     "alternativas": [
+      "4",
+      "7",
+      "2",
+      "9"
+     ],
+     "correta": 3,
+     "explicacao": "De Z a A, Tijolo vem primeiro e leva sua quantidade, 9. O 4 é o valor que estava antes em B2 (quem acha que só a coluna A mudou); 7 seria o resultado de A a Z (Areia primeiro); 2 é o Cimento, segundo da lista."
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar",
+     "html": "<ul><li><b>SOMASE</b>(testar; critério; somar). <b>SOMASES</b>(somar; testar; critério).</li><li><b>&gt;</b> exclui o limite; <b>&gt;=</b> inclui.</li><li><b>SE aninhado</b> para no 1º verdadeiro.</li><li><b>PROCV</b> sem 4º argumento: aproximada, última linha que não passa.</li><li><b>CONT.NÚM</b>: só números, de qualquer sinal.</li><li><b>MAIOR/MENOR</b>: k é a posição.</li><li><b>&#36;</b> trava o que vem depois; <b>F4</b> alterna.</li><li><b>Atalhos</b>: F2 edita a célula; Ctrl+; data de hoje; Ctrl+1 Formatar Células; Alt+= AutoSoma.</li><li><b>Arquivos</b>: .xlsx comum; .xlsm com macro; .xltx modelo; .csv texto separado.</li><li><b>Impressão</b> (guia Layout da Página): Área de Impressão, Quebras, Imprimir Títulos.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "i03-f1",
+   "frente": "Qual a ordem dos argumentos da SOMASE?",
+   "verso": "(intervalo do critério; critério; intervalo da soma). Ex.: <code>=SOMASE(B2:B6;\"&gt;=6\";C2:C6)</code>."
+  },
+  {
+   "id": "i03-f2",
+   "frente": "Qual a ordem dos argumentos da SOMASES?",
+   "verso": "O intervalo da soma vem primeiro: <code>SOMASES(soma; intervalo1; critério1; …)</code>."
+  },
+  {
+   "id": "i03-f3",
+   "frente": "No critério, qual a diferença entre <code>\"&gt;5\"</code> e <code>\"&gt;=5\"</code>?",
+   "verso": "\"&gt;5\" exclui o próprio 5; \"&gt;=5\" inclui."
+  },
+  {
+   "id": "i03-f4",
+   "frente": "O que a CONT.NÚM conta?",
+   "verso": "Só números, de qualquer sinal, inclusive zero e datas. Num intervalo, ignora texto, vazias e VERDADEIRO/FALSO."
+  },
+  {
+   "id": "i03-f5",
+   "frente": "Diferença entre CONT.VALORES e CONTAR.VAZIO?",
+   "verso": "CONT.VALORES conta as células não vazias; CONTAR.VAZIO conta as vazias."
+  },
+  {
+   "id": "i03-f6",
+   "frente": "Em <code>=MAIOR(C2:C6;2)</code>, o que é o 2?",
+   "verso": "A posição no ranking: devolve o 2º maior valor. Não é um valor da tabela."
+  },
+  {
+   "id": "i03-f7",
+   "frente": "No SE aninhado, o que acontece quando dois testes são verdadeiros?",
+   "verso": "Vale o primeiro: o Excel para no primeiro teste verdadeiro e não lê os seguintes."
+  },
+  {
+   "id": "i03-f8",
+   "frente": "<code>=SE(A1&gt;=10;\"Sim\";\"Não\")</code> mostra \"Não\". O que se sabe de A1?",
+   "verso": "Que A1 é menor que 10 (a condição foi falsa)."
+  },
+  {
+   "id": "i03-f9",
+   "frente": "PROCV sem o 4º argumento faz que tipo de busca?",
+   "verso": "Aproximada: devolve a linha do maior valor que não passa do procurado. A 1ª coluna precisa estar em ordem crescente."
+  },
+  {
+   "id": "i03-f10",
+   "frente": "Quando o PROCV devolve <code>#N/D</code>?",
+   "verso": "Quando não encontra o valor, típico da busca exata (4º argumento FALSO)."
+  },
+  {
+   "id": "i03-f11",
+   "frente": "Qual a diferença entre PROCV e PROCH?",
+   "verso": "PROCV procura na 1ª coluna e anda pelas linhas; PROCH procura na 1ª linha e anda pelas colunas."
+  },
+  {
+   "id": "i03-f12",
+   "frente": "<code>=\"Obra\"=\"OBRA\"</code> e <code>=EXATO(\"Obra\";\"OBRA\")</code> dão o quê?",
+   "verso": "VERDADEIRO e FALSO. O \"=\" não diferencia maiúsculas; EXATO diferencia."
+  },
+  {
+   "id": "i03-f13",
+   "frente": "O que significam <code>#DIV/0!</code> e <code>#NOME?</code>?",
+   "verso": "#DIV/0!: divisão por zero ou por vazia. #NOME?: nome de função errado ou texto sem aspas."
+  },
+  {
+   "id": "i03-f14",
+   "frente": "O que significam <code>#REF!</code> e <code>#####</code>?",
+   "verso": "#REF!: a célula referida foi excluída. #####: coluna estreita demais para o valor."
+  },
+  {
+   "id": "i03-f15",
+   "frente": "O que trava cada &#36; em <code>&#36;A1</code> e <code>A&#36;1</code>?",
+   "verso": "<code>&#36;A1</code> trava a coluna (a linha anda); <code>A&#36;1</code> trava a linha (a coluna anda)."
+  },
+  {
+   "id": "i03-f16",
+   "frente": "Qual tecla alterna entre A1, &#36;A&#36;1, A&#36;1 e &#36;A1?",
+   "verso": "F4, com o cursor sobre a referência."
+  },
+  {
+   "id": "i03-f17",
+   "frente": "Como somar 30 minutos à hora em A1?",
+   "verso": "<code>=A1+\"0:30\"</code> ou <code>=A1+TEMPO(0;30;0)</code>. <code>=A1+30</code> soma 30 dias."
+  },
+  {
+   "id": "i03-f18",
+   "frente": "Quantas células tem <code>A1:B3</code>? E <code>A1;B3</code>?",
+   "verso": "<code>A1:B3</code> é intervalo: 6 células. <code>A1;B3</code> são só as 2 células citadas."
+  },
+  {
+   "id": "i03-f19",
+   "frente": "Que extensão guarda pasta de trabalho com macro?",
+   "verso": "<code>.xlsm</code>. O <code>.xlsx</code> não guarda macros; <code>.xltx</code> é modelo."
+  },
+  {
+   "id": "i03-f20",
+   "frente": "Atalhos: Ctrl+; , Ctrl+1 e Alt+= fazem o quê?",
+   "verso": "Ctrl+; insere a data de hoje; Ctrl+1 abre Formatar Células; Alt+= faz AutoSoma."
+  },
+  {
+   "id": "i03-f21",
+   "frente": "A1 = 2 e A2 = 5. Você seleciona A1:A2 e arrasta a alça de preenchimento até A5. O que aparece?",
+   "verso": "A sequência continua com o mesmo passo (+3): 8, 11 e 14. Com uma única célula numérica selecionada, o arraste só copia o valor."
+  },
+  {
+   "id": "i03-f22",
+   "frente": "Para que serve a alça de preenchimento?",
+   "verso": "O quadradinho no canto inferior direito da seleção: arrastado, continua sequências (números, datas, dias, meses) ou copia a fórmula, ajustando as referências relativas."
+  },
+  {
+   "id": "i03-f23",
+   "frente": "Em que guia ficam os comandos para trazer dados da Web, de arquivo de texto ou do Access?",
+   "verso": "Na guia <b>Dados</b> (obtenção de dados externos)."
+  },
+  {
+   "id": "i03-f24",
+   "frente": "Como imprimir \"Página 1 de 5\" no rodapé de todas as folhas?",
+   "verso": "Em Cabeçalho e Rodapé, use os campos predefinidos <b>Número de Página</b> e <b>Número de Páginas</b>; o Excel os atualiza sozinho em cada folha."
+  },
+  {
+   "id": "i03-f25",
+   "frente": "Onde se insere e se confere uma quebra de página manual?",
+   "verso": "Layout da Página &gt; Quebras &gt; Inserir Quebra de Página. Para ver e arrastar as quebras: Exibir &gt; Visualização da Quebra de Página."
+  },
+  {
+   "id": "i03-f26",
+   "frente": "Qual a diferença entre <code>INT(-3,7)</code> e <code>TRUNCAR(-3,7)</code>?",
+   "verso": "INT arredonda para baixo: -4. TRUNCAR só corta as decimais: -3. Para positivos as duas dão o mesmo."
+  },
+  {
+   "id": "i03-f27",
+   "frente": "<code>E</code> e <code>OU</code> dentro do SE: quando cada uma dá VERDADEIRO?",
+   "verso": "E: só se todos os testes forem verdadeiros. OU: basta um teste verdadeiro."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "i03-q1",
+   "sub": "SOMASE com critério >=",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-Excel 2016, em sua configuração padrão, as células B2:B6 contêm os prazos 3, 5, 8, 5 e 2, e as células C2:C6, os custos 100, 200, 300, 400 e 500, nessa ordem. O valor exibido pela fórmula <code>=SOMASE(B2:B6;\"&gt;=5\";C2:C6)</code> será",
+   "alternativas": [
+    "300",
+    "600",
+    "900",
+    "1500",
+    "18"
+   ],
+   "correta": 2,
+   "explicacao": "1) A SOMASE testa o primeiro intervalo (B2:B6) e soma o terceiro (C2:C6) só nas linhas aprovadas. 2) O critério \"&gt;=5\" inclui o próprio 5: passam os prazos 5, 8 e 5 (linhas 3, 4 e 5). 3) Somam-se os custos dessas linhas: 200 + 300 + 400 = 900. Os distratores: 300 é quem leu \"&gt;5\" e esqueceu o igual (só o 8); 600 é quem somou só os prazos iguais a 5 (200 + 400); 1500 é a soma de todos os custos, como se não houvesse critério; 18 é a soma dos próprios prazos aprovados (5 + 8 + 5), erro de quem acha que a função soma o intervalo testado mesmo com o terceiro argumento informado.",
+   "fonte": "Suporte Microsoft – Função SOMASE"
+  },
+  {
+   "id": "i03-q2",
+   "sub": "CONT.NÚM x CONT.VALORES",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "No MS-Excel 2016, as células A1 a A6 contêm, nessa ordem: 12, o texto doze, 0, -4, nada (célula vazia) e o valor lógico VERDADEIRO. O resultado de <code>=CONT.VALORES(A1:A6)-CONT.NÚM(A1:A6)</code> será",
+   "alternativas": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correta": 2,
+   "explicacao": "1) CONT.VALORES conta as células não vazias, de qualquer tipo: 12, doze, 0, -4 e VERDADEIRO = 5. 2) CONT.NÚM, aplicada a um intervalo, conta só números, inclusive zero e negativos, e ignora texto, vazias e valores lógicos: 12, 0 e -4 = 3. 3) 5 − 3 = 2. Os distratores vêm de erros clássicos: 1 é quem acha que CONT.NÚM conta VERDADEIRO (5 − 4); 3 é quem conta a célula vazia em CONT.VALORES (6 − 3); 4 é quem inventa restrição de sinal e conta só o 12 como número (5 − 1); 0 é quem trata CONT.VALORES como se contasse apenas números, igual a CONT.NÚM.",
+   "fonte": "Suporte Microsoft – Funções CONT.NÚM e CONT.VALORES"
+  },
+  {
+   "id": "i03-q3",
+   "sub": "MAIOR e MENOR (argumento k)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-Excel 2016, as células C2:C7 contêm 15, 40, 25, 50, 10 e 30. Um engenheiro quer que D1 exiba o segundo maior valor desse intervalo, isto é, 40. A fórmula correta para D1 é",
+   "alternativas": [
+    "<code>=MAIOR(C2:C7)</code>",
+    "<code>=MENOR(C2:C7;2)</code>",
+    "<code>=MAIOR(C2:C7;40)</code>",
+    "<code>=MÁXIMO(C2:C7;2)</code>",
+    "<code>=MAIOR(C2:C7;2)</code>"
+   ],
+   "correta": 4,
+   "explicacao": "MAIOR(matriz; k) devolve o k-ésimo maior valor, e k é a <b>posição</b> no ranking. Em ordem decrescente: 50, 40, 30, 25, 15, 10; a posição 2 é 40, logo <code>=MAIOR(C2:C7;2)</code>. Os distratores: <code>=MAIOR(C2:C7)</code> omite o k, que é obrigatório, e o Excel nem aceita a fórmula; <code>=MENOR(C2:C7;2)</code> troca a função e devolve o segundo menor, 15; <code>=MAIOR(C2:C7;40)</code> usa o valor procurado como k, mas não existe 40ª posição em 6 células, o que gera erro (#NÚM!); <code>=MÁXIMO(C2:C7;2)</code> não tem argumento de posição: o 2 vira só mais um número na comparação, e o resultado é 50.",
+   "fonte": "Suporte Microsoft – Funções MAIOR, MENOR e MÁXIMO"
+  },
+  {
+   "id": "i03-q4",
+   "sub": "SE aninhado",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-Excel 2016, a célula B2 contém o valor 9 e a célula C2 contém a fórmula <code>=SE(B2&gt;=5;\"Regular\";SE(B2&gt;=8;\"Bom\";\"Ruim\"))</code>. O conteúdo exibido em C2 será",
+   "alternativas": [
+    "Regular",
+    "Bom",
+    "Ruim",
+    "VERDADEIRO",
+    "#VALOR!"
+   ],
+   "correta": 0,
+   "explicacao": "O SE aninhado é lido de fora para dentro e <b>para no primeiro teste verdadeiro</b>. 1) Primeiro teste: 9 &gt;= 5 é verdadeiro, então a fórmula devolve imediatamente \"Regular\". 2) O SE interno, que fica no ramo falso, nem chega a ser avaliado. Por isso a resposta é Regular, mesmo que 9 também satisfaça B2 &gt;= 8. O distrator Bom é a isca de quem procura o teste \"mais adequado\" ao valor em vez de seguir a ordem; quem monta faixas de nota precisa começar pelo limite mais alto (&gt;=8 antes de &gt;=5). Ruim seria o resultado se todos os testes fossem falsos; VERDADEIRO é o resultado do teste lógico, não o valor devolvido; e não há erro de tipo (#VALOR!), pois B2 é número e a sintaxe está correta.",
+   "fonte": "Suporte Microsoft – Função SE (fórmulas aninhadas)"
+  },
+  {
+   "id": "i03-q5",
+   "sub": "PROCV com correspondência aproximada",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "No MS-Excel 2016, em sua configuração padrão, uma tabela de taxas de vistoria por área construída ocupa A2:B6. Na coluna A, em ordem crescente, estão as áreas mínimas 0, 50, 100, 200 e 500 (m²); na coluna B, as taxas correspondentes 10, 15, 20, 30 e 40 (reais). Em D2 foi digitada a fórmula <code>=PROCV(180;A2:B6;2)</code>. O valor exibido em D2 será",
+   "alternativas": [
+    "10",
+    "20",
+    "30",
+    "40",
+    "#N/D"
+   ],
+   "correta": 1,
+   "explicacao": "1) O PROCV foi escrito sem o 4º argumento (procurar_intervalo). Nesse caso o padrão é a correspondência <b>aproximada</b>. 2) Na busca aproximada, com a 1ª coluna em ordem crescente, o Excel devolve a linha do <b>maior valor que não ultrapassa</b> o procurado. 3) 180 não existe na coluna A; o maior valor menor ou igual a 180 é 100 (linha 4). 4) Na coluna 2 dessa linha está 20. Os distratores: 30 é quem \"arredonda para cima\" e pega a faixa de 200; 10 é quem acha que, sem encontrar o valor, o PROCV devolve a primeira linha; 40 é quem pega a última linha da tabela; #N/D só apareceria com o 4º argumento FALSO (correspondência exata), pois 180 não está na lista.",
+   "fonte": "Suporte Microsoft – Função PROCV"
+  },
+  {
+   "id": "i03-q6",
+   "sub": "referências mistas ao copiar",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "No MS-Excel 2016, A2 = 10, A3 = 30, B1 = 2 e C1 = 4; as demais células estão vazias. A célula B2 contém <code>=&#36;A2*B&#36;1</code> e é copiada para C3. O valor exibido em C3 será",
+   "alternativas": [
+    "20",
+    "40",
+    "60",
+    "120",
+    "0"
+   ],
+   "correta": 3,
+   "explicacao": "O &#36; trava apenas o que vem logo depois dele. De B2 para C3 a fórmula anda 1 coluna e 1 linha. 1) Em <code>&#36;A2</code> a coluna A está travada e a linha é relativa: vira <code>&#36;A3</code>. 2) Em <code>B&#36;1</code> a linha 1 está travada e a coluna é relativa: vira <code>C&#36;1</code>. 3) C3 = A3 × C1 = 30 × 4 = 120. Os distratores: 20 é quem acha que o &#36; trava a referência inteira e mantém A2 × B1; 60 é quem move a linha mas mantém a coluna B (A3 × B1); 40 é quem move a coluna mas mantém a linha 2 (A2 × C1); 0 é quem ignora os &#36; e desloca tudo, chegando a B3 × C2, duas células vazias.",
+   "fonte": "Suporte Microsoft – Alternar entre referências relativas, absolutas e mistas"
+  },
+  {
+   "id": "i03-q7",
+   "sub": "aritmética de horas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-Excel 2016, a célula A1 exibe 7:45, horário de início de uma concretagem. Um técnico quer que B1 exiba o horário 1 hora e 30 minutos depois, ou seja, 9:15, com B1 no formato de hora. A fórmula correta para B1 é",
+   "alternativas": [
+    "<code>=A1+1,5</code>",
+    "<code>=A1+1,30</code>",
+    "<code>=A1+90</code>",
+    "<code>=A1+\"1:30\"</code>",
+    "<code>=A1+5400</code>"
+   ],
+   "correta": 3,
+   "explicacao": "No Excel, hora é fração do dia: 1 = 24 h. 1) O texto \"1:30\", usado numa conta, é convertido em 1 h 30 min (0,0625 do dia); somado a 7:45 resulta 9:15. 2) Os números puros são lidos como <b>dias</b>: <code>+1,5</code> soma um dia e meio (36 h), e B1 mostraria 19:45; <code>+1,30</code> soma 1,3 dia (31 h 12 min), e B1 mostraria 14:57; <code>+90</code> soma 90 dias e <code>+5400</code> soma 5.400 dias, e nos dois casos o relógio continua mostrando 7:45. Os distratores representam o erro de achar que o Excel entende 1,5 como \"uma hora e meia\", 1,30 como \"uma e trinta\", 90 como minutos e 5400 como segundos. Alternativa equivalente à correta seria <code>=A1+TEMPO(1;30;0)</code>.",
+   "fonte": "Suporte Microsoft – Adicionar ou subtrair tempo; Função TEMPO"
+  },
+  {
+   "id": "i03-q8",
+   "sub": "operador = x EXATO",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-Excel 2016, em sua configuração padrão, a fórmula <code>=A1=B1</code> exibe VERDADEIRO e a fórmula <code>=EXATO(A1;B1)</code> exibe FALSO. Os conteúdos de A1 e B1 podem ser, respectivamente,",
+   "alternativas": [
+    "Viga e Vigas",
+    "Laje e Laje",
+    "Viga e VIGA",
+    "0,1 formatado como 10% e 0,1",
+    "Viga e Viga seguido de um espaço"
+   ],
+   "correta": 2,
+   "explicacao": "O operador = compara textos <b>sem</b> diferenciar maiúsculas de minúsculas; EXATO diferencia maiúsculas e minúsculas, mas ignora a formatação. 1) Viga e VIGA: = dá VERDADEIRO (mesmas letras) e EXATO dá FALSO (caixa diferente). É o único par que produz o resultado pedido. Os distratores: Laje e Laje são idênticos, e as duas fórmulas dão VERDADEIRO; 0,1 exibido como 10% e 0,1 são o mesmo valor, com formatação diferente, e as duas fórmulas dão VERDADEIRO, pois EXATO ignora formato; Viga e Vigas, bem como Viga e \"Viga \" (com espaço no fim), são textos diferentes para qualquer comparação, e as duas fórmulas dão FALSO.",
+   "fonte": "Suporte Microsoft – Função EXATO; Operadores de cálculo"
+  },
+  {
+   "id": "i03-q9",
+   "sub": "sinal de menos antes da função",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-Excel 2016, as células A1, A2, A3 e A4 contêm, respectivamente, 6, -2, 3 e -1. O valor exibido pela fórmula <code>=-SOMA(A1:A4)</code> será",
+   "alternativas": [
+    "6",
+    "-6",
+    "12",
+    "-12",
+    "9"
+   ],
+   "correta": 1,
+   "explicacao": "1) Primeiro o Excel calcula a função: SOMA(A1:A4) = 6 + (−2) + 3 + (−1) = 6. 2) O sinal de menos à esquerda é o operador de negação, que inverte o resultado: −6. Os distratores: 6 é a soma sem aplicar a negação (quem lê o \"=-\" como simples início de fórmula); 12 é a soma dos valores absolutos (6 + 2 + 3 + 1), como se os sinais das células não contassem; −12 é a negação dessa soma errada; 9 é a soma só dos positivos (6 + 3), de quem acha que o menos à frente \"descarta\" os negativos. Lembre: a negação inverte o resultado inteiro da função, não cada parcela de um jeito diferente.",
+   "fonte": "Suporte Microsoft – Operadores de cálculo e precedência; Função SOMA"
+  },
+  {
+   "id": "i03-q10",
+   "sub": "precedência e concatenação &",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "No MS-Excel 2016, em sua configuração padrão, uma célula recebe a fórmula <code>=\"Lote \"&amp;2+3</code>. O conteúdo exibido nessa célula será",
+   "alternativas": [
+    "Lote 23",
+    "Lote 2+3",
+    "#VALOR!",
+    "#NOME?",
+    "Lote 5"
+   ],
+   "correta": 4,
+   "explicacao": "Na precedência do Excel, os operadores aritméticos (+ e −) são calculados <b>antes</b> da concatenação (&amp;); depois do &amp; só vêm os operadores de comparação (=, &lt;, &gt;...). 1) Primeiro 2 + 3 = 5. 2) Depois \"Lote \" &amp; 5 = Lote 5 (o número vira texto ao ser concatenado). Os distratores: Lote 23 é de quem trata o + como se também juntasse textos; #VALOR! é de quem faz o &amp; primeiro, obtendo \"Lote 2\", e depois tenta somar texto com 3; Lote 2+3 é de quem acha que a conta não é feita fora das aspas; #NOME? apareceria se houvesse texto sem aspas ou função com nome errado, o que não é o caso.",
+   "fonte": "Suporte Microsoft – Operadores de cálculo e precedência no Excel"
+  },
+  {
+   "id": "i03-q11",
+   "sub": "valores de erro",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No MS-Excel 2016, em português, um usuário digitou <code>=SOMAR(A1:A5)</code>, escrevendo errado o nome da função SOMA. O valor de erro exibido na célula será",
+   "alternativas": [
+    "#NOME?",
+    "#VALOR!",
+    "#REF!",
+    "#N/D",
+    "#DIV/0!"
+   ],
+   "correta": 0,
+   "explicacao": "O erro <code>#NOME?</code> aparece quando o Excel não reconhece um nome na fórmula: função escrita errado (SOMAR em vez de SOMA), nome de intervalo inexistente ou texto digitado sem aspas. Os outros erros têm causas diferentes: <code>#VALOR!</code> indica argumento de tipo errado, como somar texto com número pelo operador +; <code>#REF!</code> indica referência inválida, em geral porque a célula referida foi excluída; <code>#N/D</code> indica valor não disponível, típico do PROCV com correspondência exata que não encontra o procurado; <code>#DIV/0!</code> indica divisão por zero ou por célula vazia. Associe cada erro à sua causa: é assim que a banca monta os distratores.",
+   "fonte": "Suporte Microsoft – Como corrigir um erro #NOME?"
+  },
+  {
+   "id": "i03-q12",
+   "sub": "Classificar (linhas andam juntas)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-Excel 2016, A2:A6 contêm Aço, Tela, Brita, Prego e Cal, e B2:B6 contêm 12, 5, 8, 3 e 6, nessa ordem. Com A1:B6 selecionado (linha 1 de cabeçalho), aplica-se Dados &gt; Classificar pela coluna A, de Z a A. Após isso, B3 exibirá",
+   "alternativas": [
+    "5",
+    "3",
+    "8",
+    "6",
+    "12"
+   ],
+   "correta": 1,
+   "explicacao": "1) Com o intervalo inteiro selecionado, Classificar move cada <b>linha completa</b>: o número da coluna B acompanha o seu material. 2) De Z a A: Tela, Prego, Cal, Brita, Aço. 3) Ocupam as linhas 2 a 6, nessa ordem: Tela (5) na linha 2, Prego (3) na linha 3. Logo B3 = 3. Os distratores: 5 é o valor original de B3, de quem acha que só a coluna A muda de lugar e os números ficam parados; 8 é o que B3 teria na ordem de A a Z (Aço, Brita, Cal…); 6 é o Cal, que ficou na linha 4, e 12 é o Aço, que foi para a linha 6: ambos vêm de erro ao contar as posições.",
+   "fonte": "Suporte Microsoft – Classificar dados em um intervalo ou tabela"
+  },
+  {
+   "id": "i03-q13",
+   "sub": "seleção com Ctrl e barra de status",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No MS-Excel 2016, em sua configuração padrão, um usuário quer selecionar as células B2, D5 e F8, que não são vizinhas, e ver um resumo dos valores na barra de status. Ele deve manter pressionada a tecla ___ ao clicar, e a barra exibirá ___.",
+   "alternativas": [
+    "Shift; Média, Contagem e Soma",
+    "Ctrl; Média, Contagem e Soma",
+    "Ctrl; Mínimo, Máximo e Soma",
+    "Alt; somente a Soma",
+    "Shift; Contagem e Soma"
+   ],
+   "correta": 1,
+   "explicacao": "1) <b>Ctrl+clique</b> acrescenta células à seleção sem desfazer as anteriores, permitindo selecionar células não adjacentes. Shift+clique estende a seleção em bloco retangular, da célula ativa até a clicada, e por isso pegaria todo o intervalo B2:F8. Alt não serve para seleção (aciona as teclas de atalho da faixa de opções). 2) Por padrão, com mais de uma célula numérica selecionada, a barra de status mostra <b>Média, Contagem e Soma</b>. Mínimo, Máximo e Contagem Numérica existem, mas vêm desmarcados e precisam ser ativados com o botão direito na barra de status. Os distratores combinam a tecla errada (Shift, Alt) com listas incompletas ou com itens que não aparecem por padrão.",
+   "fonte": "Suporte Microsoft – Exibir dados de resumo na barra de status"
+  },
+  {
+   "id": "i03-q14",
+   "sub": "extensões e macros",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um engenheiro gravou uma macro em uma pasta de trabalho do MS-Excel 2016 e quer salvá-la no formato Pasta de Trabalho Habilitada para Macro do Excel, sem perder a macro. A extensão desse formato é",
+   "alternativas": [
+    ".xlsm",
+    ".xlsx",
+    ".xltx",
+    ".xltm",
+    ".csv"
+   ],
+   "correta": 0,
+   "explicacao": "A extensão <code>.xlsm</code> corresponde à Pasta de Trabalho Habilitada para Macro do Excel (o \"m\" final indica macro). Os distratores: <code>.xlsx</code> é a pasta de trabalho padrão, que <b>não</b> guarda código de macro (o Excel avisa que a macro será perdida); <code>.xltx</code> é modelo sem macro; <code>.xltm</code> é o Modelo Habilitado para Macro, que guarda macro mas é um modelo, não a pasta de trabalho pedida; <code>.csv</code> é texto separado por vírgulas (ou ponto e vírgula), que salva só os valores da planilha ativa, sem fórmulas de outras abas, formatação ou macros. A macro pode ser gravada em Exibir &gt; Macros &gt; Gravar Macro ou pela guia Desenvolvedor.",
+   "fonte": "Suporte Microsoft – Formatos de arquivo com suporte no Excel"
+  },
+  {
+   "id": "i03-q15",
+   "sub": "impressão (imprimir títulos)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-Excel 2016, em sua configuração padrão, uma planilha de orçamento ocupa várias páginas impressas, e o engenheiro quer que a linha 1, com os títulos das colunas, saia no topo de todas as páginas. A guia e o comando a usar são, correta e respectivamente,",
+   "alternativas": [
+    "Exibir e Congelar Painéis",
+    "Layout da Página e Área de Impressão",
+    "Inserir e Cabeçalho e Rodapé",
+    "Layout da Página e Quebras",
+    "Layout da Página e Imprimir Títulos"
+   ],
+   "correta": 4,
+   "explicacao": "Em Layout da Página, grupo Configurar Página, o comando <b>Imprimir Títulos</b> abre a caixa em que se informa \"Linhas a repetir na parte superior\" (por exemplo, &#36;1:&#36;1); essas linhas saem impressas no topo de cada página. Os distratores: Congelar Painéis (guia Exibir) mantém a linha visível na <b>tela</b> ao rolar, mas não afeta a impressão, que é a confusão mais comum; Área de Impressão define qual intervalo será impresso; Quebras insere ou remove quebras de página manuais; Cabeçalho e Rodapé insere texto fixo, número de página e data nas margens, mas não repete linhas da planilha.",
+   "fonte": "Suporte Microsoft – Imprimir linhas com títulos de coluna em todas as páginas"
+  },
+  {
+   "id": "i03-q16",
+   "sub": "SOMASES (ordem dos argumentos)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "No MS-Excel 2016, em uma planilha de compras, A2:A9 contêm o tipo de material, B2:B9 a quantidade e C2:C9 o valor de cada compra. Deseja-se somar os valores das compras cujo material seja Concreto e cuja quantidade seja maior ou igual a 10. A fórmula correta é",
+   "alternativas": [
+    "<code>=SOMASES(A2:A9;\"Concreto\";B2:B9;\"&gt;=10\";C2:C9)</code>",
+    "<code>=SOMASES(C2:C9;A2:A9;\"Concreto\";B2:B9;\"&gt;=10\")</code>",
+    "<code>=SOMASES(C2:C9;A2:A9;\"Concreto\";B2:B9;\"&gt;10\")</code>",
+    "<code>=SOMASES(C2:C9;\"Concreto\";A2:A9;\"&gt;=10\";B2:B9)</code>",
+    "<code>=SOMASE(A2:A9;\"Concreto\";C2:C9)+SOMASE(B2:B9;\"&gt;=10\";C2:C9)</code>"
+   ],
+   "correta": 1,
+   "explicacao": "Na SOMASES a ordem é: intervalo_soma primeiro, depois pares (intervalo_critérios; critério). 1) Intervalo da soma: C2:C9. 2) Par 1: A2:A9 com \"Concreto\". 3) Par 2: B2:B9 com \"&gt;=10\". Só soma as linhas que atendem aos dois critérios ao mesmo tempo. Os distratores: a fórmula que começa por A2:A9 e termina em C2:C9 usa a ordem da SOMASE (soma no fim), erro mais cobrado; a que usa \"&gt;10\" exclui as compras de exatamente 10 unidades; a que põe o critério antes do intervalo inverte cada par; a soma de duas SOMASE junta as compras de Concreto com as de quantidade &gt;= 10 e conta duas vezes as que atendem a ambos, ou seja, faz um \"OU\" somado, e não um \"E\".",
+   "fonte": "Suporte Microsoft – Função SOMASES"
+  },
+  {
+   "id": "i03-q17",
+   "sub": "intervalo (:) x união (;)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No MS-Excel 2016, as células A1, A2, A3, A4 e A5 contêm 10, 20, 30, 40 e 50, respectivamente. O valor exibido pela fórmula <code>=SOMA(A1:A3;A5)</code> será",
+   "alternativas": [
+    "150",
+    "90",
+    "110",
+    "60",
+    "80"
+   ],
+   "correta": 2,
+   "explicacao": "Dois-pontos (:) define um <b>intervalo</b> contínuo; ponto e vírgula (;) separa argumentos, juntando referências avulsas. 1) A1:A3 = A1, A2 e A3 = 10 + 20 + 30 = 60. 2) ; A5 acrescenta 50. 3) Total: 60 + 50 = 110. Os distratores: 150 é de quem leu tudo como intervalo A1:A5; 90 é de quem leu A1:A3 como só as duas pontas, A1 e A3 (10 + 30 + 50); 60 é de quem ignorou o argumento depois do ponto e vírgula; 80 é de quem somou só A3 e A5. Lembre que <code>A1:B3</code> tem 6 células (2 colunas × 3 linhas), enquanto <code>A1;B3</code> são só 2.",
+   "fonte": "Suporte Microsoft – Operadores de cálculo (operadores de referência)"
+  },
+  {
+   "id": "i03-q18",
+   "sub": "tipos de gráfico",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No MS-Excel 2016, um engenheiro tem uma única série de dados com o custo de cada etapa de uma obra e quer um gráfico que mostre a participação de cada etapa em relação ao custo total. O tipo de gráfico mais indicado é",
+   "alternativas": [
+    "Pizza",
+    "Linhas",
+    "Dispersão (X, Y)",
+    "Radar",
+    "Ações"
+   ],
+   "correta": 0,
+   "explicacao": "O gráfico de <b>Pizza</b> mostra o tamanho de cada item de uma série de dados proporcional à soma dos itens: cada fatia é a fração do todo, exatamente a participação de cada etapa no custo total. Ele é indicado quando há uma só série, valores positivos e poucas categorias. Os distratores: Linhas mostra evolução ao longo do tempo ou de categorias ordenadas; Dispersão (X, Y) relaciona dois conjuntos de valores numéricos, como resistência do concreto × idade; Radar compara várias séries em eixos que partem de um centro; Ações (alta-baixa-fechamento) é próprio de cotações e exige colunas de dados em ordem específica.",
+   "fonte": "Suporte Microsoft – Tipos de gráficos disponíveis no Office"
+  },
+  {
+   "id": "i03-q19",
+   "sub": "SE com OU",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-Excel 2016, em sua configuração padrão, A1 contém 5 e B1 contém 5. A célula C1 recebe <code>=SE(OU(A1&gt;=6;B1&gt;=5);\"Liberado\";\"Refazer\")</code>. O conteúdo exibido em C1 será",
+   "alternativas": [
+    "Refazer",
+    "VERDADEIRO",
+    "FALSO",
+    "Liberado",
+    "#VALOR!"
+   ],
+   "correta": 3,
+   "explicacao": "1) Avalie cada teste do OU: A1&gt;=6 é 5&gt;=6, FALSO; B1&gt;=5 é 5&gt;=5, VERDADEIRO (o &gt;= inclui o próprio limite). 2) OU devolve VERDADEIRO quando pelo menos um teste é verdadeiro, então o teste do SE é VERDADEIRO. 3) O SE mostra o 2º argumento: Liberado. Os distratores: Refazer é de quem lê &gt;= como &gt; ou troca OU por E (que exigiria os dois testes verdadeiros); VERDADEIRO e FALSO são de quem esquece que o SE devolve os textos indicados, e não o resultado lógico do teste; #VALOR! não ocorre, pois todos os argumentos são válidos.",
+   "fonte": "Suporte Microsoft – Funções SE e OU"
+  },
+  {
+   "id": "i03-q20",
+   "sub": "alça de preenchimento",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-Excel 2016, em sua configuração padrão, A1 contém 2 e A2 contém 5. O usuário seleciona A1:A2 e, sem pressionar nenhuma tecla, arrasta a alça de preenchimento até a célula A5. O valor exibido em A5 será",
+   "alternativas": [
+    "5",
+    "8",
+    "11",
+    "17",
+    "14"
+   ],
+   "correta": 4,
+   "explicacao": "1) Com duas células numéricas selecionadas, a alça de preenchimento entende uma sequência e repete a diferença entre elas: 5 − 2 = 3. 2) A3 = 8, A4 = 11, A5 = 14. Os distratores: 5 é de quem acha que o arraste apenas copia o último valor (isso acontece quando só uma célula numérica está selecionada); 8 e 11 são os valores de A3 e A4, de quem conta errado as células preenchidas; 17 seria o valor de A6, de quem avança uma célula a mais.",
+   "fonte": "Suporte Microsoft – Preencher dados automaticamente nas células da planilha"
+  },
+  {
+   "id": "i03-q21",
+   "sub": "INT x TRUNCAR",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "No MS-Excel 2016, em sua configuração padrão, uma célula recebe a fórmula <code>=INT(-3,7)+TRUNCAR(-3,7)</code>. O valor exibido será",
+   "alternativas": [
+    "-6",
+    "-8",
+    "-7,4",
+    "-4",
+    "-7"
+   ],
+   "correta": 4,
+   "explicacao": "1) INT arredonda para baixo, até o inteiro menor ou igual ao número: INT(-3,7) = -4 (para negativos, \"para baixo\" é afastar do zero). 2) TRUNCAR apenas corta a parte decimal: TRUNCAR(-3,7) = -3. 3) -4 + (-3) = -7. Os distratores: -6 é de quem acha que INT também só corta as decimais (-3 + -3); -8 é de quem acha que TRUNCAR também arredonda para baixo (-4 + -4); -7,4 é de quem soma os números sem aplicar as funções; -4 é de quem calcula só a INT. Para números positivos as duas funções dão o mesmo resultado; a diferença só aparece abaixo de zero.",
+   "fonte": "Suporte Microsoft – Funções INT e TRUNCAR"
+  },
+  {
+   "id": "i03-q22",
+   "sub": "obtenção de dados externos",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um engenheiro quer trazer para uma planilha do MS-Excel 2016 uma tabela publicada em uma página da Web e outra guardada em um banco de dados do Access, podendo atualizá-las depois. Os comandos de obtenção de dados externos ficam na guia",
+   "alternativas": [
+    "Inserir",
+    "Exibir",
+    "Revisão",
+    "Dados",
+    "Fórmulas"
+   ],
+   "correta": 3,
+   "explicacao": "A guia Dados reúne os comandos de obtenção de dados externos (da Web, do Access, de arquivo de texto e de outras fontes), além de Atualizar Tudo, Classificar e Filtrar. Os distratores: Inserir cuida de tabelas, gráficos, imagens e cabeçalho/rodapé, mas não importa dados de fontes externas; Exibir controla modos de exibição, zoom e congelar painéis; Revisão traz ortografia, comentários e proteção; Fórmulas traz a biblioteca de funções e a auditoria de fórmulas.",
+   "fonte": "Suporte Microsoft – Importar ou exportar arquivos de texto; Conectar-se a uma fonte de dados externa"
+  }
+ ]
+}

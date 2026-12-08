@@ -1,0 +1,761 @@
+{
+ "id": "p06",
+ "materia": "pt",
+ "titulo": "Concordância verbal e nominal",
+ "resumo": [
+  "<b>Regra geral do verbo</b>: concorda em número e pessoa com o <b>núcleo do sujeito</b>, esteja o sujeito antes ou depois do verbo. Existir, ocorrer, acontecer, surgir, chegar, faltar, restar e bastar têm sujeito: \"<b>Surgiram</b> dúvidas\", \"<b>Existem</b> muitos projetos\", \"<b>Faltam</b> três laudos\".",
+  "<b>Núcleo distante</b>: termo com preposição não é núcleo. \"O <b>custo</b> das obras <b>subiu</b>\"; \"<b>Um</b> dos fiscais <b>chegou</b>\". <b>Sujeito composto</b> antes do verbo pede plural (\"A chuva e o vento <b>derrubaram</b> o muro\"); depois do verbo, plural ou concordância com o núcleo mais próximo.",
+  "<b>Verbos sem sujeito ficam na 3ª pessoa do singular</b>: haver (existir ou tempo decorrido), fazer (tempo decorrido) e fenômenos da natureza. O auxiliar acompanha: \"<b>Havia</b> vagas\", \"<b>Deve haver</b> soluções\", \"<b>Faz</b> dois anos\", \"<b>Vai fazer</b> cinco anos\". Em sentido figurado, o verbo de fenômeno tem sujeito e concorda: \"<b>Choveram</b> reclamações\". Existir varia (\"<b>Devem existir</b> soluções\"); haver como auxiliar também (\"Eles <b>haviam</b> chegado\").",
+  "<b>Verbo + se</b>: sem preposição, é voz passiva e o verbo concorda com o sujeito (\"<b>Vendem-se</b> casas\" = casas são vendidas). Com preposição, o sujeito é indeterminado e o verbo fica no singular (\"<b>Precisa-se</b> de pedreiros\", \"<b>Trata-se</b> de obras antigas\").",
+  "<b>Sujeito oracional</b> (uma oração inteira): verbo na 3ª pessoa do singular. \"<b>Falta</b> aprovar os projetos\"; \"<b>Constatou-se</b> que as vigas cediam\". Em <b>locução verbal</b>, só o primeiro verbo se flexiona: \"Os muros <b>parecem estar</b> prontos\".",
+  "<b>Expressões de quantidade</b>: \"a maioria dos\", \"grande parte dos\", \"metade dos\" aceitam singular ou plural (a VUNESP costuma dar o singular como certo); coletivo pede singular (seguido de \"de + plural\", a norma tolera o plural, mas o singular é o mais seguro); \"mais de um\" pede singular (plural só com reciprocidade ou expressão repetida); \"um dos que\" pede plural no uso predominante. <b>Percentual</b>: concorda com o número ou com o termo que vem depois dele; com artigo ou pronome antes, só com o número (\"<b>os 30%</b> restantes <b>serão</b> pagos\"). <b>Fração</b>: concorda com o numerador.",
+  "<b>Verbo ser</b> concorda com o predicativo em horas, datas e distâncias (\"<b>É</b> uma hora\", \"<b>São</b> duas horas\", \"Hoje <b>são</b> 10 de julho\" ou \"Hoje <b>é</b> 10 de julho\" (dia subentendido), \"Hoje <b>é dia</b> 10\") e quando o sujeito é tudo, isto, isso ou aquilo (\"Tudo <b>são</b> flores\"). Com \"é muito\", \"é pouco\", \"é mais de\", fica no singular: \"Duas horas <b>é</b> pouco\".",
+  "<b>Casos raros</b>: relativo <b>que</b> → verbo concorda com o antecedente (\"fui eu que <b>fiz</b>\"); <b>quem</b> → 3ª pessoa do singular ou antecedente (\"fui eu quem <b>fez</b>\"). Nome próprio plural: com artigo, plural (\"<b>Os</b> Estados Unidos <b>são</b>\"); sem artigo, singular (\"Minas Gerais <b>é</b>\"). <b>Haja vista</b>: a forma invariável é a recomendada; \"haja visto\" é erro.",
+  "<b>Regra geral do nome</b>: artigo, adjetivo, numeral, pronome e particípio concordam em gênero e número com o substantivo. Na passiva: \"<b>Foram aprovadas</b> as medidas\". Adjetivo depois de vários substantivos: plural ou o mais próximo; antes deles: o mais próximo. <b>É proibido, é necessário, é bom</b>: invariáveis se o substantivo vem sem determinante (\"É proibido entrada\"); concordam se ele vem com artigo (\"É <b>proibida a</b> entrada\").",
+  "<b>Variam</b>: anexo, incluso, obrigado, mesmo, próprio, quite. <b>Nunca variam</b>: menos, alerta, pseudo, a sós, em anexo. <b>Duas caras</b>: meio (meia hora × meio cansada), bastante (bastantes erros × bastante cansadas), só (elas ficaram sós × só elas vieram). <b>Possível</b> acompanha o artigo (\"o mais claras possível\", \"as mais claras possíveis\"). <b>Cor</b>: adjetivo varia (\"paredes brancas\"); substantivo usado como cor não (\"paredes cinza\")."
+ ],
+ "normas": [
+  "Manual de Redação da Presidência da República, 3ª edição (2018) – seção de concordância (verbal e nominal)",
+  "Manual de Comunicação da Secom (Senado Federal) – verbetes \"Concordância verbal\", \"Porcentagem\", \"Anexo\" e \"Haja vista\""
+ ],
+ "licoes": [
+  {
+   "id": "p06-l1",
+   "titulo": "Ache o sujeito: posposto, distante, composto",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "O erro que mais derruba: sujeito depois do verbo",
+     "html": "<p>O candidato lê <b>\"Surgiu novas dúvidas na obra\"</b> e não vê erro. A VUNESP conta com isso.</p><svg viewBox=\"0 0 320 100\"><path d=\"M172 44 C172 18 54 18 54 38\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"54,45 49,36 59,36\" fill=\"currentColor\"/><text x=\"113\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">manda no verbo</text><rect x=\"8\" y=\"46\" width=\"92\" height=\"30\" rx=\"4\" fill=\"none\" stroke=\"currentColor\"/><text x=\"54\" y=\"66\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"currentColor\">Surgiram</text><rect x=\"108\" y=\"46\" width=\"128\" height=\"30\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"172\" y=\"66\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"currentColor\">novas dúvidas</text><text x=\"244\" y=\"66\" font-size=\"13\" fill=\"currentColor\">na obra</text><text x=\"54\" y=\"92\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">verbo no plural</text><text x=\"172\" y=\"92\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">sujeito no plural</text></svg><p>Regra geral: o <b>verbo concorda com o núcleo do sujeito</b> em número e pessoa, esteja o sujeito <b>antes ou depois</b> dele.</p><p>Pergunte ao verbo: <b>\"o que surgiu?\"</b> Novas dúvidas. Plural. Então: <b>surgiram</b> novas dúvidas.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Verbos que a banca põe antes do sujeito",
+     "html": "<p>Estes verbos <b>têm sujeito</b> e costumam vir antes dele: <b>existir, ocorrer, acontecer, surgir, chegar, faltar, restar, bastar</b>.</p><table><thead><tr><th>Errado</th><th>Certo</th></tr></thead><tbody><tr><td>Existe muitos projetos</td><td><b>Existem</b> muitos projetos</td></tr><tr><td>Ocorreu dois acidentes</td><td><b>Ocorreram</b> dois acidentes</td></tr><tr><td>Falta três laudos</td><td><b>Faltam</b> três laudos</td></tr><tr><td>Chegou as plantas</td><td><b>Chegaram</b> as plantas</td></tr></tbody></table><div class=\"callout\"><b>Truque:</b> ponha o sujeito na frente. \"Três laudos <b>faltam</b>.\" O ouvido acusa o erro na hora.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Qual frase respeita a norma-padrão de concordância?",
+     "alternativas": [
+      "Ainda resta algumas dúvidas sobre o projeto.",
+      "Ocorreu, no último mês, dois acidentes no canteiro.",
+      "Chegaram ontem à prefeitura as novas plantas da escola.",
+      "Falta apenas duas assinaturas no contrato."
+     ],
+     "correta": 2,
+     "explicacao": "O que chegou? \"As novas plantas da escola\": sujeito plural depois do verbo, verbo no plural (<b>chegaram</b>). Nas outras, o verbo ficou no singular porque o sujeito veio depois: o certo é \"<b>restam</b> algumas dúvidas\", \"<b>ocorreram</b> dois acidentes\" e \"<b>faltam</b> duas assinaturas\". Ponha o sujeito na frente e o erro aparece: \"duas assinaturas faltam\"."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Núcleo longe do verbo: corte a preposição",
+     "html": "<p>Em <b>\"O custo das obras subiram\"</b>, o verbo foi atrás da palavra mais próxima. Erro.</p><svg viewBox=\"0 0 320 100\"><path d=\"M50 44 C50 16 262 16 262 38\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"262,45 257,36 267,36\" fill=\"currentColor\"/><text x=\"156\" y=\"12\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">concorda</text><rect x=\"8\" y=\"46\" width=\"84\" height=\"30\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"50\" y=\"66\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"currentColor\">O custo</text><rect x=\"100\" y=\"46\" width=\"104\" height=\"30\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"152\" y=\"66\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">das obras</text><line x1=\"108\" y1=\"61\" x2=\"196\" y2=\"61\" stroke=\"currentColor\"/><rect x=\"212\" y=\"46\" width=\"100\" height=\"30\" rx=\"4\" fill=\"none\" stroke=\"currentColor\"/><text x=\"262\" y=\"66\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"currentColor\">subiu</text><text x=\"50\" y=\"92\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">núcleo</text><text x=\"152\" y=\"92\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">preposição: corte</text><text x=\"262\" y=\"92\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">verbo no singular</text></svg><p>O que vem com preposição (<b>de, das, com, para</b>) não é núcleo. Corte e leia: \"O custo <b>subiu</b>\".</p><ul><li>A <b>entrega</b> dos materiais <b>atrasou</b>.</li><li><b>Um</b> dos fiscais <b>chegou</b> cedo.</li><li>Os <b>prazos</b> da obra <b>venceram</b>.</li></ul>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Sujeito composto: dois núcleos",
+     "html": "<p>Dois ou mais núcleos somam: o verbo vai para o <b>plural</b>.</p><table><thead><tr><th>Sujeito</th><th>Verbo</th><th>Exemplo</th></tr></thead><tbody><tr><td>antes do verbo</td><td>plural</td><td>A chuva e o vento <b>derrubaram</b> o muro.</td></tr><tr><td>depois do verbo</td><td>plural ou com o mais próximo</td><td><b>Chegaram</b> (ou chegou) o engenheiro e o mestre.</td></tr><tr><td>com \"eu\"</td><td>nós</td><td>O fiscal e eu <b>vistoriamos</b> a laje.</td></tr></tbody></table><div class=\"callout\">A frase errada da prova tem o sujeito composto <b>antes</b> do verbo e o verbo no singular: \"A chuva e o vento <b>derrubou</b> o muro\".</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Assinale a frase correta quanto à concordância verbal.",
+     "alternativas": [
+      "O aumento dos preços dos insumos preocupam a construtora.",
+      "O cimento e a areia chegou no mesmo caminhão.",
+      "Um dos engenheiros da equipe assinaram o laudo.",
+      "As condições do terreno exigem nova sondagem."
+     ],
+     "correta": 3,
+     "explicacao": "O núcleo é \"condições\" (plural), e \"do terreno\" tem preposição: corte. \"As condições <b>exigem</b>\". Nas demais: o núcleo é \"aumento\", então \"o aumento <b>preocupa</b>\" (o verbo foi atraído por \"preços\" e \"insumos\"); \"o cimento e a areia\" é sujeito composto antes do verbo, então \"<b>chegaram</b>\"; em \"um dos engenheiros\" o núcleo é \"um\", então \"<b>assinou</b>\"."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Expressões de quantidade",
+     "html": "<table><thead><tr><th>Sujeito</th><th>Verbo</th><th>Exemplo</th></tr></thead><tbody><tr><td>a maioria dos, grande parte dos, metade dos</td><td>singular (plural também aceito)</td><td>A maioria dos moradores <b>aprovou</b> a obra.</td></tr><tr><td>coletivo</td><td>singular (com \"de + plural\", o plural é tolerado)</td><td>A equipe <b>chegou</b>.</td></tr><tr><td>mais de um</td><td>singular (plural se houver reciprocidade: se cumprimentaram)</td><td>Mais de um operário <b>faltou</b>.</td></tr><tr><td>um dos que</td><td>plural (uso predominante)</td><td>Foi um dos que mais <b>trabalharam</b>.</td></tr><tr><td>percentual</td><td>com o número ou com o termo seguinte</td><td>30% da verba <b>foi</b> gasta. 30% dos lotes <b>foram</b> vendidos.</td></tr><tr><td>fração</td><td>com o numerador</td><td>Um terço <b>faltou</b>. Dois terços <b>vieram</b>.</td></tr></tbody></table>"
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra",
+     "html": "<p>Molde de toda prova: <b>\"Assinale a alternativa que atende à norma-padrão de concordância.\"</b> Cinco frases sobre o tema do texto, só uma correta, um erro clássico em cada uma das outras.</p><p>Em cada frase:</p><ol><li>Ache o verbo.</li><li>Pergunte \"o que?\" ou \"quem?\" e ache o núcleo do sujeito. Ele pode estar depois do verbo.</li><li>Corte o que vem com preposição e confira o número.</li></ol><div class=\"callout\">A correta costuma trazer <b>sujeito plural depois do verbo, com verbo no plural</b>, ou <b>\"a maioria dos...\" com verbo no singular</b>. Soa estranho, mas está certo.</div>"
+    }
+   ]
+  },
+  {
+   "id": "p06-l2",
+   "titulo": "Haver, fazer e a partícula se",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Haviam fissuras? Não: havia fissuras",
+     "html": "<p>Relatório de vistoria: <b>\"Haviam muitas fissuras na laje\"</b>. Erro clássico.</p><svg viewBox=\"0 0 320 88\"><rect x=\"8\" y=\"10\" width=\"96\" height=\"30\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"56\" y=\"30\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"currentColor\">Havia</text><rect x=\"112\" y=\"10\" width=\"200\" height=\"30\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"212\" y=\"30\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">muitas fissuras na laje</text><text x=\"56\" y=\"58\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">sem sujeito:</text><text x=\"56\" y=\"74\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"currentColor\">singular</text><text x=\"212\" y=\"58\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">não é sujeito:</text><text x=\"212\" y=\"74\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">é o objeto do verbo</text></svg><p><b>Haver</b> com sentido de <b>existir</b> ou de <b>tempo decorrido</b> não tem sujeito. Verbo sem sujeito fica na <b>3ª pessoa do singular</b>: <b>houve</b> atrasos; se <b>houver</b> dúvidas; <b>há</b> dois anos não chove assim.</p><div class=\"callout\"><b>Teste do presente:</b> você diz \"<b>há</b> fissuras\", nunca \"hão fissuras\". Então: havia, houve, haverá.</div>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "O auxiliar também fica no singular",
+     "html": "<p>O verbo sem sujeito passa o singular para o <b>auxiliar</b>. <b>Fazer</b> indicando tempo e verbos de <b>fenômeno da natureza</b> (choveu, ventou) seguem a mesma regra. Em sentido figurado, têm sujeito e concordam: <b>Choveram</b> críticas.</p><table><thead><tr><th>Errado</th><th>Certo</th></tr></thead><tbody><tr><td>Podem haver atrasos</td><td><b>Pode haver</b> atrasos</td></tr><tr><td>Devem haver soluções</td><td><b>Deve haver</b> soluções</td></tr><tr><td>Fazem dois anos</td><td><b>Faz</b> dois anos</td></tr><tr><td>Vão fazer cinco anos</td><td><b>Vai fazer</b> cinco anos</td></tr></tbody></table><div class=\"callout\"><b>Existir tem sujeito</b> e varia: \"<b>Existem</b> soluções\", \"<b>Devem existir</b> soluções\". Trocou haver por existir, ajuste o número.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Em \"Deve haver falhas no projeto\", troque \"haver\" por \"existir\". Como fica na norma-padrão?",
+     "alternativas": [
+      "Deve existir falhas no projeto.",
+      "Devem existir falhas no projeto.",
+      "Devem existirem falhas no projeto.",
+      "Deve existirem falhas no projeto."
+     ],
+     "correta": 1,
+     "explicacao": "\"Existir\" tem sujeito: o que existe? \"Falhas\", plural. Quem concorda é o auxiliar: <b>devem existir</b>. Manter \"deve existir\" é tratar existir como se fosse haver. O verbo principal da locução fica no infinitivo sem flexão, por isso \"existirem\" está errado nas duas opções em que aparece."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Verbo + se: plural ou singular?",
+     "html": "<p>Olhe o termo que vem <b>logo depois</b> do verbo.</p><svg viewBox=\"0 0 320 150\"><rect x=\"100\" y=\"6\" width=\"120\" height=\"28\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"25\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"currentColor\">verbo + SE</text><line x1=\"160\" y1=\"34\" x2=\"160\" y2=\"46\" stroke=\"currentColor\"/><line x1=\"80\" y1=\"46\" x2=\"240\" y2=\"46\" stroke=\"currentColor\"/><line x1=\"80\" y1=\"46\" x2=\"80\" y2=\"56\" stroke=\"currentColor\"/><line x1=\"240\" y1=\"46\" x2=\"240\" y2=\"56\" stroke=\"currentColor\"/><polygon points=\"80,62 75,54 85,54\" fill=\"currentColor\"/><polygon points=\"240,62 235,54 245,54\" fill=\"currentColor\"/><rect x=\"10\" y=\"62\" width=\"140\" height=\"34\" rx=\"4\" fill=\"none\" stroke=\"currentColor\"/><text x=\"80\" y=\"84\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">sem preposição</text><rect x=\"170\" y=\"62\" width=\"140\" height=\"34\" rx=\"4\" fill=\"none\" stroke=\"currentColor\"/><text x=\"240\" y=\"84\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">com preposição</text><line x1=\"80\" y1=\"96\" x2=\"80\" y2=\"106\" stroke=\"currentColor\"/><line x1=\"240\" y1=\"96\" x2=\"240\" y2=\"106\" stroke=\"currentColor\"/><polygon points=\"80,112 75,104 85,104\" fill=\"currentColor\"/><polygon points=\"240,112 235,104 245,104\" fill=\"currentColor\"/><text x=\"80\" y=\"128\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">CONCORDA</text><text x=\"80\" y=\"144\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Vendem-se casas</text><text x=\"240\" y=\"128\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">SINGULAR</text><text x=\"240\" y=\"144\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Precisa-se de pedreiros</text></svg><p><b>Sem preposição</b>: voz passiva, o verbo concorda. Teste: \"<b>Vendem-se</b> casas\" = casas <b>são vendidas</b>. \"<b>Aprovaram-se</b> as contas\" = as contas foram aprovadas.</p><p><b>Com preposição</b>: ninguém sabe quem é o sujeito, verbo no singular. \"<b>Precisa-se</b> de pedreiros.\" \"<b>Trata-se</b> de obras antigas.\"</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Qual frase está de acordo com a norma-padrão?",
+     "alternativas": [
+      "Tratam-se de obras antigas.",
+      "Aluga-se andaimes e betoneiras.",
+      "Precisam-se de pedreiros com experiência.",
+      "Instalaram-se novos hidrantes na escola."
+     ],
+     "correta": 3,
+     "explicacao": "\"Novos hidrantes\" vem sem preposição: é voz passiva (novos hidrantes foram instalados) e o verbo concorda, <b>instalaram-se</b>. Pelo mesmo teste, o certo é \"<b>alugam-se</b> andaimes e betoneiras\" (são alugados). Já \"tratar de\" e \"precisar de\" têm preposição: o verbo fica no singular, \"<b>trata-se</b> de obras\" e \"<b>precisa-se</b> de pedreiros\"."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Sujeito que é oração: verbo no singular",
+     "html": "<p>Quando o sujeito é uma <b>oração inteira</b> (começa com infinitivo ou com \"que\"), o verbo fica na <b>3ª pessoa do singular</b>.</p><table><thead><tr><th>Errado</th><th>Certo</th></tr></thead><tbody><tr><td>Faltam aprovar os projetos</td><td><b>Falta</b> aprovar os projetos</td></tr><tr><td>Bastam conferir as medidas</td><td><b>Basta</b> conferir as medidas</td></tr><tr><td>Constataram-se que as vigas cediam</td><td><b>Constatou-se</b> que as vigas cediam</td></tr></tbody></table><p>O que falta? \"Aprovar os projetos\": uma ação só. Compare: \"<b>Faltam</b> três laudos\".</p><div class=\"callout\"><b>Locução verbal:</b> só o primeiro verbo se flexiona. \"Os muros <b>parecem estar</b> prontos\", nunca \"parecem estarem\".</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Assinale a frase correta.",
+     "alternativas": [
+      "Faltam definir os prazos da licitação.",
+      "Os laudos parecem estarem concluídos.",
+      "Verificaram-se que os prazos venceram.",
+      "Convém revisar os cálculos da fundação."
+     ],
+     "correta": 3,
+     "explicacao": "O que convém? \"Revisar os cálculos da fundação\": o sujeito é uma oração, então o verbo fica no singular, <b>convém</b>. Pelo mesmo motivo, o certo é \"<b>falta</b> definir os prazos\" e \"<b>verificou-se</b> que os prazos venceram\". Em locução verbal só o primeiro verbo se flexiona: \"os laudos <b>parecem estar</b> concluídos\"."
+    },
+    {
+     "t": "dica",
+     "titulo": "VUNESP: a mesma frase em várias versões",
+     "html": "<p>No molde de <b>reescrita</b>, a banca escreve a mesma ideia de vários jeitos e só um concorda certo.</p><table><thead><tr><th>Forma</th><th>Certo</th></tr></thead><tbody><tr><td>ativa</td><td>A prefeitura <b>aprovou</b> as medidas.</td></tr><tr><td>passiva com ser</td><td>As medidas <b>foram aprovadas</b>.</td></tr><tr><td>passiva com se</td><td><b>Aprovaram-se</b> as medidas.</td></tr><tr><td>com haver</td><td><b>Houve</b> medidas aprovadas.</td></tr></tbody></table><div class=\"callout\">Erros plantados: \"Foi <b>aprovado</b> as medidas\", \"<b>Aprovou-se</b> as medidas\", \"<b>Houveram</b> medidas\". Haver só vai ao plural como <b>auxiliar</b>: \"Os fiscais <b>haviam chegado</b>\".</div>"
+    }
+   ]
+  },
+  {
+   "id": "p06-l3",
+   "titulo": "Concordância nominal e verbo ser",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Segue anexo as plantas? Dois erros",
+     "html": "<p>E-mail de obra: <b>\"Segue anexo as plantas\"</b>. O certo: <b>\"Seguem anexas as plantas\"</b>.</p><svg viewBox=\"0 0 320 104\"><path d=\"M256 48 C256 8 52 8 52 42\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"52,49 47,40 57,40\" fill=\"currentColor\"/><path d=\"M256 48 C256 28 148 28 148 42\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"148,49 143,40 153,40\" fill=\"currentColor\"/><rect x=\"8\" y=\"50\" width=\"88\" height=\"30\" rx=\"4\" fill=\"none\" stroke=\"currentColor\"/><text x=\"52\" y=\"70\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"currentColor\">Seguem</text><rect x=\"104\" y=\"50\" width=\"88\" height=\"30\" rx=\"4\" fill=\"none\" stroke=\"currentColor\"/><text x=\"148\" y=\"70\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"currentColor\">anexas</text><rect x=\"200\" y=\"50\" width=\"112\" height=\"30\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"256\" y=\"70\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"currentColor\">as plantas</text><text x=\"52\" y=\"96\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">verbo: plural</text><text x=\"148\" y=\"96\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">feminino plural</text><text x=\"256\" y=\"96\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">substantivo</text></svg><p>Regra geral: <b>artigo, adjetivo, numeral, pronome e particípio</b> concordam em <b>gênero e número</b> com o substantivo.</p><p><b>Um adjetivo, dois substantivos:</b> depois deles, plural ou o mais próximo (\"piso e parede <b>novos</b>\" ou \"<b>nova</b>\"); antes deles, o mais próximo (\"<b>nova</b> parede e piso\").</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "É proibido entrada × é proibida a entrada",
+     "html": "<p>Com <b>é proibido, é necessário, é bom, é preciso, é permitido</b>, veja se o substantivo tem <b>artigo ou outro determinante</b>.</p><table><thead><tr><th>Substantivo</th><th>Expressão</th><th>Exemplo</th></tr></thead><tbody><tr><td>sem determinante</td><td>não varia</td><td>É <b>proibido</b> entrada. É <b>necessário</b> cautela.</td></tr><tr><td>com determinante (a, esta, sua)</td><td>concorda</td><td>É <b>proibida a</b> entrada. É <b>necessária a</b> vistoria.</td></tr></tbody></table><div class=\"callout\">Erro da prova: \"É <b>necessário a</b> vistoria\". Tem o artigo \"a\", então: é <b>necessária</b> a vistoria.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Qual frase está correta quanto à concordância nominal?",
+     "alternativas": [
+      "É proibido a entrada de pessoas sem capacete.",
+      "Foi entregue as chaves do galpão.",
+      "São necessárias novas sondagens no terreno.",
+      "Segue anexo as planilhas de custo."
+     ],
+     "correta": 2,
+     "explicacao": "\"Sondagens\" é feminino plural: verbo e adjetivo acompanham, <b>são necessárias</b>. Nas demais: com o artigo \"a\", o certo é \"é <b>proibida a</b> entrada\"; o particípio concorda com o sujeito, \"<b>foram entregues</b> as chaves\"; e \"anexo\" é adjetivo, \"<b>seguem anexas</b> as planilhas\"."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Quem varia e quem nunca varia",
+     "html": "<table><thead><tr><th>Variam (são adjetivos)</th><th>Nunca variam</th></tr></thead><tbody><tr><td>plantas <b>anexas</b></td><td><b>menos</b> falhas (nunca \"menas\")</td></tr><tr><td>taxas <b>inclusas</b></td><td>vigias <b>alerta</b></td></tr><tr><td>elas <b>mesmas</b>, ela <b>própria</b></td><td><b>pseudo</b>cientistas</td></tr><tr><td>estamos <b>quites</b></td><td>ficaram <b>a sós</b></td></tr><tr><td>ela disse: <b>obrigada</b></td><td>seguem <b>em anexo</b> as plantas</td></tr><tr><td>paredes <b>brancas</b> (cor adjetivo)</td><td>paredes <b>cinza</b>; <b>haja vista</b> os prazos</td></tr></tbody></table><div class=\"callout\"><b>MAPA não muda:</b> <b>M</b>enos, <b>A</b>lerta, <b>P</b>seudo, <b>A</b> sós. \"Em anexo\" e \"haja vista\" também ficam fixos. Alerta invariável é a regra tradicional; alguns gramáticos já aceitam \"alertas\".</div>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Palavras de duas caras",
+     "html": "<table><thead><tr><th>Palavra</th><th>Varia</th><th>Não varia</th></tr></thead><tbody><tr><td>meio</td><td>metade: <b>meia</b> hora</td><td>um pouco: ela está <b>meio</b> cansada</td></tr><tr><td>bastante</td><td>muitos: <b>bastantes</b> erros</td><td>muito: <b>bastante</b> cansadas</td></tr><tr><td>só</td><td>sozinho: elas ficaram <b>sós</b></td><td>somente: <b>só</b> elas vieram</td></tr><tr><td>possível</td><td>as mais claras <b>possíveis</b></td><td>o mais claras <b>possível</b></td></tr></tbody></table><div class=\"callout\"><b>Teste do muito:</b> se a troca der \"muitos\" ou \"muitas\", use \"bastantes\". Muitos erros → <b>bastantes</b> erros. Muito cansadas → <b>bastante</b> cansadas.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Qual frase está correta?",
+     "alternativas": [
+      "A engenheira ficou meia preocupada com o prazo.",
+      "Encontramos bastante erros na planilha.",
+      "Há menas fissuras nesta parede.",
+      "As próprias moradoras pediram a vistoria."
+     ],
+     "correta": 3,
+     "explicacao": "\"Próprio\" é adjetivo e concorda com \"moradoras\": <b>as próprias moradoras</b>. Nas demais: \"meio\" com sentido de \"um pouco\" não varia, \"ficou <b>meio</b> preocupada\"; pelo teste do muito, \"muitos erros\" vira \"<b>bastantes</b> erros\"; e \"menos\" nunca varia, \"<b>menos</b> fissuras\"."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Verbo ser: olhe o que vem depois",
+     "html": "<p>Com <b>ser</b>, muitas vezes quem manda é o <b>predicativo</b>, o termo que vem depois do verbo.</p><table><thead><tr><th>Caso</th><th>Exemplo</th></tr></thead><tbody><tr><td>horas</td><td><b>É</b> uma hora. <b>São</b> duas horas.</td></tr><tr><td>datas</td><td>Hoje <b>são</b> (ou <b>é</b>) 10 de julho. Hoje <b>é dia</b> 10.</td></tr><tr><td>distâncias</td><td>Daqui à obra <b>são</b> 5 quilômetros.</td></tr><tr><td>tudo, isto, isso, aquilo</td><td>Tudo <b>são</b> flores. Aquilo <b>foram</b> gastos inúteis.</td></tr><tr><td>é muito, é pouco</td><td>Duas horas <b>é</b> pouco.</td></tr></tbody></table>"
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar para a prova",
+     "html": "<ol><li>Sujeito plural depois do verbo → plural: <b>surgiram</b> dúvidas, <b>existem</b> projetos.</li><li>Núcleo não tem preposição: o <b>custo</b> das obras <b>subiu</b>; <b>um</b> dos fiscais <b>chegou</b>.</li><li>Haver (existir) e fazer (tempo) → singular, com auxiliar e tudo: <b>deve haver</b>, <b>faz</b> dois anos.</li><li>Se sem preposição concorda (<b>vendem-se</b> casas); com preposição, singular (<b>trata-se</b> de obras).</li><li>Sujeito oração → singular: <b>falta</b> aprovar os projetos.</li><li>Particípio e adjetivo concordam: <b>foram aprovadas</b> as medidas; é <b>necessária a</b> vistoria.</li><li>MAPA não muda; <b>meio</b> cansada, <b>bastantes</b> erros.</li></ol><div class=\"callout\">Na prova, cace primeiro: <b>haver e fazer no plural</b>, <b>verbo com se</b>, <b>sujeito depois do verbo</b> e <b>particípio</b>.</div>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "p06-f1",
+   "frente": "\"Surgiu novas dúvidas\" e \"Existe muitos projetos\": onde está o erro?",
+   "verso": "O sujeito está depois do verbo e é plural: <b>surgiram</b> novas dúvidas; <b>existem</b> muitos projetos. Existir, ocorrer, surgir, chegar, faltar, restar e bastar têm sujeito e concordam com ele."
+  },
+  {
+   "id": "p06-f2",
+   "frente": "\"O custo das obras subiram\": certo ou errado?",
+   "verso": "Errado. O núcleo do sujeito é \"custo\"; \"das obras\" tem preposição e não manda no verbo. Certo: o custo das obras <b>subiu</b>."
+  },
+  {
+   "id": "p06-f3",
+   "frente": "\"Um dos fiscais chegaram\" × \"foi um dos que mais trabalharam\": qual está certa?",
+   "verso": "A segunda. Em \"um dos fiscais\", o núcleo é \"um\": um dos fiscais <b>chegou</b>. Com \"um dos que\", o plural é o uso predominante: um dos que mais <b>trabalharam</b>."
+  },
+  {
+   "id": "p06-f4",
+   "frente": "Corrija: \"Haviam vagas\" e \"Podem haver atrasos\".",
+   "verso": "<b>Havia</b> vagas; <b>pode haver</b> atrasos. Haver com sentido de existir não tem sujeito: fica na 3ª pessoa do singular e passa o singular para o auxiliar."
+  },
+  {
+   "id": "p06-f5",
+   "frente": "Corrija: \"Fazem dois anos\" e \"Vão fazer cinco anos\".",
+   "verso": "<b>Faz</b> dois anos; <b>vai fazer</b> cinco anos. Fazer indicando tempo decorrido não tem sujeito: singular, inclusive no auxiliar."
+  },
+  {
+   "id": "p06-f6",
+   "frente": "Quando o verbo haver pode ir para o plural?",
+   "verso": "Quando é <b>auxiliar</b> de outro verbo (equivale a \"ter\"): \"Os fiscais <b>haviam chegado</b>\". Com sentido de existir ou de tempo decorrido, nunca: \"havia fiscais\", \"há dois anos\"."
+  },
+  {
+   "id": "p06-f7",
+   "frente": "\"Vende-se casas\": certo ou errado? Qual é o teste?",
+   "verso": "Errado. Sem preposição, o \"se\" forma voz passiva e o verbo concorda: <b>vendem-se</b> casas. Teste: dá para dizer \"casas são vendidas\"? Então concorda."
+  },
+  {
+   "id": "p06-f8",
+   "frente": "\"Tratam-se de obras antigas\": certo ou errado?",
+   "verso": "Errado. Verbo + se + preposição: sujeito indeterminado, verbo no singular. <b>Trata-se</b> de obras; <b>precisa-se</b> de pedreiros; <b>assiste-se</b> a mudanças."
+  },
+  {
+   "id": "p06-f9",
+   "frente": "\"Faltam aprovar os projetos\": certo ou errado?",
+   "verso": "Errado. O sujeito é a oração \"aprovar os projetos\", então o verbo fica no singular: <b>falta</b> aprovar os projetos. Mesmo caso: <b>constatou-se</b> que as vigas cediam."
+  },
+  {
+   "id": "p06-f10",
+   "frente": "\"A maioria dos moradores aprovou\" ou \"aprovaram\"?",
+   "verso": "As duas formas são aceitas. O singular concorda com o núcleo \"maioria\" e é o que a VUNESP costuma dar como certo. Vale para \"grande parte dos\" e \"metade dos\"."
+  },
+  {
+   "id": "p06-f11",
+   "frente": "Como o verbo concorda com percentual?",
+   "verso": "Com o número ou com o termo que vem depois dele: 30% da verba <b>foi</b> gasta; 30% dos lotes <b>foram</b> vendidos. Com artigo ou pronome antes, só com o número: <b>os 30%</b> restantes <b>serão</b> pagos."
+  },
+  {
+   "id": "p06-f12",
+   "frente": "\"Fui eu que ___\" e \"fui eu quem ___\" (verbo fazer). Como completar?",
+   "verso": "Com \"que\", o verbo concorda com o antecedente: fui eu que <b>fiz</b>. Com \"quem\", vai para a 3ª pessoa do singular: fui eu quem <b>fez</b> (também se aceita a concordância com o antecedente)."
+  },
+  {
+   "id": "p06-f13",
+   "frente": "Verbo ser: horas, datas e \"tudo ___ flores\". Como concorda?",
+   "verso": "Com o predicativo: <b>é</b> uma hora; <b>são</b> duas horas; hoje <b>são</b> (ou <b>é</b>) 10 de julho; hoje <b>é dia</b> 10; tudo <b>são</b> flores. Exceção: \"duas horas <b>é</b> pouco\" (é muito, é pouco)."
+  },
+  {
+   "id": "p06-f14",
+   "frente": "\"É proibido entrada\" ou \"É proibida a entrada\"?",
+   "verso": "As duas estão certas. Sem artigo, a expressão não varia: é <b>proibido</b> entrada. Com artigo ou outro determinante, concorda: é <b>proibida a</b> entrada. Errado é misturar: \"é proibido a entrada\"."
+  },
+  {
+   "id": "p06-f15",
+   "frente": "Meio e bastante: quando variam?",
+   "verso": "Variam quando acompanham substantivo: <b>meia</b> hora; <b>bastantes</b> erros (= muitos). Não variam quando modificam adjetivo ou verbo: ela está <b>meio</b> cansada; elas estão <b>bastante</b> cansadas."
+  },
+  {
+   "id": "p06-f16",
+   "frente": "Quais palavras nunca variam? E quais sempre concordam?",
+   "verso": "Nunca variam (MAPA): <b>menos, alerta</b> (regra tradicional)<b>, pseudo, a sós</b>, além de \"em anexo\" e \"haja vista\". Sempre concordam: <b>anexo, incluso, obrigado, mesmo, próprio, quite</b>. Ex.: seguem <b>anexas</b> as plantas; estamos <b>quites</b>."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "p06-q1",
+   "texto": "p06-t1",
+   "sub": "haver = existir (troca de verbo)",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "No primeiro parágrafo, lê-se “há buracos a cada esquina”. Assinale a alternativa em que a reescrita desse trecho, com outro verbo ou outra forma verbal, está de acordo com a norma-padrão de concordância.",
+   "alternativas": [
+    "existe buracos a cada esquina",
+    "podem haver buracos a cada esquina",
+    "existem buracos a cada esquina",
+    "costuma existir buracos a cada esquina",
+    "haviam buracos a cada esquina"
+   ],
+   "correta": 2,
+   "explicacao": "“Haver” com sentido de existir é impessoal: não tem sujeito e fica sempre na 3ª pessoa do singular (“há buracos”, “havia buracos”). Já “existir” é pessoal: “buracos” passa a ser o sujeito, posposto, e o verbo vai ao plural: “existem buracos”. Por que as outras falham: 1) “existe buracos” trata existir como se fosse impessoal, o erro mais cobrado pela VUNESP (sujeito plural depois do verbo); 2) “podem haver” flexiona o auxiliar de um verbo impessoal; o certo é “pode haver”; 3) “costuma existir” erra no sentido inverso: com existir, o auxiliar concorda com o sujeito, logo “costumam existir buracos”; 4) “haviam buracos” leva o haver existencial ao plural. Regra prática: troque haver por existir e ajuste o número; troque existir por haver e passe tudo para o singular.",
+   "fonte": "Manual de Comunicação do Senado, “Concordância verbal” (haver impessoal); Bechara, Moderna Gramática Portuguesa, capítulo de concordância"
+  },
+  {
+   "id": "p06-q2",
+   "texto": "p06-t1",
+   "sub": "fazer indicando tempo e auxiliar",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Considere o trecho do segundo parágrafo “Faz anos que os moradores reclamam”. Assinale a alternativa em que a reescrita desse trecho está de acordo com a norma-padrão de concordância.",
+   "alternativas": [
+    "Fazem muitos anos que os moradores reclamam.",
+    "Já vão fazer muitos anos que os moradores reclamam.",
+    "Haviam muitos anos que os moradores reclamavam.",
+    "Já devem haver muitos anos que os moradores reclamam.",
+    "Já deve fazer muitos anos que os moradores reclamam."
+   ],
+   "correta": 4,
+   "explicacao": "“Fazer” e “haver” indicando tempo decorrido são impessoais: ficam na 3ª pessoa do singular, e “anos” não é sujeito, é objeto. Quando um verbo impessoal está numa locução, o auxiliar herda a impessoalidade e também fica no singular: “deve fazer”, “vai fazer”, “deve haver”. Por isso “Já deve fazer muitos anos que os moradores reclamam” é a única correta. Os erros: “Fazem muitos anos” concorda o verbo com “anos”, como se fosse sujeito; “vão fazer” e “devem haver” flexionam o auxiliar, erro típico de quem olha só para o substantivo plural; “Haviam muitos anos” leva ao plural o haver temporal. Macete: se o verbo principal é impessoal, a locução inteira fica no singular.",
+   "fonte": "Manual de Comunicação do Senado, “Concordância verbal” (fazer e haver indicando tempo); Cegalla, Novíssima Gramática da Língua Portuguesa"
+  },
+  {
+   "id": "p06-q3",
+   "texto": "p06-t1",
+   "sub": "voz passiva sintética x índice de indeterminação",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "No terceiro parágrafo, em “vendem-se kits de piso padronizado”, o verbo está no plural. Assinale a alternativa em que o “se” tem a mesma função que nesse trecho e a concordância está de acordo com a norma-padrão.",
+   "alternativas": [
+    "Precisam-se de calceteiros experientes.",
+    "Aluga-se equipamentos de compactação.",
+    "Necessita-se de novos fiscais na regional.",
+    "Executam-se reparos nas calçadas aos sábados.",
+    "Tratam-se de reparos simples e baratos nas vias."
+   ],
+   "correta": 3,
+   "explicacao": "Em “vendem-se kits”, o verbo é transitivo direto e o “se” é pronome apassivador: a frase equivale a “kits são vendidos”, e “kits” é o sujeito paciente, com o qual o verbo concorda. O mesmo ocorre em “Executam-se reparos” (= reparos são executados): mesma função e concordância correta. Os distratores: “Aluga-se equipamentos” tem a mesma função do “se”, mas erra a concordância (equipamentos são alugados → alugam-se). “Necessita-se de novos fiscais” está correta, porém o “se” é índice de indeterminação do sujeito, porque o verbo pede a preposição “de”; por isso não atende ao primeiro pedido do enunciado. “Precisam-se de” e “Tratam-se de” levam ao plural verbos seguidos de preposição: com índice de indeterminação, o verbo fica sempre no singular (precisa-se de, trata-se de). Teste rápido: se dá para virar “são + particípio”, é passiva e concorda.",
+   "fonte": "Manual de Comunicação do Senado, “Concordância verbal” (verbo + se); Bechara, Moderna Gramática Portuguesa"
+  },
+  {
+   "id": "p06-q4",
+   "texto": "p06-t1",
+   "sub": "sujeito posposto e núcleo distante (reescrita)",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Assinale a alternativa em que a alteração feita em trecho do texto mantém a concordância de acordo com a norma-padrão.",
+   "alternativas": [
+    "Percorrerão cerca de quarenta quilômetros as equipes de fiscalização.",
+    "o custo dos reparos, para muitas famílias pobres, pesam mais que a multa.",
+    "Existe, em algumas cidades do interior, soluções conhecidas.",
+    "todas dependem de algo que faltam em quase toda parte: continuidade.",
+    "Nenhuma delas são milagrosas, e todas dependem de continuidade."
+   ],
+   "correta": 0,
+   "explicacao": "Na frase correta, o sujeito “as equipes de fiscalização” foi deslocado para depois do verbo, e “percorrerão” continua no plural, concordando com o núcleo “equipes”. Sujeito posposto não muda a concordância. Os erros: em “o custo dos reparos ... pesam”, o verbo concordou com “reparos”, que está dentro de um termo preposicionado; o núcleo é “custo” (pesa). Em “Existe ... soluções”, o sujeito plural posposto e separado por uma intercalação engana o ouvido: o certo é “Existem soluções”. Em “algo que faltam”, o relativo “que” retoma “algo”, singular, logo “falta”. Em “Nenhuma delas são”, o núcleo é o pronome “nenhuma”, singular; “delas” é só o complemento partitivo, então “Nenhuma delas é milagrosa”. Em todas, a pergunta é a mesma: qual é o núcleo do sujeito?",
+   "fonte": "Bechara, Moderna Gramática Portuguesa; Cunha e Cintra, Nova Gramática do Português Contemporâneo (concordância verbal)"
+  },
+  {
+   "id": "p06-q5",
+   "sub": "sujeito posposto (existir, ocorrer, faltar...)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão.",
+   "alternativas": [
+    "Surgiu dúvidas sobre o traço do concreto.",
+    "Ocorreram dois acidentes no canteiro neste mês.",
+    "Falta ainda três laudos de sondagem do terreno.",
+    "Chegou ontem as telhas encomendadas.",
+    "Restou apenas duas vigas a concretar."
+   ],
+   "correta": 1,
+   "explicacao": "Surgir, ocorrer, faltar, chegar e restar não são impessoais: todos têm sujeito e concordam com ele, mesmo quando o sujeito vem depois do verbo. Para achar o erro, inverta a ordem: “dois acidentes ocorreram” soa natural, por isso “Ocorreram dois acidentes” está correta. Nas demais, a inversão denuncia o erro: “dúvidas surgiu” (certo: surgiram), “três laudos falta” (certo: faltam), “as telhas chegou” (certo: chegaram), “duas vigas restou” (certo: restaram). Esse é o erro mais explorado pela VUNESP em concordância: o candidato lê o verbo antes do sujeito, não encontra o sujeito à esquerda e deixa o verbo no singular. Macete para a prova: sempre que o verbo abrir a frase, pergunte “o que surgiu? o que faltou?” e coloque a resposta antes do verbo.",
+   "fonte": "Bechara, Moderna Gramática Portuguesa (concordância verbal, sujeito posposto)"
+  },
+  {
+   "id": "p06-q6",
+   "sub": "núcleo do sujeito distante do verbo",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Assinale a alternativa em que o verbo concorda corretamente com o núcleo do sujeito, segundo a norma-padrão.",
+   "alternativas": [
+    "O custo das fundações subiram 10% no trimestre.",
+    "A entrega dos blocos atrasaram uma semana.",
+    "Um dos fiscais chegaram atrasados à vistoria.",
+    "O laudo dos engenheiros apontou fissuras na laje.",
+    "A troca das esquadrias exigiram um novo orçamento."
+   ],
+   "correta": 3,
+   "explicacao": "O verbo concorda com o núcleo do sujeito, e o núcleo nunca está dentro de um termo iniciado por preposição. Em “O laudo dos engenheiros apontou”, o núcleo é “laudo”; “dos engenheiros” só especifica qual laudo. Verbo no singular: correto. Nos distratores, o verbo foi atraído pelo substantivo plural mais próximo: “O custo das fundações” → núcleo “custo”, logo “subiu”; “A entrega dos blocos” → “entrega”, logo “atrasou”; “A troca das esquadrias” → “troca”, logo “exigiu”. Em “Um dos fiscais”, o núcleo é o numeral “um”: “Um dos fiscais chegou atrasado”. Técnica: risque mentalmente tudo o que começa com “de, das, dos” e veja o que sobra antes do verbo.",
+   "fonte": "Cunha e Cintra, Nova Gramática do Português Contemporâneo (concordância verbal, regra geral)"
+  },
+  {
+   "id": "p06-q7",
+   "sub": "haver impessoal e seus auxiliares",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Assinale a alternativa em que o emprego do verbo “haver” está de acordo com a norma-padrão de concordância.",
+   "alternativas": [
+    "Podem haver atrasos na entrega do aço.",
+    "Haviam muitas pendências no projeto elétrico do prédio.",
+    "Deve haver erros na planilha de quantitativos.",
+    "Houveram reclamações sobre o barulho da obra.",
+    "Vão haver mudanças no cronograma da obra."
+   ],
+   "correta": 2,
+   "explicacao": "“Haver” no sentido de existir ou acontecer é impessoal: não tem sujeito, e o substantivo que vem depois dele (erros, atrasos, pendências) é objeto direto. Por isso o verbo fica na 3ª pessoa do singular em qualquer tempo: há, havia, houve, haverá. Quando “haver” impessoal é o verbo principal de uma locução, o auxiliar também fica no singular: “deve haver”, “pode haver”, “vai haver”. Assim, “Deve haver erros na planilha” está correta. Os erros: “Podem haver” e “Vão haver” flexionam o auxiliar; “Haviam pendências” e “Houveram reclamações” levam o próprio haver ao plural. Teste útil: troque por “existir”. Se a frase aceita “devem existir erros”, com haver ela fica “deve haver erros”. Atenção: haver como auxiliar de tempo composto (“eles haviam saído”) varia normalmente.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), seção de concordância verbal; Manual de Comunicação do Senado, “Concordância verbal”"
+  },
+  {
+   "id": "p06-q8",
+   "sub": "voz passiva sintética x índice de indeterminação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Assinale a alternativa em que a concordância do verbo acompanhado do pronome “se” está de acordo com a norma-padrão.",
+   "alternativas": [
+    "Vende-se lotes com projeto aprovado.",
+    "Precisam-se de armadores com experiência em lajes.",
+    "Aprovou-se as contas da obra na reunião.",
+    "Trataram-se de problemas de drenagem.",
+    "Contrataram-se dois topógrafos para o serviço."
+   ],
+   "correta": 4,
+   "explicacao": "Há dois casos de verbo com “se”. 1) Verbo transitivo direto + se: voz passiva sintética. O termo que vem depois é o sujeito e o verbo concorda com ele: “Contrataram-se dois topógrafos” = dois topógrafos foram contratados. Correta. 2) Verbo seguido de preposição + se: índice de indeterminação do sujeito. Não há sujeito, e o verbo fica no singular: “Precisa-se de armadores”, “Tratou-se de problemas”. Os distratores: “Vende-se lotes” e “Aprovou-se as contas” esquecem que são passivas (lotes são vendidos → vendem-se; contas foram aprovadas → aprovaram-se). “Precisam-se de” e “Trataram-se de” fazem o contrário: levam ao plural um verbo cujo complemento começa com preposição. Macete: viu preposição depois do verbo com se, singular; não viu, tente a passiva com “ser” e concorde.",
+   "fonte": "Manual de Comunicação do Senado, “Concordância verbal”; Bechara, Moderna Gramática Portuguesa"
+  },
+  {
+   "id": "p06-q9",
+   "sub": "sujeito composto e coletivo",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Considerando as regras de concordância com sujeito composto e com substantivo coletivo, assinale a frase que atende à norma-padrão.",
+   "alternativas": [
+    "O fiscal e eu vistoriamos a obra ontem.",
+    "A chuva e o vento derrubou o tapume.",
+    "A equipe chegaram cedo à obra.",
+    "O mestre de obras e eu conferiram as medidas.",
+    "O engenheiro e o mestre assinou o diário."
+   ],
+   "correta": 0,
+   "explicacao": "Sujeito composto antes do verbo leva o verbo ao plural. Se um dos núcleos é “eu”, a 1ª pessoa prevalece e o verbo vai à 1ª pessoa do plural, porque “o fiscal e eu” equivale a “nós”: “vistoriamos”. Correta. Os erros: “A chuva e o vento derrubou” deixa no singular um verbo com dois núcleos antepostos (certo: derrubaram). “O engenheiro e o mestre assinou” repete o mesmo erro (certo: assinaram). “O mestre de obras e eu conferiram” acerta o plural, mas erra a pessoa: com “eu” no sujeito, o certo é “conferimos”. “A equipe chegaram” erra porque o núcleo é o coletivo “equipe”, singular: “A equipe chegou cedo”. (Quando o coletivo vem seguido de “de + plural”, como em “a equipe de pedreiros”, a norma tolera o plural, mas o singular é o mais seguro.) Lembrete: só o sujeito composto posposto admite concordância com o núcleo mais próximo.",
+   "fonte": "Cunha e Cintra, Nova Gramática do Português Contemporâneo (sujeito composto)"
+  },
+  {
+   "id": "p06-q10",
+   "sub": "partitivo, mais de um, percentual, nome próprio, relativo que",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Frases com expressões de quantidade, nomes próprios e pronome relativo costumam derrubar candidatos. Assinale a única que atende à norma-padrão de concordância verbal.",
+   "alternativas": [
+    "Mais de um fiscal visitaram o canteiro.",
+    "A maioria dos operários chegou antes das sete.",
+    "Os Estados Unidos produz muito aço.",
+    "Fui eu que assinou o diário de obra.",
+    "Os 20% restantes da verba será liberado em março."
+   ],
+   "correta": 1,
+   "explicacao": "Com expressão partitiva (a maioria de, grande parte de, metade de) seguida de plural, a norma aceita o verbo no singular, concordando com o partitivo, ou no plural, concordando com o especificador. “A maioria dos operários chegou” está correta, e a VUNESP costuma dar o singular como gabarito. Os erros: “Mais de um” pede verbo no singular (Mais de um fiscal visitou). Nome próprio plural com artigo leva o verbo ao plural: Os Estados Unidos produzem. Com o relativo “que”, o verbo concorda com o antecedente: Fui eu que assinei. Percentual precedido de artigo concorda só com o número: Os 20% restantes serão liberados. Nesse último caso, a presença do artigo “os” é a pista que elimina a concordância com “verba”.",
+   "fonte": "Manual de Comunicação do Senado, “Concordância verbal” e “Porcentagem”"
+  },
+  {
+   "id": "p06-q11",
+   "sub": "um dos que, que x quem, nome próprio, percentual",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Assinale a alternativa em que a concordância está de acordo com a norma-padrão.",
+   "alternativas": [
+    "Fomos nós que aprovou a planilha de custos.",
+    "Minas Gerais exportam grande parte do minério.",
+    "Já fazem dez dias que não chove na cidade.",
+    "Ela foi uma das fiscais que mais cobraram a entrega.",
+    "Os 10% restantes da verba ficará para a pintura final."
+   ],
+   "correta": 3,
+   "explicacao": "Na expressão “um(a) dos(das) que”, o relativo “que” retoma o substantivo plural (fiscais), e o uso recomendado é o verbo no plural: “uma das fiscais que mais cobraram” (= das fiscais que mais cobraram, ela foi uma). Correta (alguns gramáticos também aceitam o singular, “que mais cobrou”, mas o plural é o uso recomendado e as demais frases têm erros indiscutíveis). Os distratores: com o relativo “que”, o verbo concorda com o antecedente “nós”: Fomos nós que aprovamos (com “quem” seria aceito “Fomos nós quem aprovou”, mas a frase usa “que”). Nome próprio plural sem artigo fica no singular: Minas Gerais exporta. “Fazer” indicando tempo é impessoal: Já faz dez dias. Percentual com artigo concorda com o número: Os 10% restantes ficarão. A dificuldade está em não confundir “um dos que” (plural) com “um dos + substantivo” como sujeito (“Um dos fiscais chegou”, singular).",
+   "fonte": "Manual de Comunicação do Senado, “Concordância verbal” (um dos que; que e quem; nomes próprios) e “Porcentagem”"
+  },
+  {
+   "id": "p06-q12",
+   "sub": "faltar/bastar, sujeito oracional e locução verbal",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Um engenheiro redigiu as frases a seguir no relatório de uma obra. Está de acordo com a norma-padrão de concordância verbal somente:",
+   "alternativas": [
+    "Faltam aprovar os projetos de drenagem.",
+    "Bastam duas visitas para liberar o alvará.",
+    "Constatam-se que as vigas estavam fissuradas.",
+    "Os pilares parecem estarem desalinhados.",
+    "Devem fazer três semanas que a laje secou."
+   ],
+   "correta": 1,
+   "explicacao": "“Bastar” é verbo pessoal; o sujeito é “duas visitas”, posposto e plural (duas visitas bastam). Correta. Os erros: 1) “Faltam aprovar os projetos”: o que falta é “aprovar os projetos”, uma oração inteira; sujeito oracional leva o verbo à 3ª pessoa do singular (Falta aprovar os projetos). O plural “projetos” é objeto de “aprovar”, não sujeito de “faltar”. 2) “Constatam-se que...”: o sujeito é a oração “que as vigas estavam fissuradas”, logo “Constatou-se que”. 3) “parecem estarem”: em locução verbal só o auxiliar flexiona; o principal fica no infinitivo não flexionado (parecem estar). 4) “Devem fazer três semanas”: fazer indicando tempo é impessoal, e o auxiliar fica no singular (Deve fazer três semanas). A armadilha é a mesma em todas: um substantivo plural perto do verbo que não é o sujeito dele.",
+   "fonte": "Bechara, Moderna Gramática Portuguesa (sujeito oracional; locução verbal); Manual de Comunicação do Senado, “Concordância verbal”"
+  },
+  {
+   "id": "p06-q13",
+   "sub": "particípio na voz passiva (reescrita)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A frase “A comissão aprovou as novas medidas de segurança” foi reescrita de acordo com a norma-padrão de concordância em:",
+   "alternativas": [
+    "Foi aprovado as novas medidas de segurança pela comissão.",
+    "Aprovou-se as novas medidas de segurança.",
+    "Foram aprovadas pela comissão as novas medidas de segurança.",
+    "As novas medidas de segurança foi aprovada pela comissão.",
+    "Foram aprovados, pela comissão, as novas medidas de segurança."
+   ],
+   "correta": 2,
+   "explicacao": "Na passagem para a voz passiva, o objeto “as novas medidas de segurança” vira sujeito. Na passiva analítica (ser + particípio), o verbo “ser” concorda em número com o sujeito e o particípio concorda em gênero e número: “Foram aprovadas ... as novas medidas”. A posição do sujeito, antes ou depois, não muda nada. Os erros: “Foi aprovado as medidas” deixa verbo e particípio no masculino singular porque o sujeito vem depois, a pegadinha mais comum; “As novas medidas ... foi aprovada” erra o número; “Foram aprovados” acerta o número, mas erra o gênero (medidas é feminino). Na passiva sintética, “Aprovou-se as medidas” também está errada: o verbo deve concordar com o sujeito paciente, “Aprovaram-se as novas medidas de segurança”.",
+   "fonte": "Cunha e Cintra, Nova Gramática do Português Contemporâneo (concordância do particípio na voz passiva)"
+  },
+  {
+   "id": "p06-q14",
+   "texto": "p06-t11",
+   "sub": "haver x existir com auxiliar",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A frase “Havia problemas evidentes.”, do texto, será reescrita em duas etapas: primeiro, troca-se “haver” por “existir”; depois, acrescenta-se o auxiliar “poder” antes do verbo principal, mantendo o tempo verbal. De acordo com a norma-padrão, o resultado final é:",
+   "alternativas": [
+    "Podia existir problemas evidentes.",
+    "Podiam haver problemas evidentes.",
+    "Podiam existirem problemas evidentes.",
+    "Podiam existir problemas evidentes.",
+    "Podia existirem problemas evidentes."
+   ],
+   "correta": 3,
+   "explicacao": "Passo 1: “haver” no sentido de existir é impessoal (fica no singular), mas “existir” é pessoal e concorda com o sujeito. Em “Existiam problemas evidentes”, o sujeito é “problemas”, plural; logo, “existiam”. Passo 2: com locução verbal, só o auxiliar flexiona; o verbo principal fica no infinitivo não flexionado. O auxiliar “poder” herda a concordância com “problemas”: “Podiam existir problemas evidentes”. Erros dos distratores: “Podia existir” mantém o singular do “haver” original, esquecendo que a troca de verbo exige ajustar o número; “Podiam existirem” e “Podia existirem” flexionam o infinitivo, o que a norma rejeita na locução verbal (o primeiro ainda acerta o auxiliar, o segundo erra os dois); “Podiam haver” não faz a troca e ainda põe no plural o auxiliar de um verbo impessoal, que deveria ficar no singular (“Podia haver problemas”).",
+   "fonte": "Bechara, Moderna Gramática Portuguesa; Cegalla, Novíssima Gramática (concordância com verbos impessoais e locuções verbais)"
+  },
+  {
+   "id": "p06-q15",
+   "texto": "p06-t11",
+   "sub": "sujeito oracional",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "No trecho “constatou-se que nenhum dos tubos apresentava trincas”, a forma verbal “constatou-se” está no singular. Ocorre o mesmo motivo para o singular do verbo destacado em:",
+   "alternativas": [
+    "<b>Precisa-se</b> de eletricistas para a obra da creche.",
+    "<b>Aluga-se</b> o galpão ao lado do canteiro.",
+    "<b>Verificou-se</b> que as ligações de esgoto estavam irregulares.",
+    "<b>Faz</b> três semanas que a obra da galeria parou.",
+    "<b>Choveu</b> muito durante a concretagem da laje."
+   ],
+   "correta": 2,
+   "explicacao": "Em “constatou-se que nenhum dos tubos apresentava trincas”, o verbo transitivo direto “constatar” aparece com “se” (voz passiva sintética), e o sujeito é a oração “que nenhum dos tubos apresentava trincas” (= isso foi constatado). Sujeito oracional leva o verbo à 3ª pessoa do singular. O mesmo ocorre em “Verificou-se que as ligações de esgoto estavam irregulares”: o sujeito de “verificou-se” é a oração iniciada por “que”, por isso o singular, mesmo havendo “ligações” no plural dentro dela. Nos distratores o singular tem outras causas: “Precisa-se de eletricistas” traz verbo com preposição e “se” índice de indeterminação do sujeito; “Aluga-se o galpão” é passiva sintética, mas com sujeito substantivo singular (“o galpão”); “Faz três semanas” tem “fazer” impessoal indicando tempo decorrido; “Choveu” é verbo de fenômeno da natureza, impessoal. Todos estão corretos, mas só um repete o motivo do texto.",
+   "fonte": "Bechara, Moderna Gramática Portuguesa (sujeito oracional; voz passiva pronominal)"
+  },
+  {
+   "id": "p06-q16",
+   "texto": "p06-t11",
+   "sub": "meio, anexo, é necessário",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Considerando a concordância nominal em expressões do texto, assinale a alternativa correta.",
+   "alternativas": [
+    "Em “meio quilômetro”, “meio” é advérbio e, por isso, fica invariável.",
+    "Em “meio constrangida”, “meio” é advérbio e não concorda com o adjetivo.",
+    "Em “fotografias anexas”, poderia ser usado “anexo”, palavra invariável.",
+    "Em “é necessária a liberação”, o correto seria “necessário”, invariável.",
+    "Sem o artigo, “é necessária liberação” manteria o adjetivo no feminino."
+   ],
+   "correta": 1,
+   "explicacao": "“Meio” tem dois papéis. Como advérbio (= um pouco), modifica adjetivo e não varia: “meio constrangida”, “meio cansadas”. Como numeral (= metade), acompanha substantivo e concorda com ele: “meio quilômetro”, “meia hora”. Por isso a afirmação sobre “meio constrangida” é a correta, e a sobre “meio quilômetro” erra a classe: ali “meio” é numeral; só parece invariável porque “quilômetro” é masculino. “Anexo” é adjetivo e concorda com o substantivo (“fotografias anexas”); invariável é apenas a locução “em anexo”. Nas expressões “é necessário, é proibido, é bom”, o adjetivo concorda quando o substantivo vem determinado por artigo (“é necessária a liberação”) e fica no masculino singular quando não há determinante (“é necessário liberação”). Assim, erram tanto quem diz que o texto deveria usar “necessário” quanto quem diz que, sem o artigo, o feminino seria mantido.",
+   "fonte": "Manual de Comunicação da Secom/Senado, verbete “Anexo”; Cegalla, Novíssima Gramática (meio; é necessário)"
+  },
+  {
+   "id": "p06-q17",
+   "texto": "p06-t11",
+   "sub": "verbo ser: horas e distâncias",
+   "dif": 1,
+   "calc": "papel",
+   "enunciado": "Em “Eram nove horas” e “Daqui até a ponte são dois quilômetros de galeria”, o verbo “ser” está no plural porque",
+   "alternativas": [
+    "concorda com a expressão de horas e de distância.",
+    "é impessoal, como o verbo “haver” no sentido de existir.",
+    "concorda com o sujeito “equipe”, que está subentendido.",
+    "acompanha o plural do verbo da oração anterior.",
+    "concorda com “Palmeiras”, núcleo mais próximo."
+   ],
+   "correta": 0,
+   "explicacao": "Na indicação de horas, datas e distâncias, o verbo “ser” concorda com a expressão numérica que funciona como predicativo: “É uma hora”, “Eram nove horas”; “É um quilômetro”, “São dois quilômetros”. Por isso a resposta é a concordância com a expressão de horas e de distância. Os distratores trazem erros típicos: dizer que o plural se explica por ser impessoal “como o haver” (o haver impessoal fica no singular, então isso não explica plural nenhum); atribuir ao verbo o sujeito “equipe”, que pertence a outra oração do texto (“a equipe de fiscalização chegou”) e nem é plural; supor paralelismo com o verbo anterior, que não é critério de concordância; ou procurar um núcleo próximo (“Palmeiras”), que faz parte de outra oração (“Rua das Palmeiras”) e não tem relação sintática com o verbo. Teste rápido: troque por “uma hora” e “um quilômetro”, e o verbo vai ao singular (“Era uma hora”; “é um quilômetro”).",
+   "fonte": "Cegalla, Novíssima Gramática; Cunha e Cintra, Nova Gramática do Português Contemporâneo (concordância do verbo ser)"
+  },
+  {
+   "id": "p06-q18",
+   "sub": "haja vista e particípio",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Sobre o embargo de uma obra pela Prefeitura, assinale a alternativa em que a concordância está de acordo com a norma-padrão.",
+   "alternativas": [
+    "Houveram irregularidades graves na obra embargada.",
+    "Foi embargado, ontem, as duas obras da avenida.",
+    "A obra foi embargada, haja vista as falhas apontadas.",
+    "Os laudos do embargo seguem anexo ao processo.",
+    "A obra foi embargada, haja visto as falhas apontadas."
+   ],
+   "correta": 2,
+   "explicacao": "“Haja vista” é expressão fixa, equivalente a “tendo em vista”, “considerando”: “haja vista as falhas apontadas” está correto, e a forma invariável é a recomendada mesmo com substantivo plural depois. O particípio “visto” não cabe aí: “haja visto” é erro. Os demais distratores: (1) “Houveram irregularidades”: “haver” no sentido de existir é impessoal e fica sempre na 3ª pessoa do singular (“Houve irregularidades”); (2) “Foi embargado as duas obras”: na passiva analítica, o auxiliar e o particípio concordam com o sujeito, mesmo posposto (“Foram embargadas, ontem, as duas obras”); (3) “seguem anexo”: “anexo” é adjetivo e concorda com o substantivo (“seguem anexos ao processo”); invariável só a locução “em anexo”.",
+   "fonte": "Manual de Comunicação da Secom/Senado, verbetes “Haja vista” e “Anexo”"
+  },
+  {
+   "id": "p06-q19",
+   "sub": "adjetivo com vários substantivos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em relatórios de vistoria da Prefeitura, assinale a alternativa em que a concordância está de acordo com a norma-padrão.",
+   "alternativas": [
+    "O fiscal encontrou portas e janelas danificados.",
+    "Comprou-se novas betoneiras para a obra da escola.",
+    "Mais de um engenheiro assinaram o laudo da ponte.",
+    "Seguem inclusos no orçamento as taxas de entrega.",
+    "A equipe vistoriou o muro e a calçada danificados."
+   ],
+   "correta": 4,
+   "explicacao": "Adjetivo posposto a vários substantivos pode concordar com o mais próximo ou ir ao plural; se os gêneros forem diferentes, o plural fica no masculino. Em “o muro e a calçada danificados”, há masculino + feminino, e o masculino plural é correto. Erros dos distratores: (1) “portas e janelas danificados”: os dois substantivos são femininos, então seria “danificadas” (ou “danificada”, com o mais próximo); o masculino não tem justificativa; (2) “Comprou-se novas betoneiras”: verbo transitivo direto + “se” forma passiva sintética, e o verbo concorda com o sujeito paciente (“Compraram-se novas betoneiras” = novas betoneiras foram compradas); (3) “Mais de um engenheiro assinaram”: “mais de um” leva o verbo ao singular (“assinou”); (4) “Seguem inclusos as taxas”: “incluso” é adjetivo e concorda com “taxas” (“inclusas”).",
+   "fonte": "Bechara, Moderna Gramática Portuguesa; Manual de Comunicação da Secom/Senado, “Concordância verbal” (mais de um)"
+  },
+  {
+   "id": "p06-q20",
+   "sub": "haver: impessoal x auxiliar",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Assinale a alternativa em que o verbo “haver” está flexionado de acordo com a norma-padrão.",
+   "alternativas": [
+    "Haviam muitos buracos na pista recém-asfaltada.",
+    "Devem haver falhas no projeto de drenagem.",
+    "Houveram reclamações sobre o barulho da obra.",
+    "Hão de haver novas licitações ainda neste ano.",
+    "Os técnicos haviam vistoriado a ponte antes da chuva."
+   ],
+   "correta": 4,
+   "explicacao": "A regra “haver fica no singular” vale para o haver impessoal, no sentido de existir, acontecer ou de tempo decorrido. Quando “haver” é auxiliar de tempo composto (equivale a “ter”), ele é pessoal e concorda com o sujeito: “Os técnicos haviam vistoriado” (= tinham vistoriado). É a exceção que a banca usa para punir quem decorou a regra sem entender. Erros dos distratores: “Haviam muitos buracos” e “Houveram reclamações” usam haver = existir/acontecer, que deveria ficar no singular (“Havia”, “Houve”); “Devem haver falhas” põe no plural o auxiliar de um verbo impessoal, que transmite a impessoalidade ao auxiliar (“Deve haver falhas”); “Hão de haver novas licitações” comete o mesmo erro: o segundo “haver” é impessoal (= existir), então o auxiliar “haver de” fica no singular (“Há de haver”).",
+   "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), seção de concordância verbal; Cegalla, Novíssima Gramática"
+  },
+  {
+   "id": "p06-q21",
+   "sub": "é proibido / é necessário",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Placas e avisos de um canteiro de obras municipal foram revisados. Assinale a alternativa em que a concordância está de acordo com a norma-padrão.",
+   "alternativas": [
+    "É proibida a permanência de pessoas sem capacete.",
+    "É necessário a apresentação da ART antes do início.",
+    "É proibida entrada de pessoas estranhas à obra.",
+    "É permitido a circulação de caminhões após as 22 h.",
+    "A vistoria prévia é necessário em toda obra pública."
+   ],
+   "correta": 0,
+   "explicacao": "Nas expressões “é proibido”, “é necessário”, “é permitido”, “é bom”, o adjetivo depende do substantivo: (1) se o substantivo vem com determinante (artigo, pronome), o adjetivo concorda com ele: “É proibida a permanência”; (2) se o substantivo vem sem determinante, o adjetivo fica no masculino singular: “É proibido entrada”. Assim, a primeira frase está correta. Erros dos distratores: “É necessário a apresentação” e “É permitido a circulação” têm artigo “a” e por isso exigiriam “necessária” e “permitida”; “É proibida entrada” faz o inverso, flexionando o adjetivo sem que haja determinante (o certo seria “É proibido entrada” ou “É proibida a entrada”); “A vistoria prévia é necessário” tem sujeito determinado e anteposto, então o predicativo concorda: “é necessária”.",
+   "fonte": "Cegalla, Novíssima Gramática; Bechara, Moderna Gramática Portuguesa (concordância nominal: é proibido, é necessário)"
+  },
+  {
+   "id": "p06-q22",
+   "sub": "bastante, meio, menos, só, mesmo",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Assinale a alternativa em que a concordância nominal está de acordo com a norma-padrão.",
+   "alternativas": [
+    "Havia bastante falhas no relatório da fiscalização.",
+    "A fiscal ficou meia preocupada com o prazo da obra.",
+    "Neste ano, a obra teve menas paralisações.",
+    "As fiscais ficaram sós no canteiro após o almoço.",
+    "Elas mesmo assinaram o termo de vistoria da obra."
+   ],
+   "correta": 3,
+   "explicacao": "“Só” no sentido de “sozinho” é adjetivo e concorda: “As fiscais ficaram sós”. Quando significa “somente”, é advérbio e não varia (“Só as fiscais ficaram”); a locução “a sós” também é invariável. Erros dos distratores: (1) “bastante falhas”: antes de substantivo, “bastante” é pronome indefinido (= muitas) e concorda: “bastantes falhas”; só fica invariável como advérbio, junto de adjetivo ou verbo (“bastante preocupadas”); (2) “meia preocupada”: junto de adjetivo, “meio” é advérbio (= um pouco) e não varia: “meio preocupada”; (3) “menas”: a palavra “menos” é sempre invariável; “menas” não existe na norma-padrão; (4) “Elas mesmo”: “mesmo”, no sentido de “próprio”, é adjetivo e concorda: “Elas mesmas assinaram”.",
+   "fonte": "Cegalla, Novíssima Gramática; Cunha e Cintra, Nova Gramática do Português Contemporâneo"
+  },
+  {
+   "id": "p06-q23",
+   "sub": "cores, pseudo, o mais possível",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na sinalização e na documentação de uma obra de recapeamento, assinale a frase que segue a norma-padrão de concordância nominal.",
+   "alternativas": [
+    "As pseudas irregularidades do contrato foram esclarecidas.",
+    "Os relatórios devem ser os mais claros possível.",
+    "Os cones laranja foram espalhados ao longo da pista.",
+    "Os capacetes vinhos identificam os visitantes da obra.",
+    "Seguiu anexo ao ofício as plantas da nova creche."
+   ],
+   "correta": 2,
+   "explicacao": "Cor expressa por substantivo (nome de fruta, flor, objeto) fica invariável: “cones laranja”, “capacetes vinho”, “paredes cinza”; subentende-se “da cor de”. Por isso “cones laranja” está correto e “capacetes vinhos” está errado. Os demais distratores: (1) “pseudas”: “pseudo” é elemento de composição, invariável, e se escreve junto da palavra (“as pseudoirregularidades”); nunca se flexiona; (2) “os mais claros possível”: quando o artigo da expressão superlativa vai ao plural, “possível” acompanha (“os mais claros possíveis”); fica no singular apenas com “o mais... possível”; (3) “Seguiu anexo... as plantas”: o sujeito posposto “as plantas” exige verbo no plural, e “anexo” é adjetivo que concorda: “Seguiram anexas ao ofício as plantas”.",
+   "fonte": "Cegalla, Novíssima Gramática; Bechara, Moderna Gramática Portuguesa (cores, pseudo, possível)"
+  },
+  {
+   "id": "p06-q24",
+   "sub": "obrigado e quite",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "A servidora agradeceu ao fiscal dizendo “Muito ______”; os contribuintes, após pagar as taxas atrasadas, ficaram ______ com o município. As lacunas são preenchidas, de acordo com a norma-padrão, respectivamente, por:",
+   "alternativas": [
+    "obrigado ... quite",
+    "obrigada ... quite",
+    "obrigado ... quites",
+    "obrigada ... quites",
+    "obrigados ... quites"
+   ],
+   "correta": 3,
+   "explicacao": "“Obrigado” e “quite” são adjetivos e concordam com o ser a que se referem. Quem agradece é a servidora, mulher, então ela diz “muito obrigada”; um homem diria “obrigado”, e um grupo, “obrigados” ou “obrigadas”. “Quite” refere-se a “os contribuintes”, plural, portanto “ficaram quites”. Erros dos distratores: “obrigado” como forma fixa, como se fosse uma fórmula invariável de agradecimento (erro comum na fala); “quite” no singular, tratando a palavra como advérbio; e “obrigados”, que concorda com um plural inexistente, já que apenas a servidora agradece. Regra para decorar: obrigado, quite, incluso, anexo, mesmo e próprio são adjetivos e sempre concordam.",
+   "fonte": "Cegalla, Novíssima Gramática; Bechara, Moderna Gramática Portuguesa"
+  },
+  {
+   "id": "p06-q25",
+   "sub": "verbo ser: quantidade e horas",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "No diário de uma obra de drenagem, qual frase emprega o verbo “ser” (ou outro verbo) com a concordância exigida pela norma-padrão?",
+   "alternativas": [
+    "Daqui até o aterro sanitário é cinco quilômetros.",
+    "Já é duas horas, e a betoneira ainda não chegou.",
+    "Era meio-dia e meio quando o caminhão chegou à obra.",
+    "Faltava, na entrega, três notas fiscais do material.",
+    "Duzentos metros de tubulação é pouco para a galeria."
+   ],
+   "correta": 4,
+   "explicacao": "Com expressões de quantidade, peso, medida ou preço seguidas de “é muito”, “é pouco”, “é suficiente”, “é demais”, o verbo “ser” fica no singular, porque a quantidade é tomada como um todo: “Duzentos metros de tubulação é pouco”, “Cem reais é muito”. É uma exceção que parece erro de quem não conhece a regra. Erros dos distratores: (1) “é cinco quilômetros”: na indicação de distância, “ser” concorda com a expressão numérica (“são cinco quilômetros”); (2) “é duas horas”: com horas, o mesmo princípio (“são duas horas”); (3) “Faltava três notas”: “faltar” é verbo pessoal e concorda com o sujeito posposto “três notas fiscais” (“Faltavam”); (4) “meio-dia e meio”: “meia” refere-se a “hora”, subentendida, então o correto é “meio-dia e meia”.",
+   "fonte": "Cegalla, Novíssima Gramática; Cunha e Cintra, Nova Gramática do Português Contemporâneo (concordância do verbo ser)"
+  },
+  {
+   "id": "p06-q26",
+   "sub": "percentuais, frações e passiva",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um técnico da Secretaria de Obras redigiu quatro frases para o relatório mensal: I. Trinta por cento das obras previstas foram concluídas. II. Os 70% restantes depende de nova licitação. III. Foi aprovado, na última sessão, as contas da obra da creche. IV. Um terço dos recursos já foi aplicado. Está de acordo com a norma-padrão de concordância o que consta em",
+   "alternativas": [
+    "I e II, apenas.",
+    "I e IV, apenas.",
+    "II e III, apenas.",
+    "I, III e IV, apenas.",
+    "II, III e IV, apenas."
+   ],
+   "correta": 1,
+   "explicacao": "Analise cada frase. I: com porcentagem antes do verbo seguida de especificador, a concordância preferida é com o termo após o numeral (“das obras” → “foram concluídas”); correta. II: quando a porcentagem vem determinada por artigo ou adjetivo (“Os 70% restantes”), o verbo concorda obrigatoriamente com o número, no plural: “dependem”; errada. III: na passiva analítica, auxiliar e particípio concordam com o sujeito, mesmo posposto: “Foram aprovadas, na última sessão, as contas”; errada. IV: com fração, o verbo concorda com o numerador; “um terço” leva ao singular (“foi aplicado”); correta. Logo, só I e IV. Quem marca combinações com II esquece que o artigo “os” amarra o verbo ao número; quem inclui III aceita o particípio sem concordância, a pegadinha mais comum de passiva.",
+   "fonte": "Manual de Comunicação da Secom/Senado, verbete “Porcentagem”; Cegalla, Novíssima Gramática (frações; voz passiva)"
+  }
+ ],
+ "textos": [
+  {
+   "id": "p06-t1",
+   "titulo": "Calçadas que ninguém vê",
+   "autoria": "Texto original, escrito para este material",
+   "html": "<p>Quem caminha pelo centro de qualquer cidade média do interior paulista conhece o roteiro: há buracos a cada esquina, raízes que levantam o piso e rampas que terminam num degrau. Na semana passada, a prefeitura anunciou um mutirão de vistorias. Segundo o edital, as equipes de fiscalização percorrerão cerca de quarenta quilômetros de calçadas até o fim do ano.</p><p>A notícia é boa, mas chega tarde. Faz anos que os moradores reclamam, e a maioria das queixas nunca recebeu resposta. Um levantamento feito por estudantes de engenharia mostrou que o problema não está só no desleixo dos proprietários: o custo dos reparos, para muitas famílias, pesa mais que a multa.</p><p>Existem soluções conhecidas. Em algumas cidades, vendem-se kits de piso padronizado a preço de custo; em outras, a própria prefeitura executa a obra e parcela a cobrança. Nenhuma delas é milagrosa, e todas dependem de algo que falta em quase toda parte: continuidade. Calçada não rende inauguração, e talvez seja por isso que tantas sigam esquecidas.</p>"
+  },
+  {
+   "id": "p06-t11",
+   "titulo": "A vistoria das nove horas",
+   "autoria": "Texto original, escrito para este material",
+   "html": "<p>Eram nove horas quando a equipe de fiscalização chegou ao canteiro da nova galeria de águas pluviais. Já fazia três semanas que os moradores da Rua das Palmeiras reclamavam do barro e do barulho, e a Prefeitura decidira verificar pessoalmente o andamento dos serviços. O engenheiro fiscal e eu percorremos o trecho aberto, de quase meio quilômetro, enquanto a encarregada, meio constrangida, explicava os atrasos.</p><p>Havia problemas evidentes. Faltavam placas de sinalização na esquina, e as tubulações de concreto estavam empilhadas sobre a calçada. Segundo a encarregada, a maioria dos operários tinha sido deslocada para outra frente de trabalho, haja vista as chuvas da semana anterior. Ainda assim, constatou-se que nenhum dos tubos apresentava trincas.</p><p>No fim da manhã, entregamos à construtora o relatório, com as fotografias anexas, e deixamos claro que é necessária a liberação imediata da calçada. Restam agora quinze dias para a conclusão da obra. Daqui até a ponte são dois quilômetros de galeria, e cada metro conta.</p>"
+  }
+ ]
+}

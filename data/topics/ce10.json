@@ -1,0 +1,1428 @@
+{
+ "id": "ce10",
+ "materia": "ce",
+ "titulo": "Resistência dos materiais e análise estrutural",
+ "resumo": [
+  "Viga <b>biapoiada</b>: com carga uniforme, reações q·L/2 e momento máximo <b>q·L²/8</b>; com carga P no meio, <b>P·L/4</b>; com P fora do meio, P·a·b/L. O momento é máximo onde o cortante zera.",
+  "<b>Balanço</b>: momento no engaste P·a (carga na ponta) ou q·a²/2 (carga uniforme), tracionando as <b>fibras superiores</b> (negativo). No vão da biapoiada o momento traciona as fibras inferiores (positivo). A VUNESP pede o momento pela fibra tracionada.",
+  "Viga com balanços: compare o momento sobre o apoio (q·a²/2) com o do vão. <b>Viga Gerber</b>: momento zero na rótula; resolva primeiro o trecho que se apoia nela. <b>Viga inclinada</b> com carga por metro horizontal: use o vão em planta.",
+  "<b>Treliça</b>: barras só com força normal. Método dos nós (até 2 incógnitas por nó) ou das seções (corte de até 3 barras). Biapoiada com carga para baixo: banzo superior comprimido, inferior tracionado. b + r = 2·n é condição necessária para ser isostática; o arranjo também precisa ser estável (triangulado, reações não concorrentes nem todas paralelas).",
+  "<b>Flexão</b> em seção retangular: σ = M/W, com <b>W = b·h²/6</b> e I = b·h³/12. A tensão é zero na linha neutra e máxima nas bordas.",
+  "<b>Cisalhamento</b> máximo em seção retangular: <b>1,5·V/A</b>, na linha neutra (V/A é o distrator). <b>Torção</b> em eixo circular: τ = T·r/J, com J = π·d<sup>4</sup>/32.",
+  "<b>Deformações</b>: Lei de Hooke σ = E·ε, com ε = ΔL/L; alongamento de barra ou cabo <b>ΔL = N·L/(E·A)</b>; flecha da biapoiada com P no meio <b>P·L³/(48·E·I)</b> e com carga uniforme 5·q·L<sup>4</sup>/(384·E·I).",
+  "<b>Hiperestáticas</b> com carga uniforme: engastada-apoiada tem reações 5·q·L/8 (engaste) e 3·q·L/8 (apoio) e momento q·L²/8 no engaste; biengastada tem q·L²/12 nos engastes e q·L²/24 no meio.",
+  "<b>Arco ou pórtico triarticulado</b>: isostático; empuxo H = q·L²/(8·f) com carga uniforme e rótula no meio; no arco atirantado essa é a tração do tirante.",
+  "<b>Sistema estrutural</b>: as cargas descem por laje → viga → pilar → fundação; o contraventamento resiste às ações horizontais. As ações são permanentes, variáveis ou excepcionais (NBR 8681). Carga de uso mínima em dormitórios, salas e cozinhas residenciais: 1,5 kN/m² (NBR 6120:2019); concreto armado: 2.500 kg/m³ (NBR 6118:2023, item 8.2.2)."
+ ],
+ "normas": [
+  "ABNT NBR 6120:2019 – Ações para o cálculo de estruturas de edificações",
+  "ABNT NBR 8681 – Ações e segurança nas estruturas – Procedimento (edição de 2003, versão corrigida em 2004; confira no catálogo ABNT se há edição mais recente antes da prova)",
+  "ABNT NBR 6118:2023 – Projeto de estruturas de concreto (itens 8.2.2, 8.2.3 e 8.2.9; seção 11 – Ações)"
+ ],
+ "licoes": [
+  {
+   "id": "ce10-l1",
+   "titulo": "Viga biapoiada: reações e momento máximo",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "A pergunta que mais cai",
+     "html": "<p>Viga biapoiada de 4 m com carga de 10 kN/m. <b>Qual é o momento fletor máximo?</b></p><svg viewBox=\"0 0 320 122\"><line x1=\"40\" y1=\"42\" x2=\"280\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"40\" y1=\"42\" x2=\"40\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"40,55 36.5,48 43.5,48\" fill=\"currentColor\"/><line x1=\"64\" y1=\"42\" x2=\"64\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"64,55 60.5,48 67.5,48\" fill=\"currentColor\"/><line x1=\"88\" y1=\"42\" x2=\"88\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"88,55 84.5,48 91.5,48\" fill=\"currentColor\"/><line x1=\"112\" y1=\"42\" x2=\"112\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"112,55 108.5,48 115.5,48\" fill=\"currentColor\"/><line x1=\"136\" y1=\"42\" x2=\"136\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"136,55 132.5,48 139.5,48\" fill=\"currentColor\"/><line x1=\"160\" y1=\"42\" x2=\"160\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"160,55 156.5,48 163.5,48\" fill=\"currentColor\"/><line x1=\"184\" y1=\"42\" x2=\"184\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"184,55 180.5,48 187.5,48\" fill=\"currentColor\"/><line x1=\"208\" y1=\"42\" x2=\"208\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"208,55 204.5,48 211.5,48\" fill=\"currentColor\"/><line x1=\"232\" y1=\"42\" x2=\"232\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"232,55 228.5,48 235.5,48\" fill=\"currentColor\"/><line x1=\"256\" y1=\"42\" x2=\"256\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"256,55 252.5,48 259.5,48\" fill=\"currentColor\"/><line x1=\"280\" y1=\"42\" x2=\"280\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"280,55 276.5,48 283.5,48\" fill=\"currentColor\"/><line x1=\"40\" y1=\"60\" x2=\"280\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"3\"/><polygon points=\"40,62 32,75 48,75\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"28\" y1=\"75\" x2=\"52\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"280,62 272,75 288,75\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"78\" r=\"2.5\" fill=\"none\" stroke=\"currentColor\"/><circle cx=\"284\" cy=\"78\" r=\"2.5\" fill=\"none\" stroke=\"currentColor\"/><line x1=\"268\" y1=\"81.5\" x2=\"292\" y2=\"81.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"32\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">q = 10 kN/m</text><text x=\"26\" y=\"58\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">A</text><text x=\"296\" y=\"58\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">B</text><line x1=\"40\" y1=\"110\" x2=\"280\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"40\" y1=\"106\" x2=\"40\" y2=\"114\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"280\" y1=\"106\" x2=\"280\" y2=\"114\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"160\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">L = 4 m</text></svg><p>Viga isostática é o molde mais cobrado deste tópico, que apareceu em 16 das 17 provas analisadas. O roteiro é sempre o mesmo:</p><ol><li><b>reações</b> de apoio;</li><li><b>cortante</b>: onde ele zera;</li><li><b>momento</b> nesse ponto.</li></ol><div class=\"callout\">Carga distribuída vira <b>uma força só</b>: q × comprimento, aplicada no meio do trecho carregado.</div>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Apoios: quantas reações cada um dá",
+     "html": "<table><thead><tr><th>Apoio</th><th>Impede</th><th>Reações</th></tr></thead><tbody><tr><td>1º gênero (móvel, rolete)</td><td>subir ou descer (translação perpendicular ao apoio)</td><td>1</td></tr><tr><td>2º gênero (fixo, articulação)</td><td>subir/descer e deslizar</td><td>2</td></tr><tr><td>3º gênero (engaste)</td><td>subir/descer, deslizar e girar</td><td>3</td></tr></tbody></table><p>No plano existem <b>3 equações de equilíbrio</b>: soma das forças horizontais, soma das verticais e soma dos momentos, todas iguais a zero.</p><p>Três reações para três equações: a viga é <b>isostática</b> e se resolve só com equilíbrio. A biapoiada tem 2 + 1 = 3 reações.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Reações com a carga fora do centro",
+     "enunciado": "Uma viga biapoiada de 5 m, com apoios A e B, recebe uma carga concentrada de 20 kN a 2 m de A. Calcule as reações e o momento fletor máximo.",
+     "passos": [
+      "Some os momentos em torno de A, porque assim a reação de A some da conta: R<sub>B</sub> × 5 = 20 × 2.",
+      "R<sub>B</sub> = 40 ÷ 5 = <b>8 kN</b>.",
+      "Soma das forças verticais: R<sub>A</sub> = 20 − 8 = <b>12 kN</b>. O apoio mais perto da carga leva a maior parte.",
+      "Com carga concentrada, o momento máximo fica <b>embaixo da carga</b>: M = R<sub>A</sub> × 2 = 12 × 2 = <b>24 kN·m</b>."
+     ],
+     "resposta": "R<sub>A</sub> = 12 kN, R<sub>B</sub> = 8 kN e M<sub>máx</sub> = <b>24 kN·m</b>. Checagem pelo atalho P·a·b ÷ L: 20 × 2 × 3 ÷ 5 = 24."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Viga biapoiada de 6 m com carga concentrada de 30 kN a 2 m do apoio A. Qual é a reação em A?",
+     "alternativas": [
+      "10 kN",
+      "15 kN",
+      "20 kN",
+      "30 kN"
+     ],
+     "correta": 2,
+     "explicacao": "Momentos em torno de A: R<sub>B</sub> × 6 = 30 × 2, logo R<sub>B</sub> = 10 kN e R<sub>A</sub> = 30 − 10 = 20 kN. A carga está mais perto de A, então A leva mais. Quem marca 10 kN trocou os apoios; 15 kN dividiu a carga ao meio, o que só vale com a carga no centro."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Três valores para decorar",
+     "html": "<table><thead><tr><th>Carga na biapoiada</th><th>Reações</th><th>M máximo</th></tr></thead><tbody><tr><td>uniforme q no vão todo</td><td>q·L/2</td><td><b>q·L²/8</b></td></tr><tr><td>P no meio</td><td>P/2</td><td><b>P·L/4</b></td></tr><tr><td>P a distâncias a e b dos apoios</td><td>P·b/L e P·a/L</td><td><b>P·a·b/L</b></td></tr></tbody></table><svg viewBox=\"0 0 320 100\"><text x=\"80\" y=\"14\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">carga uniforme</text><line x1=\"20\" y1=\"28\" x2=\"140\" y2=\"28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M20,28 Q80,108 140,28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"80\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">q·L²/8</text><text x=\"240\" y=\"14\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">carga P no meio</text><line x1=\"180\" y1=\"28\" x2=\"300\" y2=\"28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polyline points=\"180,28 240,68 300,28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"240\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">P·L/4</text></svg><p>O momento é máximo onde o <b>cortante zera</b>. Resposta da primeira tela: 10 × 4² ÷ 8 = <b>20 kN·m</b>.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Carga distribuída mais carga concentrada",
+     "enunciado": "Viga biapoiada de 4 m com carga uniforme de 10 kN/m em todo o vão e uma carga concentrada de 20 kN no meio. Qual é o momento fletor máximo?",
+     "passos": [
+      "As duas cargas são simétricas, então os dois máximos caem no <b>meio do vão</b>. Pode somar os efeitos (superposição).",
+      "Parcela da carga uniforme: q·L² ÷ 8 = 10 × 4² ÷ 8 = 160 ÷ 8 = <b>20 kN·m</b>.",
+      "Parcela da carga concentrada: P·L ÷ 4 = 20 × 4 ÷ 4 = <b>20 kN·m</b>.",
+      "Soma: 20 + 20 = <b>40 kN·m</b>."
+     ],
+     "resposta": "<b>40 kN·m</b>, no meio do vão, tracionando as fibras inferiores. Checagem pelas reações: cada apoio leva (40 + 20) ÷ 2 = 30 kN, e no meio M = 30 × 2 − 20 × 1 = 40."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Viga biapoiada de 8 m com carga uniforme de 5 kN/m em todo o vão. O momento fletor máximo vale:",
+     "alternativas": [
+      "20 kN·m",
+      "40 kN·m",
+      "80 kN·m",
+      "160 kN·m"
+     ],
+     "correta": 1,
+     "explicacao": "M = q·L² ÷ 8 = 5 × 64 ÷ 8 = 40 kN·m. O número 20 é a reação de apoio (q·L ÷ 2 = 20 kN), não o momento; 80 sai de dividir por 4; 160 sai de dividir por 2, que é a fórmula do balanço."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra: fibras tracionadas",
+     "html": "<p>A banca quase nunca escreve \"positivo\" ou \"negativo\". Ela pede o momento que <b>traciona as fibras inferiores</b> ou as <b>superiores</b>.</p><svg viewBox=\"0 0 320 92\"><path d=\"M30,24 Q85,74 140,24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-width=\"3\"/><text x=\"85\" y=\"70\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">estica embaixo</text><text x=\"85\" y=\"86\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">M positivo</text><path d=\"M180,54 Q235,4 290,54\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-width=\"3\"/><text x=\"235\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">estica em cima</text><text x=\"235\" y=\"76\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">M negativo</text></svg><table><thead><tr><th>Traciona</th><th>Sinal</th><th>Onde aparece</th></tr></thead><tbody><tr><td>embaixo</td><td>positivo</td><td>vão da biapoiada</td></tr><tr><td>em cima</td><td>negativo</td><td>balanço, engaste, apoio com balanço</td></tr></tbody></table><div class=\"callout\">As alternativas costumam trazer o maior momento positivo <b>e</b> o maior negativo. Leia qual fibra o comando pede antes de marcar.</div>"
+    }
+   ]
+  },
+  {
+   "id": "ce10-l2",
+   "titulo": "Balanços, viga Gerber e viga inclinada",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "O erro: procurar o máximo só no vão",
+     "html": "<p>Em viga com balanço, o <b>maior momento pode estar em cima do apoio</b>, e não no meio do vão. Quem só calcula q·L²/8 erra.</p><svg viewBox=\"0 0 320 104\"><line x1=\"40\" y1=\"32\" x2=\"40\" y2=\"68\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"38\" x2=\"33\" y2=\"44\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"40\" y1=\"46\" x2=\"33\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"40\" y1=\"54\" x2=\"33\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"40\" y1=\"62\" x2=\"33\" y2=\"68\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"40\" y1=\"50\" x2=\"210\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M40,50 Q140,52 210,74\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><line x1=\"210\" y1=\"12\" x2=\"210\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"210,47 206.5,40 213.5,40\" fill=\"currentColor\"/><text x=\"222\" y=\"22\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">P</text><text x=\"120\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">tração em cima</text><line x1=\"40\" y1=\"98\" x2=\"210\" y2=\"98\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"40\" y1=\"94\" x2=\"40\" y2=\"102\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"210\" y1=\"94\" x2=\"210\" y2=\"102\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"125\" y=\"93\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">a</text></svg><table><thead><tr><th>Balanço de comprimento a</th><th>Cortante no engaste</th><th>Momento no engaste</th></tr></thead><tbody><tr><td>P na ponta</td><td>P</td><td><b>P·a</b></td></tr><tr><td>q uniforme</td><td>q·a</td><td><b>q·a²/2</b></td></tr></tbody></table><p>Nos dois casos a ponta desce e a face de cima estica: o momento <b>traciona as fibras superiores</b>.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Viga com um balanço",
+     "enunciado": "Viga com apoios A e B distantes 4 m e balanço de 2 m além de B. Carga uniforme de 8 kN/m em todos os 6 m. Quais são o maior momento negativo e o maior momento positivo?",
+     "passos": [
+      "Momento sobre B: só o balanço importa. M<sub>B</sub> = q·a² ÷ 2 = 8 × 2² ÷ 2 = <b>16 kN·m</b>, tracionando em cima.",
+      "Resultante da carga: 8 × 6 = <b>48 kN</b>, aplicada no meio dos 6 m, ou seja, a 3 m de A.",
+      "Momentos em torno de A: R<sub>B</sub> × 4 = 48 × 3, logo R<sub>B</sub> = <b>36 kN</b>.",
+      "Forças verticais: R<sub>A</sub> = 48 − 36 = <b>12 kN</b>.",
+      "No vão, o cortante zera a x = R<sub>A</sub> ÷ q = 12 ÷ 8 = <b>1,5 m</b> de A.",
+      "Momento nesse ponto: 12 × 1,5 − 8 × 1,5 × 0,75 = 18 − 9 = <b>9 kN·m</b>, tracionando embaixo."
+     ],
+     "resposta": "Negativo: <b>16 kN·m</b> sobre B (fibras superiores). Positivo: <b>9 kN·m</b> a 1,5 m de A (fibras inferiores). Sem o balanço, o vão teria 8 × 4² ÷ 8 = 16 kN·m: o balanço alivia o vão."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um balanço de 3 m recebe carga uniforme de 4 kN/m em todo o comprimento. O momento no engaste vale:",
+     "alternativas": [
+      "6 kN·m, tracionando as fibras superiores",
+      "18 kN·m, tracionando as fibras inferiores",
+      "18 kN·m, tracionando as fibras superiores",
+      "36 kN·m, tracionando as fibras superiores"
+     ],
+     "correta": 2,
+     "explicacao": "M = q·a² ÷ 2 = 4 × 9 ÷ 2 = 18 kN·m. Em balanço com carga para baixo, a ponta desce e a face de cima estica: fibras superiores. O valor 36 esqueceu de dividir por 2 (a resultante de 12 kN atua no meio do balanço, a 1,5 m do engaste, e não na ponta); 6 é q·a ÷ 2, que nem é momento."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Dois balanços: o vão respira",
+     "html": "<svg viewBox=\"0 0 320 186\"><line x1=\"30\" y1=\"26\" x2=\"290\" y2=\"26\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"30\" y1=\"26\" x2=\"30\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"30,37 26.5,30 33.5,30\" fill=\"currentColor\"/><line x1=\"56\" y1=\"26\" x2=\"56\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"56,37 52.5,30 59.5,30\" fill=\"currentColor\"/><line x1=\"82\" y1=\"26\" x2=\"82\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"82,37 78.5,30 85.5,30\" fill=\"currentColor\"/><line x1=\"108\" y1=\"26\" x2=\"108\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"108,37 104.5,30 111.5,30\" fill=\"currentColor\"/><line x1=\"134\" y1=\"26\" x2=\"134\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"134,37 130.5,30 137.5,30\" fill=\"currentColor\"/><line x1=\"160\" y1=\"26\" x2=\"160\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"160,37 156.5,30 163.5,30\" fill=\"currentColor\"/><line x1=\"186\" y1=\"26\" x2=\"186\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"186,37 182.5,30 189.5,30\" fill=\"currentColor\"/><line x1=\"212\" y1=\"26\" x2=\"212\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"212,37 208.5,30 215.5,30\" fill=\"currentColor\"/><line x1=\"238\" y1=\"26\" x2=\"238\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"238,37 234.5,30 241.5,30\" fill=\"currentColor\"/><line x1=\"264\" y1=\"26\" x2=\"264\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"264,37 260.5,30 267.5,30\" fill=\"currentColor\"/><line x1=\"290\" y1=\"26\" x2=\"290\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"290,37 286.5,30 293.5,30\" fill=\"currentColor\"/><line x1=\"30\" y1=\"42\" x2=\"290\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"3\"/><polygon points=\"80,44 72,57 88,57\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"68\" y1=\"57\" x2=\"92\" y2=\"57\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"240,44 232,57 248,57\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"236\" cy=\"60\" r=\"2.5\" fill=\"none\" stroke=\"currentColor\"/><circle cx=\"244\" cy=\"60\" r=\"2.5\" fill=\"none\" stroke=\"currentColor\"/><line x1=\"228\" y1=\"63.5\" x2=\"252\" y2=\"63.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"30\" y1=\"84\" x2=\"80\" y2=\"84\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"30\" y1=\"80\" x2=\"30\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"80\" y1=\"80\" x2=\"80\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"55\" y=\"79\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">a</text><line x1=\"80\" y1=\"84\" x2=\"240\" y2=\"84\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"80\" y1=\"80\" x2=\"80\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"240\" y1=\"80\" x2=\"240\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"160\" y=\"79\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">L</text><line x1=\"240\" y1=\"84\" x2=\"290\" y2=\"84\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"240\" y1=\"80\" x2=\"240\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"290\" y1=\"80\" x2=\"290\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"265\" y=\"79\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">a</text><line x1=\"30\" y1=\"132\" x2=\"290\" y2=\"132\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M30,132 Q60,130 80,118 Q160,184 240,118 Q260,130 290,132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"80\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">q·a²/2</text><text x=\"240\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">q·a²/2</text><text x=\"160\" y=\"178\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">q·L²/8 − q·a²/2</text></svg><p>Balanços iguais (a) e carga uniforme q em tudo:</p><div class=\"formula\">M sobre o apoio = q·a²/2 (em cima)</div><div class=\"formula\">M no meio = q·L²/8 − q·a²/2</div><p>Com L = 4 m, a = 1 m e q = 10 kN/m: sobre o apoio, 10 × 1² ÷ 2 = <b>5 kN·m</b>; no meio, 20 − 5 = <b>15 kN·m</b>. Cada apoio recebe metade da carga total: 60 ÷ 2 = 30 kN.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Viga com 6 m entre apoios e dois balanços de 2 m, com carga uniforme de 4 kN/m em toda a extensão. O momento no meio do vão vale:",
+     "alternativas": [
+      "8 kN·m",
+      "10 kN·m",
+      "18 kN·m",
+      "26 kN·m"
+     ],
+     "correta": 1,
+     "explicacao": "Vão isolado: q·L² ÷ 8 = 4 × 36 ÷ 8 = 18 kN·m. Momento dos balanços sobre os apoios: q·a² ÷ 2 = 4 × 4 ÷ 2 = 8 kN·m. Meio do vão: 18 − 8 = 10 kN·m, tracionando embaixo. Quem marca 18 ignorou os balanços; 8 é o momento sobre o apoio; 26 somou em vez de subtrair."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Viga Gerber: a rótula manda",
+     "html": "<p>Viga Gerber é uma viga com <b>rótula interna</b>. Na rótula o <b>momento é zero</b>, mas a força passa.</p><svg viewBox=\"0 0 320 112\"><line x1=\"30\" y1=\"28\" x2=\"30\" y2=\"64\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"34\" x2=\"23\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"30\" y1=\"42\" x2=\"23\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"30\" y1=\"50\" x2=\"23\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"30\" y1=\"58\" x2=\"23\" y2=\"64\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"30\" y1=\"46\" x2=\"116\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"120\" cy=\"46\" r=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"124\" y1=\"46\" x2=\"280\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"3\"/><polygon points=\"280,48 272,61 288,61\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"64\" r=\"2.5\" fill=\"none\" stroke=\"currentColor\"/><circle cx=\"284\" cy=\"64\" r=\"2.5\" fill=\"none\" stroke=\"currentColor\"/><line x1=\"268\" y1=\"67.5\" x2=\"292\" y2=\"67.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"124\" y1=\"30\" x2=\"280\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"124\" y1=\"30\" x2=\"124\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"124,41 120.5,34 127.5,34\" fill=\"currentColor\"/><line x1=\"146.3\" y1=\"30\" x2=\"146.3\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"146.3,41 142.8,34 149.8,34\" fill=\"currentColor\"/><line x1=\"168.6\" y1=\"30\" x2=\"168.6\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"168.6,41 165.1,34 172.1,34\" fill=\"currentColor\"/><line x1=\"190.9\" y1=\"30\" x2=\"190.9\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"190.9,41 187.4,34 194.4,34\" fill=\"currentColor\"/><line x1=\"213.1\" y1=\"30\" x2=\"213.1\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"213.1,41 209.6,34 216.6,34\" fill=\"currentColor\"/><line x1=\"235.4\" y1=\"30\" x2=\"235.4\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"235.4,41 231.9,34 238.9,34\" fill=\"currentColor\"/><line x1=\"257.7\" y1=\"30\" x2=\"257.7\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"257.7,41 254.2,34 261.2,34\" fill=\"currentColor\"/><line x1=\"280\" y1=\"30\" x2=\"280\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"280,41 276.5,34 283.5,34\" fill=\"currentColor\"/><text x=\"34\" y=\"78\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">A</text><text x=\"120\" y=\"66\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">C</text><text x=\"296\" y=\"44\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">D</text><text x=\"75\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">sustenta</text><text x=\"200\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">apoia-se na rótula</text><text x=\"120\" y=\"22\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">rótula: M = 0</text></svg><ol><li>Ache o trecho que <b>não fica em pé sozinho</b>: o que se apoia na rótula.</li><li>Resolva esse trecho como viga biapoiada.</li><li>Leve a reação da rótula, <b>invertida</b>, como carga para o trecho que sustenta.</li></ol>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Gerber com engaste",
+     "enunciado": "Viga engastada em A, com 2 m até a rótula C. De C sai um trecho de 4 m até o apoio simples D. Só o trecho CD recebe carga, uniforme, de 10 kN/m. Qual é o momento no engaste A?",
+     "passos": [
+      "O trecho CD se apoia na rótula C e no apoio D: é uma viga biapoiada de 4 m.",
+      "Reações de CD: q·L ÷ 2 = 10 × 4 ÷ 2 = <b>20 kN</b> em C e 20 kN em D.",
+      "A rótula C descarrega esses 20 kN, para baixo, na ponta do trecho AC, que é um balanço de 2 m.",
+      "Momento no engaste: P·a = 20 × 2 = <b>40 kN·m</b>, tracionando em cima."
+     ],
+     "resposta": "<b>40 kN·m</b> no engaste A, tracionando as fibras superiores. No trecho CD o máximo positivo é q·L² ÷ 8 = 10 × 16 ÷ 8 = 20 kN·m. Na rótula C o momento é zero."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra: viga inclinada",
+     "html": "<p>A banca inclina a viga (escada, rampa, telhado) para ver se você troca o vão.</p><svg viewBox=\"0 0 320 180\"><line x1=\"60\" y1=\"140\" x2=\"220\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"3\"/><polygon points=\"60,142 52,155 68,155\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"155\" x2=\"72\" y2=\"155\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"220,22 212,35 228,35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"216\" cy=\"38\" r=\"2.5\" fill=\"none\" stroke=\"currentColor\"/><circle cx=\"224\" cy=\"38\" r=\"2.5\" fill=\"none\" stroke=\"currentColor\"/><line x1=\"208\" y1=\"41.5\" x2=\"232\" y2=\"41.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"60\" y1=\"140\" x2=\"220\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"220\" y1=\"140\" x2=\"220\" y2=\"44\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"140\" y=\"174\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">4 m (vão em planta)</text><text x=\"228\" y=\"96\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">3 m</text><text x=\"126\" y=\"70\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">5 m</text><line x1=\"60\" y1=\"158\" x2=\"220\" y2=\"158\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"60\" y1=\"154\" x2=\"60\" y2=\"162\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"220\" y1=\"154\" x2=\"220\" y2=\"162\" stroke=\"currentColor\" stroke-width=\"1\"/></svg><p>Carga vertical dada <b>por metro de projeção horizontal</b>: o momento fletor é o da viga horizontal com o <b>vão em planta</b>.</p><p>Viga que vence 4 m na horizontal e sobe 3 m (5 m de comprimento real), com 10 kN/m: M<sub>máx</sub> = 10 × 4² ÷ 8 = <b>20 kN·m</b>.</p><div class=\"callout\">Distrator: usar os 5 m inclinados, o que daria 31,25 kN·m. O comprimento real só entra se a carga for dada por metro de viga, como o peso próprio.</div>"
+    }
+   ]
+  },
+  {
+   "id": "ce10-l3",
+   "titulo": "Tensões na seção retangular: flexão, cisalhamento e torção",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Do momento para a tensão",
+     "html": "<p>A banca dá o momento e a seção b × h e pede a <b>tensão normal máxima</b>. Caiu 4 vezes nas provas analisadas.</p><div class=\"formula\">σ = M / W, com W = b·h²/6</div><svg viewBox=\"0 0 320 146\"><rect x=\"50\" y=\"20\" width=\"60\" height=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"36\" y1=\"70\" x2=\"124\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"130\" y=\"74\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">LN</text><text x=\"80\" y=\"138\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">b</text><text x=\"36\" y=\"50\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">h</text><line x1=\"220\" y1=\"20\" x2=\"220\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"220,20 270,20 220,70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"220,70 170,120 220,120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"276\" y=\"34\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">C</text><text x=\"164\" y=\"114\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">T</text><text x=\"226\" y=\"74\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">zero</text><text x=\"220\" y=\"138\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">C = compressão, T = tração</text></svg><p>W é o <b>módulo resistente</b>: a inércia (b·h³/12) dividida pela distância da linha neutra à borda (h/2). Na <b>linha neutra</b> (LN) a tensão é zero; nas bordas, máxima.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Viga de madeira de 10 × 30",
+     "enunciado": "Uma viga de madeira de seção 10 cm × 30 cm (largura × altura) está sujeita a um momento fletor de 15 kN·m. Qual é a tensão normal máxima?",
+     "passos": [
+      "Módulo resistente: W = b·h² ÷ 6 = 10 × 30² ÷ 6 = 9.000 ÷ 6 = <b>1.500 cm³</b>.",
+      "A seção está em centímetros, então passe o momento para kN·cm: 15 × 100 = <b>1.500 kN·cm</b>.",
+      "Tensão: σ = M ÷ W = 1.500 ÷ 1.500 = <b>1 kN/cm²</b>.",
+      "Para MPa, multiplique por 10: 1 kN/cm² = <b>10 MPa</b>."
+     ],
+     "resposta": "<b>10 MPa</b>: tração na borda de baixo e compressão na de cima, se o momento for positivo. Checagem de unidade: 1 kN/cm² = 1.000 N ÷ 100 mm² = 10 N/mm² = 10 MPa."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Seção retangular de 12 cm × 20 cm (largura × altura) com momento fletor de 4 kN·m. A tensão normal máxima é:",
+     "alternativas": [
+      "0,5 MPa",
+      "5 MPa",
+      "10 MPa",
+      "50 MPa"
+     ],
+     "correta": 1,
+     "explicacao": "W = 12 × 20² ÷ 6 = 4.800 ÷ 6 = 800 cm³. M = 400 kN·cm. σ = 400 ÷ 800 = 0,5 kN/cm² = 5 MPa. Quem marca 0,5 parou em kN/cm² e esqueceu a conversão; 10 MPa sai de dividir b·h² por 12 em vez de 6; 50 MPa errou a conversão em um zero."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Cisalhamento: o fator 1,5",
+     "html": "<p>Na seção retangular, a tensão de cisalhamento <b>não é uniforme</b>: zero nas bordas, máxima na linha neutra.</p><svg viewBox=\"0 0 320 132\"><rect x=\"40\" y=\"16\" width=\"60\" height=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"26\" y1=\"66\" x2=\"114\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"70\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">seção b × h</text><line x1=\"160\" y1=\"16\" x2=\"160\" y2=\"116\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M160,16 Q240,66 160,116\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"162\" y1=\"66\" x2=\"191\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"198,66 191,69.5 191,62.5\" fill=\"currentColor\"/><text x=\"206\" y=\"70\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">τ máx = 1,5·V/A</text><text x=\"166\" y=\"14\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">zero na borda</text><text x=\"166\" y=\"128\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">zero na borda</text></svg><div class=\"formula\">τ máx = 1,5 · V / A, com A = b·h</div><p>V ÷ A é só a <b>média</b>, e é o distrator fixo da banca. O máximo é 50% maior. Caiu 4 vezes, inclusive ao contrário: dada a tensão admissível, achar a altura mínima.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Altura mínima pela tensão admissível",
+     "enunciado": "Viga retangular de madeira com 10 cm de largura, força cortante máxima de 30 kN e tensão de cisalhamento admissível de 1,5 MPa. Qual é a altura mínima da seção?",
+     "passos": [
+      "Converta a tensão para kN/cm²: 1,5 ÷ 10 = <b>0,15 kN/cm²</b>.",
+      "Isole a área na fórmula τ = 1,5 × V ÷ A: fica A = 1,5 × V ÷ τ.",
+      "A = 1,5 × 30 ÷ 0,15 = 45 ÷ 0,15 = <b>300 cm²</b>.",
+      "Como A = b × h, h = 300 ÷ 10 = <b>30 cm</b>."
+     ],
+     "resposta": "<b>30 cm</b>. Checagem: τ = 1,5 × 30 ÷ 300 = 0,15 kN/cm² = 1,5 MPa. Sem o fator 1,5 a conta daria 20 cm, valor que costuma estar entre as alternativas."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Seção retangular de 10 cm × 20 cm com força cortante de 40 kN. A tensão de cisalhamento máxima é:",
+     "alternativas": [
+      "2 MPa",
+      "3 MPa",
+      "4 MPa",
+      "30 MPa"
+     ],
+     "correta": 1,
+     "explicacao": "A = 10 × 20 = 200 cm². τ = 1,5 × 40 ÷ 200 = 60 ÷ 200 = 0,3 kN/cm² = 3 MPa. O valor 2 MPa é V ÷ A, a tensão média; 4 MPa usa fator 2; 30 MPa errou a conversão (0,3 kN/cm² × 10 = 3, não 30)."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Torção em eixo circular",
+     "html": "<div class=\"formula\">τ = T · r / J, com J = π·d<sup>4</sup>/32</div><svg viewBox=\"0 0 320 124\"><circle cx=\"80\" cy=\"62\" r=\"46\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"62\" r=\"3\" fill=\"currentColor\"/><line x1=\"80\" y1=\"62\" x2=\"126\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"80,62 126,62 126,28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"126\" y1=\"62\" x2=\"126\" y2=\"37\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"126,30 129.5,37 122.5,37\" fill=\"currentColor\"/><line x1=\"103\" y1=\"62\" x2=\"103\" y2=\"54\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"103,47 106.5,54 99.5,54\" fill=\"currentColor\"/><text x=\"136\" y=\"32\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">τ máx na superfície</text><text x=\"136\" y=\"80\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">zero no centro</text><text x=\"80\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">r = d/2</text></svg><p>T é o momento de torção e J é o <b>momento polar de inércia</b> do círculo maciço. A tensão cresce em linha reta do centro (zero) até a superfície (máxima).</p><p>Juntando as duas fórmulas: τ<sub>máx</sub> = 16·T ÷ (π·d³). A banca costuma deixar a resposta <b>em função de π</b>. Caiu 2 vezes.</p>"
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra: unidades e h ao quadrado",
+     "html": "<table><thead><tr><th>De</th><th>Para</th><th>Faça</th></tr></thead><tbody><tr><td>kN·m</td><td>kN·cm</td><td>× 100</td></tr><tr><td>kN/cm²</td><td>MPa</td><td>× 10</td></tr><tr><td>MPa</td><td>kN/cm²</td><td>÷ 10</td></tr><tr><td>GPa</td><td>kN/cm²</td><td>× 100</td></tr></tbody></table><ul><li>Em W = b·h²/6, <b>h é a dimensão na direção da carga</b>. A viga 10 × 30 \"em pé\" tem W = 1.500 cm³; \"deitada\", só 500 cm³.</li><li>Dobrar h divide a tensão de flexão por 4; dobrar b, só por 2.</li><li>No cisalhamento, procure o 1,5 antes de marcar.</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "ce10-l4",
+   "titulo": "Treliças: nós, seções e barras nulas",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Sem conta: qual barra traciona?",
+     "html": "<p>Às vezes a banca não dá número: pede só as barras tracionadas ou comprimidas. Pense na treliça como uma <b>viga vazada</b>.</p><svg viewBox=\"0 0 320 132\"><line x1=\"40\" y1=\"92\" x2=\"280\" y2=\"92\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"100\" y1=\"44\" x2=\"220\" y2=\"44\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"40\" y1=\"92\" x2=\"100\" y2=\"44\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"280\" y1=\"92\" x2=\"220\" y2=\"44\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"100\" y1=\"92\" x2=\"100\" y2=\"44\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"160\" y1=\"92\" x2=\"160\" y2=\"44\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"92\" x2=\"220\" y2=\"44\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"100\" y1=\"44\" x2=\"160\" y2=\"92\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"44\" x2=\"160\" y2=\"92\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"40\" cy=\"92\" r=\"3\" fill=\"currentColor\"/><circle cx=\"100\" cy=\"92\" r=\"3\" fill=\"currentColor\"/><circle cx=\"160\" cy=\"92\" r=\"3\" fill=\"currentColor\"/><circle cx=\"220\" cy=\"92\" r=\"3\" fill=\"currentColor\"/><circle cx=\"280\" cy=\"92\" r=\"3\" fill=\"currentColor\"/><circle cx=\"100\" cy=\"44\" r=\"3\" fill=\"currentColor\"/><circle cx=\"160\" cy=\"44\" r=\"3\" fill=\"currentColor\"/><circle cx=\"220\" cy=\"44\" r=\"3\" fill=\"currentColor\"/><polygon points=\"40,95 32,108 48,108\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"28\" y1=\"108\" x2=\"52\" y2=\"108\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"280,95 272,108 288,108\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"276\" cy=\"111\" r=\"2.5\" fill=\"none\" stroke=\"currentColor\"/><circle cx=\"284\" cy=\"111\" r=\"2.5\" fill=\"none\" stroke=\"currentColor\"/><line x1=\"268\" y1=\"114.5\" x2=\"292\" y2=\"114.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"160\" y1=\"10\" x2=\"160\" y2=\"33\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"160,40 156.5,33 163.5,33\" fill=\"currentColor\"/><text x=\"228\" y=\"36\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">comprime</text><text x=\"160\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">traciona</text></svg><ul><li>Biapoiada, carga para baixo: <b>banzo superior comprime</b>, <b>banzo inferior traciona</b>.</li><li>Em balanço: inverte.</li></ul><p>Barra de treliça só tem <b>força normal</b>, porque os nós são articulados e as cargas entram pelos nós.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Método dos nós",
+     "html": "<svg viewBox=\"0 0 320 126\"><circle cx=\"70\" cy=\"84\" r=\"3\" fill=\"currentColor\"/><line x1=\"70\" y1=\"120\" x2=\"70\" y2=\"97\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"70,90 73.5,97 66.5,97\" fill=\"currentColor\"/><text x=\"60\" y=\"114\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">R</text><line x1=\"70\" y1=\"84\" x2=\"135\" y2=\"84\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"142,84 135,87.5 135,80.5\" fill=\"currentColor\"/><text x=\"146\" y=\"100\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">F da barra AB</text><line x1=\"70\" y1=\"84\" x2=\"128.4\" y2=\"40.2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"134,36 130.5,43 126.3,37.4\" fill=\"currentColor\"/><text x=\"96\" y=\"40\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">F da barra AC</text><text x=\"58\" y=\"80\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">A</text><polygon points=\"210,96 290,96 290,36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"250\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">4</text><text x=\"298\" y=\"70\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">3</text><text x=\"240\" y=\"60\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">5</text></svg><ol><li>Calcule as reações de apoio.</li><li>Isole um nó com <b>no máximo 2 barras desconhecidas</b>.</li><li>Desenhe as forças das barras <b>saindo do nó</b> (hipótese de tração).</li><li>Zere a soma das forças verticais e a das horizontais.</li></ol><p>Deu positivo: tração. Deu <b>negativo: compressão</b>.</p><p>Barra inclinada no triângulo 3-4-5: as componentes valem 3/5 = 0,6 e 4/5 = 0,8 da força.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Treliça triangular 3-4-5",
+     "enunciado": "Treliça com apoios A e B distantes 8 m e nó C no alto, no meio do vão, a 3 m de altura. Carga vertical de 60 kN em C. Quais são as forças nas barras AC e AB?",
+     "passos": [
+      "Simetria: cada apoio reage com 60 ÷ 2 = <b>30 kN</b> para cima.",
+      "A barra AC avança 4 m e sobe 3 m, então mede 5 m. Componente vertical = 3/5 = 0,6 da força; horizontal = 4/5 = 0,8.",
+      "Nó A, na vertical: 30 + 0,6 × F<sub>AC</sub> = 0, logo F<sub>AC</sub> = −30 ÷ 0,6 = <b>−50 kN</b>. Negativo: compressão.",
+      "Nó A, na horizontal: F<sub>AB</sub> + 0,8 × F<sub>AC</sub> = 0, logo F<sub>AB</sub> = 0,8 × 50 = <b>40 kN</b>. Positivo: tração."
+     ],
+     "resposta": "AC: <b>50 kN de compressão</b>. AB: <b>40 kN de tração</b>. Faz sentido: as barras inclinadas empurram os apoios para fora e a barra de baixo trabalha como tirante, segurando os dois."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Na treliça triangular do exemplo anterior (apoios A e B a 8 m um do outro, nó C no meio do vão a 3 m de altura, barras AC, BC e AB), a carga vertical em C passa a ser de 30 kN. A força na barra horizontal AB é:",
+     "alternativas": [
+      "15 kN de tração",
+      "20 kN de tração",
+      "20 kN de compressão",
+      "25 kN de compressão"
+     ],
+     "correta": 1,
+     "explicacao": "Reação em A: 15 kN. Vertical no nó A: F<sub>AC</sub> = −15 ÷ 0,6 = −25 kN (compressão). Horizontal: F<sub>AB</sub> = 0,8 × 25 = 20 kN, de tração. O valor 25 kN de compressão é o da barra inclinada AC; 15 kN é a reação de apoio. A barra de baixo dessa treliça trabalha como tirante, então não pode estar comprimida."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Barras de esforço nulo",
+     "html": "<p>Procure os nós <b>sem carga e sem apoio</b>:</p><svg viewBox=\"0 0 320 124\"><line x1=\"70\" y1=\"30\" x2=\"30\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"70\" y1=\"30\" x2=\"110\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"30\" r=\"3\" fill=\"currentColor\"/><text x=\"36\" y=\"62\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">0</text><text x=\"104\" y=\"62\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">0</text><text x=\"70\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2 barras: ambas zero</text><line x1=\"180\" y1=\"80\" x2=\"290\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"235\" y1=\"80\" x2=\"235\" y2=\"26\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"235\" cy=\"80\" r=\"3\" fill=\"currentColor\"/><text x=\"243\" y=\"50\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">0</text><text x=\"235\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3 barras: a terceira é zero</text></svg><ul><li><b>2 barras</b> não alinhadas: as duas têm força <b>zero</b>;</li><li><b>3 barras</b>, com 2 alinhadas: a <b>terceira</b> tem força zero.</li></ul><p>Por quê: não há outra força no nó para equilibrar a componente fora do alinhamento. Barra nula não é inútil: trava as vizinhas e trabalha em outro carregamento.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Método das seções: força no banzo",
+     "enunciado": "Treliça biapoiada de banzos paralelos, com vão de 12 m (4 painéis de 3 m) e 2 m de altura. Carga de 40 kN no nó central do banzo inferior. Qual é a força no banzo superior, no painel vizinho ao centro?<svg viewBox=\"0 0 320 150\"><line x1=\"30\" y1=\"88\" x2=\"262\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"88\" y1=\"40\" x2=\"204\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30\" y1=\"88\" x2=\"88\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"262\" y1=\"88\" x2=\"204\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"88\" y1=\"88\" x2=\"88\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"146\" y1=\"88\" x2=\"146\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"204\" y1=\"88\" x2=\"204\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"88\" y1=\"40\" x2=\"146\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"204\" y1=\"40\" x2=\"146\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"88\" r=\"3\" fill=\"currentColor\"/><circle cx=\"88\" cy=\"88\" r=\"3\" fill=\"currentColor\"/><circle cx=\"146\" cy=\"88\" r=\"3\" fill=\"currentColor\"/><circle cx=\"204\" cy=\"88\" r=\"3\" fill=\"currentColor\"/><circle cx=\"262\" cy=\"88\" r=\"3\" fill=\"currentColor\"/><circle cx=\"88\" cy=\"40\" r=\"3\" fill=\"currentColor\"/><circle cx=\"146\" cy=\"40\" r=\"3\" fill=\"currentColor\"/><circle cx=\"204\" cy=\"40\" r=\"3\" fill=\"currentColor\"/><polygon points=\"30,91 22,104 38,104\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"18\" y1=\"104\" x2=\"42\" y2=\"104\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"262,91 254,104 270,104\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"258\" cy=\"107\" r=\"2.5\" fill=\"none\" stroke=\"currentColor\"/><circle cx=\"266\" cy=\"107\" r=\"2.5\" fill=\"none\" stroke=\"currentColor\"/><line x1=\"250\" y1=\"110.5\" x2=\"274\" y2=\"110.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"146\" y1=\"92\" x2=\"146\" y2=\"111\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"146,118 142.5,111 149.5,111\" fill=\"currentColor\"/><text x=\"154\" y=\"118\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">40 kN</text><line x1=\"117\" y1=\"24\" x2=\"117\" y2=\"104\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"117\" y=\"18\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">corte</text><line x1=\"276\" y1=\"40\" x2=\"276\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"272\" y1=\"40\" x2=\"280\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"272\" y1=\"88\" x2=\"280\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"284\" y=\"68\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">2 m</text><line x1=\"30\" y1=\"142\" x2=\"262\" y2=\"142\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"30\" y1=\"138\" x2=\"30\" y2=\"146\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"262\" y1=\"138\" x2=\"262\" y2=\"146\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"146\" y=\"137\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">4 painéis de 3 m = 12 m</text></svg>",
+     "passos": [
+      "Reações: a carga está no meio, então cada apoio leva 40 ÷ 2 = <b>20 kN</b>.",
+      "Corte o painel vizinho ao centro. O corte atravessa <b>3 barras</b>: banzo superior, diagonal e banzo inferior.",
+      "A diagonal e o banzo inferior cortados se encontram no <b>nó central de baixo</b>. Somando momentos ali, as duas somem da conta.",
+      "Lado esquerdo do corte: a reação gira 20 × 6 = <b>120 kN·m</b>. O banzo superior equilibra com braço de 2 m: F × 2 = 120.",
+      "F = 120 ÷ 2 = <b>60 kN</b>."
+     ],
+     "resposta": "<b>60 kN de compressão</b>, pois é banzo superior de treliça biapoiada. Atalho: força no banzo = momento da viga equivalente ÷ altura da treliça. Aqui M = P·L ÷ 4 = 40 × 12 ÷ 4 = 120 kN·m."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Na treliça de banzos paralelos do exemplo anterior (vão de 12 m em 4 painéis de 3 m, carga só no nó central de baixo), o nó do banzo inferior a 3 m do apoio não tem carga. Nele chegam duas barras do banzo, alinhadas, e um montante vertical. A força no montante é:",
+     "alternativas": [
+      "zero",
+      "20 kN de tração",
+      "20 kN de compressão",
+      "40 kN de tração"
+     ],
+     "correta": 0,
+     "explicacao": "Nó sem carga com 3 barras, duas delas alinhadas: a terceira é barra de esforço nulo. Não existe outra força vertical no nó para equilibrar o montante. Os valores 20 kN e 40 kN são a reação e a carga, colocados para atrair quem chuta."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra treliça",
+     "html": "<ul><li><b>Força em uma barra</b> (5 vezes): nós perto do apoio; seções no meio do vão.</li><li><b>Tração ou compressão sem números</b> (2 vezes): banzo de cima comprime, o de baixo traciona; elimine as barras nulas.</li><li>Alternativas em pares: mesmo valor, uma \"tração\" e outra \"compressão\". O sinal vale a questão.</li><li>Geometria amiga: triângulo 3-4-5 ou diagonal a 45°.</li></ul><div class=\"callout\">Contagem da treliça plana: <b>b + r = 2·n</b> (barras + reações = dobro dos nós) é condição <b>necessária</b> para ser isostática, mas não basta: o arranjo também precisa ser estável (bem triangulado, reações nem todas paralelas nem concorrentes num ponto). A do exemplo tem 13 barras, 3 reações e 8 nós: 13 + 3 = 16, e é triangulada.</div>"
+    }
+   ]
+  },
+  {
+   "id": "ce10-l5",
+   "titulo": "Deformações: Hooke, alongamento e flecha",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Quanto estica um cabo?",
+     "html": "<p>Um cabo segura uma carga. <b>Quanto ele alonga?</b> Três relações resolvem:</p><svg viewBox=\"0 0 320 100\"><line x1=\"30\" y1=\"28\" x2=\"30\" y2=\"64\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"34\" x2=\"23\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"30\" y1=\"42\" x2=\"23\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"30\" y1=\"50\" x2=\"23\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"30\" y1=\"58\" x2=\"23\" y2=\"64\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"30\" y=\"38\" width=\"170\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"200\" y=\"38\" width=\"30\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"232\" y1=\"46\" x2=\"277\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"284,46 277,49.5 277,42.5\" fill=\"currentColor\"/><text x=\"290\" y=\"50\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">N</text><line x1=\"30\" y1=\"88\" x2=\"200\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"30\" y1=\"84\" x2=\"30\" y2=\"92\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"200\" y1=\"84\" x2=\"200\" y2=\"92\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"115\" y=\"83\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">L</text><line x1=\"200\" y1=\"88\" x2=\"230\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"200\" y1=\"84\" x2=\"200\" y2=\"92\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"230\" y1=\"84\" x2=\"230\" y2=\"92\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"215\" y=\"83\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">ΔL</text><text x=\"115\" y=\"30\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">área A</text></svg><div class=\"formula\">σ = N / A (tensão normal)</div><div class=\"formula\">ε = ΔL / L (deformação específica, sem unidade)</div><div class=\"formula\">σ = E · ε (Lei de Hooke)</div><p>Juntando as três:</p><div class=\"formula\">ΔL = N·L / (E·A)</div><p>E é o <b>módulo de elasticidade</b>: quanto maior, mais rígido o material.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Alongamento de um cabo de aço",
+     "enunciado": "Um cabo de aço de 10 m de comprimento e 2 cm² de área sustenta uma carga de 40 kN. Considere E = 200 GPa. Qual é o alongamento do cabo?",
+     "passos": [
+      "Tensão: σ = N ÷ A = 40 ÷ 2 = <b>20 kN/cm²</b>, ou seja, 200 MPa.",
+      "Módulo na mesma unidade: 200 GPa = <b>200.000 MPa</b>.",
+      "Hooke: ε = σ ÷ E = 200 ÷ 200.000 = <b>0,001</b>.",
+      "Alongamento: ΔL = ε × L = 0,001 × 10.000 mm = <b>10 mm</b>."
+     ],
+     "resposta": "<b>10 mm</b>, ou 1 cm. Checagem pela fórmula direta, em kN e cm: ΔL = 40 × 1.000 ÷ (20.000 × 2) = 1 cm."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Num ensaio de tração, um corpo de prova com comprimento inicial de 200 mm alonga 0,4 mm no regime elástico. Com E = 200 GPa, a tensão aplicada é:",
+     "alternativas": [
+      "40 MPa",
+      "100 MPa",
+      "400 MPa",
+      "800 MPa"
+     ],
+     "correta": 2,
+     "explicacao": "ε = ΔL ÷ L = 0,4 ÷ 200 = 0,002. σ = E × ε = 200.000 MPa × 0,002 = 400 MPa. Quem marca 40 errou uma casa decimal na deformação (usou 0,0002); 100 usou ε = 0,0005 (como se o comprimento fosse 800 mm); 800 usou 0,004 (como se o comprimento fosse 100 mm)."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Dúctil × frágil e Poisson",
+     "html": "<svg viewBox=\"0 0 320 132\"><text x=\"80\" y=\"14\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">dúctil (aço)</text><line x1=\"25\" y1=\"112\" x2=\"150\" y2=\"112\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"25\" y1=\"112\" x2=\"25\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M25,112 L50,54 L72,54 Q105,24 140,44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-width=\"2\"/><text x=\"78\" y=\"70\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">escoamento</text><text x=\"140\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">×</text><text x=\"150\" y=\"126\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">ε</text><text x=\"14\" y=\"30\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">σ</text><text x=\"240\" y=\"14\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">frágil</text><line x1=\"185\" y1=\"112\" x2=\"310\" y2=\"112\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"185\" y1=\"112\" x2=\"185\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M185,112 L222,44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-width=\"2\"/><text x=\"224\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">×</text><text x=\"232\" y=\"60\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">ruptura</text><text x=\"232\" y=\"74\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">brusca</text><text x=\"310\" y=\"126\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">ε</text><text x=\"174\" y=\"30\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">σ</text></svg><table><thead><tr><th></th><th>Dúctil</th><th>Frágil</th></tr></thead><tbody><tr><td>Antes de romper</td><td>deforma muito, tem escoamento</td><td>quase não deforma</td></tr><tr><td>Ruptura</td><td>com aviso</td><td>brusca</td></tr></tbody></table><p>A Lei de Hooke só vale no <b>trecho reto</b> do diagrama (regime elástico).</p><p><b>Coeficiente de Poisson</b> (ν): deformação transversal ÷ deformação longitudinal. Esticou no comprimento, afinou na largura. Para o concreto, ν = 0,2 (NBR 6118:2023, item 8.2.9).</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Flechas clássicas",
+     "html": "<table><thead><tr><th>Viga e carga</th><th>Flecha máxima</th></tr></thead><tbody><tr><td>Biapoiada, P no meio</td><td><b>P·L³ / (48·E·I)</b></td></tr><tr><td>Biapoiada, q uniforme</td><td>5·q·L<sup>4</sup> / (384·E·I)</td></tr><tr><td>Balanço, P na ponta</td><td>P·L³ / (3·E·I)</td></tr><tr><td>Balanço, q uniforme</td><td>q·L<sup>4</sup> / (8·E·I)</td></tr></tbody></table><p>E·I é a <b>rigidez à flexão</b>. A primeira linha caiu 2 vezes, com conta.</p><div class=\"callout\">O vão entra ao cubo: dobrar L multiplica por 8 a flecha da carga concentrada.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Flecha de uma viga de madeira",
+     "enunciado": "Viga biapoiada de madeira com vão de 4 m e seção de 12 cm × 20 cm (largura × altura), com carga de 12 kN no meio do vão. Considere E = 10 GPa. Qual é a flecha máxima?",
+     "passos": [
+      "Trabalhe em kN e cm. E = 10 GPa × 100 = <b>1.000 kN/cm²</b>; L = <b>400 cm</b>.",
+      "Inércia: I = b·h³ ÷ 12 = 12 × 20³ ÷ 12 = 20³ = <b>8.000 cm<sup>4</sup></b>.",
+      "Rigidez: E·I = 1.000 × 8.000 = <b>8.000.000 kN·cm²</b>.",
+      "Numerador: L³ = 400³ = 64.000.000, e P·L³ = 12 × 64.000.000 = <b>768.000.000</b>.",
+      "Denominador: 48 × 8.000.000 = <b>384.000.000</b>.",
+      "Flecha: 768.000.000 ÷ 384.000.000 = <b>2 cm</b>."
+     ],
+     "resposta": "<b>2 cm</b>, no meio do vão. Na prova, corte os zeros antes de multiplicar: (12 × 64) ÷ (48 × 8) = 768 ÷ 384 = 2."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma viga biapoiada com carga concentrada no meio tem flecha de 1 cm. Se o vão dobrar, mantidos a carga, o material e a seção, a flecha passa a ser de:",
+     "alternativas": [
+      "2 cm",
+      "4 cm",
+      "8 cm",
+      "16 cm"
+     ],
+     "correta": 2,
+     "explicacao": "A flecha é P·L³ ÷ (48·E·I): o vão entra ao cubo. Dobrar L multiplica por 2³ = 8, então 1 cm vira 8 cm. Quem marca 2 cm pensou em proporção direta; 4 cm elevou ao quadrado; 16 cm vale para carga distribuída, em que o vão entra à quarta potência."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra: trechos, unidades e temperatura",
+     "html": "<ul><li><b>Barra com trechos</b> (áreas ou forças diferentes): calcule N·L ÷ (E·A) de cada trecho e <b>some</b>.</li><li><b>Deformação específica</b> não tem unidade. Pode vir em porcentagem: 0,002 = 0,2%.</li><li><b>Temperatura</b>: ΔL = α·ΔT·L. Barra livre dilata sem tensão; barra <b>impedida</b> ganha tensão σ = E·α·ΔT. Para o concreto, α = 10<sup>−5</sup>/°C (NBR 6118:2023, item 8.2.3).</li></ul><div class=\"callout\">Unidade de E: 1 GPa = 1.000 MPa = 100 kN/cm². Errar esse zero muda a resposta em 10 vezes, e a alternativa errada estará lá.</div>"
+    }
+   ]
+  },
+  {
+   "id": "ce10-l6",
+   "titulo": "Hiperestáticas de um vão, triarticulados e revisão",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "A novidade de 2025 e 2026",
+     "html": "<p>Viga <b>engastada-apoiada</b> ou biengastada, com carga uniforme: caiu 2 vezes, ambas em provas de 2025–2026.</p><svg viewBox=\"0 0 320 112\"><line x1=\"40\" y1=\"32\" x2=\"40\" y2=\"68\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"38\" x2=\"33\" y2=\"44\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"40\" y1=\"46\" x2=\"33\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"40\" y1=\"54\" x2=\"33\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"40\" y1=\"62\" x2=\"33\" y2=\"68\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"40\" y1=\"34\" x2=\"270\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"40\" y1=\"34\" x2=\"40\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"40,45 36.5,38 43.5,38\" fill=\"currentColor\"/><line x1=\"65.6\" y1=\"34\" x2=\"65.6\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"65.6,45 62.1,38 69.1,38\" fill=\"currentColor\"/><line x1=\"91.1\" y1=\"34\" x2=\"91.1\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"91.1,45 87.6,38 94.6,38\" fill=\"currentColor\"/><line x1=\"116.7\" y1=\"34\" x2=\"116.7\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"116.7,45 113.2,38 120.2,38\" fill=\"currentColor\"/><line x1=\"142.2\" y1=\"34\" x2=\"142.2\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"142.2,45 138.7,38 145.7,38\" fill=\"currentColor\"/><line x1=\"167.8\" y1=\"34\" x2=\"167.8\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"167.8,45 164.3,38 171.3,38\" fill=\"currentColor\"/><line x1=\"193.3\" y1=\"34\" x2=\"193.3\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"193.3,45 189.8,38 196.8,38\" fill=\"currentColor\"/><line x1=\"218.9\" y1=\"34\" x2=\"218.9\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"218.9,45 215.4,38 222.4,38\" fill=\"currentColor\"/><line x1=\"244.4\" y1=\"34\" x2=\"244.4\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"244.4,45 240.9,38 247.9,38\" fill=\"currentColor\"/><line x1=\"270\" y1=\"34\" x2=\"270\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"270,45 266.5,38 273.5,38\" fill=\"currentColor\"/><line x1=\"40\" y1=\"50\" x2=\"270\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"3\"/><polygon points=\"270,52 262,65 278,65\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"266\" cy=\"68\" r=\"2.5\" fill=\"none\" stroke=\"currentColor\"/><circle cx=\"274\" cy=\"68\" r=\"2.5\" fill=\"none\" stroke=\"currentColor\"/><line x1=\"258\" y1=\"71.5\" x2=\"282\" y2=\"71.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"36\" y=\"92\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">5/8 de q·L</text><text x=\"284\" y=\"92\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">3/8 de q·L</text><text x=\"36\" y=\"106\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">(engaste)</text><text x=\"284\" y=\"106\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">(apoio)</text></svg><p>São 4 reações (3 no engaste + 1 no apoio) para 3 equações de equilíbrio: a viga é <b>hiperestática</b>.</p><table><thead><tr><th>Reações × equações</th><th>Nome</th></tr></thead><tbody><tr><td>faltam vínculos</td><td>hipostática</td></tr><tr><td>iguais</td><td>isostática</td></tr><tr><td>sobram reações</td><td>hiperestática</td></tr></tbody></table><p>Só o equilíbrio não resolve. A banca espera a <b>fórmula tabelada</b>.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "A tabela que resolve",
+     "html": "<table><thead><tr><th>Carga uniforme q</th><th>Engastada-apoiada</th><th>Biengastada</th></tr></thead><tbody><tr><td>Reações</td><td>5·q·L/8 (engaste) e 3·q·L/8 (apoio)</td><td>q·L/2 em cada</td></tr><tr><td>M no engaste (traciona em cima)</td><td><b>q·L²/8</b></td><td><b>q·L²/12</b></td></tr><tr><td>M positivo máximo</td><td>9·q·L²/128</td><td>q·L²/24 (no meio)</td></tr></tbody></table><div class=\"callout\">O engaste \"puxa\" carga: fica com <b>5/8</b>, e o apoio simples com <b>3/8</b>. O momento no engaste é o velho q·L²/8, só que <b>negativo</b>.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Engastada-apoiada: reações e tensão",
+     "enunciado": "Viga engastada em A e simplesmente apoiada em B, com vão de 4 m e carga uniforme de 16 kN/m. Seção retangular de 12 cm × 40 cm (largura × altura). Calcule as reações e a tensão normal máxima no engaste.",
+     "passos": [
+      "Carga total: q·L = 16 × 4 = <b>64 kN</b>.",
+      "Engaste: 5/8 de 64 = <b>40 kN</b>. Apoio simples: 3/8 de 64 = <b>24 kN</b>. A soma dá 64: confere.",
+      "Momento no engaste: q·L² ÷ 8 = 16 × 16 ÷ 8 = <b>32 kN·m</b>, tracionando em cima.",
+      "Módulo resistente: W = 12 × 40² ÷ 6 = 19.200 ÷ 6 = <b>3.200 cm³</b>.",
+      "Tensão: 32 kN·m = 3.200 kN·cm, e 3.200 ÷ 3.200 = 1 kN/cm² = <b>10 MPa</b>."
+     ],
+     "resposta": "Reações de <b>40 kN</b> no engaste e <b>24 kN</b> no apoio; tensão de <b>10 MPa</b> no engaste, com tração na borda superior. Distrator: dividir a carga em 32 kN para cada lado, como na biapoiada."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Viga biengastada de 6 m com carga uniforme de 10 kN/m em todo o vão. O momento em cada engaste vale:",
+     "alternativas": [
+      "15 kN·m",
+      "30 kN·m",
+      "45 kN·m",
+      "60 kN·m"
+     ],
+     "correta": 1,
+     "explicacao": "Biengastada: M = q·L² ÷ 12 = 10 × 36 ÷ 12 = 30 kN·m, tracionando em cima. O valor 15 é o momento no meio do vão (q·L² ÷ 24); 45 é q·L² ÷ 8, da biapoiada e da engastada-apoiada; 60 dividiu por 6."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Pórtico e arco triarticulados",
+     "html": "<svg viewBox=\"0 0 320 156\"><path d=\"M40,112 Q160,-8 280,112\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-width=\"3\"/><circle cx=\"160\" cy=\"52\" r=\"4.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"40,114 32,127 48,127\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"28\" y1=\"127\" x2=\"52\" y2=\"127\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"280,114 272,127 288,127\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"268\" y1=\"127\" x2=\"292\" y2=\"127\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"6\" y1=\"112\" x2=\"25\" y2=\"112\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"32,112 25,115.5 25,108.5\" fill=\"currentColor\"/><text x=\"10\" y=\"104\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">H</text><line x1=\"314\" y1=\"112\" x2=\"295\" y2=\"112\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"288,112 295,108.5 295,115.5\" fill=\"currentColor\"/><text x=\"310\" y=\"104\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">H</text><line x1=\"160\" y1=\"58\" x2=\"160\" y2=\"112\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"168\" y=\"92\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">f</text><text x=\"160\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">rótula</text><line x1=\"40\" y1=\"148\" x2=\"280\" y2=\"148\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"40\" y1=\"144\" x2=\"40\" y2=\"152\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"280\" y1=\"144\" x2=\"280\" y2=\"152\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"160\" y=\"143\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">L</text></svg><p>Dois apoios fixos dão 4 reações. A <b>rótula</b> dá a 4ª equação (momento zero nela): a estrutura é <b>isostática</b>.</p><ul><li>Reações verticais: as da viga biapoiada.</li><li>Empuxo H: momento da viga biapoiada na posição da rótula ÷ altura f.</li></ul><div class=\"formula\">H = q·L² / (8·f)</div><p>Vale para carga uniforme e rótula no meio. <b>Arco atirantado</b>: o tirante absorve o empuxo, com tração igual a H.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Arco triarticulado com vão de 10 m, rótula central a 4 m de altura e carga uniforme de 8 kN/m em todo o vão. O empuxo horizontal em cada apoio é:",
+     "alternativas": [
+      "10 kN",
+      "25 kN",
+      "40 kN",
+      "100 kN"
+     ],
+     "correta": 1,
+     "explicacao": "Momento da viga biapoiada equivalente no meio: q·L² ÷ 8 = 8 × 100 ÷ 8 = 100 kN·m. Empuxo: H = 100 ÷ 4 = 25 kN. O valor 40 kN é a reação vertical (q·L ÷ 2); 100 é o momento sem dividir pela altura; 10 dividiu o momento pelo vão (100 ÷ 10) em vez da altura da rótula."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Está no edital e ainda não caiu",
+     "html": "<p>Flambagem, círculo de Mohr e núcleo central não apareceram nas 17 provas. Guarde o essencial.</p><div class=\"formula\">Euler: P crítica = π²·E·I / (K·L)²</div><table><thead><tr><th>Pilar</th><th>K</th></tr></thead><tbody><tr><td>engastado e livre</td><td>2,0</td></tr><tr><td>biarticulado</td><td>1,0</td></tr><tr><td>engastado e articulado</td><td>0,7</td></tr><tr><td>biengastado</td><td>0,5</td></tr></tbody></table><p>Mais preso: K menor, carga crítica maior.</p><ul><li><b>Mohr</b>: o cisalhamento máximo é o raio do círculo.</li><li><b>Núcleo central</b> do retângulo: excentricidade da força normal até h/6.</li><li><b>Caminho das cargas</b>: laje → viga → pilar → fundação → solo.</li></ul>"
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar",
+     "html": "<ul><li>Biapoiada: q·L²/8 e P·L/4. Balanço: q·a²/2 e P·a.</li><li>Fibras: embaixo = positivo (vão); em cima = negativo (balanço, engaste).</li><li>Flexão: σ = M ÷ W, com W = b·h²/6.</li><li>Cisalhamento: 1,5·V ÷ A. Torção: T·r ÷ J, com J = π·d<sup>4</sup>/32.</li><li>Alongamento: N·L ÷ (E·A). Flecha: P·L³ ÷ (48·E·I).</li><li>Engastada-apoiada: 5/8 e 3/8 de q·L; engaste q·L²/8.</li><li>Biengastada: q·L²/12 e q·L²/24.</li><li>Triarticulado: H = q·L² ÷ (8·f).</li><li>Treliça: banzo de cima comprime, de baixo traciona; b + r = 2·n.</li><li>Unidades: kN·m × 100 = kN·cm; kN/cm² × 10 = MPa.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "ce10-f1",
+   "frente": "Quantas reações dá cada tipo de apoio?",
+   "verso": "1º gênero (móvel, rolete): 1, perpendicular ao apoio (pode ser para cima ou para baixo). 2º gênero (fixo, articulação): 2. 3º gênero (engaste): 3, incluindo o momento."
+  },
+  {
+   "id": "ce10-f2",
+   "frente": "Viga biapoiada com carga uniforme q: reações e momento máximo?",
+   "verso": "Reações de q·L/2 em cada apoio. Momento máximo de q·L²/8, no meio do vão."
+  },
+  {
+   "id": "ce10-f3",
+   "frente": "Viga biapoiada com carga concentrada P: momento máximo com P no meio e fora do meio?",
+   "verso": "No meio: P·L/4. A distâncias a e b dos apoios: P·a·b/L, embaixo da carga."
+  },
+  {
+   "id": "ce10-f4",
+   "frente": "Balanço de comprimento a: momento no engaste com P na ponta e com q uniforme?",
+   "verso": "P·a e q·a²/2. Os dois tracionam as fibras superiores (momento negativo)."
+  },
+  {
+   "id": "ce10-f5",
+   "frente": "O que significa \"momento que traciona as fibras inferiores\"?",
+   "verso": "Momento positivo, como no vão da viga biapoiada. Tração nas fibras superiores é momento negativo: balanço, engaste e apoio com balanço."
+  },
+  {
+   "id": "ce10-f6",
+   "frente": "Como a carga define a forma dos diagramas de cortante e de momento?",
+   "verso": "Sem carga no trecho: cortante constante e momento em reta. Carga uniforme: cortante em reta inclinada e momento em parábola. Carga concentrada: salto no cortante e bico no momento. O momento é máximo onde o cortante zera."
+  },
+  {
+   "id": "ce10-f7",
+   "frente": "Viga Gerber: quanto vale o momento na rótula e por onde começar?",
+   "verso": "Momento zero na rótula (ela só transmite força). Comece pelo trecho que se apoia na rótula e leve a reação, invertida, para o trecho que o sustenta."
+  },
+  {
+   "id": "ce10-f8",
+   "frente": "Viga inclinada com carga vertical por metro de projeção horizontal: qual vão usar?",
+   "verso": "O vão horizontal (em planta): M máx = q·L²/8 com L horizontal. O comprimento inclinado só entra se a carga for dada por metro de viga."
+  },
+  {
+   "id": "ce10-f9",
+   "frente": "Quando uma viga é hipostática, isostática ou hiperestática?",
+   "verso": "Compare as reações com as 3 equações de equilíbrio do plano (cada rótula interna dá mais uma equação). Faltam vínculos: hipostática. Iguais: isostática. Sobram reações: hiperestática."
+  },
+  {
+   "id": "ce10-f10",
+   "frente": "Qual é a condição de treliça plana isostática?",
+   "verso": "b + r = 2·n (barras mais reações igual ao dobro do número de nós) é condição necessária; também é preciso arranjo estável (triangulado, reações não todas paralelas nem concorrentes). Com arranjo estável: b + r maior → hiperestática; menor → hipostática."
+  },
+  {
+   "id": "ce10-f11",
+   "frente": "Quais são as duas regras da barra de esforço nulo?",
+   "verso": "Em nó sem carga e sem apoio: (1) duas barras não alinhadas: ambas nulas; (2) três barras com duas alinhadas: a terceira é nula."
+  },
+  {
+   "id": "ce10-f12",
+   "frente": "Treliça biapoiada com carga para baixo: qual banzo traciona?",
+   "verso": "O inferior traciona e o superior comprime, como as fibras de uma viga. Na treliça em balanço, inverte."
+  },
+  {
+   "id": "ce10-f13",
+   "frente": "Método das seções (Ritter): como achar a força de uma barra?",
+   "verso": "Corte até 3 barras e some os momentos no ponto em que as outras duas se cruzam. Em treliça de banzos paralelos, força no banzo = momento ÷ altura."
+  },
+  {
+   "id": "ce10-f14",
+   "frente": "Tensão normal máxima na flexão de seção retangular?",
+   "verso": "σ = M/W, com W = b·h²/6 (h na direção da carga). Zero na linha neutra, máxima nas bordas."
+  },
+  {
+   "id": "ce10-f15",
+   "frente": "Momento de inércia do retângulo e do círculo, em relação ao eixo do centroide?",
+   "verso": "Retângulo: b·h³/12. Círculo: π·d<sup>4</sup>/64."
+  },
+  {
+   "id": "ce10-f16",
+   "frente": "Teorema dos eixos paralelos e raio de giração?",
+   "verso": "I = I do centroide + A·d², em que d é a distância entre os eixos. Raio de giração: i = √(I/A). O índice de esbeltez é o comprimento de flambagem dividido por i."
+  },
+  {
+   "id": "ce10-f17",
+   "frente": "Tensão de cisalhamento máxima em seção retangular?",
+   "verso": "τ máx = 1,5·V/A, na linha neutra; zero nas bordas. V/A é só a média, e é o distrator da banca."
+  },
+  {
+   "id": "ce10-f18",
+   "frente": "Torção em eixo circular maciço: tensão máxima?",
+   "verso": "τ = T·r/J, com J = π·d<sup>4</sup>/32 e r = d/2. Resulta τ máx = 16·T/(π·d³), na superfície; no centro é zero."
+  },
+  {
+   "id": "ce10-f19",
+   "frente": "Conversões: kN/cm² para MPa, kN·m para kN·cm e GPa para kN/cm²?",
+   "verso": "1 kN/cm² = 10 MPa. 1 kN·m = 100 kN·cm. 1 GPa = 100 kN/cm²."
+  },
+  {
+   "id": "ce10-f20",
+   "frente": "Lei de Hooke e deformação específica?",
+   "verso": "σ = E·ε, válida no trecho elástico linear. ε = ΔL/L, sem unidade (pode vir em porcentagem)."
+  },
+  {
+   "id": "ce10-f21",
+   "frente": "Alongamento de barra ou cabo sob força axial?",
+   "verso": "ΔL = N·L/(E·A). Em barra com trechos diferentes, calcule cada trecho e some."
+  },
+  {
+   "id": "ce10-f22",
+   "frente": "Flecha máxima da viga biapoiada: P no meio e q uniforme?",
+   "verso": "P·L³/(48·E·I) e 5·q·L<sup>4</sup>/(384·E·I), as duas no meio do vão."
+  },
+  {
+   "id": "ce10-f23",
+   "frente": "Qual é o caminho das cargas e o que é área de influência de um pilar?",
+   "verso": "Laje → viga → pilar → fundação → solo. Área de influência: parcela do pavimento que descarrega no pilar, limitada pelo meio dos vãos até os pilares vizinhos; serve para estimar a carga do pilar."
+  },
+  {
+   "id": "ce10-f24",
+   "frente": "Viga engastada-apoiada com carga uniforme: reações e momento no engaste?",
+   "verso": "Engaste: 5·q·L/8. Apoio simples: 3·q·L/8. Momento no engaste: q·L²/8, tracionando em cima. Positivo máximo: 9·q·L²/128."
+  },
+  {
+   "id": "ce10-f25",
+   "frente": "Viga biengastada com carga uniforme: momentos?",
+   "verso": "Nos engastes: q·L²/12, tracionando em cima. No meio do vão: q·L²/24, tracionando embaixo. Reações: q·L/2."
+  },
+  {
+   "id": "ce10-f26",
+   "frente": "Empuxo horizontal de arco ou pórtico triarticulado com carga uniforme e rótula no meio?",
+   "verso": "H = q·L²/(8·f), em que f é a altura da rótula. No arco atirantado, essa é a força de tração no tirante."
+  },
+  {
+   "id": "ce10-f27",
+   "frente": "Carga crítica de Euler e valores de K?",
+   "verso": "P = π²·E·I/(K·L)². K = 1,0 biarticulado; 0,5 biengastado; 0,7 engastado e articulado; 2,0 engastado e livre."
+  },
+  {
+   "id": "ce10-f28",
+   "frente": "Material dúctil × frágil e coeficiente de Poisson?",
+   "verso": "Dúctil: deforma muito e escoa antes de romper (aço). Frágil: rompe de forma brusca, quase sem deformar. Poisson: deformação transversal ÷ longitudinal; no concreto, 0,2 (NBR 6118:2023, item 8.2.9)."
+  },
+  {
+   "id": "ce10-f29",
+   "frente": "Efeito da temperatura em barra livre e em barra impedida de dilatar?",
+   "verso": "Livre: ΔL = α·ΔT·L, sem tensão. Impedida: σ = E·α·ΔT. Para o concreto, α = 10<sup>−5</sup>/°C (NBR 6118:2023, item 8.2.3)."
+  },
+  {
+   "id": "ce10-f30",
+   "frente": "Como se classificam as ações nas estruturas (NBR 8681)?",
+   "verso": "Permanentes (peso próprio, elementos fixos), variáveis (cargas de uso, vento, temperatura) e excepcionais (explosão, choque de veículo, incêndio, sismo)."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "ce10-q1",
+   "sub": "viga biapoiada com carga uniforme",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma viga biapoiada de 6 m de vão recebe carga uniformemente distribuída de 10 kN/m em todo o comprimento. Desprezando o peso próprio, o momento fletor máximo na viga é, em kN·m, igual a",
+   "alternativas": [
+    "90",
+    "30",
+    "45",
+    "180",
+    "360"
+   ],
+   "correta": 2,
+   "explicacao": "1) Na viga biapoiada com carga uniforme, as reações valem q·L/2 = 10 × 6 / 2 = 30 kN e o momento máximo ocorre no meio do vão, onde a cortante se anula. 2) M máx = q·L²/8 = 10 × 36 / 8 = 45 kN·m, tracionando as fibras inferiores. Conferência pelo equilíbrio: no meio do vão, 30 × 3 − (10 × 3) × 1,5 = 90 − 45 = 45 kN·m. Distratores: 90 vem de dividir por 4 (fórmula P·L/4 da carga concentrada aplicada à distribuída); 30 é q·L²/12, momento de engaste da viga biengastada; 180 é q·L²/2, momento de balanço; 360 é q·L² sem divisor nenhum.",
+   "fonte": "Hibbeler, Resistência dos Materiais (tabela de vigas)"
+  },
+  {
+   "id": "ce10-q2",
+   "sub": "carga distribuída com carga concentrada",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma viga biapoiada de 8 m de vão suporta carga uniforme de 5 kN/m em todo o vão e uma carga concentrada de 20 kN no meio do vão. O momento fletor máximo, que traciona as fibras inferiores, vale, em kN·m,",
+   "alternativas": [
+    "40",
+    "60",
+    "120",
+    "80",
+    "200"
+   ],
+   "correta": 3,
+   "explicacao": "As duas cargas produzem momento máximo no mesmo ponto (meio do vão), então os efeitos se somam (superposição). 1) Parcela da carga distribuída: q·L²/8 = 5 × 64 / 8 = 40 kN·m. 2) Parcela da concentrada central: P·L/4 = 20 × 8 / 4 = 40 kN·m. 3) Total: 40 + 40 = 80 kN·m. Conferência: reações = (5 × 8 + 20)/2 = 30 kN; no meio, 30 × 4 − (5 × 4) × 2 = 120 − 40 = 80 kN·m. Distratores: 40 considera só uma das cargas; 60 usa P·L/8 (momento de viga biengastada) para a concentrada; 120 usa q·L²/4 para a distribuída; 200 multiplica a concentrada pelo vão inteiro (P·L).",
+   "fonte": "Hibbeler, Resistência dos Materiais (superposição de efeitos)"
+  },
+  {
+   "id": "ce10-q3",
+   "sub": "viga com dois balanços",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma viga de 10 m tem apoios a 2 m de cada extremidade, formando vão central de 6 m e dois balanços de 2 m. Ela recebe 10 kN/m em todo o comprimento. O momento fletor no meio do vão, que traciona as fibras inferiores, vale, em kN·m,",
+   "alternativas": [
+    "25",
+    "45",
+    "20",
+    "65",
+    "5"
+   ],
+   "correta": 0,
+   "explicacao": "1) Momento sobre cada apoio, devido ao balanço: q·a²/2 = 10 × 4 / 2 = 20 kN·m, tracionando as fibras superiores. 2) Momento que o vão teria se fosse biapoiado isolado: q·L²/8 = 10 × 36 / 8 = 45 kN·m. 3) Os balanços aliviam o vão: no meio, M = 45 − 20 = 25 kN·m (positivo, traciona embaixo). Conferência: carga total 100 kN, reações 50 kN cada; no meio (5 m da ponta), 50 × 3 − (10 × 5) × 2,5 = 150 − 125 = 25 kN·m. Distratores: 45 ignora os balanços; 20 é o momento sobre o apoio, que traciona as fibras superiores (pegadinha clássica de fibra); 65 soma em vez de subtrair; 5 usa q·a² sem dividir por 2 (45 − 40).",
+   "fonte": "Süssekind, Curso de Análise Estrutural, v. 1"
+  },
+  {
+   "id": "ce10-q4",
+   "sub": "viga em balanço",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma viga em balanço de 3 m, engastada numa extremidade, recebe carga uniforme de 4 kN/m em todo o comprimento e carga concentrada de 10 kN na ponta livre. O momento fletor no engaste, que traciona as fibras superiores, vale, em kN·m,",
+   "alternativas": [
+    "66",
+    "48",
+    "30",
+    "34,5",
+    "22"
+   ],
+   "correta": 1,
+   "explicacao": "No balanço, o momento máximo fica no engaste e traciona as fibras superiores. 1) Parcela da carga concentrada: P·a = 10 × 3 = 30 kN·m. 2) Parcela da distribuída: a resultante q·a = 12 kN atua no meio do balanço, a 1,5 m do engaste, então M = 12 × 1,5 = q·a²/2 = 4 × 9 / 2 = 18 kN·m. 3) Total: 30 + 18 = 48 kN·m. Distratores: 66 usa q·a² sem dividir por 2 (36 + 30); 30 esquece a carga distribuída; 34,5 aplica q·L²/8, fórmula da biapoiada, à distribuída (4,5 + 30); 22 é a força cortante no engaste (10 + 12 = 22 kN), não o momento.",
+   "fonte": "Hibbeler, Resistência dos Materiais (tabela de vigas)"
+  },
+  {
+   "id": "ce10-q5",
+   "sub": "viga Gerber",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Numa viga Gerber, o trecho AC tem 2 m, é engastado em A e termina na rótula C. O trecho CB tem 6 m, apoia-se na rótula C e num apoio móvel em B, e recebe carga uniforme de 10 kN/m. O trecho AC não tem carga. O momento no engaste A vale, em kN·m,",
+   "alternativas": [
+    "45",
+    "120",
+    "105",
+    "0",
+    "60"
+   ],
+   "correta": 4,
+   "explicacao": "Na viga Gerber, resolve-se primeiro o trecho sem estabilidade própria, que se apoia na rótula. 1) Trecho CB funciona como biapoiado em C e B: carga total 10 × 6 = 60 kN; reação em C = 30 kN e em B = 30 kN. 2) A rótula transmite força cortante (mas não momento): o trecho AC recebe, na ponta C, uma força de 30 kN para baixo. 3) AC vira um balanço de 2 m com 30 kN na ponta: M em A = 30 × 2 = 60 kN·m, tracionando as fibras superiores. Distratores: 45 é q·L²/8 do trecho CB, momento máximo no vão desse trecho; 120 aplica toda a carga de CB (60 kN) na ponta do balanço; 105 soma 60 com o momento do vão CB; 0 confunde a rótula (momento nulo em C) com o engaste.",
+   "fonte": "Süssekind, Curso de Análise Estrutural, v. 1 (vigas Gerber)"
+  },
+  {
+   "id": "ce10-q6",
+   "sub": "relações entre carga, cortante e momento",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Num trecho de viga sem carga distribuída, situado entre duas cargas concentradas, os diagramas de esforço cortante e de momento fletor são, respectivamente,",
+   "alternativas": [
+    "linear e parabólico.",
+    "constante e parabólico.",
+    "constante e linear.",
+    "parabólico e cúbico.",
+    "linear e constante."
+   ],
+   "correta": 2,
+   "explicacao": "As relações diferenciais da viga são dV/dx = −q e dM/dx = V. 1) Sem carga distribuída, q = 0, então a cortante não varia: diagrama constante (degrau entre as cargas concentradas, que provocam saltos no diagrama de V). 2) Com V constante, a derivada do momento é constante, logo o momento é uma reta (linear), com bicos sob as cargas concentradas. Distratores: \"linear e parabólico\" é o caso de carga uniformemente distribuída; \"parabólico e cúbico\" é o caso de carga triangular (linearmente variável); \"constante e parabólico\" quebra a relação dM/dx = V; \"linear e constante\" inverte a ordem dos graus. Regra prática: cada integração sobe um grau, de q para V e de V para M.",
+   "fonte": "Hibbeler, Resistência dos Materiais (relações entre carga, cortante e momento)"
+  },
+  {
+   "id": "ce10-q7",
+   "sub": "apoios e grau de estaticidade",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma viga reta, carregada no seu plano, é engastada numa extremidade e tem apoio móvel (de primeiro gênero) na outra. Quanto à estaticidade, essa viga é",
+   "alternativas": [
+    "isostática, com 3 reações e 3 equações.",
+    "hipostática, com 2 reações e 3 equações.",
+    "hiperestática, com 5 reações e 3 equações.",
+    "hiperestática, com 4 reações e 3 equações.",
+    "isostática, com 4 reações e 4 equações."
+   ],
+   "correta": 3,
+   "explicacao": "1) Conte as reações: o engaste (terceiro gênero) impede as duas translações e a rotação, logo dá 3 reações (vertical, horizontal e momento); o apoio móvel (primeiro gênero) dá 1 reação, perpendicular ao plano de rolamento. Total: 4 reações. 2) No plano existem 3 equações de equilíbrio (ΣFx = 0, ΣFy = 0, ΣM = 0). 3) Quatro incógnitas para três equações: a viga é hiperestática, com uma reação a mais (grau 1). Distratores: \"3 reações\" esquece o momento do engaste ou o apoio móvel; \"5 reações\" trata o apoio móvel como fixo; \"4 equações\" só valeria se houvesse uma rótula interna, que acrescenta a condição de momento nulo; hipostática exigiria vínculos insuficientes.",
+   "fonte": "Süssekind, Curso de Análise Estrutural, v. 1 (apoios e estaticidade)"
+  },
+  {
+   "id": "ce10-q8",
+   "sub": "treliça: barras tracionadas e comprimidas",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma treliça plana de banzos paralelos, simplesmente apoiada nas extremidades, recebe cargas verticais para baixo nos nós. Sobre o esforço nos banzos, é correto afirmar que",
+   "alternativas": [
+    "o superior é tracionado e o inferior, comprimido.",
+    "os dois banzos são tracionados.",
+    "o superior é comprimido e o inferior, tracionado.",
+    "os dois banzos são comprimidos.",
+    "os banzos têm esforço nulo, só as diagonais trabalham."
+   ],
+   "correta": 2,
+   "explicacao": "A treliça biapoiada se comporta como uma viga biapoiada: sob cargas para baixo, o momento fletor é positivo e \"sorri\", comprimindo as fibras de cima e tracionando as de baixo. 1) Os banzos formam o binário que resiste ao momento: força no banzo = momento ÷ altura da treliça. 2) Logo, banzo superior comprimido e banzo inferior tracionado, com os maiores esforços perto do meio do vão, onde o momento é máximo. Distratores: a inversão (superior tracionado) é o que acontece numa treliça em balanço, em que o momento traciona as fibras de cima; banzos com o mesmo sinal não equilibram o momento; e os banzos não são nulos: as diagonais e montantes resistem principalmente à força cortante.",
+   "fonte": "Hibbeler, Estática (treliças)"
+  },
+  {
+   "id": "ce10-q9",
+   "sub": "treliça: barras de esforço nulo",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Num nó de uma treliça plana ideal, sem carga externa aplicada, concorrem três barras: duas colineares, pertencentes ao banzo, e um montante perpendicular a elas. Sobre a força normal no montante, é correto afirmar que ela",
+   "alternativas": [
+    "é nula, qualquer que seja a carga nos outros nós.",
+    "vale metade da força nas barras do banzo.",
+    "é igual à força nas barras do banzo.",
+    "é de tração e igual à reação de apoio mais próxima.",
+    "é de compressão e igual à soma das cargas da treliça."
+   ],
+   "correta": 0,
+   "explicacao": "Aplique o equilíbrio do nó, decompondo na direção perpendicular às barras colineares. 1) As duas barras do banzo estão sobre a mesma reta: suas forças não têm componente na direção do montante. 2) O nó não tem carga externa. 3) Assim, na direção do montante, a única força é a do próprio montante; para ΣF = 0, ela tem de ser zero. Regra das barras nulas: nó sem carga com três barras, duas colineares, torna nula a terceira; nó sem carga com duas barras não colineares torna nulas as duas. Distratores: igualar o montante ao banzo ou a uma fração dele confunde as direções (as barras colineares só se equilibram entre si, com forças iguais); relacioná-lo à reação de apoio ou à soma das cargas ignora que o equilíbrio é local, do nó.",
+   "fonte": "Hibbeler, Estática (membros de força zero)"
+  },
+  {
+   "id": "ce10-q10",
+   "sub": "treliça: método das seções",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Uma treliça de banzos paralelos, biapoiada, tem 12 m de vão, 4 painéis de 3 m e 3 m de altura. Cargas de 20 kN atuam para baixo nos três nós internos do banzo inferior. Pelo método das seções, com momentos no nó inferior do meio do vão, a força no banzo superior junto a esse nó é",
+   "alternativas": [
+    "40 kN, de tração.",
+    "60 kN, de compressão.",
+    "120 kN, de compressão.",
+    "40 kN, de compressão.",
+    "30 kN, de compressão."
+   ],
+   "correta": 3,
+   "explicacao": "1) Reações: carga total 3 × 20 = 60 kN, simétrica, logo 30 kN em cada apoio. 2) Corte que atravessa o banzo superior, uma diagonal e o banzo inferior, e momentos em relação ao nó inferior do meio do vão (x = 6 m), onde concorrem as outras duas barras cortadas. Momento das forças à esquerda: 30 × 6 − 20 × 3 = 180 − 60 = 120 kN·m (a carga do próprio nó central não gera momento em relação a ele). 3) Força no banzo superior = M ÷ altura = 120 ÷ 3 = 40 kN. 4) Como o momento é positivo (traciona embaixo), o banzo superior é comprimido. Distratores: \"de tração\" erra o sinal; 60 kN esquece a carga do nó a 3 m (180 ÷ 3); 120 kN não divide o momento pela altura; 30 kN é a reação de apoio.",
+   "fonte": "Hibbeler, Estática (método das seções)"
+  },
+  {
+   "id": "ce10-q11",
+   "sub": "tensão normal na flexão",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Uma viga de seção retangular com 10 cm de largura e 30 cm de altura, em flexão simples em torno do eixo de maior inércia, está submetida a momento fletor de 15 kN·m. A tensão normal máxima de flexão na seção é de",
+   "alternativas": [
+    "20 MPa",
+    "10 MPa",
+    "30 MPa",
+    "1 MPa",
+    "100 MPa"
+   ],
+   "correta": 1,
+   "explicacao": "1) Módulo resistente da seção retangular: W = b·h²/6 = 10 × 30² / 6 = 10 × 900 / 6 = 1.500 cm³. 2) Momento em kN·cm: 15 kN·m = 1.500 kN·cm. 3) σ máx = M/W = 1.500 / 1.500 = 1 kN/cm². 4) Conversão: 1 kN/cm² = 10 MPa. A tensão máxima ocorre nas bordas superior e inferior (compressão em cima, tração embaixo no momento positivo) e é nula na linha neutra. Distratores: 20 MPa usa W = b·h²/12 (dividir I por h em vez de h/2); 30 MPa troca largura e altura (W = 30 × 10²/6 = 500 cm³); 1 MPa esquece a conversão de kN/cm² para MPa; 100 MPa erra a conversão por um fator 10.",
+   "fonte": "Beer & Johnston, Mecânica dos Materiais (flexão pura)"
+  },
+  {
+   "id": "ce10-q12",
+   "sub": "cisalhamento na flexão",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma viga de madeira de seção retangular com 12 cm de largura deve resistir a uma força cortante máxima de 24 kN. Sendo a tensão de cisalhamento admissível de 1,2 MPa, a altura mínima da seção é",
+   "alternativas": [
+    "16,7 cm",
+    "33,3 cm",
+    "11,1 cm",
+    "2,5 cm",
+    "25 cm"
+   ],
+   "correta": 4,
+   "explicacao": "Na seção retangular, a tensão de cisalhamento é parabólica, nula nas bordas e máxima na linha neutra: τ máx = 1,5·V/A. 1) Converta: 1,2 MPa = 0,12 kN/cm². 2) Área necessária: A = 1,5·V/τ = 1,5 × 24 / 0,12 = 300 cm². 3) Altura: h = A/b = 300 / 12 = 25 cm. Distratores: 16,7 cm vem de usar a tensão média V/A, esquecendo o fator 1,5 (A = 200 cm²), erro típico explorado pela banca; 33,3 cm usa fator 2; 11,1 cm põe o 1,5 no denominador (A = V/(1,5·τ)); 2,5 cm esquece a conversão de unidade e usa 1,2 kN/cm².",
+   "fonte": "Beer & Johnston, Mecânica dos Materiais (tensões de cisalhamento em vigas)"
+  },
+  {
+   "id": "ce10-q13",
+   "sub": "alongamento de barra com trechos",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma barra de aço (E = 200 GPa) tracionada por força axial de 100 kN é formada por dois trechos de 1 m: o primeiro com seção de 10 cm² e o segundo com seção de 5 cm². O alongamento total da barra é de",
+   "alternativas": [
+    "2,0 mm",
+    "1,0 mm",
+    "1,5 mm",
+    "0,15 mm",
+    "1,33 mm"
+   ],
+   "correta": 2,
+   "explicacao": "Use ΔL = N·L/(E·A) em cada trecho e some. 1) Unidades em kN e cm: E = 200 GPa = 20.000 kN/cm²; L = 100 cm. 2) Trecho 1: ΔL₁ = 100 × 100 / (20.000 × 10) = 10.000 / 200.000 = 0,05 cm. 3) Trecho 2: ΔL₂ = 100 × 100 / (20.000 × 5) = 10.000 / 100.000 = 0,10 cm. 4) Total: 0,15 cm = 1,5 mm. O trecho mais fino alonga o dobro, porque tem metade da área. Distratores: 2,0 mm usa 5 cm² nos 2 m; 1,0 mm usa 10 cm² nos 2 m; 1,33 mm usa a área média de 7,5 cm², o que não vale porque ΔL é inversamente proporcional à área; 0,15 mm erra a conversão de cm para mm.",
+   "fonte": "Hibbeler, Resistência dos Materiais (deformação axial)"
+  },
+  {
+   "id": "ce10-q14",
+   "sub": "Lei de Hooke e deformação específica",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Num ensaio de tração, uma barra de aço com 2 m de comprimento alonga 1 mm, ainda em regime elástico. Sendo o módulo de elasticidade de 200 GPa, a tensão normal na barra é de",
+   "alternativas": [
+    "200 MPa",
+    "10 MPa",
+    "1.000 MPa",
+    "100 MPa",
+    "50 MPa"
+   ],
+   "correta": 3,
+   "explicacao": "1) Deformação específica: ε = ΔL/L = 1 mm / 2.000 mm = 0,0005 (adimensional; 0,05%). 2) Lei de Hooke, válida no regime elástico linear: σ = E·ε. 3) Com E = 200 GPa = 200.000 MPa: σ = 200.000 × 0,0005 = 100 MPa. Distratores: 200 MPa divide o alongamento por 1 m em vez de 2 m (ε = 0,001); 50 MPa multiplica o comprimento por 2 de novo (ε = 0,00025); 10 MPa e 1.000 MPa erram a conversão de GPa para MPa por um fator 10. Lembre: 1 GPa = 1.000 MPa e deformação sempre com as duas medidas na mesma unidade.",
+   "fonte": "Hibbeler, Resistência dos Materiais (Lei de Hooke)"
+  },
+  {
+   "id": "ce10-q15",
+   "sub": "Hooke, Poisson e diagrama tensão-deformação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Considere as afirmações. I. No regime elástico linear, a tensão é proporcional à deformação e a constante é o módulo de elasticidade. II. O coeficiente de Poisson relaciona a deformação transversal com a longitudinal; a NBR 6118 admite 0,2 para o concreto, dentro de limites de tensão. III. O aço CA-50 é material frágil, sem escoamento antes da ruptura. Está correto o que se afirma em",
+   "alternativas": [
+    "I, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I e II, apenas.",
+    "I, II e III."
+   ],
+   "correta": 3,
+   "explicacao": "I está correta: é a Lei de Hooke, σ = E·ε, válida até o limite de proporcionalidade. II está correta: ν = deformação transversal ÷ deformação longitudinal (em módulo); a NBR 6118:2023, item 8.2.9, admite ν = 0,2 para o concreto com tensões de compressão menores que 0,5·fc e de tração menores que fct. III está errada: o aço de armadura é material dúctil, que escoa e sofre grandes deformações antes de romper; o patamar de escoamento é justamente a marca do material dúctil no diagrama tensão-deformação. Frágeis são o concreto, o vidro e o ferro fundido, que rompem bruscamente com pequena deformação. Quem marca opções com III troca dúctil por frágil; quem marca apenas I desconhece o valor de Poisson do concreto.",
+   "fonte": "NBR 6118:2023, item 8.2.9"
+  },
+  {
+   "id": "ce10-q16",
+   "sub": "arco triarticulado",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um arco triarticulado simétrico tem apoios no mesmo nível, vão de 12 m, rótula no topo, a 4 m de altura (flecha), e recebe carga vertical uniforme de 10 kN/m ao longo do vão em planta. O empuxo horizontal em cada apoio vale",
+   "alternativas": [
+    "60 kN",
+    "45 kN",
+    "22,5 kN",
+    "90 kN",
+    "180 kN"
+   ],
+   "correta": 1,
+   "explicacao": "O arco triarticulado é isostático: 4 reações (2 por apoio fixo) e 4 equações (3 de equilíbrio + momento nulo na rótula). 1) Reações verticais: iguais às da viga biapoiada de mesmo vão, q·L/2 = 10 × 12 / 2 = 60 kN. 2) Momento da viga biapoiada equivalente na posição da rótula (meio do vão): M₀ = q·L²/8 = 10 × 144 / 8 = 180 kN·m. 3) Momento nulo na rótula: H·f = M₀, então H = 180 / 4 = 45 kN. Fórmula direta: H = q·L²/(8·f). Distratores: 60 kN é a reação vertical; 180 kN é M₀ sem dividir pela flecha (e tem unidade de momento); 90 kN usa q·L²/(4·f); 22,5 kN usa 2·f no denominador.",
+   "fonte": "Süssekind, Curso de Análise Estrutural, v. 1 (estruturas triarticuladas)"
+  },
+  {
+   "id": "ce10-q17",
+   "sub": "coeficiente de Poisson",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No ensaio de tração de uma barra de aço de 20 mm de diâmetro, contratado pela prefeitura para controle tecnológico, mediu-se, ainda no regime elástico, deformação longitudinal de 0,1% e redução de 0,006 mm no diâmetro. O coeficiente de Poisson do material vale",
+   "alternativas": [
+    "0,3.",
+    "3,3.",
+    "0,03.",
+    "6.",
+    "0,0003."
+   ],
+   "correta": 0,
+   "explicacao": "1) Deformação longitudinal: 0,1% = 0,001.<br>2) Deformação transversal: variação do diâmetro ÷ diâmetro = 0,006 ÷ 20 = 0,0003.<br>3) Poisson: ν = ε transversal ÷ ε longitudinal = 0,0003 ÷ 0,001 = 0,3 (valor típico do aço).<br>Erros que levam aos distratores: inverter a razão (0,001 ÷ 0,0003 ≈ 3,3); usar 0,1% como 0,01 (0,0003 ÷ 0,01 = 0,03); dividir a variação absoluta do diâmetro, sem transformá-la em deformação, pela deformação longitudinal (0,006 ÷ 0,001 = 6); parar na deformação transversal (0,0003). Lembre: Poisson é adimensional e, nos materiais usuais, fica entre 0 e 0,5.",
+   "fonte": "Hibbeler, Resistência dos Materiais (coeficiente de Poisson)"
+  },
+  {
+   "id": "ce10-q18",
+   "sub": "diagrama tensão-deformação: dúctil x frágil",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um laboratório contratado pela prefeitura ensaiou à tração barras de aço CA-50 e corpos de prova de ferro fundido. Sobre o comportamento esperado nos diagramas tensão-deformação, é correto afirmar que",
+   "alternativas": [
+    "o ferro fundido, frágil, mostra patamar de escoamento nítido.",
+    "o aço rompe de forma brusca, com pequena deformação plástica.",
+    "o aço, dúctil, escoa e deforma bastante antes de romper.",
+    "a ductilidade é dada pela inclinação do trecho elástico.",
+    "o ferro fundido avisa a ruptura com grande estricção."
+   ],
+   "correta": 2,
+   "explicacao": "Material dúctil (aço de armadura, aço estrutural) apresenta trecho elástico, escoamento e grandes deformações plásticas antes da ruptura, o que dá aviso visível. Material frágil (ferro fundido, concreto à tração, vidro) rompe de forma brusca, com pequena deformação e sem patamar de escoamento.<br>Por que as outras estão erradas: patamar de escoamento nítido é característica do aço, não do ferro fundido; ruptura brusca com pouca deformação descreve o frágil, não o aço; a inclinação do trecho elástico é o módulo de elasticidade (rigidez), que nada diz sobre ductilidade; estricção acentuada (o 'pescoço' antes da ruptura) é sinal de ductilidade, ausente no ferro fundido.",
+   "fonte": "Beer & Johnston, Mecânica dos Materiais (materiais dúcteis e frágeis)"
+  },
+  {
+   "id": "ce10-q19",
+   "sub": "momento de inércia: teorema dos eixos paralelos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma viga de madeira da cobertura de um quiosque municipal tem seção retangular de 10 cm de largura e 20 cm de altura. O momento de inércia dessa seção em relação a um eixo horizontal que passa pela sua base vale, aproximadamente,",
+   "alternativas": [
+    "6.667 cm⁴.",
+    "20.000 cm⁴.",
+    "21.667 cm⁴.",
+    "26.667 cm⁴.",
+    "86.667 cm⁴."
+   ],
+   "correta": 3,
+   "explicacao": "1) Momento de inércia em relação ao eixo do centroide: I = b·h³/12 = 10·20³/12 = 80.000/12 ≈ 6.667 cm⁴.<br>2) Translação de eixo (teorema dos eixos paralelos): I = I_cg + A·d², com A = 10·20 = 200 cm² e d = 10 cm (distância do centroide à base). A·d² = 200·100 = 20.000 cm⁴.<br>3) I_base = 6.667 + 20.000 ≈ 26.667 cm⁴ (o mesmo que b·h³/3).<br>Distratores: parar no eixo do centroide (6.667); somar só a parcela A·d² (20.000); trocar b e h no primeiro termo (20·10³/12 + 20.000 ≈ 21.667); usar d = 20 cm, a altura inteira, em vez da distância do centroide à base (6.667 + 80.000 ≈ 86.667).",
+   "fonte": "Hibbeler, Resistência dos Materiais (teorema dos eixos paralelos)"
+  },
+  {
+   "id": "ce10-q20",
+   "sub": "flambagem: raio de giração e índice de esbeltez",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Um poste de concreto de seção circular maciça, com 40 cm de diâmetro e 3 m de altura, é engastado na base e livre no topo. Adotando o comprimento efetivo teórico dessa vinculação, o índice de esbeltez do poste é",
+   "alternativas": [
+    "6.",
+    "15.",
+    "21.",
+    "30.",
+    "60."
+   ],
+   "correta": 4,
+   "explicacao": "1) Raio de giração do círculo: i = √(I/A) = √[(π·d⁴/64) ÷ (π·d²/4)] = √(d²/16) = d/4 = 40/4 = 10 cm.<br>2) Engastado-livre: K = 2,0, logo comprimento efetivo = 2·300 = 600 cm.<br>3) λ = K·L/i = 600/10 = 60.<br>Distratores: usar K = 1,0 (biarticulado) ou tomar o raio da seção (20 cm) como raio de giração dá 30; K = 0,7 (engastado-articulado) dá 21; K = 0,5 (biengastado) dá 15; esquecer a raiz quadrada (I/A = 100 cm²) dá 600/100 = 6. A pegadinha está em dois passos: o comprimento efetivo do engastado-livre é o dobro do real, e o raio de giração do círculo é d/4, não o raio geométrico.",
+   "fonte": "Hibbeler, Resistência dos Materiais (flambagem de colunas, fórmula de Euler)"
+  },
+  {
+   "id": "ce10-q21",
+   "sub": "flambagem: carga crítica de Euler e vinculação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na reforma de uma escola municipal, uma escora metálica biarticulada tem carga crítica de flambagem de Euler igual a 400 kN. Se a mesma escora, com o mesmo comprimento, for engastada na base e deixada livre no topo, sua carga crítica teórica passará a ser",
+   "alternativas": [
+    "100 kN.",
+    "200 kN.",
+    "400 kN.",
+    "800 kN.",
+    "1.600 kN."
+   ],
+   "correta": 0,
+   "explicacao": "Fórmula de Euler: P_cr = π²·E·I/(K·L)². A carga crítica é inversamente proporcional ao quadrado do comprimento efetivo.<br>1) Biarticulada: K = 1,0 → P_cr = 400 kN.<br>2) Engastada-livre: K = 2,0 → (K·L)² fica 4 vezes maior.<br>3) Nova carga crítica: 400/4 = 100 kN.<br>Distratores: dividir só por 2, esquecendo o quadrado (200 kN); achar que a vinculação não altera a carga crítica (400 kN); multiplicar em vez de dividir (800 kN); usar o fator da biengastada, K = 0,5, que quadruplica a carga (1.600 kN). Engastar a base e soltar o topo piora a situação: a peça flamba como se tivesse o dobro do comprimento.",
+   "fonte": "Hibbeler, Resistência dos Materiais (comprimento efetivo de colunas)"
+  },
+  {
+   "id": "ce10-q22",
+   "sub": "estado plano de tensões e círculo de Mohr",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Num ponto de uma viga de ponte municipal atuam σx = 60 MPa (tração), σy = 20 MPa (compressão) e τxy = 30 MPa. Pelo círculo de Mohr, a tensão principal mínima nesse ponto é de",
+   "alternativas": [
+    "30 MPa, de tração.",
+    "10 MPa, de compressão.",
+    "20 MPa, de compressão.",
+    "30 MPa, de compressão.",
+    "50 MPa, de compressão."
+   ],
+   "correta": 3,
+   "explicacao": "1) Centro do círculo: (σx + σy)/2 = (60 − 20)/2 = 20 MPa.<br>2) Raio: R = √[((σx − σy)/2)² + τxy²] = √(40² + 30²) = √2.500 = 50 MPa.<br>3) Tensões principais: σ₁ = 20 + 50 = 70 MPa (tração) e σ₂ = 20 − 50 = −30 MPa, ou seja, 30 MPa de compressão.<br>Distratores: trocar o sinal do resultado (30 MPa de tração); usar τxy como raio (20 − 30 = −10); repetir σy, como se a tensão mínima fosse a própria tensão aplicada (20 MPa); tomar −R, esquecendo o centro (−50). Note que a tensão de cisalhamento máxima no plano é o raio, 50 MPa, e que σ₁ + σ₂ = σx + σy (70 − 30 = 60 − 20), boa checagem rápida.",
+   "fonte": "Beer & Johnston, Mecânica dos Materiais (círculo de Mohr para estado plano de tensões)"
+  },
+  {
+   "id": "ce10-q23",
+   "sub": "efeito de temperatura: dilatação impedida",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma barra de aço de 20 m de um guarda-corpo de ponte foi fixada entre dois encontros considerados indeslocáveis, sem tensão inicial. Com E = 200 GPa e α = 1,0 × 10⁻⁵/°C, um aquecimento uniforme de 30 °C provoca na barra tensão de compressão de",
+   "alternativas": [
+    "6 MPa.",
+    "30 MPa.",
+    "60 MPa.",
+    "600 MPa.",
+    "1.200 MPa."
+   ],
+   "correta": 2,
+   "explicacao": "Se a dilatação é totalmente impedida, a deformação térmica livre (ε = α·ΔT) é anulada por uma deformação mecânica igual e contrária, e a tensão vale σ = E·α·ΔT.<br>1) ε = 1,0 × 10⁻⁵ · 30 = 3 × 10⁻⁴.<br>2) σ = 200.000 MPa · 3 × 10⁻⁴ = 60 MPa (compressão, porque a barra quer alongar e é impedida).<br>O comprimento de 20 m é dado para confundir: a tensão não depende dele (só o alongamento livre, ΔL = α·ΔT·L = 6 mm, depende).<br>Distratores: tomar 200 GPa como 20.000 MPa (6 MPa); usar metade da deformação (30 MPa); errar a potência de 10 (600 MPa); multiplicar também pelo comprimento (1.200 MPa).",
+   "fonte": "Hibbeler, Resistência dos Materiais (tensão térmica)"
+  },
+  {
+   "id": "ce10-q24",
+   "sub": "torção em eixo circular maciço",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "O eixo de transmissão maciço de uma bomba da estação elevatória de esgoto do município tem 10 cm de diâmetro e transmite torque de 3 kN·m. Adotando π = 3 e regime elástico, a tensão de cisalhamento máxima no eixo vale",
+   "alternativas": [
+    "1,6 MPa.",
+    "16 MPa.",
+    "32 MPa.",
+    "64 MPa.",
+    "160 MPa."
+   ],
+   "correta": 1,
+   "explicacao": "1) Unidades: T = 3 kN·m = 300 kN·cm; d = 10 cm, r = 5 cm.<br>2) Momento polar de inércia da seção maciça: J = π·d⁴/32 = 3·10.000/32 = 937,5 cm⁴.<br>3) τ máx = T·r/J = 300·5/937,5 = 1,6 kN/cm² (equivale a 16·T/(π·d³) = 16·300/3.000).<br>4) 1 kN/cm² = 10 MPa → τ máx = 16 MPa.<br>Distratores: esquecer a conversão de kN/cm² para MPa (1,6 MPa); usar o diâmetro no lugar do raio, ou usar o momento de inércia π·d⁴/64 no lugar do polar (32 MPa); cometer os dois erros juntos (64 MPa); converter 3 kN·m em 3.000 kN·cm (160 MPa). A tensão cresce linearmente do centro (zero) até a superfície, onde é máxima.",
+   "fonte": "Hibbeler, Resistência dos Materiais (torção de eixos circulares)"
+  },
+  {
+   "id": "ce10-q25",
+   "sub": "flexão composta: núcleo central",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma sapata isolada retangular de 1,2 m × 1,8 m recebe carga vertical excêntrica na direção da dimensão de 1,8 m. Para que toda a base permaneça comprimida, sem tração no contato com o solo, a excentricidade máxima nessa direção é de",
+   "alternativas": [
+    "0,20 m.",
+    "0,30 m.",
+    "0,45 m.",
+    "0,60 m.",
+    "0,90 m."
+   ],
+   "correta": 1,
+   "explicacao": "Na flexão composta, σ = N/A ± M/W. Com M = N·e e seção retangular (W = b·h²/6), a tensão mínima é N/A·(1 − 6·e/h). Ela só fica nula ou de compressão se e ≤ h/6: é o núcleo central, que no retângulo corresponde ao terço central de cada dimensão.<br>1) Dimensão na direção da excentricidade: h = 1,8 m.<br>2) e máx = 1,8/6 = 0,30 m.<br>Distratores: usar a outra dimensão (1,2/6 = 0,20 m); confundir 'terço central' com h/3 (0,60 m), quando o terço central tem largura h/3 mas vai só h/6 para cada lado do centro; usar h/4 (0,45 m) ou a metade da base (0,90 m).",
+   "fonte": "Beer & Johnston, Mecânica dos Materiais (carregamento excêntrico; núcleo central)"
+  },
+  {
+   "id": "ce10-q26",
+   "sub": "flexão composta: tensões extremas",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um pilar do reservatório elevado de um próprio municipal tem seção retangular de 20 cm × 50 cm. Recebe força de compressão de 500 kN aplicada com excentricidade de 5 cm, medida na direção da dimensão de 50 cm, que é a altura da seção para efeito da flexão. Desprezando o peso próprio, a menor tensão normal na seção é de",
+   "alternativas": [
+    "2 MPa, de compressão.",
+    "3 MPa, de compressão.",
+    "5 MPa, de compressão.",
+    "8 MPa, de compressão.",
+    "2,5 MPa, de tração."
+   ],
+   "correta": 0,
+   "explicacao": "1) Área: A = 20·50 = 1.000 cm² → N/A = 500/1.000 = 0,5 kN/cm² = 5 MPa.<br>2) Momento: M = N·e = 500·5 = 2.500 kN·cm.<br>3) Módulo resistente na direção da excentricidade: W = b·h²/6 = 20·50²/6 ≈ 8.333 cm³ → M/W = 0,3 kN/cm² = 3 MPa.<br>4) σ = 5 ± 3 → máxima 8 MPa e mínima 2 MPa, ambas de compressão (coerente com e = 5 cm < h/6 ≈ 8,3 cm, dentro do núcleo central).<br>Distratores: dar só a parcela da flexão (3 MPa); ignorar a excentricidade (5 MPa); responder a tensão máxima (8 MPa); calcular W com as dimensões trocadas (50·20²/6 ≈ 3.333 cm³ → M/W = 7,5 MPa → 5 − 7,5 = 2,5 MPa de tração).",
+   "fonte": "Hibbeler, Resistência dos Materiais (carga axial excêntrica)"
+  },
+  {
+   "id": "ce10-q27",
+   "sub": "flecha de viga biapoiada e rigidez da seção",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na vistoria de uma passarela, verificou-se que uma viga biapoiada de seção retangular, com carga concentrada no meio do vão, tem flecha de 4 mm. Se a viga for substituída por outra de mesmo material, vão e largura, mas com o dobro da altura, a flecha passará a ser",
+   "alternativas": [
+    "0,25 mm.",
+    "0,5 mm.",
+    "1 mm.",
+    "2 mm.",
+    "32 mm."
+   ],
+   "correta": 1,
+   "explicacao": "Flecha da biapoiada com P no meio: δ = P·L³/(48·E·I). Com P, L e E iguais, a flecha é inversamente proporcional a I.<br>1) Seção retangular: I = b·h³/12. Dobrar h multiplica I por 2³ = 8.<br>2) Nova flecha: 4/8 = 0,5 mm.<br>Distratores: achar que a flecha cai na proporção da altura (2 mm); usar h², que é a lei do módulo resistente W = b·h²/6 e vale para tensão, não para flecha (1 mm); elevar à quarta potência, confundindo com a dependência do vão na carga distribuída (0,25 mm); multiplicar em vez de dividir (32 mm). Moral para o fiscal: aumentar a altura é o jeito mais eficiente de enrijecer uma viga.",
+   "fonte": "Hibbeler, Resistência dos Materiais (tabela de flechas de vigas)"
+  },
+  {
+   "id": "ce10-q28",
+   "sub": "sistemas construtivos: contraventamento",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No projeto do novo prédio administrativo da prefeitura, com vários pavimentos, o engenheiro previu pórticos rígidos e um núcleo de concreto na caixa de escada e elevador como sistema de contraventamento. A principal função desse sistema é",
+   "alternativas": [
+    "transmitir as cargas verticais das lajes para as vigas.",
+    "resistir às ações horizontais e dar estabilidade global.",
+    "reduzir a flecha das lajes sob a carga variável de uso.",
+    "absorver a retração do concreto nas juntas de dilatação.",
+    "distribuir no solo as cargas dos pilares periféricos."
+   ],
+   "correta": 1,
+   "explicacao": "As cargas verticais seguem o caminho laje → viga → pilar → fundação → solo. Já as ações horizontais, sobretudo o vento (e, em menor escala, desaprumos e imperfeições geométricas), precisam de um sistema rígido que as leve até a fundação sem deslocamentos excessivos: é o contraventamento, formado por pórticos, pilares-parede, núcleos rígidos ou diagonais. Ele garante a estabilidade global do edifício.<br>Distratores: levar carga das lajes às vigas é função do apoio das lajes, parte do caminho vertical; flecha de laje se controla com espessura e rigidez da própria laje; retração se trata com juntas e armadura de pele, não com contraventamento; distribuir as cargas no solo é papel da fundação.",
+   "fonte": "Concepção estrutural (caminho das cargas e contraventamento); NBR 6118:2023, seção 15 (estabilidade global)"
+  },
+  {
+   "id": "ce10-q29",
+   "sub": "sistemas construtivos: área de influência",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um prédio da prefeitura tem 3 pavimentos iguais, com pilares em malha regular espaçados de 5 m numa direção e 4 m na outra. A carga total por pavimento, incluídos peso próprio, revestimentos e uso, é de 10 kN/m². Pelo método das áreas de influência, a carga vertical que chega à fundação de um pilar interno é de",
+   "alternativas": [
+    "150 kN.",
+    "200 kN.",
+    "300 kN.",
+    "600 kN.",
+    "2.400 kN."
+   ],
+   "correta": 3,
+   "explicacao": "A área de influência de um pilar vai até a metade da distância aos pilares vizinhos em cada direção.<br>1) Pilar interno: metade de 5 m para cada lado e metade de 4 m para cada lado → área = 5 × 4 = 20 m².<br>2) Carga por pavimento: 20 · 10 = 200 kN.<br>3) Três pavimentos: 3 · 200 = 600 kN (a carga se acumula de cima para baixo até a fundação).<br>Distratores: parar em um pavimento (200 kN); usar a área de um pilar de canto, 2,5 × 2 = 5 m² (150 kN); usar a área de um pilar de borda, 5 × 2 = 10 m² (300 kN); somar os quatro painéis inteiros que cercam o pilar, 80 m² (2.400 kN).",
+   "fonte": "Concepção estrutural (pré-dimensionamento de pilares por área de influência)"
+  },
+  {
+   "id": "ce10-q30",
+   "sub": "ações: permanentes, variáveis e excepcionais",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Ao revisar a memória de cálculo de uma garagem municipal em concreto armado, o fiscal conferiu a classificação das ações. Assinale a classificação correta.",
+   "alternativas": [
+    "Peso das alvenarias fixas: ação variável direta.",
+    "Choque de veículo contra pilar: ação variável.",
+    "Retração do concreto: ação permanente indireta.",
+    "Empuxo permanente de terra: ação excepcional.",
+    "Variação uniforme de temperatura: ação permanente."
+   ],
+   "correta": 2,
+   "explicacao": "Pela NBR 8681 e pela NBR 6118:2023, as ações se dividem em permanentes, variáveis e excepcionais.<br>Permanentes diretas: peso próprio, elementos construtivos fixos (alvenarias, revestimentos), instalações permanentes e empuxos permanentes. Permanentes indiretas: retração, fluência, deslocamentos de apoio, imperfeições geométricas e protensão (item 11.3.3). Por isso a retração está corretamente classificada.<br>Variáveis: cargas de uso, vento, água e variações de temperatura (item 11.4). Excepcionais: duração extremamente curta e probabilidade muito baixa, como choques de veículos, explosões e incêndios.<br>Erros nos distratores: alvenaria fixa é permanente; choque de veículo é excepcional; empuxo permanente é permanente direta; variação de temperatura é ação variável indireta.",
+   "fonte": "NBR 6118:2023, itens 11.3.2, 11.3.3 e 11.4; NBR 8681 (classificação das ações)"
+  },
+  {
+   "id": "ce10-q31",
+   "sub": "cisalhamento na flexão: seção circular",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um pino de aço de seção circular maciça, com área de 30 cm², numa ligação da cobertura de um ginásio municipal, trabalha à flexão com força cortante de 18 kN. A tensão de cisalhamento máxima na seção, pela teoria de vigas, é de",
+   "alternativas": [
+    "0,8 MPa.",
+    "6 MPa.",
+    "8 MPa.",
+    "9 MPa.",
+    "12 MPa."
+   ],
+   "correta": 2,
+   "explicacao": "Na flexão, o cisalhamento não é uniforme: é nulo nas bordas e máximo na linha neutra. O fator sobre a tensão média V/A depende da forma da seção:<br>• retângulo: τ máx = 1,5·V/A;<br>• círculo maciço: τ máx = 4·V/(3·A) ≈ 1,33·V/A.<br>1) Tensão média: 18/30 = 0,6 kN/cm².<br>2) Círculo: 4/3 · 0,6 = 0,8 kN/cm² = 8 MPa.<br>Distratores: aplicar o fator 1,5 do retângulo por hábito (9 MPa), a exceção que a questão testa; usar a tensão média V/A (6 MPa); usar o fator 2 do tubo de parede fina (12 MPa); esquecer que 1 kN/cm² = 10 MPa (0,8 MPa).",
+   "fonte": "Hibbeler, Resistência dos Materiais (tensão de cisalhamento em vigas)"
+  },
+  {
+   "id": "ce10-q32",
+   "sub": "flexão simples: carga admissível",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Numa passarela de madeira de um parque municipal, cada viga é biapoiada com vão de 4 m e tem seção retangular de 12 cm de largura por 20 cm de altura. A tensão admissível à flexão da madeira é 10 MPa. Desprezando o peso próprio e o cisalhamento, a maior carga uniformemente distribuída que a viga pode receber é",
+   "alternativas": [
+    "2 kN/m.",
+    "2,4 kN/m.",
+    "4 kN/m.",
+    "6 kN/m.",
+    "8 kN/m."
+   ],
+   "correta": 2,
+   "explicacao": "Três passos encadeados; a pergunta final é a carga, não o momento.<br>1) Módulo resistente: W = b·h²/6 = 12·20²/6 = 800 cm³.<br>2) Momento admissível: M = σ·W = 1 kN/cm² · 800 cm³ = 800 kN·cm = 8 kN·m (10 MPa = 1 kN/cm²).<br>3) Biapoiada com carga uniforme: M máx = q·L²/8 → 8 = q·16/8 → q = 4 kN/m.<br>Distratores: parar no momento e responder o número 8 (8 kN/m); tratar a carga total q·L como concentrada no meio, M = q·L²/4 (2 kN/m); usar q·L²/12, da biengastada (6 kN/m); deitar a seção, com W = 20·12²/6 = 480 cm³ (2,4 kN/m).",
+   "fonte": "Hibbeler, Resistência dos Materiais (flexão; tabela de momentos de vigas)"
+  },
+  {
+   "id": "ce10-q33",
+   "sub": "viga biapoiada com carga distribuída e concentrada",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em uma passarela, uma viga biapoiada de 6 m de vão recebe carga uniformemente distribuída de 10 kN/m em todo o vão e, além dela, uma carga concentrada de 20 kN no meio do vão. O momento fletor máximo, que traciona as fibras inferiores, vale",
+   "alternativas": [
+    "45 kN·m",
+    "105 kN·m",
+    "75 kN·m",
+    "30 kN·m",
+    "120 kN·m"
+   ],
+   "correta": 2,
+   "explicacao": "As duas cargas são simétricas, então ambas produzem momento máximo no meio do vão e os efeitos podem ser somados (superposição).<br>1) Carga distribuída: q·L²/8 = 10 × 36 / 8 = 45 kN·m.<br>2) Carga concentrada no meio: P·L/4 = 20 × 6 / 4 = 30 kN·m.<br>3) Total no meio do vão: 45 + 30 = 75 kN·m, tracionando as fibras inferiores (momento positivo).<br>Conferência pelas reações: cada apoio recebe (60 + 20)/2 = 40 kN; no meio, M = 40 × 3 − 10 × 3 × 1,5 = 120 − 45 = 75 kN·m.<br>Distratores: 45 kN·m considera só a carga distribuída e 30 kN·m só a concentrada; 105 kN·m usa P·L/2 (fórmula de balanço) para a carga concentrada; 120 kN·m usa q·L²/4 em vez de q·L²/8 para a parcela distribuída."
+  },
+  {
+   "id": "ce10-q34",
+   "sub": "viga com dois balanços",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma viga de concreto tem 8 m de vão entre os apoios e dois balanços de 2 m, um em cada ponta, com carga uniforme de 5 kN/m em todo o comprimento de 12 m. O momento fletor no meio do vão, que traciona as fibras inferiores, é igual a",
+   "alternativas": [
+    "30 kN·m",
+    "10 kN·m",
+    "40 kN·m",
+    "50 kN·m",
+    "90 kN·m"
+   ],
+   "correta": 0,
+   "explicacao": "1) Reações: carga total 5 × 12 = 60 kN, simétrica, logo 30 kN em cada apoio.<br>2) Momento sobre cada apoio (balanço): q·a²/2 = 5 × 4 / 2 = 10 kN·m, tracionando as fibras superiores.<br>3) Meio do vão, a 6 m da ponta: M = 30 × 4 − 5 × 6 × 3 = 120 − 90 = 30 kN·m, tracionando as fibras inferiores.<br>Atalho: q·L²/8 do vão menos o momento do balanço: 40 − 10 = 30 kN·m. Os balanços aliviam o vão.<br>Distratores: 10 kN·m é o momento sobre os apoios, que traciona as fibras superiores (pegadinha clássica de fibra); 40 kN·m ignora os balanços; 50 kN·m soma em vez de subtrair; 90 kN·m aplica q·L²/8 com o comprimento total de 12 m, como se os apoios estivessem nas pontas."
+  },
+  {
+   "id": "ce10-q35",
+   "sub": "viga Gerber",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Numa viga Gerber, o trecho AC tem apoios em A e B (vão AB de 6 m) e balanço BC de 2 m. Em C há uma rótula, na qual se apoia o trecho CD, de 4 m, com apoio simples em D. Só o trecho CD recebe carga uniforme de 10 kN/m. O momento fletor em B, em módulo, vale",
+   "alternativas": [
+    "20 kN·m",
+    "80 kN·m",
+    "60 kN·m",
+    "40 kN·m",
+    "zero"
+   ],
+   "correta": 3,
+   "explicacao": "Na viga Gerber resolve-se primeiro o trecho que não tem estabilidade própria (CD, apoiado na rótula) e transfere-se a reação dele ao trecho que o sustenta.<br>1) Trecho CD, biapoiado em C e D: carga 10 × 4 = 40 kN, simétrica; reação em C = 20 kN.<br>2) Essa força de 20 kN desce sobre a ponta do balanço BC (a rótula transmite cortante, só não transmite momento).<br>3) Momento em B: 20 × 2 = 40 kN·m, tracionando as fibras superiores.<br>Distratores: zero supõe que a rótula não transmite nada (ela anula só o momento); 20 kN·m é o momento máximo do próprio trecho CD (q·L²/8 = 10 × 16 / 8); 80 kN·m transfere a carga inteira de 40 kN para a ponta do balanço; 60 kN·m soma indevidamente o momento do trecho CD ao do balanço."
+  },
+  {
+   "id": "ce10-q36",
+   "sub": "viga inclinada",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A viga de uma escada, biapoiada e inclinada, vence 4 m na horizontal e 3 m na vertical (5 m de comprimento). Ela recebe carga vertical de 8 kN/m, medida por metro de projeção horizontal. O momento fletor máximo na viga vale",
+   "alternativas": [
+    "20 kN·m",
+    "16 kN·m",
+    "25 kN·m",
+    "12,8 kN·m",
+    "32 kN·m"
+   ],
+   "correta": 1,
+   "explicacao": "Com carga vertical dada por metro de projeção horizontal, o momento fletor da viga inclinada é igual ao de uma viga horizontal com o vão em planta.<br>1) Vão horizontal: 4 m.<br>2) M máx = q·L²/8 = 8 × 16 / 8 = 16 kN·m, no meio do vão.<br>Por quê: as reações são verticais (8 × 4 / 2 = 16 kN) e os braços de alavanca das forças verticais são medidos na horizontal, então a inclinação não altera o momento.<br>Distratores: 25 kN·m usa o comprimento inclinado de 5 m no lugar do vão horizontal; 20 kN·m seria a resposta se a carga fosse por metro de viga (carga total 8 × 5 = 40 kN, M = 40 × 4 / 8); 12,8 kN·m multiplica indevidamente por cos θ = 0,8; 32 kN·m usa q·L²/4."
+  },
+  {
+   "id": "ce10-q37",
+   "sub": "treliça pelo método das seções (Ritter)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma treliça de banzos paralelos, biapoiada nas pontas do banzo inferior, tem 8 m de vão em 4 painéis de 2 m e altura de 2 m. Há carga vertical de 10 kN, para baixo, em cada um dos três nós intermediários do banzo inferior. Um corte no segundo painel atravessa o banzo superior, uma diagonal e o banzo inferior; a diagonal cortada e o banzo inferior concorrem no nó inferior do meio do vão. A força no banzo superior cortado é",
+   "alternativas": [
+    "20 kN, tração",
+    "30 kN, compressão",
+    "40 kN, compressão",
+    "15 kN, compressão",
+    "20 kN, compressão"
+   ],
+   "correta": 4,
+   "explicacao": "Método das seções (Ritter): o polo de momentos é o ponto onde concorrem as outras duas barras cortadas, aqui o nó inferior do meio do vão (x = 4 m).<br>1) Reações: carga total 30 kN, simétrica → 15 kN em cada apoio.<br>2) Momento das forças à esquerda do corte em relação ao polo: 15 × 4 − 10 × 2 = 60 − 20 = 40 kN·m (a carga do nó x = 2 m fica à esquerda; a do nó x = 4 m está no próprio polo).<br>3) Braço do banzo superior: altura da treliça, 2 m. Força = 40 / 2 = 20 kN.<br>4) Sentido: em treliça biapoiada com carga para baixo, o banzo superior é comprimido (equivale à borda comprimida de uma viga).<br>Distratores: 30 kN esquece a carga do nó x = 2 m (60 / 2); 40 kN não divide o momento pela altura; 15 kN repete a reação; 20 kN de tração acerta o módulo e erra o sentido (tração é no banzo inferior)."
+  },
+  {
+   "id": "ce10-q38",
+   "sub": "treliça pelo método dos nós",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma tesoura simples tem duas pernas inclinadas e um tirante horizontal de 8 m; a cumeeira fica 3 m acima do tirante. Uma carga vertical de 30 kN atua na cumeeira, e os apoios ficam nas pontas do tirante. A força no tirante é",
+   "alternativas": [
+    "25 kN de tração",
+    "15 kN de tração",
+    "20 kN de tração",
+    "20 kN de compressão",
+    "40 kN de tração"
+   ],
+   "correta": 2,
+   "explicacao": "1) Reações: carga simétrica, 15 kN em cada apoio.<br>2) Geometria da perna: 4 m na horizontal e 3 m na vertical, logo 5 m de comprimento (triângulo 3-4-5); seno = 3/5 e cosseno = 4/5.<br>3) Nó do apoio, equilíbrio vertical: componente vertical da perna = 15 kN → força na perna = 15 × 5/3 = 25 kN (compressão).<br>4) Equilíbrio horizontal: tirante = 25 × 4/5 = 20 kN, de tração (ele segura o afastamento dos pés das pernas).<br>Conferência por Ritter: momento no meio da viga equivalente = 15 × 4 = 60 kN·m; 60 / 3 = 20 kN.<br>Distratores: 25 kN é a força na perna, que é comprimida; 15 kN repete a reação; 20 kN de compressão inverte o sentido; 40 kN usa P·L/(2·h) em vez de P·L/(4·h)."
+  },
+  {
+   "id": "ce10-q39",
+   "sub": "viga engastada e apoiada (hiperestática)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma viga de 5 m, engastada numa extremidade e simplesmente apoiada na outra, recebe carga uniforme de 16 kN/m em todo o vão. A reação vertical no engaste vale",
+   "alternativas": [
+    "30 kN",
+    "40 kN",
+    "80 kN",
+    "90 kN",
+    "50 kN"
+   ],
+   "correta": 4,
+   "explicacao": "Viga engastada-apoiada com carga uniforme (resultado tabelado): reação no engaste 5·q·L/8, no apoio simples 3·q·L/8 e momento no engaste q·L²/8, tracionando as fibras superiores.<br>1) Carga total: q·L = 16 × 5 = 80 kN.<br>2) Engaste: 5/8 × 80 = 50 kN. Apoio simples: 3/8 × 80 = 30 kN. Soma 80 kN, confere.<br>Outra forma de ver: o momento de engaste (16 × 25 / 8 = 50 kN·m) desequilibra as reações em M/L = 50 / 5 = 10 kN; o engaste recebe 40 + 10 = 50 kN e o apoio 40 − 10 = 30 kN.<br>Distratores: 30 kN troca as reações (o engaste, mais rígido, recebe mais); 40 kN trata a viga como biapoiada (q·L/2); 80 kN é a carga total; 90 kN soma q·L/2 ao momento de engaste, misturando força e momento."
+  },
+  {
+   "id": "ce10-q40",
+   "sub": "arco triarticulado atirantado",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um arco triarticulado atirantado tem 16 m de vão e rótula no topo, 3 m acima do tirante. Recebe carga vertical uniforme de 6 kN/m por metro de projeção horizontal, e os apoios ficam no mesmo nível. A força no tirante é",
+   "alternativas": [
+    "64 kN de tração",
+    "48 kN de tração",
+    "192 kN de tração",
+    "64 kN de compressão",
+    "128 kN de tração"
+   ],
+   "correta": 0,
+   "explicacao": "No arco atirantado, o tirante absorve o empuxo horizontal H, ficando tracionado com força igual a H; os apoios recebem só reações verticais.<br>1) Viga biapoiada equivalente: reações verticais 6 × 16 / 2 = 48 kN; momento no meio (posição da rótula) M₀ = q·L²/8 = 6 × 256 / 8 = 192 kN·m.<br>2) Como o momento na rótula é nulo, H·f = M₀ → H = 192 / 3 = 64 kN.<br>3) Tirante: 64 kN de tração (ele impede que os pés do arco se abram).<br>Distratores: 48 kN é a reação vertical; 192 kN esquece de dividir pela flecha f; 128 kN usa q·L²/(4·f); 64 kN de compressão acerta o valor, mas o tirante segura o afastamento dos apoios, portanto é tracionado."
+  },
+  {
+   "id": "ce10-q41",
+   "sub": "tensão normal na flexão (M/W)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma viga de madeira de seção retangular, com 12 cm de base e 30 cm de altura, trabalhando em pé (altura na vertical), está submetida a momento fletor de 27 kN·m. A tensão normal máxima de flexão na seção é",
+   "alternativas": [
+    "1,5 MPa",
+    "30 MPa",
+    "37,5 MPa",
+    "15 MPa",
+    "7,5 MPa"
+   ],
+   "correta": 3,
+   "explicacao": "Tensão máxima de flexão: σ = M / W, com W = b·h²/6 para a seção retangular.<br>1) W = 12 × 30² / 6 = 12 × 900 / 6 = 1.800 cm³.<br>2) M = 27 kN·m = 2.700 kN·cm.<br>3) σ = 2.700 / 1.800 = 1,5 kN/cm² = 15 MPa (1 kN/cm² = 10 MPa). Tração numa borda, compressão na outra, zero na linha neutra.<br>Distratores: 1,5 MPa esquece de converter kN/cm² para MPa; 30 MPa usa b·h²/12 (confunde com a inércia b·h³/12); 37,5 MPa troca base e altura (W = 30 × 12² / 6 = 720 cm³), como se a viga estivesse deitada; 7,5 MPa usa b·h²/3."
+  },
+  {
+   "id": "ce10-q42",
+   "sub": "cisalhamento na flexão: altura mínima",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Uma viga de madeira de seção retangular, com base de 10 cm, deve resistir a força cortante máxima de 18 kN. A tensão de cisalhamento admissível é 1,5 MPa. Desprezando outras verificações, a altura mínima da seção é",
+   "alternativas": [
+    "12 cm",
+    "18 cm",
+    "1,8 cm",
+    "180 cm",
+    "24 cm"
+   ],
+   "correta": 1,
+   "explicacao": "Na seção retangular a tensão de cisalhamento é parabólica, nula nas bordas e máxima na linha neutra: τ máx = 1,5·V / (b·h).<br>1) Converta: 1,5 MPa = 0,15 kN/cm².<br>2) Imponha τ máx ≤ τ adm: 1,5 × 18 / (10 × h) ≤ 0,15.<br>3) 27 / (10·h) ≤ 0,15 → h ≥ 27 / 1,5 = 18 cm.<br>Conferência: A = 180 cm²; τ = 1,5 × 18 / 180 = 0,15 kN/cm² = 1,5 MPa.<br>Distratores: 12 cm usa a tensão média V/A, sem o fator 1,5 (o erro preferido da banca); 24 cm usa fator 2; 1,8 cm toma 1,5 MPa como 1,5 kN/cm²; 180 cm converte 1,5 MPa em 0,015 kN/cm² (divide por 100 em vez de 10)."
+  },
+  {
+   "id": "ce10-q43",
+   "sub": "torção em eixo circular maciço",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um eixo maciço de seção circular, com 4 cm de diâmetro, transmite torque de 1,2 kN·m. A tensão de cisalhamento máxima, na superfície do eixo, expressa em função de π, é",
+   "alternativas": [
+    "150/π MPa",
+    "30/π MPa",
+    "300/π MPa",
+    "600/π MPa",
+    "3/π MPa"
+   ],
+   "correta": 2,
+   "explicacao": "Torção em eixo circular: τ = T·r / J, com J = π·d⁴/32 e r = d/2, o que resulta em τ máx = 16·T / (π·d³).<br>1) T = 1,2 kN·m = 120 kN·cm.<br>2) d³ = 4³ = 64 cm³.<br>3) τ máx = 16 × 120 / (π × 64) = 1.920 / (64·π) = 30/π kN/cm².<br>4) Em MPa (1 kN/cm² = 10 MPa): 300/π MPa, cerca de 95 MPa.<br>Distratores: 30/π MPa esquece a conversão de kN/cm² para MPa; 3/π MPa usa o torque em kN·m sem passar para kN·cm (e converte o resultado); 600/π MPa usa 32 no lugar de 16, ou o diâmetro como raio, ou o momento de inércia π·d⁴/64 no lugar do polar (todos dobram a tensão); 150/π MPa usa 8 no lugar de 16 (por exemplo, J = π·d⁴/16), o que reduz a tensão à metade."
+  },
+  {
+   "id": "ce10-q44",
+   "sub": "alongamento de barra com trechos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma barra de aço (E = 200 GPa) tem dois trechos: um de 2 m, com área de 10 cm², e outro de 2 m, com área de 5 cm². Ela é tracionada por força axial de 100 kN. O alongamento total da barra é",
+   "alternativas": [
+    "1,0 mm",
+    "2,0 mm",
+    "4,0 mm",
+    "30 mm",
+    "3,0 mm"
+   ],
+   "correta": 4,
+   "explicacao": "Em barra com trechos de seções diferentes, calcule ΔL = N·L / (E·A) em cada trecho e some.<br>1) E = 200 GPa = 20.000 kN/cm². L = 2 m = 200 cm.<br>2) Trecho de 10 cm²: 100 × 200 / (20.000 × 10) = 0,1 cm = 1,0 mm.<br>3) Trecho de 5 cm²: 100 × 200 / (20.000 × 5) = 0,2 cm = 2,0 mm (metade da área, o dobro do alongamento).<br>4) Total: 1,0 + 2,0 = 3,0 mm.<br>Distratores: 1,0 mm considera só o trecho mais grosso; 2,0 mm usa a área de 10 cm² nos 4 m; 4,0 mm usa a área de 5 cm² nos 4 m; 30 mm converte 200 GPa em 2.000 kN/cm² (1 GPa = 100 kN/cm², e não 10). Usar a área média também erra: dá cerca de 2,7 mm."
+  },
+  {
+   "id": "ce10-q45",
+   "sub": "flecha de viga biapoiada com carga central",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma viga de madeira biapoiada, com 3 m de vão, seção retangular de 10 cm de base por 30 cm de altura e módulo de elasticidade de 10 GPa, recebe carga concentrada de 10 kN no meio do vão. Desprezando o peso próprio, a flecha máxima é",
+   "alternativas": [
+    "2,5 mm",
+    "0,25 mm",
+    "22,5 mm",
+    "40 mm",
+    "25 mm"
+   ],
+   "correta": 0,
+   "explicacao": "Flecha de viga biapoiada com carga concentrada no meio: f = P·L³ / (48·E·I).<br>1) Unidades em kN e cm: E = 10 GPa = 1.000 kN/cm²; L = 300 cm; L³ = 27.000.000 cm³.<br>2) I = b·h³/12 = 10 × 27.000 / 12 = 22.500 cm⁴.<br>3) Numerador: 10 × 27.000.000 = 270.000.000.<br>4) Denominador: 48 × 1.000 × 22.500 = 1.080.000.000.<br>5) f = 0,25 cm = 2,5 mm.<br>Distratores: 0,25 mm deixa o resultado em cm e lê como mm; 25 mm erra a conversão de cm para mm (multiplica por 100); 22,5 mm troca base e altura no cálculo da inércia (I = 30 × 1.000 / 12 = 2.500 cm⁴), como se a viga estivesse deitada; 40 mm usa P·L³/(3·E·I), que é a flecha do balanço com carga na ponta."
+  },
+  {
+   "id": "ce10-q46",
+   "sub": "tensão térmica com dilatação impedida",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma barra de aço, com as duas extremidades totalmente impedidas de se deslocar e sem tensão inicial, sofre redução de temperatura de 20 °C. Considere E = 200 GPa e α = 10<sup>−5</sup>/°C. A tensão que surge na barra é de",
+   "alternativas": [
+    "40 MPa de compressão",
+    "4 MPa de tração",
+    "400 MPa de tração",
+    "40 MPa de tração",
+    "20 MPa de tração"
+   ],
+   "correta": 3,
+   "explicacao": "Se a barra estivesse livre, encurtaria ε = α·ΔT. Como as extremidades estão impedidas, surge uma tensão que anula exatamente esse encurtamento: σ = E·α·ΔT, independente do comprimento.<br>1) ε térmica = 10⁻⁵ × 20 = 2 × 10⁻⁴.<br>2) E = 200 GPa = 200.000 MPa.<br>3) σ = 200.000 × 2 × 10⁻⁴ = 40 MPa.<br>4) Sentido: a barra quer encolher e os apoios a seguram esticada, portanto a tensão é de tração (num aquecimento seria compressão).<br>Distratores: 40 MPa de compressão inverte o sentido; 4 MPa e 400 MPa erram a potência de dez ao converter GPa em MPa; 20 MPa supõe, sem fundamento, que só metade da deformação é impedida."
+  },
+  {
+   "id": "ce10-q47",
+   "sub": "ensaio de tração: módulo de elasticidade",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Num ensaio de tração, um corpo de prova de aço com seção de 100 mm² recebe força de 40 kN, e a base de medida, de 200 mm, alonga-se 0,4 mm, ainda no regime elástico. O módulo de elasticidade do material é",
+   "alternativas": [
+    "20 GPa",
+    "200 GPa",
+    "2.000 GPa",
+    "100 GPa",
+    "0,2 GPa"
+   ],
+   "correta": 1,
+   "explicacao": "Lei de Hooke: σ = E·ε, logo E = σ / ε.<br>1) Tensão: σ = 40.000 N / 100 mm² = 400 N/mm² = 400 MPa.<br>2) Deformação específica: ε = ΔL / L = 0,4 / 200 = 0,002 (adimensional).<br>3) E = 400 / 0,002 = 200.000 MPa = 200 GPa, valor típico do aço.<br>Distratores: 20 GPa resulta de ε = 0,02 (vírgula deslocada); 2.000 GPa resulta de ε = 0,0002; 100 GPa divide o alongamento pela área (0,4 / 100) em vez de dividir pela base de medida; 0,2 GPa erra a conversão final (divide 200.000 MPa por 10⁶ em vez de 10³)."
+  },
+  {
+   "id": "ce10-q48",
+   "sub": "área de influência e carga em pilar",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um pilar interno de um prédio residencial de 4 pavimentos tem, em cada pavimento, área de influência de 4 m × 5 m. Cada laje é maciça, de concreto armado, com 12 cm de espessura, revestimento de 1,0 kN/m² e carga variável de 1,5 kN/m². Adote 25 kN/m³ para o concreto armado, despreze vigas, alvenarias e peso do pilar e não aplique coeficientes de ponderação. A carga característica na base do pilar é",
+   "alternativas": [
+    "110 kN",
+    "320 kN",
+    "550 kN",
+    "360 kN",
+    "440 kN"
+   ],
+   "correta": 4,
+   "explicacao": "A carga vertical segue o caminho laje → viga → pilar → fundação; a área de influência estima a parcela do pavimento que descarrega no pilar.<br>1) Peso próprio da laje: 25 kN/m³ × 0,12 m = 3,0 kN/m².<br>2) Carga por metro quadrado: 3,0 + 1,0 (revestimento) + 1,5 (variável) = 5,5 kN/m².<br>3) Área de influência: 4 × 5 = 20 m² → 5,5 × 20 = 110 kN por pavimento.<br>4) Quatro pavimentos: 4 × 110 = 440 kN.<br>Distratores: 110 kN considera um só pavimento; 320 kN esquece a carga variável (4,0 × 80); 360 kN esquece o revestimento (4,5 × 80); 550 kN conta 5 pavimentos. Os valores 25 kN/m³ (massa específica de 2.500 kg/m³ do concreto armado) e 1,5 kN/m² (carga variável mínima em dormitórios, salas, cozinhas e sanitários residenciais) são de norma.",
+   "fonte": "NBR 6118:2023, item 8.2.2 (concreto armado, 2.500 kg/m³); NBR 6120:2019 (carga variável de 1,5 kN/m² em edifícios residenciais)"
+  }
+ ]
+}

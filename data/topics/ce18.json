@@ -1,0 +1,1436 @@
+{
+ "id": "ce18",
+ "materia": "ce",
+ "titulo": "Instalações hidrossanitárias, gás e incêndio",
+ "resumo": [
+  "<b>Pressão num ponto</b>: P final = P inicial ± desnível − J × (L real + L equivalente). Descer soma, subir subtrai, atrito sempre subtrai. 1 mca = 10 kPa.",
+  "<b>Recalque</b>: vazão = volume a repor ÷ horas de funcionamento; m³/h ÷ 3,6 = L/s. Área do tubo = vazão ÷ velocidade (1 m² = 10.000 cm²).",
+  "<b>Bombas iguais</b>: em série somam a altura manométrica (mesma vazão); em paralelo somam a vazão (mesma altura).",
+  "<b>NBR 5626:2020, pressões</b>: dinâmica mínima de 5 kPa em qualquer ponto e 10 kPa no ponto de utilização; estática máxima de 400 kPa (40 mca); sobrepressão até 200 kPa; velocidade máxima de 3 m/s.",
+  "<b>NBR 5626:2020, ensaios e prazos</b>: estanqueidade da tubulação a 1,5 vez a pressão de trabalho; reservatório estanque por 72 h; reposição do consumo diário em até 6 h. Manutenção semestral (limpeza e estanqueidade do reservatório, estanqueidade das peças), menos o dispositivo contra refluxo, que é anual.",
+  "<b>Esgoto (NBR 8160:1999)</b>: ramal de descarga DN 40 no lavatório e DN 50 na pia de cozinha; caixa sifonada DN 100 até 6 UHC, DN 125 até 10 UHC e DN 150 até 15 UHC; dispositivos de inspeção a no máximo 25 m um do outro; declividade mínima de 2% até DN 75 e 1% a partir de DN 100. O fecho hídrico barra os gases e a ventilação o protege.",
+  "<b>Águas pluviais (NBR 10844:1989)</b>: Q (L/min) = I (mm/h) × A (m²) ÷ 60; condutor horizontal com lâmina de 2/3 do diâmetro; não ligar à rede de esgoto. <b>Tanque séptico</b> (NBR 17076:2024, que substituiu as NBR 7229:1993 e 13969:1997): sedimentação, flotação e digestão.",
+  "<b>Gás (NBR 15526:2012)</b>: pressão máxima de operação de 150 kPa; 7,5 kPa dentro da unidade habitacional; perda de carga de até 10% no trecho que alimenta um aparelho; ensaio de estanqueidade em uso de no mínimo 5 min; abrigo de medidores ventilado com 1/10 da área da planta.",
+  "<b>Incêndio</b>: tetraedro (combustível, comburente, calor, reação em cadeia); classes A (sólidos), B (líquidos e gases), C (elétrico energizado), D (metais), K (óleo de cozinha). Iluminação de emergência até 30 Vcc, 12 A e 25 luminárias por circuito (valores da edição anterior da NBR 10898, que a banca cobrou); detector pontual de fumaça cobre até 81 m².",
+  "<b>São Paulo</b>: Decreto Estadual 69.118/2024 (revogou o 63.911/2018) e Instruções Técnicas do Corpo de Bombeiros. AVCB sai após vistoria técnica; CLCB sai após apresentação de documentos."
+ ],
+ "normas": [
+  "NBR 5626:2020 – Sistemas prediais de água fria e água quente: projeto, execução, operação e manutenção (substituiu a NBR 5626:1998 e a NBR 7198:1993)",
+  "NBR 8160:1999 – Sistemas prediais de esgoto sanitário: projeto e execução",
+  "NBR 17076:2024 – Projeto de sistema de tratamento de esgoto de menor porte (substituiu a NBR 7229:1993, de tanques sépticos, e a NBR 13969:1997, de tratamento complementar e disposição final; a banca ainda pode citar as normas antigas)",
+  "NBR 10844:1989 – Instalações prediais de águas pluviais",
+  "NBR 15526:2012 – Redes de distribuição interna para gases combustíveis em instalações residenciais e comerciais",
+  "NBR 13103 – Instalação de aparelhos a gás (confira a edição vigente; a banca cobrou valores de edição anterior)",
+  "NBR 13523:2019 – Central de gás liquefeito de petróleo (GLP)",
+  "NBR 12693:2021 – Sistemas de proteção por extintores de incêndio",
+  "NBR 13714:2000 – Sistemas de hidrantes e de mangotinhos para combate a incêndio",
+  "NBR 10897:2020 – Sistemas de proteção contra incêndio por chuveiros automáticos",
+  "NBR 9077 – Saídas de emergência em edifícios",
+  "NBR 10898:2023 – Sistema de iluminação de emergência (os valores cobrados pela banca vêm de edições anteriores)",
+  "NBR 16820 – Sistemas de sinalização de emergência",
+  "NBR 17240:2010 – Sistemas de detecção e alarme de incêndio",
+  "NBR 11742 – Porta corta-fogo para saída de emergência (a banca cobrou a edição de 2018)",
+  "Decreto Estadual (SP) nº 69.118/2024 – Regulamento de segurança contra incêndios das edificações e áreas de risco",
+  "Instruções Técnicas do Corpo de Bombeiros de SP: IT 03, IT 18, IT 19, IT 21 e IT 22 (edição vigente)"
+ ],
+ "licoes": [
+  {
+   "id": "ce18-l1",
+   "titulo": "Pressão no ponto: perda de carga e comprimento equivalente",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "O chuveiro fraco do último andar",
+     "html": "<p>O molde de cálculo mais repetido deste tópico (5 provas) pede a <b>pressão num ponto</b> da instalação. Comece pelo básico: com a água <b>parada</b>, a pressão é a altura de água acima do ponto.</p><svg viewBox=\"0 0 320 170\"><rect x=\"20\" y=\"10\" width=\"90\" height=\"40\" stroke=\"currentColor\" fill=\"none\" /><line x1=\"20\" y1=\"22\" x2=\"110\" y2=\"22\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"120\" y=\"26\" font-size=\"12\" fill=\"currentColor\" >nível da água</text><line x1=\"65\" y1=\"50\" x2=\"65\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"65\" y1=\"140\" x2=\"200\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"205\" cy=\"140\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"215\" y=\"144\" font-size=\"12\" fill=\"currentColor\" >chuveiro</text><line x1=\"260\" y1=\"22\" x2=\"260\" y2=\"140\" stroke=\"currentColor\" stroke-dasharray=\"2 3\"/><line x1=\"254\" y1=\"22\" x2=\"266\" y2=\"22\" stroke=\"currentColor\" /><line x1=\"254\" y1=\"140\" x2=\"266\" y2=\"140\" stroke=\"currentColor\" /><text x=\"268\" y=\"85\" font-size=\"12\" fill=\"currentColor\" >h</text><text x=\"20\" y=\"165\" font-size=\"12\" fill=\"currentColor\" >Parado: pressão = altura h (em mca)</text></svg><p>Unidade da prova: <b>mca</b> (metro de coluna d'água). Conversão que você vai usar o tempo todo:</p><div class=\"formula\">1 mca = 10 kPa</div><p>Nível 7 m acima do chuveiro → 7 mca = 70 kPa.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Água correndo perde pressão",
+     "html": "<p>Quando a água corre, ela \"gasta\" pressão no atrito. A banca dá a <b>perda unitária J</b> (metros perdidos por metro de tubo, m/m).</p><svg viewBox=\"0 0 320 120\"><circle cx=\"25\" cy=\"50\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"18\" y=\"35\" font-size=\"12\" fill=\"currentColor\" >A</text><line x1=\"25\" y1=\"50\" x2=\"120\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"120\" y1=\"50\" x2=\"120\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"120\" y1=\"20\" x2=\"220\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"220\" y1=\"20\" x2=\"220\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"220\" y1=\"50\" x2=\"295\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"295\" cy=\"50\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"288\" y=\"35\" font-size=\"12\" fill=\"currentColor\" >B</text><rect x=\"160\" y=\"12\" width=\"16\" height=\"16\" stroke=\"currentColor\" fill=\"none\" /><text x=\"140\" y=\"45\" font-size=\"12\" fill=\"currentColor\" >registro</text><text x=\"20\" y=\"80\" font-size=\"12\" fill=\"currentColor\" >L real = soma dos tubos</text><text x=\"20\" y=\"98\" font-size=\"12\" fill=\"currentColor\" >L equivalente = joelhos + tê + registro</text><text x=\"20\" y=\"116\" font-size=\"12\" fill=\"currentColor\" >perda = J × (L real + L equivalente)</text></svg><p>Cada conexão vale um pedaço de tubo reto: o <b>comprimento equivalente</b>, que o enunciado informa.</p><div class=\"formula\">P jusante = P montante − J × (L real + L equivalente)</div><p>Montante = de onde a água vem. Jusante = para onde ela vai.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Pressão na torneira",
+     "enunciado": "Um ponto de tomada tem pressão de 8 mca. Até a torneira, no mesmo nível, há 15 m de tubo, 3 joelhos (comprimento equivalente de 1,0 m cada) e 1 tê (2,0 m). A perda unitária é 0,1 m/m. Qual é a pressão na torneira?",
+     "passos": [
+      "Some os comprimentos equivalentes: 3 joelhos × 1,0 m = <b>3,0 m</b>; 1 tê = 2,0 m. Total: 3,0 + 2,0 = <b>5,0 m</b>. Multiplique pela quantidade de peças.",
+      "Comprimento total = real + equivalente = 15 + 5 = <b>20 m</b>. É sobre ele que a perda unitária age.",
+      "Perda de carga = J × comprimento total = 0,1 × 20 = <b>2,0 m</b> (ou 2,0 mca).",
+      "Pressão na torneira = 8 − 2 = <b>6 mca</b>. Mesmo nível: não há desnível para somar nem subtrair."
+     ],
+     "resposta": "<b>6 mca</b> (60 kPa). Checagem: quem esquece as conexões faz 0,1 × 15 = 1,5 e marca 6,5 mca, que costuma estar entre as alternativas."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Ponto de tomada com 12 mca. Até o chuveiro, no mesmo nível: 18 m de tubo e conexões que somam 2 m de comprimento equivalente. Perda unitária de 0,05 m/m. Pressão no chuveiro:",
+     "alternativas": [
+      "10,0 mca",
+      "11,0 mca",
+      "11,1 mca",
+      "13,0 mca"
+     ],
+     "correta": 1,
+     "explicacao": "Comprimento total = 18 + 2 = 20 m. Perda = 0,05 × 20 = 1,0 m. Pressão = 12 − 1 = 11,0 mca. Quem marca 11,1 esqueceu o comprimento equivalente (0,05 × 18 = 0,9). Quem marca 13,0 somou a perda, e perda sempre se subtrai."
+    },
+    {
+     "t": "conceito",
+     "titulo": "E quando os pontos não estão no mesmo nível?",
+     "html": "<p>O desnível entra como metros de coluna d'água, antes da perda:</p><table><thead><tr><th>A água...</th><th>Pressão</th></tr></thead><tbody><tr><td><b>desce</b> h metros</td><td>ganha h (some)</td></tr><tr><td><b>sobe</b> h metros</td><td>perde h (subtraia)</td></tr><tr><td>corre por atrito</td><td>sempre perde J × L total</td></tr></tbody></table><div class=\"formula\">P final = P inicial ± desnível − J × L total</div><div class=\"callout\">A perda por atrito nunca vira ganho. Só o desnível pode somar.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Do reservatório ao chuveiro",
+     "enunciado": "O nível da água do reservatório está 7 m acima de um chuveiro. A tubulação tem 16 m de comprimento real e 4 m de comprimento equivalente. A perda unitária é 0,10 m/m. Qual é a pressão dinâmica no chuveiro, em kPa?",
+     "passos": [
+      "Pressão disponível pelo desnível: a água desce 7 m, então parte de <b>7 mca</b> (na superfície livre a pressão é zero).",
+      "Comprimento total = 16 + 4 = <b>20 m</b>.",
+      "Perda de carga = 0,10 × 20 = <b>2,0 m</b>.",
+      "Pressão no chuveiro = 7 − 2 = <b>5 mca</b>.",
+      "Converta: 5 mca × 10 = <b>50 kPa</b>. Leia a unidade pedida antes de marcar."
+     ],
+     "resposta": "<b>50 kPa</b> (5 mca). Checagem: com a água parada seriam 70 kPa; correndo, tem de dar menos."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "No ponto A a pressão é 10 mca. O ponto B fica 3 m ACIMA de A. Entre eles, o comprimento total (real + equivalente) é 20 m e a perda unitária é 0,05 m/m. Pressão em B:",
+     "alternativas": [
+      "6 mca",
+      "7 mca",
+      "9 mca",
+      "12 mca"
+     ],
+     "correta": 0,
+     "explicacao": "A água sobe 3 m: perde 3 mca. Atrito: 0,05 × 20 = 1 mca. Pressão em B = 10 − 3 − 1 = 6 mca. Quem marca 9 esqueceu o desnível; quem marca 7 esqueceu o atrito; quem marca 12 somou o desnível como se a água descesse."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP monta essa conta",
+     "html": "<ul><li>Dá a lista de conexões com o comprimento equivalente <b>de cada uma</b>. Multiplique pela quantidade (2 cotovelos = 2 vezes).</li><li>O distrator clássico é a resposta de quem usou só o comprimento real.</li><li>Em rede ou adutora o molde é o mesmo: cota de montante, cota de jusante, perda unitária e, às vezes, uma \"perda acidental\" já em metros, que você soma à perda.</li><li>Confira a unidade pedida: mca ou kPa (multiplique por 10).</li></ul><div class=\"callout\">Roteiro: desnível → comprimento total → perda → subtrai.</div>"
+    }
+   ]
+  },
+  {
+   "id": "ce18-l2",
+   "titulo": "Recalque: vazão, velocidade e bombas",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Quanto a bomba precisa mandar?",
+     "html": "<p>Molde de 3 provas: a caixa tem tantos m³ e a bomba trabalha tantas horas por dia. Qual é a vazão de recalque?</p><div class=\"formula\">vazão = volume a repor ÷ tempo de funcionamento</div><p>O que derruba é a unidade. Guarde:</p><table><thead><tr><th>De</th><th>Para</th><th>Faça</th></tr></thead><tbody><tr><td>m³</td><td>litros</td><td>× 1.000</td></tr><tr><td>hora</td><td>segundos</td><td>× 3.600</td></tr><tr><td>m³/h</td><td>L/s</td><td>÷ 3,6</td></tr></tbody></table><div class=\"callout\">Atalho: ache em m³/h e divida por 3,6.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Vazão de recalque",
+     "enunciado": "O reservatório superior de um edifício precisa receber 72 m³ por dia. A bomba de recalque funciona 5 horas por dia. Qual é a vazão, em litros por segundo?",
+     "passos": [
+      "Vazão em m³/h: 72 ÷ 5 = <b>14,4 m³/h</b>. Volume dividido pelo tempo.",
+      "Passe para L/s dividindo por 3,6: 14,4 ÷ 3,6 = <b>4</b>. (36 × 4 = 144.)",
+      "Confira pelo caminho longo: 72.000 L ÷ 18.000 s = <b>4 L/s</b>. (5 h × 3.600 = 18.000 s.)"
+     ],
+     "resposta": "<b>4 L/s</b>. Checagem: 4 L/s × 3.600 s = 14.400 L por hora; em 5 h, 72.000 L = 72 m³."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um reservatório de 54 m³ deve ser enchido por uma bomba que funciona 6 horas por dia. A vazão de recalque é:",
+     "alternativas": [
+      "1,5 L/s",
+      "2,5 L/s",
+      "9,0 L/s",
+      "15,0 L/s"
+     ],
+     "correta": 1,
+     "explicacao": "54 ÷ 6 = 9 m³/h. 9 ÷ 3,6 = 2,5 L/s. Quem marca 9,0 parou em m³/h e esqueceu de converter. Quem marca 1,5 ou 15 errou a divisão por 3,6."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Velocidade e área do tubo",
+     "html": "<p>Segundo molde: dão a vazão e a velocidade e pedem a <b>área</b> do tubo (ou o contrário).</p><div class=\"formula\">vazão = velocidade × área</div><p>Trabalhe tudo em metro e segundo:</p><ul><li>vazão em <b>m³/s</b> (L/s ÷ 1.000)</li><li>velocidade em <b>m/s</b></li><li>área sai em <b>m²</b></li></ul><div class=\"callout\">Para passar m² para cm², multiplique por <b>10.000</b> (100 × 100), não por 100.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Área da tubulação de recalque",
+     "enunciado": "Uma tubulação de recalque conduz 3 L/s com velocidade de 1,5 m/s. Qual é a área da seção transversal, em cm²?",
+     "passos": [
+      "Vazão em m³/s: 3 ÷ 1.000 = <b>0,003 m³/s</b>.",
+      "Área = vazão ÷ velocidade = 0,003 ÷ 1,5 = <b>0,002 m²</b>. (3 ÷ 1,5 = 2.)",
+      "Converta para cm²: 0,002 × 10.000 = <b>20 cm²</b>."
+     ],
+     "resposta": "<b>20 cm²</b>. Checagem: 0,002 m² × 1,5 m/s = 0,003 m³/s = 3 L/s."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Duas bombas iguais: série ou paralelo",
+     "html": "<svg viewBox=\"0 0 320 150\"><text x=\"10\" y=\"16\" font-size=\"12\" fill=\"currentColor\" >SÉRIE: uma empurra a outra</text><rect x=\"20\" y=\"28\" width=\"50\" height=\"30\" stroke=\"currentColor\" fill=\"none\" /><text x=\"32\" y=\"48\" font-size=\"12\" fill=\"currentColor\" >B1</text><line x1=\"70\" y1=\"43\" x2=\"110\" y2=\"43\" stroke=\"currentColor\" stroke-width=\"3\"/><rect x=\"110\" y=\"28\" width=\"50\" height=\"30\" stroke=\"currentColor\" fill=\"none\" /><text x=\"122\" y=\"48\" font-size=\"12\" fill=\"currentColor\" >B2</text><line x1=\"160\" y1=\"43\" x2=\"200\" y2=\"43\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"208\" y=\"40\" font-size=\"12\" fill=\"currentColor\" >soma ALTURA</text><text x=\"208\" y=\"56\" font-size=\"12\" fill=\"currentColor\" >mesma vazão</text><text x=\"10\" y=\"86\" font-size=\"12\" fill=\"currentColor\" >PARALELO: lado a lado</text><rect x=\"60\" y=\"96\" width=\"50\" height=\"22\" stroke=\"currentColor\" fill=\"none\" /><text x=\"72\" y=\"112\" font-size=\"12\" fill=\"currentColor\" >B1</text><rect x=\"60\" y=\"124\" width=\"50\" height=\"22\" stroke=\"currentColor\" fill=\"none\" /><text x=\"72\" y=\"140\" font-size=\"12\" fill=\"currentColor\" >B2</text><line x1=\"20\" y1=\"107\" x2=\"60\" y2=\"107\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"20\" y1=\"135\" x2=\"60\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"20\" y1=\"107\" x2=\"20\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"110\" y1=\"107\" x2=\"150\" y2=\"107\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"110\" y1=\"135\" x2=\"150\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"150\" y1=\"107\" x2=\"150\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"150\" y1=\"121\" x2=\"200\" y2=\"121\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"208\" y=\"116\" font-size=\"12\" fill=\"currentColor\" >soma VAZÃO</text><text x=\"208\" y=\"132\" font-size=\"12\" fill=\"currentColor\" >mesma altura</text></svg><p>Com duas bombas <b>iguais</b>, a banca considera:</p><ul><li><b>Série</b>: a altura manométrica dobra, a vazão é a de uma bomba.</li><li><b>Paralelo</b>: a vazão dobra, a altura é a de uma bomba.</li></ul><p>Consequência cobrada: em série, cada bomba vence <b>metade</b> da altura total; em paralelo, cada uma manda <b>metade</b> da vazão total. A potência de cada uma é metade da potência do conjunto.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma bomba sozinha fornece 5 L/s a 20 m de altura manométrica. Duas bombas iguais a ela, ligadas em PARALELO, fornecem:",
+     "alternativas": [
+      "5 L/s a 40 m",
+      "10 L/s a 20 m",
+      "10 L/s a 40 m",
+      "5 L/s a 20 m"
+     ],
+     "correta": 1,
+     "explicacao": "Em paralelo somam-se as vazões (5 + 5 = 10 L/s) e a altura continua a de uma bomba (20 m). A opção 5 L/s a 40 m é a ligação em série. Dobrar as duas coisas não existe."
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Quanto pesa a reserva de incêndio",
+     "enunciado": "Um prédio tem 25 apartamentos com 4 pessoas cada e consumo de 200 litros por pessoa por dia. O projeto reserva 2 dias de consumo mais 10.000 litros de reserva de incêndio. O reservatório superior guarda 40% do volume total. A reserva de incêndio representa que percentual do reservatório superior?",
+     "passos": [
+      "População: 25 × 4 = <b>100 pessoas</b>.",
+      "Consumo diário: 100 × 200 = <b>20.000 L</b>. Em 2 dias: <b>40.000 L</b>.",
+      "Volume total: 40.000 + 10.000 = <b>50.000 L</b>. A reserva de incêndio entra no total.",
+      "Reservatório superior: 40% de 50.000 = <b>20.000 L</b>.",
+      "Percentual: 10.000 ÷ 20.000 = <b>50%</b>. A base é o reservatório superior, não o total."
+     ],
+     "resposta": "<b>50%</b>. Checagem: sobre o volume total seriam 20% (10.000 ÷ 50.000), que é o distrator de quem usa a base errada."
+    }
+   ]
+  },
+  {
+   "id": "ce18-l3",
+   "titulo": "NBR 5626: os números que a banca copia",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Treze questões saíram da letra da norma",
+     "html": "<p>A NBR 5626:2020 (água fria e quente) é a norma mais cobrada do tópico. Comece pelas pressões:</p><svg viewBox=\"0 0 320 120\"><line x1=\"15\" y1=\"60\" x2=\"305\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"40\" y1=\"50\" x2=\"40\" y2=\"70\" stroke=\"currentColor\" /><text x=\"26\" y=\"42\" font-size=\"12\" fill=\"currentColor\" >5 kPa</text><text x=\"14\" y=\"88\" font-size=\"12\" fill=\"currentColor\" >mínimo em</text><text x=\"14\" y=\"103\" font-size=\"12\" fill=\"currentColor\" >qualquer ponto</text><line x1=\"120\" y1=\"50\" x2=\"120\" y2=\"70\" stroke=\"currentColor\" /><text x=\"104\" y=\"42\" font-size=\"12\" fill=\"currentColor\" >10 kPa</text><text x=\"104\" y=\"88\" font-size=\"12\" fill=\"currentColor\" >mínimo no</text><text x=\"104\" y=\"103\" font-size=\"12\" fill=\"currentColor\" >ponto de uso</text><line x1=\"270\" y1=\"50\" x2=\"270\" y2=\"70\" stroke=\"currentColor\" /><text x=\"250\" y=\"42\" font-size=\"12\" fill=\"currentColor\" >400 kPa</text><text x=\"222\" y=\"88\" font-size=\"12\" fill=\"currentColor\" >máximo parado</text><text x=\"222\" y=\"103\" font-size=\"12\" fill=\"currentColor\" >(estática)</text><text x=\"150\" y=\"20\" font-size=\"12\" fill=\"currentColor\" font-size=\"11\">com água correndo →</text></svg><ul><li><b>5 kPa</b>: mínima dinâmica em qualquer ponto da rede.</li><li><b>10 kPa</b>: mínima dinâmica no ponto de utilização.</li><li><b>400 kPa = 40 mca</b>: máxima estática no ponto de utilização.</li></ul><div class=\"callout\">Dinâmica = água correndo. Estática = água parada.</div>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Velocidade e golpe de aríete",
+     "html": "<p>Fechou a torneira de uma vez, a água em movimento \"bate\" e a pressão sobe num pico: é o <b>golpe de aríete</b> (sobrepressão por transiente).</p><table><thead><tr><th>Limite</th><th>Valor</th></tr></thead><tbody><tr><td>Velocidade máxima da água</td><td><b>3 m/s</b></td></tr><tr><td>Sobrepressão admitida</td><td>até <b>200 kPa</b> acima da pressão dinâmica de projeto</td></tr></tbody></table><p>Limitar a velocidade serve para limitar o pico. Acima de 40 mca de pressão estática, usa-se válvula redutora de pressão ou divide-se o prédio em zonas.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Segundo a NBR 5626:2020, a pressão estática nos pontos de utilização não pode superar:",
+     "alternativas": [
+      "5 mca",
+      "10 mca",
+      "40 mca",
+      "200 mca"
+     ],
+     "correta": 2,
+     "explicacao": "O limite é 400 kPa, que são 40 mca. 5 kPa (0,5 mca) e 10 kPa (1 mca) são MÍNIMOS dinâmicos, não máximos. O número 200 é da sobrepressão (200 kPa)."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Ensaios e prazos",
+     "html": "<table><thead><tr><th>O quê</th><th>Número</th></tr></thead><tbody><tr><td>Ensaio de estanqueidade da tubulação</td><td>pressão de <b>1,5 vez</b> a de trabalho</td></tr><tr><td>Estanqueidade do reservatório</td><td>cheio até o nível máximo, sem vazar por <b>72 h</b></td></tr><tr><td>Repor o consumo diário no reservatório</td><td>em até <b>6 h</b></td></tr></tbody></table><p>Estanqueidade = não vazar. O teste aperta mais do que o uso normal: se aguenta 1,5 vez, aguenta o dia a dia.</p><div class=\"callout\">72 h são 3 dias. 6 h é um quarto do dia.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Pressão do ensaio de estanqueidade",
+     "enunciado": "Num trecho de tubulação de água fria, a máxima pressão de trabalho é 300 kPa. Qual é a pressão mínima do ensaio de estanqueidade?",
+     "passos": [
+      "Regra: o ensaio é feito com 1,5 vez a pressão de trabalho do trecho.",
+      "Metade de 300 é 150. Então 1,5 × 300 = 300 + 150 = <b>450 kPa</b>."
+     ],
+     "resposta": "<b>450 kPa</b> (45 mca). Distratores típicos: repetir os 300 kPa, usar 1,2 vez (360) ou dobrar (600)."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Manutenção: de quanto em quanto tempo",
+     "html": "<p>Periodicidade de manutenção aparece em 9 das 17 provas analisadas. As do sistema de água:</p><table><thead><tr><th>Verificação</th><th>Prazo máximo</th></tr></thead><tbody><tr><td>Limpeza do reservatório</td><td><b>6 meses</b></td></tr><tr><td>Estanqueidade do reservatório</td><td><b>6 meses</b></td></tr><tr><td>Estanqueidade das peças de utilização</td><td><b>6 meses</b></td></tr><tr><td>Dispositivo de proteção contra refluxo</td><td><b>1 ano</b></td></tr></tbody></table><div class=\"callout\">Mnemônico: tudo que é caixa e peça é semestral; só o refluxo é anual.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "A limpeza dos reservatórios e a verificação dos dispositivos de proteção contra refluxo devem ser feitas, respectivamente, com periodicidade máxima:",
+     "alternativas": [
+      "semestral e semestral",
+      "anual e semestral",
+      "semestral e anual",
+      "trimestral e anual"
+     ],
+     "correta": 2,
+     "explicacao": "Limpeza do reservatório: semestral. Dispositivo contra refluxo: anual. A armadilha é a opção em que os dois são semestrais, porque quase todas as outras verificações são mesmo semestrais."
+    },
+    {
+     "t": "dica",
+     "titulo": "Onde a VUNESP arma a pegadinha",
+     "html": "<ul><li><b>Troca mínimo por máximo</b>: \"a pressão dinâmica no ponto de utilização não deve ser superior a 1 mca\" está errado; 1 mca (10 kPa) é o mínimo.</li><li><b>Troca a unidade</b>: os limites vêm ora em kPa, ora em mca. 400 kPa = 40 mca; 5 kPa = 0,5 mca.</li><li>A sobrepressão admitida é <b>200 kPa (= 20 mca)</b>. Numa prova, a banca escreveu 200 com a unidade mca: se só houver essa opção com 200, marque-a, mas saiba que o certo é 200 kPa.</li><li><b>Reservatório não deve</b> permitir a entrada de líquidos de qualidade desconhecida. Deve ter tampa presa, permitir inspeção e reparo e resistir à corrosão.</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "ce18-l4",
+   "titulo": "Esgoto, águas pluviais e tanque séptico",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Por que o banheiro não cheira a esgoto?",
+     "html": "<p>Porque há um <b>desconector</b> (sifão, caixa sifonada): uma curva que fica sempre cheia de água. Essa água parada é o <b>fecho hídrico</b>, que barra os gases.</p><p>Caminho do esgoto (NBR 8160:1999):</p><svg viewBox=\"0 0 320 150\"><rect x=\"5\" y=\"10\" width=\"70\" height=\"26\" stroke=\"currentColor\" fill=\"none\" /><text x=\"12\" y=\"28\" font-size=\"12\" fill=\"currentColor\" >aparelho</text><text x=\"80\" y=\"28\" font-size=\"12\" fill=\"currentColor\" >→</text><rect x=\"98\" y=\"10\" width=\"100\" height=\"26\" stroke=\"currentColor\" fill=\"none\" /><text x=\"104\" y=\"28\" font-size=\"12\" fill=\"currentColor\" >ramal descarga</text><text x=\"203\" y=\"28\" font-size=\"12\" fill=\"currentColor\" >→</text><rect x=\"220\" y=\"10\" width=\"95\" height=\"26\" stroke=\"currentColor\" fill=\"none\" /><text x=\"226\" y=\"28\" font-size=\"12\" fill=\"currentColor\" >caixa sifonada</text><text x=\"262\" y=\"52\" font-size=\"12\" fill=\"currentColor\" >↓</text><rect x=\"220\" y=\"60\" width=\"95\" height=\"26\" stroke=\"currentColor\" fill=\"none\" /><text x=\"226\" y=\"78\" font-size=\"12\" fill=\"currentColor\" >ramal esgoto</text><text x=\"203\" y=\"78\" font-size=\"12\" fill=\"currentColor\" >←</text><rect x=\"98\" y=\"60\" width=\"100\" height=\"26\" stroke=\"currentColor\" fill=\"none\" /><text x=\"108\" y=\"78\" font-size=\"12\" fill=\"currentColor\" >tubo de queda</text><text x=\"80\" y=\"78\" font-size=\"12\" fill=\"currentColor\" >←</text><rect x=\"5\" y=\"60\" width=\"70\" height=\"26\" stroke=\"currentColor\" fill=\"none\" /><text x=\"10\" y=\"78\" font-size=\"12\" fill=\"currentColor\" >subcoletor</text><text x=\"35\" y=\"102\" font-size=\"12\" fill=\"currentColor\" >↓</text><rect x=\"5\" y=\"110\" width=\"120\" height=\"26\" stroke=\"currentColor\" fill=\"none\" /><text x=\"12\" y=\"128\" font-size=\"12\" fill=\"currentColor\" >caixa de inspeção</text><text x=\"130\" y=\"128\" font-size=\"12\" fill=\"currentColor\" >→</text><rect x=\"148\" y=\"110\" width=\"110\" height=\"26\" stroke=\"currentColor\" fill=\"none\" /><text x=\"154\" y=\"128\" font-size=\"12\" fill=\"currentColor\" >coletor predial</text><text x=\"263\" y=\"128\" font-size=\"12\" fill=\"currentColor\" >→ rua</text></svg><p><b>Ramal de descarga</b> sai de um aparelho. <b>Ramal de esgoto</b> junta vários. <b>Tubo de queda</b> é o vertical.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Os números do esgoto que caíram",
+     "html": "<p>A vazão de esgoto é contada em <b>UHC</b> (unidades Hunter de contribuição): cada aparelho vale um número de UHC, e você soma.</p><table><thead><tr><th>Item</th><th>Mínimo</th></tr></thead><tbody><tr><td>Ramal de descarga do lavatório</td><td><b>DN 40</b></td></tr><tr><td>Ramal de descarga da pia de cozinha</td><td><b>DN 50</b></td></tr><tr><td>Caixa sifonada até 6 UHC</td><td><b>DN 100</b></td></tr><tr><td>Caixa sifonada até 10 UHC</td><td><b>DN 125</b></td></tr><tr><td>Caixa sifonada até 15 UHC</td><td><b>DN 150</b></td></tr><tr><td>Declividade, tubo até DN 75</td><td><b>2%</b></td></tr><tr><td>Declividade, tubo DN 100 ou mais</td><td><b>1%</b></td></tr><tr><td>Distância entre dispositivos de inspeção</td><td><b>25 m</b> (máximo)</td></tr></tbody></table>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma caixa sifonada recebe um lavatório (1 UHC), um chuveiro (2 UHC) e um tanque (3 UHC), valores dados no enunciado. O diâmetro nominal mínimo da caixa é:",
+     "alternativas": [
+      "DN 50",
+      "DN 75",
+      "DN 100",
+      "DN 150"
+     ],
+     "correta": 2,
+     "explicacao": "Some as contribuições: 1 + 2 + 3 = 6 UHC. Até 6 UHC a caixa sifonada é DN 100. DN 125 vale até 10 UHC e DN 150 até 15 UHC. Quem não soma e olha só o maior aparelho se perde."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Ventilação: o esgoto precisa respirar",
+     "html": "<p>Sem entrada de ar, a descarga de um aparelho suga a água do sifão do vizinho e o fecho hídrico some.</p><ul><li><b>Ventilação primária</b>: o próprio tubo de queda prolongado até acima da cobertura.</li><li><b>Ventilação secundária</b>: colunas e ramais de ventilação.</li></ul><p>Havendo no prédio um tubo ventilador primário DN 100, <b>cada</b> um dos outros tubos de queda dispensa o prolongamento quando atende, ao mesmo tempo, a todas estas condições:</p><ul><li>comprimento de até <b>1/4</b> da altura do prédio;</li><li>no máximo <b>36 UHC</b>;</li><li>coluna de ventilação prolongada ou ligada a outra.</li></ul>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Águas pluviais: a fórmula do telhado",
+     "html": "<p>NBR 10844:1989. Chuva e esgoto <b>não se misturam</b>: água pluvial não vai para a rede de esgoto.</p><div class=\"formula\">Q (L/min) = I (mm/h) × A (m²) ÷ 60</div><p>I é a intensidade da chuva; A é a área de contribuição. O 60 converte hora em minuto: 1 mm de chuva sobre 1 m² é 1 litro.</p><svg viewBox=\"0 0 320 130\"><circle cx=\"70\" cy=\"65\" r=\"50\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><path d=\"M23 48 A50 50 0 0 0 117 48 Z\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"135\" y1=\"15\" x2=\"135\" y2=\"115\" stroke=\"currentColor\" /><line x1=\"129\" y1=\"15\" x2=\"141\" y2=\"15\" stroke=\"currentColor\" /><line x1=\"129\" y1=\"115\" x2=\"141\" y2=\"115\" stroke=\"currentColor\" /><text x=\"145\" y=\"20\" font-size=\"12\" fill=\"currentColor\" >D</text><line x1=\"175\" y1=\"48\" x2=\"175\" y2=\"115\" stroke=\"currentColor\" /><line x1=\"169\" y1=\"48\" x2=\"181\" y2=\"48\" stroke=\"currentColor\" /><line x1=\"169\" y1=\"115\" x2=\"181\" y2=\"115\" stroke=\"currentColor\" /><text x=\"187\" y=\"86\" font-size=\"12\" fill=\"currentColor\" >lâmina = 2/3 de D</text><text x=\"187\" y=\"104\" font-size=\"12\" fill=\"currentColor\" >(1/3 fica com ar)</text></svg><p>O <b>condutor horizontal</b> circular trabalha com lâmina de <b>2/3 do diâmetro</b>.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Vazão de projeto de uma cobertura",
+     "enunciado": "Uma cobertura em laje plana mede 10 m por 12 m. A intensidade pluviométrica de projeto é 150 mm/h. Qual é a vazão de projeto, em L/min?",
+     "passos": [
+      "Área de contribuição: 10 × 12 = <b>120 m²</b>.",
+      "Multiplique intensidade por área: 150 × 120 = <b>18.000</b>. (15 × 12 = 180, mais dois zeros.)",
+      "Divida por 60 para ter litros por minuto: 18.000 ÷ 60 = <b>300 L/min</b>."
+     ],
+     "resposta": "<b>300 L/min</b>. Checagem: 300 L/min × 60 min = 18.000 L por hora, que é uma lâmina de 150 mm sobre 120 m²."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um condutor horizontal de águas pluviais, de seção circular, tem diâmetro interno de 150 mm. A altura da lâmina d'água considerada no dimensionamento é:",
+     "alternativas": [
+      "50 mm",
+      "75 mm",
+      "100 mm",
+      "150 mm"
+     ],
+     "correta": 2,
+     "explicacao": "Lâmina = 2/3 do diâmetro = 2/3 de 150 = 100 mm. 75 mm é meia seção; 50 mm é 1/3 (inverteu a fração); 150 mm seria tubo cheio, que não é a condição de projeto."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Sem rede pública: tanque séptico",
+     "html": "<table><thead><tr><th>Unidade</th><th>O que faz</th></tr></thead><tbody><tr><td><b>Tanque séptico</b></td><td>trata o esgoto por sedimentação, flotação e digestão</td></tr><tr><td><b>Filtro anaeróbio</b></td><td>tratamento complementar do efluente do tanque</td></tr><tr><td><b>Sumidouro</b></td><td>poço que infiltra o efluente no solo</td></tr><tr><td><b>Vala de infiltração</b></td><td>infiltra em valas rasas, quando o lençol é alto</td></tr></tbody></table><p>Norma: NBR 17076:2024, que substituiu a NBR 7229:1993 e a NBR 13969:1997 (a banca ainda pode citar as antigas).</p><div class=\"callout\">O tanque séptico é tratamento primário: retém sólidos sedimentáveis (lodo) e flutuantes (escuma) e digere parte da matéria orgânica. A remoção da matéria orgânica dissolvida é papel do tratamento complementar (filtro anaeróbio).</div>"
+    }
+   ]
+  },
+  {
+   "id": "ce18-l5",
+   "titulo": "Gás combustível: pressões, abrigo e ventilação",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Gás cai em quase toda prova",
+     "html": "<p>Foram 7 questões em 7 provas, sempre um número da norma. A NBR 15526:2012 trata da <b>rede interna</b> (do medidor ou da central até os aparelhos), para GLP ou gás natural.</p><table><thead><tr><th></th><th>GLP</th><th>Gás natural</th></tr></thead><tbody><tr><td>Chega por</td><td>botijão ou central</td><td>rede da rua</td></tr><tr><td>Em relação ao ar</td><td>mais pesado: acumula embaixo</td><td>mais leve: sobe</td></tr></tbody></table><div class=\"callout\">Vazou gás? O perigo é ele se acumular. Por isso a norma insiste em ventilação.</div>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Três pressões e uma perda",
+     "html": "<table><thead><tr><th>Limite da NBR 15526</th><th>Valor</th></tr></thead><tbody><tr><td>Pressão máxima de operação da rede interna</td><td><b>150 kPa</b></td></tr><tr><td>Dentro da unidade habitacional</td><td>até <b>7,5 kPa</b></td></tr><tr><td>Perda de carga no trecho que alimenta direto um aparelho</td><td>até <b>10%</b> da pressão de operação</td></tr><tr><td>Perda de carga no trecho que alimenta um regulador</td><td>até <b>30%</b></td></tr></tbody></table><p>Repare: 7,5 é 150 dividido por 20. Dentro de casa a pressão é bem menor que na prumada.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Dentro das unidades habitacionais, a pressão da rede de distribuição interna de gás deve ser limitada a:",
+     "alternativas": [
+      "2,5 kPa",
+      "5,0 kPa",
+      "7,5 kPa",
+      "150 kPa"
+     ],
+     "correta": 2,
+     "explicacao": "Dentro da unidade habitacional o limite é 7,5 kPa. Os 150 kPa são a pressão máxima de operação da rede interna como um todo (prumadas e áreas comuns). A banca põe os dois valores em questões separadas justamente para ver se você troca."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Abrigo de medidores: regra do um décimo",
+     "html": "<p>Molde que caiu duas vezes, com conta: o abrigo de medidores precisa de aberturas para ventilação com área total de, no mínimo:</p><div class=\"formula\">área de ventilação = área da planta do abrigo ÷ 10</div><p>Barra de proporção:</p><svg viewBox=\"0 0 320 50\"><rect x=\"10\" y=\"10\" width=\"300\" height=\"22\" stroke=\"currentColor\" fill=\"none\"/><rect x=\"10\" y=\"10\" width=\"30\" height=\"22\" stroke=\"currentColor\" fill=\"currentColor\"/><text x=\"10\" y=\"46\" font-size=\"12\" fill=\"currentColor\">1/10 ventila</text><text x=\"150\" y=\"46\" font-size=\"12\" fill=\"currentColor\">área da planta do abrigo</text></svg><p>Abrigo de 10 m² → 1,0 m² de aberturas. Basta andar a vírgula uma casa.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Ventilação do abrigo",
+     "enunciado": "Um abrigo de medidores de gás tem planta retangular de 2 m por 3 m. Qual é a área total mínima das aberturas de ventilação?",
+     "passos": [
+      "Área da planta: 2 × 3 = <b>6 m²</b>.",
+      "Um décimo da área: 6 ÷ 10 = <b>0,6 m²</b>. Vírgula uma casa para a esquerda."
+     ],
+     "resposta": "<b>0,6 m²</b>. Distratores típicos: 1/5 da área (1,2 m²) e 1/20 (0,3 m²)."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Ventilação da cozinha e teste de vazamento",
+     "html": "<svg viewBox=\"0 0 320 170\"><line x1=\"60\" y1=\"10\" x2=\"60\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"20\" y1=\"150\" x2=\"300\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"3\"/><rect x=\"54\" y=\"22\" width=\"12\" height=\"22\" stroke=\"currentColor\" fill=\"none\" /><text x=\"75\" y=\"30\" font-size=\"12\" fill=\"currentColor\" >abertura SUPERIOR</text><text x=\"75\" y=\"46\" font-size=\"12\" fill=\"currentColor\" >a 1,5 m do piso ou mais</text><rect x=\"54\" y=\"112\" width=\"12\" height=\"22\" stroke=\"currentColor\" fill=\"none\" /><text x=\"75\" y=\"118\" font-size=\"12\" fill=\"currentColor\" >abertura INFERIOR</text><text x=\"75\" y=\"134\" font-size=\"12\" fill=\"currentColor\" >a 0,8 m do piso ou menos</text><rect x=\"200\" y=\"110\" width=\"60\" height=\"40\" stroke=\"currentColor\" fill=\"none\" /><text x=\"210\" y=\"104\" font-size=\"12\" fill=\"currentColor\" >fogão</text><text x=\"20\" y=\"166\" font-size=\"12\" fill=\"currentColor\" >ar novo entra embaixo, ar viciado sai em cima</text></svg><ul><li>Ambiente do fogão: abertura permanente <b>superior</b> a no mínimo <b>1,5 m</b> do piso e <b>inferior</b> a no máximo <b>0,8 m</b> (NBR 13103, como a banca cobrou em 2023).</li><li>Ensaio de estanqueidade em instalação <b>em uso</b>: no mínimo <b>5 min</b>, depois de estabilizada a pressão.</li></ul>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "O trecho de rede que alimenta diretamente um aquecedor a gás opera a 3,0 kPa. A perda de carga máxima admitida nesse trecho é:",
+     "alternativas": [
+      "0,15 kPa",
+      "0,30 kPa",
+      "0,90 kPa",
+      "3,0 kPa"
+     ],
+     "correta": 1,
+     "explicacao": "O limite é 10% da pressão de operação: 10% de 3,0 kPa = 0,30 kPa. O valor 0,90 kPa (30%) vale para trecho que alimenta um regulador, não um aparelho. 0,15 kPa seria 5%."
+    },
+    {
+     "t": "dica",
+     "titulo": "Onde o tubo de gás não pode passar",
+     "html": "<p>A NBR 15526 proíbe tubulação de gás em locais onde um vazamento ficaria preso ou encontraria faísca:</p><ul><li>dutos de ventilação, exaustão e chaminés;</li><li>cisternas e reservatórios de água;</li><li>poço ou vazio de elevador;</li><li>compartimento de equipamento elétrico;</li><li>dentro de elementos estruturais (laje, viga, pilar);</li><li>qualquer vazio fechado sem ventilação.</li></ul><div class=\"callout\">Também é proibido usar o tubo de gás como aterramento elétrico. Central de GLP tem norma própria: NBR 13523.</div>"
+    }
+   ]
+  },
+  {
+   "id": "ce18-l6",
+   "titulo": "Incêndio: classes, equipamentos e o que decorar",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Jogar água em fritadeira pegando fogo?",
+     "html": "<p>Nunca. Cada tipo de fogo pede um agente. Antes, o que mantém o fogo aceso, o <b>tetraedro do fogo</b>:</p><svg viewBox=\"0 0 320 150\"><polygon points=\"160,12 60,130 260,130\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"118\" y=\"84\" font-size=\"12\" fill=\"currentColor\" >REAÇÃO EM</text><text x=\"130\" y=\"100\" font-size=\"12\" fill=\"currentColor\" >CADEIA</text><text x=\"66\" y=\"62\" font-size=\"12\" fill=\"currentColor\" >calor</text><text x=\"214\" y=\"62\" font-size=\"12\" fill=\"currentColor\" >comburente</text><text x=\"120\" y=\"146\" font-size=\"12\" fill=\"currentColor\" >combustível</text></svg><p>Tire um dos quatro e o fogo apaga:</p><ul><li>calor → <b>resfriamento</b> (água);</li><li>comburente (oxigênio) → <b>abafamento</b> (espuma, gás carbônico);</li><li>combustível → <b>isolamento</b>;</li><li>reação em cadeia → <b>extinção química</b> (pó).</li></ul>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Classes de fogo e o extintor certo",
+     "html": "<table><thead><tr><th>Classe</th><th>O que queima</th><th>Agente</th></tr></thead><tbody><tr><td><b>A</b></td><td>sólidos (papel, madeira, tecido): queima em superfície e profundidade, deixa resíduos</td><td>água, espuma, pó ABC</td></tr><tr><td><b>B</b></td><td>líquidos e gases inflamáveis: queima só na superfície</td><td>espuma, pó, gás carbônico</td></tr><tr><td><b>C</b></td><td>equipamento elétrico energizado</td><td>gás carbônico, pó (não conduzem)</td></tr><tr><td><b>D</b></td><td>metais pirofóricos</td><td>pó especial</td></tr><tr><td><b>K</b></td><td>óleo e gordura de cozinha</td><td>agente que saponifica</td></tr></tbody></table>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Fogo em materiais combustíveis sólidos, que queimam em superfície e profundidade, deixando resíduos, é de classe:",
+     "alternativas": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "K"
+     ],
+     "correta": 0,
+     "explicacao": "Sólidos que deixam cinzas e brasas são classe A. Classe B queima só na superfície (líquidos e gases). C é equipamento elétrico energizado. D são metais pirofóricos. K é óleo e gordura de cozinha."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Extintores e hidrantes na edificação",
+     "html": "<p>Regras do Corpo de Bombeiros de São Paulo (IT 21/2019 e IT 22/2019):</p><ul><li>Suporte do extintor a no máximo <b>1,6 m</b> do piso; base a no mínimo <b>0,10 m</b>.</li><li>Cada pavimento com no mínimo <b>dois extintores</b>: um para classe A e outro para B e C, ou dois de pó ABC.</li><li>Extintor não fica em escada.</li><li><b>Hidrante</b>: mangueira flexível e válvula angular. <b>Mangotinho</b>: mangueira semirrígida, de abertura rápida.</li><li>A água do combate é a <b>reserva técnica de incêndio</b>, que o consumo normal não pode usar.</li></ul>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Os números soltos que já caíram",
+     "html": "<table><thead><tr><th>Sistema</th><th>Número</th></tr></thead><tbody><tr><td>Iluminação de emergência: tensão máxima</td><td><b>30 Vcc</b></td></tr><tr><td>Iluminação de emergência: por circuito</td><td><b>12 A</b> e <b>25</b> luminárias</td></tr><tr><td>Detector pontual de fumaça: área máxima</td><td><b>81 m²</b> (9 × 9)</td></tr><tr><td>Unidade de passagem (saídas)</td><td><b>0,55 m</b></td></tr><tr><td>Acionador manual de alarme: percurso máximo</td><td><b>30 m</b></td></tr></tbody></table><p>Normas: NBR 10898 (30 Vcc, 12 A e 25 luminárias vêm da edição anterior, que a banca cobrou; a vigente é de 2023), NBR 17240, NBR 9077.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Em área com material combustível, a tensão de alimentação da iluminação de emergência deve ser, no máximo:",
+     "alternativas": [
+      "12 Vcc",
+      "24 Vcc",
+      "30 Vcc",
+      "127 Vca"
+     ],
+     "correta": 2,
+     "explicacao": "O limite é 30 Vcc: tensão baixa para não dar choque em quem combate o fogo com água. O número 12 pertence à corrente por circuito (12 A) e o 25 ao número de luminárias por circuito. A banca mistura os três."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Quem manda no Estado de São Paulo",
+     "html": "<ul><li><b>Decreto Estadual 69.118/2024</b>: regulamento de segurança contra incêndio das edificações e áreas de risco. Revogou o Decreto 63.911/2018.</li><li><b>Instruções Técnicas (IT)</b> do Corpo de Bombeiros: detalham cada medida (extintores, hidrantes, saídas, iluminação, alarme).</li><li><b>AVCB</b> (auto de vistoria): emitido <b>após vistoria técnica</b> na edificação.</li><li><b>CLCB</b> (certificado de licença): emitido após a <b>apresentação de documentos</b> comprobatórios.</li></ul><div class=\"callout\">AVCB tem V de vistoria. CLCB é a licença por documentos.</div>"
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar deste tópico",
+     "html": "<ul><li><b>Conta</b>: P final = P inicial ± desnível − J × (L real + L equivalente). Vazão = volume ÷ tempo; m³/h ÷ 3,6 = L/s. Série soma altura; paralelo soma vazão.</li><li><b>Água</b>: 5 kPa, 10 kPa, 400 kPa (40 mca), 3 m/s, 200 kPa, 1,5 vez, 72 h, 6 h. Semestral, menos refluxo (anual).</li><li><b>Esgoto</b>: DN 40 lavatório, DN 50 pia; caixa sifonada DN 100 até 6 UHC, DN 125 até 10 e DN 150 até 15; inspeção a cada 25 m no máximo. Pluvial: I × A ÷ 60; lâmina 2/3.</li><li><b>Gás</b>: 150 kPa, 7,5 kPa, 10%, 5 min, abrigo 1/10.</li><li><b>Incêndio</b>: classes A, B, C, D, K; 30 Vcc; 81 m².</li></ul>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "ce18-f1",
+   "frente": "Qual é a fórmula da pressão a jusante num trecho de tubulação?",
+   "verso": "P jusante = P montante ± desnível − J × (L real + L equivalente). Descer soma, subir subtrai."
+  },
+  {
+   "id": "ce18-f2",
+   "frente": "O que é comprimento equivalente?",
+   "verso": "O comprimento de tubo reto que causa a mesma perda de carga de uma conexão (joelho, tê, registro). Soma-se ao comprimento real."
+  },
+  {
+   "id": "ce18-f3",
+   "frente": "Quanto vale 1 mca em kPa?",
+   "verso": "10 kPa. Então 40 mca = 400 kPa e 5 kPa = 0,5 mca."
+  },
+  {
+   "id": "ce18-f4",
+   "frente": "Como achar a vazão de recalque?",
+   "verso": "Volume a repor ÷ tempo de funcionamento da bomba. Em m³/h, divida por 3,6 para ter L/s."
+  },
+  {
+   "id": "ce18-f5",
+   "frente": "Como converter m³/h em L/s?",
+   "verso": "Divida por 3,6. Ex.: 14,4 m³/h = 4 L/s."
+  },
+  {
+   "id": "ce18-f6",
+   "frente": "Como achar a área do tubo a partir da vazão e da velocidade?",
+   "verso": "Área = vazão ÷ velocidade, com vazão em m³/s e velocidade em m/s. Para cm², multiplique os m² por 10.000."
+  },
+  {
+   "id": "ce18-f7",
+   "frente": "Duas bombas iguais em série: o que soma?",
+   "verso": "A altura manométrica. A vazão é a de uma bomba. Cada uma vence metade da altura total."
+  },
+  {
+   "id": "ce18-f8",
+   "frente": "Duas bombas iguais em paralelo: o que soma?",
+   "verso": "A vazão. A altura manométrica é a de uma bomba."
+  },
+  {
+   "id": "ce18-f9",
+   "frente": "NBR 5626:2020: pressão dinâmica mínima em qualquer ponto da rede?",
+   "verso": "5 kPa (0,5 mca), em qualquer ponto da rede."
+  },
+  {
+   "id": "ce18-f10",
+   "frente": "NBR 5626:2020: pressão dinâmica mínima no ponto de utilização?",
+   "verso": "10 kPa (1 mca)."
+  },
+  {
+   "id": "ce18-f11",
+   "frente": "NBR 5626:2020: pressão estática máxima no ponto de utilização?",
+   "verso": "400 kPa, ou 40 mca."
+  },
+  {
+   "id": "ce18-f12",
+   "frente": "NBR 5626:2020: velocidade máxima da água na tubulação?",
+   "verso": "3 m/s. Limitar a velocidade limita o golpe de aríete."
+  },
+  {
+   "id": "ce18-f13",
+   "frente": "NBR 5626:2020: sobrepressão máxima admitida por transiente hidráulico?",
+   "verso": "200 kPa acima da pressão dinâmica prevista em projeto."
+  },
+  {
+   "id": "ce18-f14",
+   "frente": "Com que pressão se faz o ensaio de estanqueidade da tubulação de água?",
+   "verso": "1,5 vez a pressão de trabalho do trecho. Ex.: 400 kPa de trabalho → ensaio a 600 kPa."
+  },
+  {
+   "id": "ce18-f15",
+   "frente": "Por quanto tempo o reservatório cheio não pode vazar para ser considerado estanque?",
+   "verso": "No mínimo 72 h, cheio até o nível máximo do controle de nível."
+  },
+  {
+   "id": "ce18-f16",
+   "frente": "Em quanto tempo o abastecimento deve repor o consumo diário do reservatório?",
+   "verso": "Em até 6 h."
+  },
+  {
+   "id": "ce18-f17",
+   "frente": "Qual é a periodicidade máxima da limpeza do reservatório de água?",
+   "verso": "Semestral (6 meses)."
+  },
+  {
+   "id": "ce18-f18",
+   "frente": "Qual verificação do sistema de água fria é anual, e não semestral?",
+   "verso": "O funcionamento dos dispositivos de proteção contra refluxo."
+  },
+  {
+   "id": "ce18-f19",
+   "frente": "O que é retrossifonagem e como se evita?",
+   "verso": "É o retorno de água usada para a rede potável por pressão negativa. Evita-se com separação atmosférica (folga de ar entre a saída e o nível de transbordamento) ou dispositivo contra refluxo."
+  },
+  {
+   "id": "ce18-f20",
+   "frente": "Qual a diferença entre sistema direto e indireto de abastecimento?",
+   "verso": "Direto: a rede pública alimenta os pontos, sem reservatório. Indireto: há reservatório, com ou sem bombeamento. Misto: parte direta, parte pelo reservatório."
+  },
+  {
+   "id": "ce18-f21",
+   "frente": "Qual a diferença entre registro de gaveta e registro de pressão?",
+   "verso": "Gaveta: fechamento, trabalha todo aberto ou todo fechado. Pressão: regula a vazão no ponto de uso (chuveiro, por exemplo)."
+  },
+  {
+   "id": "ce18-f22",
+   "frente": "Que tubos servem para água quente?",
+   "verso": "Cobre, CPVC, PPR e PEX. O PVC soldável comum é só para água fria."
+  },
+  {
+   "id": "ce18-f23",
+   "frente": "Diâmetro mínimo do ramal de descarga do lavatório e da pia de cozinha?",
+   "verso": "Lavatório: DN 40. Pia de cozinha: DN 50."
+  },
+  {
+   "id": "ce18-f24",
+   "frente": "Caixa sifonada: qual DN para até 6, até 10 e até 15 UHC?",
+   "verso": "DN 100 até 6 UHC; DN 125 até 10 UHC; DN 150 até 15 UHC (NBR 8160:1999)."
+  },
+  {
+   "id": "ce18-f25",
+   "frente": "Declividade mínima dos trechos horizontais de esgoto?",
+   "verso": "2% para tubos até DN 75; 1% para DN 100 ou maior."
+  },
+  {
+   "id": "ce18-f26",
+   "frente": "Qual é a fórmula da vazão de projeto de águas pluviais?",
+   "verso": "Q (L/min) = I (mm/h) × A (m²) ÷ 60. Ex.: 150 mm/h em 120 m² = 300 L/min."
+  },
+  {
+   "id": "ce18-f27",
+   "frente": "Qual a altura da lâmina d'água no condutor horizontal pluvial circular?",
+   "verso": "2/3 do diâmetro interno. Ex.: tubo de 300 mm → lâmina de 200 mm."
+  },
+  {
+   "id": "ce18-f28",
+   "frente": "Gás: pressão máxima de operação da rede interna e limite dentro da unidade habitacional?",
+   "verso": "150 kPa na rede interna; 7,5 kPa dentro da unidade habitacional (NBR 15526)."
+  },
+  {
+   "id": "ce18-f29",
+   "frente": "Qual a área mínima de ventilação do abrigo de medidores de gás?",
+   "verso": "1/10 da área da planta baixa do abrigo. Ex.: 25 m² → 2,5 m²."
+  },
+  {
+   "id": "ce18-f30",
+   "frente": "Quais são as classes de fogo?",
+   "verso": "A: sólidos que deixam resíduos. B: líquidos e gases inflamáveis. C: equipamento elétrico energizado. D: metais pirofóricos. K: óleo e gordura de cozinha."
+  },
+  {
+   "id": "ce18-f31",
+   "frente": "NBR 8160: distância máxima entre dois dispositivos de inspeção?",
+   "verso": "25 m. Da ligação ao coletor público até a inspeção mais próxima: 15 m. Ramais de bacia, caixa sifonada ou caixa de gordura até a inspeção: 10 m."
+  },
+  {
+   "id": "ce18-f32",
+   "frente": "Qual norma rege hoje tanque séptico, filtro anaeróbio e sumidouro?",
+   "verso": "NBR 17076:2024, que substituiu a NBR 7229:1993 e a NBR 13969:1997."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "ce18-q1",
+   "sub": "pressão no ponto com comprimento equivalente",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um chuveiro está 6,0 m abaixo do nível d'água do reservatório superior. O trecho que o alimenta tem 10 m de tubo reto, as conexões somam 15 m de comprimento equivalente e a perda de carga unitária é 0,08 m/m. A pressão dinâmica no chuveiro é de",
+   "alternativas": [
+    "5,2 mca",
+    "4,0 mca",
+    "4,8 mca",
+    "8,0 mca",
+    "2,0 mca"
+   ],
+   "correta": 1,
+   "explicacao": "1) Comprimento total = real + equivalente = 10 + 15 = 25 m. 2) Perda de carga = J × L total = 0,08 × 25 = 2,0 m. 3) Pressão dinâmica = desnível − perda = 6,0 − 2,0 = 4,0 mca (cerca de 40 kPa). Regra: descer soma pressão, subir subtrai, e o atrito sempre subtrai. Distratores: 5,2 mca vem de usar só o tubo reto (0,08 × 10 = 0,8 m) e esquecer as conexões; 4,8 mca vem de usar só o comprimento equivalente (0,08 × 15 = 1,2 m); 8,0 mca vem de somar a perda em vez de subtrair; 2,0 mca é a própria perda de carga, confundida com a pressão. Checagem: a pressão dinâmica tem de ser menor que a estática (6,0 mca), o que descarta 8,0 mca de imediato.",
+   "fonte": "Hidráulica predial: P jusante = P montante ± desnível − J × (L real + L equivalente)"
+  },
+  {
+   "id": "ce18-q2",
+   "sub": "pressão no ponto com comprimento equivalente",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Em uma rede predial de água fria, a pressão no ponto A é de 150 kPa. A água escoa até o ponto B, situado 5,0 m acima de A, por um trecho com 20 m de tubo reto, dois cotovelos de 90° (1,2 m de comprimento equivalente cada), um registro de gaveta (0,2 m) e um tê de saída lateral (2,4 m). Sendo a perda de carga unitária 0,04 m/m e adotando 1 mca = 10 kPa, a pressão no ponto B é de",
+   "alternativas": [
+    "110 kPa",
+    "100 kPa",
+    "92 kPa",
+    "90 kPa",
+    "190 kPa"
+   ],
+   "correta": 3,
+   "explicacao": "1) Converta: 150 kPa = 15 mca. 2) Comprimentos equivalentes: 2 × 1,2 + 0,2 + 2,4 = 5,0 m. 3) Comprimento total: 20 + 5 = 25 m. 4) Perda de carga: 0,04 × 25 = 1,0 m. 5) Pressão em B: 15 − 5 (subida) − 1 (atrito) = 9 mca = 90 kPa. Distratores: 92 kPa vem de esquecer as conexões (perda 0,04 × 20 = 0,8 m e 15 − 5 − 0,8 = 9,2 mca); 100 kPa ignora a perda de carga; 110 kPa soma a perda em vez de subtrair (15 − 5 + 1); 190 kPa trata a subida como descida (15 + 5 − 1). Lembre: subir tira pressão, descer acrescenta, e o atrito sempre tira.",
+   "fonte": "Hidráulica predial: P jusante = P montante ± desnível − J × (L real + L equivalente); 1 mca ≈ 10 kPa"
+  },
+  {
+   "id": "ce18-q3",
+   "sub": "vazão de recalque",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um edifício consome 36 m³ de água por dia. A bomba de recalque, que abastece o reservatório superior, deve repor esse volume funcionando 4 horas por dia. A vazão de recalque é de",
+   "alternativas": [
+    "9,0 L/s",
+    "32,4 L/s",
+    "2,5 L/s",
+    "0,42 L/s",
+    "1,5 L/s"
+   ],
+   "correta": 2,
+   "explicacao": "1) Vazão = volume a repor ÷ tempo de funcionamento = 36 m³ ÷ 4 h = 9 m³/h. 2) Conversão: 1 m³/h = 1.000 L ÷ 3.600 s, ou seja, divide-se por 3,6. Então 9 ÷ 3,6 = 2,5 L/s. Distratores: 9,0 L/s é a vazão em m³/h copiada sem converter; 32,4 L/s vem de multiplicar por 3,6 em vez de dividir; 0,42 L/s e 1,5 L/s vêm de dividir o volume por 24 h (1,5 m³/h, convertido ou não), como se a bomba funcionasse o dia todo. Atalho de prova: m³/h ÷ 3,6 = L/s; L/s × 3,6 = m³/h.",
+   "fonte": "Recalque predial: Q = volume ÷ horas de funcionamento da bomba"
+  },
+  {
+   "id": "ce18-q4",
+   "sub": "recalque: consumo e área do tubo",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um edifício tem 24 apartamentos com 5 pessoas cada, e o consumo per capita é de 150 L/dia. A bomba deve recalcar o consumo de um dia em 5 horas de funcionamento, e a velocidade adotada na tubulação de recalque é de 1,0 m/s. A área da seção interna da tubulação de recalque deve ser de",
+   "alternativas": [
+    "10 cm²",
+    "36 cm²",
+    "2,1 cm²",
+    "20 cm²",
+    "1,0 cm²"
+   ],
+   "correta": 0,
+   "explicacao": "1) Consumo diário: 24 × 5 × 150 = 18.000 L = 18 m³. 2) Vazão de recalque: 18 ÷ 5 = 3,6 m³/h = 3,6 ÷ 3,6 = 1,0 L/s = 0,001 m³/s. 3) Área: A = Q ÷ v = 0,001 ÷ 1,0 = 0,001 m². 4) Conversão: 1 m² = 10.000 cm², logo 0,001 m² = 10 cm². Distratores: 20 cm² vem de recalcar dois dias de consumo (confundir com a reservação total); 36 cm² vem de tratar 3,6 m³/h como 3,6 L/s; 2,1 cm² vem de dividir o volume por 24 h em vez das 5 h de funcionamento; 1,0 cm² vem de usar 1 m² = 1.000 cm². Checagem: 10 cm² corresponde a um tubo de diâmetro interno próximo de 36 mm, valor coerente com recalque predial.",
+   "fonte": "Q = v × A; vazão de recalque = volume ÷ horas de funcionamento"
+  },
+  {
+   "id": "ce18-q5",
+   "sub": "bombas em série e em paralelo",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Duas bombas idênticas, cada uma fornecendo 20 L/s a uma altura manométrica de 30 m, são associadas em série. Em condição ideal, o conjunto passa a fornecer",
+   "alternativas": [
+    "20 L/s a 60 m",
+    "40 L/s a 30 m",
+    "40 L/s a 60 m",
+    "20 L/s a 30 m",
+    "10 L/s a 60 m"
+   ],
+   "correta": 0,
+   "explicacao": "Em série, a água passa por uma bomba e depois pela outra: a mesma vazão atravessa as duas e cada uma acrescenta sua altura. Logo, a vazão continua 20 L/s e as alturas se somam: 30 + 30 = 60 m. Em paralelo seria o contrário: cada bomba manda sua vazão para o mesmo barrilete, as vazões se somam (40 L/s) e a altura permanece 30 m. Distratores: 40 L/s a 30 m é a resposta do paralelo; 40 L/s a 60 m soma tudo, como se o conjunto dobrasse vazão e altura ao mesmo tempo; 20 L/s a 30 m ignora a associação; 10 L/s a 60 m imagina que a vazão se divide entre as bombas. Mnemônico: Série Soma a altura; Paralelo soma a vazão (Parte o fluxo).",
+   "fonte": "Associação de bombas (Macintyre; Azevedo Netto)"
+  },
+  {
+   "id": "ce18-q6",
+   "sub": "NBR 5626: pressão estática máxima",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "De acordo com a NBR 5626:2020, em condições estáticas, ou seja, sem escoamento, a pressão da água em qualquer ponto de utilização da rede predial de distribuição não deve ser superior a",
+   "alternativas": [
+    "100 kPa",
+    "200 kPa",
+    "400 kPa",
+    "600 kPa",
+    "150 kPa"
+   ],
+   "correta": 2,
+   "explicacao": "A NBR 5626:2020 limita a pressão estática nos pontos de utilização a 400 kPa, o equivalente a cerca de 40 mca. Acima disso, o prédio precisa de válvula redutora de pressão ou de zoneamento (reservatórios intermediários). Distratores: 200 kPa é o limite da sobrepressão por transiente (golpe de aríete), outro valor da mesma norma que a banca usa para confundir; 150 kPa é a pressão máxima de operação da rede interna de gás (NBR 15526), de outra norma; 100 kPa e 600 kPa não correspondem a limites da norma. Lembre o trio de pressões da NBR 5626: 5 kPa de dinâmica mínima em qualquer ponto da rede, 10 kPa de dinâmica mínima no ponto de utilização e 400 kPa de estática máxima.",
+   "fonte": "NBR 5626:2020 (pressão estática máxima de 400 kPa)"
+  },
+  {
+   "id": "ce18-q7",
+   "sub": "NBR 5626: valores de projeto e ensaio",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Sobre o projeto e a execução de sistemas prediais de água fria, conforme a NBR 5626:2020, assinale a alternativa correta.",
+   "alternativas": [
+    "A sobrepressão por golpe de aríete pode chegar a 400 kPa.",
+    "A pressão dinâmica mínima em qualquer ponto da rede é 50 kPa.",
+    "A tubulação é ensaiada a 2 vezes a pressão de trabalho.",
+    "O abastecimento deve repor o consumo diário em até 12 h.",
+    "A velocidade da água nas tubulações não deve passar de 3 m/s."
+   ],
+   "correta": 4,
+   "explicacao": "A velocidade máxima de 3 m/s é o limite que a banca cobra da NBR 5626:2020; velocidades altas geram ruído, desgaste e golpes de aríete mais fortes. As demais trocam o valor por um vizinho: a sobrepressão admitida é de até 200 kPa (400 kPa é a pressão estática máxima no ponto de utilização); o ensaio de estanqueidade da tubulação usa 1,5 vez a pressão de trabalho, não 2 vezes; a reposição do consumo diário deve ocorrer em até 6 h, não 12 h; e a pressão dinâmica mínima em qualquer ponto da rede é de 5 kPa (50 kPa é dez vezes maior, erro de casa decimal). Para memorizar: 3 m/s, 1,5 vez, 6 h, 5 kPa, 200 kPa e 400 kPa.",
+   "fonte": "NBR 5626:2020 (velocidade máxima, ensaio de estanqueidade, reposição, pressões)"
+  },
+  {
+   "id": "ce18-q8",
+   "sub": "NBR 5626: periodicidade de manutenção",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "No plano de manutenção de um sistema predial de água, conforme a NBR 5626:2020, assinale a alternativa que associa corretamente a atividade à sua periodicidade.",
+   "alternativas": [
+    "Limpeza do reservatório: anual.",
+    "Dispositivo contra refluxo: anual.",
+    "Estanqueidade do reservatório: mensal.",
+    "Estanqueidade das peças de utilização: anual.",
+    "Limpeza do reservatório: trimestral."
+   ],
+   "correta": 1,
+   "explicacao": "Pela NBR 5626:2020, a limpeza do reservatório, a verificação da sua estanqueidade e a verificação da estanqueidade das peças de utilização são semestrais. A exceção é a verificação do dispositivo de proteção contra refluxo, que é anual. Por isso só a associação do dispositivo contra refluxo com periodicidade anual está correta. Distratores: atribuir \"anual\" à limpeza do reservatório ou à estanqueidade das peças é a pegadinha clássica, porque transfere a exceção para outro item; \"mensal\" e \"trimestral\" encurtam o prazo e soam prudentes, mas não são o que a norma fixa. Regra de bolso: tudo semestral, menos o refluxo, que é anual. A periodicidade apareceu em 9 de 17 provas VUNESP analisadas.",
+   "fonte": "NBR 5626:2020 (manutenção: periodicidades)"
+  },
+  {
+   "id": "ce18-q9",
+   "sub": "NBR 5626: estanqueidade do reservatório",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na verificação da estanqueidade de um reservatório de água potável recém-construído, ele deve ser cheio até o nível máximo e permanecer sem apresentar vazamentos durante, no mínimo,",
+   "alternativas": [
+    "6 h",
+    "12 h",
+    "24 h",
+    "48 h",
+    "72 h"
+   ],
+   "correta": 4,
+   "explicacao": "A verificação de estanqueidade do reservatório consiste em enchê-lo até o nível máximo e observar, por 72 horas (três dias), se há vazamento ou queda de nível. O prazo longo permite que infiltrações lentas pelas paredes e pelo fundo apareçam. Distratores: 6 h é o prazo máximo para repor o consumo diário do reservatório, outro número da NBR 5626:2020 que a banca mistura; 12 h, 24 h e 48 h são prazos menores que parecem razoáveis, mas não são o que a norma pede. Associe: reservatório cheio, três dias, 72 h; tubulação, 1,5 vez a pressão de trabalho.",
+   "fonte": "NBR 5626:2020 (ensaio de estanqueidade do reservatório)"
+  },
+  {
+   "id": "ce18-q10",
+   "sub": "retrossifonagem e separação atmosférica",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em uma pia, a bica da torneira ficou abaixo do nível da água acumulada na cuba, que estava com o ralo entupido. Uma queda brusca de pressão na rede pode aspirar essa água servida para dentro da tubulação potável. Esse fenômeno e a forma de preveni-lo são, respectivamente,",
+   "alternativas": [
+    "retrossifonagem; separação atmosférica",
+    "sifonagem induzida; ventilação do ramal",
+    "golpe de aríete; válvula redutora de pressão",
+    "cavitação; aumento do diâmetro do ramal",
+    "retrossifonagem; registro de gaveta no ramal"
+   ],
+   "correta": 0,
+   "explicacao": "Retrossifonagem é o retorno de água servida para a rede potável causado por pressão negativa (sucção) na tubulação. A prevenção é a separação atmosférica, ou seja, um espaço de ar entre a saída da bica e o nível de transbordamento do aparelho, ou um dispositivo de proteção contra refluxo. Distratores: golpe de aríete é a sobrepressão causada pelo fechamento rápido de válvulas, não a sucção; sifonagem induzida é a perda do fecho hídrico em desconectores do esgoto, que se resolve com ventilação, outro sistema; cavitação é a formação de bolhas de vapor em bombas e pontos de baixa pressão; o registro de gaveta só abre ou fecha o ramal e não impede o refluxo quando está aberto. Pegadinha: duas opções citam retrossifonagem, mas só uma traz a prevenção correta.",
+   "fonte": "NBR 5626:2020 (prevenção de refluxo e retrossifonagem)"
+  },
+  {
+   "id": "ce18-q11",
+   "sub": "partes da instalação de água fria",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em um sistema predial de água fria com reservatório superior, a tubulação que parte do reservatório e da qual derivam as colunas de distribuição recebe o nome de",
+   "alternativas": [
+    "alimentador predial",
+    "ramal",
+    "sub-ramal",
+    "barrilete",
+    "extravasor"
+   ],
+   "correta": 3,
+   "explicacao": "Barrilete é a tubulação ligada ao reservatório superior da qual saem as colunas de distribuição. Siga o caminho da água: rede pública, ramal predial, alimentador predial (leva a água até o reservatório), reservatório, barrilete, coluna de distribuição (vertical, desce pelos pavimentos), ramal (derivado da coluna, alimenta um conjunto de aparelhos) e sub-ramal (liga o ramal a um único ponto de utilização). Distratores: alimentador predial é o trecho que chega ao reservatório, antes dele; ramal e sub-ramal ficam depois da coluna; extravasor é o \"ladrão\", tubo que escoa o excesso de água quando a torneira de boia falha. Mnemônico do caminho: alimentador, reservatório, barrilete, coluna, ramal, sub-ramal.",
+   "fonte": "NBR 5626:2020 (definições das partes do sistema)"
+  },
+  {
+   "id": "ce18-q12",
+   "sub": "dispositivos e materiais da rede de água",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em instalações prediais de água, assinale a alternativa que associa corretamente o componente à sua função ou aplicação.",
+   "alternativas": [
+    "Registro de gaveta: regular a vazão no chuveiro.",
+    "Válvula de retenção: permitir fluxo nos dois sentidos.",
+    "Torneira de boia: escoar o excesso do reservatório.",
+    "PVC soldável comum: ramais de água quente.",
+    "Válvula redutora: limitar a pressão em prédios altos."
+   ],
+   "correta": 4,
+   "explicacao": "A válvula redutora de pressão reduz a pressão a jusante e é usada quando a pressão estática passaria de 400 kPa (40 mca), como nos pavimentos inferiores de prédios altos; a alternativa ao uso dela é o zoneamento com reservatórios intermediários. Distratores: o registro de gaveta é de fechamento, trabalha todo aberto ou todo fechado; quem regula a vazão no ponto de uso é o registro de pressão. A válvula de retenção faz o oposto do que se afirma: só deixa a água passar num sentido (por exemplo, no recalque). O PVC soldável comum é para água fria; para água quente usam-se CPVC, PPR, PEX ou cobre. A torneira de boia controla a entrada de água no reservatório; quem escoa o excesso é o extravasor.",
+   "fonte": "NBR 5626:2020; Creder, Instalações Hidráulicas e Sanitárias"
+  },
+  {
+   "id": "ce18-q13",
+   "sub": "pressão estática e número de pavimentos",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Num edifício, o nível máximo da água no reservatório superior fica 4 m acima do piso do último pavimento, e a distância de piso a piso é de 3 m. Tomando os pontos de utilização na cota do piso e o limite de pressão estática da NBR 5626:2020, quantos pavimentos, incluindo o último, podem ser abastecidos sem válvula redutora?",
+   "alternativas": [
+    "6",
+    "11",
+    "12",
+    "13",
+    "14"
+   ],
+   "correta": 3,
+   "explicacao": "1) Limite da NBR 5626:2020: pressão estática de até 400 kPa, cerca de 40 mca. 2) Água parada: a pressão é a altura da superfície livre acima do ponto. No último pavimento: 4 m. Cada pavimento abaixo soma 3 m: pressão = 4 + 3k, com k = número de pavimentos abaixo do último. 3) 4 + 3k ≤ 40, logo k ≤ 12. 4) Pavimentos atendidos: o último mais 12 abaixo dele = 13. Checagem: o 13.º pavimento contado de cima recebe 4 + 36 = 40 mca (no limite, permitido); o 14.º receberia 43 mca. Distratores: 12 esquece de contar o último pavimento; 11 desconta um pavimento a mais; 14 ignora os 4 m do topo (40 ÷ 3 ≈ 13 pavimentos abaixo, mais o último); 6 usa 200 kPa, que é o limite da sobrepressão, não da pressão estática.",
+   "fonte": "NBR 5626:2020 (pressão estática máxima de 400 kPa)"
+  },
+  {
+   "id": "ce18-q14",
+   "sub": "esgoto: diâmetro mínimo do ramal de descarga",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Segundo a NBR 8160:1999, os diâmetros nominais mínimos dos ramais de descarga de um lavatório e de uma pia de cozinha residencial são, respectivamente,",
+   "alternativas": [
+    "DN 50 e DN 40",
+    "DN 40 e DN 50",
+    "DN 40 e DN 75",
+    "DN 40 e DN 40",
+    "DN 50 e DN 75"
+   ],
+   "correta": 1,
+   "explicacao": "Pela tabela de unidades Hunter de contribuição e diâmetros mínimos dos ramais de descarga da NBR 8160:1999, o lavatório pede DN 40 e a pia de cozinha residencial pede DN 50. A pia recebe diâmetro maior porque descarrega restos de comida e gordura, com maior risco de obstrução. Distratores: inverter os valores (DN 50 e DN 40) é o erro mais comum; DN 40 para os dois esquece que a pia é mais exigente; DN 75 é diâmetro de ramal de esgoto ou de aparelhos de maior contribuição, não o mínimo para pia residencial. Para guardar: o lavatório é o menor da casa (40), a pia vem logo depois (50), e a bacia sanitária exige DN 100.",
+   "fonte": "NBR 8160:1999 (tabela de UHC e diâmetros mínimos dos ramais de descarga)"
+  },
+  {
+   "id": "ce18-q15",
+   "sub": "esgoto: caixa sifonada e UHC",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em um banheiro, os ramais de descarga que chegam a uma caixa sifonada somam 12 unidades Hunter de contribuição (UHC). De acordo com a NBR 8160:1999, o diâmetro nominal mínimo dessa caixa sifonada é",
+   "alternativas": [
+    "DN 150",
+    "DN 100",
+    "DN 75",
+    "DN 200",
+    "DN 250"
+   ],
+   "correta": 0,
+   "explicacao": "A NBR 8160:1999 limita a caixa sifonada DN 100 a até 6 UHC, a DN 125 a até 10 UHC e admite a DN 150 até 15 UHC. Como 12 UHC ultrapassa os limites da DN 100 e da DN 125 e fica abaixo de 15, a menor caixa que atende é a DN 150. Distratores: DN 100 é a caixa mais comum de banheiro e atrai quem não confere o limite de 6 UHC; DN 75 é diâmetro de ramal, não de caixa sifonada que recebe essa contribuição; DN 200 e DN 250 superdimensionam, já que a pergunta é o diâmetro mínimo. Regra para decorar: \"100 até 6, 125 até 10, 150 até 15\". A banca já cobrou esses dois pares em mais de uma prova.",
+   "fonte": "NBR 8160:1999 (caixas sifonadas: DN 100 até 6 UHC; DN 125 até 10 UHC; DN 150 até 15 UHC)"
+  },
+  {
+   "id": "ce18-q16",
+   "sub": "esgoto: declividade mínima",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um subcoletor de esgoto sanitário DN 100 tem 20 m de comprimento. Adotando a declividade mínima da NBR 8160:1999 para esse diâmetro, o desnível mínimo entre suas extremidades é de",
+   "alternativas": [
+    "0,40 m",
+    "0,10 m",
+    "2,0 m",
+    "0,02 m",
+    "0,20 m"
+   ],
+   "correta": 4,
+   "explicacao": "1) A NBR 8160:1999 fixa declividade mínima de 2% para tubulações com DN igual ou inferior a 75 e de 1% para DN igual ou superior a 100. 2) Para DN 100: 1% = 0,01 m por metro. 3) Desnível = 0,01 × 20 = 0,20 m. Distratores: 0,40 m usa 2%, valor dos diâmetros menores (DN 75 para baixo); 0,10 m usa 0,5%, declividade abaixo do mínimo; 2,0 m lê 1% como 0,1 (erro de casa decimal); 0,02 m aplica 1% sobre 2 m ou erra a conversão. Regra: tubo maior, declividade menor (2% até DN 75; 1% a partir de DN 100).",
+   "fonte": "NBR 8160:1999 (declividades mínimas: 2% para DN ≤ 75; 1% para DN ≥ 100)"
+  },
+  {
+   "id": "ce18-q17",
+   "sub": "esgoto: diâmetros mínimos e declividades",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na fiscalização das instalações sanitárias de uma Unidade Básica de Saúde em construção, o engenheiro da prefeitura confere a execução com a NBR 8160:1999. Está em desacordo com a norma o seguinte item:",
+   "alternativas": [
+    "ramal de descarga do lavatório executado em DN 40",
+    "ramal de esgoto DN 75 assentado com declividade de 2%",
+    "ramal de descarga da pia de cozinha executado em DN 40",
+    "subcoletor DN 100 assentado com declividade de 1%",
+    "caixa sifonada DN 100 recebendo, ao todo, 5 UHC de aparelhos"
+   ],
+   "correta": 2,
+   "explicacao": "A pergunta pede o item ERRADO, então confira cada um com os mínimos da NBR 8160:1999. 1) Lavatório: o ramal de descarga mínimo é DN 40, logo está correto. 2) Pia de cozinha: o mínimo é DN 50, porque a pia lança gordura e restos de alimento; executada em DN 40, está abaixo do mínimo, e esse é o item em desacordo. 3) Declividade mínima: 2% para tubos até DN 75 e 1% para DN 100 ou mais; tanto o ramal DN 75 a 2% quanto o subcoletor DN 100 a 1% atendem. 4) Caixa sifonada DN 100 admite até 6 UHC; com 5 UHC está dentro do limite. A armadilha é tratar a pia igual ao lavatório: ambos parecem 'aparelhos pequenos', mas a pia de cozinha exige um diâmetro acima.",
+   "fonte": "NBR 8160:1999 (diâmetros mínimos dos ramais de descarga, declividades mínimas e dimensionamento de caixas sifonadas)"
+  },
+  {
+   "id": "ce18-q18",
+   "sub": "esgoto: declividade mínima e cotas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma escola municipal terá subcoletor de esgoto DN 100 com 24 m entre duas caixas de inspeção. Na caixa de montante, a geratriz inferior do tubo fica a 0,60 m de profundidade. Usando a declividade mínima da NBR 8160:1999 para esse diâmetro, a profundidade da geratriz inferior na caixa de jusante será de",
+   "alternativas": [
+    "0,84 m",
+    "1,08 m",
+    "0,36 m",
+    "0,62 m",
+    "3,00 m"
+   ],
+   "correta": 0,
+   "explicacao": "Passos: 1) Para DN 100 (ou maior), a declividade mínima é 1%; a de 2% vale para tubos até DN 75. 2) Desnível = 1% × 24 m = 0,01 × 24 = 0,24 m. 3) O esgoto escoa por gravidade, então a jusante fica mais funda: 0,60 + 0,24 = 0,84 m. Erros que levam aos distratores: 1,08 m usa 2% (0,48 m), a declividade de tubos menores; 0,36 m subtrai o desnível, como se o tubo subisse; 0,62 m lê 1% como 0,1% (0,024 m, arredondado); 3,00 m usa 10% em vez de 1%, somando 2,40 m. Confira sempre o sentido: no esgoto por gravidade, a cota de fundo só desce ao longo do escoamento.",
+   "fonte": "NBR 8160:1999 (declividade mínima: 2% até DN 75 e 1% para DN 100 ou maior)"
+  },
+  {
+   "id": "ce18-q19",
+   "sub": "águas pluviais: vazão de projeto",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "O almoxarifado central da prefeitura tem cobertura com 600 m² de área de contribuição, drenada por 3 condutores verticais iguais, que recebem parcelas iguais da água. A intensidade pluviométrica de projeto é de 150 mm/h. Pela NBR 10844:1989, a vazão de projeto de cada condutor vertical é de",
+   "alternativas": [
+    "1.500 L/min",
+    "30.000 L/min",
+    "8,3 L/min",
+    "500 L/min",
+    "25 L/min"
+   ],
+   "correta": 3,
+   "explicacao": "A pergunta final está deslocada: não é a vazão do telhado, e sim a de cada condutor. Passos: 1) Q = I × A ÷ 60, com I em mm/h, A em m² e Q em L/min (1 mm de chuva sobre 1 m² dá 1 L). 2) Q total = 150 × 600 ÷ 60 = 90.000 ÷ 60 = 1.500 L/min. 3) Por condutor: 1.500 ÷ 3 = 500 L/min. Distratores: 1.500 L/min é a vazão total, esquecendo a divisão pelos 3 condutores; 30.000 L/min divide por 3 mas esquece o ÷ 60 (passagem de hora para minuto); 8,3 L/min é 500 ÷ 60, ou seja, o valor em L/s escrito com a unidade errada; 25 L/min divide por 60 duas vezes. Em pluviais, o ÷ 60 aparece uma única vez, para levar mm/h a L/min.",
+   "fonte": "NBR 10844:1989 (vazão de projeto Q = I × A / 60)"
+  },
+  {
+   "id": "ce18-q20",
+   "sub": "hidrantes e mangotinhos",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na vistoria de um ginásio municipal, o fiscal encontra um ponto de combate a incêndio com mangueira semirrígida enrolada em carretel, de saída simples e válvula de abertura rápida, que pode ser operada por uma só pessoa. Esse equipamento é o",
+   "alternativas": [
+    "mangotinho",
+    "hidrante simples",
+    "registro de recalque",
+    "chuveiro automático",
+    "extintor sobre rodas"
+   ],
+   "correta": 0,
+   "explicacao": "A NBR 13714:2000 trata de dois tipos de ponto de tomada de água: 1) Hidrante: usa mangueira FLEXÍVEL, acondicionada em abrigo, ligada a uma válvula angular; exige desenrolar toda a mangueira antes de abrir a água. 2) Mangotinho: usa mangueira SEMIRRÍGIDA, que mantém a seção circular mesmo enrolada, fica em carretel, tem saída simples e válvula de abertura rápida; por isso uma pessoa sozinha consegue usá-lo. A palavra-chave do enunciado é 'semirrígida'. Os distratores: o hidrante simples tem mangueira flexível; o registro de recalque é a tomada por onde a viatura do Corpo de Bombeiros injeta água no sistema; o chuveiro automático (sprinkler) é fixo e não tem mangueira; o extintor sobre rodas é aparelho portátil de carga limitada, não ligado à rede.",
+   "fonte": "NBR 13714:2000 (sistemas de hidrantes e de mangotinhos para combate a incêndio)"
+  },
+  {
+   "id": "ce18-q21",
+   "sub": "tratamento local: tanque séptico, filtro e sumidouro",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para um posto de saúde rural sem rede coletora, a prefeitura estuda tratamento local do esgoto. Considere as afirmações. I. O tanque séptico trata o esgoto por sedimentação, flotação e digestão. II. O sumidouro é unidade de disposição que infiltra no solo o efluente tratado. III. O tanque séptico remove quase toda a matéria orgânica dissolvida, dispensando tratamento complementar. Está correto o que se afirma em",
+   "alternativas": [
+    "I, apenas",
+    "I e II, apenas",
+    "I e III, apenas",
+    "II e III, apenas",
+    "I, II e III"
+   ],
+   "correta": 1,
+   "explicacao": "Analise cada afirmação. I: correta. No tanque séptico os sólidos sedimentam (formam o lodo), gorduras e espumas flotam (formam a escuma) e a matéria orgânica retida é digerida por bactérias anaeróbias. II: correta. O sumidouro é um poço que recebe o efluente do tanque séptico (ou do filtro) e o infiltra no solo; é unidade de disposição final, ao lado da vala de infiltração. III: errada. O tanque séptico é tratamento primário: retém sólidos sedimentáveis e flutuantes e digere só parte da matéria orgânica. O efluente ainda leva carga orgânica dissolvida, removida no tratamento complementar (filtro anaeróbio, por exemplo). Por isso, apenas I e II estão corretas. Norma: hoje tudo isso está na NBR 17076:2024, que substituiu a NBR 7229:1993 (tanque séptico) e a NBR 13969:1997 (tratamento complementar e disposição final); a banca ainda pode citar as normas antigas.",
+   "fonte": "NBR 17076:2024 (substituiu a NBR 7229:1993 e a NBR 13969:1997)"
+  },
+  {
+   "id": "ce18-q22",
+   "sub": "ventilação e fecho hídrico",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em prédio administrativo de quatro pavimentos, servidores dos andares inferiores reclamam de mau cheiro nos ralos logo após descargas simultâneas nos andares de cima. A vistoria constata que o tubo de queda não tem nenhuma ventilação. A explicação técnica mais provável é",
+   "alternativas": [
+    "a declividade insuficiente dos ramais dos lavatórios",
+    "a pressão estática excessiva na rede de água fria",
+    "o subdimensionamento da caixa de gordura da copa",
+    "a velocidade excessiva da água fria no barrilete",
+    "a perda do fecho hídrico por variação de pressão"
+   ],
+   "correta": 4,
+   "explicacao": "O fecho hídrico é a coluna de água parada no desconector (sifão, caixa sifonada) que impede os gases do esgoto de voltar ao ambiente. Quando várias descargas descem juntas pelo tubo de queda, a massa de água em movimento cria depressões e sobrepressões no ar da tubulação. Sem ventilação, nada equilibra essas pressões: a depressão 'suga' a água dos sifões (sifonagem) ou a sobrepressão a expulsa, e o fecho se perde. Com o sifão vazio, o gás sai pelo ralo. A ventilação (primária e secundária) serve exatamente para ligar a tubulação à atmosfera e preservar o fecho, conforme a NBR 8160:1999. Os distratores: declividade dos ramais e caixa de gordura causam lentidão ou entupimento, não perda de fecho ligada a descargas de outros andares; pressão e velocidade da água fria são da rede de abastecimento, separada do esgoto.",
+   "fonte": "NBR 8160:1999 (definições de desconector e fecho hídrico; sistema de ventilação)"
+  },
+  {
+   "id": "ce18-q23",
+   "sub": "esgoto: UHC e caixa sifonada",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Na casa do zelador de uma escola, a caixa sifonada DN 100 da área de serviço recebe tanque (3 UHC) e máquina de lavar roupas (3 UHC). Uma reforma passa a ligar à mesma caixa um lavatório (1 UHC), um chuveiro (2 UHC) e um segundo tanque (3 UHC). Pela NBR 8160:1999, a conclusão correta da fiscalização é que",
+   "alternativas": [
+    "a caixa DN 100 segue adequada, pois nenhum aparelho passa de 6 UHC",
+    "a caixa deve passar a DN 150, pois a soma chega a 12 UHC",
+    "a caixa DN 100 segue adequada, pois esse diâmetro admite até 15 UHC",
+    "a soma de 12 UHC supera o limite de qualquer caixa sifonada",
+    "a caixa deve passar a DN 150 só se o vaso sanitário for ligado a ela"
+   ],
+   "correta": 1,
+   "explicacao": "Passos encadeados: 1) Antes da reforma: 3 + 3 = 6 UHC, exatamente o limite da caixa sifonada DN 100 (até 6 UHC). 2) Depois: soma-se o que foi acrescentado, 1 + 2 + 3 = 6 UHC, totalizando 6 + 6 = 12 UHC. 3) 12 UHC passa do limite de 6 UHC da DN 100 e também do de 10 UHC da DN 125, e fica dentro do limite de 15 UHC da DN 150. Logo, a caixa precisa ser DN 150. Erros dos distratores: comparar o limite com cada aparelho isolado, quando o critério é a SOMA das contribuições; trocar os limites (15 UHC é da DN 150, não da DN 100); achar que 12 UHC não cabe em nenhuma caixa, esquecendo a DN 150; e condicionar a troca ao vaso sanitário, que nem é ligado à caixa sifonada (vai direto ao ramal de esgoto ou tubo de queda, pois já tem sifão próprio).",
+   "fonte": "NBR 8160:1999 (caixa sifonada: DN 100 até 6 UHC; DN 125 até 10 UHC; DN 150 até 15 UHC)"
+  },
+  {
+   "id": "ce18-q24",
+   "sub": "gás: ventilação do abrigo de medidores",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O abrigo dos medidores de gás de um conjunto habitacional municipal tem planta de 150 cm × 60 cm. A ventilação exigida, com área total igual a 1/10 da área da planta, será dividida em duas aberturas permanentes de mesma área. Cada abertura deve ter, no mínimo,",
+   "alternativas": [
+    "900 cm²",
+    "45 cm²",
+    "450 cm²",
+    "90 cm²",
+    "4.500 cm²"
+   ],
+   "correta": 2,
+   "explicacao": "Passos: 1) Área da planta: 150 × 60 = 9.000 cm² (ou 0,9 m²). 2) Área total de ventilação: 1/10 de 9.000 = 900 cm². 3) A pergunta é por abertura, e são duas iguais: 900 ÷ 2 = 450 cm². Erros que geram os distratores: 900 cm² é a área total, respondida sem dividir pelas duas aberturas; 90 cm² usa 1/100 em vez de 1/10; 45 cm² aplica 1/100 e ainda divide por dois; 4.500 cm² divide a área da planta por dois sem aplicar a fração de 1/10. Trabalhar direto em cm² evita o erro de conversão (1 m² = 10.000 cm²), comum quando o candidato passa para metros no meio da conta.",
+   "fonte": "NBR 15526 (abrigo de medidores: ventilação com área total de 1/10 da área da planta, valor cobrado pela VUNESP)"
+  },
+  {
+   "id": "ce18-q25",
+   "sub": "gás: perda de carga admissível",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Na análise do projeto da rede de gás de um centro esportivo municipal, um trecho opera a 100 kPa e alimenta um regulador de pressão, e não diretamente um aparelho. Pela NBR 15526, a perda de carga máxima admitida nesse trecho é de",
+   "alternativas": [
+    "10 kPa",
+    "7,5 kPa",
+    "70 kPa",
+    "30 kPa",
+    "3 kPa"
+   ],
+   "correta": 3,
+   "explicacao": "A NBR 15526 limita a perda de carga em função do que o trecho alimenta: 1) trecho que alimenta DIRETAMENTE um aparelho: até 10% da pressão de operação; 2) trecho que alimenta um REGULADOR de pressão: até 30% da pressão de operação, porque o regulador vai reajustar a pressão a jusante. O enunciado deixa claro que é o segundo caso: 30% × 100 kPa = 30 kPa. Distratores: 10 kPa aplica a regra dos 10%, válida só para trecho que alimenta aparelho (é a exceção que a questão testa); 7,5 kPa é o limite de pressão dentro da unidade habitacional, outro número da mesma norma; 70 kPa é a pressão que sobra no fim do trecho, não a perda; 3 kPa aplica 3%, um erro de leitura do percentual.",
+   "fonte": "NBR 15526 (perda de carga máxima: 10% no trecho que alimenta aparelho; 30% no que alimenta regulador)"
+  },
+  {
+   "id": "ce18-q26",
+   "sub": "gás: traçado e proibições da tubulação",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na fiscalização da reforma de um prédio público, o engenheiro avalia o traçado proposto para a tubulação de gás. Das posições a seguir, a única aceitável segundo a NBR 15526 é",
+   "alternativas": [
+    "dentro do poço do elevador, junto às guias",
+    "no interior de um pilar de concreto armado",
+    "dentro do duto de ventilação dos banheiros",
+    "aparente, fixada em parede externa ventilada",
+    "passando por dentro do reservatório de água potável"
+   ],
+   "correta": 3,
+   "explicacao": "A NBR 15526 proíbe que a tubulação de gás passe por locais onde um vazamento se acumularia sem ser percebido, se espalharia pelo prédio ou onde o tubo sofreria esforços e corrosão. Estão vedados, entre outros: poços de elevador (o gás se espalharia pelos andares e há equipamentos elétricos), dutos de ventilação de ar (levariam o gás a outros ambientes), interior de elementos estruturais como pilares, vigas e lajes (o tubo ficaria sujeito a esforços e sem acesso para manutenção) e reservatórios de água. Também não se usa a tubulação de gás como aterramento elétrico. Já a tubulação aparente, fixada em parede externa e ventilada, fica visível para inspeção e qualquer vazamento se dispersa ao ar livre, por isso é aceitável.",
+   "fonte": "NBR 15526 (traçado da rede interna: locais proibidos para passagem da tubulação)"
+  },
+  {
+   "id": "ce18-q27",
+   "sub": "central de GLP: noções",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em vistoria de uma creche municipal, o fiscal encontra os cilindros da central de GLP instalados num cômodo do subsolo, sem aberturas para o exterior. Essa situação é especialmente perigosa porque o GLP",
+   "alternativas": [
+    "é mais leve que o ar e se dispersa junto ao teto",
+    "tem densidade igual à do ar e não se desloca",
+    "é mais leve que o ar e sobe pelos shafts",
+    "perde pressão em ambiente sem ventilação",
+    "é mais pesado que o ar e se acumula embaixo"
+   ],
+   "correta": 4,
+   "explicacao": "O GLP (gás liquefeito de petróleo, mistura de propano e butano) é mais pesado que o ar. Se vazar, ele desce e se acumula em pontos baixos, como subsolos, porões, valetas e ralos, formando uma mistura explosiva que não se dispersa sozinha. Por isso a central de GLP (tratada na NBR 13523) deve ficar em área externa e ventilada, nunca em locais abaixo do nível do piso e fechados. Os distratores confundem o GLP com o gás natural: o gás natural (metano) é que é mais leve que o ar e tende a subir, o que muda a posição das aberturas de ventilação. A ideia de 'densidade igual à do ar' e a de 'perder pressão' não têm base técnica.",
+   "fonte": "NBR 13523 (central de GLP, noções); propriedade física do GLP"
+  },
+  {
+   "id": "ce18-q28",
+   "sub": "agentes extintores e classes de incêndio",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No treinamento da brigada de incêndio do paço municipal, o instrutor pede que os servidores identifiquem a associação INADEQUADA entre agente extintor e situação de incêndio. A resposta correta é",
+   "alternativas": [
+    "gás carbônico em quadro elétrico energizado",
+    "água pressurizada em arquivo de papéis",
+    "pó BC em líquido inflamável derramado em chamas",
+    "agente classe K em fritadeira com óleo de cozinha",
+    "espuma mecânica em painel elétrico energizado"
+   ],
+   "correta": 4,
+   "explicacao": "Associe cada situação à classe e ao agente: 1) Quadro ou painel elétrico energizado é classe C: exige agente que não conduza eletricidade, como gás carbônico (CO₂) ou pó químico. 2) Papel é classe A (sólido que queima em superfície e profundidade): água, que resfria, é o agente típico. 3) Líquido inflamável é classe B: pó BC age por abafamento e interrupção da reação em cadeia. 4) Óleo e gordura de cozinha formam a classe K, com agente específico (saponificante). 5) Espuma mecânica é solução de água com espumante: conduz eletricidade, e usá-la em equipamento energizado expõe o operador a choque elétrico. Por isso é a associação inadequada. A pegadinha é lembrar que a espuma serve para classe B e esquecer que, por conter água, é proibida em classe C enquanto houver energia.",
+   "fonte": "NBR 12693:2021 (classes de incêndio e adequação dos agentes extintores)"
+  },
+  {
+   "id": "ce18-q29",
+   "sub": "saídas de emergência: unidade de passagem",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Um pavimento do novo prédio administrativo da prefeitura terá população de 330 pessoas. Adote, para escadas nessa ocupação, capacidade de 60 pessoas por unidade de passagem e unidade de passagem de 0,55 m (NBR 9077:2001), arredondando o número de unidades para o inteiro superior. A largura mínima da escada é de",
+   "alternativas": [
+    "3,30 m",
+    "3,03 m",
+    "2,75 m",
+    "2,20 m",
+    "5,50 m"
+   ],
+   "correta": 0,
+   "explicacao": "Passos: 1) Número de unidades de passagem: N = P ÷ C = 330 ÷ 60 = 5,5. 2) N é arredondado para o inteiro IMEDIATAMENTE SUPERIOR, porque não existe fração de unidade de passagem: N = 6. 3) Largura = 6 × 0,55 = 3,30 m. Erros dos distratores: 3,03 m multiplica 5,5 × 0,55 sem arredondar; 2,75 m arredonda para baixo (5 unidades), deixando gente sem saída; 2,20 m usa capacidade de 100 por unidade (330 ÷ 100 = 3,3, que vira 4), valor de acessos e portas, não de escadas; 5,50 m usa 1 m por unidade, confundindo unidade de passagem com metro. Atenção: a capacidade C sai da tabela da norma, conforme a ocupação e o tipo de saída (acesso, escada, porta); a escada costuma ter capacidade menor que o corredor.",
+   "fonte": "NBR 9077:2001 (dimensionamento das saídas: N = P/C, unidade de passagem de 0,55 m; C tabelado por ocupação e tipo de saída)"
+  },
+  {
+   "id": "ce18-q30",
+   "sub": "detecção e alarme de incêndio",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O salão de eventos de um centro cultural municipal mede 36 m × 18 m, com teto plano, sem vigas nem obstáculos. Ele receberá detectores pontuais de fumaça. Considerando apenas a área máxima de cobertura de 81 m² por detector, o número mínimo de detectores é",
+   "alternativas": [
+    "8",
+    "7",
+    "11",
+    "4",
+    "2"
+   ],
+   "correta": 0,
+   "explicacao": "Passos: 1) Área do salão: 36 × 18 = 648 m². 2) Cada detector pontual de fumaça cobre no máximo 81 m² (o equivalente a um quadrado de 9 m × 9 m). 3) Número mínimo: 648 ÷ 81 = 8 detectores (se a divisão não fosse exata, arredondaria para cima). Conferência geométrica: 36 ÷ 9 = 4 colunas e 18 ÷ 9 = 2 linhas, ou seja, 4 × 2 = 8 quadrados de 81 m², o que confirma a resposta. Distratores: 7 usa 100 m² por detector (6,48, arredondado para cima); 11 usa 60 m² (10,8); 4 divide só o comprimento pelo lado do quadrado (36 ÷ 9), esquecendo a largura; 2 divide só a largura (18 ÷ 9). Na detecção, a conta é de área, como num piso de cerâmica: área total dividida pela área de cada peça.",
+   "fonte": "NBR 17240 (detecção e alarme de incêndio: área máxima de cobertura do detector pontual de fumaça, 81 m²)"
+  },
+  {
+   "id": "ce18-q31",
+   "sub": "iluminação de emergência: circuitos",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "O sistema de iluminação de emergência centralizado de uma escola municipal terá 90 luminárias iguais, cada uma consumindo 0,6 A. O projeto deve respeitar, por circuito, o limite de 12 A e o de 25 luminárias. O número mínimo de circuitos é",
+   "alternativas": [
+    "4",
+    "3",
+    "8",
+    "5",
+    "2"
+   ],
+   "correta": 3,
+   "explicacao": "Os dois limites valem ao mesmo tempo; manda o mais restritivo. Passos: 1) Pelo limite de corrente: cada circuito suporta 12 ÷ 0,6 = 20 luminárias. 2) Pelo limite de quantidade: 25 luminárias por circuito. 3) O mais restritivo é 20 luminárias por circuito. 4) Circuitos: 90 ÷ 20 = 4,5, arredondado para cima = 5 circuitos. Conferência: corrente total 90 × 0,6 = 54 A; 54 ÷ 12 = 4,5, de novo 5. Distratores: 4 olha só o limite de 25 luminárias (90 ÷ 25 = 3,6, que vira 4), ignorando a corrente; 3 divide 90 por 30, confundindo com a tensão máxima de 30 V; 8 divide 90 luminárias por 12, misturando ampères com quantidade; 2 divide a corrente total de 54 A por 30. Esses limites por circuito constam da NBR 10898 na edição anterior, como a VUNESP já cobrou.",
+   "fonte": "NBR 10898 (iluminação de emergência; limites por circuito da edição anterior à de 2023, cobrados pela VUNESP)"
+  },
+  {
+   "id": "ce18-q32",
+   "sub": "regulamento de SP: AVCB e CLCB",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A prefeitura concluiu a obra de um teatro municipal e precisa regularizá-lo no Corpo de Bombeiros. Pelo Decreto Estadual 69.118/2024, o documento que certifica, no ato da vistoria técnica, que a edificação atende às exigências de segurança contra incêndio é o",
+   "alternativas": [
+    "CLCB",
+    "TAACB",
+    "AVCB",
+    "habite-se",
+    "alvará de construção"
+   ],
+   "correta": 2,
+   "explicacao": "O Decreto Estadual 69.118/2024 é o regulamento de segurança contra incêndio vigente em São Paulo (revogou o Decreto 63.911/2018). Ele define, entre as licenças do Corpo de Bombeiros: 1) AVCB, Auto de Vistoria do Corpo de Bombeiros: emitido pelo CBPMESP certificando, NO ATO DA VISTORIA TÉCNICA, que a edificação atende às exigências; 2) CLCB, Certificado de Licença do Corpo de Bombeiros: emitido após a APRESENTAÇÃO DE DOCUMENTOS comprobatórios, sem depender dessa vistoria, sendo usado em casos mais simples; 3) TAACB, outro documento do mesmo conjunto de licenças, que não é o que o enunciado descreve. A palavra-chave é 'vistoria': vistoria é AVCB, documentos é CLCB. Habite-se e alvará de construção são documentos municipais de uso e de obra, não emitidos pelo Corpo de Bombeiros.",
+   "fonte": "Decreto Estadual SP 69.118/2024, art. 3º, XI, XIII e XXVI; art. 64"
+  },
+  {
+   "id": "ce18-q33",
+   "sub": "pressão a jusante com desnível e comprimento equivalente",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Num trecho de água fria, a pressão dinâmica no ponto A é 15 mca. O ponto B está 4 m abaixo de A. Entre eles há 26 m de tubo e conexões que somam 4 m de comprimento equivalente; a perda unitária é 0,08 m/m. A pressão dinâmica em B é",
+   "alternativas": [
+    "16,6 mca",
+    "8,6 mca",
+    "16,9 mca",
+    "19,0 mca",
+    "12,6 mca"
+   ],
+   "correta": 0,
+   "explicacao": "1) Comprimento virtual: real + equivalente = 26 + 4 = 30 m.<br>2) Perda de carga: J × L = 0,08 × 30 = 2,4 m.<br>3) Pressão em B: o ponto está abaixo, então o desnível soma; a perda sempre subtrai. P<sub>B</sub> = 15 + 4 − 2,4 = 16,6 mca.<br>Distratores: 8,6 mca subtrai o desnível como se B estivesse acima (15 − 4 − 2,4); 16,9 mca (16,92) usa só o comprimento real, esquecendo as conexões (0,08 × 26 = 2,08); 19,0 mca ignora a perda de carga; 12,6 mca ignora o desnível. A regra que a VUNESP cobra é sempre a mesma: pressão a jusante = pressão a montante ± desnível − J × (L real + L equivalente).",
+   "fonte": "Hidráulica aplicada (equação da energia); NBR 5626:2020, verificação de pressões"
+  },
+  {
+   "id": "ce18-q34",
+   "sub": "verificação da pressão mínima no ponto de utilização",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O nível da água de um reservatório está 2,5 m acima de um chuveiro. Até ele há 12 m de tubo e 4 m de comprimento equivalente de conexões, com perda unitária de 0,10 m/m. Comparando com a NBR 5626:2020, a pressão dinâmica no chuveiro é de cerca de",
+   "alternativas": [
+    "9 kPa e atende, pois supera o mínimo de 5 kPa",
+    "25 kPa e atende ao mínimo de 10 kPa",
+    "0,9 kPa e não atende ao mínimo de 10 kPa",
+    "9 kPa e não atende ao mínimo de 10 kPa",
+    "41 kPa e atende ao mínimo de 10 kPa"
+   ],
+   "correta": 3,
+   "explicacao": "1) Comprimento total: 12 + 4 = 16 m.<br>2) Perda de carga: 0,10 × 16 = 1,6 m.<br>3) Pressão dinâmica: 2,5 − 1,6 = 0,9 mca.<br>4) Conversão: 1 mca ≈ 10 kPa, então 0,9 mca ≈ 9 kPa.<br>5) A NBR 5626:2020 exige pressão dinâmica mínima de 10 kPa no ponto de utilização; 9 kPa não atende. Solução típica: elevar o reservatório ou reduzir a perda (diâmetro maior, menos conexões).<br>Distratores: \"9 kPa e atende\" usa os 5 kPa, que são o mínimo para qualquer ponto da rede, não para o ponto de utilização; 25 kPa ignora a perda de carga; 0,9 kPa erra a conversão (esquece de multiplicar por 10); 41 kPa soma a perda em vez de subtraí-la.",
+   "fonte": "NBR 5626:2020 (pressão dinâmica mínima de 10 kPa no ponto de utilização e 5 kPa em qualquer ponto da rede)"
+  },
+  {
+   "id": "ce18-q35",
+   "sub": "pressão estática máxima e zoneamento",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Num edifício, o nível máximo da água do reservatório superior fica 51 m acima do piso do térreo. Cada andar fica 3 m acima do anterior (1º andar a 3 m, 2º a 6 m...) e os pontos de utilização ficam 1 m acima de cada piso. Sem válvula redutora, o andar mais baixo que atende à pressão estática máxima da NBR 5626:2020 é o",
+   "alternativas": [
+    "3º andar",
+    "4º andar",
+    "7º andar",
+    "10º andar",
+    "térreo"
+   ],
+   "correta": 1,
+   "explicacao": "1) Pressão estática máxima no ponto de utilização: 400 kPa ≈ 40 mca.<br>2) Com a água parada, a pressão num ponto é o desnível até a superfície livre. No andar n, o ponto está a 3n + 1 m do piso do térreo; a pressão estática é 51 − (3n + 1) = 50 − 3n.<br>3) Condição: 50 − 3n ≤ 40 → 3n ≥ 10 → n ≥ 3,33. O primeiro andar inteiro que satisfaz é o 4º: 50 − 12 = 38 mca.<br>4) Conferência do 3º andar: 50 − 9 = 41 mca, acima do limite.<br>Distratores: o 3º andar sai de arredondar 3,33 para baixo; o 7º usa 30 mca como limite; o 10º usa 20 mca (confunde com os 200 kPa de sobrepressão admitida por golpe de aríete); o térreo usa 50 mca. Abaixo do 4º andar, o projeto precisa de válvula redutora de pressão ou de zoneamento.",
+   "fonte": "NBR 5626:2020 (pressão estática máxima de 400 kPa nos pontos de utilização)"
+  },
+  {
+   "id": "ce18-q36",
+   "sub": "vazão de recalque com consumo per capita",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um prédio tem 45 apartamentos com 4 moradores cada, consumo de 200 L por pessoa por dia e reservatórios que somam dois dias de consumo. A bomba funciona 5 h por dia e deve repor o consumo diário. A vazão de recalque é",
+   "alternativas": [
+    "4,0 L/s",
+    "7,2 L/s",
+    "2,0 L/s",
+    "14,4 L/s",
+    "1,7 L/s"
+   ],
+   "correta": 2,
+   "explicacao": "1) População: 45 × 4 = 180 pessoas.<br>2) Consumo diário: 180 × 200 = 36.000 L = 36 m³.<br>3) A bomba repõe o consumo de UM dia (a reserva de dois dias é só capacidade de armazenamento): 36 m³ ÷ 5 h = 7,2 m³/h.<br>4) Conversão: 7,2 m³/h ÷ 3,6 = 2,0 L/s (1 m³/h = 1.000 L ÷ 3.600 s).<br>Distratores: 4,0 L/s recalca os dois dias de reserva (72 m³ ÷ 5 h); 7,2 L/s esquece a conversão de m³/h para L/s; 14,4 L/s junta os dois erros (72 ÷ 5 = 14,4 m³/h lido como L/s); 1,7 L/s usa as 6 h de reposição citadas na NBR 5626 no lugar das 5 h de funcionamento dadas (36.000 L ÷ 6 h ÷ 3.600 ≈ 1,67 L/s).",
+   "fonte": "Hidráulica predial (dimensionamento do recalque); NBR 5626:2020"
+  },
+  {
+   "id": "ce18-q37",
+   "sub": "área mínima pela velocidade máxima",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma tubulação de água fria deve conduzir 4,5 L/s respeitando a velocidade máxima admitida pela NBR 5626:2020. A menor área interna da seção transversal que atende a essa exigência é",
+   "alternativas": [
+    "1,5 cm²",
+    "13,5 cm²",
+    "22,5 cm²",
+    "150 cm²",
+    "15 cm²"
+   ],
+   "correta": 4,
+   "explicacao": "1) Velocidade máxima da água nas tubulações: 3 m/s.<br>2) Vazão em m³/s: 4,5 L/s = 0,0045 m³/s.<br>3) Continuidade: A = Q ÷ v = 0,0045 ÷ 3 = 0,0015 m².<br>4) Conversão: 1 m² = 10.000 cm², então 0,0015 m² = 15 cm².<br>Distratores: 1,5 cm² e 150 cm² erram a conversão de m² para cm² (multiplicar por 1.000 ou por 100.000); 13,5 cm² multiplica vazão por velocidade em vez de dividir (4,5 × 3); 22,5 cm² usa 2 m/s como limite. Qualquer área maior que 15 cm² também respeita o limite, pois reduz a velocidade; a pergunta pede a menor.",
+   "fonte": "NBR 5626:2020 (velocidade máxima de 3 m/s)"
+  },
+  {
+   "id": "ce18-q38",
+   "sub": "bombas iguais em série",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma bomba centrífuga, sozinha, fornece 8 L/s com altura manométrica de 25 m. Para vencer um desnível maior, instalam-se duas bombas iguais a ela ligadas em série. No mesmo ponto de operação de cada bomba, o conjunto fornece",
+   "alternativas": [
+    "16 L/s e 25 m",
+    "8 L/s e 50 m",
+    "16 L/s e 50 m",
+    "8 L/s e 25 m",
+    "4 L/s e 50 m"
+   ],
+   "correta": 1,
+   "explicacao": "Em série, a água passa por uma bomba e depois pela outra: a vazão é a mesma em todo o conjunto (8 L/s) e cada bomba acrescenta a sua altura manométrica, que se somam (25 + 25 = 50 m). Por isso a associação em série é usada quando o problema é altura (prédios altos, desníveis grandes).<br>Em paralelo é o contrário: as bombas recalcam lado a lado, a altura é a mesma (25 m) e as vazões se somam (16 L/s), solução para aumentar a vazão.<br>Distratores: \"16 L/s e 25 m\" é o resultado do paralelo; \"16 L/s e 50 m\" soma as duas grandezas, o que nenhuma associação faz; \"8 L/s e 25 m\" ignora a segunda bomba; \"4 L/s e 50 m\" divide a vazão entre as bombas, como se cada uma levasse metade.",
+   "fonte": "Hidráulica: associação de bombas em série e em paralelo"
+  },
+  {
+   "id": "ce18-q39",
+   "sub": "participação da reserva técnica de incêndio",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Um edifício tem reservatório superior de 30 m³, dos quais 6 m³ são reserva técnica de incêndio, e reservatório inferior de 45 m³, só para consumo. A reserva de incêndio representa, do volume total de água armazenado no edifício,",
+   "alternativas": [
+    "20%",
+    "13,3%",
+    "25%",
+    "8%",
+    "8,7%"
+   ],
+   "correta": 3,
+   "explicacao": "1) Volume total armazenado: 30 + 45 = 75 m³.<br>2) Participação da reserva de incêndio: 6 ÷ 75 = 0,08 = 8%.<br>A dificuldade está na base: a pergunta fala do volume total do edifício, que inclui a própria reserva.<br>Distratores: 20% usa como base só o reservatório superior (6 ÷ 30); 13,3% usa o reservatório inferior (6 ÷ 45); 25% usa a parcela de consumo do superior (6 ÷ 24); 8,7% usa o volume total de consumo, sem a reserva (6 ÷ 69). A VUNESP gosta deste molde justamente porque cada base errada gera um número plausível. Lembre ainda que a reserva técnica de incêndio não pode ser consumida pelo uso normal: as saídas de consumo ficam acima do volume reservado.",
+   "fonte": "Porcentagem sobre a base pedida; NBR 13714:2000 (reserva técnica de incêndio)"
+  },
+  {
+   "id": "ce18-q40",
+   "sub": "vazão pluvial em telhado inclinado",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma água de telhado tem projeção horizontal de 8 m (da calha à cumeeira), altura de 2 m entre a calha e a cumeeira e comprimento de 15 m ao longo da calha. Com intensidade pluviométrica de projeto de 160 mm/h e área de contribuição calculada segundo a NBR 10844:1989 para superfície inclinada, a vazão de projeto da calha é",
+   "alternativas": [
+    "360 L/min",
+    "320 L/min",
+    "400 L/min",
+    "6 L/min",
+    "21.600 L/min"
+   ],
+   "correta": 0,
+   "explicacao": "1) Área de contribuição de superfície inclinada (NBR 10844:1989): A = (a + h/2) × b, que acrescenta metade da altura para considerar a chuva inclinada pelo vento.<br>A = (8 + 2/2) × 15 = 9 × 15 = 135 m².<br>2) Vazão: Q = I × A ÷ 60 = 160 × 135 ÷ 60 = 21.600 ÷ 60 = 360 L/min.<br>Por que dividir por 60: 1 mm de chuva sobre 1 m² dá 1 L; em mm/h o resultado sai em L/h, e ÷ 60 passa para L/min.<br>Distratores: 320 L/min usa só a projeção horizontal (8 × 15 = 120 m²); 400 L/min soma a altura inteira (10 × 15 = 150 m²); 6 L/min divide por 3.600 em vez de 60; 21.600 L/min esquece a divisão por 60.",
+   "fonte": "NBR 10844:1989 (vazão de projeto e área de contribuição de superfície inclinada)"
+  },
+  {
+   "id": "ce18-q41",
+   "sub": "dispositivos de inspeção: distâncias máximas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No projeto de esgoto sanitário de uma creche municipal, o subcoletor terá caixas de inspeção ao longo do percurso. Pela NBR 8160:1999, a distância máxima entre dois dispositivos de inspeção consecutivos é de",
+   "alternativas": [
+    "15 m",
+    "10 m",
+    "30 m",
+    "25 m",
+    "50 m"
+   ],
+   "correta": 3,
+   "explicacao": "A NBR 8160:1999 limita a distância entre dois dispositivos de inspeção (caixas de inspeção, poços de visita, peças de inspeção) a 25 m, para que a desobstrução com equipamento seja viável. Distratores, que vêm de outros limites da mesma norma: 15 m é a distância máxima entre a ligação do coletor predial com o coletor público e o dispositivo de inspeção mais próximo; 10 m é o comprimento máximo dos ramais de descarga e de esgoto de bacias sanitárias, caixas de gordura e caixas sifonadas até o dispositivo de inspeção; 30 m e 50 m não são limites da norma. Regra para decorar: 25 entre inspeções, 15 até a rede pública, 10 nos ramais.",
+   "fonte": "NBR 8160:1999 (dispositivos de inspeção: 25 m entre dispositivos; 15 m até o coletor público; 10 m nos ramais)"
+  },
+  {
+   "id": "ce18-q42",
+   "sub": "vazão provável pelo método dos pesos",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No dimensionamento de uma coluna de água fria pelo método dos pesos relativos, com vazão provável Q = 0,3 × √ΣP (Q em L/s), a soma dos pesos dos aparelhos servidos pela coluna é 25. A vazão provável na coluna é",
+   "alternativas": [
+    "7,5 L/s",
+    "5,0 L/s",
+    "2,7 L/s",
+    "3,0 L/s",
+    "1,5 L/s"
+   ],
+   "correta": 4,
+   "explicacao": "1) Raiz da soma dos pesos: √25 = 5.<br>2) Vazão provável: Q = 0,3 × 5 = 1,5 L/s.<br>O método considera que nem todos os aparelhos funcionam ao mesmo tempo: por isso a vazão cresce com a raiz da soma dos pesos, e não com a soma.<br>Distratores: 7,5 L/s esquece a raiz (0,3 × 25); 5,0 L/s esquece o coeficiente 0,3; 2,7 L/s tira a raiz do produto (√(0,3 × 25) = √7,5); 3,0 L/s usa o coeficiente 0,6. Com a vazão provável escolhe-se o diâmetro que mantém a velocidade abaixo de 3 m/s e confere-se a pressão nos pontos.",
+   "fonte": "NBR 5626:1998, anexo (método dos pesos relativos, consagrado em projeto)"
+  },
+  {
+   "id": "ce18-q43",
+   "sub": "ventilação de abrigo de medidores de gás",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um abrigo de medidores de gás tem planta de 1,5 m por 2,4 m e será ventilado por duas aberturas permanentes iguais. Para atender à área total de ventilação exigida, de 1/10 da área de planta do abrigo, cada abertura deve ter, no mínimo,",
+   "alternativas": [
+    "1.800 cm²",
+    "3.600 cm²",
+    "180 cm²",
+    "900 cm²",
+    "7.200 cm²"
+   ],
+   "correta": 0,
+   "explicacao": "1) Área de planta: 1,5 × 2,4 = 3,6 m².<br>2) Área total de ventilação: 1/10 × 3,6 = 0,36 m².<br>3) Conversão: 0,36 m² × 10.000 = 3.600 cm².<br>4) São duas aberturas iguais: 3.600 ÷ 2 = 1.800 cm² cada.<br>Distratores: 3.600 cm² é a área total, não a de cada abertura (pegadinha de leitura); 180 cm² erra a conversão de m² para cm² (multiplica por 1.000); 900 cm² divide a área total por quatro; 7.200 cm² multiplica a área total por dois em vez de dividi-la entre as duas aberturas. A ventilação permanente do abrigo evita acúmulo de gás em caso de vazamento no medidor ou no regulador.",
+   "fonte": "Exigência de ventilação de 1/10 da área de planta do abrigo de medidores, como cobrada pela VUNESP (normas de gás combustível)"
+  },
+  {
+   "id": "ce18-q44",
+   "sub": "perda de carga admissível na rede de gás",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Pela NBR 15526, um trecho de rede de gás que alimenta um regulador de pressão, e não diretamente um aparelho, opera com 150 kPa no início. Respeitada a perda de carga máxima admitida, a pressão mínima na entrada do regulador é",
+   "alternativas": [
+    "135 kPa",
+    "45 kPa",
+    "142,5 kPa",
+    "105 kPa",
+    "7,5 kPa"
+   ],
+   "correta": 3,
+   "explicacao": "1) A NBR 15526 admite perda de carga de até 30% da pressão de operação nos trechos que alimentam reguladores e de até 10% nos trechos que alimentam diretamente os aparelhos.<br>2) Trecho que alimenta regulador: 30% × 150 = 45 kPa de perda máxima.<br>3) Pressão mínima na entrada do regulador: 150 − 45 = 105 kPa.<br>Distratores: 135 kPa aplica os 10% dos trechos que alimentam aparelhos; 45 kPa é a perda, não a pressão que sobra; 142,5 kPa usa 5%; 7,5 kPa é o limite de pressão dentro da unidade habitacional, outro valor da norma. Lembre também que 150 kPa é a pressão máxima de operação abrangida pela NBR 15526.",
+   "fonte": "NBR 15526 (perdas de carga admissíveis: 10% para aparelhos e 30% para reguladores; pressão de operação até 150 kPa)"
+  },
+  {
+   "id": "ce18-q45",
+   "sub": "quantidade de detectores de fumaça",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um salão de teto plano mede 18 m por 27 m. Considerando apenas a área máxima de cobertura de um detector pontual de fumaça prevista na NBR 17240, o número mínimo de detectores é",
+   "alternativas": [
+    "5",
+    "4",
+    "6",
+    "54",
+    "3"
+   ],
+   "correta": 2,
+   "explicacao": "1) Área do salão: 18 × 27 = 486 m².<br>2) Área máxima coberta por detector pontual de fumaça: 81 m² (equivale a um quadrado de 9 m de lado).<br>3) Número de detectores: 486 ÷ 81 = 6.<br>Conferência pela malha: 18 ÷ 9 = 2 fileiras e 27 ÷ 9 = 3 colunas, 2 × 3 = 6 detectores, cada um no centro de um quadrado de 9 m.<br>Distratores: 5 soma fileiras e colunas (2 + 3) em vez de multiplicar; 4 usa a área do círculo de raio 6,3 m (cerca de 125 m²), o que deixa cantos sem cobertura; 54 divide a área pelo espaçamento de 9 m (486 ÷ 9); 3 olha só o comprimento (27 ÷ 9) e esquece a largura. Em salões com vigas, desníveis no teto ou formatos irregulares, a quantidade pode aumentar; a questão isolou o critério de área.",
+   "fonte": "NBR 17240 (área máxima de cobertura de 81 m² por detector pontual de fumaça, em teto plano)"
+  },
+  {
+   "id": "ce18-q46",
+   "sub": "circuitos de iluminação de emergência",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um galpão terá 60 luminárias de iluminação de emergência alimentadas por sistema centralizado, cada uma consumindo 0,8 A. Adote, por circuito, os limites de corrente máxima de 12 A e de no máximo 25 luminárias. O número mínimo de circuitos é",
+   "alternativas": [
+    "3",
+    "4",
+    "2",
+    "5",
+    "15"
+   ],
+   "correta": 1,
+   "explicacao": "Os dois limites precisam ser atendidos ao mesmo tempo; vale o mais restritivo.<br>1) Limite de corrente: 12 A ÷ 0,8 A = 15 luminárias por circuito.<br>2) Limite de quantidade: 25 luminárias por circuito.<br>3) O mais restritivo é 15 luminárias por circuito.<br>4) Circuitos: 60 ÷ 15 = 4.<br>Conferência: corrente total 60 × 0,8 = 48 A; 48 ÷ 12 = 4 circuitos.<br>Distratores: 3 considera só o limite de 25 luminárias (60 ÷ 25 = 2,4, arredondado para cima); 2 arredonda 2,4 para baixo; 5 confunde os 12 A com 12 luminárias por circuito (60 ÷ 12); 15 é o número de luminárias por circuito, não o de circuitos. Os limites de 12 A e 25 luminárias foram cobrados pela VUNESP com base na NBR 10898 anterior; a edição vigente é de 2023, por isso o enunciado fornece os valores.",
+   "fonte": "NBR 10898 (edição anterior: 12 A e 25 luminárias por circuito, como cobrado pela banca)"
+  },
+  {
+   "id": "ce18-q47",
+   "sub": "largura de saída por unidades de passagem",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um corredor de acesso de uma rota de fuga atenderá 250 pessoas. Adote capacidade de 100 pessoas por unidade de passagem e a largura da unidade de passagem da NBR 9077, arredondando o número de unidades para o inteiro superior. A largura mínima do corredor é",
+   "alternativas": [
+    "1,375 m",
+    "1,10 m",
+    "1,80 m",
+    "2,20 m",
+    "1,65 m"
+   ],
+   "correta": 4,
+   "explicacao": "1) Número de unidades de passagem: N = população ÷ capacidade = 250 ÷ 100 = 2,5.<br>2) Unidade de passagem não se fraciona: arredonda-se para cima, N = 3.<br>3) Largura da unidade de passagem: 0,55 m.<br>4) Largura mínima: 3 × 0,55 = 1,65 m.<br>Distratores: 1,375 m multiplica 2,5 × 0,55 sem arredondar; 1,10 m arredonda 2,5 para baixo (2 unidades), deixando gente sem vazão; 1,80 m usa 0,60 m por unidade; 2,20 m usa 4 unidades. A mesma lógica vale para escadas, cada uma com sua capacidade por unidade de passagem, definida pelo tipo de ocupação. Para portas, a norma tabela larguras de folha próprias, por isso o exemplo usa um corredor.",
+   "fonte": "NBR 9077:2001 e IT 11 do CBPMESP (unidade de passagem de 0,55 m; N = P ÷ C, arredondado para cima)"
+  },
+  {
+   "id": "ce18-q48",
+   "sub": "volume da reserva técnica de incêndio",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "O sistema de hidrantes de um edifício deve permitir o uso simultâneo de 2 hidrantes, cada um com vazão de 250 L/min, durante 60 minutos. O volume mínimo da reserva técnica de incêndio é",
+   "alternativas": [
+    "30 m³",
+    "15 m³",
+    "3 m³",
+    "300 m³",
+    "7,5 m³"
+   ],
+   "correta": 0,
+   "explicacao": "1) Vazão simultânea: 2 × 250 = 500 L/min.<br>2) Volume: 500 L/min × 60 min = 30.000 L.<br>3) Conversão: 30.000 L ÷ 1.000 = 30 m³.<br>Distratores: 15 m³ considera um só hidrante; 3 m³ e 300 m³ erram a conversão de litros para metros cúbicos; 7,5 m³ junta dois erros: um só hidrante e 30 minutos de autonomia. A reserva técnica de incêndio fica normalmente no fundo do reservatório, com as saídas de consumo posicionadas acima dela, para que o uso normal do prédio nunca a consuma.",
+   "fonte": "NBR 13714:2000 (reserva técnica de incêndio para hidrantes e mangotinhos); regras de SP nas Instruções Técnicas do CBPMESP"
+  }
+ ]
+}

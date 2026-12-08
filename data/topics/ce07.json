@@ -1,0 +1,1060 @@
+{
+ "id": "ce07",
+ "materia": "ce",
+ "titulo": "Agregados, aglomerantes, concreto e argamassas",
+ "resumo": [
+  "<b>Traço em massa para volume</b> (o molde mais repetido da VUNESP): divida cada número do traço pela massa específica do seu material e depois divida tudo pelo resultado do cimento. Atalho: número × (massa específica do cimento ÷ massa específica do material).",
+  "<b>Checagem do traço</b>: material mais leve que o cimento tem o número <b>aumentado</b>; mais pesado, <b>diminuído</b>. Distratores da banca: repetir o traço em massa, multiplicar em vez de dividir, não normalizar pelo cimento.",
+  "<b>Concreto 1:a:b:x</b> = cimento:areia:brita:água, em massa. Com o consumo de cimento C (kg/m³), a massa de cada material em 1 m³ é C × sua parcela. O x é a relação água/cimento.",
+  "<b>Volume de areia</b> = C × a ÷ massa unitária; se a areia está úmida, multiplique por (1 + inchamento). O inchamento sempre <b>aumenta</b> o volume; esquecê-lo leva à alternativa vizinha.",
+  "<b>Consumo de cimento</b> pelo volume absoluto: C = 1.000 ÷ (1/γ<sub>c</sub> + a/γ<sub>a</sub> + b/γ<sub>b</sub> + x), com massas específicas em kg/dm³ (mesmo número em t/m³). A água entra na soma.",
+  "<b>Adensamento</b> (NBR 14931): manual em camadas de no máximo <b>20 cm</b>; com vibrador de imersão, camada com cerca de <b>3/4 do comprimento da agulha</b>.",
+  "<b>Cimento Portland</b> (NBR 16697:2018): CP I comum, CP I-S comum com adição, CP II-E/Z/F composto com escória/pozolana/fíler, CP III alto-forno, CP IV pozolânico, CP V-ARI. Classe 25, 32 ou 40 = MPa aos 28 dias. RS = resistente a sulfatos; BC = baixo calor de hidratação.",
+  "<b>Resistências-âncora do cimento</b>: CP I aos 7 dias, <b>15 MPa</b> (classe 25); CP V-ARI com 1 dia, <b>14 MPa</b>.",
+  "<b>Aderência mínima</b>: gesso para revestimento <b>0,20 MPa</b> = 200 kPa (NBR 13207:2017); argamassa colante <b>0,50 MPa</b> nas AC I e AC II e 1,0 MPa na AC III (NBR 14081-1:2012). Gesso e cal são aglomerantes <b>aéreos</b>; o cimento é <b>hidráulico</b>.",
+  "<b>Agregados</b>: a peneira de <b>4,75 mm</b> separa miúdo (passa) de graúdo (fica retido). Agregado reciclado de concreto (ARCO, NBR 15116:2021): fração graúda com no mínimo <b>90%</b> em massa de fragmentos à base de cimento Portland ou de rocha."
+ ],
+ "normas": [
+  "ABNT NBR 16697:2018 – Cimento Portland – Requisitos",
+  "ABNT NBR 14931:2023 – Execução de estruturas de concreto armado, protendido e com fibras (as regras de adensamento cobradas pela VUNESP vêm da edição de 2004)",
+  "ABNT NBR 13207:2017 – Gesso para construção civil – Requisitos",
+  "ABNT NBR 14081-1:2012 – Argamassa colante industrializada para assentamento de placas cerâmicas – Requisitos",
+  "ABNT NBR 15116:2021 – Agregados reciclados para uso em argamassas e concretos de cimento Portland",
+  "ABNT NBR 5738:2015 – Concreto – Procedimento para moldagem e cura de corpos de prova",
+  "ABNT NBR 7211 – Agregados para concreto – Requisitos (confira a edição vigente)",
+  "ABNT NBR 12655:2022 – Concreto de cimento Portland – Preparo, controle, recebimento e aceitação"
+ ],
+ "licoes": [
+  {
+   "id": "ce07-l1",
+   "titulo": "Traço em massa para volume",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "A questão que abre a prova",
+     "html": "<p>Em 10 das 17 provas analisadas, a VUNESP cobrou <b>traço</b>. Quase sempre foi a primeira ou a segunda questão de Específicas. Quem domina esta conta começa a prova com um ponto no bolso.</p><p><b>Traço</b> é a receita: quantas partes de cada material para <b>1 parte de cimento</b>.</p><svg viewBox=\"0 0 320 78\"><rect x=\"10\" y=\"26\" width=\"25\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"35\" y=\"26\" width=\"50\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"85\" y=\"26\" width=\"225\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"22\" y=\"18\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">1</text><text x=\"60\" y=\"18\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">2</text><text x=\"197\" y=\"18\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">9</text><text x=\"22\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">cim.</text><text x=\"60\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">cal</text><text x=\"197\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">areia</text></svg><p>O projeto dá o traço em <b>massa</b> (kg). A obra mede em <b>volume</b> (lata, padiola). A questão pede a conversão.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "A regra: dividir pela massa específica",
+     "html": "<div class=\"formula\">volume = massa ÷ massa específica</div><ol><li>Divida cada número do traço pela massa específica do seu material.</li><li>Divida os resultados pelo resultado do cimento, para o cimento voltar a ser 1.</li></ol><p>Por que dividir? Material <b>leve</b> ocupa <b>muito</b> espaço: 1 kg de cal enche mais a lata do que 1 kg de areia.</p><div class=\"callout\">A banca escreve \"massa específica\" para os três materiais. A rigor, valores como 1.200 kg/m³ para o cimento são <b>massas unitárias</b> (com os vazios), que é o certo para medir em lata ou padiola. Use o valor do enunciado sem discutir o nome: a conta é a mesma.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Primeiro traço, passo a passo",
+     "enunciado": "Uma argamassa tem traço em massa 1:1,5:6 (cimento:cal:areia). As massas específicas são: cimento 1.000 kg/m³, cal 500 kg/m³ e areia 1.500 kg/m³. Qual é o traço em volume?",
+     "passos": [
+      "Tire os zeros: 1.000 kg/m³ = 1,0 kg/dm³; 500 = 0,5; 1.500 = 1,5. Só a proporção importa, então qualquer unidade serve, desde que seja a mesma nos três.",
+      "Cimento: 1 ÷ 1,0 = <b>1</b>. É a referência.",
+      "Cal: 1,5 ÷ 0,5 = <b>3</b>. Dividir por 0,5 é dobrar. A cal é leve, por isso o número cresceu.",
+      "Areia: 6 ÷ 1,5 = <b>4</b>. A areia é mais pesada que o cimento, por isso o número diminuiu.",
+      "O cimento já deu 1, então não é preciso normalizar."
+     ],
+     "resposta": "Traço em volume <b>1:3:4</b>. Checagem: a cal (mais leve que o cimento) subiu de 1,5 para 3; a areia (mais pesada) caiu de 6 para 4."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Traço em massa 1:2:9 (cimento:cal:areia). Massas específicas: cimento 1.000, cal 800 e areia 1.500 kg/m³. O traço em volume é:",
+     "alternativas": [
+      "1:2:9",
+      "1:1,6:13,5",
+      "1:2,5:6",
+      "1:4:6"
+     ],
+     "correta": 2,
+     "explicacao": "Cal: 2 ÷ 0,8 = 2,5. Areia: 9 ÷ 1,5 = 6. Cimento: 1 ÷ 1,0 = 1. Resultado: 1:2,5:6. Quem marca 1:2:9 só repetiu o traço em massa. Quem marca 1:1,6:13,5 multiplicou pela massa específica em vez de dividir. Quem marca 1:4:6 dividiu a cal por 0,5, valor que não está no enunciado."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Quando o cimento não vale 1",
+     "html": "<p>Se a massa específica do cimento não for 1,0, a divisão do cimento não dá 1. Falta <b>normalizar</b>: dividir tudo pelo resultado do cimento.</p><p>O atalho faz as duas contas de uma vez:</p><div class=\"formula\">novo número = número do traço × (m.e. do cimento ÷ m.e. do material)</div><table><thead><tr><th>Material</th><th>m.e. (kg/m³)</th><th>Fator</th></tr></thead><tbody><tr><td>Cimento</td><td>1.200</td><td>1</td></tr><tr><td>Cal</td><td>600</td><td>1.200 ÷ 600 = 2</td></tr><tr><td>Areia</td><td>1.800</td><td>1.200 ÷ 1.800 = 2/3</td></tr></tbody></table><p>Fator maior que 1: material mais leve que o cimento.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Traço com normalização",
+     "enunciado": "Traço em massa 1:2:9 (cimento:cal:areia). Massas específicas: cimento 1.200 kg/m³, cal 800 kg/m³ e areia 1.800 kg/m³. Qual é o traço em volume?",
+     "passos": [
+      "Fator da cal: 1.200 ÷ 800 = 1,5. Corte os zeros: 12 ÷ 8.",
+      "Cal: 2 × 1,5 = <b>3</b>.",
+      "Fator da areia: 1.200 ÷ 1.800 = 2/3. Corte os zeros e simplifique 12/18 por 6.",
+      "Areia: 9 × 2/3 = <b>6</b>. Faça 9 ÷ 3 = 3 e depois 3 × 2 = 6.",
+      "Cimento: o fator é 1.200 ÷ 1.200 = 1; continua <b>1</b>."
+     ],
+     "resposta": "Traço em volume <b>1:3:6</b>. Conferência pelo caminho longo: 1/1.200, 2/800 e 9/1.800; multiplicando os três por 1.200 saem 1, 3 e 6."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Traço em massa 1:3:10 (cimento:cal:areia). Massas específicas: cimento 1.200, cal 900 e areia 1.500 kg/m³. O traço em volume é:",
+     "alternativas": [
+      "1:3:10",
+      "1:4:8",
+      "1:2,25:12,5",
+      "1:3,3:6,7"
+     ],
+     "correta": 1,
+     "explicacao": "Cal: 3 × (1.200 ÷ 900) = 3 × 4/3 = 4. Areia: 10 × (1.200 ÷ 1.500) = 10 × 0,8 = 8. Resultado: 1:4:8. A opção 1:2,25:12,5 inverteu o fator (900 ÷ 1.200 e 1.500 ÷ 1.200). A opção 1:3,3:6,7 dividiu a cal e a areia, mas não normalizou pelo cimento. A opção 1:3:10 repete o traço em massa."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP monta as alternativas",
+     "html": "<p>Os três erros previstos viram alternativas:</p><ul><li><b>Repetir</b> o traço em massa (quem não fez conta).</li><li><b>Multiplicar</b> pela massa específica em vez de dividir.</li><li>Dividir e <b>não normalizar</b> pelo cimento.</li></ul><div class=\"callout\"><b>Checagem de 3 segundos</b>: material mais leve que o cimento tem o número aumentado; mais pesado, diminuído. Alternativa que contraria isso está errada.</div><p>Nas provas analisadas, o gabarito tinha números inteiros. Se a sua conta deu dízima, reveja a divisão.</p>"
+    }
+   ]
+  },
+  {
+   "id": "ce07-l2",
+   "titulo": "Concreto: areia, inchamento e consumo de cimento",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Quanto de areia eu peço para 1 m³?",
+     "html": "<p>Caso de obra: o concreto será feito na betoneira e você precisa comprar a areia. O traço do concreto tem 4 números, <b>em massa</b>:</p><div class=\"formula\">1 : a : b : x = cimento : areia : brita : água</div><p><b>Consumo de cimento (C)</b>: quilos de cimento em 1 m³ de concreto. Com ele, tudo sai por multiplicação:</p><table><thead><tr><th>Material</th><th>Massa em 1 m³</th></tr></thead><tbody><tr><td>Cimento</td><td>C</td></tr><tr><td>Areia</td><td>C × a</td></tr><tr><td>Brita</td><td>C × b</td></tr><tr><td>Água</td><td>C × x</td></tr></tbody></table><p>\"Traço em peso\", na prova, é traço em massa.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Volume de areia seca",
+     "enunciado": "Concreto com traço em massa 1:2,5:3:0,5 e consumo de cimento de 300 kg/m³. A areia seca tem massa unitária de 1.500 kg/m³. Qual é o volume de areia seca para 1 m³ de concreto?",
+     "passos": [
+      "Massa de areia = consumo × parcela da areia = 300 × 2,5 = <b>750 kg</b>. De cabeça: 300 × 2 = 600, mais metade de 300 = 150.",
+      "Volume = massa ÷ massa unitária = 750 ÷ 1.500 = <b>0,50 m³</b>. 750 é metade de 1.500.",
+      "Confira a unidade: kg ÷ (kg/m³) = m³."
+     ],
+     "resposta": "<b>0,50 m³</b> de areia seca. Se a areia estiver úmida, ainda falta aplicar o inchamento."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Inchamento: areia úmida ocupa mais espaço",
+     "html": "<p>A água forma uma película que <b>afasta os grãos</b>. A mesma massa de areia passa a ocupar mais volume.</p><svg viewBox=\"0 0 320 104\"><text x=\"160\" y=\"14\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">inchamento de 20%</text><rect x=\"25\" y=\"44\" width=\"100\" height=\"50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"75\" y=\"66\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">areia seca</text><text x=\"75\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">1,00 m³</text><line x1=\"132\" y1=\"69\" x2=\"170\" y2=\"69\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"170,63 181,69 170,75\" fill=\"currentColor\"/><rect x=\"188\" y=\"28\" width=\"120\" height=\"66\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"248\" y=\"58\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">areia úmida</text><text x=\"248\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">1,20 m³</text></svg><div class=\"formula\">V úmido = V seco × (1 + inchamento)</div><p>A areia chega úmida à obra, então o volume a pedir é o úmido. No exemplo anterior: 0,50 × 1,20 = 0,60 m³.</p><div class=\"callout\">O inchamento sempre <b>multiplica</b> o volume seco. Quem esquece o fator marca a alternativa vizinha.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Traço em massa 1:2:3:0,5, consumo de cimento de 350 kg/m³, areia com massa unitária seca de 1.400 kg/m³ e inchamento de 30%. O volume de areia úmida para 1 m³ de concreto é:",
+     "alternativas": [
+      "0,35 m³",
+      "0,50 m³",
+      "0,65 m³",
+      "0,98 m³"
+     ],
+     "correta": 2,
+     "explicacao": "Massa de areia: 350 × 2 = 700 kg. Volume seco: 700 ÷ 1.400 = 0,50 m³. Volume úmido: 0,50 × 1,30 = 0,65 m³. Quem marca 0,50 esqueceu o inchamento. Quem marca 0,35 reduziu 30% em vez de aumentar. Quem marca 0,98 multiplicou pela massa unitária em vez de dividir."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Consumo de cimento: a conta do 1 m³",
+     "html": "<p>Variante da banca: o enunciado dá o traço e as massas específicas e pede o <b>consumo de cimento</b>.</p><p>Ideia: 1 m³ de concreto é a soma dos volumes <b>dos grãos</b> de cada material, mais a água.</p><svg viewBox=\"0 0 320 70\"><rect x=\"10\" y=\"10\" width=\"45\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"55\" y=\"10\" width=\"85\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"140\" y=\"10\" width=\"115\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"255\" y=\"10\" width=\"55\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"32\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">cim.</text><text x=\"97\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">areia</text><text x=\"197\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">brita</text><text x=\"282\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">água</text><text x=\"160\" y=\"60\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">1 m³ de concreto = 1.000 L</text></svg><div class=\"formula\">C = 1.000 ÷ (1/γ<sub>c</sub> + a/γ<sub>a</sub> + b/γ<sub>b</sub> + x)</div><p>Use γ em kg/dm³ (é o mesmo número em t/m³). A água entra direto: 1 kg de água = 1 L.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Consumo de cimento por m³",
+     "enunciado": "Concreto com traço em massa 1:2,5:5:0,5. As massas específicas do cimento, da areia e da brita são, respectivamente, 2,0 t/m³, 2,5 t/m³ e 2,5 t/m³. Qual é a massa de cimento para produzir 1 m³ de concreto?",
+     "passos": [
+      "Pense em 1 kg de cimento. Volume dele: 1 ÷ 2,0 = <b>0,5 L</b>. (2,0 t/m³ é o mesmo que 2,0 kg/L.)",
+      "Areia que acompanha esse 1 kg: 2,5 kg ÷ 2,5 = <b>1,0 L</b>.",
+      "Brita: 5 kg ÷ 2,5 = <b>2,0 L</b>.",
+      "Água: 0,5 kg = <b>0,5 L</b>.",
+      "Soma: 0,5 + 1,0 + 2,0 + 0,5 = <b>4,0 L</b> de concreto para cada 1 kg de cimento.",
+      "1 m³ tem 1.000 L. Consumo = 1.000 ÷ 4,0 = <b>250 kg</b>."
+     ],
+     "resposta": "<b>C = 250 kg de cimento por m³</b>. Checagem: 250 kg × 4,0 L por kg = 1.000 L = 1 m³."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Concreto com traço em massa 1:2:2,4:0,5. Massas específicas do cimento, da areia e da brita: 2,5 t/m³, 2,5 t/m³ e 3,0 t/m³; água, 1,0 t/m³. O consumo de cimento por m³ de concreto é:",
+     "alternativas": [
+      "250 kg",
+      "320 kg",
+      "400 kg",
+      "500 kg"
+     ],
+     "correta": 2,
+     "explicacao": "Para 1 kg de cimento: cimento 1 ÷ 2,5 = 0,4 L; areia 2 ÷ 2,5 = 0,8 L; brita 2,4 ÷ 3,0 = 0,8 L; água 0,5 L. Soma: 2,5 L. Consumo: 1.000 ÷ 2,5 = 400 kg. Quem esquece a água soma 2,0 L e chega a 500 kg. Os outros valores não saem de nenhuma conta com estes dados."
+    },
+    {
+     "t": "dica",
+     "titulo": "Onde o candidato escorrega",
+     "html": "<ul><li><b>Ordem da areia</b>: C × a, depois ÷ massa unitária, depois × (1 + inchamento).</li><li><b>Esquecer o inchamento</b> dá a alternativa vizinha, por exemplo 0,50 no lugar de 0,60.</li><li><b>Consumo de cimento</b>: a água entra na soma. Quem a esquece acha um consumo maior.</li><li><b>Unidade</b>: 1.600 kg/m³ = 1,6 t/m³ = 1,6 kg/L.</li></ul><div class=\"callout\"><b>Correção de umidade</b>: a areia úmida carrega água. Massa úmida = massa seca × (1 + umidade). Essa água é descontada da água de amassamento, para não aumentar a relação água/cimento.</div>"
+    }
+   ]
+  },
+  {
+   "id": "ce07-l3",
+   "titulo": "Os valores de norma que a VUNESP repete",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Pilar sem vibrador: camadas de quanto?",
+     "html": "<p>Caso de obra: faltou energia e o pilar será adensado <b>à mão</b>, com barra. Qual a altura de cada camada?</p><svg viewBox=\"0 0 320 152\"><rect x=\"30\" y=\"12\" width=\"80\" height=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30\" y1=\"52\" x2=\"110\" y2=\"52\" stroke=\"currentColor\" stroke-dasharray=\"5 4\"/><line x1=\"30\" y1=\"92\" x2=\"110\" y2=\"92\" stroke=\"currentColor\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"92\" x2=\"120\" y2=\"132\" stroke=\"currentColor\"/><line x1=\"115\" y1=\"92\" x2=\"125\" y2=\"92\" stroke=\"currentColor\"/><line x1=\"115\" y1=\"132\" x2=\"125\" y2=\"132\" stroke=\"currentColor\"/><text x=\"128\" y=\"116\" font-size=\"13\" fill=\"currentColor\">20 cm</text><text x=\"70\" y=\"148\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">manual</text><rect x=\"205\" y=\"12\" width=\"80\" height=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"205\" y1=\"72\" x2=\"285\" y2=\"72\" stroke=\"currentColor\" stroke-dasharray=\"5 4\"/><line x1=\"245\" y1=\"2\" x2=\"245\" y2=\"47\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"241\" y=\"47\" width=\"8\" height=\"80\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"245\" y=\"148\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">camada ≈ ¾ da agulha</text></svg><ul><li><b>Manual</b>: camadas de no máximo <b>20 cm</b>.</li><li><b>Vibrador de imersão</b>: camada com cerca de <b>3/4 do comprimento da agulha</b>.</li></ul><p>Adensar é expulsar o ar para o concreto preencher todos os cantos da fôrma. Regra da NBR 14931; a banca cobrou os 20 cm duas vezes.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "No adensamento manual do concreto, a altura de cada camada não deve ultrapassar:",
+     "alternativas": [
+      "10 cm",
+      "20 cm",
+      "30 cm",
+      "50 cm"
+     ],
+     "correta": 1,
+     "explicacao": "No adensamento manual, a camada tem no máximo 20 cm (NBR 14931). Com a barra, a energia é pequena: em camada mais alta o ar não sai e ficam vazios (bicheiras). Valores como 30 cm e 50 cm são os distratores usuais. Com vibrador de imersão, a referência é outra: cerca de 3/4 do comprimento da agulha."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Como ler a sigla do cimento",
+     "html": "<p>NBR 16697:2018 (uma única norma para todos os cimentos Portland):</p><table><thead><tr><th>Sigla</th><th>Nome</th><th>Adição</th></tr></thead><tbody><tr><td>CP I</td><td>comum</td><td>até 5%</td></tr><tr><td>CP I-S</td><td>comum com adição</td><td>6 a 10% de material carbonático</td></tr><tr><td>CP II-E, Z, F</td><td>composto</td><td><b>E</b>scória, po<b>Z</b>olana, <b>F</b>íler</td></tr><tr><td>CP III</td><td>alto-forno</td><td>35 a 75% de escória</td></tr><tr><td>CP IV</td><td>pozolânico</td><td>15 a 50% de pozolana</td></tr><tr><td>CP V-ARI</td><td>alta resistência inicial</td><td>até 10% de material carbonático</td></tr></tbody></table><p>Depois vêm a <b>classe</b> (25, 32 ou 40) e, se houver, <b>RS</b> (resistente a sulfatos) ou <b>BC</b> (baixo calor de hidratação). Exemplo: CP II-E-32 RS.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Classe é a resistência aos 28 dias",
+     "html": "<p>O número da classe é a resistência mínima à compressão aos <b>28 dias</b>, em MPa.</p><svg viewBox=\"0 0 320 96\"><line x1=\"20\" y1=\"46\" x2=\"305\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"45\" y1=\"38\" x2=\"45\" y2=\"54\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"130\" y1=\"38\" x2=\"130\" y2=\"54\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"285\" y1=\"38\" x2=\"285\" y2=\"54\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"45\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 dia</text><text x=\"130\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">7 dias</text><text x=\"285\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">28 dias</text><text x=\"45\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">CP V-ARI</text><text x=\"45\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">14 MPa</text><text x=\"130\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">CP I</text><text x=\"130\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">15 MPa</text><text x=\"305\" y=\"72\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">classe</text><text x=\"305\" y=\"88\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">25, 32 ou 40 MPa</text></svg><p>Duas âncoras de idade menor:</p><ul><li><b>CP I aos 7 dias: 15 MPa</b> (classe 25). Já foi gabarito.</li><li><b>CP V-ARI com 1 dia: 14 MPa</b>. É o cimento da desforma rápida e do pré-moldado.</li></ul><div class=\"callout\">Não troque 15 MPa (7 dias) por 25 MPa (28 dias). Os dois aparecem juntos nas alternativas.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um cimento Portland composto com material pozolânico, com resistência mínima de 32 MPa aos 28 dias, é identificado por:",
+     "alternativas": [
+      "CP IV-32",
+      "CP II-Z-32",
+      "CP II-E-32",
+      "CP I-S-32"
+     ],
+     "correta": 1,
+     "explicacao": "\"Composto\" indica CP II, e a letra Z indica pozolana: CP II-Z-32. O CP IV também leva pozolana, mas em teor bem maior (15 a 50%), e seu nome é \"pozolânico\", não \"composto\". CP II-E é o composto com escória. CP I-S é o comum com adição de material carbonático."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Gesso e argamassa colante: aderência",
+     "html": "<table><thead><tr><th>Material</th><th>Norma</th><th>Aderência mínima</th></tr></thead><tbody><tr><td>Gesso para revestimento</td><td>NBR 13207:2017</td><td><b>0,20 MPa</b></td></tr><tr><td>Argamassa colante</td><td>NBR 14081-1:2012</td><td><b>0,50 MPa</b> (AC I e AC II); 1,0 MPa (AC III)</td></tr></tbody></table><p><b>Argamassa colante</b>: AC I para uso interno; AC II para interno e externo; AC III com aderência superior. Tempo em aberto: 15 min na AC I e 20 min nas AC II e AC III.</p><p><b>Gesso</b>: aglomerante aéreo, de pega rápida. Não resiste à água; uso interno e seco.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "A tensão de aderência mínima do gesso para revestimento é 0,20 MPa. Em kPa, esse valor é:",
+     "alternativas": [
+      "2 kPa",
+      "20 kPa",
+      "200 kPa",
+      "2.000 kPa"
+     ],
+     "correta": 2,
+     "explicacao": "1 MPa = 1.000 kPa, então 0,20 MPa = 0,20 × 1.000 = 200 kPa. A banca já cobrou este mesmo valor nas duas unidades. Quem multiplica por 10 ou por 100 cai em 2 kPa ou 20 kPa; quem erra a vírgula para o outro lado marca 2.000 kPa."
+    },
+    {
+     "t": "dica",
+     "titulo": "Pegadinhas de letra de norma",
+     "html": "<ul><li><b>Unidade trocada</b>: 0,20 MPa = 200 kPa. Leia a unidade das alternativas antes de marcar.</li><li><b>CP I aos 7 dias</b>: a banca perguntou sem citar a classe e o gabarito foi 15 MPa. As alternativas traziam 25 e 32, que são valores de 28 dias.</li><li><b>\"Comum com adição\"</b> é CP I-S. <b>\"Composto\"</b> é CP II. Não confunda CP II-Z com CP IV, nem CP II-E com CP III.</li><li><b>Adensamento manual</b>: 20 cm. Distratores: 30, 40 e 50 cm.</li></ul><div class=\"callout\">A VUNESP não cita o número da NBR. Ela escreve \"conforme a norma vigente\" e pede o valor.</div>"
+    }
+   ]
+  },
+  {
+   "id": "ce07-l4",
+   "titulo": "Agregados, aglomerantes e concreto: os conceitos",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Mais água facilita. E estraga.",
+     "html": "<p>O pedreiro joga mais água para o concreto \"correr\". O que acontece com a resistência?</p><svg viewBox=\"0 0 320 136\"><line x1=\"40\" y1=\"8\" x2=\"40\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"40\" y1=\"110\" x2=\"305\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M62,30 Q110,96 295,101\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"48\" y=\"18\" font-size=\"12\" fill=\"currentColor\">resistência</text><text x=\"100\" y=\"46\" font-size=\"11\" fill=\"currentColor\">pouca água: forte</text><text x=\"190\" y=\"78\" font-size=\"11\" fill=\"currentColor\">muita água: fraco</text><text x=\"172\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">relação água/cimento aumenta</text></svg><p><b>Relação água/cimento</b> = massa de água ÷ massa de cimento. É o último número do traço 1:a:b:<b>x</b>.</p><p><b>Lei de Abrams</b>: quanto maior a relação água/cimento, <b>menor</b> a resistência. A água que sobra evapora e deixa poros; a durabilidade também cai.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Concreto fresco em três palavras",
+     "html": "<ul><li><b>Trabalhabilidade</b>: facilidade de lançar e adensar. Mede-se pelo <b>abatimento</b> (slump) do tronco de cone.</li><li><b>Segregação</b>: os materiais se separam; a brita desce e a pasta sobe.</li><li><b>Exsudação</b>: a água sobe e forma uma lâmina na superfície.</li></ul><table><thead><tr><th>Classe</th><th>Abatimento (mm)</th></tr></thead><tbody><tr><td>S10</td><td>10 a menos de 50</td></tr><tr><td>S50</td><td>50 a menos de 100</td></tr><tr><td>S100</td><td>100 a menos de 160</td></tr><tr><td>S160</td><td>160 a menos de 220</td></tr><tr><td>S220</td><td>220 ou mais</td></tr></tbody></table><p>O número da classe é o abatimento mínimo, em mm (NBR 8953:2015, classes de consistência). A NBR 5738 usa essas classes para escolher o adensamento do corpo de prova.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Logo após o adensamento de uma laje, forma-se uma lâmina de água na superfície do concreto. Esse fenômeno é a:",
+     "alternativas": [
+      "segregação",
+      "exsudação",
+      "carbonatação",
+      "retração"
+     ],
+     "correta": 1,
+     "explicacao": "Exsudação é a subida da água de amassamento para a superfície, porque os sólidos assentam. Segregação é a separação dos materiais (brita para baixo, pasta para cima). Carbonatação é a reação com o CO₂ do ar, no material já endurecido. Retração é a redução de volume, que provoca fissuras."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Agregado miúdo, graúdo e reciclado",
+     "html": "<svg viewBox=\"0 0 320 100\"><line x1=\"15\" y1=\"48\" x2=\"305\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"160\" y1=\"26\" x2=\"160\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"160\" y=\"18\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">peneira 4,75 mm</text><circle cx=\"40\" cy=\"38\" r=\"2\" fill=\"currentColor\"/><circle cx=\"62\" cy=\"40\" r=\"3\" fill=\"currentColor\"/><circle cx=\"88\" cy=\"38\" r=\"2\" fill=\"currentColor\"/><circle cx=\"112\" cy=\"40\" r=\"3\" fill=\"currentColor\"/><circle cx=\"134\" cy=\"39\" r=\"2\" fill=\"currentColor\"/><circle cx=\"195\" cy=\"36\" r=\"9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"232\" cy=\"34\" r=\"11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"272\" cy=\"36\" r=\"9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"85\" y=\"70\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">passa: miúdo</text><text x=\"85\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(areia)</text><text x=\"235\" y=\"70\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">fica retido: graúdo</text><text x=\"235\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(brita)</text></svg><p><b>Massa específica</b>: massa ÷ volume só dos grãos. <b>Massa unitária</b>: massa ÷ volume do recipiente, com os vazios. Volume de padiola usa a unitária.</p><p><b>ARCO</b>, agregado reciclado de concreto (NBR 15116:2021): vem de concreto fresco ou endurecido e tem, na fração graúda, no mínimo <b>90%</b> em massa de fragmentos à base de cimento Portland ou de rocha.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Aglomerante aéreo × hidráulico",
+     "html": "<table><thead><tr><th></th><th>Aéreo</th><th>Hidráulico</th></tr></thead><tbody><tr><td>Depois de endurecido</td><td>não resiste à água</td><td>resiste à água</td></tr><tr><td>Exemplos</td><td>cal e gesso</td><td>cimento Portland</td></tr></tbody></table><p>O ciclo da cal mostra por que ela é aérea: só endurece ao reagir com o CO₂ do ar (<b>carbonatação</b>).</p><svg viewBox=\"0 0 320 146\"><rect x=\"105\" y=\"6\" width=\"110\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"26\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">calcário CaCO₃</text><rect x=\"195\" y=\"92\" width=\"118\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"254\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">cal virgem CaO</text><rect x=\"7\" y=\"92\" width=\"136\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"75\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">hidratada Ca(OH)₂</text><line x1=\"200\" y1=\"38\" x2=\"241\" y2=\"87\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"245,92 236,88 242,82\" fill=\"currentColor\"/><text x=\"227\" y=\"60\" font-size=\"11\" fill=\"currentColor\">queima: sai CO₂</text><line x1=\"195\" y1=\"107\" x2=\"152\" y2=\"107\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"143,107 152,102 152,112\" fill=\"currentColor\"/><text x=\"169\" y=\"140\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">+ água (extinção)</text><line x1=\"75\" y1=\"92\" x2=\"116\" y2=\"43\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"120,38 117,48 111,42\" fill=\"currentColor\"/><text x=\"88\" y=\"60\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">+ CO₂ do ar</text></svg><p>Na argamassa, a cal dá <b>plasticidade</b> e <b>retenção de água</b>.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "O agregado reciclado de concreto (ARCO) deve ter, na fração graúda, um teor mínimo em massa de fragmentos à base de cimento Portland ou de rocha igual a:",
+     "alternativas": [
+      "50%",
+      "75%",
+      "80%",
+      "90%"
+     ],
+     "correta": 3,
+     "explicacao": "A NBR 15116:2021 define o ARCO como o agregado obtido de resíduos de concreto fresco ou endurecido, com no mínimo 90% em massa, na fração graúda, de fragmentos à base de cimento Portland ou de rocha. A fração graúda é a que fica retida na peneira de 4,75 mm. Os percentuais 50, 75 e 80 são distratores."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Da betoneira ao corpo de prova",
+     "html": "<svg viewBox=\"0 0 320 74\"><line x1=\"30\" y1=\"38\" x2=\"290\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"38\" r=\"5\" fill=\"currentColor\"/><circle cx=\"82\" cy=\"38\" r=\"5\" fill=\"currentColor\"/><circle cx=\"134\" cy=\"38\" r=\"5\" fill=\"currentColor\"/><circle cx=\"186\" cy=\"38\" r=\"5\" fill=\"currentColor\"/><circle cx=\"238\" cy=\"38\" r=\"5\" fill=\"currentColor\"/><circle cx=\"290\" cy=\"38\" r=\"5\" fill=\"currentColor\"/><text x=\"30\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">mistura</text><text x=\"134\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">lançamento</text><text x=\"238\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">cura</text><text x=\"82\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">transporte</text><text x=\"186\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">adensamento</text><text x=\"286\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">desforma</text></svg><p><b>Cura</b>: manter o concreto úmido nas primeiras idades, para o cimento hidratar e a peça não fissurar por retração.</p><p><b>Corpo de prova cilíndrico</b>, adensamento manual (NBR 5738:2015):</p><table><thead><tr><th>Diâmetro × altura</th><th>Camadas</th><th>Golpes por camada</th></tr></thead><tbody><tr><td>10 cm × 20 cm</td><td>2</td><td>12</td></tr><tr><td>15 cm × 30 cm</td><td>3</td><td>25</td></tr></tbody></table>"
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar deste tópico",
+     "html": "<ol><li><b>Traço massa → volume</b>: divide pela massa específica e normaliza pelo cimento.</li><li><b>Areia</b>: C × a ÷ massa unitária × (1 + inchamento).</li><li><b>Consumo</b>: 1.000 ÷ soma dos litros por kg de cimento, água incluída.</li><li><b>Adensamento manual</b>: 20 cm. Vibrador: 3/4 da agulha.</li><li><b>Aderência</b>: gesso 0,20 MPa (200 kPa); argamassa colante 0,50 MPa.</li><li><b>Cimento</b>: CP I aos 7 dias, 15 MPa; ARI com 1 dia, 14 MPa; siglas E, Z, F.</li><li><b>Agregado</b>: peneira de 4,75 mm; ARCO com 90%.</li></ol><div class=\"callout\">Ainda não caiu, mas está no edital: slump, relação água/cimento, cura, cal e controle tecnológico. Saiba o conceito de cada um.</div>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "ce07-f1",
+   "frente": "Como converter um traço em massa para traço em volume?",
+   "verso": "Divida cada número do traço pela massa específica do seu material. Depois divida tudo pelo resultado do cimento, para o cimento voltar a ser 1."
+  },
+  {
+   "id": "ce07-f2",
+   "frente": "Qual é o atalho para converter traço em massa para volume de uma vez?",
+   "verso": "Novo número = número do traço × (massa específica do cimento ÷ massa específica do material)."
+  },
+  {
+   "id": "ce07-f3",
+   "frente": "Quais são os três distratores da VUNESP na questão de traço em massa para volume?",
+   "verso": "Repetir o traço em massa; multiplicar pela massa específica em vez de dividir; dividir e não normalizar pelo cimento."
+  },
+  {
+   "id": "ce07-f4",
+   "frente": "No traço de concreto 1:a:b:x, o que é cada termo?",
+   "verso": "Cimento : areia : brita : água, em massa. O x é a relação água/cimento."
+  },
+  {
+   "id": "ce07-f5",
+   "frente": "Como calcular o volume de areia úmida para 1 m³ de concreto?",
+   "verso": "Consumo de cimento × parcela da areia ÷ massa unitária da areia × (1 + inchamento)."
+  },
+  {
+   "id": "ce07-f6",
+   "frente": "O que é o inchamento da areia?",
+   "verso": "É o aumento de volume da areia úmida: a película de água afasta os grãos. Volume úmido = volume seco × (1 + inchamento)."
+  },
+  {
+   "id": "ce07-f7",
+   "frente": "Como calcular o consumo de cimento por m³ a partir do traço 1:a:b:x?",
+   "verso": "C = 1.000 ÷ (1/γ<sub>c</sub> + a/γ<sub>a</sub> + b/γ<sub>b</sub> + x), com massas específicas em kg/dm³. A água entra na soma."
+  },
+  {
+   "id": "ce07-f8",
+   "frente": "Qual a diferença entre massa específica e massa unitária do agregado?",
+   "verso": "Massa específica: massa ÷ volume só dos grãos. Massa unitária: massa ÷ volume do recipiente, com os vazios entre os grãos."
+  },
+  {
+   "id": "ce07-f9",
+   "frente": "Como corrigir a água do traço quando a areia está úmida?",
+   "verso": "Massa úmida = massa seca × (1 + umidade). A água que a areia carrega é descontada da água de amassamento, para manter a relação água/cimento."
+  },
+  {
+   "id": "ce07-f10",
+   "frente": "Qual a altura máxima da camada no adensamento manual do concreto?",
+   "verso": "20 cm (NBR 14931)."
+  },
+  {
+   "id": "ce07-f11",
+   "frente": "Com vibrador de imersão, qual a espessura da camada de concreto?",
+   "verso": "Cerca de 3/4 do comprimento da agulha do vibrador (NBR 14931)."
+  },
+  {
+   "id": "ce07-f12",
+   "frente": "Qual a aderência mínima do gesso para revestimento?",
+   "verso": "0,20 MPa, que é igual a 200 kPa (NBR 13207:2017)."
+  },
+  {
+   "id": "ce07-f13",
+   "frente": "Qual o valor de aderência da argamassa colante cobrado pela VUNESP?",
+   "verso": "0,50 MPa nas AC I e AC II; a AC III exige 1,0 MPa (NBR 14081-1:2012)."
+  },
+  {
+   "id": "ce07-f14",
+   "frente": "Para que servem as argamassas colantes AC I, AC II e AC III?",
+   "verso": "AC I: revestimentos internos. AC II: internos e externos. AC III: aderência superior às outras duas. Tempo em aberto: 15 min na AC I e 20 min nas AC II e III."
+  },
+  {
+   "id": "ce07-f15",
+   "frente": "Qual a resistência mínima do cimento CP I aos 7 dias?",
+   "verso": "15 MPa (classe 25). Não confunda com os 25 MPa, que valem aos 28 dias."
+  },
+  {
+   "id": "ce07-f16",
+   "frente": "Qual a resistência mínima do CP V-ARI com 1 dia de idade?",
+   "verso": "14 MPa (NBR 16697:2018)."
+  },
+  {
+   "id": "ce07-f17",
+   "frente": "O que indica o número 32 na sigla CP II-E-32?",
+   "verso": "A classe: resistência mínima à compressão de 32 MPa aos 28 dias. As classes são 25, 32 e 40."
+  },
+  {
+   "id": "ce07-f18",
+   "frente": "Qual a diferença entre CP I e CP I-S?",
+   "verso": "CP I: cimento Portland comum, com até 5% de adições. CP I-S: comum com adição, com 6 a 10% de material carbonático."
+  },
+  {
+   "id": "ce07-f19",
+   "frente": "O que significam as letras de CP II-E, CP II-Z e CP II-F?",
+   "verso": "Cimento composto com Escória de alto-forno (E), com material poZolânico (Z) e com Fíler, que é o material carbonático (F)."
+  },
+  {
+   "id": "ce07-f20",
+   "frente": "O que são o CP III e o CP IV?",
+   "verso": "CP III: cimento de alto-forno, com 35 a 75% de escória. CP IV: cimento pozolânico, com 15 a 50% de pozolana."
+  },
+  {
+   "id": "ce07-f21",
+   "frente": "O que significam os sufixos RS e BC no cimento?",
+   "verso": "RS: resistente a sulfatos. BC: baixo calor de hidratação."
+  },
+  {
+   "id": "ce07-f22",
+   "frente": "Como a NBR 15116:2021 define o agregado reciclado de concreto (ARCO)?",
+   "verso": "Agregado obtido de resíduos de concreto fresco ou endurecido, com no mínimo 90% em massa, na fração graúda, de fragmentos à base de cimento Portland ou de rocha."
+  },
+  {
+   "id": "ce07-f23",
+   "frente": "Qual a diferença entre aglomerante aéreo e hidráulico?",
+   "verso": "Aéreo: depois de endurecido não resiste à água (cal e gesso). Hidráulico: endurece pela reação com a água e resiste a ela (cimento Portland)."
+  },
+  {
+   "id": "ce07-f24",
+   "frente": "O que diz a Lei de Abrams?",
+   "verso": "Quanto maior a relação água/cimento, menor a resistência do concreto. Mais água deixa mais poros."
+  },
+  {
+   "id": "ce07-f25",
+   "frente": "Quais os quatro compostos principais do clínquer e o papel de cada um?",
+   "verso": "C<sub>3</sub>S (alita): resistência nas primeiras idades. C<sub>2</sub>S (belita): resistência a longo prazo, com pouco calor. C<sub>3</sub>A: pega rápida, muito calor e vulnerável ao ataque por sulfatos. C<sub>4</sub>AF: pouca contribuição à resistência; dá a cor cinza."
+  },
+  {
+   "id": "ce07-f26",
+   "frente": "Por que se adiciona gesso ao clínquer na moagem do cimento?",
+   "verso": "Para regular (retardar) a pega. Sem ele, o C<sub>3</sub>A reage de imediato com a água e o cimento endurece em minutos."
+  },
+  {
+   "id": "ce07-f27",
+   "frente": "Para que servem plastificante, superplastificante, retardador, acelerador e incorporador de ar?",
+   "verso": "Plastificante e superplastificante: mesma trabalhabilidade com menos água (ou mais fluidez com a mesma água). Retardador: atrasa a pega (calor, longas distâncias). Acelerador: antecipa pega ou endurecimento. Incorporador de ar: microbolhas que melhoram trabalhabilidade e resistência ao gelo-degelo."
+  },
+  {
+   "id": "ce07-f28",
+   "frente": "O que são sílica ativa e metacaulim no concreto?",
+   "verso": "Adições pozolânicas muito finas: reagem com o hidróxido de cálcio, refinam os poros e aumentam resistência e durabilidade. São usadas em concreto de alto desempenho (CAD)."
+  },
+  {
+   "id": "ce07-f29",
+   "frente": "Como se relacionam fcj e fck na dosagem (NBR 12655)?",
+   "verso": "f<sub>cj</sub> = f<sub>ck</sub> + 1,65 × s<sub>d</sub>. O concreto é dosado para uma resistência média acima do fck, de modo que só 5% dos resultados fiquem abaixo dele."
+  },
+  {
+   "id": "ce07-f30",
+   "frente": "O que é amostragem total e parcial no controle do concreto (NBR 12655)?",
+   "verso": "Total: todas as betonadas do lote são amostradas (100%). Parcial: só algumas betonadas do lote são amostradas. Em ambos se calcula o fck estimado e compara-se com o fck do projeto para aceitar o lote."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "ce07-q1",
+   "sub": "traço em massa para volume",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma argamassa de revestimento tem traço em massa 1:2:8 (cimento:cal:areia). As massas unitárias são: cimento 1.200 kg/m³, cal 800 kg/m³ e areia 1.600 kg/m³. O traço dessa argamassa em volume é",
+   "alternativas": [
+    "1:2:8",
+    "1:1,33:10,67",
+    "1:3:6",
+    "1:2,5:5",
+    "1:3:8"
+   ],
+   "correta": 2,
+   "explicacao": "1) Volume = massa ÷ massa unitária. Divida cada parcela pela massa unitária (em t/m³): cimento 1 ÷ 1,2 = 0,833; cal 2 ÷ 0,8 = 2,5; areia 8 ÷ 1,6 = 5. 2) Normalize pelo cimento (divida tudo por 0,833): 1 : 3 : 6. Atalho: parcela × (1.200 ÷ massa unitária do material): cal 2 × 1,5 = 3; areia 8 × 0,75 = 6. Checagem: a cal é mais leve que o cimento, então seu número aumenta; a areia é mais pesada, então diminui. Erros que viram distratores: repetir o traço em massa (1:2:8); multiplicar em vez de dividir (1:1,33:10,67); dividir e escrever 1 para o cimento sem normalizar as outras parcelas (1:2,5:5); converter só a cal e esquecer a areia (1:3:8). Na prova, a banca costuma chamar esses valores de \"massas específicas\"; a conta é a mesma.",
+   "fonte": "Conversão de traço: volume aparente = massa ÷ massa unitária (tecnologia das argamassas)"
+  },
+  {
+   "id": "ce07-q2",
+   "sub": "traço em massa para volume",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para assentamento de blocos, especificou-se a argamassa de traço em massa 1:1,5:9 (cimento:cal:areia). Sabendo que as massas específicas do cimento, da cal e da areia são, respectivamente, 1.250 kg/m³, 750 kg/m³ e 1.500 kg/m³, o traço correspondente em volume é",
+   "alternativas": [
+    "1:2,5:7,5",
+    "1:2:6",
+    "1:2,5:9",
+    "1:0,9:10,8",
+    "1:1,5:9"
+   ],
+   "correta": 0,
+   "explicacao": "1) Divida cada parcela pela massa específica dada (em t/m³): cimento 1 ÷ 1,25 = 0,8; cal 1,5 ÷ 0,75 = 2; areia 9 ÷ 1,5 = 6. 2) Normalize pelo cimento, dividindo tudo por 0,8: 1 : 2,5 : 7,5. Atalho: fator = 1.250 ÷ massa específica do material; cal 1,5 × 1,667 = 2,5; areia 9 × 0,833 = 7,5. Distratores: 1:2:6 é o erro mais traiçoeiro, de quem divide e escreve 1 para o cimento sem dividir as outras parcelas por 0,8; 1:2,5:9 converte só a cal e esquece a areia; 1:0,9:10,8 vem de multiplicar pela massa específica; 1:1,5:9 repete o traço em massa. Checagem: cal mais leve que o cimento (número sobe), areia um pouco mais pesada (número desce levemente). Observação: valores como 1.250 kg/m³ para o cimento são, a rigor, massas unitárias (com vazios); a banca os chama de massas específicas, e a conta não muda.",
+   "fonte": "Conversão de traço: volume = massa ÷ massa específica (tecnologia das argamassas)"
+  },
+  {
+   "id": "ce07-q3",
+   "sub": "umidade e inchamento da areia",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma argamassa tem traço em massa 1:3 (cimento:areia seca) e é preparada por saco de 50 kg de cimento. A areia seca tem massa unitária de 1.500 kg/m³ e chega à obra úmida, com inchamento de 25%. O volume de areia úmida a medir por saco é",
+   "alternativas": [
+    "100 L",
+    "80 L",
+    "150 L",
+    "125 L",
+    "187,5 L"
+   ],
+   "correta": 3,
+   "explicacao": "1) Massa de areia seca por saco: 50 × 3 = 150 kg. 2) Volume seco: 150 ÷ 1.500 = 0,100 m³ = 100 L (use a massa unitária, que inclui os vazios entre grãos, porque a areia é medida em recipiente). 3) A areia úmida ocupa mais volume: 100 × (1 + 0,25) = 125 L. Distratores: 100 L esquece o inchamento; 80 L divide por 1,25 em vez de multiplicar (o inchamento sempre aumenta o volume); 150 L confunde 150 kg com 150 L, como se a massa unitária fosse 1.000 kg/m³; 187,5 L aplica o inchamento sobre os 150 kg tratados como litros, somando os dois erros.",
+   "fonte": "Inchamento do agregado miúdo: V úmido = V seco × (1 + inchamento)"
+  },
+  {
+   "id": "ce07-q4",
+   "sub": "volume de areia com inchamento",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um concreto tem traço em massa 1:2,5:3,5:0,55 (cimento:areia:brita:água) e consumo de cimento de 320 kg/m³. A areia tem massa unitária seca de 1.600 kg/m³ e inchamento de 25%. O volume de areia úmida necessário para 1 m³ de concreto é",
+   "alternativas": [
+    "0,500 m³",
+    "0,625 m³",
+    "0,400 m³",
+    "0,700 m³",
+    "0,375 m³"
+   ],
+   "correta": 1,
+   "explicacao": "1) Massa de areia em 1 m³: 320 × 2,5 = 800 kg. 2) Volume seco: 800 ÷ 1.600 = 0,500 m³. 3) Volume úmido: 0,500 × 1,25 = 0,625 m³. Fórmula: V = C × a ÷ massa unitária × (1 + inchamento). Distratores: 0,500 m³ é o volume seco, de quem esquece o inchamento (o erro mais comum, que gera a alternativa vizinha); 0,400 m³ divide por 1,25; 0,375 m³ multiplica por 0,75, como se o inchamento reduzisse o volume; 0,700 m³ usa a parcela da brita (320 × 3,5 = 1.120 kg ÷ 1.600) no lugar da areia.",
+   "fonte": "Dosagem: massa de cada material = consumo de cimento × parcela do traço; inchamento do agregado miúdo"
+  },
+  {
+   "id": "ce07-q5",
+   "sub": "consumo de cimento por m³",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Um concreto tem traço em massa 1:1,5:2,5:0,4 (cimento:areia:brita:água). As massas específicas do cimento, da areia e da brita são, respectivamente, 2,0 t/m³, 2,5 t/m³ e 2,5 t/m³, e a da água é 1,0 t/m³. Desprezando o ar incorporado, o consumo de cimento por metro cúbico de concreto é de aproximadamente",
+   "alternativas": [
+    "476 kg",
+    "500 kg",
+    "185 kg",
+    "81 kg",
+    "400 kg"
+   ],
+   "correta": 4,
+   "explicacao": "1) Em 1 m³ (1.000 L) de concreto, a soma dos volumes absolutos dos materiais vale 1.000 L. 2) Volume ocupado por 1 kg de cimento e pelos materiais que o acompanham (γ em kg/L): cimento 1 ÷ 2,0 = 0,5 L; areia 1,5 ÷ 2,5 = 0,6 L; brita 2,5 ÷ 2,5 = 1,0 L; água 0,4 L. Soma: 2,5 L por kg de cimento. 3) C = 1.000 ÷ 2,5 = 400 kg. Distratores: 476 kg esquece a água (1.000 ÷ 2,1); 500 kg esquece o próprio cimento (1.000 ÷ 2,0); 185 kg divide 1.000 pela soma das parcelas em massa (5,4), sem usar as massas específicas; 81 kg multiplica pelas massas específicas em vez de dividir.",
+   "fonte": "Dosagem pelo volume absoluto: C = 1.000 ÷ (1/γc + a/γa + b/γb + x)"
+  },
+  {
+   "id": "ce07-q6",
+   "sub": "correção de umidade",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Um concreto tem traço em massa 1:2:3:0,5 (cimento:areia seca:brita:água) e consumo de 300 kg de cimento por m³. A areia disponível tem umidade de 4% e a brita está seca. A quantidade de água a adicionar na betoneira, por m³ de concreto, é de",
+   "alternativas": [
+    "150 L",
+    "174 L",
+    "126 L",
+    "138 L",
+    "90 L"
+   ],
+   "correta": 2,
+   "explicacao": "1) Água total do traço: 300 × 0,5 = 150 kg = 150 L. 2) Areia seca: 300 × 2 = 600 kg. 3) Água que já vem na areia: 600 × 0,04 = 24 L (a umidade é calculada sobre a massa seca do agregado). 4) Água a adicionar: 150 − 24 = 126 L. Em contrapartida, pesa-se 624 kg de areia úmida para obter 600 kg de areia seca. Distratores: 150 L ignora a correção; 174 L soma a água da areia em vez de descontá-la; 138 L aplica os 4% sobre o cimento (300 × 0,04 = 12); 90 L aplica os 4% sobre areia e brita juntas (1.500 × 0,04 = 60), embora a brita esteja seca. Sem a correção, a relação água/cimento real sobe e a resistência cai (Lei de Abrams).",
+   "fonte": "Correção de umidade: massa úmida = massa seca × (1 + h); água do agregado descontada da água de amassamento"
+  },
+  {
+   "id": "ce07-q7",
+   "sub": "massa específica x massa unitária",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na obra, a areia é dosada em padiolas. Para converter a massa de areia prevista no traço em volume de padiola, deve-se usar a",
+   "alternativas": [
+    "massa unitária, que inclui os vazios entre os grãos",
+    "massa específica, que considera só o volume dos grãos",
+    "massa específica do cimento, que normaliza o traço",
+    "umidade crítica, que mede a água entre os grãos",
+    "absorção, que mede a água retida dentro dos grãos"
+   ],
+   "correta": 0,
+   "explicacao": "A padiola é um recipiente: dentro dela ficam os grãos e os vazios entre eles. Por isso a conversão massa → volume aparente usa a massa unitária (massa ÷ volume do recipiente, com os vazios). A massa específica (massa ÷ volume só dos grãos, sem os vazios) serve para calcular volumes absolutos, como na conta do consumo de cimento por m³, e daria um volume menor que o real na padiola. A massa específica do cimento só entra na normalização do traço; umidade crítica e absorção tratam da água no agregado, não da conversão em volume. Atenção: em muitos enunciados de traço, a VUNESP chama de \"massa específica\" o valor que, na prática, é a massa unitária; use o número dado.",
+   "fonte": "Definições de massa específica e massa unitária dos agregados (tecnologia dos materiais)"
+  },
+  {
+   "id": "ce07-q8",
+   "sub": "agregado miúdo x graúdo",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na classificação dos agregados por dimensão, a peneira que separa o agregado miúdo, que passa por ela, do agregado graúdo, que fica retido nela, tem abertura de",
+   "alternativas": [
+    "2,36 mm",
+    "0,15 mm",
+    "9,5 mm",
+    "4,75 mm",
+    "75 mm"
+   ],
+   "correta": 3,
+   "explicacao": "A peneira de 4,75 mm é a fronteira: o agregado miúdo (areia) passa por ela e o graúdo (brita, pedregulho) fica retido. É o valor que aparece na redação da VUNESP em questões de agregados. Os distratores são outras peneiras da série normal: 0,15 mm é o limite inferior do agregado miúdo na definição da NBR 7211 (o material pulverulento é o que passa na peneira de 75 µm) e 75 mm é o limite superior do graúdo; 2,36 mm e 9,5 mm são peneiras vizinhas de 4,75 mm, que ajudam a montar a curva granulométrica, mas não definem a classificação.",
+   "fonte": "ABNT NBR 7211 (agregados para concreto), definição de agregado miúdo e graúdo"
+  },
+  {
+   "id": "ce07-q9",
+   "sub": "módulo de finura",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "No ensaio de granulometria de uma areia, as porcentagens retidas em cada peneira (não acumuladas) foram: 4,75 mm: 2%; 2,36 mm: 8%; 1,18 mm: 15%; 0,60 mm: 25%; 0,30 mm: 30%; 0,15 mm: 15%; fundo: 5%. Todas as peneiras são da série normal e nada ficou retido na de 9,5 mm. O módulo de finura dessa areia é",
+   "alternativas": [
+    "3,62",
+    "2,62",
+    "3,38",
+    "0,95",
+    "1,00"
+   ],
+   "correta": 1,
+   "explicacao": "O módulo de finura é a soma das porcentagens retidas acumuladas nas peneiras da série normal, dividida por 100 (o fundo não entra). 1) Acumule: 4,75 mm: 2; 2,36 mm: 2 + 8 = 10; 1,18 mm: 25; 0,60 mm: 50; 0,30 mm: 80; 0,15 mm: 95. Na de 9,5 mm, 0. 2) Soma: 2 + 10 + 25 + 50 + 80 + 95 = 262. 3) MF = 262 ÷ 100 = 2,62. Distratores: 3,62 inclui o fundo como mais uma peneira acumulada (100); 3,38 usa as porcentagens passantes acumuladas (98, 90, 75, 50, 20, 5) em vez das retidas; 0,95 soma as retidas individuais sem acumular; 1,00 faz o mesmo e ainda inclui o fundo. Quanto maior o módulo de finura, mais grossa é a areia.",
+   "fonte": "ABNT NBR 7211 e NBR 17054:2022 (composição granulométrica; substituiu a NBR NM 248; definição de módulo de finura)"
+  },
+  {
+   "id": "ce07-q10",
+   "sub": "umidade e inchamento da areia",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Sobre o inchamento do agregado miúdo, é correto afirmar que ele",
+   "alternativas": [
+    "reduz o volume aparente da areia úmida em relação à seca",
+    "é desprezível na areia e importante na brita graúda",
+    "interessa ao traço em massa, mas não ao traço em volume",
+    "cresce sem limite, proporcional ao teor de umidade",
+    "cresce até a umidade crítica e depois quase se estabiliza"
+   ],
+   "correta": 4,
+   "explicacao": "Inchamento é o aumento do volume aparente da areia úmida: a película de água em volta dos grãos os afasta, e a mesma massa passa a ocupar mais volume. Ele cresce com a umidade até um teor chamado umidade crítica; a partir daí o volume quase não aumenta mais, e por isso se adota um coeficiente de inchamento médio para corrigir as medidas na obra. Distratores: o inchamento aumenta (não reduz) o volume; é fenômeno típico da areia, pois na brita, de grãos grandes, a película de água é irrelevante; importa justamente na dosagem em volume (padiolas), e não na dosagem em massa, em que se pesa o material e só se corrige a água; e não cresce indefinidamente com a umidade.",
+   "fonte": "ABNT NBR 6467 (agregados: determinação do inchamento de agregado miúdo)"
+  },
+  {
+   "id": "ce07-q11",
+   "sub": "cal: extinção e carbonatação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A cal hidratada usada em argamassas é um aglomerante aéreo. Isso ocorre porque, após a aplicação, a argamassa de cal endurece principalmente pela",
+   "alternativas": [
+    "reação da cal hidratada com o CO₂ do ar",
+    "reação de hidratação dos silicatos com a água",
+    "simples evaporação da água de amassamento",
+    "reação do óxido de cálcio com a água",
+    "reação química da cal com a sílica da areia"
+   ],
+   "correta": 0,
+   "explicacao": "O ciclo da cal: o calcário (CaCO₃) é queimado e vira cal virgem (CaO), liberando CO₂. A cal virgem reage com água na extinção (CaO + H₂O → Ca(OH)₂), formando a cal hidratada. Na argamassa, o Ca(OH)₂ endurece ao absorver CO₂ do ar e voltar a CaCO₃: é a carbonatação. Como depende do ar e o produto não resiste à água como o do cimento, a cal é um aglomerante aéreo. Distratores: a hidratação de silicatos é o mecanismo do cimento Portland, aglomerante hidráulico; a reação do CaO com a água é a extinção, que ocorre antes, na fabricação da cal hidratada; a evaporação apenas seca a massa, não forma o produto endurecido; a areia é inerte na argamassa comum.",
+   "fonte": "Química da cal: calcinação, extinção e carbonatação"
+  },
+  {
+   "id": "ce07-q12",
+   "sub": "gesso",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Considere as afirmações sobre o gesso para construção civil. I. O gesso para revestimento deve ter tensão de aderência mínima de 200 kPa. II. O gesso é aglomerante hidráulico, indicado para revestimentos externos expostos à chuva. III. O gesso para fundição tem pega mais rápida que o gesso para revestimento. Está correto o que se afirma em",
+   "alternativas": [
+    "I, apenas",
+    "I e II, apenas",
+    "I e III, apenas",
+    "II e III, apenas",
+    "I, II e III"
+   ],
+   "correta": 2,
+   "explicacao": "I. Correta. A NBR 13207:2017 exige aderência mínima de 0,20 MPa para o gesso de revestimento, e 0,20 MPa = 200 kPa (1 MPa = 1.000 kPa). A VUNESP já cobrou esse valor em MPa e em kPa. II. Errada. O gesso (sulfato de cálcio hemi-hidratado obtido da calcinação da gipsita) é aglomerante aéreo: depois de endurecido, não resiste à água, por isso fica restrito a ambientes internos secos. III. Correta. O gesso para fundição tem pega rápida, porque a peça precisa endurecer logo no molde; o de revestimento tem pega mais lenta, o que dá tempo para espalhar e sarrafear na parede. Quem marca \"I, apenas\" desconfia do item III por não lembrar a diferença de pega; quem inclui o II confunde gesso com cimento.",
+   "fonte": "ABNT NBR 13207:2017 (gesso para construção civil: requisitos)"
+  },
+  {
+   "id": "ce07-q13",
+   "sub": "sigla do cimento",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Segundo a NBR 16697:2018, um cimento Portland de alto-forno, resistente a sulfatos e com resistência mínima à compressão de 40 MPa aos 28 dias é designado por",
+   "alternativas": [
+    "CP IV-40 RS",
+    "CP II-E-40 RS",
+    "CP III-40 BC",
+    "CP III-40 RS",
+    "CP V-ARI RS"
+   ],
+   "correta": 3,
+   "explicacao": "Monte a sigla por partes. 1) Tipo: alto-forno (com escória granulada de alto-forno em alto teor) é CP III. 2) Classe: o número é a resistência mínima à compressão aos 28 dias, em MPa: 40. 3) Sufixo: RS = resistente a sulfatos; BC = baixo calor de hidratação. Resultado: CP III-40 RS. Distratores: CP IV é o pozolânico; CP II-E é o composto com escória, que tem teor de escória bem menor que o do alto-forno (confusão comum, pois os dois têm escória); CP III-40 BC troca o sufixo; CP V-ARI é o de alta resistência inicial, que não tem classe 40 na sigla.",
+   "fonte": "ABNT NBR 16697:2018 (cimento Portland: requisitos), designações e sufixos"
+  },
+  {
+   "id": "ce07-q14",
+   "sub": "classes de resistência do cimento",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na designação CP II-F-32, o número 32 indica que o cimento tem",
+   "alternativas": [
+    "resistência mínima de 32 MPa aos 7 dias de idade",
+    "resistência mínima de 32 MPa aos 28 dias",
+    "até 32% de fíler calcário",
+    "resistência mínima de 32 MPa com 1 dia",
+    "finura máxima de 32% retida na peneira"
+   ],
+   "correta": 1,
+   "explicacao": "Pela NBR 16697:2018, as classes 25, 32 e 40 indicam a resistência mínima à compressão aos 28 dias, em MPa. Assim, CP II-F-32 é o cimento composto com fíler (material carbonático) de classe 32. Distratores: aos 7 dias os valores exigidos são menores (por exemplo, 15 MPa para a classe 25, valor que já foi gabarito na VUNESP); com 1 dia o requisito existe só para o CP V-ARI (14 MPa); o teor de fíler não aparece na sigla e, no CP II-F, não chega a 32%; a finura também não entra na designação.",
+   "fonte": "ABNT NBR 16697:2018 (cimento Portland: requisitos), classes de resistência"
+  },
+  {
+   "id": "ce07-q15",
+   "sub": "escolha do cimento por aplicação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Será concretado um bloco de fundação de grande volume, no qual se quer limitar a elevação de temperatura e o risco de fissuras térmicas. Entre as opções, o cimento mais adequado é o",
+   "alternativas": [
+    "CP V-ARI",
+    "CP I-40",
+    "CPB-40, branco estrutural",
+    "CP V-ARI RS",
+    "CP IV-32, pozolânico"
+   ],
+   "correta": 4,
+   "explicacao": "Em peças de grande volume (concreto massa), o calor liberado na hidratação do cimento não se dissipa e aquece o núcleo; o resfriamento posterior gera tensões e fissuras térmicas. Por isso se escolhe cimento com baixo calor de hidratação, como o CP IV (pozolânico), em que a pozolana substitui parte do clínquer e reage mais devagar. Distratores: o CP V-ARI, com ou sem RS, é feito para alta resistência inicial e libera muito calor nas primeiras idades; o sufixo RS trata de sulfatos, não de calor; o CP I-40, quase só clínquer e de classe alta, também libera muito calor; o branco estrutural é escolhido por estética, não por calor. Outra boa escolha seria o CP III ou qualquer cimento com sufixo BC, que não aparecem nas opções.",
+   "fonte": "ABNT NBR 16697:2018; ABCP, tipos de cimento e aplicações"
+  },
+  {
+   "id": "ce07-q16",
+   "sub": "adensamento manual",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um pilar com 1,20 m de altura será concretado com adensamento manual, por falta de vibrador. Respeitando a altura máxima de camada prevista na NBR 14931, o número mínimo de camadas de lançamento é",
+   "alternativas": [
+    "3",
+    "4",
+    "6",
+    "8",
+    "12"
+   ],
+   "correta": 2,
+   "explicacao": "1) No adensamento manual, a altura das camadas de concreto não deve ultrapassar 20 cm (valor já cobrado duas vezes pela VUNESP). 2) Número mínimo de camadas = 120 cm ÷ 20 cm = 6. Distratores: 4 camadas correspondem a 30 cm cada; 3 camadas, a 40 cm, valor que lembra a regra do vibrador (camada de cerca de 3/4 do comprimento da agulha) mas não se aplica ao manual; 8 e 12 camadas (15 cm e 10 cm) respeitam o limite, mas não são o número mínimo pedido.",
+   "fonte": "ABNT NBR 14931 (execução de estruturas de concreto), adensamento"
+  },
+  {
+   "id": "ce07-q17",
+   "sub": "argamassa colante",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Segundo a NBR 14081-1, o tipo de argamassa colante de menor exigência indicado para revestimentos externos de pisos e paredes é a",
+   "alternativas": [
+    "AC II",
+    "AC I",
+    "AC III",
+    "AC I E",
+    "AC I D"
+   ],
+   "correta": 0,
+   "explicacao": "Pela NBR 14081-1:2012, a AC I é para revestimentos internos (exceto saunas, churrasqueiras e estufas); a AC II serve para pisos e paredes internos e externos; a AC III tem aderência superior às dos tipos I e II. Logo, o primeiro tipo que atende a área externa é a AC II. A AC III também poderia ser usada, mas é mais exigente do que o mínimo pedido. Os sufixos E (tempo em aberto estendido) e D (deslizamento reduzido) acrescentam propriedades, mas não mudam o campo de uso: AC I E e AC I D continuam restritas ao interior. Lembre ainda: tempo em aberto de 15 min na AC I e de 20 min nas AC II e AC III; a aderência de 0,50 MPa (AC I e AC II) é o valor que a banca já cobrou; a AC III exige 1,0 MPa.",
+   "fonte": "ABNT NBR 14081-1:2012 (argamassa colante industrializada: requisitos)"
+  },
+  {
+   "id": "ce07-q18",
+   "sub": "tipos e adições do cimento",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Sobre os cimentos Portland da NBR 16697:2018, considere: I. O CP I-S tem de 6% a 10% de material carbonático. II. O CP III admite no máximo 70% de escória granulada de alto-forno. III. O CP IV tem de 15% a 50% de material pozolânico. IV. A gipsita é adicionada ao clínquer para acelerar a pega. Está correto o que se afirma em",
+   "alternativas": [
+    "I, II e III, apenas",
+    "III e IV, apenas",
+    "I, III e IV, apenas",
+    "I e III, apenas",
+    "II e IV, apenas"
+   ],
+   "correta": 3,
+   "explicacao": "I. Correta: o CP I-S (comum com adição) tem de 6% a 10% de material carbonático; o CP I admite até 5% de adições. II. Errada: 70% era o teto da norma antiga; a NBR 16697:2018 elevou o teor de escória do CP III para a faixa de 35% a 75%. É a pegadinha de quem estudou por material desatualizado. III. Correta: o CP IV tem de 15% a 50% de material pozolânico. IV. Errada: a gipsita (sulfato de cálcio) é adicionada na moagem para regular a pega, retardando-a; sem ela, o clínquer moído endureceria quase de imediato ao receber água. Quem marca \"I, II e III, apenas\" caiu no valor antigo do CP III; quem inclui o IV inverteu o papel da gipsita.",
+   "fonte": "ABNT NBR 16697:2018 (cimento Portland: requisitos); ABCP, tipos de cimento"
+  },
+  {
+   "id": "ce07-q19",
+   "sub": "correção de umidade da areia",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Na concretagem de uma creche municipal, o traço em massa de materiais secos é 1:2:3:0,5 (cimento:areia:brita:água), com consumo de 300 kg de cimento por m³. A areia estocada na obra apresenta umidade de 6%, medida em relação à massa seca. Para produzir 1 m³ de concreto, a água a ser efetivamente colocada na betoneira é de",
+   "alternativas": [
+    "114 L",
+    "150 L",
+    "186 L",
+    "112 L",
+    "132 L"
+   ],
+   "correta": 0,
+   "explicacao": "1) Água total do traço: 0,5 × 300 = 150 kg (150 L). 2) Areia seca: 2 × 300 = 600 kg. 3) A umidade de 6% é medida sobre a massa seca, então a areia já traz 0,06 × 600 = 36 kg de água. 4) Essa água entra na mistura junto com a areia e deve ser descontada: 150 − 36 = 114 L. Ao mesmo tempo, a massa de areia úmida a pesar sobe para 600 × 1,06 = 636 kg. Distratores: 150 L ignora a água da areia; 186 L soma a água da areia em vez de descontá-la; 112 L aplica os 6% sobre a massa úmida (636 × 0,06 ≈ 38); 132 L aplica os 6% sobre o cimento (0,06 × 300 = 18). Sem a correção, a relação água/cimento real subiria para 186 ÷ 300 = 0,62, e a resistência cairia.",
+   "fonte": "Tecnologia do concreto: correção de umidade dos agregados (massa úmida = massa seca × (1 + h))"
+  },
+  {
+   "id": "ce07-q20",
+   "sub": "segregação do concreto fresco",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Ao vistoriar a desforma de uma viga de uma obra pública, o fiscal encontrou trechos com brita aparente e sem pasta, concentrados na parte inferior da peça. A equipe havia lançado o concreto de grande altura e vibrado em excesso. O fenômeno do concreto fresco que explica o defeito é a",
+   "alternativas": [
+    "exsudação",
+    "carbonatação",
+    "segregação",
+    "retração plástica",
+    "pega falsa"
+   ],
+   "correta": 2,
+   "explicacao": "Segregação é a separação dos componentes do concreto fresco: os grãos graúdos, mais pesados, descem, e a pasta se afasta deles, deixando ninhos de brita sem argamassa (as chamadas bicheiras). Lançamento de grande altura e vibração excessiva são causas clássicas. Exsudação é outra coisa: a água de amassamento sobe e forma uma lâmina na superfície; o sinal dela está em cima, não embaixo. Carbonatação é a reação com o CO₂ do ar, no material já endurecido. Retração plástica gera fissuras superficiais pela perda rápida de água, não brita exposta. Pega falsa é um enrijecimento precoce da mistura, sem relação com a separação dos materiais.",
+   "fonte": "Tecnologia do concreto: propriedades no estado fresco (segregação e exsudação)"
+  },
+  {
+   "id": "ce07-q21",
+   "sub": "inchamento da areia",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um caminhão entregou 6,0 m³ de areia úmida, medidos em volume solto, no canteiro de uma escola estadual. Nessa umidade, o inchamento da areia é de 20%, e a massa unitária da areia seca é de 1.500 kg/m³. A massa de areia seca efetivamente entregue é de",
+   "alternativas": [
+    "9.000 kg",
+    "10.800 kg",
+    "7.200 kg",
+    "7.500 kg",
+    "6.250 kg"
+   ],
+   "correta": 3,
+   "explicacao": "O inchamento faz a areia úmida ocupar mais volume que a seca: volume úmido = volume seco × (1 + inchamento). Aqui o dado é o volume úmido, então o caminho é o inverso. 1) Volume seco = 6,0 ÷ 1,2 = 5,0 m³. 2) Massa seca = 5,0 × 1.500 = 7.500 kg. Distratores: 9.000 kg aplica a massa unitária seca direto ao volume úmido, como se não houvesse inchamento; 10.800 kg multiplica por 1,2 em vez de dividir; 7.200 kg desconta 20% do volume (6,0 × 0,8), o que não é o mesmo que dividir por 1,2; 6.250 kg divide por 1,2 duas vezes. Na fiscalização, é por isso que areia comprada em volume úmido \"rende\" menos que o volume da caçamba sugere.",
+   "fonte": "Tecnologia dos materiais: inchamento do agregado miúdo"
+  },
+  {
+   "id": "ce07-q22",
+   "sub": "consumo de cimento por m³",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Para executar 5 m³ de concreto em uma praça pública, a prefeitura adotou o traço em massa 1:2:4:0,6 (cimento:areia:brita:água). As massas específicas são: cimento, 3,0 t/m³; areia, 2,5 t/m³; brita, 2,5 t/m³; água, 1,0 t/m³. Admitindo que o volume do concreto é a soma dos volumes absolutos dos componentes (sem ar incorporado), o número de sacos de cimento de 50 kg necessários para os 5 m³ é",
+   "alternativas": [
+    "6",
+    "13",
+    "25",
+    "37",
+    "30"
+   ],
+   "correta": 4,
+   "explicacao": "1) Volume absoluto por kg de cimento, em litros (massa específica em kg/dm³): cimento 1 ÷ 3,0 = 0,333; areia 2 ÷ 2,5 = 0,8; brita 4 ÷ 2,5 = 1,6; água 0,6 ÷ 1,0 = 0,6. 2) Soma: 0,333 + 0,8 + 1,6 + 0,6 = 3,333 L por kg de cimento. 3) Consumo: C = 1.000 ÷ 3,333 = 300 kg/m³. 4) Para 5 m³: 1.500 kg ÷ 50 = 30 sacos. Distratores: 6 sacos é o consumo de 1 m³ só (300 ÷ 50), esquecendo os 5 m³; 37 sacos esquece a água na soma (1.000 ÷ 2,733 ≈ 366 kg/m³); 25 sacos usa o cimento como 1 L/kg, sem dividir pela massa específica (soma 4,0 → 250 kg/m³); 13 sacos soma as massas do traço (1.000 ÷ 7,6 ≈ 132 kg/m³) em vez dos volumes.",
+   "fonte": "Dosagem do concreto: consumo de cimento pelo método dos volumes absolutos"
+  },
+  {
+   "id": "ce07-q23",
+   "sub": "cal na argamassa mista",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No reboco de um posto de saúde, o memorial especifica argamassa mista de cimento, cal hidratada e areia, em vez de argamassa só de cimento e areia. A principal contribuição da cal nessa argamassa é",
+   "alternativas": [
+    "aumentar a resistência à compressão nas primeiras horas",
+    "dar plasticidade e retenção de água à argamassa",
+    "acelerar a pega, reduzindo o tempo de sarrafeamento",
+    "tornar o reboco impermeável à água de chuva",
+    "dispensar a cura e a molhagem do substrato"
+   ],
+   "correta": 1,
+   "explicacao": "Na argamassa mista, a cal hidratada dá plasticidade (a massa fica \"gorda\", fácil de espalhar e de aderir à parede) e retenção de água: a argamassa não perde água rápido demais para a base porosa, o que melhora a aderência e reduz fissuras. O cimento é quem dá a resistência. Os distratores invertem papéis: a cal não acelera a pega nem dá resistência inicial, pois endurece lentamente, por carbonatação, absorvendo CO₂ do ar; ela não torna o reboco impermeável, já que é um aglomerante aéreo, que não resiste à água depois de endurecido; e nenhuma adição dispensa os cuidados de execução, como a molhagem e a cura.",
+   "fonte": "Tecnologia das argamassas: função da cal na argamassa mista"
+  },
+  {
+   "id": "ce07-q24",
+   "sub": "relação água/cimento",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um concreto dosado com 350 kg de cimento e 210 L de água por m³ chegou à obra de uma ponte municipal. Para facilitar o lançamento, o motorista acrescentou 35 L de água por m³ no caminhão. A relação água/cimento do concreto lançado passou a ser",
+   "alternativas": [
+    "0,60",
+    "0,64",
+    "0,70",
+    "0,10",
+    "1,43"
+   ],
+   "correta": 2,
+   "explicacao": "Relação água/cimento = massa de água ÷ massa de cimento. 1) Água final: 210 + 35 = 245 L (245 kg). 2) a/c = 245 ÷ 350 = 0,70. A relação original era 210 ÷ 350 = 0,60. Distratores: 0,60 ignora a água adicionada; 0,10 considera só a água acrescentada (35 ÷ 350); 0,64 soma a água ao cimento no denominador (245 ÷ 385); 1,43 inverte a razão (350 ÷ 245). Pela Lei de Abrams, quanto maior a relação água/cimento, menor a resistência e a durabilidade, porque o excesso de água deixa poros. Por isso a fiscalização não deve aceitar água acrescentada fora da dosagem.",
+   "fonte": "Lei de Abrams; definição de relação água/cimento"
+  },
+  {
+   "id": "ce07-q25",
+   "sub": "classes de consistência (abatimento)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No recebimento do concreto de uma escola municipal, o ensaio de abatimento do tronco de cone resultou exatamente em 160 mm. Pela classificação de consistência por abatimento da NBR 8953, esse concreto pertence à classe",
+   "alternativas": [
+    "S100",
+    "S150",
+    "S160",
+    "S220",
+    "S50"
+   ],
+   "correta": 2,
+   "explicacao": "As classes de consistência por abatimento (A, em mm) são: S10 (10 ≤ A < 50), S50 (50 ≤ A < 100), S100 (100 ≤ A < 160), S160 (160 ≤ A < 220) e S220 (A ≥ 220). O número da classe é o limite inferior da faixa, que é incluído; o limite superior é excluído. Com A = 160 mm, o concreto já está na classe S160. O distrator S100 é de quem acha que a faixa de S100 vai até 160 mm inclusive. S150 não existe: é a armadilha de \"arredondar\" para o valor medido. S220 e S50 são faixas vizinhas sem relação com o resultado.",
+   "fonte": "ABNT NBR 8953:2015 (classes de consistência por abatimento)"
+  },
+  {
+   "id": "ce07-q26",
+   "sub": "moldagem de corpos de prova",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O laboratório contratado pela prefeitura moldará corpos de prova cilíndricos de 100 mm de diâmetro, com adensamento manual, para o controle do concreto de uma creche. Segundo a NBR 5738, cada corpo de prova deve ser moldado em",
+   "alternativas": [
+    "3 camadas, com 25 golpes por camada",
+    "1 camada, com 12 golpes",
+    "2 camadas, com 25 golpes por camada",
+    "2 camadas, com 12 golpes por camada",
+    "3 camadas, com 12 golpes por camada"
+   ],
+   "correta": 3,
+   "explicacao": "A NBR 5738 fixa o número de camadas e de golpes pelo diâmetro e pelo tipo de adensamento. No adensamento manual: diâmetro 100 mm, 2 camadas com 12 golpes cada; diâmetro 150 mm, 3 camadas com 25 golpes cada. No adensamento mecânico (vibrador), são 1 camada para 100 mm e 2 camadas para 150 mm. Distratores: 3 camadas com 25 golpes é a regra do cilindro de 150 mm; 1 camada mistura com o adensamento mecânico; as combinações 2 × 25 e 3 × 12 trocam os números das duas linhas da tabela. Dica de memória: o cilindro maior tem mais camadas e mais golpes.",
+   "fonte": "ABNT NBR 5738:2015 (versão corrigida 2016), camadas e golpes por diâmetro"
+  },
+  {
+   "id": "ce07-q27",
+   "sub": "adensamento de corpos de prova por classe de consistência",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Sobre o adensamento de corpos de prova de concreto conforme a NBR 5738, considere as afirmações de um fiscal de obras:\nI. Concreto da classe S10 deve ser adensado mecanicamente.\nII. Concreto da classe S220 deve ser adensado manualmente.\nIII. Concreto autoadensável deve ser vibrado para eliminar o ar aprisionado.\nEstá correto o que se afirma em",
+   "alternativas": [
+    "I, apenas.",
+    "I e II, apenas.",
+    "II e III, apenas.",
+    "I e III, apenas.",
+    "I, II e III."
+   ],
+   "correta": 1,
+   "explicacao": "A NBR 5738 relaciona o tipo de adensamento à consistência. I – correta: o concreto S10, muito seco, só se adensa bem com vibração, por isso o adensamento é mecânico. II – correta: nas classes S160 e S220, mais fluidas, o adensamento é manual; vibrar concreto tão fluido favorece a segregação. Nas classes intermediárias, S50 e S100, pode-se usar qualquer dos dois. III – incorreta: o concreto autoadensável dispensa adensamento; ele se acomoda pelo próprio peso, e vibrá-lo provocaria segregação. Quem marca as opções que incluem III cai na ideia de que todo concreto precisa ser vibrado, que é justamente a exceção cobrada aqui.",
+   "fonte": "ABNT NBR 5738:2015 (versão corrigida 2016), tipo de adensamento conforme a consistência"
+  },
+  {
+   "id": "ce07-q28",
+   "sub": "cura inicial de corpos de prova",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Após a moldagem de corpos de prova cilíndricos no canteiro de uma obra pública, eles devem permanecer nas fôrmas, protegidos, durante a cura inicial, por um período mínimo de",
+   "alternativas": [
+    "6 h",
+    "12 h",
+    "48 h",
+    "24 h",
+    "7 dias"
+   ],
+   "correta": 3,
+   "explicacao": "Pela NBR 5738, os corpos de prova cilíndricos ficam nas fôrmas, protegidos contra perda de água e choques, durante a cura inicial de pelo menos 24 h. Para os corpos de prova prismáticos, o prazo mínimo é de 48 h. Só depois disso são desmoldados, identificados e levados à cura úmida até a data do ensaio. Distratores: 48 h é o prazo dos prismáticos, a confusão mais provável; 6 h e 12 h são curtos demais, pois o concreto ainda não tem resistência para ser desmoldado sem dano; 7 dias é uma idade de ensaio, não de cura nas fôrmas.",
+   "fonte": "ABNT NBR 5738:2015 (versão corrigida 2016), item 8"
+  },
+  {
+   "id": "ce07-q29",
+   "sub": "adensamento com vibrador de imersão",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na concretagem de um muro de arrimo da prefeitura, será usado vibrador de imersão com agulha de 40 cm de comprimento. A espessura recomendada para cada camada de concreto lançada é de cerca de",
+   "alternativas": [
+    "30 cm",
+    "20 cm",
+    "40 cm",
+    "10 cm",
+    "50 cm"
+   ],
+   "correta": 0,
+   "explicacao": "Com vibrador de imersão, a camada deve ter cerca de 3/4 do comprimento da agulha: 3/4 × 40 = 30 cm. Assim a agulha atravessa toda a camada nova e ainda alcança a de baixo, costurando as duas, sem deixar a ponta da camada sem vibrar. Distratores: 20 cm é o limite do adensamento manual, outro valor da mesma norma; 40 cm usa a agulha inteira, sem folga para penetrar na camada anterior; 50 cm é maior que a agulha, deixando concreto sem vibração; 10 cm é a profundidade que costuma ser citada para a penetração na camada anterior, não a espessura da camada.",
+   "fonte": "ABNT NBR 14931 (execução de estruturas de concreto), item de adensamento"
+  },
+  {
+   "id": "ce07-q30",
+   "sub": "adensamento manual em camadas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em uma reforma de escola, um pilar de 2,7 m de altura será concretado sem vibrador, com adensamento manual. Respeitando a altura máxima de camada prevista na NBR 14931 para esse tipo de adensamento, o número mínimo de camadas de concreto é",
+   "alternativas": [
+    "13",
+    "9",
+    "18",
+    "27",
+    "14"
+   ],
+   "correta": 4,
+   "explicacao": "No adensamento manual, a altura de cada camada não deve ultrapassar 20 cm. 1) 2,7 m = 270 cm. 2) 270 ÷ 20 = 13,5. 3) Como o número de camadas é inteiro e nenhuma pode passar de 20 cm, arredonda-se para cima: 14 camadas (por exemplo, 14 camadas de cerca de 19,3 cm). Distratores: 13 arredonda para baixo e obrigaria camadas de quase 21 cm, acima do limite; 9 usa camadas de 30 cm, confundindo com a regra dos 3/4 da agulha do vibrador; 18 usa 15 cm; 27 usa 10 cm. A pegadinha está no arredondamento: em limite máximo de camada, sempre para cima.",
+   "fonte": "ABNT NBR 14931 (execução de estruturas de concreto), adensamento manual"
+  },
+  {
+   "id": "ce07-q31",
+   "sub": "escolha do cimento: RS e BC",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "A prefeitura vai executar um bloco de fundação de grande volume e, em outra obra, uma caixa de passagem de esgoto em solo rico em sulfatos. Os sufixos de cimento mais adequados a cada caso são, respectivamente,",
+   "alternativas": [
+    "RS e BC",
+    "ARI e RS",
+    "BC e ARI",
+    "BC e RS",
+    "RS e RS"
+   ],
+   "correta": 3,
+   "explicacao": "Pela NBR 16697:2018, o sufixo BC indica baixo calor de hidratação e o sufixo RS indica resistência a sulfatos. 1) Bloco de grande volume (concreto massa): o calor liberado na hidratação aquece o interior da peça, e a diferença de temperatura entre núcleo e superfície gera fissuras térmicas; pede-se BC. 2) Esgoto e solo com sulfatos: os sulfatos atacam a pasta de cimento; pede-se RS. Distratores: RS e BC é a ordem invertida, erro de \"respectivamente\"; ARI (alta resistência inicial, CP V) é o oposto do desejado no bloco, pois libera muito calor cedo; RS e RS ignora o problema térmico do bloco.",
+   "fonte": "ABNT NBR 16697:2018 (sufixos RS e BC)"
+  },
+  {
+   "id": "ce07-q32",
+   "sub": "tipos de cimento e adições",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Ao conferir a nota técnica de um lote de cimento entregue a uma obra municipal, o fiscal verifica que o produto contém 60% de escória granulada de alto-forno. Segundo a NBR 16697:2018, esse teor é compatível com o cimento",
+   "alternativas": [
+    "CP II-E",
+    "CP III",
+    "CP IV",
+    "CP I-S",
+    "CP V-ARI"
+   ],
+   "correta": 1,
+   "explicacao": "O CP III, cimento Portland de alto-forno, admite de 35% a 75% de escória granulada de alto-forno (o teto subiu de 70% para 75% na revisão de 2018), com clínquer mínimo de 25%. Um teor de 60% está dentro dessa faixa. Distratores: o CP II-E também leva escória, mas é um cimento composto, com teores bem menores; quem associa \"escória\" apenas à sigla do composto cai nele. O CP IV é o pozolânico (15% a 50% de material pozolânico, não escória). O CP I-S é o comum com 6% a 10% de material carbonático. O CP V-ARI é o de alta resistência inicial, com poucas adições.",
+   "fonte": "ABNT NBR 16697:2018 (composição do CP III)"
+  },
+  {
+   "id": "ce07-q33",
+   "sub": "NBR 16697: resistências e revisão de 2018",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Considere as afirmações sobre cimento Portland, segundo a NBR 16697:2018.\nI. Na sigla CP II-Z-40, o número 40 indica a resistência mínima à compressão, em MPa, aos 28 dias.\nII. O CP V-ARI deve atingir resistência à compressão igual ou superior a 14 MPa com 1 dia de idade.\nIII. A revisão de 2018 reduziu o teor máximo de fíler calcário do CP II-F, que passou de 25% para 10%.\nEstá correto o que se afirma em",
+   "alternativas": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e III, apenas.",
+    "I e II, apenas.",
+    "II e III, apenas."
+   ],
+   "correta": 3,
+   "explicacao": "I – correta: as classes 25, 32 e 40 correspondem à resistência mínima à compressão aos 28 dias, em MPa. II – correta: o CP V-ARI deve ter resistência igual ou superior a 14 MPa com 1 dia, o que justifica o nome \"alta resistência inicial\" e o uso em pré-moldados e desforma rápida. III – incorreta, por inversão: a revisão de 2018 aumentou o teor máximo de fíler calcário do CP II-F, de 10% para 25%, em linha com a redução de clínquer e de emissões de CO₂. A mesma lógica elevou o teto de escória do CP III para 75%. Quem marca opções com III cai na troca da direção da mudança, pegadinha típica de \"revisão da norma\".",
+   "fonte": "ABNT NBR 16697:2018"
+  },
+  {
+   "id": "ce07-q34",
+   "sub": "gesso: pega e requisitos (NBR 13207)",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Em uma reforma de escola, o empreiteiro propôs usar, no revestimento de paredes internas, um gesso com início de pega de 8 min e fim de pega de 18 min, alegando que a rapidez aumenta a produtividade. À luz da NBR 13207:2017, o fiscal deve concluir que esse gesso",
+   "alternativas": [
+    "é adequado, pois a pega rápida é a principal exigência do gesso para revestimento",
+    "é adequado, desde que aplicado em parede externa, onde a pega rápida protege da chuva",
+    "é inadequado: pega tão rápida é típica do gesso para fundição, não do de revestimento",
+    "é inadequado, pois a NBR 13207 proíbe o uso de gesso em revestimento de paredes",
+    "é inadequado: o gesso para revestimento deve endurecer mais rápido que o de fundição"
+   ],
+   "correta": 2,
+   "explicacao": "A NBR 13207:2017 separa os gessos pelo uso. O gesso para fundição (placas, molduras) tem pega rápida, porque a peça precisa endurecer logo no molde. O gesso para revestimento tem pega bem mais lenta, porque o gesseiro precisa de tempo para aplicar e sarrafear a pasta na parede. Um gesso que termina a pega em 18 min endureceria no balde: é comportamento de gesso de fundição, inadequado para revestimento. Distratores: \"pega rápida é a principal exigência do revestimento\" e \"revestimento deve endurecer mais rápido que o de fundição\" invertem os dois usos; a parede externa é erro duplo, porque o gesso é aglomerante aéreo e não resiste à água; a norma não proíbe gesso em revestimento, ela traz requisitos específicos para ele, como a aderência mínima de 0,20 MPa.",
+   "fonte": "ABNT NBR 13207:2017"
+  },
+  {
+   "id": "ce07-q35",
+   "sub": "argamassa colante: tipos e sufixos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O projeto da fachada externa de uma unidade de saúde especifica argamassa colante AC I-E para assentar as pastilhas cerâmicas. Ao analisar a especificação com base na NBR 14081-1, o fiscal conclui que ela",
+   "alternativas": [
+    "está correta, pois o sufixo E indica que a argamassa é própria para área externa",
+    "está correta, pois o sufixo E indica maior aderência ao substrato em fachadas",
+    "está errada, pois o sufixo E indica uso exclusivo em estufas e saunas",
+    "está correta, pois qualquer argamassa colante serve para fachada externa",
+    "está errada: AC I é de uso interno, e E significa tempo em aberto estendido"
+   ],
+   "correta": 4,
+   "explicacao": "Pela NBR 14081-1:2012: AC I é para revestimentos internos (exceto saunas, churrasqueiras e estufas); AC II serve para pisos e paredes internos e externos; AC III tem aderência superior às dos tipos I e II. Os sufixos indicam propriedades especiais: E = tempo em aberto estendido; D = deslizamento reduzido. O tempo em aberto normal é de 15 min para AC I e de 20 min para AC II e AC III. Como a fachada é externa, AC I não atende, e o sufixo E não muda isso: só dá mais tempo entre espalhar a argamassa e assentar a peça. O erro mais comum é ler o E como \"externo\", e a banca explora exatamente essa leitura. As opções sobre aderência e estufas também atribuem ao sufixo um sentido que ele não tem.",
+   "fonte": "ABNT NBR 14081-1:2012"
+  }
+ ]
+}

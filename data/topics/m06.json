@@ -1,0 +1,1064 @@
+{
+ "id": "m06",
+ "materia": "mat",
+ "titulo": "Equações do 1º grau",
+ "resumo": [
+  "<b>Equação é balança</b>: o que fizer de um lado, faça do outro. Para isolar o x, desfaça as operações na ordem inversa em que foram feitas sobre o x: a última feita é a primeira desfeita. Em 3x + 5 = 41, o x foi multiplicado e depois somado: tire o 5 (3x = 36) e depois divida por 3 (x = 12). Em (x + 4) ÷ 3 = 5, multiplique por 3 primeiro (x + 4 = 15, x = 11).",
+  "<b>Valor fixo + variável</b> (molde mais cobrado): total = fixo + preço unitário × quantidade. Então quantidade = (total − fixo) ÷ preço unitário. Vale para táxi, conta de celular, aluguel de máquina e imposto (alíquota × renda − parcela a deduzir).",
+  "<b>Duas descrições do mesmo total</b>: escreva o total de dois jeitos e iguale. Com caixas, <b>sobra soma e falta subtrai</b>: 4c + 6 = 5c − 2 → c = 8 → total 38. Atalho: (sobra + falta) ÷ (diferença por caixa). Se as duas arrumações sobram (ou as duas faltam), subtraia em vez de somar.",
+  "<b>Letra dos dois lados</b>: leve as letras para um lado e os números para o outro, tirando sempre o menor grupo de letras para não ficar negativo. Ex.: 3x + 10 = 5x − 4 → 14 = 2x → x = 7.",
+  "<b>Relações encadeadas</b>: o x é aquele com quem os outros são comparados. \"B tem 20 a mais que A e C tem o triplo de A; juntos 170\" → x + (x + 20) + 3x = 170 → x = 30.",
+  "<b>Dicionário</b>: dobro = 2x; triplo = 3x; metade = x/2; terça parte = x/3; \"5 a mais\" ou \"excede em 5\" = x + 5; consecutivos = x, x + 1, x + 2; idades daqui a k anos = todas ganham k.",
+  "<b>Parênteses (chuveirinho)</b>: o número de fora multiplica todos os termos de dentro, com o sinal. 2(x + 5) = 2x + 10; −2(x − 3) = −2x + 6; −(x − 3) = −x + 3.",
+  "<b>Frações</b>: multiplique todos os termos, dos dois lados, pelo MMC dos denominadores. x/2 + x/3 = 50 → 3x + 2x = 300 → x = 60. O termo sem fração também é multiplicado.",
+  "<b>Inequação</b>: \"no máximo\" é ≤ e \"no mínimo\" é ≥. Resolve-se como equação; o sinal da desigualdade só se inverte ao multiplicar ou dividir por número negativo: −2x &gt; 6 → x &lt; −3.",
+  "<b>Antes de marcar</b>: releia a última linha (a VUNESP pede o total, a soma ou a diferença, quase nunca o x cru) e substitua a resposta no enunciado. Se travar na montagem, teste as alternativas."
+ ],
+ "normas": [],
+ "licoes": [
+  {
+   "id": "m06-l1",
+   "titulo": "Valor fixo + variável: o molde nº 1",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Pagou 41 reais. Quantos quilômetros?",
+     "html": "<p>Um táxi cobra <b>5 reais fixos</b> (bandeirada) mais <b>3 reais por km</b>. A corrida custou 41 reais. Quantos quilômetros?</p><svg viewBox=\"0 0 320 92\"><text x=\"40\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">fixo</text><text x=\"190\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">variável</text><rect x=\"10\" y=\"28\" width=\"60\" height=\"30\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"70\" y=\"28\" width=\"240\" height=\"30\" fill=\"none\" stroke=\"currentColor\"/><text x=\"40\" y=\"48\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">5</text><text x=\"190\" y=\"48\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">3 × km</text><line x1=\"10\" y1=\"68\" x2=\"310\" y2=\"68\" stroke=\"currentColor\"/><line x1=\"10\" y1=\"63\" x2=\"10\" y2=\"73\" stroke=\"currentColor\"/><line x1=\"310\" y1=\"63\" x2=\"310\" y2=\"73\" stroke=\"currentColor\"/><text x=\"160\" y=\"86\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">total = 41</text></svg><div class=\"formula\">total = fixo + preço unitário × quantidade</div><p>É o molde de equação do 1º grau que a VUNESP mais repete: táxi, conta de celular, aluguel de máquina, imposto. A quantidade desconhecida é o <b>x</b>: <code>5 + 3x = 41</code>.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Equação é balança: desfaça de trás para a frente",
+     "html": "<p>O sinal de igual é uma balança em equilíbrio. O que você fizer de um lado, faça do outro.</p><svg viewBox=\"0 0 320 112\"><rect x=\"30\" y=\"12\" width=\"100\" height=\"36\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"190\" y=\"12\" width=\"100\" height=\"36\" fill=\"none\" stroke=\"currentColor\"/><text x=\"80\" y=\"35\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" font-weight=\"bold\">3x + 5</text><text x=\"240\" y=\"35\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" font-weight=\"bold\">41</text><line x1=\"30\" y1=\"50\" x2=\"290\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"3\"/><polygon points=\"160,50 144,90 176,90\" fill=\"none\" stroke=\"currentColor\"/><text x=\"160\" y=\"107\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">mesma operação dos dois lados</text></svg><p>Para isolar o x, <b>desfaça</b> as operações na ordem inversa:</p><ol><li><b>Primeiro o que soma ou subtrai:</b> tire 5 dos dois lados → <code>3x = 36</code>.</li><li><b>Depois o que multiplica ou divide:</b> divida os dois lados por 3 → <code>x = 12</code>.</li></ol><p>São 12 km. \"Passar para o outro lado\" é o apelido disso: + vira −, × vira ÷.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Resolva de cabeça: 4x + 6 = 30. Quanto vale x?",
+     "alternativas": [
+      "1,5",
+      "6",
+      "9",
+      "24"
+     ],
+     "correta": 1,
+     "explicacao": "Primeiro tire o 6 dos dois lados: 4x = 24. Depois divida por 4: x = 6. Conferindo: 4 × 6 + 6 = 30. Quem marca 24 parou no meio (4x = 24); 9 somou o 6 em vez de tirar (36 ÷ 4); 1,5 dividiu antes de tirar o 6 (30 ÷ 4 = 7,5 e 7,5 − 6 = 1,5)."
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Corrida por aplicativo, com centavos",
+     "enunciado": "Uma corrida por aplicativo custa 6,50 reais fixos mais 2,50 reais por quilômetro rodado. Um engenheiro pagou 36,50 reais para ir até a obra. Quantos quilômetros ele rodou?",
+     "passos": [
+      "Chame de <b>x</b> o que a pergunta pede: os quilômetros rodados.",
+      "Monte o molde fixo + variável: <code>6,50 + 2,50x = 36,50</code>.",
+      "Desfaça primeiro a soma: tire 6,50 dos dois lados. 36,50 − 6,50 = 30. Fica <code>2,50x = 30</code>.",
+      "Desfaça a multiplicação: divida 30 por 2,50. Truque: 2,50 cabe 4 vezes em 10, então cabe <b>12</b> vezes em 30."
+     ],
+     "resposta": "<b>12 km</b>. Checagem: 12 × 2,50 = 30; 30 + 6,50 = 36,50. Fechou."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um plano de celular custa 40 reais fixos mais 2 reais por gigabyte extra. A conta do mês veio 58 reais. Quantos gigabytes extras foram usados?",
+     "alternativas": [
+      "9",
+      "18",
+      "29",
+      "49"
+     ],
+     "correta": 0,
+     "explicacao": "Equação: 40 + 2x = 58. Tire o fixo: 2x = 18. Divida por 2: x = 9. Quem marca 18 parou no valor da parte variável, em reais; 29 dividiu a conta inteira por 2, sem tirar o fixo; 49 somou o fixo em vez de tirar (98 ÷ 2)."
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Variante imposto: quando o fixo é subtraído",
+     "enunciado": "Num exercício com valores fictícios, o imposto mensal é calculado assim: 20% da renda, menos uma parcela a deduzir de 300 reais. Um contribuinte pagou 500 reais de imposto. Qual é a renda dele?",
+     "passos": [
+      "Chame a renda de <b>x</b>. Como 20% é 0,20, os 20% da renda são <code>0,20x</code>.",
+      "Monte: <code>0,20x − 300 = 500</code>. Agora o valor fixo está <b>subtraindo</b>.",
+      "Desfaça a subtração somando 300 dos dois lados: 500 + 300 = 800. Fica <code>0,20x = 800</code>.",
+      "Divida por 0,20. Como 0,20 é 1/5, dividir por 0,20 é multiplicar por 5: 800 × 5 = <b>4.000</b>."
+     ],
+     "resposta": "<b>4.000 reais</b>. Checagem: 20% de 4.000 = 800; 800 − 300 = 500. Erro típico: tirar 300 de 500 em vez de somar (daria renda de 1.000)."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um motorista abasteceu 10 litros de etanol, a 4 reais o litro, e completou com gasolina, a 6 reais o litro. Pagou 130 reais no total. Quantos litros de gasolina ele colocou?",
+     "alternativas": [
+      "9",
+      "13",
+      "15",
+      "25"
+     ],
+     "correta": 2,
+     "explicacao": "O etanol é a parte conhecida, que faz o papel do fixo: 10 × 4 = 40. Então 40 + 6x = 130; 6x = 90; x = 15 litros. Quem marca 25 respondeu o total de litros (10 + 15), não a gasolina; 13 dividiu os 130 pela soma dos preços (4 + 6); 9 dividiu os 90 por 10."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra o fixo + variável",
+     "html": "<p>Os distratores desse molde saem sempre dos mesmos erros:</p><ul><li><b>Total ÷ preço unitário</b>, sem tirar o fixo antes.</li><li><b>Valor intermediário</b>: o total menos o fixo, em reais, aparece como alternativa.</li><li><b>Sinal trocado</b>: no imposto, a parcela a deduzir se <b>soma</b> ao imposto pago para voltar à renda.</li></ul><p>A banca gosta de centavos (preço por km, alíquota × renda), mas escolhe números que fecham. Divisão que não dá exata é sinal de montagem errada.</p><div class=\"callout\">Checagem de 5 segundos: jogue sua resposta na regra do enunciado e veja se volta ao total pago.</div>"
+    }
+   ]
+  },
+  {
+   "id": "m06-l2",
+   "titulo": "Sobra e falta: duas descrições do mesmo total",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Sobram 6 ou faltam 2: quantas peças?",
+     "html": "<p>Um almoxarife guarda peças em caixas. Com <b>4 por caixa, sobram 6</b>. Com <b>5 por caixa, faltam 2</b> para encher todas. Quantas peças são?</p><svg viewBox=\"0 0 320 128\"><text x=\"10\" y=\"14\" font-size=\"13\" fill=\"currentColor\">4 por caixa: sobram 6</text><rect x=\"10\" y=\"20\" width=\"204\" height=\"28\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"214\" y=\"20\" width=\"36\" height=\"28\" fill=\"none\" stroke=\"currentColor\"/><text x=\"112\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">4 × caixas</text><text x=\"232\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">+ 6</text><text x=\"10\" y=\"72\" font-size=\"13\" fill=\"currentColor\">5 por caixa: faltam 2</text><rect x=\"10\" y=\"78\" width=\"240\" height=\"28\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"250\" y=\"78\" width=\"14\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"130\" y=\"97\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">5 × caixas</text><text x=\"285\" y=\"97\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">− 2</text><line x1=\"250\" y1=\"14\" x2=\"250\" y2=\"112\" stroke=\"currentColor\" stroke-dasharray=\"2 4\"/><text x=\"250\" y=\"125\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">mesmo total</text></svg><p>O total de peças é o mesmo nas duas arrumações. Escreva-o de dois jeitos, com <b>c</b> = número de caixas:</p><ul><li>sobra → <b>soma</b>: <code>4c + 6</code></li><li>falta → <b>subtrai</b>: <code>5c − 2</code></li></ul><div class=\"formula\">4c + 6 = 5c − 2</div>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Letra dos dois lados: junte letras com letras",
+     "html": "<p>Letras para um lado, números para o outro. Tire sempre o <b>menor</b> grupo de letras, para não sobrar negativo.</p><table><thead><tr><th>passo</th><th>equação</th></tr></thead><tbody><tr><td>início</td><td>4c + 6 = 5c − 2</td></tr><tr><td>tire 4c dos dois lados</td><td>6 = c − 2</td></tr><tr><td>some 2 dos dois lados</td><td>8 = c</td></tr></tbody></table><p>São 8 caixas: 4 × 8 + 6 = <b>38 peças</b>. Confere: 5 × 8 − 2 = 38.</p><div class=\"callout\">Atalho: caixas = (sobra + falta) ÷ (diferença por caixa) = (6 + 2) ÷ (5 − 4) = 8. Só some quando uma sobra e a outra falta; se as duas sobram (ex.: sobram 10 e sobram 2), subtraia: (10 − 2) ÷ (5 − 4) = 8.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Resolva: 3x + 10 = 5x − 4. Quanto vale x?",
+     "alternativas": [
+      "1,75",
+      "3",
+      "7",
+      "14"
+     ],
+     "correta": 2,
+     "explicacao": "Tire 3x dos dois lados: 10 = 2x − 4. Some 4: 14 = 2x. Divida por 2: x = 7. Conferindo: 3 × 7 + 10 = 31 e 5 × 7 − 4 = 31. Quem marca 14 esqueceu de dividir por 2; 3 fez 10 − 4 em vez de 10 + 4; 1,75 somou 3x com 5x (14 ÷ 8)."
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Parafusos em caixas",
+     "enunciado": "No almoxarifado de uma obra, os parafusos de um lote serão guardados em caixas. Com 20 parafusos por caixa, sobram 30 parafusos. Com 25 por caixa, faltam 20 parafusos para encher todas as caixas. Quantos parafusos tem o lote?",
+     "passos": [
+      "Chame de <b>c</b> o número de caixas. O lote é o mesmo nas duas arrumações.",
+      "Primeira descrição (sobra soma): lote = <code>20c + 30</code>.",
+      "Segunda descrição (falta subtrai): lote = <code>25c − 20</code>.",
+      "Iguale as duas: <code>20c + 30 = 25c − 20</code>.",
+      "Tire 20c dos dois lados: <code>30 = 5c − 20</code>.",
+      "Some 20 dos dois lados: 50 = 5c. Divida por 5: <b>c = 10</b> caixas.",
+      "A pergunta é o lote, não as caixas: 20 × 10 + 30 = <b>230</b>."
+     ],
+     "resposta": "<b>230 parafusos</b>. Checagem na outra descrição: 25 × 10 − 20 = 230. O 10 (número de caixas) é valor intermediário e costuma estar entre as alternativas."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um encarregado vai distribuir pares de luvas. Se cada operário receber 3 pares, sobram 8. Se cada um receber 4 pares, faltam 4. Quantos pares de luvas há?",
+     "alternativas": [
+      "12",
+      "40",
+      "44",
+      "52"
+     ],
+     "correta": 2,
+     "explicacao": "Com n operários: 3n + 8 = 4n − 4. Tire 3n: 8 = n − 4. Some 4: n = 12 operários. Luvas: 3 × 12 + 8 = 44; na outra descrição, 4 × 12 − 4 = 44. Quem marca 12 respondeu os operários, não as luvas; 52 somou a falta (4 × 12 + 4); 40 misturou os dados (4 × 12 − 8)."
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Rateio: quando o total é o preço",
+     "enunciado": "Uma equipe vai ratear a compra de um nível a laser. Se cada um der 30 reais, faltam 40 reais. Se cada um der 35 reais, sobram 20 reais. Qual é o preço do aparelho?",
+     "passos": [
+      "Chame de <b>n</b> o número de pessoas. Agora o total que não muda é o <b>preço</b>; o que varia é o dinheiro arrecadado.",
+      "Com 30 reais de cada um, falta dinheiro: o preço é <b>maior</b> que o arrecadado. Preço = <code>30n + 40</code>.",
+      "Com 35 reais de cada um, sobra dinheiro: o preço é <b>menor</b> que o arrecadado. Preço = <code>35n − 20</code>.",
+      "Iguale as duas: <code>30n + 40 = 35n − 20</code>.",
+      "Tire 30n dos dois lados: <code>40 = 5n − 20</code>.",
+      "Some 20: 60 = 5n. Divida por 5: <b>n = 12</b> pessoas.",
+      "Volte à pergunta, que é o preço: 30 × 12 + 40 = <b>400</b>."
+     ],
+     "resposta": "<b>400 reais</b>. Checagem: 35 × 12 = 420; 420 − 20 = 400. Repare: aqui a falta somou e a sobra subtraiu. O sinal depende de quem é o total. Pergunte sempre: o total é maior ou menor que a conta que acabei de fazer?"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Amigos vão dividir a conta de um almoço. Se cada um pagar 20 reais, faltam 30 reais. Se cada um pagar 25 reais, sobram 10 reais. Qual é o valor da conta?",
+     "alternativas": [
+      "160 reais",
+      "170 reais",
+      "190 reais",
+      "210 reais"
+     ],
+     "correta": 2,
+     "explicacao": "Conta = 20n + 30 (falta dinheiro, a conta é maior que o arrecadado) e conta = 25n − 10 (sobra dinheiro, a conta é menor). Igualando: 40 = 5n, n = 8 pessoas. Conta: 20 × 8 + 30 = 190; conferindo, 25 × 8 − 10 = 190. Quem marca 160 parou no arrecadado (20 × 8); 210 somou a sobra (200 + 10); 170 somou a sobra no lugar da falta (160 + 10)."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra as duas descrições",
+     "html": "<ul><li><b>Pergunta deslocada:</b> você acha o número de caixas ou de pessoas, mas a questão pede o <b>total</b>. O valor intermediário está nas alternativas.</li><li><b>Segunda pergunta sobre o total:</b> nas provas mais difíceis, pede-se a soma dos algarismos do total ou o algarismo das unidades. Só acerta quem fecha a conta.</li><li><b>Sinal trocado:</b> sobra e falta invertidas levam a número negativo ou quebrado. Se isso acontecer, reveja os sinais.</li></ul><div class=\"callout\">Checagem obrigatória: o total tem de dar o mesmo valor nas <b>duas</b> descrições.</div>"
+    }
+   ]
+  },
+  {
+   "id": "m06-l3",
+   "titulo": "Traduzir o enunciado: quem é o x?",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Dividir 100 com 20 a mais: 70 e 30?",
+     "html": "<p>Divida 100 reais entre Ana e Beto de modo que Ana receba <b>20 reais a mais</b>. Muita gente faz 50 + 20 e responde 70 e 30. Errado: a diferença entre 70 e 30 é 40.</p><svg viewBox=\"0 0 320 110\"><text x=\"28\" y=\"30\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Beto</text><rect x=\"60\" y=\"12\" width=\"120\" height=\"28\" fill=\"none\" stroke=\"currentColor\"/><text x=\"120\" y=\"31\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">x</text><text x=\"28\" y=\"72\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Ana</text><rect x=\"60\" y=\"54\" width=\"120\" height=\"28\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"180\" y=\"54\" width=\"60\" height=\"28\" fill=\"none\" stroke=\"currentColor\"/><text x=\"120\" y=\"73\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">x</text><text x=\"210\" y=\"73\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">20</text><text x=\"160\" y=\"103\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">juntos: 100</text></svg><p>Chame de <b>x</b> a parte de Beto, com quem Ana é comparada. Ana recebe <code>x + 20</code>.</p><div class=\"formula\">x + (x + 20) = 100</div><p>2x = 80, então x = 40. Beto recebe 40 e Ana, 60.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Dicionário: do português para a álgebra",
+     "html": "<p>Montar a equação é traduzir:</p><table><thead><tr><th>no enunciado</th><th>na equação</th></tr></thead><tbody><tr><td>o dobro, o triplo de x</td><td>2x, 3x</td></tr><tr><td>a metade, a terça parte de x</td><td>x/2, x/3</td></tr><tr><td>5 a mais que x; excede x em 5</td><td>x + 5</td></tr><tr><td>5 a menos que x</td><td>x − 5</td></tr><tr><td>três números consecutivos</td><td>x, x + 1, x + 2</td></tr><tr><td>idades daqui a 4 anos</td><td>cada idade + 4</td></tr></tbody></table><div class=\"callout\">A ordem muda tudo: \"o triplo de x, mais 5\" é <code>3x + 5</code>; \"o triplo da soma de x com 5\" é <code>3(x + 5)</code>.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Ana tem 8 reais a menos que o dobro do que Bia tem. Se Bia tem x reais, quanto tem Ana?",
+     "alternativas": [
+      "2(x − 8)",
+      "2x − 8",
+      "8 − 2x",
+      "x/2 − 8"
+     ],
+     "correta": 1,
+     "explicacao": "O dobro de Bia é 2x; \"8 a menos que\" isso é 2x − 8. A expressão 2(x − 8) seria o dobro de \"Bia menos 8\"; 8 − 2x inverte a ordem da subtração; x/2 − 8 usa a metade no lugar do dobro."
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Três equipes, relações encadeadas",
+     "enunciado": "Três equipes assentaram, juntas, 170 m² de piso. A equipe B assentou 20 m² a mais que a equipe A, e a equipe C assentou o triplo da equipe A. Quantos metros quadrados assentaram, juntas, a equipe que mais produziu e a que menos produziu?",
+     "passos": [
+      "B e C são comparadas com A. Então a produção de A é o <b>x</b>.",
+      "Traduza: B = <code>x + 20</code> (20 a mais) e C = <code>3x</code> (o triplo).",
+      "Some as três e iguale ao total: <code>x + (x + 20) + 3x = 170</code>.",
+      "Junte as letras: x + x + 3x = 5x. Fica <code>5x + 20 = 170</code>.",
+      "Tire 20: 5x = 150. Divida por 5: <b>x = 30</b>.",
+      "Volte ao texto: A = 30, B = 50, C = 90. Maior + menor = 90 + 30 = <b>120</b>."
+     ],
+     "resposta": "<b>120 m²</b>. Checagem: 30 + 50 + 90 = 170. O 30 (valor de x) e o 90 (só a maior) são os distratores naturais: a pergunta era a soma das duas."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "A soma de três números inteiros consecutivos é 72. Qual é o maior deles?",
+     "alternativas": [
+      "23",
+      "24",
+      "25",
+      "26"
+     ],
+     "correta": 2,
+     "explicacao": "x + (x + 1) + (x + 2) = 72 → 3x + 3 = 72 → 3x = 69 → x = 23. Os números são 23, 24 e 25; o maior é 25. Atalho: em três consecutivos, o do meio é a soma dividida por 3 (72 ÷ 3 = 24). Quem marca 23 respondeu o x, que é o menor; 24 respondeu o do meio; 26 somou 3 ao x em vez de 2."
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Idades: todo mundo envelhece junto",
+     "enunciado": "Uma mãe tem 26 anos a mais que a filha. Daqui a 4 anos, a soma das idades das duas será 50 anos. Qual é a idade da filha hoje?",
+     "passos": [
+      "A mãe é comparada com a filha. Hoje: filha = <b>x</b>; mãe = <code>x + 26</code>.",
+      "Daqui a 4 anos, <b>as duas</b> ganham 4: filha = <code>x + 4</code>; mãe = x + 26 + 4 = <code>x + 30</code>.",
+      "Some as idades futuras e iguale a 50: <code>(x + 4) + (x + 30) = 50</code>.",
+      "Junte letras e números: <code>2x + 34 = 50</code>.",
+      "Tire 34: 2x = 16. Divida por 2: <b>x = 8</b>."
+     ],
+     "resposta": "<b>8 anos</b> (a mãe tem 34). Checagem: daqui a 4 anos, 12 + 38 = 50. Erro típico: somar os 4 anos só uma vez (2x + 30 = 50 daria 10)."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um mestre de obras comprou 4 trenas iguais, pagou com 5 cédulas de 20 reais e recebeu 12 reais de troco. Quanto custou cada trena?",
+     "alternativas": [
+      "22 reais",
+      "25 reais",
+      "28 reais",
+      "88 reais"
+     ],
+     "correta": 0,
+     "explicacao": "As 5 cédulas de 20 somam 100 reais. O gasto mais o troco dá o valor entregue: 4x + 12 = 100. Tire 12: 4x = 88. Divida por 4: x = 22. Quem marca 88 respondeu o gasto total; 25 dividiu os 100 reais por 4, ignorando o troco; 28 somou o troco em vez de tirar (112 ÷ 4)."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra a tradução",
+     "html": "<ul><li><b>A pergunta final quase nunca é o x.</b> Pede \"o maior mais o menor\", \"a diferença entre os dois\", \"quanto um tem a mais\". Releia a última linha antes de marcar.</li><li><b>Escolha o x certo:</b> aquele com quem os outros são comparados. Evita fração e sinal negativo.</li><li><b>\"A mais\" não é metade mais a diferença:</b> tire a diferença do total, divida o resto e só então devolva a diferença a quem recebe mais.</li><li><b>Idades:</b> o tempo passa para todos; some os anos em cada pessoa.</li></ul><div class=\"callout\">Na prova, anote ao lado: \"x = parte de Beto\". Quem escreve o que é o x não responde a pessoa errada.</div>"
+    }
+   ]
+  },
+  {
+   "id": "m06-l4",
+   "titulo": "Parênteses, frações e desigualdades",
+   "min": 6,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Quanto é 10 − 2(x − 3)?",
+     "html": "<p>Quem responde <code>10 − 2x − 3</code> perdeu a questão. O número colado no parêntese multiplica <b>todos</b> os termos de dentro, com o sinal junto. É o \"chuveirinho\":</p><svg viewBox=\"0 0 320 84\"><text x=\"160\" y=\"46\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\" font-weight=\"bold\">2 ( x + 5 )  =  2x + 10</text><path d=\"M 88 30 Q 100 8 113 30\" fill=\"none\" stroke=\"currentColor\"/><path d=\"M 88 30 Q 115 -6 143 30\" fill=\"none\" stroke=\"currentColor\"/><text x=\"160\" y=\"74\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">2 × x   e   2 × 5</text></svg><ul><li><code>−2(x − 3) = −2x + 6</code> (menos com menos dá mais)</li><li><code>−(x − 3) = −x + 3</code> (o menos troca todos os sinais)</li></ul><p>Então <code>10 − 2(x − 3) = 10 − 2x + 6 = 16 − 2x</code>.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Pontuação: acerto ganha, erro perde",
+     "enunciado": "Numa prova de 20 questões, cada acerto vale 5 pontos e cada erro desconta 2 pontos. Um candidato respondeu todas e fez 65 pontos. Quantas questões ele acertou?",
+     "passos": [
+      "Acertos = <b>x</b>. Como ele respondeu as 20, os erros são <code>20 − x</code>.",
+      "Monte: ganha 5 por acerto e perde 2 por erro. <code>5x − 2(20 − x) = 65</code>.",
+      "Chuveirinho com o sinal: −2 × 20 = −40 e −2 × (−x) = +2x. Fica <code>5x − 40 + 2x = 65</code>.",
+      "Junte as letras: <code>7x − 40 = 65</code>.",
+      "Some 40: 7x = 105. Divida por 7: <b>x = 15</b>."
+     ],
+     "resposta": "<b>15 acertos</b>. Checagem: 15 × 5 = 75; 5 erros × 2 = 10; 75 − 10 = 65. Quem esquece de trocar o sinal chega a 3x = 105 e x = 35, mais acertos do que questões: resposta absurda avisa que há erro de sinal."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Resolva: 3(x − 4) = 2x + 5. Quanto vale x?",
+     "alternativas": [
+      "−7",
+      "3,4",
+      "9",
+      "17"
+     ],
+     "correta": 3,
+     "explicacao": "Chuveirinho: 3x − 12 = 2x + 5. Tire 2x dos dois lados: x − 12 = 5. Some 12: x = 17. Conferindo: 3 × 13 = 39 e 2 × 17 + 5 = 39. Quem marca 9 multiplicou só o x (3x − 4 = 2x + 5); −7 subtraiu o 12 em vez de somar; 3,4 somou 3x com 2x (17 ÷ 5)."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Fração na equação: multiplique tudo pelo MMC",
+     "html": "<p>Fração atrapalha? Elimine. Multiplique <b>todos</b> os termos, dos dois lados, pelo <b>MMC dos denominadores</b>.</p><table><thead><tr><th>passo</th><th>equação</th></tr></thead><tbody><tr><td>início</td><td>x/2 + x/3 = 50</td></tr><tr><td>× 6 em tudo (MMC de 2 e 3)</td><td>3x + 2x = 300</td></tr><tr><td>junte as letras</td><td>5x = 300</td></tr><tr><td>÷ 5</td><td>x = 60</td></tr></tbody></table><div class=\"callout\">Erro clássico: esquecer de multiplicar o termo <b>sem</b> fração (o 50). E denominadores não se somam: x/2 + x/3 não é x/5.</div><p>Conferindo: 30 + 20 = 50.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Fórmula dada no enunciado: depreciação",
+     "enunciado": "O enunciado informa: depreciação anual = (valor de aquisição − valor residual) ÷ vida útil. Uma retroescavadeira foi comprada por 90.000 reais, tem vida útil de 10 anos e depreciação anual de 8.000 reais. Qual é o valor residual?",
+     "passos": [
+      "Você não precisa conhecer a fórmula: a banca dá. Troque as palavras pelos números e chame de <b>x</b> o que falta: <code>(90.000 − x) ÷ 10 = 8.000</code>.",
+      "Desfaça a divisão: multiplique os dois lados por 10. Fica <code>90.000 − x = 80.000</code>.",
+      "Pergunte: que número, tirado de 90.000, deixa 80.000? <b>x = 10.000</b>."
+     ],
+     "resposta": "<b>10.000 reais</b>. Checagem: (90.000 − 10.000) ÷ 10 = 8.000. Os valores 8.000 (depreciação anual) e 80.000 (total depreciado) são intermediários e costumam aparecer nas alternativas."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "A média de 4 medições é 7. Três delas são 6, 7 e 9. Qual é a quarta medição?",
+     "alternativas": [
+      "5,5",
+      "6",
+      "7",
+      "28"
+     ],
+     "correta": 1,
+     "explicacao": "Média é soma ÷ quantidade: (6 + 7 + 9 + x) ÷ 4 = 7. Multiplique os dois lados por 4: 22 + x = 28; então x = 6. Quem marca 28 parou na soma total; 7 supôs que a medição que falta é igual à média; 5,5 dividiu a soma das três conhecidas (22) por 4."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Desigualdade: no máximo, no mínimo",
+     "html": "<p>Às vezes o enunciado dá um limite em vez de uma igualdade:</p><ul><li><b>no máximo</b>, \"não pode passar de\" → <code>≤</code></li><li><b>no mínimo</b>, \"pelo menos\" → <code>≥</code></li></ul><p>Resolva como equação. Táxi com 41 reais no bolso: <code>5 + 3x ≤ 41</code> → <code>3x ≤ 36</code> → <code>x ≤ 12</code>.</p><svg viewBox=\"0 0 320 70\"><line x1=\"20\" y1=\"30\" x2=\"300\" y2=\"30\" stroke=\"currentColor\"/><line x1=\"40\" y1=\"30\" x2=\"220\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"5\"/><circle cx=\"220\" cy=\"30\" r=\"6\" fill=\"currentColor\"/><line x1=\"40\" y1=\"24\" x2=\"40\" y2=\"36\" stroke=\"currentColor\"/><text x=\"40\" y=\"54\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">0</text><text x=\"220\" y=\"54\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">12</text><text x=\"130\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">x ≤ 12</text><text x=\"275\" y=\"54\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">não cabe</text></svg><div class=\"callout\">Única diferença: ao multiplicar ou dividir por número <b>negativo</b>, o sinal vira. <code>−2x &gt; 6</code> → <code>x &lt; −3</code>.</div>"
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar",
+     "html": "<ul><li><b>Balança:</b> mesma operação dos dois lados; desfaça na ordem inversa (em ax + b = c, primeiro o b, depois o a).</li><li><b>Fixo + variável:</b> quantidade = (total − fixo) ÷ preço unitário.</li><li><b>Sobra soma, falta subtrai</b> (itens em caixas); iguale as duas descrições do mesmo total. No rateio de dinheiro, inverte: pergunte se o total é maior ou menor que a conta.</li><li><b>O x</b> é aquele com quem os outros são comparados; \"a mais\" vira +, dobro vira 2x.</li><li><b>Chuveirinho:</b> o de fora multiplica todos os de dentro; o menos troca os sinais.</li><li><b>Fração:</b> multiplique tudo pelo MMC.</li><li><b>Desigualdade:</b> o sinal só vira com negativo.</li></ul><div class=\"callout\"><b>Travou na montagem?</b> Teste as alternativas no enunciado. Se estiverem em ordem crescente ou decrescente, comece pela do meio e veja se precisa subir ou descer. E releia a última linha antes de marcar.</div>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "m06-f1",
+   "frente": "Molde \"valor fixo + variável\": qual é a equação e como achar a quantidade?",
+   "verso": "total = fixo + preço unitário × quantidade. Quantidade = (total − fixo) ÷ preço unitário. Ex.: 5 + 3x = 41 → x = 12."
+  },
+  {
+   "id": "m06-f2",
+   "frente": "Em 3x + 5 = 41, o que se desfaz primeiro?",
+   "verso": "A soma: tire 5 dos dois lados (3x = 36). Só depois divida por 3 (x = 12). Primeiro + e −, depois × e ÷."
+  },
+  {
+   "id": "m06-f3",
+   "frente": "O que significa \"passar para o outro lado\"?",
+   "verso": "Fazer a operação inversa nos dois lados da igualdade: o que soma passa subtraindo, o que multiplica passa dividindo, e vice-versa."
+  },
+  {
+   "id": "m06-f4",
+   "frente": "Sobra e falta com caixas: como escrever o total de itens?",
+   "verso": "Sobra soma: total = itens por caixa × caixas + sobra. Falta subtrai: total = itens por caixa × caixas − falta. Depois iguale as duas. No rateio de dinheiro inverte: se falta dinheiro, o preço é o arrecadado + falta."
+  },
+  {
+   "id": "m06-f5",
+   "frente": "Atalho para \"com 4 por caixa sobram 6; com 5 faltam 2\"?",
+   "verso": "Caixas = (sobra + falta) ÷ (diferença por caixa) = (6 + 2) ÷ (5 − 4) = 8. Total = 4 × 8 + 6 = 38. Se as duas sobrassem (ou as duas faltassem), seria a diferença, não a soma."
+  },
+  {
+   "id": "m06-f6",
+   "frente": "Rateio: \"se cada um der 30, faltam 40; se der 35, sobram 20\". Como montar?",
+   "verso": "O total é o preço: preço = 30n + 40 (falta dinheiro, preço maior) e preço = 35n − 20 (sobra, preço menor). n = 12; preço = 400."
+  },
+  {
+   "id": "m06-f7",
+   "frente": "Como se escrevem dobro, triplo, metade e terça parte de x?",
+   "verso": "2x, 3x, x/2 e x/3."
+  },
+  {
+   "id": "m06-f8",
+   "frente": "Três números consecutivos: como escrever e qual o atalho da soma?",
+   "verso": "x, x + 1 e x + 2; a soma é 3x + 3. Atalho: o número do meio é a soma ÷ 3."
+  },
+  {
+   "id": "m06-f9",
+   "frente": "Ana recebe 20 a mais que Beto e juntos recebem 100. Quanto cada um recebe?",
+   "verso": "Beto = x e Ana = x + 20: 2x + 20 = 100 → x = 40. Beto 40 e Ana 60. Não é 70 e 30 (a diferença seria 40)."
+  },
+  {
+   "id": "m06-f10",
+   "frente": "Problema de idades \"daqui a k anos\": qual é o cuidado?",
+   "verso": "Todas as pessoas ganham k anos. Se hoje são x e x + 26, daqui a 4 anos são x + 4 e x + 30."
+  },
+  {
+   "id": "m06-f11",
+   "frente": "Quanto é 2(x + 5)? E −(x − 3)?",
+   "verso": "2x + 10 e −x + 3. O número de fora multiplica todos os termos de dentro; o sinal de menos troca todos os sinais."
+  },
+  {
+   "id": "m06-f12",
+   "frente": "Como eliminar frações de uma equação?",
+   "verso": "Multiplique todos os termos, dos dois lados, pelo MMC dos denominadores. Ex.: x/2 + x/3 = 50 → 3x + 2x = 300 → x = 60."
+  },
+  {
+   "id": "m06-f13",
+   "frente": "Quando o sinal de uma desigualdade se inverte?",
+   "verso": "Só ao multiplicar ou dividir os dois lados por número negativo. Ex.: −2x &gt; 6 → x &lt; −3. Somar ou subtrair não inverte."
+  },
+  {
+   "id": "m06-f14",
+   "frente": "O que conferir antes de marcar a resposta de um problema de equação?",
+   "verso": "Releia a última linha (pede o x, o total, a soma ou a diferença?) e substitua a resposta no enunciado para ver se fecha."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "m06-q1",
+   "sub": "linguagem algébrica: triplo, diminuído de",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em uma gincana de integração dos servidores da prefeitura, uma participante disse: “Pensei em um número. O triplo desse número, diminuído de 6, é igual a 39”. O número pensado por ela é",
+   "alternativas": [
+    "11",
+    "13",
+    "15",
+    "19",
+    "45"
+   ],
+   "correta": 2,
+   "explicacao": "Traduza a frase em linguagem algébrica. “O triplo desse número” é 3x; “diminuído de 6” vem depois, então a expressão é 3x − 6 (e não 3(x − 6)).<br>1) 3x − 6 = 39.<br>2) Some 6 aos dois membros: 3x = 45.<br>3) Divida por 3: x = 15.<br>Verificação: 3 × 15 = 45 e 45 − 6 = 39. Confere.<br>Distratores: 11 sai de quem subtraiu 6 em vez de somar, (39 − 6) ÷ 3; 13 é 39 ÷ 3, ignorando o 6; 19 é de quem leu “o triplo da diferença”, 3(x − 6) = 39, que dá x − 6 = 13 e x = 19; 45 é parar no valor de 3x, sem dividir por 3."
+  },
+  {
+   "id": "m06-q2",
+   "sub": "linguagem algébrica: metade e terça parte",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "A verba de uma secretaria municipal para pequenos reparos foi usada assim: metade em material, a terça parte em mão de obra, e ainda sobraram R$ 2.000,00. O valor total dessa verba era de",
+   "alternativas": [
+    "R$ 2.500,00",
+    "R$ 4.000,00",
+    "R$ 6.000,00",
+    "R$ 10.000,00",
+    "R$ 12.000,00"
+   ],
+   "correta": 4,
+   "explicacao": "Chame a verba de x. Metade é x/2 e terça parte é x/3.<br>1) Gasto: x/2 + x/3. Com MMC 6: 3x/6 + 2x/6 = 5x/6.<br>2) Sobra: x − 5x/6 = x/6.<br>3) x/6 = 2.000, logo x = 12.000.<br>Verificação: material 6.000, mão de obra 4.000, sobra 2.000; total 12.000. Confere.<br>Distratores: R$ 10.000,00 é o valor gasto (5/6 da verba), não o total; R$ 2.500,00 vem do erro de somar denominadores (x/2 + x/3 = x/5), que deixa 4x/5 = 2.000; R$ 4.000,00 é tratar a sobra como metade da verba; R$ 6.000,00 é tratar a sobra como a terça parte. Lembre: denominadores não se somam."
+  },
+  {
+   "id": "m06-q3",
+   "sub": "números consecutivos",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Três salas vizinhas de uma escola municipal são identificadas por números inteiros consecutivos, e a soma desses três números é 96. O número da sala de maior numeração é",
+   "alternativas": [
+    "30",
+    "31",
+    "32",
+    "33",
+    "34"
+   ],
+   "correta": 3,
+   "explicacao": "Consecutivos andam de 1 em 1: x, x + 1 e x + 2.<br>1) x + (x + 1) + (x + 2) = 96, ou seja, 3x + 3 = 96.<br>2) 3x = 93, logo x = 31.<br>3) Os números são 31, 32 e 33; o maior é 33.<br>Atalho: em três consecutivos, o do meio é a soma ÷ 3 = 32; o maior é 32 + 1 = 33.<br>Distratores: 32 é o número do meio (parar no atalho); 31 é o menor (responder o x); 30 e 34 vêm de quem usou números de 2 em 2 (x, x + 2, x + 4): 3x + 6 = 96 dá 30, 32 e 34. Aqui o enunciado diz apenas “consecutivos”, então o passo é 1."
+  },
+  {
+   "id": "m06-q4",
+   "sub": "problemas de idades",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Hoje, um pai tem 40 anos e o filho dele tem 10 anos. Daqui a alguns anos, a idade do pai será o triplo da idade do filho. Nessa ocasião, a soma das idades dos dois será de",
+   "alternativas": [
+    "45 anos",
+    "50 anos",
+    "55 anos",
+    "60 anos",
+    "70 anos"
+   ],
+   "correta": 3,
+   "explicacao": "Daqui a x anos, os dois envelhecem x anos: o pai terá 40 + x e o filho, 10 + x.<br>1) 40 + x = 3(10 + x) → 40 + x = 30 + 3x.<br>2) 10 = 2x → x = 5.<br>3) Pai com 45, filho com 15 (45 = 3 × 15, confere). Soma: 60 anos.<br>Distratores: 45 anos é só a idade do pai na ocasião; 50 anos é a soma de hoje; 55 anos é somar os 5 anos uma vez só (50 + 5), esquecendo que os dois envelhecem; 70 anos vem de quem tomou a diferença 40 − 30 = 10 como número de anos (50 + 2 × 10). A pergunta final não é o x: é a soma das idades."
+  },
+  {
+   "id": "m06-q5",
+   "sub": "divisão de valores com condição",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um prêmio de R$ 3.600,00 foi dividido entre dois técnicos, de modo que um deles recebeu R$ 400,00 a mais que o outro. O técnico que recebeu mais ficou com",
+   "alternativas": [
+    "R$ 2.200,00",
+    "R$ 2.000,00",
+    "R$ 1.800,00",
+    "R$ 1.600,00",
+    "R$ 1.400,00"
+   ],
+   "correta": 1,
+   "explicacao": "Chame de x o valor do técnico que recebeu menos; o outro recebe x + 400.<br>1) x + (x + 400) = 3.600 → 2x + 400 = 3.600.<br>2) 2x = 3.200 → x = 1.600.<br>3) O que recebeu mais: 1.600 + 400 = R$ 2.000,00.<br>Verificação: 1.600 + 2.000 = 3.600 e a diferença é 400. Confere.<br>Distratores: R$ 2.200,00 e R$ 1.400,00 vêm do erro de partir da metade (1.800) e somar 400 a um e tirar 400 do outro; aí a diferença entre eles seria 800, não 400. R$ 1.800,00 é a metade, que ignora a condição; R$ 1.600,00 é a parte de quem recebeu menos."
+  },
+  {
+   "id": "m06-q6",
+   "sub": "relações encadeadas: excede em, dobro",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Três equipes de uma obra assentaram, juntas, 380 m de meio-fio. O que a segunda equipe assentou excede em 20 m o que a primeira assentou, e a terceira equipe assentou o dobro da primeira. Somando o que assentou a equipe que mais produziu com o que assentou a que menos produziu, obtém-se",
+   "alternativas": [
+    "290 m",
+    "270 m",
+    "200 m",
+    "180 m",
+    "90 m"
+   ],
+   "correta": 1,
+   "explicacao": "Chame de x o que a primeira equipe assentou (é com ela que as outras são comparadas). “Excede em 20” significa 20 a mais.<br>1) Primeira: x; segunda: x + 20; terceira: 2x.<br>2) x + x + 20 + 2x = 380 → 4x = 360 → x = 90.<br>3) Equipes: 90 m, 110 m e 180 m (soma 380, confere).<br>4) A que mais produziu (180) + a que menos produziu (90) = 270 m.<br>Distratores: 90 m é o x, valor intermediário; 180 m é só a maior; 200 m soma a primeira e a segunda; 290 m soma a segunda e a terceira (trocar quem é a menor). A banca quase nunca pergunta o x cru."
+  },
+  {
+   "id": "m06-q7",
+   "sub": "valor fixo + variável (tarifa)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em uma cidade, a corrida de táxi custa R$ 6,00 de bandeirada, valor fixo, mais R$ 3,00 por quilômetro rodado. Se um passageiro pagou R$ 60,00 por uma corrida, a distância percorrida foi de",
+   "alternativas": [
+    "16 km",
+    "18 km",
+    "20 km",
+    "22 km",
+    "54 km"
+   ],
+   "correta": 1,
+   "explicacao": "Total = fixo + valor por km × distância.<br>1) 6 + 3x = 60.<br>2) Tire o fixo: 3x = 54.<br>3) Divida pelo valor do km: x = 18 km.<br>Verificação: 6 + 3 × 18 = 6 + 54 = 60. Confere.<br>Distratores: 20 km é dividir o total por 3 sem tirar a bandeirada; 22 km é somar a bandeirada em vez de tirar, (60 + 6) ÷ 3; 54 km é parar no “total − fixo”, que ainda está em reais; 16 km é vizinho da resposta e falha na checagem (6 + 48 = 54). Regra: primeiro desfaça a soma (tire o fixo), depois desfaça a multiplicação."
+  },
+  {
+   "id": "m06-q8",
+   "sub": "sobra e falta (duas descrições igualadas)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um almoxarife vai distribuir camisetas entre os funcionários de uma obra. Se der 6 camisetas a cada funcionário, sobrarão 14; se der 8 camisetas a cada um, faltarão 10. O número de camisetas disponíveis é",
+   "alternativas": [
+    "12",
+    "26",
+    "72",
+    "86",
+    "96"
+   ],
+   "correta": 3,
+   "explicacao": "O total de camisetas é o mesmo nas duas descrições. Chame de n o número de funcionários.<br>1) Com 6 cada e sobra de 14: total = 6n + 14.<br>2) Com 8 cada e falta de 10: total = 8n − 10.<br>3) 6n + 14 = 8n − 10 → 24 = 2n → n = 12.<br>4) Total: 6 × 12 + 14 = 86 (e 8 × 12 − 10 = 86, confere).<br>Distratores: 12 é o número de funcionários, não de camisetas; 72 e 96 são 6n e 8n, esquecendo a sobra e a falta; 26 vem de trocar o sinal da falta (8n + 10), que dá n = 2 e total 26. Sobra soma, falta subtrai."
+  },
+  {
+   "id": "m06-q9",
+   "sub": "sobra e falta: rateio de preço",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Os colegas de um setor vão dividir igualmente o preço de um presente. Se cada um der R$ 25,00, faltarão R$ 40,00; se cada um der R$ 30,00, sobrarão R$ 35,00. O preço do presente é",
+   "alternativas": [
+    "R$ 335,00",
+    "R$ 375,00",
+    "R$ 415,00",
+    "R$ 450,00",
+    "R$ 485,00"
+   ],
+   "correta": 2,
+   "explicacao": "Aqui o total fixo é o preço; o que varia é o arrecadado. Chame de n o número de colegas.<br>1) Arrecadando 25n faltam 40: preço = 25n + 40.<br>2) Arrecadando 30n sobram 35: preço = 30n − 35.<br>3) 25n + 40 = 30n − 35 → 75 = 5n → n = 15.<br>4) Preço: 25 × 15 + 40 = 415 (e 30 × 15 − 35 = 415, confere).<br>Distratores: R$ 375,00 e R$ 450,00 são só o arrecadado (25n e 30n); R$ 335,00 inverte o sinal da falta (375 − 40); R$ 485,00 inverte o da sobra (450 + 35). Neste molde, “falta” se soma ao arrecadado e “sobra” se subtrai."
+  },
+  {
+   "id": "m06-q10",
+   "sub": "fração de um total desconhecido",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Dos funcionários de uma obra, 2/5 são pedreiros, 1/4 são serventes e os 63 restantes exercem outras funções. Na semana seguinte, foram contratados mais 9 serventes, e ninguém saiu. Após essa contratação, o número de pedreiros passou a superar o de serventes em",
+   "alternativas": [
+    "9",
+    "18",
+    "27",
+    "36",
+    "45"
+   ],
+   "correta": 1,
+   "explicacao": "Chame de x o total de funcionários antes da contratação.<br>1) x − 2x/5 − x/4 = 63. MMC 20: 20x − 8x − 5x = 1.260 → 7x = 1.260 → x = 180.<br>2) Pedreiros: 2/5 de 180 = 72. Serventes: 1/4 de 180 = 45. Outros: 63 (72 + 45 + 63 = 180, confere).<br>3) Depois da contratação: serventes = 45 + 9 = 54.<br>4) Diferença: 72 − 54 = 18.<br>Distratores: 27 é a diferença antes da contratação (72 − 45); 36 é somar os 9 aos pedreiros em vez dos serventes (81 − 45); 45 é o número inicial de serventes; 9 é só o número de contratados. Multiplique todos os termos pelo MMC, inclusive o 63."
+  },
+  {
+   "id": "m06-q11",
+   "sub": "resolução com parênteses",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Ao montar o orçamento de uma reforma, um técnico chegou à equação 3(x + 4) − 2(x − 6) = 40, em que x é o número de metros de rodapé a instalar. O número de metros de rodapé é",
+   "alternativas": [
+    "16",
+    "22",
+    "24",
+    "34",
+    "40"
+   ],
+   "correta": 0,
+   "explicacao": "Primeiro elimine os parênteses pela distributiva, cuidando do sinal de menos.<br>1) 3(x + 4) = 3x + 12.<br>2) −2(x − 6) = −2x + 12 (menos com menos dá mais).<br>3) 3x + 12 − 2x + 12 = 40 → x + 24 = 40 → x = 16.<br>Verificação: 3 × 20 − 2 × 10 = 60 − 20 = 40. Confere.<br>Distratores: 40 vem de escrever −2(x − 6) = −2x − 12, que cancela os 12; 34 vem de −2x − 6 (esquecer de multiplicar o 6 e errar o sinal); 22 vem de −2x + 6 (multiplicar o 2 só pelo x); 24 vem de 3x + 4 (multiplicar o 3 só pelo x). O fator de fora multiplica todos os termos de dentro."
+  },
+  {
+   "id": "m06-q12",
+   "sub": "linguagem algébrica com frações",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em um canteiro de obras, a terça parte dos tijolos de um lote, mais 120 tijolos, é igual à metade dos tijolos desse lote, menos 30 tijolos. O número de tijolos do lote é",
+   "alternativas": [
+    "150",
+    "540",
+    "720",
+    "900",
+    "1.080"
+   ],
+   "correta": 3,
+   "explicacao": "Chame de x o número de tijolos do lote.<br>1) Tradução: x/3 + 120 = x/2 − 30.<br>2) Junte os números de um lado e as frações do outro: 120 + 30 = x/2 − x/3.<br>3) x/2 − x/3 = 3x/6 − 2x/6 = x/6. Então x/6 = 150.<br>4) x = 900.<br>Verificação: 300 + 120 = 420 e 450 − 30 = 420. Confere.<br>Distratores: 150 é parar em x/6; 540 vem de fazer 120 − 30 = 90 (errar o sinal ao passar o 30) e 90 × 6; 720 vem de usar só o 120 (120 × 6); 1.080 vem de somar o 30 duas vezes (180 × 6). Ao trocar um termo de membro, o sinal muda."
+  },
+  {
+   "id": "m06-q13",
+   "sub": "dinheiro: troco",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um mestre de obras comprou 6 sacos de argamassa, todos de mesmo preço, e um balde de R$ 15,00. Pagou com três cédulas de R$ 50,00 e recebeu R$ 9,00 de troco. O preço de cada saco de argamassa foi de",
+   "alternativas": [
+    "R$ 21,00",
+    "R$ 22,50",
+    "R$ 23,50",
+    "R$ 24,00",
+    "R$ 26,00"
+   ],
+   "correta": 0,
+   "explicacao": "Valor entregue = gasto + troco.<br>1) Entregou 3 × 50 = 150 reais.<br>2) Gastou 150 − 9 = 141 reais.<br>3) Tire o balde: 141 − 15 = 126 reais pelos 6 sacos.<br>4) Cada saco: 126 ÷ 6 = R$ 21,00.<br>Verificação: 6 × 21 + 15 + 9 = 126 + 24 = 150. Confere.<br>Distratores: R$ 22,50 esquece o troco, (150 − 15) ÷ 6; R$ 23,50 esquece o balde, (150 − 9) ÷ 6; R$ 24,00 soma o troco em vez de subtrair; R$ 26,00 soma o balde em vez de subtrair. Escreva a equação 6p + 15 + 9 = 150 e o sinal de cada parcela fica claro."
+  },
+  {
+   "id": "m06-q14",
+   "sub": "dinheiro: cédulas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um servidor pagou uma conta de R$ 230,00 usando exatamente 14 cédulas, todas de R$ 10,00 ou de R$ 20,00, sem receber troco. A quantidade de cédulas de R$ 20,00 que ele usou foi",
+   "alternativas": [
+    "4",
+    "5",
+    "7",
+    "9",
+    "11"
+   ],
+   "correta": 3,
+   "explicacao": "Use uma só incógnita: x cédulas de 20 e, portanto, 14 − x cédulas de 10.<br>1) 20x + 10(14 − x) = 230.<br>2) 20x + 140 − 10x = 230 → 10x = 90 → x = 9.<br>3) São 9 de 20 e 5 de 10.<br>Verificação: 9 × 20 + 5 × 10 = 180 + 50 = 230, com 14 cédulas. Confere.<br>Atalho: se fossem 14 de 10, dariam 140; faltam 90, e cada troca de uma de 10 por uma de 20 acrescenta 10; logo 9 trocas.<br>Distratores: 5 é a quantidade de cédulas de 10 (responder a outra parte); 4 é a diferença 9 − 5; 7 é metade das cédulas; 11 vem de 230 ÷ 20 ≈ 11,5, ignorando as cédulas de 10."
+  },
+  {
+   "id": "m06-q15",
+   "sub": "problemas de idades",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Há 4 anos, a idade de Ana era o dobro da idade de Bia. Daqui a 6 anos, a soma das idades das duas será 59 anos. A idade atual de Ana é de",
+   "alternativas": [
+    "17 anos",
+    "26 anos",
+    "30 anos",
+    "34 anos",
+    "36 anos"
+   ],
+   "correta": 2,
+   "explicacao": "Chame de b a idade atual de Bia e de a a de Ana.<br>1) Há 4 anos: a − 4 = 2(b − 4) → a − 4 = 2b − 8 → a = 2b − 4.<br>2) Daqui a 6 anos, as duas envelhecem 6: (a + 6) + (b + 6) = 59 → a + b = 47.<br>3) Substitua: (2b − 4) + b = 47 → 3b = 51 → b = 17.<br>4) a = 2 × 17 − 4 = 30 anos.<br>Verificação: há 4 anos, 26 e 13 (dobro); daqui a 6 anos, 36 + 23 = 59. Confere.<br>Distratores: 34 anos vem de somar os 6 anos uma vez só (a + b + 6 = 59); 17 anos é a idade de Bia; 26 anos é a idade de Ana há 4 anos; 36 anos é a idade de Ana daqui a 6 anos. Cada pessoa envelhece os mesmos anos."
+  },
+  {
+   "id": "m06-q16",
+   "sub": "se cada um tivesse k a mais",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Cinco sacos de areia têm a mesma massa. Se cada saco tivesse 10 kg a mais, os cinco, juntos, teriam 0,2 tonelada. A massa de cada saco é de",
+   "alternativas": [
+    "30 kg",
+    "38 kg",
+    "40 kg",
+    "42 kg",
+    "50 kg"
+   ],
+   "correta": 0,
+   "explicacao": "Primeiro converta: 0,2 t = 0,2 × 1.000 kg = 200 kg. Chame de x a massa de cada saco.<br>1) Cada saco “aumentado” teria x + 10; os cinco: 5(x + 10) = 200.<br>2) x + 10 = 200 ÷ 5 = 40.<br>3) x = 40 − 10 = 30 kg.<br>Verificação: 5 × 40 = 200 kg = 0,2 t. Confere.<br>Distratores: 40 kg é parar no x + 10; 38 kg vem de somar os 10 kg uma vez só (5x + 10 = 200), quando cada um dos cinco sacos ganharia 10 kg; 42 kg vem de somar 10 ao total em vez de tirar; 50 kg vem de somar os 10 kg em vez de subtrair (40 + 10)."
+  },
+  {
+   "id": "m06-q17",
+   "sub": "compra mista: parte conhecida",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um motorista da prefeitura abasteceu um carro flex com 12 litros de etanol, a R$ 4,50 o litro, e completou com gasolina, a R$ 6,00 o litro. Se pagou R$ 228,00 no total, a quantidade total de combustível colocada foi de",
+   "alternativas": [
+    "17 L",
+    "29 L",
+    "38 L",
+    "41 L",
+    "47 L"
+   ],
+   "correta": 3,
+   "explicacao": "A parte conhecida (etanol) funciona como valor fixo.<br>1) Etanol: 12 × 4,50 = 54 reais.<br>2) Gasolina: 228 − 54 = 174 reais.<br>3) Litros de gasolina: 174 ÷ 6 = 29 L.<br>4) Total: 12 + 29 = 41 L.<br>Verificação: 54 + 29 × 6 = 54 + 174 = 228. Confere.<br>Distratores: 29 L é só a gasolina (a pergunta é o total); 38 L é dividir o total pago pelo preço da gasolina, ignorando o etanol; 47 L soma o valor do etanol em vez de subtrair, (228 + 54) ÷ 6; 17 L subtrai os litros de etanol em vez de somar (29 − 12)."
+  },
+  {
+   "id": "m06-q18",
+   "sub": "números pares consecutivos; soma dos algarismos",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "As cinco casas de um lado de um quarteirão de Guaratinguetá têm números pares consecutivos, e a soma desses cinco números é 470. A soma dos algarismos do maior desses números é",
+   "alternativas": [
+    "17",
+    "15",
+    "13",
+    "11",
+    "9"
+   ],
+   "correta": 0,
+   "explicacao": "Pares consecutivos andam de 2 em 2: x, x + 2, x + 4, x + 6 e x + 8.<br>1) 5x + 20 = 470 → 5x = 450 → x = 90.<br>2) Números: 90, 92, 94, 96 e 98 (soma 470, confere).<br>3) Maior: 98; soma dos algarismos: 9 + 8 = 17.<br>Atalho: o do meio é 470 ÷ 5 = 94; o maior está duas casas pares acima, 94 + 4 = 98.<br>Distratores: 13 vem de parar no número do meio (94); 9 vem do menor (90); 15 e 11 vêm de quem usou passo 1 (x, x + 1, …, x + 4): 5x + 10 = 470 dá 92 a 96, com maior 96 (soma 15) e menor 92 (soma 11). Leia com atenção “pares consecutivos”."
+  },
+  {
+   "id": "m06-q19",
+   "sub": "sobra e falta com segunda pergunta",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Em um depósito, blocos de concreto serão empilhados em paletes. Colocando 45 blocos em cada palete, sobram 25 blocos. Usando o mesmo número de paletes, mas com 50 blocos em cada um, faltam 15 blocos para completar o último palete. A menor quantidade de blocos que deve ser acrescentada ao total para que todos possam ser distribuídos em paletes de 60 blocos, sem sobra, é",
+   "alternativas": [
+    "45",
+    "35",
+    "25",
+    "15",
+    "5"
+   ],
+   "correta": 1,
+   "explicacao": "Primeiro ache o total de blocos; depois responda à segunda pergunta.<br>1) Com p paletes: total = 45p + 25 = 50p − 15.<br>2) 40 = 5p → p = 8.<br>3) Total: 45 × 8 + 25 = 385 (e 50 × 8 − 15 = 385, confere).<br>4) 385 ÷ 60 = 6, resto 25. O próximo múltiplo de 60 é 420.<br>5) Faltam 420 − 385 = 35 blocos.<br>Distratores: 25 é o resto da divisão por 60 (o que sobra, não o que falta); 15 é a falta citada no enunciado, que vale para paletes de 50; 45 vem de 60 − 15, usando esse 15 no lugar do resto; 5 leva a 390, que não é múltiplo de 60. A banca costuma fazer essa segunda pergunta depois do total."
+  },
+  {
+   "id": "m06-q20",
+   "sub": "equação com frações: fração do volume",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um reservatório estava com 3/4 de sua capacidade. Foi retirado 1/3 do volume de água que havia nele e, em seguida, foram adicionados 180 litros; com isso, o reservatório ficou com 2/3 de sua capacidade. A capacidade desse reservatório é de",
+   "alternativas": [
+    "360 L",
+    "540 L",
+    "720 L",
+    "810 L",
+    "1.080 L"
+   ],
+   "correta": 4,
+   "explicacao": "Chame a capacidade de C. Atenção: o 1/3 é do volume que havia (3/4 de C), não da capacidade.<br>1) Retirar 1/3 deixa 2/3 do volume: 2/3 × 3/4 C = C/2.<br>2) C/2 + 180 = 2C/3.<br>3) 2C/3 − C/2 = 4C/6 − 3C/6 = C/6. Então C/6 = 180 → C = 1.080 L.<br>Verificação: 3/4 de 1.080 = 810; tira 270, ficam 540; soma 180, ficam 720 = 2/3 de 1.080. Confere.<br>Distratores: 720 L aparece de dois jeitos, como volume final e como resultado de quem tirou 1/3 da capacidade (3/4 − 1/3 = 5/12; 2/3 − 5/12 = 1/4; C/4 = 180); 810 L é o volume inicial; 540 L é o volume após a retirada; 360 L é tomar os 180 L como metade da capacidade."
+  },
+  {
+   "id": "m06-q21",
+   "sub": "dinheiro e troco",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "O almoxarifado da prefeitura comprou 6 galões de tinta para a pintura de uma escola, todos pelo mesmo preço. O pagamento foi feito com 3 cédulas de R$ 100,00, e o troco recebido foi de R$ 48,00. O preço de cada galão foi de",
+   "alternativas": [
+    "R$ 50,00",
+    "R$ 58,00",
+    "R$ 42,00",
+    "R$ 8,00",
+    "R$ 252,00"
+   ],
+   "correta": 2,
+   "explicacao": "Monte a equação do troco: preço × quantidade + troco = valor entregue.<br>1) Valor entregue: 3 × 100 = 300 reais.<br>2) 6p + 48 = 300.<br>3) Tire o troco dos dois lados: 6p = 252.<br>4) Divida por 6: p = 42. Cada galão custou R$ 42,00.<br>Verificação: 6 × 42 = 252; 252 + 48 = 300.<br>Erros que viram alternativas: R$ 50,00 vem de dividir 300 por 6 sem tirar o troco; R$ 58,00 vem de somar o troco (348 ÷ 6); R$ 8,00 é o troco dividido por 6; R$ 252,00 é o gasto total, valor intermediário em que o candidato para antes de dividir pela quantidade."
+  },
+  {
+   "id": "m06-q22",
+   "sub": "cédulas de dois valores",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No caixa do setor de taxas da prefeitura havia apenas cédulas de R$ 20,00 e de R$ 50,00, num total de 30 cédulas e R$ 1.080,00. O valor total das cédulas de R$ 20,00 era de",
+   "alternativas": [
+    "R$ 280,00",
+    "R$ 800,00",
+    "R$ 480,00",
+    "R$ 320,00",
+    "R$ 700,00"
+   ],
+   "correta": 0,
+   "explicacao": "Use uma só incógnita. Seja x o número de cédulas de 50; as de 20 são 30 − x.<br>1) Valor: 50x + 20(30 − x) = 1.080.<br>2) Distributiva: 50x + 600 − 20x = 1.080.<br>3) Reduza: 30x = 480, logo x = 16 cédulas de 50.<br>4) Cédulas de 20: 30 − 16 = 14, que valem 14 × 20 = R$ 280,00.<br>Verificação: 800 + 280 = 1.080 e 16 + 14 = 30.<br>A pergunta final não é o x. Por isso aparecem: R$ 800,00 (valor das cédulas de 50); R$ 480,00 (o 30x, conta intermediária); R$ 320,00 (16 × 20, quem troca as quantidades e multiplica as 16 cédulas por 20); R$ 700,00 (14 × 50, a mesma troca no outro sentido)."
+  },
+  {
+   "id": "m06-q23",
+   "sub": "divisão com condição",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma verba de R$ 18.000,00 para pequenos reparos será dividida entre duas escolas municipais, de modo que a Escola Norte receba R$ 2.400,00 a mais que a Escola Sul. A Escola Norte receberá",
+   "alternativas": [
+    "R$ 11.400,00",
+    "R$ 7.800,00",
+    "R$ 15.600,00",
+    "R$ 10.200,00",
+    "R$ 6.600,00"
+   ],
+   "correta": 3,
+   "explicacao": "Chame de x a parte da Escola Sul (a menor); a Norte recebe x + 2.400.<br>1) x + (x + 2.400) = 18.000.<br>2) 2x = 15.600, logo x = 7.800 (Escola Sul).<br>3) Escola Norte: 7.800 + 2.400 = R$ 10.200,00.<br>Verificação: 10.200 + 7.800 = 18.000 e 10.200 − 7.800 = 2.400.<br>Erro clássico: dividir ao meio e somar a diferença inteira (9.000 + 2.400 = 11.400). Assim a Sul ficaria com 6.600 e a diferença entre as escolas seria 4.800, o dobro da pedida. As outras alternativas são valores intermediários: R$ 7.800,00 é a parte da Sul e R$ 15.600,00 é o 2x, antes de dividir por 2."
+  },
+  {
+   "id": "m06-q24",
+   "sub": "divisão com condições encadeadas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um prêmio de R$ 6.200,00 será dividido entre três fiscais de obras. O segundo receberá o dobro do primeiro, e o terceiro receberá R$ 300,00 a menos que o segundo. O terceiro fiscal receberá",
+   "alternativas": [
+    "R$ 2.600,00",
+    "R$ 2.300,00",
+    "R$ 1.300,00",
+    "R$ 2.180,00",
+    "R$ 2.060,00"
+   ],
+   "correta": 1,
+   "explicacao": "Escolha como x quem serve de comparação: o primeiro fiscal.<br>1) Primeiro: x; segundo: 2x; terceiro: 2x − 300.<br>2) x + 2x + 2x − 300 = 6.200.<br>3) 5x = 6.500, logo x = 1.300.<br>4) Segundo: 2.600; terceiro: 2.600 − 300 = R$ 2.300,00.<br>Verificação: 1.300 + 2.600 + 2.300 = 6.200.<br>Distratores: R$ 1.300,00 é o x (parar na incógnita); R$ 2.600,00 é o segundo fiscal. R$ 2.180,00 vem de esquecer o −300 na equação (5x = 6.200, x = 1.240) e só depois aplicá-lo (2.480 − 300). R$ 2.060,00 vem de trocar o sinal ao passar o 300 (5x = 5.900, x = 1.180, terceiro 2.360 − 300)."
+  },
+  {
+   "id": "m06-q25",
+   "sub": "pontuação com acerto e erro",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na prova de um processo seletivo de estagiários da prefeitura, com 40 questões, cada acerto vale 3 pontos e cada erro desconta 1 ponto. Um candidato respondeu a todas as questões e fez 80 pontos. O número de questões que ele errou foi",
+   "alternativas": [
+    "20 questões",
+    "30 questões",
+    "40 questões",
+    "15 questões",
+    "10 questões"
+   ],
+   "correta": 4,
+   "explicacao": "Seja x o número de acertos; os erros são 40 − x.<br>1) Pontos: 3x − 1 · (40 − x) = 80.<br>2) Abra o parêntese trocando os sinais: 3x − 40 + x = 80.<br>3) 4x = 120, logo x = 30 acertos.<br>4) Erros: 40 − 30 = 10 questões.<br>Verificação: 30 × 3 = 90; 90 − 10 = 80.<br>Erros que levam às alternativas: 30 questões é o número de acertos (a incógnita, não a pergunta). 20 questões vem de somar os erros em vez de descontá-los: 3x + (40 − x) = 80 dá 2x = 40. 40 questões é o total da prova. Se você travar na montagem, teste as alternativas: com 10 erros há 30 acertos e 90 − 10 = 80, que confere; com 20 erros daria 60 − 20 = 40. 15 questões não sai de nenhuma conta; descarte pela checagem: 25 acertos × 3 = 75 − 15 = 60, não 80."
+  },
+  {
+   "id": "m06-q26",
+   "sub": "média com valor faltante",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um fiscal de posturas vistoriou 12 imóveis na segunda-feira, 9 na terça, 14 na quarta e 10 na quinta. A meta da semana é uma média de 12 vistorias por dia nos 5 dias úteis. Para cumprir exatamente a meta, na sexta-feira ele deverá vistoriar",
+   "alternativas": [
+    "15 imóveis",
+    "12 imóveis",
+    "3 imóveis",
+    "16 imóveis",
+    "18 imóveis"
+   ],
+   "correta": 0,
+   "explicacao": "Média = soma ÷ quantidade. Trabalhe sempre com a soma.<br>1) Soma exigida para média 12 em 5 dias: 5 × 12 = 60.<br>2) Soma já feita: 12 + 9 + 14 + 10 = 45.<br>3) Sexta-feira: x tal que (45 + x) ÷ 5 = 12, ou seja, 45 + x = 60, logo x = 15.<br>Verificação: (45 + 15) ÷ 5 = 60 ÷ 5 = 12.<br>Distratores: 12 imóveis é repetir a média, como se bastasse fazer a média num dia para atingi-la na semana; 3 imóveis vem de usar 4 dias em vez de 5 (4 × 12 = 48; 48 − 45 = 3); 16 e 18 são valores vizinhos, de quem erra a soma dos quatro dias."
+  },
+  {
+   "id": "m06-q27",
+   "sub": "inequação: comparação de planos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para alugar uma retroescavadeira, a empresa Alfa cobra R$ 400,00 de taxa fixa mais R$ 150,00 por hora, e a empresa Beta cobra R$ 250,00 por hora, sem taxa. O menor número inteiro de horas para o qual o aluguel na Alfa fica mais barato que na Beta é",
+   "alternativas": [
+    "4 horas",
+    "3 horas",
+    "5 horas",
+    "2 horas",
+    "6 horas"
+   ],
+   "correta": 2,
+   "explicacao": "Escreva o custo de cada empresa e compare.<br>1) Alfa: 400 + 150h. Beta: 250h.<br>2) Alfa mais barata: 400 + 150h menor que 250h.<br>3) Subtraia 150h dos dois lados: 400 menor que 100h, logo h maior que 4.<br>4) O menor inteiro maior que 4 é 5 horas.<br>Verificação: com 5 h, Alfa = 400 + 750 = 1.150 e Beta = 1.250 (Alfa mais barata). Com 4 h, as duas custam 1.000: é empate, não fica mais barata; por isso 4 horas está errada (é a resposta de quem resolve a igualdade e esquece a desigualdade estrita).<br>Outros distratores: 3 horas vem de dividir 400 por 150 (2,67) e arredondar; 2 horas vem de dividir 400 por 250 (1,6) e arredondar. Aqui não há inversão de sinal: só se subtraiu o mesmo termo dos dois lados."
+  },
+  {
+   "id": "m06-q28",
+   "sub": "sobra e falta com segunda pergunta",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Ao distribuir capacetes entre as equipes de uma obra pública, o almoxarife percebeu que, dando 8 capacetes a cada equipe, sobrariam 14; dando 10 a cada equipe, faltariam 6. Para que cada equipe receba 12 capacetes, o número mínimo de capacetes que ainda precisam ser comprados é",
+   "alternativas": [
+    "20",
+    "6",
+    "2",
+    "26",
+    "34"
+   ],
+   "correta": 3,
+   "explicacao": "O total de capacetes é o mesmo nas duas descrições; iguale-as.<br>1) Seja e o número de equipes. Total = 8e + 14 = 10e − 6.<br>2) Passe 8e para a direita e −6 para a esquerda: 14 + 6 = 10e − 8e, logo 20 = 2e e e = 10 equipes.<br>3) Total de capacetes: 8 × 10 + 14 = 94 (confira: 10 × 10 − 6 = 94).<br>4) Necessário com 12 por equipe: 12 × 10 = 120.<br>5) Falta comprar: 120 − 94 = 26.<br>Distratores: 20 é o 2e da conta (ou quem supõe 100 capacetes); 6 é a falta da segunda descrição, não da nova; 2 vem de subtrair sobra e falta (14 − 6 = 8, e = 4, total 46, 48 − 46) em vez de somá-las; 34 vem de errar o sinal no total (8 × 10 + 6 = 86 e 120 − 86)."
+  },
+  {
+   "id": "m06-q29",
+   "sub": "sobra e falta: rateio de preço",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Os servidores de uma secretaria fizeram uma vaquinha para comprar uma placa comemorativa. Se cada um der R$ 20,00, faltarão R$ 30,00; se cada um der R$ 24,00, sobrarão R$ 18,00. O preço da placa é",
+   "alternativas": [
+    "R$ 240,00",
+    "R$ 270,00",
+    "R$ 288,00",
+    "R$ 210,00",
+    "R$ 306,00"
+   ],
+   "correta": 1,
+   "explicacao": "Aqui o total fixo é o preço da placa. Com 20 por pessoa falta dinheiro, então o preço é o arrecadado MAIS 30; com 24 sobra, então o preço é o arrecadado MENOS 18.<br>1) Seja n o número de servidores: 20n + 30 = 24n − 18.<br>2) 30 + 18 = 24n − 20n, logo 48 = 4n e n = 12.<br>3) Preço: 20 × 12 + 30 = 270 (confira: 24 × 12 − 18 = 270).<br>Distratores: R$ 240,00 e R$ 288,00 são os valores arrecadados (20 × 12 e 24 × 12), sem ajustar falta e sobra; R$ 210,00 e R$ 306,00 vêm de trocar os sinais (240 − 30 e 288 + 18). Checagem pelas alternativas: só R$ 270,00 dá o mesmo n nas duas condições ((270 − 30) ÷ 20 = 12 e (270 + 18) ÷ 24 = 12)."
+  },
+  {
+   "id": "m06-q30",
+   "sub": "frações de um total (dados descritos em texto)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "A planilha de orçamento da reforma de uma unidade de saúde de Guaratinguetá distribui o valor total da obra assim: estrutura, 2/5 do total; instalações, 1/4 do total; acabamento, 1/6 do total; administração e imprevistos, os R$ 110.000,00 restantes. A verba destinada à estrutura supera a destinada às instalações em",
+   "alternativas": [
+    "R$ 600.000,00",
+    "R$ 240.000,00",
+    "R$ 150.000,00",
+    "R$ 140.000,00",
+    "R$ 90.000,00"
+   ],
+   "correta": 4,
+   "explicacao": "Seja x o valor total. Some as frações e iguale o restante.<br>1) MMC de 5, 4 e 6 = 60: 2/5 = 24/60; 1/4 = 15/60; 1/6 = 10/60.<br>2) Soma das três partes: 49/60 de x. Restante: 11/60 de x.<br>3) 11x/60 = 110.000, logo x = 110.000 × 60 ÷ 11 = 600.000.<br>4) Estrutura: 2/5 de 600.000 = 240.000. Instalações: 1/4 de 600.000 = 150.000.<br>5) Diferença: 240.000 − 150.000 = R$ 90.000,00.<br>Atalho: 2/5 − 1/4 = 3/20, e 3/20 de 600.000 = 90.000.<br>Distratores: R$ 600.000,00 é o total (parar no x); R$ 240.000,00 e R$ 150.000,00 são as duas parcelas, valores intermediários; R$ 140.000,00 é estrutura menos acabamento (100.000), comparação com a linha errada da planilha."
+  },
+  {
+   "id": "m06-q31",
+   "sub": "progressão de passo fixo",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na obra de uma galeria de drenagem, as estacas de marcação foram cravadas de 4 em 4 metros: a primeira no metro 7, a segunda no metro 11, e assim por diante, até a última, no metro 207. O número de estacas cravadas foi",
+   "alternativas": [
+    "50",
+    "52",
+    "49",
+    "51",
+    "53"
+   ],
+   "correta": 3,
+   "explicacao": "Numa sequência de passo fixo: posição = (último − primeiro) ÷ passo + 1.<br>1) Distância entre a primeira e a última estaca: 207 − 7 = 200 m.<br>2) Número de intervalos de 4 m: 200 ÷ 4 = 50.<br>3) Estacas = intervalos + 1 = 51 (é o erro de \"poste e cerca\": 50 vãos têm 51 postes nas pontas).<br>Verificação pela equação: 7 + (n − 1) × 4 = 207, logo (n − 1) × 4 = 200, n − 1 = 50 e n = 51.<br>Distratores: 50 é o número de intervalos (esquecer o +1); 52 soma 2 por engano (conta as duas pontas de novo); 49 subtrai 1 em vez de somar; 53 é vizinho. A banca costuma pôr alternativas em sequência justamente para punir o erro de ±1."
+  },
+  {
+   "id": "m06-q32",
+   "sub": "problema de idades",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Hoje, um engenheiro da prefeitura tem 34 anos e o estagiário que ele supervisiona tem 19 anos. Houve uma época em que a idade do engenheiro era o dobro da idade do estagiário. Nessa época, o engenheiro tinha",
+   "alternativas": [
+    "30 anos",
+    "15 anos",
+    "4 anos",
+    "38 anos",
+    "34 anos"
+   ],
+   "correta": 0,
+   "explicacao": "No passado, as DUAS idades diminuem a mesma quantidade x de anos.<br>1) Há x anos: engenheiro 34 − x; estagiário 19 − x.<br>2) Condição: 34 − x = 2(19 − x).<br>3) Distributiva: 34 − x = 38 − 2x.<br>4) Passe −2x para a esquerda e 34 para a direita: 2x − x = 38 − 34, logo x = 4.<br>5) Engenheiro naquela época: 34 − 4 = 30 anos (estagiário: 15; 30 é o dobro de 15, confere).<br>Atalho: a diferença de idades (15 anos) é constante; quando um é o dobro do outro, o menor tem exatamente a diferença, 15, e o maior tem 30.<br>Distratores: 4 anos é o x (há quantos anos), não a idade; 15 anos é a idade do estagiário; 38 anos vem de dobrar a idade atual do estagiário sem descontar o tempo; 34 anos vem de descontar o tempo só do estagiário (34 = 2(19 − x), x = 2) e manter a idade atual do engenheiro, esquecendo que os dois envelhecem juntos."
+  },
+  {
+   "id": "m06-q33",
+   "sub": "números consecutivos",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Num loteamento fiscalizado pela prefeitura, três lotes vizinhos do lado par de uma rua têm números pares consecutivos, cuja soma é 222. O maior desses três números é",
+   "alternativas": [
+    "74",
+    "72",
+    "76",
+    "75",
+    "78"
+   ],
+   "correta": 2,
+   "explicacao": "Pares consecutivos andam de 2 em 2: x, x + 2 e x + 4.<br>1) x + (x + 2) + (x + 4) = 222.<br>2) 3x + 6 = 222, logo 3x = 216 e x = 72.<br>3) Números: 72, 74 e 76. O maior é 76.<br>Atalho: o do meio é a soma ÷ 3 = 74; somando 2, o maior é 76.<br>Verificação: 72 + 74 + 76 = 222.<br>Distratores: 74 é o número do meio e 72 é o menor (valores intermediários; a pergunta pede o maior). 75 vem de usar consecutivos comuns (x, x + 1, x + 2: 73, 74 e 75), esquecendo que no lado par a numeração pula de 2 em 2. 78 vem de somar 4 ao número do meio."
+  },
+  {
+   "id": "m06-q34",
+   "sub": "equação com frações (terça e quarta parte)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Numa obra de rede de esgoto, a equipe Leste já executou a terça parte da extensão total e a equipe Oeste, a quarta parte. A equipe Leste executou 50 m a mais que a Oeste. A extensão que ainda falta executar é",
+   "alternativas": [
+    "350 m",
+    "600 m",
+    "200 m",
+    "150 m",
+    "250 m"
+   ],
+   "correta": 4,
+   "explicacao": "Seja x a extensão total.<br>1) Leste: x/3; Oeste: x/4. Condição: x/3 − x/4 = 50.<br>2) Multiplique TODOS os termos pelo MMC 12: 4x − 3x = 600, logo x = 600 m.<br>3) Leste: 600 ÷ 3 = 200 m; Oeste: 600 ÷ 4 = 150 m (diferença 50, confere).<br>4) Executado: 200 + 150 = 350 m. Falta: 600 − 350 = 250 m.<br>Atenção ao erro de esquecer de multiplicar o 50 pelo 12: daria x = 50, absurdo. Distratores: 600 m é o total (parar no x); 350 m é o já executado; 200 m e 150 m são as partes de cada equipe. A pergunta final é deslocada: quanto falta, e não quanto mede a rede."
+  },
+  {
+   "id": "m06-q35",
+   "sub": "fórmula dada (fixo + variável)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Numa cidade, a multa por ampliação irregular de imóvel é calculada pela fórmula M = 150 + 12 × (A − 20), em reais, em que A é a área irregular, em m², sempre maior que 20 m². Um proprietário recebeu multa de R$ 870,00. A área irregular era de",
+   "alternativas": [
+    "60 m²",
+    "80 m²",
+    "105 m²",
+    "92,5 m²",
+    "72,5 m²"
+   ],
+   "correta": 1,
+   "explicacao": "Substitua M e resolva de trás para frente: desfaça primeiro a soma, depois a multiplicação, depois a subtração dentro do parêntese.<br>1) 870 = 150 + 12(A − 20).<br>2) Tire 150 dos dois lados: 720 = 12(A − 20).<br>3) Divida por 12: 60 = A − 20.<br>4) Some 20: A = 80 m².<br>Verificação: 150 + 12 × 60 = 150 + 720 = 870.<br>Distratores: 60 m² é o A − 20 (parar um passo antes); 72,5 m² é 870 ÷ 12, ignorando a parcela fixa e o parêntese; 92,5 m² é 870 ÷ 12 + 20, ignorando só a parcela fixa; 105 m² vem de somar a parcela fixa em vez de subtraí-la ((870 + 150) ÷ 12 + 20). Os valores da fórmula são fictícios, como a banca faz ao dar a fórmula no enunciado."
+  },
+  {
+   "id": "m06-q36",
+   "sub": "tarifa por faixas (exceção ao fixo + variável)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "O serviço de água de um município cobra assim (valores fictícios): consumo de até 10 m³ paga a tarifa mínima de R$ 40,00; cada m³ acima de 10 m³ e até 20 m³ custa R$ 5,00; cada m³ acima de 20 m³ custa R$ 8,00. Um prédio público recebeu uma conta de R$ 154,00. O consumo desse prédio no mês foi de",
+   "alternativas": [
+    "28 m³",
+    "8 m³",
+    "32,8 m³",
+    "18 m³",
+    "30 m³"
+   ],
+   "correta": 0,
+   "explicacao": "Numa tarifa por faixas, o preço unitário muda com o consumo; não dá para usar um único valor por m³. Ande faixa por faixa.<br>1) Até 10 m³: R$ 40,00.<br>2) De 10 a 20 m³: 10 m³ × 5 = R$ 50,00. Até 20 m³ a conta chega a 40 + 50 = R$ 90,00.<br>3) Como 154 é maior que 90, o consumo passou de 20 m³. Sobram 154 − 90 = R$ 64,00 na terceira faixa.<br>4) m³ na terceira faixa: 64 ÷ 8 = 8 m³.<br>5) Consumo: 20 + 8 = 28 m³.<br>Verificação: 40 + 50 + 8 × 8 = 154.<br>Distratores: 8 m³ é só a parte da terceira faixa; 18 m³ soma esses 8 a 10, esquecendo a segunda faixa inteira; 32,8 m³ aplica R$ 5,00 a todo o excedente ((154 − 40) ÷ 5 + 10), ignorando a mudança de faixa; 30 m³ é valor vizinho, de quem erra a soma das faixas."
+  },
+  {
+   "id": "m06-q37",
+   "sub": "inequação: limite máximo",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma ponte vicinal suporta, no máximo, 15.000 kg. Um caminhão que pesa 6.500 kg vazio vai transportar vigas pré-moldadas de 750 kg cada uma. O maior número de vigas que ele pode levar numa viagem, sem ultrapassar o limite da ponte, é",
+   "alternativas": [
+    "12 vigas",
+    "20 vigas",
+    "8 vigas",
+    "11 vigas",
+    "10 vigas"
+   ],
+   "correta": 3,
+   "explicacao": "\"No máximo\" vira ≤.<br>1) Peso total: 6.500 + 750n ≤ 15.000.<br>2) Tire 6.500: 750n ≤ 8.500.<br>3) Divida por 750 (positivo, o sentido não muda): n ≤ 11,33…<br>4) n é inteiro, então o maior valor é 11 vigas. Aqui se arredonda PARA BAIXO, porque 12 já passaria do limite.<br>Verificação: 11 vigas: 6.500 + 8.250 = 14.750 kg (passa); 12 vigas: 6.500 + 9.000 = 15.500 kg (não passa).<br>Distratores: 12 vigas é arredondar 11,33 para cima; 20 vigas é 15.000 ÷ 750, esquecendo o peso do caminhão; 8 vigas vem de dividir 6.500 por 750 (8,67) e truncar, usando o dado errado; 10 vigas é valor vizinho, de quem erra a divisão."
+  },
+  {
+   "id": "m06-q38",
+   "sub": "inequação com coeficiente negativo",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um reservatório municipal começa o dia com 12.000 litros e, sem reabastecimento, perde 300 litros por hora com o consumo. O volume deve ficar sempre em, no mínimo, 4.500 litros. O tempo máximo, em horas, que o reservatório pode operar sem reabastecimento é",
+   "alternativas": [
+    "55 horas",
+    "15 horas",
+    "25 horas",
+    "40 horas",
+    "26 horas"
+   ],
+   "correta": 2,
+   "explicacao": "\"No mínimo\" vira ≥.<br>1) Volume após t horas: 12.000 − 300t ≥ 4.500.<br>2) Tire 12.000 dos dois lados: −300t ≥ −7.500.<br>3) Divida por −300. Ao dividir por número NEGATIVO, o sentido da desigualdade se inverte: t ≤ 25.<br>4) Tempo máximo: 25 horas.<br>Verificação: 12.000 − 300 × 25 = 12.000 − 7.500 = 4.500 (exatamente o mínimo, permitido); com 26 h sobrariam 4.200 L, abaixo do mínimo.<br>Distratores: 26 horas ignora que o mínimo inclui o próprio 4.500; 55 horas vem de somar 12.000 + 4.500 antes de dividir por 300 (erro de sinal ao passar o termo); 40 horas é 12.000 ÷ 300, o tempo até esvaziar, sem considerar a reserva mínima; 15 horas é 4.500 ÷ 300, usar só a reserva."
+  },
+  {
+   "id": "m06-q39",
+   "sub": "médias com exclusão de valores",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Seis propostas técnicas de uma licitação receberam notas cuja média foi 7,0. Excluindo a maior e a menor nota, a média das quatro restantes passa a ser 7,25. A maior nota excede a menor em 4 pontos. A maior nota foi",
+   "alternativas": [
+    "4,5",
+    "6,5",
+    "9,0",
+    "8,0",
+    "8,5"
+   ],
+   "correta": 4,
+   "explicacao": "Média não se subtrai; trabalhe sempre com as somas.<br>1) Soma das seis notas: 6 × 7,0 = 42.<br>2) Soma das quatro do meio: 4 × 7,25 = 29.<br>3) Maior + menor = 42 − 29 = 13.<br>4) Seja m a menor; a maior é m + 4: m + (m + 4) = 13, logo 2m = 9 e m = 4,5.<br>5) Maior: 4,5 + 4 = 8,5.<br>Verificação: 8,5 + 4,5 = 13 e 8,5 − 4,5 = 4.<br>Distratores: 4,5 é a menor nota (valor intermediário); 6,5 é 13 ÷ 2, a média das duas excluídas, sem usar a diferença; 9,0 vem de usar a média antiga para as quatro restantes (4 × 7 = 28, soma 14, maior 9); 8,0 é valor vizinho, de quem erra a divisão final."
+  },
+  {
+   "id": "m06-q40",
+   "sub": "compra mista com relação entre quantidades",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Para a arborização de uma avenida de Guaratinguetá, a prefeitura comprou mudas de ipê, a R$ 20,00 cada, e de quaresmeira, a R$ 12,00 cada. Foram compradas 15 mudas de ipê a mais que de quaresmeira, e o gasto total foi de R$ 1.900,00. A soma dos algarismos do número total de mudas compradas é",
+   "alternativas": [
+    "5",
+    "7",
+    "11",
+    "1",
+    "6"
+   ],
+   "correta": 1,
+   "explicacao": "Seja x o número de quaresmeiras (a quantidade de comparação); ipês: x + 15.<br>1) Gasto: 20(x + 15) + 12x = 1.900.<br>2) Distributiva: 20x + 300 + 12x = 1.900.<br>3) 32x = 1.600, logo x = 50 quaresmeiras.<br>4) Ipês: 50 + 15 = 65. Total de mudas: 50 + 65 = 115.<br>5) Soma dos algarismos de 115: 1 + 1 + 5 = 7.<br>Verificação: 65 × 20 = 1.300; 50 × 12 = 600; 1.300 + 600 = 1.900.<br>Distratores: 5 é a soma dos algarismos de 50 (só as quaresmeiras); 11 é a de 65 (só os ipês); 1 é a de 100, de quem soma x + x e esquece as 15 mudas a mais; 6 é vizinho do gabarito. Como a pergunta pede um algarismo, não há como estimar: só acerta quem fecha a conta."
+  }
+ ]
+}

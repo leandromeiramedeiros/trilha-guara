@@ -1,0 +1,1022 @@
+{
+ "id": "m10",
+ "materia": "mat",
+ "titulo": "Tabelas, gráficos e média aritmética",
+ "resumo": [
+  "<b>Média aritmética simples</b> = soma dos valores ÷ quantidade de valores. É o valor que cada um teria se o total fosse repartido por igual; fica sempre entre o menor e o maior valor.",
+  "<b>Soma = média × quantidade</b>. Em questão de média da VUNESP, a média vem dada: a primeira conta é sempre voltar para a soma.",
+  "<b>Valor que falta</b> numa lista: soma exigida (média × quantidade) menos a soma dos valores conhecidos.",
+  "<b>Entrou ou saiu um elemento</b>: quem entrou = soma nova − soma antiga; quem saiu = soma antiga − soma nova. Troque a quantidade (n + 1 ou n − 1). Se a média subiu, quem entrou vale mais que a média antiga.",
+  "<b>Dois grupos juntados</b>: some as somas e divida pelo total de elementos. Não é a média das médias (só coincide quando os grupos têm o mesmo tamanho); a média geral fica mais perto da média do grupo maior.",
+  "<b>Valor lançado errado</b>: a quantidade não muda; a soma muda pela diferença (certo − errado) e a média muda essa diferença ÷ quantidade.",
+  "<b>Gráfico de setores</b>: total = 100% = 360°. Ângulo = (parte ÷ total) × 360°. Decore: 50% = 180°, 25% = 90°, 10% = 36°, 1% = 3,6°. O total inclui todas as categorias, também \"não responderam\".",
+  "<b>Variação percentual</b> entre dois períodos = (novo − antigo) ÷ antigo. Se a tabela dá quantidade e valor total, calcule o <b>valor unitário</b> (total ÷ quantidade) de cada período antes de comparar.",
+  "<b>Tabela de balanço</b>: final = inicial + entradas − saídas, e o final de um período é o inicial do seguinte. Resolva primeiro a linha que só tem uma célula vazia.",
+  "<b>Percentuais de totais diferentes</b> não se comparam em quantidade nem aceitam média simples: 20% de um total pequeno pode ser menos que 10% de um total grande."
+ ],
+ "normas": [],
+ "licoes": [
+  {
+   "id": "m10-l1",
+   "titulo": "Média: pense sempre na soma",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Você não precisa conhecer cada valor",
+     "html": "<p>Quatro caminhões descarregaram, em média, <b>6 m³</b> de concreto cada um. Quanto chegou à obra? Você não sabe a carga de cada caminhão, e não precisa: 4 × 6 = <b>24 m³</b>.</p><svg viewBox=\"0 0 320 140\"><line x1=\"25\" y1=\"115\" x2=\"295\" y2=\"115\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"40\" y=\"67\" width=\"40\" height=\"48\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"60\" y=\"61\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">4</text><text x=\"60\" y=\"131\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">1º</text><rect x=\"105\" y=\"19\" width=\"40\" height=\"96\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"125\" y=\"13\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">8</text><text x=\"125\" y=\"131\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">2º</text><rect x=\"170\" y=\"55\" width=\"40\" height=\"60\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"190\" y=\"49\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">5</text><text x=\"190\" y=\"131\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">3º</text><rect x=\"235\" y=\"31\" width=\"40\" height=\"84\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"255\" y=\"25\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">7</text><text x=\"255\" y=\"131\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">4º</text><line x1=\"4\" y1=\"43\" x2=\"312\" y2=\"43\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"4\" y=\"37\" font-size=\"12\" fill=\"currentColor\" >média 6</text></svg><div class=\"formula\">média = soma ÷ quantidade</div><div class=\"formula\">soma = média × quantidade</div><p>A média é o valor de cada um se o total fosse repartido por igual: o que passa da linha cobre o que falta.</p><div class=\"callout\">Na VUNESP, a média vem <b>dada</b>. Seu primeiro passo é voltar para a soma.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "O valor que falta na lista",
+     "enunciado": "Em cinco dias, uma equipe assentou 30, 26, 34, 28 e X metros quadrados de piso. A média dos cinco dias foi de 30 m² por dia. Qual é o valor de X?",
+     "passos": [
+      "Ache a soma que a média exige: soma = média × quantidade = 30 × 5 = <b>150</b>. Os cinco dias juntos somam 150 m².",
+      "Some os valores conhecidos, em pares fáceis: 30 + 26 = 56 e 34 + 28 = 62. Depois 56 + 62 = <b>118</b>.",
+      "O que falta para chegar à soma exigida é o X: 150 − 118 = <b>32</b>."
+     ],
+     "resposta": "<b>X = 32 m²</b>. Checagem: 30 + 26 + 34 + 28 + 32 = 150, e 150 ÷ 5 = 30."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "A média de 4 valores é 15. Três deles são 10, 20 e 12. Qual é o quarto valor?",
+     "alternativas": [
+      "14",
+      "15",
+      "18",
+      "60"
+     ],
+     "correta": 2,
+     "explicacao": "Soma exigida: 4 × 15 = 60. Conhecidos: 10 + 20 + 12 = 42. Falta 60 − 42 = 18. Quem marca 60 parou na soma total; 14 é a média dos três conhecidos (42 ÷ 3); 15 é só a média repetida."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Entrou ou saiu alguém: faça duas somas",
+     "html": "<p>Molde mais repetido da banca: a média de um grupo é dada, alguém <b>entra</b> (ou sai) e a média muda. Quanto vale quem entrou?</p><table><thead><tr><th></th><th>quantidade</th><th>média</th><th>soma</th></tr></thead><tbody><tr><td>antes</td><td>4</td><td>20</td><td>80</td></tr><tr><td>depois</td><td>5</td><td>22</td><td>110</td></tr></tbody></table><div class=\"formula\">quem entrou = soma nova − soma antiga</div><p>Aqui: 110 − 80 = <b>30</b>. Se alguém sai, inverta: soma antiga − soma nova.</p><div class=\"callout\">Não subtraia as médias: 22 − 20 = 2 não é o valor de ninguém.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Novo engenheiro, nova média",
+     "enunciado": "A média das idades dos 6 engenheiros de uma secretaria é 40 anos. Com a chegada de um novo engenheiro, a média das idades passa a ser 39 anos. Qual é a idade do novo engenheiro?",
+     "passos": [
+      "Soma antiga: 6 pessoas com média 40 → 6 × 40 = <b>240</b> anos.",
+      "Soma nova: agora são <b>7</b> pessoas (6 + 1) com média 39 → 7 × 39 = <b>273</b> anos. Conta: 7 × 40 = 280, menos 7.",
+      "A soma só cresceu por causa de quem entrou: 273 − 240 = <b>33</b>.",
+      "Teste de sentido: a média caiu, então quem entrou tem menos que a média antiga. 33 é menor que 40: coerente."
+     ],
+     "resposta": "<b>33 anos</b>. Checagem: 240 + 33 = 273, e 273 ÷ 7 = 39."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "A média de 5 valores é 20. Retirando um deles, a média dos 4 restantes passa a ser 18. Qual valor foi retirado?",
+     "alternativas": [
+      "2",
+      "22",
+      "28",
+      "38"
+     ],
+     "correta": 2,
+     "explicacao": "Soma antiga: 5 × 20 = 100. Soma nova: 4 × 18 = 72. Saiu 100 − 72 = 28. Faz sentido: a média caiu, então saiu um valor maior que 20. Quem marca 2 subtraiu as médias; 22 somou essa diferença à média; 38 somou as duas médias."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra: média via soma",
+     "html": "<ul><li><b>Média dada?</b> Multiplique pela quantidade antes de qualquer outra coisa.</li><li><b>Conte de novo</b>: entrou um, a quantidade é n + 1; saiu um, é n − 1. Esquecer isso gera uma alternativa errada pronta.</li><li><b>Teste de sentido</b>: média subiu → quem entrou vale mais que a média antiga; média caiu → vale menos.</li><li><b>Releia a última linha</b>: a banca costuma pedir uma diferença ou o algarismo das unidades do resultado.</li></ul><div class=\"callout\"><b>Atalho sem soma grande:</b> compare cada valor com a média. Em 30, 26, 34, 28 e X com média 30, os desvios são 0, −4, +4 e −2. Sobra −2 para compensar: X = 30 + 2 = 32.</div>"
+    }
+   ]
+  },
+  {
+   "id": "m10-l2",
+   "titulo": "Grupos juntados, tabela e valor corrigido",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "A média das médias engana",
+     "html": "<p>Equipe A: <b>10</b> operários, salário médio de 2.000 reais. Equipe B: <b>30</b> operários, salário médio de 3.000 reais. Qual é o salário médio dos 40?</p><p>Quem responde 2.500 perde o ponto.</p><svg viewBox=\"0 0 320 112\"><line x1=\"30\" y1=\"62\" x2=\"290\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30\" y1=\"55\" x2=\"30\" y2=\"69\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"160\" y1=\"55\" x2=\"160\" y2=\"69\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"290\" y1=\"55\" x2=\"290\" y2=\"69\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"225\" cy=\"62\" r=\"6\" stroke=\"currentColor\" fill=\"currentColor\"/><text x=\"30\" y=\"18\" font-size=\"12\" fill=\"currentColor\" >A: 10 pessoas</text><text x=\"290\" y=\"18\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">B: 30 pessoas</text><text x=\"30\" y=\"36\" font-size=\"12\" fill=\"currentColor\" >2.000</text><text x=\"290\" y=\"36\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">3.000</text><text x=\"160\" y=\"86\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">2.500</text><text x=\"160\" y=\"102\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">errado</text><text x=\"225\" y=\"86\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">2.750</text><text x=\"225\" y=\"102\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">média real</text></svg><p>Somas: 10 × 2.000 = 20.000 e 30 × 3.000 = 90.000. Juntos: 110.000 ÷ 40 = <b>2.750</b>.</p><div class=\"callout\">A média geral fica mais perto do grupo <b>maior</b>. Média das médias só vale com grupos do mesmo tamanho.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Juntando dois turnos",
+     "enunciado": "Numa fábrica de pré-moldados, os 20 operários do turno da manhã produzem, em média, 9 peças por dia cada um. Os 5 operários do turno da tarde produzem, em média, 4 peças por dia cada um. Considerando os dois turnos juntos, qual é a média de peças por operário?",
+     "passos": [
+      "Soma da manhã: 20 operários × 9 peças = <b>180</b> peças.",
+      "Soma da tarde: 5 operários × 4 peças = <b>20</b> peças.",
+      "Junte as somas e junte as pessoas: 180 + 20 = <b>200</b> peças; 20 + 5 = <b>25</b> operários.",
+      "Média geral = soma total ÷ total de pessoas = 200 ÷ 25 = <b>8</b>."
+     ],
+     "resposta": "<b>8 peças por operário</b>. Checagem: fica entre 4 e 9 e mais perto de 9, porque a manhã tem mais gente. A média das médias, (9 + 4) ÷ 2 = 6,5, está errada."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Grupo A: 2 pessoas, média 10. Grupo B: 8 pessoas, média 20. Qual é a média das 10 pessoas juntas?",
+     "alternativas": [
+      "12",
+      "15",
+      "18",
+      "30"
+     ],
+     "correta": 2,
+     "explicacao": "Somas: 2 × 10 = 20 e 8 × 20 = 160. Total: 180 ÷ 10 = 18, perto de 20 porque o grupo B é maior. Quem marca 15 tirou a média das médias; 12 trocou os tamanhos dos grupos (8 × 10 + 2 × 20 = 120); 30 somou as duas médias."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Média tirada de tabela: três passos",
+     "html": "<p>A banca dá uma tabela com 3 a 5 valores e pede a diferença entre duas médias ou o item mais próximo da média.</p><table><thead><tr><th>Mês</th><th>Sacos de cimento</th></tr></thead><tbody><tr><td>jan</td><td>40</td></tr><tr><td>fev</td><td>50</td></tr><tr><td>mar</td><td>0</td></tr><tr><td>abr</td><td>70</td></tr></tbody></table><ol><li><b>Some</b> a coluna certa: 160.</li><li><b>Conte</b> as linhas: 4. O zero de março conta.</li><li><b>Divida</b>: 160 ÷ 4 = 40.</li></ol><div class=\"callout\">Dividir por 3, ignorando o mês de valor zero, é erro clássico.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Diferença entre duas médias da tabela",
+     "enunciado": "<p>A tabela mostra o preço do saco de cimento, em reais, em três lojas, em dois meses.</p><table><thead><tr><th>Loja</th><th>Março</th><th>Abril</th></tr></thead><tbody><tr><td>A</td><td>30</td><td>33</td></tr><tr><td>B</td><td>32</td><td>36</td></tr><tr><td>C</td><td>34</td><td>39</td></tr></tbody></table><p>De quantos reais é a diferença entre o preço médio de abril e o preço médio de março?</p>",
+     "passos": [
+      "Soma de março (coluna do meio): 30 + 32 + 34 = <b>96</b>.",
+      "Média de março: são 3 lojas → 96 ÷ 3 = <b>32</b>.",
+      "Soma de abril (última coluna): 33 + 36 + 39 = <b>108</b>.",
+      "Média de abril: 108 ÷ 3 = <b>36</b>.",
+      "A pergunta é a diferença entre as médias: 36 − 32 = <b>4</b>."
+     ],
+     "resposta": "<b>4 reais</b>. Atalho: com a mesma quantidade de linhas, diferença das médias = diferença das somas ÷ quantidade: (108 − 96) ÷ 3 = 12 ÷ 3 = 4."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Valor lançado errado: corrija a soma",
+     "html": "<p>A média de <b>10</b> medições deu 50. Depois se descobriu que um valor lançado como 35 era, na verdade, 53.</p><table><thead><tr><th></th><th>soma</th><th>média</th></tr></thead><tbody><tr><td>com o erro</td><td>500</td><td>50</td></tr><tr><td>corrigido</td><td>518</td><td>51,8</td></tr></tbody></table><p>A soma muda só pela diferença: 53 − 35 = <b>+18</b>. A quantidade continua 10.</p><div class=\"formula\">média nova = média antiga + diferença ÷ quantidade</div><p>50 + 18 ÷ 10 = 50 + 1,8 = <b>51,8</b>.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "A média de 5 notas foi calculada como 6. Depois se viu que uma nota lançada como 3 era, na verdade, 8. Qual é a média correta?",
+     "alternativas": [
+      "5",
+      "7",
+      "8",
+      "11"
+     ],
+     "correta": 1,
+     "explicacao": "Soma com o erro: 5 × 6 = 30. Correção: 8 − 3 = +5, soma certa 35. Média: 35 ÷ 5 = 7. Pelo atalho: 6 + 5 ÷ 5 = 7. Quem marca 11 somou os 5 pontos direto na média, sem dividir; 5 corrigiu para o lado errado (25 ÷ 5); 8 é a nota, não a média."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra: média em tabela e em grupos",
+     "html": "<ul><li><b>Grupos de tamanhos diferentes</b>: nunca tire a média das médias. Volte às somas.</li><li><b>Três valores com média dada</b>: a soma dos três é 3 × média. Se a banca dá a média de dois deles, a soma desses dois sai na hora e o terceiro é o que sobra.</li><li><b>Média como insumo</b>: às vezes a média é só o meio do caminho (preço médio × consumo). Não pare nela.</li></ul><div class=\"callout\"><b>Média ponderada</b> é a mesma ideia: cada valor conta tantas vezes quanto o seu peso. Nota 6 com peso 1 e nota 9 com peso 2: (6 + 9 + 9) ÷ 3 = 8.</div>"
+    }
+   ]
+  },
+  {
+   "id": "m10-l3",
+   "titulo": "Gráfico de setores: parte, porcentagem e ângulo",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "A pizza inteira vale 360°",
+     "html": "<p>Pesquisa com <b>200</b> moradores sobre uma ciclovia. Cada fatia guarda três números: <b>quantidade</b>, <b>porcentagem</b> e <b>ângulo</b>. A banca dá um e pede outro.</p><svg viewBox=\"0 0 320 150\"><path d=\"M 85 75 L 85 13 A 62 62 0 0 1 85 137 Z\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"currentColor\" fill-opacity=\"0.15\"/><path d=\"M 85 75 L 85 137 A 62 62 0 0 1 26 55.8 Z\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M 85 75 L 26 55.8 A 62 62 0 0 1 85 13 Z\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"119\" y=\"79\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">100</text><text x=\"55.9\" y=\"100.2\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">60</text><text x=\"62.7\" y=\"48.3\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">40</text><text x=\"170\" y=\"52\" font-size=\"12\" fill=\"currentColor\" >100 a favor</text><text x=\"170\" y=\"78\" font-size=\"12\" fill=\"currentColor\" >60 contra</text><text x=\"170\" y=\"104\" font-size=\"12\" fill=\"currentColor\" >40 sem opinião</text></svg><div class=\"formula\">total = 100% = 360°</div><div class=\"formula\">ângulo = (parte ÷ total) × 360°</div><p>A favor: 100 em 200 é a metade → 50% → metade de 360° → <b>180°</b>.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Da quantidade ao ângulo",
+     "enunciado": "Numa pesquisa com moradores sobre uma ciclovia, 100 são a favor, 60 são contra e 40 não opinaram. No gráfico de setores que representa a pesquisa, qual é o ângulo do setor \"contra\"?",
+     "passos": [
+      "Ache o total somando <b>todas</b> as categorias, inclusive \"não opinaram\": 100 + 60 + 40 = <b>200</b>.",
+      "Ache a fração da categoria: 60 ÷ 200 = 30 ÷ 100 = <b>30%</b>.",
+      "Passe para graus por pedaços: 10% de 360° = 36°; 30% = 3 × 36° = <b>108°</b>."
+     ],
+     "resposta": "<b>108°</b>. Checagem: a favor 180°, contra 108°, sem opinião 20% = 72°; 180 + 108 + 72 = 360. Quem divide 60 por 160 (só os que opinaram) acha 135°, que é errado."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Dos 120 funcionários de uma secretaria, 20 trabalham no almoxarifado. Num gráfico de setores, qual é o ângulo do setor do almoxarifado?",
+     "alternativas": [
+      "6°",
+      "20°",
+      "60°",
+      "72°"
+     ],
+     "correta": 2,
+     "explicacao": "20 em 120 é 1/6 do total, e 360° ÷ 6 = 60°. Quem marca 20° usou a quantidade como se fosse grau; 72° tratou o 20 como 20% (20 × 3,6°); 6° parou na divisão 120 ÷ 20."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Tabela de bolso e o caminho de volta",
+     "html": "<table><thead><tr><th>%</th><th>fração</th><th>ângulo</th></tr></thead><tbody><tr><td>50%</td><td>1/2</td><td>180°</td></tr><tr><td>25%</td><td>1/4</td><td>90°</td></tr><tr><td>20%</td><td>1/5</td><td>72°</td></tr><tr><td>10%</td><td>1/10</td><td>36°</td></tr><tr><td>1%</td><td>1/100</td><td>3,6°</td></tr></tbody></table><p>Do ângulo para a quantidade:</p><div class=\"formula\">parte = (ângulo ÷ 360°) × total</div><p>Setor de 90° em 480 respostas: 90/360 = 1/4 → 480 ÷ 4 = <b>120</b>.</p><div class=\"callout\">Simplifique antes: 120° é 1/3, 60° é 1/6, 45° é 1/8.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Do ângulo ao valor em reais",
+     "enunciado": "Um gráfico de setores mostra a divisão do orçamento de R$ 600.000,00 de uma obra em três partes. O setor \"materiais\" mede 180° e o setor \"mão de obra\" mede 120°. O restante é \"equipamentos\". Quantos reais foram destinados a equipamentos?",
+     "passos": [
+      "Ache o ângulo que sobra: 360° − 180° − 120° = <b>60°</b>.",
+      "Transforme em fração do total: 60 ÷ 360 = <b>1/6</b>.",
+      "Aplique ao orçamento: 600.000 ÷ 6 = <b>100.000</b>."
+     ],
+     "resposta": "<b>R$ 100.000,00</b>. Checagem: materiais é a metade (300.000), mão de obra é um terço (200.000); 300.000 + 200.000 + 100.000 = 600.000."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Num gráfico de setores, o setor A mede 90° e o setor B mede 60°. A quantidade de B é que fração da quantidade de A?",
+     "alternativas": [
+      "1/6",
+      "1/4",
+      "2/3",
+      "3/2"
+     ],
+     "correta": 2,
+     "explicacao": "Ângulos e quantidades são proporcionais: B ÷ A = 60 ÷ 90 = 2/3, sem precisar do total. Quem marca 1/6 comparou B com o círculo todo (60/360); 1/4 é A sobre o todo (90/360); 3/2 inverteu a fração (A sobre B)."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra: três armadilhas da pizza",
+     "html": "<ul><li><b>Categoria esquecida</b>: \"não responderam\", \"outros\" e \"indecisos\" entram no total. Deixar de fora leva à alternativa vizinha da certa.</li><li><b>Um setor sobre outro</b>: \"B é quantos por cento de A\" divide B por A, não pelo total.</li><li><b>Diferença entre dois ângulos</b>: faça a diferença das quantidades primeiro e converta uma vez só.</li><li><b>Pizza virou colunas</b>: as alturas das colunas ficam na mesma razão dos ângulos.</li></ul><div class=\"callout\">Conferência rápida: os ângulos somam 360° e os percentuais somam 100%.</div>"
+    }
+   ]
+  },
+  {
+   "id": "m10-l4",
+   "titulo": "Tabelas, colunas e linhas: leia antes de calcular",
+   "min": 6,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "O total subiu, mas o preço caiu",
+     "html": "<p>Uma prefeitura comprou tubos em dois anos:</p><table><thead><tr><th>Ano</th><th>Quantidade</th><th>Valor total (R$)</th></tr></thead><tbody><tr><td>2025</td><td>200</td><td>4.000</td></tr><tr><td>2026</td><td>250</td><td>4.500</td></tr></tbody></table><p>O tubo ficou mais caro? O <b>total</b> subiu, mas o preço de <b>cada</b> tubo caiu:</p><div class=\"formula\">valor unitário = valor total ÷ quantidade</div><p>4.000 ÷ 200 = <b>20</b> reais; 4.500 ÷ 250 = <b>18</b> reais.</p><div class=\"callout\">Ordem de leitura: título → unidade → o que é cada linha e coluna → pergunta.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Variação percentual do valor unitário",
+     "enunciado": "Em 2025, uma prefeitura comprou 200 tubos por 4.000 reais no total. Em 2026, comprou 250 tubos por 4.500 reais no total. De 2025 para 2026, qual foi a variação percentual do preço de cada tubo?",
+     "passos": [
+      "Preço unitário de 2025: 4.000 ÷ 200 = <b>20</b> reais (corte dois zeros: 40 ÷ 2).",
+      "Preço unitário de 2026: 4.500 ÷ 250 = <b>18</b> reais (250 cabe 4 vezes em 1.000; em 4.500 cabe 4,5 × 4 = 18).",
+      "Diferença, sempre novo menos antigo: 18 − 20 = <b>−2</b> reais. O sinal negativo indica queda.",
+      "Divida pela base, que é o valor <b>antigo</b>: 2 ÷ 20 = 1/10 = <b>10%</b>."
+     ],
+     "resposta": "<b>Redução de 10%</b>. Quem compara os totais acha aumento: (4.500 − 4.000) ÷ 4.000 = 12,5%. Esse valor errado costuma estar entre as alternativas."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um gráfico de colunas mostra 80 atendimentos em janeiro e 100 em fevereiro. De janeiro para fevereiro, o aumento percentual foi de",
+     "alternativas": [
+      "20%",
+      "25%",
+      "80%",
+      "125%"
+     ],
+     "correta": 1,
+     "explicacao": "Variação = (novo − antigo) ÷ antigo = 20 ÷ 80 = 1/4 = 25%. Quem marca 20% dividiu pela base errada (20 ÷ 100) ou leu a diferença como percentual; 125% é quanto fevereiro vale de janeiro (100 ÷ 80), não o aumento; 80% é janeiro sobre fevereiro."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Colunas, linhas e dupla entrada",
+     "html": "<svg viewBox=\"0 0 320 140\"><text x=\"80\" y=\"14\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">colunas: comparar</text><text x=\"242\" y=\"14\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">linhas: evolução</text><polyline points=\"20,30 20,112 140,112\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"32\" y=\"72\" width=\"26\" height=\"40\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"45\" y=\"66\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">40</text><text x=\"45\" y=\"128\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">A</text><rect x=\"68\" y=\"52\" width=\"26\" height=\"60\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"81\" y=\"46\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">60</text><text x=\"81\" y=\"128\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">B</text><rect x=\"104\" y=\"92\" width=\"26\" height=\"20\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"117\" y=\"86\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">20</text><text x=\"117\" y=\"128\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">C</text><polyline points=\"180,30 180,112 310,112\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"195,92 228,72 261,82 294,42\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"195\" cy=\"92\" r=\"3\" stroke=\"currentColor\" fill=\"currentColor\"/><text x=\"195\" y=\"84\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">20</text><text x=\"195\" y=\"128\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">jan</text><circle cx=\"228\" cy=\"72\" r=\"3\" stroke=\"currentColor\" fill=\"currentColor\"/><text x=\"228\" y=\"64\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">40</text><text x=\"228\" y=\"128\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">fev</text><circle cx=\"261\" cy=\"82\" r=\"3\" stroke=\"currentColor\" fill=\"currentColor\"/><text x=\"261\" y=\"99\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">30</text><text x=\"261\" y=\"128\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">mar</text><circle cx=\"294\" cy=\"42\" r=\"3\" stroke=\"currentColor\" fill=\"currentColor\"/><text x=\"294\" y=\"34\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">70</text><text x=\"294\" y=\"128\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">abr</text></svg><ul><li><b>Colunas ou barras</b>: comparam categorias. A altura (ou o comprimento) é o valor.</li><li><b>Linhas</b>: mostram a evolução no tempo. Trecho subindo = cresceu; descendo = caiu.</li><li><b>Tabela de dupla entrada</b>: cruze a linha com a coluna para achar o dado.</li></ul><div class=\"callout\">Antes da conta, leia a <b>escala</b> do eixo e a <b>unidade</b> (mil, milhões, %).</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Tabela de estoque com células vazias",
+     "enunciado": "<p>Um almoxarifado controla os sacos de cimento por semana. Em cada semana, estoque final = estoque inicial + entradas − saídas, e o estoque final de uma semana é o inicial da semana seguinte.</p><table><thead><tr><th>Semana</th><th>Inicial</th><th>Entradas</th><th>Saídas</th><th>Final</th></tr></thead><tbody><tr><td>1</td><td>120</td><td>80</td><td>150</td><td>X</td></tr><tr><td>2</td><td>X</td><td>100</td><td>Y</td><td>60</td></tr></tbody></table><p>Qual é o valor de Y?</p>",
+     "passos": [
+      "Comece pela linha que só tem uma célula vazia: a semana 1. O que havia mais o que entrou: 120 + 80 = <b>200</b>.",
+      "Tire as saídas: 200 − 150 = <b>50</b>. Então X = 50.",
+      "Leve o X para a semana 2 como estoque inicial e some as entradas: 50 + 100 = <b>150</b> sacos disponíveis.",
+      "Sobraram 60 no final, então saíram 150 − 60 = <b>90</b>. Logo Y = 90."
+     ],
+     "resposta": "<b>Y = 90 sacos</b>. Checagem da semana 2: 50 + 100 − 90 = 60."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma tabela informa só percentuais: na segunda-feira, 10% das peças produzidas tinham defeito; na terça-feira, 20%. A produção de cada dia não é informada. O que é necessariamente verdadeiro?",
+     "alternativas": [
+      "Na terça houve mais peças com defeito do que na segunda.",
+      "Na terça houve o dobro de peças com defeito da segunda.",
+      "A proporção de peças com defeito foi maior na terça.",
+      "Nos dois dias juntos, 15% das peças tinham defeito."
+     ],
+     "correta": 2,
+     "explicacao": "Sem os totais, só dá para comparar as proporções: 20% é maior que 10%. As quantidades dependem da produção: 10% de 1.000 peças são 100, e 20% de 100 peças são 20. E os 15% só valeriam se os dois dias tivessem a mesma produção (média das médias)."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra: tabelas e gráficos",
+     "html": "<ul><li><b>Total × unitário</b>: tabela com quantidade e valor total em dois anos pede a variação do valor <b>unitário</b>. A variação do total é a alternativa-armadilha.</li><li><b>Percentuais de totais diferentes</b> não se somam, não se comparam em quantidade e não aceitam média simples.</li><li><b>Gráfico de barras com afirmações</b>: estime cada barra pela escala e teste as afirmações com razões simples (dobro, metade, um terço).</li><li><b>\"Quantos por cento do total\"</b>: some todas as barras para achar o total.</li><li><b>Tabela de balanço</b>: comece pela linha com uma só célula vazia.</li></ul>"
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar deste tópico",
+     "html": "<table><thead><tr><th>Situação</th><th>Conta</th></tr></thead><tbody><tr><td>média dada</td><td>soma = média × quantidade</td></tr><tr><td>entrou um</td><td>soma nova − soma antiga</td></tr><tr><td>saiu um</td><td>soma antiga − soma nova</td></tr><tr><td>grupos juntados</td><td>soma das somas ÷ total de elementos</td></tr><tr><td>valor corrigido</td><td>média + diferença ÷ quantidade</td></tr><tr><td>setor</td><td>(parte ÷ total) × 360°</td></tr><tr><td>variação %</td><td>(novo − antigo) ÷ antigo</td></tr><tr><td>valor unitário</td><td>total ÷ quantidade</td></tr></tbody></table><div class=\"callout\">Graus de bolso: 50% = 180°, 25% = 90°, 10% = 36°, 1% = 3,6°. E sempre releia a última linha do enunciado antes de marcar.</div>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "m10-f1",
+   "frente": "Como se calcula a média aritmética simples?",
+   "verso": "Soma dos valores ÷ quantidade de valores. Ex.: 4, 8, 5 e 7 somam 24; 24 ÷ 4 = 6."
+  },
+  {
+   "id": "m10-f2",
+   "frente": "Você conhece a média e a quantidade. Como achar a soma?",
+   "verso": "Soma = média × quantidade. Ex.: 5 valores com média 30 somam 150."
+  },
+  {
+   "id": "m10-f3",
+   "frente": "A média de uma lista é dada e falta um valor. Como achar?",
+   "verso": "Soma exigida (média × quantidade) menos a soma dos valores conhecidos. Ex.: média 15 de 4 valores; conhecidos 10, 20 e 12 → 60 − 42 = 18."
+  },
+  {
+   "id": "m10-f4",
+   "frente": "Entrou um elemento e a média mudou. Quanto vale quem entrou?",
+   "verso": "Soma nova − soma antiga, com a soma nova calculada com n + 1. Ex.: 6 pessoas, média 40; 7 pessoas, média 39 → 273 − 240 = 33."
+  },
+  {
+   "id": "m10-f5",
+   "frente": "Saiu um elemento e a média mudou. Quanto vale quem saiu?",
+   "verso": "Soma antiga − soma nova, com a soma nova calculada com n − 1. Ex.: 5 valores, média 20; restam 4 com média 18 → 100 − 72 = 28."
+  },
+  {
+   "id": "m10-f6",
+   "frente": "Alguém entrou no grupo e a média subiu. O que isso diz sobre o valor dele?",
+   "verso": "É maior que a média antiga. Se a média caiu, é menor. Use para conferir a resposta."
+  },
+  {
+   "id": "m10-f7",
+   "frente": "Como achar a média de dois grupos juntados?",
+   "verso": "Some as somas dos dois grupos e divida pelo total de elementos. Não é a média das médias, a não ser que os grupos tenham o mesmo tamanho."
+  },
+  {
+   "id": "m10-f8",
+   "frente": "Um valor foi lançado errado. Como corrigir a média sem refazer tudo?",
+   "verso": "Média nova = média antiga + (valor certo − valor errado) ÷ quantidade. Ex.: 5 notas, média 6; um 3 era 8 → 6 + 5 ÷ 5 = 7."
+  },
+  {
+   "id": "m10-f9",
+   "frente": "Um valor zero na tabela entra na conta da média?",
+   "verso": "Sim. O zero não muda a soma, mas conta na quantidade. Ex.: 40, 50, 0 e 70 → 160 ÷ 4 = 40."
+  },
+  {
+   "id": "m10-f10",
+   "frente": "Gráfico de setores: como achar o ângulo de uma categoria?",
+   "verso": "Ângulo = (parte ÷ total) × 360°. O total inclui todas as categorias, também \"não responderam\". Ex.: 60 em 200 → 30% → 108°."
+  },
+  {
+   "id": "m10-f11",
+   "frente": "No gráfico de setores, quantos graus valem 1%, 10% e 25%?",
+   "verso": "1% = 3,6°; 10% = 36°; 25% = 90°. O círculo todo é 100% = 360°."
+  },
+  {
+   "id": "m10-f12",
+   "frente": "Gráfico de setores: como ir do ângulo para a quantidade?",
+   "verso": "Parte = (ângulo ÷ 360°) × total. Ex.: setor de 90° em 480 respostas → 1/4 de 480 = 120."
+  },
+  {
+   "id": "m10-f13",
+   "frente": "Como calcular a variação percentual entre dois períodos?",
+   "verso": "(novo − antigo) ÷ antigo. A base é o valor antigo. Ex.: de 80 para 100 → 20 ÷ 80 = 25%."
+  },
+  {
+   "id": "m10-f14",
+   "frente": "A tabela dá quantidade e valor total em dois anos e pede a variação do preço. O que fazer primeiro?",
+   "verso": "Calcular o valor unitário de cada ano (total ÷ quantidade). Só depois comparar. A variação do total é a armadilha."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "m10-q1",
+   "sub": "gráfico de setores: quantidade → ângulo",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Numa pesquisa com 240 servidores da Prefeitura de Guaratinguetá sobre o meio de transporte usado para chegar ao trabalho, 60 responderam que vão de bicicleta. Num gráfico de setores com o resultado da pesquisa, o setor correspondente à bicicleta mede",
+   "alternativas": [
+    "90°.",
+    "25°.",
+    "60°.",
+    "45°.",
+    "120°."
+   ],
+   "correta": 0,
+   "explicacao": "1) A parte dos ciclistas no total é 60 ÷ 240 = 1/4 = 25%.<br>2) O círculo inteiro vale 360°, então o setor mede 1/4 de 360° = <b>90°</b> (ou 25 × 3,6° = 90°).<br>Distratores: 25° confunde a porcentagem com a medida em graus (25% não é 25°); 60° usa a própria quantidade de pessoas como ângulo, o que só valeria se o total fosse 360; 45° e 120° correspondem a 1/8 e 1/3 do círculo, frações que não são a dos ciclistas. Regra: ângulo = (parte ÷ total) × 360°."
+  },
+  {
+   "id": "m10-q2",
+   "sub": "gráfico de setores: total inclui todas as categorias",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Numa consulta pública sobre a construção de uma ciclovia, 100 moradores se declararam a favor, 60 contra e 40 não opinaram. O resultado será apresentado num gráfico de setores com as três categorias. O setor dos moradores a favor deverá medir",
+   "alternativas": [
+    "225°.",
+    "100°.",
+    "180°.",
+    "108°.",
+    "50°."
+   ],
+   "correta": 2,
+   "explicacao": "1) O total de participantes inclui quem não opinou: 100 + 60 + 40 = 200.<br>2) Parte a favor: 100 ÷ 200 = 1/2 = 50%.<br>3) Ângulo: metade de 360° = <b>180°</b>.<br>Distratores: 225° é a pegadinha clássica de excluir os que não opinaram (100 ÷ 160 = 62,5%, e 62,5 × 3,6° = 225°); 108° é o ângulo do setor errado, o dos contrários (60 ÷ 200 × 360°); 100° usa a quantidade como se fosse ângulo; 50° confunde a porcentagem (50%) com graus. Lembre: no gráfico de setores, o círculo inteiro é o total de todas as categorias, inclusive \"não opinaram\", \"outros\" e \"indecisos\"."
+  },
+  {
+   "id": "m10-q3",
+   "sub": "gráfico de setores: diferença entre dois setores",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O orçamento de uma obra, de R$ 720.000,00, foi representado num gráfico de setores. O setor de materiais mede 150° e o de mão de obra mede 90°. A diferença entre o valor destinado a materiais e o destinado à mão de obra é de",
+   "alternativas": [
+    "R$ 60.000,00.",
+    "R$ 300.000,00.",
+    "R$ 180.000,00.",
+    "R$ 120.000,00.",
+    "R$ 480.000,00."
+   ],
+   "correta": 3,
+   "explicacao": "Atalho: a diferença entre os setores é 150° − 90° = 60°, e 60° é 1/6 do círculo.<br>1) 1/6 de R$ 720.000,00 = <b>R$ 120.000,00</b>.<br>Conferindo pelo caminho longo: materiais = 150/360 × 720.000 = 300.000; mão de obra = 90/360 × 720.000 = 180.000; diferença = 120.000.<br>Distratores: R$ 300.000,00 e R$ 180.000,00 são os valores de cada setor, grandezas intermediárias da resolução; R$ 480.000,00 é a soma dos dois setores (240° = 2/3 do total); R$ 60.000,00 trata os 60° de diferença como se fossem 60 mil reais. Os ângulos são proporcionais aos valores, então dá para subtrair os ângulos primeiro e converter só uma vez."
+  },
+  {
+   "id": "m10-q4",
+   "sub": "gráfico de setores: razão entre setores",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Num gráfico de setores que mostra a distribuição dos funcionários de uma construtora por equipe, o setor da equipe de alvenaria mede 120° e o da equipe de elétrica mede 80°. Se a equipe de alvenaria tem 48 funcionários, a equipe de elétrica tem",
+   "alternativas": [
+    "72 funcionários.",
+    "32 funcionários.",
+    "40 funcionários.",
+    "24 funcionários.",
+    "16 funcionários."
+   ],
+   "correta": 1,
+   "explicacao": "Os ângulos são proporcionais às quantidades, então não é preciso conhecer o total.<br>1) Razão entre os setores: 80° ÷ 120° = 2/3.<br>2) Elétrica = 2/3 de 48 = <b>32 funcionários</b>.<br>Conferindo: 120° corresponde a 48, logo cada 10° vale 4 funcionários; 80° vale 8 × 4 = 32.<br>Distratores: 72 vem da razão invertida (48 × 120/80); 40 usa a diferença dos ângulos (120° − 80°) como número de pessoas; 24 é simplesmente a metade de 48, chute que ignora a razão; 16 é a diferença entre as duas equipes (48 − 32), grandeza intermediária que não foi pedida."
+  },
+  {
+   "id": "m10-q5",
+   "sub": "gráfico de setores: porcentagem de um setor sobre outro",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um gráfico de setores mostra a divisão das despesas de um município: 40% com pessoal, 25% com obras, 20% com saúde e o restante com outras despesas. A despesa com obras corresponde a que porcentagem da despesa com pessoal?",
+   "alternativas": [
+    "25%",
+    "15%",
+    "160%",
+    "37,5%",
+    "62,5%"
+   ],
+   "correta": 4,
+   "explicacao": "A pergunta compara um setor com outro setor, não com o total.<br>1) Obras ÷ pessoal = 25% ÷ 40% = 25/40.<br>2) 25/40 = 5/8 = 0,625 = <b>62,5%</b>.<br>Conferindo com valores: se o total fosse R$ 1.000, pessoal seria R$ 400 e obras R$ 250; 250 ÷ 400 = 0,625.<br>Distratores: 25% é a fatia de obras no total (base errada); 15% é a diferença entre os dois percentuais (40 − 25), que mede pontos percentuais, não a razão; 160% é a razão invertida (pessoal ÷ obras = 40/25); 37,5% é o complemento (100% − 62,5%), ou seja, quanto obras fica abaixo de pessoal."
+  },
+  {
+   "id": "m10-q6",
+   "sub": "gráfico de setores: setor que falta e quantidade",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O consumo de água de três prédios da prefeitura num mês, 500 m³ no total, foi representado num gráfico de setores. O setor do prédio da secretaria de obras mede 90° e o da escola mede 162°. O terceiro prédio, a sede administrativa, consumiu",
+   "alternativas": [
+    "150 m³.",
+    "108 m³.",
+    "125 m³.",
+    "225 m³.",
+    "180 m³."
+   ],
+   "correta": 0,
+   "explicacao": "1) Os ângulos somam 360°, então o setor que falta mede 360° − 90° − 162° = 108°.<br>2) Porcentagem: 108 ÷ 3,6 = 30%.<br>3) Consumo: 30% de 500 m³ = <b>150 m³</b>.<br>Distratores: 108 m³ usa o ângulo como se fosse a quantidade; 125 m³ é o consumo da secretaria de obras (90° = 1/4 de 500), setor errado; 225 m³ é o da escola (162° = 45% de 500), também setor errado; 180 m³ vem de dividir 108 por 3 em vez de 3,6 (36% de 500). Lembre que 1% do círculo corresponde a 3,6°."
+  },
+  {
+   "id": "m10-q7",
+   "sub": "gráfico de colunas: variação entre períodos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um gráfico de colunas mostra o consumo de água de um reservatório escolar: 400 m³ em janeiro, 500 m³ em fevereiro e 450 m³ em março. De fevereiro para março, o consumo teve",
+   "alternativas": [
+    "aumento de 25%.",
+    "redução de 50%.",
+    "aumento de 12,5%.",
+    "redução de 10%.",
+    "redução de 20%."
+   ],
+   "correta": 3,
+   "explicacao": "Variação percentual = (novo − antigo) ÷ antigo, e o antigo aqui é fevereiro.<br>1) Diferença: 450 − 500 = −50 m³ (caiu).<br>2) Base: o valor de fevereiro, 500. −50 ÷ 500 = −0,10.<br>3) Resultado: <b>redução de 10%</b>.<br>Distratores: aumento de 25% é a variação de janeiro para fevereiro (400 → 500), período errado; aumento de 12,5% compara janeiro com março (400 → 450); redução de 50% lê a diferença absoluta (50 m³) como porcentagem; redução de 20% usa a variação de janeiro para fevereiro (100 m³) dividida pelo valor de fevereiro (100 ÷ 500): período errado e base errada. Sempre identifique primeiro qual coluna é o \"antes\": ela é a base."
+  },
+  {
+   "id": "m10-q8",
+   "sub": "tabela de dupla entrada: porcentagem de uma coluna",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "A tabela mostra os pedidos de serviço recebidos pela secretaria de obras de um município num mês, por bairro e por tipo.<table><thead><tr><th>Bairro</th><th>Pavimentação</th><th>Drenagem</th><th>Iluminação</th></tr></thead><tbody><tr><td>Norte</td><td>12</td><td>8</td><td>20</td></tr><tr><td>Sul</td><td>15</td><td>6</td><td>4</td></tr><tr><td>Leste</td><td>13</td><td>6</td><td>16</td></tr></tbody></table>Do total de pedidos de drenagem, a porcentagem que veio do Bairro Sul foi de",
+   "alternativas": [
+    "6%.",
+    "24%.",
+    "30%.",
+    "25%.",
+    "20%."
+   ],
+   "correta": 2,
+   "explicacao": "Numa tabela de dupla entrada, primeiro identifique a base da porcentagem: \"do total de pedidos de drenagem\" é a coluna Drenagem.<br>1) Total da coluna: 8 + 6 + 6 = 20 pedidos.<br>2) Pedidos de drenagem do Sul: 6 (cruzamento da linha Sul com a coluna Drenagem).<br>3) 6 ÷ 20 = 0,30 = <b>30%</b>.<br>Distratores: 6% divide 6 pelo total geral de pedidos (40 + 25 + 35 = 100), base errada; 24% divide pela linha do Sul (6 ÷ 25), outra base errada; 25% é a participação do Sul em todos os pedidos (25 ÷ 100), que não foi perguntada; 20% é o total da coluna de drenagem lido como porcentagem do total geral (20 ÷ 100)."
+  },
+  {
+   "id": "m10-q9",
+   "sub": "completar valor faltante a partir do total",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em 4 semanas, uma obra recebeu 840 sacos de cimento. Na 1ª semana chegaram 180 sacos e na 3ª, 210. Na 4ª semana chegou o dobro do que chegou na 2ª. A quantidade recebida na 4ª semana superou a da 1ª semana em",
+   "alternativas": [
+    "150 sacos.",
+    "120 sacos.",
+    "300 sacos.",
+    "90 sacos.",
+    "450 sacos."
+   ],
+   "correta": 1,
+   "explicacao": "1) O que falta para o total: 840 − 180 − 210 = 450 sacos, que é a soma da 2ª com a 4ª semana.<br>2) A 4ª é o dobro da 2ª: 2ª = x e 4ª = 2x, então 3x = 450 e x = 150. A 4ª semana recebeu 300 sacos.<br>3) Comparação pedida: 300 − 180 = <b>120 sacos</b>.<br>Distratores: 150 é a 2ª semana e 300 é a 4ª semana, valores intermediários; 450 é a soma das duas semanas faltantes; 90 compara a 4ª com a 3ª semana (300 − 210), semana errada. Leia a última linha do enunciado: a VUNESP costuma pedir uma diferença, não o valor calculado primeiro."
+  },
+  {
+   "id": "m10-q10",
+   "sub": "tabela de balanço com células em branco",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "A tabela mostra a movimentação de tubos de PVC no almoxarifado de uma prefeitura. O estoque final de janeiro é o estoque inicial de fevereiro, e algumas células não foram preenchidas.<table><thead><tr><th>Mês</th><th>Estoque inicial</th><th>Entradas</th><th>Saídas</th><th>Estoque final</th></tr></thead><tbody><tr><td>Janeiro</td><td>120</td><td>80</td><td>?</td><td>90</td></tr><tr><td>Fevereiro</td><td>?</td><td>?</td><td>70</td><td>140</td></tr></tbody></table>A soma das saídas de janeiro com as entradas de fevereiro é igual a",
+   "alternativas": [
+    "320.",
+    "200.",
+    "150.",
+    "260.",
+    "230."
+   ],
+   "correta": 4,
+   "explicacao": "Regra do balanço: inicial + entradas − saídas = final.<br>1) Janeiro (uma incógnita só): 120 + 80 − saídas = 90, então saídas = 200 − 90 = 110.<br>2) O estoque inicial de fevereiro é o final de janeiro: 90.<br>3) Fevereiro: 90 + entradas − 70 = 140, então entradas = 140 + 70 − 90 = 120.<br>4) Soma pedida: 110 + 120 = <b>230</b>.<br>Distratores: 320 considera o estoque inicial de fevereiro igual a zero (entradas = 210); 200 usa o inicial de janeiro (120) também em fevereiro (entradas = 90); 150 calcula as saídas de janeiro como 120 − 90 = 30, esquecendo as entradas; 260 é vizinho numérico. Comece sempre pela linha que tem uma única célula vazia."
+  },
+  {
+   "id": "m10-q11",
+   "sub": "gráfico de linhas: maior variação percentual",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Um gráfico de linhas mostra os alvarás de construção emitidos por mês: 20 em janeiro, 30 em fevereiro, 25 em março, 40 em abril e 60 em maio. Entre dois meses consecutivos, o maior aumento percentual foi de",
+   "alternativas": [
+    "50%.",
+    "37,5%.",
+    "200%.",
+    "60%.",
+    "100%."
+   ],
+   "correta": 3,
+   "explicacao": "Calcule cada variação sobre o mês anterior (a base é sempre o \"antes\"):<br>1) jan → fev: 10 ÷ 20 = +50%.<br>2) fev → mar: −5 ÷ 30 ≈ −16,7% (queda).<br>3) mar → abr: 15 ÷ 25 = <b>+60%</b>.<br>4) abr → mai: 20 ÷ 40 = +50%.<br>O maior aumento percentual é 60%, de março para abril.<br>Distratores: 50% é o que acha quem escolhe o maior aumento absoluto (abril → maio, +20 alvarás), mas o aumento absoluto maior não é o percentual maior porque a base é maior; 37,5% divide 15 pelo valor novo (15 ÷ 40), base errada; 200% e 100% comparam meses não consecutivos (janeiro → maio e janeiro → abril)."
+  },
+  {
+   "id": "m10-q12",
+   "sub": "tabela: variação do valor unitário",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "A tabela mostra a compra de massa asfáltica feita por uma prefeitura em dois anos.<table><thead><tr><th>Ano</th><th>Quantidade (t)</th><th>Valor total (R$)</th></tr></thead><tbody><tr><td>2025</td><td>150</td><td>60.000,00</td></tr><tr><td>2026</td><td>180</td><td>79.200,00</td></tr></tbody></table>De 2025 para 2026, o preço por tonelada teve",
+   "alternativas": [
+    "aumento de 10%.",
+    "aumento de 12%.",
+    "aumento de 20%.",
+    "aumento de 32%.",
+    "aumento de 40%."
+   ],
+   "correta": 0,
+   "explicacao": "A pergunta é sobre o preço por tonelada, não sobre o valor total.<br>1) Preço unitário em 2025: 60.000 ÷ 150 = R$ 400,00 por tonelada.<br>2) Preço unitário em 2026: 79.200 ÷ 180 = R$ 440,00 por tonelada.<br>3) Variação: (440 − 400) ÷ 400 = 40 ÷ 400 = <b>aumento de 10%</b>.<br>Distratores: 32% é a variação do valor total (79.200 ÷ 60.000 = 1,32), a armadilha preferida da banca; 20% é a variação da quantidade (150 → 180); 12% é a diferença 32 − 20, subtração de percentuais que não tem sentido; 40% lê os R$ 40,00 de diferença como porcentagem. Conferência: 180 t × R$ 440 = R$ 79.200."
+  },
+  {
+   "id": "m10-q13",
+   "sub": "tabela de percentuais: afirmação necessariamente verdadeira",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma tabela informa apenas a porcentagem das fiscalizações de obras que encontraram irregularidade em cada dia: 20% na segunda-feira, 25% na terça e 10% na quarta. O número de fiscalizações de cada dia não foi informado. É necessariamente verdadeiro que",
+   "alternativas": [
+    "na terça houve mais fiscalizações irregulares do que na segunda.",
+    "na quarta houve menos fiscalizações irregulares do que na segunda.",
+    "na terça, 3 em cada 4 fiscalizações não acharam irregularidade.",
+    "nos três dias, 55% das fiscalizações acharam irregularidade.",
+    "nos três dias, a taxa de irregularidade foi a média dos percentuais."
+   ],
+   "correta": 2,
+   "explicacao": "Percentuais de totais diferentes não se comparam em quantidade, não se somam e não aceitam média simples.<br>1) Na terça, 25% acharam irregularidade, logo 75% não acharam; 75% = 3/4, ou seja, <b>3 em cada 4</b>. Isso vale qualquer que seja o número de fiscalizações do dia.<br>2) As comparações de quantidade entre dias dependem dos totais: 25% de 40 fiscalizações são 10, menos que 20% de 100, que são 20. Da mesma forma, 10% de 300 (30) supera 20% de 100 (20).<br>3) Somar 20 + 25 + 10 = 55% não tem sentido: cada percentual tem uma base diferente, e o resultado conjunto fica entre 10% e 25%.<br>4) A média simples dos percentuais (≈ 18,3%) só daria a taxa conjunta se os três dias tivessem o mesmo número de fiscalizações, o que não foi informado."
+  },
+  {
+   "id": "m10-q14",
+   "sub": "gráfico de barras: julgar afirmações",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um gráfico de barras mostra as obras concluídas num ano por região de uma cidade: Norte, 50; Sul, 30; Leste, 80; Oeste, 40. Com base nesses dados, é correto afirmar que",
+   "alternativas": [
+    "a região Norte concluiu o dobro de obras da região Sul.",
+    "a região Oeste respondeu por 40% das obras concluídas.",
+    "Sul e Oeste juntas concluíram mais obras que a região Leste.",
+    "a região Norte respondeu por 50% das obras concluídas.",
+    "a região Leste respondeu por 40% das obras concluídas."
+   ],
+   "correta": 4,
+   "explicacao": "1) Total de obras: 50 + 30 + 80 + 40 = 200.<br>2) Leste: 80 ÷ 200 = 0,40 = <b>40%</b>. Afirmação correta.<br>Conferindo as demais:<br>• Norte (50) não é o dobro do Sul (30); o dobro seria 60.<br>• Oeste: 40 ÷ 200 = 20%, não 40%; quem marca 40% leu o valor da barra como porcentagem.<br>• Sul + Oeste = 70, menos que os 80 do Leste.<br>• Norte: 50 ÷ 200 = 25%, não 50%; de novo, o valor da barra foi lido como porcentagem.<br>Para dizer \"quantos por cento do total\" é preciso somar todas as barras primeiro; o número no alto da barra é quantidade, não porcentagem."
+  },
+  {
+   "id": "m10-q15",
+   "sub": "média: entrou um elemento",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Os 9 funcionários de um setor da prefeitura tinham salário médio de R$ 3.200,00. Com a contratação de mais um funcionário, o salário médio do setor passou a ser R$ 3.100,00. O salário do novo funcionário é",
+   "alternativas": [
+    "R$ 3.000,00.",
+    "R$ 2.200,00.",
+    "R$ 3.100,00.",
+    "R$ 3.150,00.",
+    "R$ 2.100,00."
+   ],
+   "correta": 1,
+   "explicacao": "Trabalhe com as somas: soma = média × quantidade.<br>1) Soma antes: 9 × 3.200 = R$ 28.800,00.<br>2) Soma depois: 10 × 3.100 = R$ 31.000,00.<br>3) Novo salário: 31.000 − 28.800 = <b>R$ 2.200,00</b>.<br>Teste de sentido: a média caiu, então quem entrou ganha menos que a média antiga, e bem menos, porque uma só pessoa puxou a média de 10 para baixo em R$ 100.<br>Distratores: R$ 3.000,00 subtrai a queda da média (100) da média nova, como se as médias se subtraíssem; R$ 3.100,00 é a média nova; R$ 3.150,00 é a média das duas médias, sem sentido aqui; R$ 2.100,00 é vizinho numérico que pega quem erra a subtração final."
+  },
+  {
+   "id": "m10-q16",
+   "sub": "média: saiu um elemento",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Cinco máquinas de uma obra consomem, em média, 48 litros de diesel por dia cada uma. Uma delas foi retirada da obra, e a média diária das quatro restantes passou a ser 45 litros. A máquina retirada consumia, por dia,",
+   "alternativas": [
+    "51 litros.",
+    "45 litros.",
+    "57 litros.",
+    "60 litros.",
+    "63 litros."
+   ],
+   "correta": 3,
+   "explicacao": "1) Soma com as cinco máquinas: 5 × 48 = 240 litros por dia.<br>2) Soma com as quatro restantes: 4 × 45 = 180 litros por dia.<br>3) A que saiu: 240 − 180 = <b>60 litros</b>.<br>Teste de sentido: a média caiu depois da saída, então a máquina retirada consumia mais que a média antiga de 48 litros.<br>Distratores: 51 litros soma a queda da média (3) à média antiga, como se a diferença das médias bastasse; 45 litros é a média nova; 57 e 63 litros são vizinhos numéricos de quem erra uma das multiplicações. O caminho seguro é sempre comparar as duas somas, ajustando a quantidade de elementos (5 antes, 4 depois)."
+  },
+  {
+   "id": "m10-q17",
+   "sub": "média: três médias e número de elementos",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma equipe de manutenção anotou o número de chamados atendidos em cada dia de um período. A média diária foi de 30 chamados. Desconsiderando o dia com mais chamados, a média dos demais dias cai para 28; desconsiderando também o dia com menos chamados, a média dos dias restantes passa a ser 29. Se a diferença entre o maior e o menor número diário de chamados foi 34, o total de chamados atendidos no período foi",
+   "alternativas": [
+    "360.",
+    "300.",
+    "330.",
+    "390.",
+    "420."
+   ],
+   "correta": 0,
+   "explicacao": "Seja n o número de dias. Use soma = média × quantidade.<br>1) Soma total: 30n.<br>2) Sem o maior (M): 28(n − 1). Logo M = 30n − 28n + 28 = 2n + 28.<br>3) Sem o maior e sem o menor (m): 29(n − 2). Logo m = 28(n − 1) − 29(n − 2) = 28n − 28 − 29n + 58 = 30 − n.<br>4) M − m = (2n + 28) − (30 − n) = 3n − 2 = 34, então n = 12 dias.<br>5) Total: 30 × 12 = <b>360 chamados</b>.<br>Conferência: M = 52 e m = 18 (diferença 34); 360 − 52 = 308 = 28 × 11; 308 − 18 = 290 = 29 × 10.<br>Distratores: 300, 330, 390 e 420 correspondem a 10, 11, 13 e 14 dias, que aparecem quando se erra o número de elementos que sobra em cada etapa (n − 1 e n − 2)."
+  },
+  {
+   "id": "m10-q18",
+   "sub": "média de tabela como insumo de outra conta",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "A tabela mostra o preço do litro de diesel em dois postos durante quatro semanas.<table><thead><tr><th>Semana</th><th>Posto A (R$)</th><th>Posto B (R$)</th></tr></thead><tbody><tr><td>1ª</td><td>5,90</td><td>6,30</td></tr><tr><td>2ª</td><td>6,10</td><td>6,10</td></tr><tr><td>3ª</td><td>6,00</td><td>6,40</td></tr><tr><td>4ª</td><td>6,20</td><td>6,00</td></tr></tbody></table>Uma frota consumirá 1.200 litros. A diferença entre pagar todo esse diesel pelo preço médio do posto B e pagá-lo pelo preço médio do posto A é de",
+   "alternativas": [
+    "R$ 720,00.",
+    "R$ 240,00.",
+    "R$ 180,00.",
+    "R$ 7.260,00.",
+    "R$ 7.440,00."
+   ],
+   "correta": 2,
+   "explicacao": "1) Soma do posto A: 5,90 + 6,10 + 6,00 + 6,20 = 24,20; média = 24,20 ÷ 4 = R$ 6,05.<br>2) Soma do posto B: 6,30 + 6,10 + 6,40 + 6,00 = 24,80; média = 24,80 ÷ 4 = R$ 6,20.<br>3) Diferença das médias: 6,20 − 6,05 = R$ 0,15 por litro (atalho: diferença das somas ÷ 4 = 0,60 ÷ 4).<br>4) Para 1.200 litros: 0,15 × 1.200 = <b>R$ 180,00</b>.<br>Distratores: R$ 720,00 usa a diferença das somas (0,60) sem dividir por 4; R$ 240,00 compara os maiores preços de cada posto (6,40 − 6,20 = 0,20), e não as médias; R$ 7.260,00 e R$ 7.440,00 são os gastos totais com o preço médio de A e de B, valores intermediários. A média aqui é insumo, não a resposta final."
+  },
+  {
+   "id": "m10-q19",
+   "sub": "média: valor que falta",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "A média dos salários de 4 estagiários de uma prefeitura é R$ 1.500,00. Três deles recebem R$ 1.400,00, R$ 1.450,00 e R$ 1.600,00. O quarto estagiário recebe",
+   "alternativas": [
+    "R$ 1.500,00.",
+    "R$ 1.450,00.",
+    "R$ 1.600,00.",
+    "R$ 1.650,00.",
+    "R$ 1.550,00."
+   ],
+   "correta": 4,
+   "explicacao": "1) Soma total: 4 × 1.500 = R$ 6.000,00.<br>2) Soma dos três conhecidos: 1.400 + 1.450 + 1.600 = R$ 4.450,00.<br>3) Quarto salário: 6.000 − 4.450 = <b>R$ 1.550,00</b>.<br>Atalho pelos desvios em relação à média: −100, −50 e +100 somam −50; para o total de desvios dar zero, o quarto precisa estar 50 acima da média, ou seja, 1.550.<br>Distratores: R$ 1.500,00 é a própria média; R$ 1.450,00 aparece com erro de sinal nos desvios (50 abaixo em vez de 50 acima); R$ 1.600,00 e R$ 1.650,00 são vizinhos de quem soma errado os valores conhecidos."
+  },
+  {
+   "id": "m10-q20",
+   "sub": "média de três valores: achar o do meio",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Três lotes de um loteamento têm área média de 420 m². A média das áreas dos dois lotes maiores é 480 m², e a diferença entre a área do maior e a do menor é 220 m². A área do lote intermediário é",
+   "alternativas": [
+    "420 m².",
+    "440 m².",
+    "480 m².",
+    "520 m².",
+    "300 m²."
+   ],
+   "correta": 1,
+   "explicacao": "1) Soma das três áreas: 3 × 420 = 1.260 m².<br>2) Soma dos dois maiores: 2 × 480 = 960 m².<br>3) Menor lote: 1.260 − 960 = 300 m².<br>4) Maior lote: 300 + 220 = 520 m².<br>5) Intermediário: 960 − 520 = <b>440 m²</b>.<br>Conferência: 300 + 440 + 520 = 1.260 e (440 + 520) ÷ 2 = 480.<br>Distratores: 420 m² é a média dos três, que não precisa coincidir com o valor do meio; 480 m² é a média dos dois maiores; 520 m² é o maior lote e 300 m² é o menor, ambos valores intermediários da resolução."
+  },
+  {
+   "id": "m10-q21",
+   "sub": "valor que falta para atingir a média",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um fiscal de obras da prefeitura vistoriou 12, 15, 9 e 16 obras de segunda a quinta-feira. Para que a média diária da semana, de segunda a sexta-feira, seja de 14 obras, o número de obras que ele deverá vistoriar na sexta-feira é",
+   "alternativas": [
+    "14",
+    "15",
+    "18",
+    "13",
+    "16"
+   ],
+   "correta": 2,
+   "explicacao": "Trabalhe com a soma, não com a média.<br>1) Soma necessária nos 5 dias = média × quantidade = 14 × 5 = 70 obras.<br>2) Soma de segunda a quinta = 12 + 15 + 9 + 16 = 52 obras.<br>3) Sexta-feira = 70 − 52 = 18 obras.<br>Conferência pelos desvios: os quatro primeiros dias ficaram, juntos, 4 obras abaixo da meta (−2, +1, −5, +2 = −4); a sexta precisa compensar isso: 14 + 4 = 18.<br>Erros que levam aos distratores: responder 14 é repetir a média desejada, como se bastasse a sexta ficar na meta; 13 é a média dos quatro dias conhecidos (52 ÷ 4), resposta a uma pergunta que não foi feita; 15 e 16 vêm de compensar só parte do déficit (somar à meta 1 ou 2 em vez de 4)."
+  },
+  {
+   "id": "m10-q22",
+   "sub": "retirar um elemento e nova média",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma equipe de 8 operários contratada para uma obra da prefeitura tinha salário médio de R$ 2.500,00. Um dos operários foi desligado e o salário médio dos 7 que ficaram passou a ser R$ 2.400,00. O salário do operário desligado era de",
+   "alternativas": [
+    "R$ 3.200,00",
+    "R$ 800,00",
+    "R$ 2.600,00",
+    "R$ 2.700,00",
+    "R$ 3.000,00"
+   ],
+   "correta": 0,
+   "explicacao": "Quando sai um elemento, compare as somas.<br>1) Soma dos 8 salários = 8 × 2.500 = R$ 20.000,00.<br>2) Soma dos 7 que ficaram = 7 × 2.400 = R$ 16.800,00.<br>3) Salário de quem saiu = 20.000 − 16.800 = R$ 3.200,00.<br>Teste de sentido: a média caiu depois da saída, então quem saiu ganhava mais do que a média antiga de R$ 2.500,00. Confere.<br>Erros que levam aos distratores: R$ 800,00 aparece quando se multiplica as duas médias por 8, esquecendo que agora são só 7 operários (20.000 − 19.200); R$ 2.600,00 é somar à média antiga a diferença de R$ 100,00 entre as médias, como se só a média importasse; R$ 2.700,00 e R$ 3.000,00 são palpites na direção certa (acima de 2.500), mas sem a conta das somas."
+  },
+  {
+   "id": "m10-q23",
+   "sub": "incluir um elemento e nova média",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Nos 6 primeiros meses do ano, o setor de aprovação de projetos de uma prefeitura emitiu, em média, 45 alvarás de construção por mês. Incluindo os alvarás emitidos em julho, a média mensal dos 7 meses passou a ser 48. O número de alvarás emitidos em julho foi",
+   "alternativas": [
+    "63",
+    "51",
+    "48",
+    "66",
+    "69"
+   ],
+   "correta": 3,
+   "explicacao": "Quando entra um elemento, a diferença das somas é o valor dele.<br>1) Soma dos 6 meses = 6 × 45 = 270 alvarás.<br>2) Soma dos 7 meses = 7 × 48 = 336 alvarás.<br>3) Julho = 336 − 270 = 66 alvarás.<br>Atalho pelos desvios: julho precisa ficar na nova média (48) e ainda levantar os 6 meses anteriores em 3 cada um: 48 + 6 × 3 = 66.<br>Erros que levam aos distratores: 63 é usar a média antiga no atalho (45 + 6 × 3), misturando as duas médias; 51 é somar à nova média apenas a diferença de 3 entre as médias; 48 é supor que julho tem o valor da nova média; 69 é somar 7 × 3 à nova média, contando o próprio julho entre os que precisavam ser compensados."
+  },
+  {
+   "id": "m10-q24",
+   "sub": "média após correção de valor errado",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Ao conferir as notas de entrega de 10 caminhões-betoneira, um fiscal calculou o volume médio de 7,8 m³ por caminhão. Depois, percebeu que um caminhão de 8 m³ havia sido anotado como 6 m³. Corrigido o erro, o volume médio por caminhão passa a ser",
+   "alternativas": [
+    "9,8 m³",
+    "8,0 m³",
+    "7,6 m³",
+    "8,2 m³",
+    "7,9 m³"
+   ],
+   "correta": 1,
+   "explicacao": "Na correção de um valor, a quantidade de elementos não muda; muda só a soma.<br>1) Soma registrada = 10 × 7,8 = 78 m³.<br>2) O valor certo é 2 m³ maior que o anotado (8 − 6): soma correta = 78 + 2 = 80 m³.<br>3) Média correta = 80 ÷ 10 = 8,0 m³.<br>Atalho: a média muda em (certo − errado) ÷ n = 2 ÷ 10 = 0,2 m³; 7,8 + 0,2 = 8,0.<br>Erros que levam aos distratores: 9,8 m³ é somar os 2 m³ direto na média, sem dividir pelos 10 caminhões; 7,6 m³ é subtrair a diferença em vez de somar (o valor certo é maior, então a média sobe); 8,2 m³ é somar 0,4, contando a diferença duas vezes; 7,9 m³ é dividir a diferença por 20."
+  },
+  {
+   "id": "m10-q25",
+   "sub": "média de dois grupos juntados",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A secretaria de obras de um município tem 20 engenheiros, com salário médio de R$ 9.000,00, e 30 técnicos, com salário médio de R$ 4.000,00. Considerando os 50 servidores juntos, o salário médio é de",
+   "alternativas": [
+    "R$ 6.500,00",
+    "R$ 7.000,00",
+    "R$ 5.500,00",
+    "R$ 6.250,00",
+    "R$ 6.000,00"
+   ],
+   "correta": 4,
+   "explicacao": "Grupos de tamanhos diferentes: some as somas, não as médias.<br>1) Soma dos engenheiros = 20 × 9.000 = R$ 180.000,00.<br>2) Soma dos técnicos = 30 × 4.000 = R$ 120.000,00.<br>3) Soma geral = R$ 300.000,00; média = 300.000 ÷ 50 = R$ 6.000,00.<br>Conferência: o grupo maior (técnicos) puxa a média para perto de 4.000, por isso o resultado fica abaixo do ponto médio entre 4.000 e 9.000.<br>Erros que levam aos distratores: R$ 6.500,00 é a média das médias ((9.000 + 4.000) ÷ 2), que só valeria se os grupos tivessem o mesmo tamanho; R$ 7.000,00 é trocar os pesos (20 × 4.000 + 30 × 9.000 = 350.000, dividido por 50); R$ 5.500,00 e R$ 6.250,00 são valores vizinhos sem conta que os sustente."
+  },
+  {
+   "id": "m10-q26",
+   "sub": "grupos juntados: achar o tamanho de um grupo",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Na operação tapa-buracos, a equipe A, com 12 operários, produziu em média 40 m² por operário. A equipe B produziu em média 50 m² por operário. Juntando as duas equipes, a média foi de 46 m² por operário. O total de operários das duas equipes era",
+   "alternativas": [
+    "18",
+    "24",
+    "30",
+    "36",
+    "12"
+   ],
+   "correta": 2,
+   "explicacao": "Monte a equação com as somas, ou use os desvios em relação à média geral.<br>1) Chame de n o número de operários de B. Soma de A = 12 × 40 = 480; soma de B = 50n; soma geral = 46 × (12 + n).<br>2) 480 + 50n = 552 + 46n → 4n = 72 → n = 18.<br>3) Total = 12 + 18 = 30 operários.<br>Pelos desvios: cada operário de A ficou 6 m² abaixo de 46 (falta total de 12 × 6 = 72); cada um de B ficou 4 m² acima; são necessários 72 ÷ 4 = 18 operários em B.<br>Conferência: (480 + 900) ÷ 30 = 46. Confere.<br>Erros que levam aos distratores: 18 é o número de operários só de B (resposta intermediária; a pergunta pede o total); 24 é supor as duas equipes do mesmo tamanho (12 + 12), mas aí a média geral seria (40 + 50) ÷ 2 = 45, e não 46; 12 é só o tamanho da equipe A, dado do enunciado; 36 é dividir 72 por 2 em vez de 4."
+  },
+  {
+   "id": "m10-q27",
+   "sub": "média ponderada",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em uma licitação do tipo técnica e preço, a nota final de cada empresa é a média ponderada entre a nota técnica, com peso 3, e a nota de preço, com peso 2. Uma empresa obteve nota técnica 8 e nota de preço 6. A nota final dessa empresa foi",
+   "alternativas": [
+    "7,2",
+    "7,0",
+    "6,8",
+    "7,5",
+    "7,4"
+   ],
+   "correta": 0,
+   "explicacao": "Média ponderada: cada nota vale tantas vezes quanto o seu peso.<br>1) Nota técnica × peso = 8 × 3 = 24.<br>2) Nota de preço × peso = 6 × 2 = 12.<br>3) Soma = 36; soma dos pesos = 3 + 2 = 5; média = 36 ÷ 5 = 7,2.<br>Conferência: como a nota maior (8) tem o peso maior, o resultado precisa ficar acima da média simples de 7. Confere.<br>Erros que levam aos distratores: 7,0 é a média simples (8 + 6) ÷ 2, ignorando os pesos; 6,8 é trocar os pesos (8 × 2 + 6 × 3 = 34; 34 ÷ 5); 7,5 e 7,4 são valores acima de 7 que não saem da conta (por exemplo, dividir 36 por 5 errado). Os critérios de pontuação de uma licitação real vêm no edital; aqui o que se cobra é só a conta da média ponderada."
+  },
+  {
+   "id": "m10-q28",
+   "sub": "gráfico de setores: ângulo → quantidade",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em 2026, a fiscalização de posturas de um município realizou 480 vistorias. Em um gráfico de setores com o resultado dessas vistorias, o setor que representa as vistorias com autuação tem ângulo central de 135°. O número de vistorias com autuação foi",
+   "alternativas": [
+    "135",
+    "160",
+    "240",
+    "180",
+    "120"
+   ],
+   "correta": 3,
+   "explicacao": "O círculo inteiro (360°) representa o total de 480 vistorias.<br>1) Fração do setor = 135° ÷ 360° = 3/8 (simplifique por 45: 135 = 3 × 45 e 360 = 8 × 45).<br>2) Quantidade = 3/8 × 480 = 3 × 60 = 180 vistorias.<br>Conferência: 180 é 37,5% de 480, e 37,5 × 3,6° = 135°. Confere.<br>Erros que levam aos distratores: 135 é ler o ângulo como se fosse a quantidade (só valeria se o total fosse 360); 160 é tomar 1/3 do total, como se 135° fosse 120°; 240 é metade do total (180°); 120 é um quarto do total (90°). Aproximar o ângulo de um valor \"redondo\" sem fazer a fração leva a essas alternativas vizinhas."
+  },
+  {
+   "id": "m10-q29",
+   "sub": "gráfico de setores: ângulo → porcentagem",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um gráfico de setores mostra o destino do entulho recolhido pela prefeitura em um mês. O setor correspondente ao entulho enviado para reciclagem tem ângulo central de 54°. Esse setor representa, do total de entulho recolhido,",
+   "alternativas": [
+    "54%",
+    "15%",
+    "5,4%",
+    "18%",
+    "12%"
+   ],
+   "correta": 1,
+   "explicacao": "O círculo todo vale 100% = 360°, então 1% corresponde a 3,6°.<br>1) Porcentagem = ângulo ÷ 3,6° = 54 ÷ 3,6 = 15%.<br>2) Outro caminho: 54/360 = 3/20 = 15/100 = 15%.<br>Conferência: 15% × 3,6° = 54°. Confere.<br>Erros que levam aos distratores: 54% é ler o ângulo como porcentagem, como se o círculo tivesse 100°; 5,4% é dividir o ângulo por 10; 18% é dividir 54 por 300 em vez de 360; 12% é dividir 54 por 4,5, um fator sem sentido no gráfico. Guarde as âncoras: 36° = 10%, 18° = 5%, logo 54° = 15%."
+  },
+  {
+   "id": "m10-q30",
+   "sub": "gráfico de setores: um setor sobre outro",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em um gráfico de setores com os gastos de uma obra de urbanização, o setor de pavimentação asfáltica tem ângulo central de 90° e o setor de calçadas tem 72°. O gasto com calçadas corresponde, do gasto com pavimentação asfáltica, a",
+   "alternativas": [
+    "125%",
+    "20%",
+    "25%",
+    "72%",
+    "80%"
+   ],
+   "correta": 4,
+   "explicacao": "Os ângulos são proporcionais aos gastos, então a razão entre dois setores é a razão entre seus ângulos; não é preciso saber o total.<br>1) Calçadas sobre pavimentação = 72° ÷ 90° = 0,8.<br>2) 0,8 = 80%.<br>Conferência: 80% de 90° = 72°. Confere.<br>Erros que levam aos distratores: 125% é inverter a razão (90 ÷ 72), comparando pavimentação com calçadas; 20% é a porcentagem do setor de calçadas sobre o círculo inteiro (72 ÷ 3,6), resposta a outra pergunta; 25% é a porcentagem do setor de pavimentação sobre o total (90 ÷ 3,6); 72% é ler o ângulo como porcentagem. Na pergunta \"A corresponde a quanto de B\", B vai no denominador."
+  },
+  {
+   "id": "m10-q31",
+   "sub": "variação percentual do valor unitário",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em 2025, uma prefeitura comprou 400 tubos de concreto por R$ 60.000,00 no total. Em 2026, comprou 500 tubos iguais por R$ 66.000,00 no total. Do preço de cada tubo em 2025 para o preço de cada tubo em 2026, houve",
+   "alternativas": [
+    "aumento de 10%",
+    "aumento de 25%",
+    "redução de 12%",
+    "redução de 10%",
+    "aumento de 12%"
+   ],
+   "correta": 2,
+   "explicacao": "A pergunta é sobre o preço de cada tubo, não sobre o gasto total.<br>1) Preço unitário em 2025 = 60.000 ÷ 400 = R$ 150,00.<br>2) Preço unitário em 2026 = 66.000 ÷ 500 = R$ 132,00.<br>3) Variação = (132 − 150) ÷ 150 = −18 ÷ 150 = −0,12 → redução de 12%.<br>Conferência: 150 × 0,88 = 132. Confere.<br>Erros que levam aos distratores: aumento de 10% é a variação do gasto total (60.000 → 66.000), a armadilha clássica; aumento de 25% é a variação da quantidade de tubos (400 → 500); redução de 10% mistura as duas variações (25% − 10% ≈ \"menos 10\"), sem calcular o preço unitário; aumento de 12% acerta o número mas erra o sentido, já que o preço caiu."
+  },
+  {
+   "id": "m10-q32",
+   "sub": "completar tabela de balanço (estoque)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "A tabela mostra a movimentação de sacos de cimento no almoxarifado de obras de uma prefeitura no 1º trimestre. O estoque final de cada mês é igual ao estoque inicial do mês seguinte, e estoque final = estoque inicial + entradas − saídas. Algumas células foram apagadas.<table><thead><tr><th>Mês</th><th>Estoque inicial</th><th>Entradas</th><th>Saídas</th><th>Estoque final</th></tr></thead><tbody><tr><td>Janeiro</td><td>120</td><td>300</td><td>280</td><td></td></tr><tr><td>Fevereiro</td><td></td><td>?</td><td>350</td><td>90</td></tr><tr><td>Março</td><td>90</td><td>400</td><td>?</td><td>70</td></tr></tbody></table>A diferença entre o número de sacos que saíram em março e o número de sacos que entraram em fevereiro é",
+   "alternativas": [
+    "120",
+    "100",
+    "140",
+    "160",
+    "80"
+   ],
+   "correta": 0,
+   "explicacao": "Resolva primeiro a linha que tem uma só incógnita e leve o estoque final para o mês seguinte.<br>1) Janeiro: final = 120 + 300 − 280 = 140 sacos. Esse é o estoque inicial de fevereiro.<br>2) Fevereiro: 140 + entradas − 350 = 90 → entradas = 90 + 350 − 140 = 300 sacos.<br>3) Março: 90 + 400 − saídas = 70 → saídas = 490 − 70 = 420 sacos.<br>4) Diferença pedida = 420 − 300 = 120 sacos.<br>Erros que levam aos distratores: 100 aparece quando se usa como inicial de fevereiro o inicial de janeiro (120), o que dá entradas de 320 (420 − 320); 140 é o estoque final de janeiro, um valor intermediário; 80 é errar o sinal em março, fazendo saídas = 400 − 90 + 70 = 380 (380 − 300); 160 é um valor vizinho sem conta que o sustente. Observe que a pergunta final não é nenhuma das células apagadas, e sim a diferença entre duas delas."
+  },
+  {
+   "id": "m10-q33",
+   "sub": "percentuais de totais diferentes",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na região norte de um município, 40% das 60 obras fiscalizadas estavam irregulares. Na região sul, 25% das 140 obras fiscalizadas estavam irregulares. Considerando as duas regiões juntas, a porcentagem de obras irregulares foi de",
+   "alternativas": [
+    "32,5%",
+    "65%",
+    "30%",
+    "29,5%",
+    "27,5%"
+   ],
+   "correta": 3,
+   "explicacao": "Percentuais de totais diferentes não se somam nem aceitam média simples: volte às quantidades.<br>1) Irregulares no norte = 40% de 60 = 24 obras.<br>2) Irregulares no sul = 25% de 140 = 35 obras.<br>3) Juntas: 24 + 35 = 59 irregulares em 60 + 140 = 200 obras.<br>4) Porcentagem = 59 ÷ 200 = 29,5%.<br>Conferência: o resultado fica mais perto de 25% porque a região sul tem mais obras. Confere.<br>Erros que levam aos distratores: 32,5% é a média simples dos percentuais ((40 + 25) ÷ 2), que ignora o tamanho de cada região; 65% é somar os percentuais; 30% e 27,5% são arredondamentos ou estimativas sem a conta das quantidades. É o mesmo raciocínio da média de dois grupos juntados."
+  },
+  {
+   "id": "m10-q34",
+   "sub": "tabela de dupla entrada com valor faltante e variação",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "A tabela mostra o número de alvarás emitidos por uma prefeitura, por tipo de obra, nos dois primeiros trimestres de um ano. Uma célula ficou ilegível.<table><thead><tr><th>Tipo de obra</th><th>1º trimestre</th><th>2º trimestre</th></tr></thead><tbody><tr><td>Residencial</td><td>120</td><td>150</td></tr><tr><td>Comercial</td><td>40</td><td>?</td></tr><tr><td>Reforma</td><td>80</td><td>70</td></tr><tr><td>Total</td><td>240</td><td>280</td></tr></tbody></table>Do 1º para o 2º trimestre, o número de alvarás para obras comerciais aumentou",
+   "alternativas": [
+    "150%",
+    "50%",
+    "20%",
+    "cerca de 33%",
+    "cerca de 17%"
+   ],
+   "correta": 1,
+   "explicacao": "São dois passos: completar a célula pelo total da coluna e só depois calcular a variação.<br>1) Comercial no 2º trimestre = total − demais = 280 − 150 − 70 = 60 alvarás.<br>2) Variação = (60 − 40) ÷ 40 = 20 ÷ 40 = 0,5 → aumento de 50%.<br>A base da variação é sempre o valor antigo (40).<br>Erros que levam aos distratores: 150% é confundir \"60 é 150% de 40\" com aumento de 150%; 20% é tomar o aumento absoluto (20 alvarás) como se fosse porcentagem; cerca de 33% é dividir o aumento pelo valor novo (20 ÷ 60); cerca de 17% é a variação do total de alvarás (240 → 280, ou 40 ÷ 240), que responde a outra pergunta."
+  },
+  {
+   "id": "m10-q35",
+   "sub": "gráfico de colunas comparado à média",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um gráfico de colunas mostra quantos metros de rede de esgoto a prefeitura implantou em cada mês: janeiro, 300 m; fevereiro, 450 m; março, 250 m; abril, 500 m; maio, 500 m. O número de meses em que a extensão implantada ficou acima da média mensal desse período é",
+   "alternativas": [
+    "1",
+    "2",
+    "4",
+    "5",
+    "3"
+   ],
+   "correta": 4,
+   "explicacao": "Primeiro a média, depois a comparação mês a mês.<br>1) Soma = 300 + 450 + 250 + 500 + 500 = 2.000 m.<br>2) Média = 2.000 ÷ 5 = 400 m por mês.<br>3) Acima de 400 m: fevereiro (450), abril (500) e maio (500) → 3 meses.<br>Conferência pelos desvios: −100, +50, −150, +100, +100 somam zero, como deve ser em relação à média.<br>Erros que levam aos distratores: 2 é contar abril e maio como um só valor (o maior), ou esquecer fevereiro por estar só 50 m acima; 1 é contar apenas o maior valor como \"acima\"; 4 é comparar com o menor valor (250 m) em vez da média; 5 é contar todos os meses."
+  },
+  {
+   "id": "m10-q36",
+   "sub": "gráfico de linhas: variação entre períodos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um gráfico de linhas mostra as reclamações sobre buracos recebidas pela ouvidoria de um município: 600 em 2022, 750 em 2023, 800 em 2024 e 960 em 2025. Comparando cada ano com o anterior, o maior aumento percentual foi de",
+   "alternativas": [
+    "25%",
+    "20%",
+    "60%",
+    "cerca de 17%",
+    "cerca de 7%"
+   ],
+   "correta": 0,
+   "explicacao": "Calcule a variação de cada par de anos sobre o ano anterior.<br>1) 2022 → 2023: aumento de 150 sobre 600 = 25%.<br>2) 2023 → 2024: aumento de 50 sobre 750 ≈ 6,7%.<br>3) 2024 → 2025: aumento de 160 sobre 800 = 20%.<br>O maior aumento percentual é 25%.<br>Exceção que derruba candidatos: o maior aumento absoluto (160, de 2024 para 2025) não é o maior aumento percentual, porque a base de 2024 é maior.<br>Erros que levam aos distratores: 20% é escolher o par com maior aumento absoluto; 60% é a variação acumulada de 2022 para 2025 (600 → 960), que não compara anos consecutivos; cerca de 17% é dividir 160 pelo valor novo (960); cerca de 7% é a menor das variações."
+  },
+  {
+   "id": "m10-q37",
+   "sub": "média acumulada e contagem de dias",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Desde o dia em que abriu, um ecoponto municipal recebeu em média 40 caçambas de entulho por dia, até o fim do dia de ontem. Hoje, dia 20 de março, chegaram 64 caçambas, e a média diária, contando todos os dias desde a abertura, passou a ser 42. O ecoponto abriu no dia",
+   "alternativas": [
+    "8 de março",
+    "10 de março",
+    "9 de março",
+    "11 de março",
+    "7 de março"
+   ],
+   "correta": 2,
+   "explicacao": "Chame de n o número de dias até ontem e compare as somas.<br>1) Soma até ontem = 40n; soma até hoje = 40n + 64 = 42 × (n + 1).<br>2) 40n + 64 = 42n + 42 → 2n = 22 → n = 11 dias até ontem.<br>3) Contando hoje, o ecoponto funcionou 12 dias, de dia 9 a dia 20 de março (20 − 11 = 9).<br>Conferência: 11 × 40 + 64 = 504 e 504 ÷ 12 = 42. Confere.<br>Atalho pelos desvios: as 64 caçambas de hoje ficaram 22 acima da nova média e precisam levantar em 2 cada um dos n dias anteriores: 2n = 22.<br>Erros que levam aos distratores: 8 de março vem de errar a equação como 64 = 40 + 2n (n = 12) ou de subtrair 12 de 20, contando hoje duas vezes; 11 de março é usar n = 11 como se fosse a data; 10 e 7 de março são erros de contagem de um dia ou de dois."
+  },
+  {
+   "id": "m10-q38",
+   "sub": "média de três valores com condições encadeadas",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Três empresas apresentaram propostas para o recapeamento de uma avenida. A média das três propostas foi R$ 300 mil, a média das duas propostas mais caras foi R$ 320 mil, e a diferença entre a mais cara e a mais barata foi R$ 90 mil. O valor da proposta intermediária era",
+   "alternativas": [
+    "R$ 300 mil",
+    "R$ 260 mil",
+    "R$ 350 mil",
+    "R$ 290 mil",
+    "R$ 320 mil"
+   ],
+   "correta": 3,
+   "explicacao": "Transforme cada média em soma e encadeie.<br>1) Soma das três = 3 × 300 = R$ 900 mil.<br>2) Soma das duas mais caras = 2 × 320 = R$ 640 mil.<br>3) Mais barata = 900 − 640 = R$ 260 mil.<br>4) Mais cara = 260 + 90 = R$ 350 mil.<br>5) Intermediária = 640 − 350 = R$ 290 mil.<br>Conferência: 260 + 290 + 350 = 900 e (290 + 350) ÷ 2 = 320. Confere.<br>Erros que levam aos distratores: R$ 300 mil é supor que a intermediária é igual à média; R$ 260 mil é a proposta mais barata e R$ 350 mil a mais cara, valores intermediários da resolução; R$ 320 mil é a média das duas mais caras. A pergunta final pede o terceiro valor, que só aparece no último passo."
+  },
+  {
+   "id": "m10-q39",
+   "sub": "média com valores zero",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em outubro, uma equipe de 8 agentes de fiscalização registrou horas extras assim: 3 agentes não fizeram nenhuma hora extra e os outros 5 fizeram 8, 10, 12, 6 e 4 horas. A média de horas extras por agente da equipe, em outubro, foi de",
+   "alternativas": [
+    "8 horas",
+    "5 horas",
+    "6 horas",
+    "4 horas",
+    "7 horas"
+   ],
+   "correta": 1,
+   "explicacao": "Valor zero não muda a soma, mas entra na contagem.<br>1) Soma das horas extras = 8 + 10 + 12 + 6 + 4 + 0 + 0 + 0 = 40 horas.<br>2) Quantidade de agentes = 8 (a pergunta é por agente da equipe, e a equipe tem 8).<br>3) Média = 40 ÷ 8 = 5 horas.<br>Erros que levam aos distratores: 8 horas é dividir 40 por 5, ignorando os 3 agentes com zero hora (essa seria a média só de quem fez hora extra, outra pergunta); 6 horas é contar só 7 agentes (esquecer um dos que fizeram zero): 40 ÷ 7 ≈ 5,7, arredondado para 6; 4 horas é dividir por 10, contando agentes a mais; 7 horas é um valor entre as duas contas. Sempre confira: \"média por quê?\". Aqui, por agente da equipe inteira."
+  },
+  {
+   "id": "m10-q40",
+   "sub": "média de tabela como insumo de outra conta",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "A tabela mostra o consumo de óleo diesel das máquinas de uma obra municipal nas últimas 4 semanas.<table><thead><tr><th>Semana</th><th>Consumo (litros)</th></tr></thead><tbody><tr><td>1ª</td><td>1.150</td></tr><tr><td>2ª</td><td>1.320</td></tr><tr><td>3ª</td><td>1.080</td></tr><tr><td>4ª</td><td>1.250</td></tr></tbody></table>Três postos cotaram o litro do diesel a R$ 6,10, R$ 5,90 e R$ 6,30. Usando o consumo semanal médio da tabela e o preço médio das cotações, o custo previsto com diesel para as próximas 5 semanas é de",
+   "alternativas": [
+    "R$ 29.280,00",
+    "R$ 7.320,00",
+    "R$ 35.400,00",
+    "R$ 37.800,00",
+    "R$ 36.600,00"
+   ],
+   "correta": 4,
+   "explicacao": "Aqui as médias são insumos; a resposta é um custo.<br>1) Soma do consumo = 1.150 + 1.320 + 1.080 + 1.250 = 4.800 L; média = 4.800 ÷ 4 = 1.200 L por semana.<br>2) Preço médio = (6,10 + 5,90 + 6,30) ÷ 3 = 18,30 ÷ 3 = R$ 6,10 por litro.<br>3) Consumo previsto em 5 semanas = 5 × 1.200 = 6.000 L.<br>4) Custo = 6.000 × 6,10 = R$ 36.600,00.<br>Erros que levam aos distratores: R$ 29.280,00 é o custo das 4 semanas da tabela (4.800 × 6,10), e não das 5 pedidas; R$ 7.320,00 é o custo de uma só semana (1.200 × 6,10); R$ 35.400,00 usa o menor preço (5,90) em vez do preço médio; R$ 37.800,00 usa o maior preço (6,30)."
+  }
+ ]
+}

@@ -1,0 +1,1058 @@
+{
+ "id": "ce11",
+ "materia": "ce",
+ "titulo": "Concreto armado e protendido",
+ "resumo": [
+  "<b>Armadura mínima de pilar</b>: o maior entre 0,15·N<sub>d</sub>/f<sub>yd</sub> e 0,4% de A<sub>c</sub>; máxima de 8% de A<sub>c</sub>, contando as emendas (NBR 6118:2023, 17.3.5.3). A VUNESP põe a conta perdedora como distrator.",
+  "<b>Viga</b>: armadura mínima de tração = 0,15% de b·h para C20 a C30 (Tabela 17.3); A<sub>s</sub> + A'<sub>s</sub> ≤ 4% A<sub>c</sub> fora das emendas. <b>Pele</b>: se h > 60 cm, 0,10% de A<sub>c,alma</sub> em cada face, espaçamento ≤ 20 cm.",
+  "<b>Laje armada em uma direção</b> (lado maior ÷ lado menor > 2): secundária ≥ 20% da principal e ≥ 0,9 cm²/m, com espaçamento ≤ 33 cm. Principal: espaçamento ≤ 2h e ≤ 20 cm.",
+  "<b>Resistências de cálculo</b>: f<sub>yd</sub> = 500 ÷ 1,15 ≈ 435 MPa = 43,5 kN/cm² (CA-50); f<sub>cd</sub> = f<sub>ck</sub> ÷ 1,4. Área = força ÷ f<sub>yd</sub>; momento = A<sub>s</sub> · f<sub>yd</sub> · z. Usar 500 MPa é o distrator.",
+  "<b>Domínios</b>: 2 e 3 têm ruptura dúctil; no 3 o concreto chega a 3,5‰ e o aço escoa; o 4 é frágil e proibido na flexão simples. Ductilidade: x/d ≤ 0,45 para f<sub>ck</sub> ≤ 50 MPa.",
+  "<b>Protendido</b>: tensão na fibra inferior = P/A + P·e/W − M/W (compressão positiva). Pré-tração tem aderência inicial; pós-tração com aderência usa bainha e nata injetada; cordoalha engraxada é pós-tração sem aderência.",
+  "<b>Perdas de protensão</b>: imediatas (atrito, escorregamento na ancoragem, encurtamento elástico) e progressivas (retração, fluência, relaxação do aço). Aço CP 190 RB: f<sub>ptk</sub> 1.900 MPa, relaxação baixa.",
+  "<b>Durabilidade</b> (Tabelas 7.1 e 7.2): CAA I a IV → a/c ≤ 0,65; 0,60; 0,55; 0,45 e C20, C25, C30, C40. Cobrimento nominal de viga e pilar 25, 30, 40, 50 mm; laje 20, 25, 35, 45 mm (Δc = 10 mm). d<sub>máx</sub> ≤ 1,2 c<sub>nom</sub>.",
+  "<b>Valores soltos</b>: aba colaborante ≤ 10% da distância entre momentos nulos; w<sub>k</sub> de 0,2 a 0,4 mm; pilar com lado ≥ 19 cm; laje maciça de piso ≥ 8 cm. Execução (NBR 14931, itens da edição de 2004): dobra a ≥ 10 φ de solda, amarração de laje a cada 35 cm no máximo, camada manual ≤ 20 cm."
+ ],
+ "normas": [
+  "ABNT NBR 6118:2023 – Projeto de estruturas de concreto",
+  "ABNT NBR 14931:2004 – Execução de estruturas de concreto – Procedimento (edição cobrada nas provas; há edição de 2023)",
+  "ABNT NBR 12655:2022 – Concreto de cimento Portland – Preparo, controle, recebimento e aceitação – Procedimento"
+ ],
+ "licoes": [
+  {
+   "id": "ce11-l1",
+   "titulo": "Armadura mínima: o molde que mais cai",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Duas contas: a banca põe as duas nas alternativas",
+     "html": "<p>A armadura mínima foi o assunto de concreto mais cobrado nas provas analisadas (7 questões): de pilar, de viga, de pele e de laje.</p><p>No pilar, a norma dá <b>duas</b> contas e manda usar a <b>maior</b>. A outra conta aparece como alternativa errada.</p><div class=\"formula\">A<sub>s,mín</sub> = maior entre 0,15·N<sub>d</sub>/f<sub>yd</sub> e 0,4% A<sub>c</sub></div><svg viewBox=\"0 0 320 120\"><rect x=\"20\" y=\"20\" width=\"60\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"30\" r=\"4\" fill=\"currentColor\"/><circle cx=\"70\" cy=\"30\" r=\"4\" fill=\"currentColor\"/><circle cx=\"30\" cy=\"90\" r=\"4\" fill=\"currentColor\"/><circle cx=\"70\" cy=\"90\" r=\"4\" fill=\"currentColor\"/><circle cx=\"30\" cy=\"60\" r=\"4\" fill=\"currentColor\"/><circle cx=\"70\" cy=\"60\" r=\"4\" fill=\"currentColor\"/><text x=\"50\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">pilar</text><rect x=\"110\" y=\"14\" width=\"120\" height=\"34\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"170\" y=\"36\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">0,15·Nd/fyd</text><rect x=\"110\" y=\"70\" width=\"120\" height=\"34\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"170\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">0,4% Ac</text><line x1=\"230\" y1=\"31\" x2=\"255\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"230\" y1=\"87\" x2=\"255\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"255\" y1=\"60\" x2=\"272\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"280,60 272,55 272,65\" fill=\"currentColor\"/><text x=\"300\" y=\"56\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">a</text><text x=\"300\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">maior</text></svg><p>NBR 6118:2023, item 17.3.5.3.1. O teto é 8% de A<sub>c</sub>, já contando as emendas.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Pilar: faça as duas contas",
+     "enunciado": "Pilar de 20 cm × 50 cm, aço CA-50, força normal de cálculo N<sub>d</sub> = 2.900 kN. Qual é a armadura longitudinal mínima?",
+     "passos": [
+      "Resistência de cálculo do aço: f<sub>yd</sub> = 500 ÷ 1,15 ≈ 435 MPa = <b>43,5 kN/cm²</b>. Por quê: 1 kN/cm² = 10 MPa, e assim kN ÷ (kN/cm²) dá cm² direto.",
+      "Critério da força: 0,15 × 2.900 = 435 kN. Depois 435 ÷ 43,5 = <b>10 cm²</b>.",
+      "Critério da área: A<sub>c</sub> = 20 × 50 = 1.000 cm². 0,4% de 1.000 = <b>4 cm²</b>.",
+      "Compare e fique com o maior: 10 cm² > 4 cm²."
+     ],
+     "resposta": "A<sub>s,mín</sub> = <b>10 cm²</b>. Quem para no critério da área marca 4 cm², o distrator clássico."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Pilar de 25 cm × 60 cm, CA-50, N<sub>d</sub> = 1.160 kN. A armadura longitudinal mínima é:",
+     "alternativas": [
+      "3,5 cm²",
+      "4,0 cm²",
+      "6,0 cm²",
+      "120 cm²"
+     ],
+     "correta": 2,
+     "explicacao": "Força: 0,15 × 1.160 = 174 kN; 174 ÷ 43,5 = 4,0 cm². Área: 25 × 60 = 1.500 cm²; 0,4% de 1.500 = 6,0 cm². Vale o maior: 6,0 cm². O 4,0 cm² é a conta que perdeu. O 3,5 cm² usou 500 MPa sem dividir por 1,15. O 120 cm² é o teto de 8%, não o mínimo."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Viga: 0,15% da seção inteira",
+     "html": "<p>Em viga retangular, a armadura mínima de tração é uma taxa sobre a seção <b>bruta</b> b × h (não b × d). NBR 6118:2023, Tabela 17.3:</p><table><thead><tr><th>f<sub>ck</sub> (MPa)</th><th>20</th><th>25</th><th>30</th><th>35</th><th>40</th></tr></thead><tbody><tr><td>ρ<sub>mín</sub> (%)</td><td>0,150</td><td>0,150</td><td>0,150</td><td>0,164</td><td>0,179</td></tr></tbody></table><p>Conta de cabeça: viga 20 × 60 → A<sub>c</sub> = 1.200 cm²; 1% = 12; 0,15% = 12 × 0,15 = <b>1,8 cm²</b>.</p><div class=\"callout\">Teto da viga: A<sub>s</sub> + A'<sub>s</sub> ≤ 4% A<sub>c</sub>, fora das emendas (item 17.3.5.2.4).</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Viga retangular de 25 cm × 40 cm, concreto C25, aço CA-50. A armadura mínima de flexão é:",
+     "alternativas": [
+      "1,5 cm²",
+      "1,0 cm²",
+      "4,0 cm²",
+      "40 cm²"
+     ],
+     "correta": 0,
+     "explicacao": "A<sub>c</sub> = 25 × 40 = 1.000 cm². Para C25, ρ<sub>mín</sub> = 0,15%: 0,0015 × 1.000 = 1,5 cm². O 1,0 cm² usou 0,10% (taxa da armadura de pele). O 4,0 cm² usou 0,4% (taxa do pilar). O 40 cm² é o teto de 4%."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Pele e laje: as taxas vizinhas",
+     "html": "<svg viewBox=\"0 0 320 130\"><rect x=\"30\" y=\"10\" width=\"60\" height=\"110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"42\" cy=\"20\" r=\"4\" fill=\"currentColor\"/><circle cx=\"78\" cy=\"20\" r=\"4\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"110\" r=\"4\" fill=\"currentColor\"/><circle cx=\"60\" cy=\"110\" r=\"4\" fill=\"currentColor\"/><circle cx=\"78\" cy=\"110\" r=\"4\" fill=\"currentColor\"/><circle cx=\"38\" cy=\"45\" r=\"3\" fill=\"currentColor\"/><circle cx=\"38\" cy=\"65\" r=\"3\" fill=\"currentColor\"/><circle cx=\"38\" cy=\"85\" r=\"3\" fill=\"currentColor\"/><circle cx=\"82\" cy=\"45\" r=\"3\" fill=\"currentColor\"/><circle cx=\"82\" cy=\"65\" r=\"3\" fill=\"currentColor\"/><circle cx=\"82\" cy=\"85\" r=\"3\" fill=\"currentColor\"/><line x1=\"95\" y1=\"10\" x2=\"95\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"104\" y=\"70\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">h > 60 cm</text><text x=\"180\" y=\"40\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">pele: barras laterais</text><text x=\"180\" y=\"58\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">0,10% Ac,alma</text><text x=\"180\" y=\"76\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">em CADA face</text><text x=\"180\" y=\"94\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">espaçamento ≤ 20 cm</text></svg><p><b>Pele</b>: viga com h > 60 cm leva barras laterais com 0,10% de A<sub>c,alma</sub> em cada face, espaçadas no máximo 20 cm (item 17.3.5.2.3).</p><p><b>Laje armada em uma direção</b> (lado maior ÷ lado menor > 2): a armadura secundária é no mínimo 20% da principal e 0,9 cm²/m, com barras a no máximo 33 cm (Tabela 19.1 e item 20.1).</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Laje maciça armada em uma direção com armadura principal de 7,5 cm²/m. Pelo critério dos 20%, a armadura secundária mínima e o espaçamento máximo entre suas barras são:",
+     "alternativas": [
+      "1,5 cm²/m e 33 cm",
+      "1,5 cm²/m e 20 cm",
+      "0,75 cm²/m e 33 cm",
+      "2,5 cm²/m e 35 cm"
+     ],
+     "correta": 0,
+     "explicacao": "20% de 7,5 = 1,5 cm²/m, que também passa do piso de 0,9 cm²/m. O espaçamento máximo da secundária é 33 cm. O 20 cm é o limite da armadura principal (e da pele). O 0,75 usou 10%. O 35 cm é a distância máxima entre amarrações na montagem, outra regra."
+    },
+    {
+     "t": "dica",
+     "titulo": "Olho na banca: a tabela das taxas vizinhas",
+     "html": "<p>A VUNESP monta as alternativas com as taxas das outras peças. Decore a tabela inteira:</p><table><thead><tr><th>Peça</th><th>Mínimo</th><th>Máximo</th></tr></thead><tbody><tr><td>Pilar</td><td>maior de 0,15·N<sub>d</sub>/f<sub>yd</sub> e 0,4% A<sub>c</sub></td><td>8% A<sub>c</sub></td></tr><tr><td>Viga (até C30)</td><td>0,15% b·h</td><td>4% A<sub>c</sub></td></tr><tr><td>Pele (h > 60 cm)</td><td>0,10% por face</td><td>—</td></tr><tr><td>Laje, secundária</td><td>20% da principal</td><td>—</td></tr></tbody></table><div class=\"callout\">Sempre f<sub>yd</sub> = 500 ÷ 1,15. Dividir por 500 é o erro mais comum.</div>"
+    }
+   ]
+  },
+  {
+   "id": "ce11-l2",
+   "titulo": "fyd, área de aço e momento",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "O 1,15 que vale um ponto",
+     "html": "<p>Uma barra CA-50 de 10 cm² segura 500 kN? <b>Não</b> no cálculo. O número 50 do nome é f<sub>yk</sub> = 500 MPa, o valor característico. No projeto se usa o valor <b>de cálculo</b>:</p><div class=\"formula\">f<sub>yd</sub> = f<sub>yk</sub> ÷ γ<sub>s</sub> = 500 ÷ 1,15 ≈ 435 MPa</div><table><thead><tr><th>Combinação</th><th>γ<sub>c</sub> concreto</th><th>γ<sub>s</sub> aço</th></tr></thead><tbody><tr><td>Normal</td><td>1,4</td><td>1,15</td></tr><tr><td>Especial ou de construção</td><td>1,2</td><td>1,15</td></tr><tr><td>Excepcional</td><td>1,2</td><td>1,0</td></tr></tbody></table><p>NBR 6118:2023, Tabela 12.1. Em kN/cm²: 435 MPa = <b>43,5 kN/cm²</b>.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Da força à área de aço",
+     "enunciado": "Um tirante de aço CA-50 recebe força de tração de cálculo de 870 kN. Qual é a área de aço necessária?",
+     "passos": [
+      "Use f<sub>yd</sub> em kN/cm²: 43,5 kN/cm². Assim kN ÷ kN/cm² dá cm².",
+      "A<sub>s</sub> = F ÷ f<sub>yd</sub> = 870 ÷ 43,5.",
+      "Conta de cabeça: 43,5 × 2 = 87, então 43,5 × 20 = 870. Resultado: <b>20 cm²</b>."
+     ],
+     "resposta": "A<sub>s</sub> = <b>20 cm²</b>. Quem divide por 50 acha 17,4 cm²: área menor que a necessária, o distrator da banca."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Força de tração de cálculo de 435 kN numa barra de aço CA-50. A área de aço necessária é:",
+     "alternativas": [
+      "8,7 cm²",
+      "10 cm²",
+      "12 cm²",
+      "14 cm²"
+     ],
+     "correta": 1,
+     "explicacao": "A<sub>s</sub> = 435 ÷ 43,5 = 10 cm². O 8,7 cm² vem de 435 ÷ 50, usando f<sub>yk</sub> em vez de f<sub>yd</sub>."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Do aço ao momento: o braço z",
+     "html": "<svg viewBox=\"0 0 320 140\"><rect x=\"40\" y=\"10\" width=\"70\" height=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"40\" y=\"10\" width=\"70\" height=\"26\" fill=\"currentColor\" opacity=\"0.25\"/><circle cx=\"55\" cy=\"115\" r=\"5\" fill=\"currentColor\"/><circle cx=\"75\" cy=\"115\" r=\"5\" fill=\"currentColor\"/><circle cx=\"95\" cy=\"115\" r=\"5\" fill=\"currentColor\"/><line x1=\"130\" y1=\"23\" x2=\"170\" y2=\"23\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"122,23 130,18 130,28\" fill=\"currentColor\"/><text x=\"176\" y=\"27\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">Rc (concreto)</text><line x1=\"122\" y1=\"115\" x2=\"162\" y2=\"115\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"170,115 162,110 162,120\" fill=\"currentColor\"/><text x=\"178\" y=\"119\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">Rs = As·fyd</text><line x1=\"285\" y1=\"23\" x2=\"285\" y2=\"115\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"279\" y1=\"23\" x2=\"291\" y2=\"23\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"279\" y1=\"115\" x2=\"291\" y2=\"115\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"296\" y=\"73\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">z</text><text x=\"75\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">comprimida</text></svg><p>Na flexão, o aço puxa embaixo e o concreto empurra em cima. As duas forças são iguais e formam um binário. O momento resistente é a força no aço vezes a distância entre elas, o braço <b>z</b>:</p><div class=\"formula\">M<sub>d</sub> = A<sub>s</sub> · f<sub>yd</sub> · z</div><p>Ordem segura: primeiro a força (cm² × kN/cm² = kN), depois o braço em <b>metros</b> para sair em kN·m.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Momento resistente de uma viga",
+     "enunciado": "Viga com 10 cm² de aço CA-50 tracionado e braço de alavanca z = 40 cm. Qual é o momento resistente de cálculo?",
+     "passos": [
+      "Força no aço: R<sub>s</sub> = 10 × 43,5 = <b>435 kN</b>.",
+      "Braço em metros: 40 cm = 0,40 m.",
+      "M<sub>d</sub> = 435 × 0,40 = <b>174 kN·m</b>. De cabeça: 435 × 4 = 1.740; dividido por 10 = 174."
+     ],
+     "resposta": "M<sub>d</sub> = <b>174 kN·m</b>. Com 500 MPa daria 500 × 0,40 = 200 kN·m, o distrator."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Viga com 4 cm² de aço CA-50 e braço de alavanca z = 0,50 m. O momento resistente de cálculo é:",
+     "alternativas": [
+      "87 kN·m",
+      "100 kN·m",
+      "174 kN·m",
+      "8.700 kN·m"
+     ],
+     "correta": 0,
+     "explicacao": "Força: 4 × 43,5 = 174 kN. Momento: 174 × 0,50 = 87 kN·m. O 100 kN·m usou 500 MPa. O 174 kN·m esqueceu o braço e ficou só com a força. O 8.700 usou z = 50 cm e deu kN·cm, não kN·m."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Domínios 2, 3 e 4: quem rompe primeiro",
+     "html": "<table><thead><tr><th>Domínio</th><th>Concreto</th><th>Aço</th><th>Ruptura</th></tr></thead><tbody><tr><td>2</td><td>abaixo de 3,5‰</td><td>10‰</td><td>dúctil</td></tr><tr><td>3</td><td>3,5‰</td><td>escoando</td><td>dúctil, com aviso</td></tr><tr><td>4</td><td>3,5‰</td><td>não escoa</td><td>frágil, sem aviso</td></tr></tbody></table><p>No domínio 3 os dois materiais trabalham no máximo: é a viga \"subarmada\" econômica. O domínio 4 (superarmada) não pode ser usado na flexão simples.</p><div class=\"callout\">Ductilidade: x/d ≤ 0,45 para f<sub>ck</sub> ≤ 50 MPa e x/d ≤ 0,35 de 50 a 90 MPa (NBR 6118:2023, item 14.6.4.3). Atenção: no CA-50 o domínio 3 vai até x = 0,63d, mas a norma só aceita até 0,45d (f<sub>ck</sub> ≤ 50): a faixa de 0,45d a 0,63d também é proibida.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Na flexão simples de uma viga, o domínio 3 se caracteriza por:",
+     "alternativas": [
+      "concreto no encurtamento último de 3,5‰ e aço escoando: ruptura com aviso",
+      "aço sem escoar e ruptura frágil do concreto comprimido",
+      "concreto abaixo do encurtamento último e aço no alongamento de 10‰",
+      "seção inteira tracionada, sem concreto comprimido"
+     ],
+     "correta": 0,
+     "explicacao": "No domínio 3 o concreto chega a 3,5‰ e o aço já escoou: a viga fissura e avisa antes de romper. Aço sem escoar e ruptura frágil é o domínio 4. Concreto abaixo de 3,5‰ com aço a 10‰ é o domínio 2. Seção toda tracionada é tração (domínio 1)."
+    }
+   ]
+  },
+  {
+   "id": "ce11-l3",
+   "titulo": "Concreto protendido: tensões, tipos e perdas",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Comprimir antes para não fissurar depois",
+     "html": "<p>O concreto resiste bem à compressão e mal à tração. Na viga, a carga traciona a face de baixo.</p><p>Protender é esticar cabos de aço e ancorá-los na peça. Com o cabo <b>abaixo</b> do centro de gravidade, a força P comprime justamente a face de baixo.</p><svg viewBox=\"0 0 320 120\"><rect x=\"30\" y=\"20\" width=\"260\" height=\"60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30\" y1=\"50\" x2=\"290\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><line x1=\"30\" y1=\"66\" x2=\"290\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"4\" y1=\"66\" x2=\"22\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"30,66 22,61 22,71\" fill=\"currentColor\"/><line x1=\"316\" y1=\"66\" x2=\"298\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"290,66 298,61 298,71\" fill=\"currentColor\"/><text x=\"10\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">P</text><text x=\"310\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">P</text><line x1=\"160\" y1=\"50\" x2=\"160\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"170\" y=\"62\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">e</text><text x=\"255\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">CG</text><text x=\"160\" y=\"100\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">cabo abaixo do CG: comprime embaixo</text></svg><p>A VUNESP cobrou a conta da tensão na fibra inferior de viga protendida em 2 provas.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Três parcelas, três sinais",
+     "html": "<div class=\"formula\">σ<sub>inf</sub> = P/A + P·e/W − M/W</div><p>Convenção: compressão positiva. Seção retangular: A = b·h e W = b·h²/6. Viga biapoiada com carga distribuída: M = q·L²/8.</p><table><thead><tr><th>Parcela</th><th>Fibra inferior</th><th>Fibra superior</th></tr></thead><tbody><tr><td>P/A</td><td>comprime</td><td>comprime</td></tr><tr><td>P·e/W</td><td>comprime</td><td>traciona</td></tr><tr><td>M/W da carga</td><td>traciona</td><td>comprime</td></tr></tbody></table><div class=\"callout\">Resultado positivo: compressão. Negativo: tração. A banca erra o sinal ou omite uma parcela nos distratores.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Tensão na fibra inferior",
+     "enunciado": "Viga biapoiada protendida, seção 0,30 m × 1,00 m, vão de 10 m, carga total de 20 kN/m. Força de protensão de 900 kN com o cabo 0,30 m abaixo do centro de gravidade. Qual é a tensão na fibra inferior no meio do vão?",
+     "passos": [
+      "Geometria: A = 0,30 × 1,00 = 0,30 m². W = 0,30 × 1,00² ÷ 6 = 0,05 m³.",
+      "Protensão centrada: P/A = 900 ÷ 0,30 = 3.000 kN/m² = <b>3,0 MPa</b> (1.000 kN/m² = 1 MPa).",
+      "Excentricidade: P·e = 900 × 0,30 = 270 kN·m; 270 ÷ 0,05 = 5.400 kN/m² = <b>5,4 MPa</b>.",
+      "Carga: M = 20 × 10² ÷ 8 = 250 kN·m; 250 ÷ 0,05 = 5.000 kN/m² = <b>5,0 MPa</b>.",
+      "Fibra inferior: 3,0 + 5,4 − 5,0 = <b>3,4 MPa</b>, positivo, então compressão."
+     ],
+     "resposta": "<b>3,4 MPa de compressão</b>. Checagem na fibra superior: 3,0 − 5,4 + 5,0 = 2,6 MPa, também compressão. A viga trabalha sem tração."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Viga biapoiada protendida de 0,20 m × 0,60 m, vão de 8 m, carga total de 12 kN/m. Protensão de 600 kN com excentricidade de 0,10 m abaixo do centro de gravidade. A tensão na fibra inferior no meio do vão é:",
+     "alternativas": [
+      "2,0 MPa de compressão",
+      "2,0 MPa de tração",
+      "18,0 MPa de compressão",
+      "8,0 MPa de tração"
+     ],
+     "correta": 0,
+     "explicacao": "A = 0,12 m²; W = 0,20 × 0,36 ÷ 6 = 0,012 m³. P/A = 600 ÷ 0,12 = 5 MPa. P·e/W = 60 ÷ 0,012 = 5 MPa. M = 12 × 64 ÷ 8 = 96 kN·m; M/W = 96 ÷ 0,012 = 8 MPa. Inferior: 5 + 5 − 8 = 2 MPa de compressão. Trocar o sinal dá 2 MPa de tração. Somar tudo dá 18. Esquecer a protensão deixa só os 8 MPa de tração da carga."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Pré-tração ou pós-tração?",
+     "html": "<table><thead><tr><th>Tipo</th><th>Quando estica</th><th>Aderência</th></tr></thead><tbody><tr><td>Pré-tração</td><td>antes de concretar, em apoios fora da peça (pista)</td><td>inicial, direto com o concreto</td></tr><tr><td>Pós-tração com aderência</td><td>com o concreto endurecido, apoiando na própria peça</td><td>posterior, por injeção de nata na bainha</td></tr><tr><td>Pós-tração sem aderência</td><td>idem</td><td>nenhuma: só nas ancoragens (cordoalha engraxada)</td></tr></tbody></table><p>NBR 6118:2023, itens 3.1.7 a 3.1.9. A nata injetada também protege o aço contra a corrosão.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Laje de edifício com cordoalhas engraxadas e plastificadas, esticadas depois do endurecimento do concreto e presas só nas ancoragens. É um caso de:",
+     "alternativas": [
+      "pós-tração sem aderência",
+      "pós-tração com aderência posterior",
+      "pré-tração com aderência inicial",
+      "concreto armado com armadura passiva"
+     ],
+     "correta": 0,
+     "explicacao": "Esticar depois do endurecimento é pós-tração. A graxa e a capa plástica impedem a aderência, e a cordoalha só se liga ao concreto nas ancoragens: sem aderência. Com aderência posterior haveria bainha com nata injetada. Na pré-tração o cabo é esticado antes da concretagem."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Perdas e o aço CP",
+     "html": "<p>A força que o macaco aplica não é a que fica. Há perdas:</p><ul><li><b>Imediatas</b>: atrito do cabo na bainha, escorregamento na ancoragem (acomodação das cunhas), encurtamento elástico do concreto.</li><li><b>Progressivas</b> (crescem com o tempo): <b>r</b>etração e <b>f</b>luência do concreto, <b>r</b>elaxação do aço. Mnemônico: <b>RFR</b>.</li></ul><p><code>CP 190 RB 12,7</code> = aço para concreto protendido, f<sub>ptk</sub> de 1.900 MPa, relaxação baixa (RB), 12,7 mm. O aço RB tem relaxação bem menor que a do RN (relaxação normal).</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Qual das perdas de protensão abaixo é progressiva, ou seja, cresce ao longo do tempo?",
+     "alternativas": [
+      "fluência do concreto",
+      "atrito entre o cabo e a bainha",
+      "escorregamento dos fios na ancoragem",
+      "encurtamento elástico na transferência"
+     ],
+     "correta": 0,
+     "explicacao": "Fluência, retração e relaxação do aço dependem do tempo: são progressivas. Atrito e escorregamento na ancoragem acontecem na operação de protensão, e o encurtamento elástico ocorre quando a força passa para o concreto: são imediatas."
+    }
+   ]
+  },
+  {
+   "id": "ce11-l4",
+   "titulo": "Valores de norma: cobrimento, mesa colaborante e obra",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Obra no litoral ou na cidade: muda o cobrimento?",
+     "html": "<p>Muda. A classe de agressividade ambiental (CAA) define concreto e cobrimento (NBR 6118:2023, Tabelas 6.1, 7.1 e 7.2; concreto armado, Δc = 10 mm):</p><table><thead><tr><th>CAA</th><th>I rural</th><th>II urbana</th><th>III marinha</th><th>IV respingos de maré</th></tr></thead><tbody><tr><td>a/c máx.</td><td>0,65</td><td>0,60</td><td>0,55</td><td>0,45</td></tr><tr><td>Classe mín.</td><td>C20</td><td>C25</td><td>C30</td><td>C40</td></tr><tr><td>Laje (mm)</td><td>20</td><td>25</td><td>35</td><td>45</td></tr><tr><td>Viga/pilar (mm)</td><td>25</td><td>30</td><td>40</td><td>50</td></tr></tbody></table><div class=\"callout\">Brita: d<sub>máx</sub> ≤ 1,2 × c<sub>nom</sub> (item 7.4.7.6).</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Viga de concreto armado numa escola em área urbana (CAA II), com Δc = 10 mm. O cobrimento nominal e a dimensão máxima do agregado graúdo são, respectivamente:",
+     "alternativas": [
+      "30 mm e 36 mm",
+      "25 mm e 30 mm",
+      "30 mm e 25 mm",
+      "40 mm e 48 mm"
+     ],
+     "correta": 0,
+     "explicacao": "Viga em CAA II: 30 mm. Agregado: 1,2 × 30 = 36 mm. O par 25 e 30 usou o cobrimento de laje. O 30 e 25 dividiu por 1,2 em vez de multiplicar. O par 40 e 48 é de CAA III."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Viga T: quanto da laje ajuda",
+     "html": "<svg viewBox=\"0 0 320 130\"><rect x=\"20\" y=\"20\" width=\"280\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"130\" y=\"42\" width=\"60\" height=\"70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"130\" y1=\"8\" x2=\"130\" y2=\"16\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"190\" y1=\"8\" x2=\"190\" y2=\"16\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"70\" y1=\"8\" x2=\"70\" y2=\"16\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"250\" y1=\"8\" x2=\"250\" y2=\"16\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"70\" y1=\"12\" x2=\"130\" y2=\"12\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"190\" y1=\"12\" x2=\"250\" y2=\"12\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"100\" y=\"8\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">b1</text><text x=\"220\" y=\"8\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">b1</text><text x=\"160\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">bw</text><text x=\"160\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">laje</text><rect x=\"70\" y=\"20\" width=\"180\" height=\"22\" fill=\"currentColor\" opacity=\"0.2\"/><text x=\"35\" y=\"64\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">b1 ≤ 0,10·a</text><text x=\"205\" y=\"64\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">bf = bw + 2·b1</text></svg><p>A laje vizinha comprime junto com a viga e forma uma seção T. Para cada lado com laje, soma-se uma aba b<sub>1</sub> de no máximo <b>10% de a</b>, a distância entre pontos de momento nulo (e no máximo metade da distância livre até a viga vizinha).</p><p>Viga biapoiada: a = vão. NBR 6118:2023, item 14.6.2.2.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Viga biapoiada de 5 m de vão, alma de 20 cm, com laje dos dois lados e vigas vizinhas distantes. A largura colaborante da mesa é:",
+     "alternativas": [
+      "120 cm",
+      "70 cm",
+      "100 cm",
+      "220 cm"
+     ],
+     "correta": 0,
+     "explicacao": "a = 500 cm. Cada aba: 10% de 500 = 50 cm. b<sub>f</sub> = 20 + 50 + 50 = 120 cm. O 70 cm pôs aba só de um lado. O 100 cm esqueceu a alma. O 220 cm usou 20% em cada lado."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Na obra: a NBR 14931",
+     "html": "<table><thead><tr><th>Regra de execução</th><th>Valor</th></tr></thead><tbody><tr><td>Dobrar barra perto de emenda soldada</td><td>a pelo menos 10 φ</td></tr><tr><td>Pontos de amarração da armadura de laje</td><td>no máximo 35 cm</td></tr><tr><td>Camada no adensamento manual</td><td>até 20 cm</td></tr><tr><td>Camada com vibrador de imersão</td><td>cerca de 3/4 da agulha</td></tr><tr><td>Cura de elementos de superfície</td><td>até f<sub>ck</sub> ≥ 15 MPa</td></tr></tbody></table><p>Fôrma e escoramento só saem quando o concreto resistir às ações: a norma não fixa número de dias.</p><div class=\"callout\">Itens da edição de 2004 (8.1.5.3, 8.1.5.5, 9.6 e 10). A edição de 2023 manteve os 10 φ.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Segundo a NBR 14931, na montagem das armaduras de uma laje maciça, a distância entre os pontos de amarração das barras deve ser de, no máximo:",
+     "alternativas": [
+      "35 cm",
+      "20 cm",
+      "33 cm",
+      "50 cm"
+     ],
+     "correta": 0,
+     "explicacao": "NBR 14931:2004, item 8.1.5.5: até 35 cm entre amarrações. O 33 cm é o espaçamento máximo da armadura secundária de laje (projeto, NBR 6118). O 20 cm é a camada máxima do adensamento manual e o espaçamento máximo da armadura principal da laje."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Em serviço: fissura e flecha",
+     "html": "<p>Estados-limites de serviço: <b>ELS-F</b> (início da fissuração), <b>ELS-W</b> (abertura de fissuras), <b>ELS-DEF</b> (deformações excessivas).</p><table><thead><tr><th>Concreto armado</th><th>w<sub>k</sub> máx.</th></tr></thead><tbody><tr><td>CAA I</td><td>0,4 mm</td></tr><tr><td>CAA II e III</td><td>0,3 mm</td></tr><tr><td>CAA IV</td><td>0,2 mm</td></tr></tbody></table><p>A norma diz que fissuras da ordem de 0,2 a 0,4 mm não afetam a corrosão da armadura passiva (item 13.4.2). Flechas (Tabela 13.3): visual L/250; vibração L/350; alvenaria depois da parede, L/500 e no máximo 10 mm (vale o menor).</p>"
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar",
+     "html": "<ul><li>Pilar: maior de 0,15·N<sub>d</sub>/f<sub>yd</sub> e 0,4% A<sub>c</sub>; máx. 8%. Lado ≥ 19 cm (14 a 19 com γ<sub>n</sub>); área ≥ 360 cm².</li><li>Viga: 0,15% b·h até C30; máx. 4%; pele 0,10% por face se h > 60 cm.</li><li>Laje: secundária ≥ 20% da principal, a cada 33 cm. Espessura: cobertura 7 cm, piso 8 cm, balanço 10 cm.</li><li>f<sub>yd</sub> = 500 ÷ 1,15 = 43,5 kN/cm².</li><li>Protendido: P/A + P·e/W − M/W.</li><li>b<sub>1</sub> ≤ 10% de a; d<sub>máx</sub> ≤ 1,2 c<sub>nom</sub>; amarração 35 cm; dobra a 10 φ da solda.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "ce11-f1",
+   "frente": "Qual é a armadura longitudinal mínima de um pilar?",
+   "verso": "O maior valor entre 0,15·N<sub>d</sub>/f<sub>yd</sub> e 0,4% da área de concreto (NBR 6118:2023, 17.3.5.3.1)."
+  },
+  {
+   "id": "ce11-f2",
+   "frente": "Qual é a armadura longitudinal máxima de um pilar?",
+   "verso": "8% da área de concreto, considerando inclusive a sobreposição nas regiões de emenda (17.3.5.3.2)."
+  },
+  {
+   "id": "ce11-f3",
+   "frente": "Qual é a taxa mínima de armadura de flexão de viga retangular com concreto C20 a C30?",
+   "verso": "0,15% da seção bruta (b × h), Tabela 17.3, para CA-50."
+  },
+  {
+   "id": "ce11-f4",
+   "frente": "Qual é a armadura máxima de uma viga?",
+   "verso": "A soma das armaduras de tração e compressão não pode passar de 4% de A<sub>c</sub>, fora da zona de emendas (17.3.5.2.4)."
+  },
+  {
+   "id": "ce11-f5",
+   "frente": "Quando a viga leva armadura de pele e quanto?",
+   "verso": "Quando h > 60 cm: 0,10% de A<sub>c,alma</sub> em cada face, com barras espaçadas no máximo 20 cm (17.3.5.2.3)."
+  },
+  {
+   "id": "ce11-f6",
+   "frente": "Laje armada em uma direção: armadura secundária mínima?",
+   "verso": "No mínimo 20% da principal e 0,9 cm²/m (e 0,5 ρ<sub>mín</sub>), com espaçamento máximo de 33 cm. Vale quando lado maior ÷ lado menor > 2."
+  },
+  {
+   "id": "ce11-f7",
+   "frente": "Espaçamento máximo dos estribos de viga?",
+   "verso": "Se V<sub>d</sub> ≤ 0,67 V<sub>Rd2</sub>: 0,6d e até 30 cm. Se maior: 0,3d e até 20 cm. Diâmetro do estribo: de 5 mm até b<sub>w</sub>/10."
+  },
+  {
+   "id": "ce11-f8",
+   "frente": "Quanto vale f<sub>yd</sub> do aço CA-50?",
+   "verso": "500 ÷ 1,15 ≈ 435 MPa, ou 43,5 kN/cm²."
+  },
+  {
+   "id": "ce11-f9",
+   "frente": "Coeficientes de ponderação γ<sub>c</sub> e γ<sub>s</sub> em combinações normais?",
+   "verso": "γ<sub>c</sub> = 1,4 (concreto) e γ<sub>s</sub> = 1,15 (aço). NBR 6118:2023, Tabela 12.1."
+  },
+  {
+   "id": "ce11-f10",
+   "frente": "O que caracteriza o domínio 3 na flexão?",
+   "verso": "Concreto no encurtamento último (3,5‰) e aço escoando. Ruptura dúctil, com aviso: viga subarmada."
+  },
+  {
+   "id": "ce11-f11",
+   "frente": "Qual é o limite de x/d para ductilidade de vigas?",
+   "verso": "x/d ≤ 0,45 para f<sub>ck</sub> ≤ 50 MPa; x/d ≤ 0,35 para 50 < f<sub>ck</sub> ≤ 90 MPa (14.6.4.3)."
+  },
+  {
+   "id": "ce11-f12",
+   "frente": "Tensão na fibra inferior de viga protendida com cabo abaixo do CG?",
+   "verso": "σ = P/A + P·e/W − M/W, com compressão positiva. W = b·h²/6 na seção retangular."
+  },
+  {
+   "id": "ce11-f13",
+   "frente": "Diferença entre pré-tração e pós-tração?",
+   "verso": "Pré-tração: cabo esticado antes da concretagem, em apoios externos; aderência inicial. Pós-tração: esticado após o endurecimento, apoiado na própria peça."
+  },
+  {
+   "id": "ce11-f14",
+   "frente": "O que significa CP 190 RB 12,7?",
+   "verso": "Cordoalha para concreto protendido, resistência característica à tração de 1.900 MPa, relaxação baixa, diâmetro nominal de 12,7 mm."
+  },
+  {
+   "id": "ce11-f15",
+   "frente": "Quais são as perdas de protensão imediatas e progressivas?",
+   "verso": "Imediatas: atrito, escorregamento na ancoragem, encurtamento elástico. Progressivas: retração, fluência e relaxação do aço."
+  },
+  {
+   "id": "ce11-f16",
+   "frente": "Níveis de protensão da NBR 6118?",
+   "verso": "Nível 1 (parcial): ELS-W com w<sub>k</sub> ≤ 0,2 mm. Nível 2 (limitada): ELS-F frequente e ELS-D quase permanente. Nível 3 (completa): ELS-F rara e ELS-D frequente."
+  },
+  {
+   "id": "ce11-f17",
+   "frente": "Cobrimento nominal de viga e pilar de concreto armado por CAA?",
+   "verso": "CAA I 25 mm; II 30 mm; III 40 mm; IV 50 mm (Δc = 10 mm). Laje: 20, 25, 35 e 45 mm."
+  },
+  {
+   "id": "ce11-f18",
+   "frente": "Relação a/c máxima e classe mínima do concreto armado por CAA?",
+   "verso": "CAA I: 0,65 e C20. II: 0,60 e C25. III: 0,55 e C30. IV: 0,45 e C40 (Tabela 7.1)."
+  },
+  {
+   "id": "ce11-f19",
+   "frente": "Dimensão máxima do agregado graúdo em função do cobrimento?",
+   "verso": "d<sub>máx</sub> ≤ 1,2 × cobrimento nominal (NBR 6118:2023, 7.4.7.6)."
+  },
+  {
+   "id": "ce11-f20",
+   "frente": "Largura colaborante de viga T?",
+   "verso": "b<sub>w</sub> + uma aba por lado com laje, cada aba ≤ 10% da distância a entre momentos nulos e ≤ metade da distância até a viga vizinha. Biapoiada: a = vão."
+  },
+  {
+   "id": "ce11-f21",
+   "frente": "Abertura máxima de fissura em concreto armado?",
+   "verso": "w<sub>k</sub> ≤ 0,4 mm (CAA I), 0,3 mm (CAA II e III), 0,2 mm (CAA IV). Tabela 13.4."
+  },
+  {
+   "id": "ce11-f22",
+   "frente": "Menor dimensão de pilar?",
+   "verso": "19 cm. Entre 14 e 19 cm, só com γ<sub>n</sub> = 1,95 − 0,05b majorando os esforços. Área nunca abaixo de 360 cm²."
+  },
+  {
+   "id": "ce11-f23",
+   "frente": "Comprimento de ancoragem básico ℓ<sub>b</sub>?",
+   "verso": "ℓ<sub>b</sub> = (φ/4)·(f<sub>yd</sub>/f<sub>bd</sub>) ≥ 25φ. Para CA-50, η<sub>1</sub> = 2,25 no cálculo de f<sub>bd</sub>."
+  },
+  {
+   "id": "ce11-f24",
+   "frente": "Espessura mínima de laje maciça?",
+   "verso": "Cobertura sem balanço 7 cm; piso sem balanço 8 cm; balanço 10 cm; lisa 16 cm; cogumelo 14 cm (13.2.4.1)."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "ce11-q1",
+   "sub": "armadura mínima de pilar",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um pilar de concreto armado de seção 20 cm × 50 cm recebe força normal de cálculo de 1.740 kN. Com aço CA-50 (f<sub>yd</sub> = 43,5 kN/cm²), a armadura longitudinal mínima exigida pela NBR 6118:2023 é, em cm²,",
+   "alternativas": [
+    "4,0",
+    "5,2",
+    "6,0",
+    "10,0",
+    "80,0"
+   ],
+   "correta": 2,
+   "explicacao": "A NBR 6118:2023 (17.3.5.3.1) manda adotar o MAIOR entre dois valores:<br>1) 0,15·N<sub>d</sub>/f<sub>yd</sub> = 0,15 × 1.740 ÷ 43,5 = 261 ÷ 43,5 = 6,0 cm².<br>2) 0,4% de A<sub>c</sub> = 0,004 × (20 × 50) = 0,004 × 1.000 = 4,0 cm².<br>3) Vale o maior: 6,0 cm².<br>Distratores: 4,0 cm² é o critério perdedor (a banca sempre põe a outra conta nas alternativas); 5,2 cm² sai de dividir por 50 kN/cm² (f<sub>yk</sub>) em vez de f<sub>yd</sub>; 10,0 cm² soma os dois critérios, o que a norma não manda; 80,0 cm² é a armadura MÁXIMA (8% de A<sub>c</sub>), não a mínima.",
+   "fonte": "NBR 6118:2023, item 17.3.5.3.1"
+  },
+  {
+   "id": "ce11-q2",
+   "sub": "largura colaborante de viga T",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Uma viga T biapoiada tem vão de 10 m, alma com b<sub>w</sub> = 20 cm e lajes dos dois lados. A distância livre entre a face dessa alma e a face da nervura vizinha é b<sub>2</sub> = 120 cm, igual nos dois lados. Pela NBR 6118:2023, a largura colaborante b<sub>f</sub> da mesa é",
+   "alternativas": [
+    "140 cm",
+    "220 cm",
+    "120 cm",
+    "80 cm",
+    "260 cm"
+   ],
+   "correta": 0,
+   "explicacao": "Pela NBR 6118:2023 (14.6.2.2), cada aba b<sub>1</sub> é o MENOR entre 0,10·a e 0,5·b<sub>2</sub>, sendo a a distância entre pontos de momento nulo (na viga biapoiada, o próprio vão).<br>1) 0,10·a = 0,10 × 1.000 cm = 100 cm.<br>2) 0,5·b<sub>2</sub> = 0,5 × 120 = 60 cm.<br>3) Vale o menor: b<sub>1</sub> = 60 cm de cada lado.<br>4) b<sub>f</sub> = b<sub>w</sub> + 2·b<sub>1</sub> = 20 + 120 = 140 cm.<br>Distratores: 220 cm usa só os 10% do vão e esquece o limite da metade da distância livre; 120 cm esquece de somar a alma; 80 cm considera aba de um lado só; 260 cm toma b<sub>2</sub> inteiro como aba. A pegadinha é achar que o critério dos 10% sempre governa: com nervuras próximas, quem manda é a metade da distância entre elas.",
+   "fonte": "NBR 6118:2023, item 14.6.2.2"
+  },
+  {
+   "id": "ce11-q3",
+   "sub": "armadura mínima de viga",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma viga retangular de 20 cm × 50 cm, em concreto C25 e aço CA-50, tem armadura de tração calculada muito pequena. Pela taxa mínima da NBR 6118:2023, a armadura de tração a adotar é de",
+   "alternativas": [
+    "1,0 cm²",
+    "1,5 cm²",
+    "1,2 cm²",
+    "4,0 cm²",
+    "40,0 cm²"
+   ],
+   "correta": 1,
+   "explicacao": "Para concretos C20, C25 e C30 com aço CA-50, a Tabela 17.3 da NBR 6118:2023 dá taxa mínima ρ<sub>mín</sub> = 0,15%, aplicada sobre a seção bruta b·h.<br>1) A<sub>c</sub> = 20 × 50 = 1.000 cm².<br>2) A<sub>s,mín</sub> = 0,0015 × 1.000 = 1,5 cm².<br>Distratores: 1,0 cm² usa 0,10%, que é a taxa da armadura de pele; 1,2 cm² aplica 0,15% sobre b·d (com d ≈ 40 cm), mas a taxa é sobre a área bruta; 4,0 cm² aplica os 0,4% do pilar; 40,0 cm² é o limite MÁXIMO de viga (As + A's ≤ 4% A<sub>c</sub>).",
+   "fonte": "NBR 6118:2023, item 17.3.5.2.1 e Tabela 17.3"
+  },
+  {
+   "id": "ce11-q4",
+   "sub": "armadura de pele",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma viga de 20 cm × 80 cm exige armadura de pele pela NBR 6118:2023. A área mínima dessa armadura e o espaçamento máximo entre suas barras são, respectivamente,",
+   "alternativas": [
+    "0,8 cm² por face e 20 cm",
+    "3,2 cm² por face e 30 cm",
+    "2,4 cm² por face e 20 cm",
+    "1,6 cm² por face e 20 cm",
+    "1,6 cm² por face e 33 cm"
+   ],
+   "correta": 3,
+   "explicacao": "A armadura de pele é exigida quando h > 60 cm (aqui h = 80 cm). Pela NBR 6118:2023 (17.3.5.2.3), em CADA face vale 0,10% da área da alma, com espaçamento de no máximo 20 cm.<br>1) A<sub>c,alma</sub> = 20 × 80 = 1.600 cm².<br>2) Por face: 0,0010 × 1.600 = 1,6 cm².<br>Distratores: 0,8 cm² divide os 0,10% entre as duas faces; 3,2 cm² dobra a área (soma das duas faces chamada de \"por face\"); 2,4 cm² usa 0,15%, taxa da armadura mínima de flexão; 33 cm é o espaçamento máximo da armadura secundária de laje, não da pele.",
+   "fonte": "NBR 6118:2023, item 17.3.5.2.3"
+  },
+  {
+   "id": "ce11-q5",
+   "sub": "armadura secundária de laje",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Numa laje maciça armada em uma direção, a armadura principal é de 5,0 cm²/m. Considerando o critério de 20% da principal e o mínimo absoluto de 0,9 cm²/m, a armadura de distribuição deve ter área mínima e espaçamento máximo de",
+   "alternativas": [
+    "0,9 cm²/m e 33 cm",
+    "1,0 cm²/m e 20 cm",
+    "2,5 cm²/m e 33 cm",
+    "1,25 cm²/m e 20 cm",
+    "1,0 cm²/m e 33 cm"
+   ],
+   "correta": 4,
+   "explicacao": "Na laje armada em uma direção, a armadura secundária (de distribuição) deve ter pelo menos 20% da principal e no mínimo 0,9 cm²/m, valendo o maior; o espaçamento máximo é de 33 cm (NBR 6118:2023, Tabela 19.1 e item 20.1).<br>1) 20% × 5,0 = 1,0 cm²/m.<br>2) 1,0 &gt; 0,9, então vale 1,0 cm²/m.<br>3) Espaçamento ≤ 33 cm.<br>Distratores: 0,9 cm²/m adota o mínimo absoluto, que perde para os 20%; 20 cm é o limite da armadura PRINCIPAL (≤ 2h e ≤ 20 cm), não da secundária; 2,5 cm²/m usa 50%; 1,25 cm²/m usa 25%. A norma também pede ao menos metade da taxa mínima, que o enunciado deixou de fora.",
+   "fonte": "NBR 6118:2023, Tabela 19.1 e item 20.1"
+  },
+  {
+   "id": "ce11-q6",
+   "sub": "área de aço com fyd",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um tirante de concreto armado recebe força de tração de cálculo de 87 kN, resistida só pelo aço CA-50. Adotando f<sub>yd</sub> = 43,5 kN/cm², a área de aço necessária é de",
+   "alternativas": [
+    "2,0 cm²",
+    "1,74 cm²",
+    "2,8 cm²",
+    "0,2 cm²",
+    "2,44 cm²"
+   ],
+   "correta": 0,
+   "explicacao": "A força já é de cálculo (N<sub>d</sub>), então basta dividir pela resistência de cálculo do aço.<br>1) f<sub>yd</sub> = 500 ÷ 1,15 ≈ 435 MPa = 43,5 kN/cm².<br>2) A<sub>s</sub> = N<sub>d</sub> ÷ f<sub>yd</sub> = 87 ÷ 43,5 = 2,0 cm².<br>Distratores: 1,74 cm² divide por 50 kN/cm² (f<sub>yk</sub>), o erro mais cobrado pela VUNESP; 2,8 cm² multiplica de novo por 1,4 uma força que já era de cálculo; 2,44 cm² comete os dois erros juntos (majora de novo e usa 50 kN/cm²); 0,2 cm² confunde a conversão de unidades (200 mm² = 2,0 cm²).",
+   "fonte": "NBR 6118:2023, Tabela 12.1 (γs = 1,15)"
+  },
+  {
+   "id": "ce11-q7",
+   "sub": "momento resistente com fyd",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma viga tem 4,0 cm² de aço CA-50 tracionado e braço de alavanca interno z = 40 cm. Com o aço escoando e f<sub>yd</sub> = 43,5 kN/cm², o momento resistente de cálculo da seção é de aproximadamente",
+   "alternativas": [
+    "80,0 kN·m",
+    "49,7 kN·m",
+    "69,6 kN·m",
+    "6,96 kN·m",
+    "60,5 kN·m"
+   ],
+   "correta": 2,
+   "explicacao": "Com o aço escoando, a força no aço é A<sub>s</sub>·f<sub>yd</sub> e o momento é essa força vezes o braço z.<br>1) R<sub>s</sub> = 4,0 × 43,5 = 174 kN.<br>2) M<sub>Rd</sub> = 174 × 40 = 6.960 kN·cm.<br>3) Converter: 6.960 kN·cm ÷ 100 = 69,6 kN·m.<br>Distratores: 80,0 kN·m usa 50 kN/cm² (f<sub>yk</sub>) no lugar de f<sub>yd</sub>; 49,7 kN·m divide ainda por 1,4, como se o momento resistente de cálculo precisasse virar característico; 60,5 kN·m divide de novo por 1,15 (minora o aço duas vezes); 6,96 kN·m erra a conversão, dividindo por 1.000 em vez de 100.",
+   "fonte": "NBR 6118:2023, Tabela 12.1"
+  },
+  {
+   "id": "ce11-q8",
+   "sub": "tensões em viga protendida",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma viga biapoiada de seção retangular 30 cm × 60 cm recebe força de protensão P = 900 kN, aplicada com excentricidade de 20 cm abaixo do centroide. No meio do vão, o momento fletor das cargas externas é de 180 kN·m. Desprezando perdas, a tensão normal na fibra inferior dessa seção é",
+   "alternativas": [
+    "15 MPa de compressão",
+    "5 MPa de compressão",
+    "25 MPa de compressão",
+    "5 MPa de tração",
+    "15 MPa de tração"
+   ],
+   "correta": 1,
+   "explicacao": "Use σ = P/A + P·e/W − M/W na fibra inferior (compressão positiva): a protensão excêntrica comprime embaixo e o momento das cargas traciona embaixo.<br>1) A = 30 × 60 = 1.800 cm²; W = b·h²/6 = 30 × 3.600 ÷ 6 = 18.000 cm³.<br>2) P/A = 900 ÷ 1.800 = 0,5 kN/cm².<br>3) P·e/W = 900 × 20 ÷ 18.000 = 1,0 kN/cm².<br>4) M/W = 18.000 kN·cm ÷ 18.000 = 1,0 kN/cm².<br>5) σ = 0,5 + 1,0 − 1,0 = 0,5 kN/cm² = 5 MPa de compressão.<br>Distratores: 15 MPa de compressão omite o momento externo; 25 MPa de compressão soma o momento externo com o sinal trocado; 5 MPa de tração omite a parcela P·e/W; 15 MPa de tração troca o sinal da excentricidade (0,5 − 1,0 − 1,0).",
+   "fonte": "Resistência dos materiais aplicada ao concreto protendido (flexão composta)"
+  },
+  {
+   "id": "ce11-q9",
+   "sub": "tensões em viga protendida",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Viga protendida de seção retangular 20 cm × 60 cm, com P = 600 kN aplicada 20 cm abaixo do centroide. Na seção de meio do vão atua momento externo de 180 kN·m. Desprezando perdas, a tensão normal na fibra inferior é",
+   "alternativas": [
+    "15 MPa de compressão",
+    "30 MPa de compressão",
+    "10 MPa de tração",
+    "20 MPa de tração",
+    "nula"
+   ],
+   "correta": 4,
+   "explicacao": "Fibra inferior: σ = P/A + P·e/W − M/W (compressão positiva).<br>1) A = 20 × 60 = 1.200 cm²; W = 20 × 60² ÷ 6 = 12.000 cm³.<br>2) P/A = 600 ÷ 1.200 = 0,5 kN/cm².<br>3) P·e/W = 600 × 20 ÷ 12.000 = 1,0 kN/cm².<br>4) M/W = 18.000 kN·cm ÷ 12.000 = 1,5 kN/cm².<br>5) σ = 0,5 + 1,0 − 1,5 = 0.<br>Tensão nula na borda é justamente o estado-limite de descompressão (ELS-D), usado nos níveis de protensão limitada e completa.<br>Distratores: 15 MPa de compressão esquece o momento externo; 30 MPa de compressão soma M/W com sinal trocado; 10 MPa de tração esquece a parcela da excentricidade; 20 MPa de tração troca o sinal de P·e/W.",
+   "fonte": "NBR 6118:2023, item 3.2 (ELS-D); flexão composta"
+  },
+  {
+   "id": "ce11-q10",
+   "sub": "pré-tração x pós-tração",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na fábrica de pré-moldados, os fios de aço são esticados entre cabeceiras fixas da pista, o concreto é lançado e, depois de endurecido, os fios são soltos. Esse sistema é a protensão",
+   "alternativas": [
+    "com pós-tração e aderência posterior",
+    "com pós-tração sem aderência",
+    "externa, com cabos fora da seção",
+    "com pré-tração e aderência inicial",
+    "com cordoalha engraxada e bainha"
+   ],
+   "correta": 3,
+   "explicacao": "Pela NBR 6118:2023 (3.1.7), na pré-tração a armadura é esticada contra apoios independentes da peça ANTES do lançamento do concreto; a ligação aço-concreto se dá por aderência, e a força passa ao concreto quando os fios são soltos das cabeceiras. É o sistema típico de pistas de pré-moldados (vigotas, lajes alveolares).<br>Distratores: na pós-tração (3.1.8 e 3.1.9) o aço é tracionado DEPOIS do endurecimento, apoiando os macacos na própria peça; com aderência, a bainha é injetada com nata; sem aderência, a ligação é só nas ancoragens, como na cordoalha engraxada, que é pós-tração sem aderência. A protensão externa também é pós-tração.",
+   "fonte": "NBR 6118:2023, itens 3.1.7 a 3.1.9"
+  },
+  {
+   "id": "ce11-q11",
+   "sub": "perdas de protensão",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "As perdas de protensão que ocorrem ao longo do tempo, chamadas progressivas, são causadas por",
+   "alternativas": [
+    "retração, fluência e relaxação do aço",
+    "atrito, retração e relaxação do aço",
+    "encurtamento elástico, fluência e atrito",
+    "escorregamento na ancoragem, retração e fluência",
+    "atrito, escorregamento e encurtamento elástico"
+   ],
+   "correta": 0,
+   "explicacao": "A NBR 6118:2023 (9.6.3) separa as perdas em iniciais, imediatas e progressivas.<br>Imediatas (no ato da protensão ou na transferência): atrito do cabo com a bainha, escorregamento dos fios na ancoragem (cravação) e encurtamento elástico do concreto.<br>Progressivas (dependem do tempo): retração e fluência do concreto e relaxação do aço.<br>Assim, só a lista com retração, fluência e relaxação está inteira certa. Os distratores misturam uma ou duas causas imediatas (atrito, escorregamento, encurtamento elástico) com causas progressivas; a lista de atrito, escorregamento e encurtamento é exatamente a das perdas imediatas. Dica: \"progressiva = o que o tempo faz\"; o aço RB perde menos por relaxação que o RN.",
+   "fonte": "NBR 6118:2023, item 9.6.3"
+  },
+  {
+   "id": "ce11-q12",
+   "sub": "domínios de deformação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Sobre uma seção de concreto armado na flexão simples que rompe no domínio 3, é correto afirmar que",
+   "alternativas": [
+    "o aço não escoa e a ruptura é frágil, sem aviso",
+    "o aço atinge 10‰ e o concreto fica abaixo de 3,5‰",
+    "o concreto atinge 3,5‰ e o aço já escoou",
+    "a peça é dita superarmada e deve ser evitada",
+    "toda a seção fica comprimida, sem linha neutra"
+   ],
+   "correta": 2,
+   "explicacao": "No domínio 3 o concreto chega ao encurtamento último ε<sub>cu</sub> = 3,5‰ e o aço está entre ε<sub>yd</sub> (2,07‰ no CA-50) e 10‰, ou seja, já escoou. Há grande fissuração e flecha antes da ruptura: ruptura com aviso, peça subarmada, situação econômica e desejável (NBR 6118:2023, 17.2.2).<br>Distratores: \"aço não escoa, ruptura frágil\" e \"superarmada\" descrevem o domínio 4, proibido na flexão simples; \"aço a 10‰ com concreto abaixo de 3,5‰\" é o domínio 2, em que a ruína é pelo alongamento do aço; seção toda comprimida é do domínio 5 (compressão), que não ocorre na flexão simples.",
+   "fonte": "NBR 6118:2023, item 17.2.2"
+  },
+  {
+   "id": "ce11-q13",
+   "sub": "limite de x/d para ductilidade",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Numa viga de concreto C30 com altura útil d = 50 cm, a posição máxima da linha neutra que atende ao limite de ductilidade da NBR 6118:2023 é",
+   "alternativas": [
+    "17,5 cm",
+    "22,5 cm",
+    "25,0 cm",
+    "31,5 cm",
+    "13,0 cm"
+   ],
+   "correta": 1,
+   "explicacao": "Para proporcionar comportamento dúctil em vigas e lajes, a NBR 6118:2023 (14.6.4.3) limita x/d ≤ 0,45 para f<sub>ck</sub> ≤ 50 MPa e x/d ≤ 0,35 para 50 &lt; f<sub>ck</sub> ≤ 90 MPa.<br>1) C30 → f<sub>ck</sub> = 30 MPa ≤ 50: vale 0,45.<br>2) x<sub>máx</sub> = 0,45 × 50 = 22,5 cm.<br>Distratores: 17,5 cm usa 0,35, limite dos concretos de alta resistência; 25,0 cm usa 0,50, limite da edição antiga da norma (2003); 31,5 cm é o limite entre os domínios 3 e 4 do CA-50 (0,63d), que não é o limite de ductilidade; 13,0 cm é o limite entre os domínios 2 e 3 (0,259d).",
+   "fonte": "NBR 6118:2023, item 14.6.4.3"
+  },
+  {
+   "id": "ce11-q14",
+   "sub": "agressividade ambiental e qualidade do concreto",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um prédio de concreto armado será construído em área urbana, classe de agressividade ambiental II. Pela NBR 6118:2023, a relação água/cimento máxima e a classe mínima do concreto são",
+   "alternativas": [
+    "0,65 e C20",
+    "0,55 e C30",
+    "0,45 e C40",
+    "0,60 e C30",
+    "0,60 e C25"
+   ],
+   "correta": 4,
+   "explicacao": "A Tabela 7.1 da NBR 6118:2023 liga cada classe de agressividade a uma qualidade mínima. Para concreto ARMADO:<br>CAA I: a/c ≤ 0,65 e C20; CAA II: a/c ≤ 0,60 e C25; CAA III: a/c ≤ 0,55 e C30; CAA IV: a/c ≤ 0,45 e C40.<br>Ambiente urbano é CAA II, portanto 0,60 e C25.<br>Distratores: 0,65 e C20 é a CAA I (rural); 0,55 e C30 é a CAA III (marinha, industrial) e também a CAA II do concreto protendido; 0,45 e C40 é a CAA IV; 0,60 e C30 mistura a relação a/c certa com a classe da linha de baixo. Regra de memória: a cada classe, a/c cai 0,05 (0,10 na última) e o fck sobe 5 (10 na última).",
+   "fonte": "NBR 6118:2023, Tabelas 6.1 e 7.1"
+  },
+  {
+   "id": "ce11-q15",
+   "sub": "cobrimento nominal e agregado",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Viga de concreto armado em ambiente industrial (CAA III), em obra corrente com Δc = 10 mm. Pela NBR 6118:2023, o cobrimento nominal e a dimensão máxima do agregado graúdo permitida são",
+   "alternativas": [
+    "35 mm e 42 mm",
+    "30 mm e 36 mm",
+    "40 mm e 33 mm",
+    "40 mm e 48 mm",
+    "45 mm e 54 mm"
+   ],
+   "correta": 3,
+   "explicacao": "1) Tabela 7.2 (concreto armado, Δc = 10 mm), viga e pilar: CAA I 25 mm, II 30 mm, III 40 mm, IV 50 mm. Logo c<sub>nom</sub> = 40 mm.<br>2) Item 7.4.7.6: d<sub>máx</sub> ≤ 1,2·c<sub>nom</sub> = 1,2 × 40 = 48 mm.<br>Distratores: 35 mm e 42 mm usa o cobrimento de LAJE na CAA III; 30 mm e 36 mm usa a CAA II; 40 mm e 33 mm divide por 1,2 em vez de multiplicar; 45 mm e 54 mm usa o cobrimento de viga PROTENDIDA na CAA III. Lembre: laje tem 5 mm a menos que viga e pilar, e protendido tem 5 mm a mais.",
+   "fonte": "NBR 6118:2023, Tabela 7.2 e item 7.4.7.6"
+  },
+  {
+   "id": "ce11-q16",
+   "sub": "módulo de elasticidade",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um concreto C25 é produzido com brita de granito (α<sub>E</sub> = 1,0). Pela NBR 6118:2023, com E<sub>ci</sub> = α<sub>E</sub>·5.600·√f<sub>ck</sub> e E<sub>cs</sub> = α<sub>i</sub>·E<sub>ci</sub>, sendo α<sub>i</sub> = 0,8 + 0,2·f<sub>ck</sub>/80, o módulo de deformação secante vale aproximadamente",
+   "alternativas": [
+    "24,2 GPa",
+    "28,0 GPa",
+    "22,4 GPa",
+    "33,6 GPa",
+    "19,6 GPa"
+   ],
+   "correta": 0,
+   "explicacao": "1) E<sub>ci</sub> = 1,0 × 5.600 × √25 = 5.600 × 5 = 28.000 MPa.<br>2) α<sub>i</sub> = 0,8 + 0,2 × 25 ÷ 80 = 0,8 + 0,0625 = 0,8625 (≤ 1,0, ok).<br>3) E<sub>cs</sub> = 0,8625 × 28.000 = 24.150 MPa ≈ 24,2 GPa.<br>Distratores: 28,0 GPa é o módulo TANGENTE inicial (E<sub>ci</sub>), não o secante; 22,4 GPa usa α<sub>i</sub> = 0,8 e esquece a parcela 0,2·f<sub>ck</sub>/80; 33,6 GPa aplica α<sub>E</sub> = 1,2 (basalto); 19,6 GPa aplica α<sub>E</sub> = 0,7 (arenito). O secante é o usado nas análises elásticas e na verificação dos estados-limites de serviço.",
+   "fonte": "NBR 6118:2023, item 8.2.8"
+  },
+  {
+   "id": "ce11-q17",
+   "sub": "estados-limites de serviço",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Pela NBR 6118:2023, o estado em que as aberturas das fissuras se apresentam iguais aos máximos especificados pela norma é denominado estado-limite",
+   "alternativas": [
+    "de formação de fissuras (ELS-F)",
+    "de deformações excessivas (ELS-DEF)",
+    "de abertura das fissuras (ELS-W)",
+    "de descompressão (ELS-D)",
+    "de vibrações excessivas (ELS-VE)"
+   ],
+   "correta": 2,
+   "explicacao": "A NBR 6118:2023 (3.2) define:<br>ELS-F: início da formação de fissuras (tensão de tração máxima igual à resistência à tração na flexão).<br>ELS-W: fissuras com aberturas iguais aos máximos de 13.4.2; no concreto armado, w<sub>k</sub> de 0,4 mm (CAA I), 0,3 mm (II e III) e 0,2 mm (IV).<br>ELS-DEF: deformações que atingem os limites de 13.3 (flechas).<br>ELS-D: descompressão, tensão nula num ponto da seção, usado no protendido.<br>ELS-VE: vibrações que atingem os limites de conforto.<br>O distrator mais perigoso é o ELS-F, que trata do surgimento das fissuras, não da abertura delas.",
+   "fonte": "NBR 6118:2023, item 3.2 e Tabela 13.4"
+  },
+  {
+   "id": "ce11-q18",
+   "sub": "diagrama do concreto e fcd",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No diagrama parábola-retângulo da NBR 6118:2023, para um concreto C35 em combinação normal de ações (γ<sub>c</sub> = 1,4), a tensão máxima de compressão a considerar é de",
+   "alternativas": [
+    "25,0 MPa",
+    "21,25 MPa",
+    "29,75 MPa",
+    "30,4 MPa",
+    "25,9 MPa"
+   ],
+   "correta": 1,
+   "explicacao": "O diagrama parábola-retângulo usa como patamar 0,85·η<sub>c</sub>·f<sub>cd</sub>, com η<sub>c</sub> = 1,0 para f<sub>ck</sub> ≤ 40 MPa (acima disso, η<sub>c</sub> = (40/f<sub>ck</sub>)<sup>1/3</sup>, novidade da edição de 2023), e com ε<sub>c2</sub> = 2‰ e ε<sub>cu</sub> = 3,5‰.<br>1) f<sub>cd</sub> = 35 ÷ 1,4 = 25 MPa.<br>2) C35 → η<sub>c</sub> = 1,0; σ<sub>máx</sub> = 0,85 × 1,0 × 25 = 21,25 MPa.<br>O 0,85 representa o efeito de cargas de longa duração (efeito Rüsch) e a diferença entre corpo de prova e estrutura.<br>Distratores: 25,0 MPa esquece o 0,85; 29,75 MPa aplica 0,85 sobre f<sub>ck</sub> sem minorar; 30,4 MPa divide por 1,15, que é o γ do aço; 25,9 MPa aplica 0,85 e o γ do aço.",
+   "fonte": "NBR 6118:2023, itens 8.2.10.1 e 12.3.3; Tabela 12.1"
+  },
+  {
+   "id": "ce11-q19",
+   "sub": "laje armada em uma direção: armadura secundária",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Ao conferir o projeto de uma laje maciça de piso de uma creche municipal, armada em uma direção, com 10 cm de espessura, o fiscal encontra armadura principal de 4,0 cm²/m. Considerando ρ<sub>mín</sub> = 0,15% e todos os critérios da Tabela 19.1 da NBR 6118:2023, a armadura secundária mínima, em cm²/m, é:",
+   "alternativas": [
+    "0,75",
+    "0,80",
+    "0,90",
+    "1,50",
+    "2,00"
+   ],
+   "correta": 2,
+   "explicacao": "Na laje armada em uma direção, a armadura secundária deve atender a três mínimos ao mesmo tempo (NBR 6118:2023, Tabela 19.1), e vale o <b>maior</b>:<ol><li>20% da principal: 0,20 × 4,0 = 0,80 cm²/m.</li><li>Valor absoluto: 0,9 cm²/m.</li><li>Metade da taxa mínima: 0,5 × 0,15% × 100 cm × 10 cm = 0,5 × 1,5 = 0,75 cm²/m.</li></ol>O maior é <b>0,90 cm²/m</b>. Aqui está a exceção: quando a principal é pequena, os 20% ficam abaixo do piso de 0,9 cm²/m. Distratores: 0,80 aplica só os 20%; 0,75 usa só a metade da taxa mínima; 1,50 aplica a taxa mínima inteira, como se fosse armadura principal; 2,00 toma 50% da principal.",
+   "fonte": "NBR 6118:2023, Tabela 19.1"
+  },
+  {
+   "id": "ce11-q20",
+   "sub": "resistência de cálculo de tirante (fyd)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na vistoria da cobertura do terminal rodoviário municipal, um tirante de concreto armado tem 4 barras de aço CA-50 de 16 mm, cada uma com 2,0 cm² de área. Desprezando o concreto tracionado, a maior força de tração de cálculo que essa armadura resiste é de aproximadamente:",
+   "alternativas": [
+    "348 kN",
+    "400 kN",
+    "286 kN",
+    "174 kN",
+    "460 kN"
+   ],
+   "correta": 0,
+   "explicacao": "Aqui o molde da área de aço vem invertido: dá-se a área e pede-se a força.<ol><li>Área total: 4 × 2,0 = 8,0 cm².</li><li>Resistência de cálculo do aço: f<sub>yd</sub> = 500 ÷ 1,15 ≈ 435 MPa = 43,5 kN/cm².</li><li>Força: 8,0 × 43,5 = <b>348 kN</b>. De cabeça: 8 × 40 = 320 e 8 × 3,5 = 28.</li></ol>Distratores: 400 kN usa f<sub>yk</sub> = 50 kN/cm², sem o coeficiente 1,15 (o erro mais comum); 286 kN divide 500 por 1,4, que é o coeficiente do concreto; 174 kN conta só duas barras; 460 kN multiplica 400 por 1,15 em vez de dividir.",
+   "fonte": "NBR 6118:2023, Tabela 12.1 (γs = 1,15)"
+  },
+  {
+   "id": "ce11-q21",
+   "sub": "espessura mínima de laje maciça",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "A prefeitura vai construir a garagem dos caminhões de coleta de lixo, veículos com peso total maior que 30 kN, sobre laje maciça de concreto armado. Segundo a NBR 6118:2023, a espessura mínima dessa laje é de:",
+   "alternativas": [
+    "10 cm",
+    "8 cm",
+    "14 cm",
+    "12 cm",
+    "16 cm"
+   ],
+   "correta": 3,
+   "explicacao": "A NBR 6118:2023, item 13.2.4.1, fixa espessuras mínimas para lajes maciças:<ul><li>7 cm: cobertura sem balanço;</li><li>8 cm: piso sem balanço;</li><li>10 cm: laje em balanço;</li><li>10 cm: laje que suporta veículos de peso total até 30 kN;</li><li><b>12 cm: laje que suporta veículos de peso total maior que 30 kN</b>;</li><li>14 cm: laje-cogumelo, fora do capitel; 16 cm: laje lisa.</li></ul>Caminhão de coleta pesa bem mais que 30 kN, então a laje deve ter no mínimo <b>12 cm</b>. Distratores: 10 cm é o valor para veículos leves (até 30 kN) e para balanço; 8 cm é o piso comum; 14 cm e 16 cm são as lajes sem vigas (cogumelo e lisa).",
+   "fonte": "NBR 6118:2023, item 13.2.4.1"
+  },
+  {
+   "id": "ce11-q22",
+   "sub": "laje em balanço: coeficiente adicional γn",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A marquise de entrada da prefeitura é uma laje maciça em balanço com 12 cm de espessura. Segundo a NBR 6118:2023, os esforços solicitantes de cálculo dessa laje devem ser multiplicados pelo coeficiente adicional γ<sub>n</sub> igual a:",
+   "alternativas": [
+    "1,45",
+    "1,35",
+    "1,20",
+    "1,40",
+    "1,00"
+   ],
+   "correta": 1,
+   "explicacao": "Lajes em balanço são mais sensíveis a erros de execução (a armadura negativa pode descer durante a concretagem). Por isso, a NBR 6118:2023 (Tabela 13.2) manda majorar seus esforços de cálculo por um coeficiente adicional:<div class=\"formula\">γ<sub>n</sub> = 1,95 − 0,05·h  (h em cm)</div><ol><li>h = 12 cm: 0,05 × 12 = 0,60.</li><li>γ<sub>n</sub> = 1,95 − 0,60 = <b>1,35</b>.</li></ol>O coeficiente vai de 1,45 (h = 10 cm, espessura mínima do balanço) a 1,00 (h = 19 cm). Distratores: 1,45 é o valor da laje de 10 cm; 1,20 corresponde a 15 cm; 1,40 é o coeficiente de ponderação das ações (γ<sub>f</sub>), que já está no esforço de cálculo e não substitui o γ<sub>n</sub>; 1,00 vale só para balanços com 19 cm ou mais.",
+   "fonte": "NBR 6118:2023, item 13.2.4.1 e Tabela 13.2"
+  },
+  {
+   "id": "ce11-q23",
+   "sub": "laje nervurada: espessura da mesa",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "No projeto de uma laje nervurada para uma escola municipal, a distância livre entre as faces das nervuras é de 60 cm e haverá tubulações elétricas de 10 mm embutidas na mesa. Pela NBR 6118:2023, a espessura mínima da mesa é de:",
+   "alternativas": [
+    "3 cm",
+    "4 cm",
+    "6 cm",
+    "8 cm",
+    "5 cm"
+   ],
+   "correta": 4,
+   "explicacao": "A NBR 6118:2023, item 13.2.4.2, dá três regras para a mesa da laje nervurada:<ol><li>Pelo menos 1/15 da distância entre as faces das nervuras: 60 ÷ 15 = 4 cm.</li><li>Nunca menos que 4 cm sem tubulação embutida.</li><li>Com tubulações embutidas de diâmetro até 10 mm, o mínimo absoluto sobe para <b>5 cm</b>.</li></ol>Vale o maior valor aplicável: 5 cm. A pegadinha é a exceção da tubulação. Distratores: 4 cm aplica só o 1/15 ou o mínimo sem tubulação; 3 cm divide 60 por 20; 6 cm soma 1/15 e uma folga para o tubo; 8 cm é o limite da largura da nervura abaixo do qual não se pode usar armadura de compressão, outra regra do mesmo item.",
+   "fonte": "NBR 6118:2023, item 13.2.4.2"
+  },
+  {
+   "id": "ce11-q24",
+   "sub": "armadura de pele: exceção h ≤ 60 cm",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na fiscalização de uma obra de escola municipal, o engenheiro confere uma viga de 20 cm × 60 cm, concreto C25 e aço CA-50. Sobre a armadura de pele dessa viga, segundo a NBR 6118:2023, é correto afirmar que:",
+   "alternativas": [
+    "é dispensada, pois a altura não passa de 60 cm",
+    "vale 1,2 cm² em cada face, pois a altura atinge 60 cm",
+    "vale 0,6 cm² em cada face, dividindo 0,10% entre elas",
+    "vale 1,8 cm² em cada face, com a taxa de 0,15% da viga",
+    "vale 1,2 cm² no total, com barras a cada 33 cm"
+   ],
+   "correta": 0,
+   "explicacao": "A armadura de pele é exigida só em vigas com altura <b>maior que 60 cm</b>. Nesse caso, usa-se 0,10% da área da alma em <b>cada</b> face, com barras espaçadas no máximo 20 cm. Em vigas com h ≤ 60 cm ela pode ser dispensada (NBR 6118:2023, item 17.3.5.2.3).<br>Como h = 60 cm exatamente, a regra não se aplica e a armadura de pele é <b>dispensada</b>. Os distratores fazem a conta que seria certa para h > 60 cm:<ul><li>1,2 cm² por face: 0,10% × 20 × 60. É a conta certa, mas para uma viga mais alta;</li><li>0,6 cm² por face: divide a taxa entre as duas faces, quando ela vale para cada uma;</li><li>1,8 cm²: usa 0,15%, a taxa mínima de flexão;</li><li>33 cm: é o espaçamento da armadura secundária de laje, não da pele (20 cm).</li></ul>",
+   "fonte": "NBR 6118:2023, item 17.3.5.2.3"
+  },
+  {
+   "id": "ce11-q25",
+   "sub": "viga-parede: relação vão/altura",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O reservatório elevado de uma unidade de saúde terá uma viga contínua de dois vãos de 6,0 m cada, com altura de 2,4 m. Segundo a NBR 6118:2023, essa peça deve ser tratada como:",
+   "alternativas": [
+    "viga comum, pois ℓ/h = 2,5 supera 2, limite das vigas",
+    "pilar-parede, pois a altura supera cinco vezes a espessura",
+    "viga-parede, pois ℓ/h = 2,5 fica abaixo de 3",
+    "viga comum, pois só biapoiadas viram viga-parede",
+    "viga-parede, pois toda viga com h > 60 cm o é"
+   ],
+   "correta": 2,
+   "explicacao": "As prescrições de vigas comuns valem para ℓ/h ≥ 2 nas vigas <b>isostáticas</b> (biapoiadas) e ℓ/h ≥ 3 nas <b>contínuas</b>. Abaixo disso a peça é viga-parede, com outro modelo de cálculo (NBR 6118:2023, item 18.3).<ol><li>ℓ/h = 6,0 ÷ 2,4 = 2,5.</li><li>A viga é contínua, então o limite é 3.</li><li>2,5 &lt; 3, logo é <b>viga-parede</b>.</li></ol>Distratores: comparar 2,5 com 2 é usar o limite da biapoiada, a pegadinha principal; pilar-parede é elemento comprimido com lado maior que 5 vezes o menor, outro conceito; dizer que só biapoiadas viram viga-parede ignora o limite das contínuas; h > 60 cm é o critério da armadura de pele, não da viga-parede.",
+   "fonte": "NBR 6118:2023, item 18.3"
+  },
+  {
+   "id": "ce11-q26",
+   "sub": "vigas: armadura de suspensão e porta-estribos",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No prédio da nova sede da prefeitura, a viga V2 apoia-se no meio do vão da viga V1, sem pilar no cruzamento. Na região desse apoio indireto, a viga V1 deve receber armadura de:",
+   "alternativas": [
+    "pele, para controlar fissuras nas faces laterais",
+    "suspensão, para levar a carga de V2 ao topo de V1",
+    "porta-estribos, para sustentar os estribos na montagem",
+    "punção, para evitar o corte da laje em volta do pilar",
+    "fretagem, para conter a ancoragem de cabos protendidos"
+   ],
+   "correta": 1,
+   "explicacao": "Quando uma viga se apoia em outra (apoio indireto), a carga chega pela parte de baixo de V1, na zona tracionada. Para não arrancar essa parte, coloca-se <b>armadura de suspensão</b>: estribos adicionais no cruzamento que \"penduram\" a carga de V2 e a levam até a zona comprimida, no topo de V1. É exigência de detalhamento de vigas da NBR 6118:2023 para cargas concentradas transmitidas por outras vigas.<br>Distratores: armadura de <b>pele</b> controla fissuras laterais em vigas com h > 60 cm; <b>porta-estribos</b> são barras construtivas na face comprimida que só seguram os estribos; <b>punção</b> é verificação de laje apoiada direto em pilar; <b>fretagem</b> é armadura de zonas de força concentrada, típica das ancoragens de protensão.",
+   "fonte": "NBR 6118:2023, detalhamento de vigas (armadura de suspensão)"
+  },
+  {
+   "id": "ce11-q27",
+   "sub": "pilar: dimensões mínimas e área mínima",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para um pilar de concreto armado de uma praça coberta, o projetista estuda cinco seções retangulares. Considerando as dimensões mínimas da NBR 6118:2023, com majoração dos esforços quando cabível, a única seção que pode ser adotada é:",
+   "alternativas": [
+    "14 cm × 25 cm",
+    "18 cm × 19 cm",
+    "12 cm × 40 cm",
+    "15 cm × 24 cm",
+    "13 cm × 30 cm"
+   ],
+   "correta": 3,
+   "explicacao": "A NBR 6118:2023, item 13.2.3, exige do pilar:<ol><li>Menor dimensão ≥ 19 cm. Entre 14 cm e 19 cm é permitido, desde que os esforços sejam multiplicados pelo coeficiente adicional γ<sub>n</sub> = 1,95 − 0,05b.</li><li>Abaixo de 14 cm, nunca.</li><li>Em qualquer caso, área ≥ 360 cm².</li></ol>Teste cada seção:<ul><li>14 × 25 = 350 cm²: lado aceito, área insuficiente;</li><li>18 × 19 = 342 cm²: lado aceito, área insuficiente;</li><li>12 × 40 = 480 cm²: área aceita, lado menor que 14 cm;</li><li>13 × 30 = 390 cm²: área aceita, lado menor que 14 cm;</li><li><b>15 × 24 = 360 cm²</b>: lado entre 14 e 19 (com γ<sub>n</sub> = 1,20) e área no limite. Pode ser adotada.</li></ul>A armadilha é checar só um dos critérios.",
+   "fonte": "NBR 6118:2023, item 13.2.3 e Tabela 13.1"
+  },
+  {
+   "id": "ce11-q28",
+   "sub": "pilar: espaçamento de estribos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um pilar de 25 cm × 40 cm do mercado municipal tem barras longitudinais de aço CA-50 com 12,5 mm de diâmetro. Segundo a NBR 6118:2023, o espaçamento máximo entre os estribos desse pilar é de:",
+   "alternativas": [
+    "20 cm",
+    "25 cm",
+    "30 cm",
+    "15 cm",
+    "40 cm"
+   ],
+   "correta": 3,
+   "explicacao": "O espaçamento longitudinal dos estribos de pilar deve ser o <b>menor</b> entre três valores (NBR 6118:2023, item 18.4.3):<ol><li>20 cm;</li><li>a menor dimensão da seção: 25 cm;</li><li>12φ para CA-50: 12 × 1,25 cm = 15 cm (24φ se fosse CA-25).</li></ol>O menor é <b>15 cm</b>. A pegadinha é parar nos 20 cm, que só governam com barras de 20 mm ou mais (12 × 2,0 = 24 cm > 20 cm). Com 16 mm ainda vale 12φ = 19,2 cm. Distratores: 20 cm é o teto absoluto; 25 cm é a menor dimensão; 30 cm aplica 24φ, a regra do CA-25; 40 cm usa a maior dimensão. O diâmetro do estribo também tem mínimo: φ<sub>t</sub> ≥ 5 mm e ≥ φ/4.",
+   "fonte": "NBR 6118:2023, item 18.4.3"
+  },
+  {
+   "id": "ce11-q29",
+   "sub": "pilar: momento mínimo de 1ª ordem",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um pilar de 20 cm × 50 cm de uma escola recebe força normal de cálculo de 1.000 kN. Com M<sub>1d,mín</sub> = N<sub>d</sub>·(1,5 + 0,03h), h em centímetros, o momento mínimo de 1ª ordem na direção da menor dimensão é de:",
+   "alternativas": [
+    "15 kN·m",
+    "30 kN·m",
+    "21 kN·m",
+    "6 kN·m",
+    "210 kN·m"
+   ],
+   "correta": 2,
+   "explicacao": "Passos:<ol><li>Na direção da menor dimensão, h = 20 cm.</li><li>Excentricidade mínima: 1,5 + 0,03 × 20 = 1,5 + 0,6 = 2,1 cm.</li><li>M = 1.000 kN × 2,1 cm = 2.100 kN·cm.</li><li>Converter: 100 kN·cm = 1 kN·m, então 2.100 kN·cm = <b>21 kN·m</b>.</li></ol>Esse momento mínimo cobre imperfeições de execução: todo pilar é dimensionado para pelo menos ele, mesmo com carga \"centrada\".<br>Distratores: 15 kN·m usa só os 1,5 cm; 30 kN·m usa h = 50 cm (a outra direção: 1,5 + 1,5 = 3,0 cm); 6 kN·m usa só a parcela 0,03h; 210 kN·m erra a conversão de kN·cm para kN·m (divide por 10 em vez de 100).",
+   "fonte": "NBR 6118:2023, pilares (momento mínimo de 1ª ordem)"
+  },
+  {
+   "id": "ce11-q30",
+   "sub": "diâmetro do pino de dobramento",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No pátio de armação de uma obra de ponte municipal, barras de aço CA-50 com 20 mm de diâmetro serão dobradas. Segundo a NBR 6118:2023, o diâmetro interno mínimo do pino de dobramento é de:",
+   "alternativas": [
+    "10 cm",
+    "8 cm",
+    "12 cm",
+    "20 cm",
+    "16 cm"
+   ],
+   "correta": 4,
+   "explicacao": "A Tabela 9.1 da NBR 6118:2023 dá o diâmetro do pino em múltiplos do diâmetro da barra:<ul><li>φ &lt; 20 mm: CA-25 4φ; CA-50 5φ; CA-60 6φ;</li><li><b>φ ≥ 20 mm</b>: CA-25 5φ; <b>CA-50 8φ</b>.</li></ul>A barra tem exatamente 20 mm, então já entra na segunda linha: 8 × 20 mm = 160 mm = <b>16 cm</b>. A pegadinha é o \"igual a 20\": quem lê \"até 20\" usa 5φ.<br>Distratores: 10 cm aplica 5φ (barra fina de CA-50); 8 cm aplica 4φ (CA-25 fino); 12 cm aplica 6φ (CA-60); 20 cm usa 10φ, confundindo com a distância mínima entre a dobra e uma emenda soldada (NBR 14931).",
+   "fonte": "NBR 6118:2023, Tabela 9.1"
+  },
+  {
+   "id": "ce11-q31",
+   "sub": "ancoragem: comprimento necessário",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Numa viga de um centro esportivo municipal, barras de aço CA-50 de 12,5 mm têm comprimento de ancoragem básico ℓ<sub>b</sub> = 50 cm. O cálculo pede 4,0 cm² de aço e foram colocados 5,0 cm². As pontas terão gancho, com cobrimento suficiente para usar α = 0,7. Segundo a NBR 6118:2023, o comprimento de ancoragem necessário é de:",
+   "alternativas": [
+    "40 cm",
+    "35 cm",
+    "50 cm",
+    "15 cm",
+    "28 cm"
+   ],
+   "correta": 4,
+   "explicacao": "Fórmula (NBR 6118:2023, item 9.4.2.5): ℓ<sub>b,nec</sub> = α · ℓ<sub>b</sub> · A<sub>s,calc</sub>/A<sub>s,ef</sub> ≥ ℓ<sub>b,mín</sub>.<ol><li>Relação de áreas: 4,0 ÷ 5,0 = 0,8. Sobra aço, então a barra precisa de menos ancoragem.</li><li>ℓ<sub>b,nec</sub> = 0,7 × 50 × 0,8 = 35 × 0,8 = 28 cm.</li><li>Mínimo: ℓ<sub>b,mín</sub> = maior entre 0,3ℓ<sub>b</sub> = 15 cm, 10φ = 12,5 cm e 10 cm, ou seja, 15 cm.</li><li>28 cm &gt; 15 cm, logo vale <b>28 cm</b>.</li></ol>Distratores: 40 cm esquece o gancho (α = 1,0); 35 cm esquece a relação de áreas; 50 cm é o comprimento básico sem reduções; 15 cm é o mínimo, que só governaria se a conta desse menos que ele.",
+   "fonte": "NBR 6118:2023, itens 9.4.2.4 e 9.4.2.5"
+  },
+  {
+   "id": "ce11-q32",
+   "sub": "flechas-limite: paredes de alvenaria",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma viga de 5,0 m de vão de uma unidade básica de saúde sustenta uma parede de alvenaria. Segundo a NBR 6118:2023, o deslocamento máximo da viga depois da construção da parede, para evitar danos à alvenaria, é de:",
+   "alternativas": [
+    "20 mm",
+    "14 mm",
+    "25 mm",
+    "10 mm",
+    "5 mm"
+   ],
+   "correta": 3,
+   "explicacao": "A Tabela 13.3 da NBR 6118:2023 fixa os deslocamentos-limites conforme o efeito que se quer evitar:<ul><li>aceitabilidade visual: ℓ/250 (deslocamento total);</li><li>vibrações sentidas no piso: ℓ/350 (cargas variáveis);</li><li><b>paredes de alvenaria e caixilhos</b>, após a construção da parede: <b>ℓ/500</b> e no máximo <b>10 mm</b> (vale o menor).</li></ul>Conta: 5.000 mm ÷ 500 = <b>10 mm</b>. Com 5 m os dois critérios coincidem; acima de 5 m, vale o teto de 10 mm. O limite é o mais rigoroso porque a alvenaria trinca com pouco movimento.<br>Distratores: 20 mm aplica ℓ/250, o limite visual; 14 mm aplica ℓ/350, o de vibração; 25 mm aplica ℓ/200; 5 mm aplica ℓ/1.000, que não é limite da tabela.",
+   "fonte": "NBR 6118:2023, Tabela 13.3"
+  },
+  {
+   "id": "ce11-q33",
+   "sub": "armadura mínima de pilar (dados em planilha)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "A planilha de fiscalização de um ginásio municipal lista três pilares de aço CA-50. P1: 20 cm × 40 cm, força normal de cálculo 1.160 kN. P2: 20 cm × 50 cm, 2.900 kN. P3: 25 cm × 60 cm, 1.450 kN. Use f<sub>yd</sub> = 43,5 kN/cm². Quanto à armadura longitudinal mínima, segundo a NBR 6118:2023, é correto afirmar que:",
+   "alternativas": [
+    "P1 exige 3,2 cm², governada por 0,4% de A<sub>c</sub>",
+    "P2 exige 4,0 cm², governada por 0,4% de A<sub>c</sub>",
+    "P3 exige 5,0 cm², governada pela força normal",
+    "P3 exige 6,0 cm², governada por 0,4% de A<sub>c</sub>",
+    "P1 exige 4,0 cm², governada por 0,4% de A<sub>c</sub>"
+   ],
+   "correta": 3,
+   "explicacao": "A armadura mínima de pilar é a <b>maior</b> entre 0,15·N<sub>d</sub>/f<sub>yd</sub> e 0,4% de A<sub>c</sub> (NBR 6118:2023, item 17.3.5.3.1). Para cada pilar:<ol><li>P1: 0,15 × 1.160 = 174; 174 ÷ 43,5 = 4,0 cm². Área: 0,4% × 800 = 3,2 cm². Vale 4,0 cm², pela força.</li><li>P2: 0,15 × 2.900 = 435; 435 ÷ 43,5 = 10 cm². Área: 0,4% × 1.000 = 4,0 cm². Vale 10 cm², pela força.</li><li>P3: 0,15 × 1.450 = 217,5; 217,5 ÷ 43,5 = 5,0 cm². Área: 0,4% × 1.500 = 6,0 cm². Vale <b>6,0 cm², pela área</b>.</li></ol>Os distratores trazem o critério perdedor de cada pilar (3,2 e 4,0 cm² de área; 5,0 cm² de força) ou o valor certo com o critério errado (P1: 4,0 cm² vem da força, não da área).",
+   "fonte": "NBR 6118:2023, item 17.3.5.3.1"
+  },
+  {
+   "id": "ce11-q34",
+   "sub": "execução (NBR 14931): cura e retirada de escoramentos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Durante a fiscalização da concretagem das lajes de uma escola municipal, o engenheiro anota três orientações de execução:<br>I. Elementos estruturais de superfície devem ser curados até atingirem f<sub>ck</sub> de 15 MPa.<br>II. O escoramento só pode ser retirado após 21 dias, prazo fixo da norma.<br>III. Fôrmas e escoramentos saem quando o concreto resistir às ações sem deformações além das tolerâncias.<br>Segundo a NBR 14931, está correto o que se afirma em:",
+   "alternativas": [
+    "II, apenas",
+    "I e II, apenas",
+    "I e III, apenas",
+    "II e III, apenas",
+    "I, II e III"
+   ],
+   "correta": 2,
+   "explicacao": "<ul><li><b>I – correta.</b> O item 10.1 manda curar os elementos estruturais de superfície até que atinjam resistência característica à compressão igual ou maior que 15 MPa.</li><li><b>II – errada.</b> A NBR 14931 não fixa prazo em dias para a retirada. O critério é de resistência: o concreto deve suportar as ações atuantes. Prazos em dias são referências práticas de obra, não regra desta norma.</li><li><b>III – correta.</b> O item 10.2 condiciona a retirada de fôrmas e escoramentos a o concreto ter resistência suficiente para suportar as cargas, sem deformações acima das tolerâncias.</li></ul>Resposta: I e III. Quem marca as opções com a afirmação II cai na pegadinha do \"prazo fixo\", que a banca adora. Os itens citados são da edição de 2004; consulte a revisão de 2023 para a numeração atual.",
+   "fonte": "NBR 14931:2004, itens 10.1 e 10.2"
+  },
+  {
+   "id": "ce11-q35",
+   "sub": "protendido: tipos, níveis de protensão e perdas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Sobre o concreto protendido de um viaduto municipal, considere:<br>I. Cordoalha engraxada e plastificada caracteriza pós-tração sem aderência.<br>II. Na pré-tração, a armadura é esticada apoiando-se na própria peça já endurecida.<br>III. Na protensão parcial (nível 1), admite-se fissura com w<sub>k</sub> ≤ 0,2 mm.<br>IV. A relaxação do aço é uma perda imediata, que ocorre na transferência.<br>Está correto o que se afirma em:",
+   "alternativas": [
+    "I e III, apenas",
+    "I e II, apenas",
+    "III e IV, apenas",
+    "II e IV, apenas",
+    "I, III e IV, apenas"
+   ],
+   "correta": 0,
+   "explicacao": "<ul><li><b>I – correta.</b> A cordoalha engraxada, envolta em capa plástica, fica ligada ao concreto só nas ancoragens: é pós-tração sem aderência (NBR 6118:2023, item 3.1.9).</li><li><b>II – errada.</b> Descreve a pós-tração. Na pré-tração, a armadura é esticada em apoios independentes, antes do lançamento do concreto (item 3.1.7).</li><li><b>III – correta.</b> Na protensão parcial (nível 1), o estado-limite verificado é o de abertura de fissuras (ELS-W), com w<sub>k</sub> ≤ 0,2 mm (Tabela 13.4).</li><li><b>IV – errada.</b> A relaxação do aço, com a retração e a fluência do concreto, é perda <b>progressiva</b>, que cresce com o tempo. Imediatas são atrito, escorregamento na ancoragem e encurtamento elástico (item 9.6.3).</li></ul>Resposta: I e III. Os distratores trocam pré por pós-tração ou classificam a relaxação como imediata.",
+   "fonte": "NBR 6118:2023, itens 3.1.7 a 3.1.9, 9.6.3 e Tabela 13.4"
+  },
+  {
+   "id": "ce11-q36",
+   "sub": "protendido: tensão na fibra superior",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma viga biapoiada protendida de uma passarela municipal tem seção retangular de 0,20 m × 0,60 m. A força de protensão é de 1.200 kN, com o cabo 0,10 m abaixo do centro de gravidade, e o momento da carga externa no meio do vão é de 180 kN·m. Desprezando as perdas, a tensão normal na fibra <b>superior</b>, no meio do vão, é de:",
+   "alternativas": [
+    "5 MPa de compressão",
+    "15 MPa de compressão",
+    "35 MPa de compressão",
+    "15 MPa de tração",
+    "25 MPa de compressão"
+   ],
+   "correta": 1,
+   "explicacao": "Geometria: A = 0,20 × 0,60 = 0,12 m²; W = b·h²/6 = 0,20 × 0,36 ÷ 6 = 0,012 m³. Convenção: compressão positiva.<ol><li>P/A = 1.200 ÷ 0,12 = 10.000 kN/m² = 10 MPa (comprime as duas fibras).</li><li>P·e/W = 1.200 × 0,10 ÷ 0,012 = 120 ÷ 0,012 = 10 MPa. Com o cabo embaixo, <b>traciona</b> a fibra superior.</li><li>M/W = 180 ÷ 0,012 = 15 MPa. A carga <b>comprime</b> a fibra superior.</li><li>σ<sub>sup</sub> = 10 − 10 + 15 = <b>15 MPa de compressão</b>.</li></ol>Observe que e = h/6: o cabo está no limite do núcleo central, e por isso a protensão sozinha zera a tensão no topo.<br>Distratores: 5 MPa é a fibra inferior (10 + 10 − 15), resposta à pergunta mais comum; 35 MPa soma tudo; 15 MPa de tração troca o sinal do momento; 25 MPa omite a parcela da excentricidade.",
+   "fonte": "Resistência dos materiais (flexão composta); NBR 6118:2023, concreto protendido"
+  }
+ ]
+}

@@ -1,0 +1,1072 @@
+{
+ "id": "ce02",
+ "materia": "ce",
+ "titulo": "Orçamento, custos, BDI e encargos",
+ "resumo": [
+  "<b>Preço unitário (o molde mais cobrado)</b>: <code>(mão de obra × (1 + encargos) + materiais) × (1 + BDI)</code>. Com as taxas de sempre, 125% e 25%: <b>(MO × 2,25 + materiais) × 1,25</b>.",
+  "<b>Encargos sociais incidem só sobre a mão de obra</b>; o <b>BDI incide sobre todo o custo direto</b>. As alternativas erradas são: sem encargos, encargos nos materiais, sem BDI e taxas somadas.",
+  "<b>Preço de venda</b> com impostos e lucro sobre o preço: <code>PV = (CD + CI) ÷ (1 − impostos − lucro)</code>. Depois, <code>BDI = PV ÷ CD − 1</code>. Somar os percentuais ao custo é o erro previsto.",
+  "<b>Um insumo varia X%</b>: o custo do serviço varia X% × participação do insumo. Ex.: cimento (30% do custo) sobe 20% → custo sobe 6%. <b>Participação</b> = parte ÷ total.",
+  "<b>Dentro do BDI</b> (TCU, Acórdão 2.622/2013): administração central, seguros, riscos, garantias, despesas financeiras, lucro e tributos sobre o faturamento (PIS, COFINS, ISS, CPRB). Só os tributos ficam no denominador (1 − I).",
+  "<b>Fora do BDI</b>: administração local, canteiro e mobilização/desmobilização vão na planilha de custos diretos (Acórdão 2.622/2013, item 9.3.2.1); IRPJ e CSLL não podem ser repassados (Súmula TCU 254).",
+  "<b>BDI de referência do TCU</b> para construção de edifícios: 20,34% / 22,12% / 25,00%. Mero fornecimento de materiais e equipamentos leva <b>BDI reduzido</b> (Súmula TCU 253): 11,10% / 14,02% / 16,80%.",
+  "<b>Encargos sociais</b>: grupo A (básicos: INSS, FGTS), B (dias pagos sem trabalho, recebe A), C (indenizações da demissão, como aviso prévio e multa do FGTS), D (reincidências, como A sobre B). Horista tem taxa maior que mensalista. Na <b>desoneração</b>, a contribuição sobre a folha é trocada (total ou parcialmente) pela CPRB, que entra no BDI; a Lei 14.973/2024 extingue esse regime aos poucos, de 2025 a 2027.",
+  "<b>Precisão do orçamento</b> (Ibraop, OT-IBR 004/2012): estimativa ± 30%; preliminar (anteprojeto) ± 20%; analítico (projeto básico) ± 10%; definitivo (projeto executivo) ± 5%.",
+  "<b>Referências e quantitativos</b>: SINAPI (Caixa + IBGE) para obras em geral e SICRO (DNIT) para transportes, sempre pela mediana (Lei 14.133/2021, art. 23, § 2º); CUB pela NBR 12721:2006. Na medição, siga o critério do enunciado, vão por vão."
+ ],
+ "normas": [
+  "Lei 14.133/2021 – Licitações e contratos (art. 6º, XXV, f; art. 23, §§ 2º e 3º; art. 56, § 5º)",
+  "Decreto 7.983/2013 – Orçamento de referência de obras com recursos da União (arts. 2º, 3º, 4º e 9º)",
+  "Acórdão TCU 2.622/2013 – Plenário – Fórmula, faixas e composição do BDI",
+  "Súmulas TCU 253, 254 e 258 – BDI reduzido, IRPJ/CSLL fora do BDI, detalhamento do orçamento",
+  "Ibraop OT-IBR 004/2012 – Precisão do orçamento de obras públicas",
+  "ABNT NBR 12721:2006 – Avaliação de custos unitários de construção (CUB)",
+  "Lei 4.591/1964, art. 54 – Divulgação mensal dos custos unitários pelos sindicatos",
+  "Lei 12.546/2011 e Lei 14.973/2024 – CPRB (desoneração da folha) e sua extinção gradual",
+  "SINAPI – Metodologias e Conceitos (Caixa) – encargos sociais e complementares"
+ ],
+ "licoes": [
+  {
+   "id": "ce02-l1",
+   "titulo": "Preço unitário: encargos na mão de obra, BDI em tudo",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "A conta que caiu em 6 provas",
+     "html": "<p>Para assentar 1 m² de piso: <b>20 reais</b> de mão de obra e <b>55 reais</b> de materiais. Encargos sociais de 125% e BDI de 25%. Qual é o preço?</p><svg viewBox=\"0 0 320 150\"><rect x=\"5\" y=\"10\" width=\"95\" height=\"36\" fill=\"none\" stroke=\"currentColor\"/><text x=\"52\" y=\"33\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Mão de obra</text><rect x=\"5\" y=\"100\" width=\"95\" height=\"36\" fill=\"none\" stroke=\"currentColor\"/><text x=\"52\" y=\"123\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Materiais</text><rect x=\"132\" y=\"54\" width=\"80\" height=\"40\" fill=\"none\" stroke=\"currentColor\"/><text x=\"172\" y=\"71\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Custo</text><text x=\"172\" y=\"87\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">direto</text><rect x=\"262\" y=\"54\" width=\"54\" height=\"40\" fill=\"none\" stroke=\"currentColor\"/><text x=\"289\" y=\"79\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Preço</text><polyline points=\"100,28 172,28 172,54\" fill=\"none\" stroke=\"currentColor\"/><polygon points=\"167,46 177,46 172,54\" fill=\"currentColor\" stroke=\"currentColor\"/><polyline points=\"100,118 172,118 172,94\" fill=\"none\" stroke=\"currentColor\"/><polygon points=\"167,102 177,102 172,94\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"212\" y1=\"74\" x2=\"262\" y2=\"74\" stroke=\"currentColor\"/><polygon points=\"254,69 254,79 262,74\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"136\" y=\"21\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">× 2,25</text><text x=\"136\" y=\"43\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">encargos</text><text x=\"136\" y=\"132\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">sem encargos</text><text x=\"237\" y=\"66\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">× 1,25</text><text x=\"237\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">BDI</text></svg><p>Quatro respostas erradas esperam você nas alternativas. A certa segue o desenho: <b>encargos só na mão de obra, BDI em tudo</b>.</p><div class=\"formula\">(20 × 2,25 + 55) × 1,25 = 125</div>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Composição de custo unitário",
+     "html": "<p>É a <b>receita</b> de uma unidade do serviço: os insumos, a quantidade de cada um (<b>coeficiente</b>) e o preço (Decreto 7.983/2013, art. 2º, II).</p><table><thead><tr><th>insumo</th><th>coef.</th><th>preço</th><th>total</th></tr></thead><tbody><tr><td>Pedreiro</td><td>0,5 h</td><td>24</td><td>12</td></tr><tr><td>Servente</td><td>0,5 h</td><td>16</td><td>8</td></tr><tr><td>Argamassa</td><td>5 kg</td><td>2</td><td>10</td></tr><tr><td>Piso</td><td>1 m²</td><td>45</td><td>45</td></tr></tbody></table><p>Custo = soma de <code>coeficiente × preço</code>. Mão de obra: 12 + 8 = <b>20</b>. Materiais: 10 + 45 = <b>55</b>.</p><p>Coeficiente de mão de obra = <b>horas por unidade</b>, o inverso da produtividade (16 m² em 8 h → 0,5 h/m²); de material é <b>consumo</b>, já com as perdas.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "A mão de obra de um serviço custa 20 reais por m², sem encargos. Com 125% de encargos sociais, quanto ela passa a custar?",
+     "alternativas": [
+      "R$ 25,00",
+      "R$ 40,00",
+      "R$ 45,00",
+      "R$ 145,00"
+     ],
+     "correta": 2,
+     "explicacao": "Encargos de 125% significam pagar o salário (100%) mais 125% dele: 225%, fator 2,25. Então 20 × 2,25 = 45 (dobro, 40, mais um quarto, 5). Quem marca 25 usou fator 1,25, que seria encargos de 25%. Quem marca 40 só dobrou. Quem marca 145 somou 125 reais em vez de 125%."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Dois fatores, duas bases",
+     "html": "<p><b>Encargos sociais</b>: o que a empresa paga além do salário (INSS, FGTS, férias, 13º). Só existem onde há salário, então <b>incidem só na mão de obra</b>.</p><p><b>BDI</b>: despesas indiretas, impostos e lucro. Incide sobre <b>todo o custo direto</b>.</p><div class=\"formula\">(MO × 2,25 + materiais) × 1,25</div><table><thead><tr><th>taxa</th><th>fator</th><th>de cabeça</th></tr></thead><tbody><tr><td>125%</td><td>2,25</td><td>dobro + um quarto</td></tr><tr><td>25%</td><td>1,25</td><td>some um quarto</td></tr></tbody></table><div class=\"callout\">Nas provas da VUNESP as taxas foram sempre <b>125%</b> de encargos e <b>25%</b> de BDI.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Preço unitário completo",
+     "enunciado": "Para executar 1 m² de contrapiso são necessários 0,4 h de pedreiro (25 reais por hora), 0,4 h de servente (15 reais por hora) e 24 reais de materiais. Com 125% de encargos sociais e BDI de 25%, qual é o preço do m²?",
+     "passos": [
+      "Mão de obra sem encargos: 0,4 × 25 = 10 e 0,4 × 15 = 6. Soma: <b>16</b>.",
+      "Encargos só na mão de obra: 16 × 2,25. O dobro é 32; um quarto é 4. Total: <b>36</b>.",
+      "Some os materiais, que não levam encargos: 36 + 24 = <b>60</b>. Esse é o custo direto.",
+      "BDI sobre tudo: 60 × 1,25. Um quarto de 60 é 15; 60 + 15 = <b>75</b>."
+     ],
+     "resposta": "<b>R$ 75,00 por m²</b>. Os erros previstos: sem encargos, (16 + 24) × 1,25 = 50; sem BDI, 60; encargos também nos materiais, 40 × 2,25 × 1,25 = 112,50. Se a questão pedisse 20 m², bastaria multiplicar no fim: 75 × 20 = 1.500."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um serviço tem, por m², 40 reais de mão de obra (sem encargos) e 110 reais de materiais. Com 125% de encargos sociais e 25% de BDI, o preço do m² é:",
+     "alternativas": [
+      "R$ 187,50",
+      "R$ 200,00",
+      "R$ 250,00",
+      "R$ 375,00",
+      "R$ 421,88"
+     ],
+     "correta": 2,
+     "explicacao": "Mão de obra com encargos: 40 × 2,25 = 90. Custo direto: 90 + 110 = 200. Com BDI: 200 × 1,25 = 250. Os outros valores são erros previstos: 187,50 esquece os encargos (150 × 1,25); 200 para no custo direto, sem BDI; 375 soma as taxas (150 × 2,5); 421,88 aplica encargos também nos materiais (150 × 2,25 × 1,25)."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Por dentro dos encargos sociais",
+     "html": "<table><thead><tr><th>grupo</th><th>o que é</th><th>exemplos</th></tr></thead><tbody><tr><td><b>A</b></td><td>básicos, sobre a folha</td><td>INSS, FGTS</td></tr><tr><td><b>B</b></td><td>dias pagos sem trabalho; recebe A</td><td>férias, 13º, feriados</td></tr><tr><td><b>C</b></td><td>indenizações da demissão; não recebe A diretamente</td><td>aviso prévio indenizado, multa do FGTS</td></tr><tr><td><b>D</b></td><td>reincidências de um grupo sobre outro</td><td>ex.: A sobre B</td></tr></tbody></table><p><b>Horista</b> tem taxa maior que <b>mensalista</b>: o salário mensal já paga domingos e feriados; a hora do horista, não.</p><p><b>Encargos complementares</b> (transporte, alimentação, EPI, ferramentas) não são percentual do salário: entram como custo na hora do operário.</p>"
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra",
+     "html": "<ul><li>Cada alternativa errada é um erro previsto: <b>sem encargos</b>, <b>encargos também nos materiais</b>, <b>sem BDI</b> e <b>taxas somadas</b> (125% + 25% = 150%).</li><li>Ordem fixa: mão de obra × 2,25 → some os materiais → × 1,25.</li><li>Encargos sociais nunca incidem sobre o valor de materiais e equipamentos, só sobre salários.</li><li>Leia o comando: preço <b>do m²</b> ou da <b>área toda</b>? Se for o total, multiplique pela área no fim.</li><li>Se o enunciado não citar taxas, é só somar <code>coeficiente × preço</code>.</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "ce02-l2",
+   "titulo": "BDI e preço de venda: quem incide sobre o quê",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Custo 150, imposto 10%, lucro 15%: preço 187,5?",
+     "html": "<p>Uma obra custa <b>150 mil reais</b>. Impostos de 10% e lucro de 15%. Quem faz 150 × 1,25 = 187,5 erra: imposto e lucro são percentuais do <b>preço de venda</b>, não do custo.</p><svg viewBox=\"0 0 320 115\"><text x=\"160\" y=\"18\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">preço de venda = 100%</text><rect x=\"10\" y=\"28\" width=\"300\" height=\"40\" fill=\"none\" stroke=\"currentColor\"/><line x1=\"235\" y1=\"28\" x2=\"235\" y2=\"68\" stroke=\"currentColor\"/><line x1=\"265\" y1=\"28\" x2=\"265\" y2=\"68\" stroke=\"currentColor\"/><text x=\"122\" y=\"53\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">custos = 75%</text><text x=\"250\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">10%</text><text x=\"288\" y=\"53\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">15%</text><text x=\"262\" y=\"86\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">impostos</text><text x=\"270\" y=\"86\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">lucro</text><text x=\"122\" y=\"106\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">150 é 75% do preço</text></svg><p>Se 25% do preço vai para imposto e lucro, o custo ocupa os outros <b>75%</b>:</p><div class=\"formula\">preço = 150 ÷ 0,75 = 200</div><p>Checagem: 10% de 200 = 20; 15% de 200 = 30; sobram 150.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "As duas fórmulas do molde",
+     "html": "<div class=\"formula\">PV = (CD + CI) ÷ (1 − i − L)</div><div class=\"formula\">BDI = PV ÷ CD − 1</div><ul><li><b>CD</b>, custo direto: o que está na planilha da obra (mão de obra, materiais, equipamentos).</li><li><b>CI</b>, custo indireto: despesa que não pertence a um serviço específico, como a sede da empresa.</li><li><b>PV</b>, preço de venda; <b>i</b>, impostos; <b>L</b>, lucro.</li></ul><p>O <b>BDI</b> é o percentual que, aplicado sobre o custo direto, leva ao preço: <code>PV = CD × (1 + BDI)</code> (Decreto 7.983/2013, art. 2º, V e VI).</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Do custo ao BDI",
+     "enunciado": "Um galpão tem custo direto de 400 mil reais e custos indiretos de 80 mil reais. Os impostos são de 10% e o lucro pretendido é de 10%, ambos sobre o preço de venda. Qual é o BDI sobre o custo direto?",
+     "passos": [
+      "Some os custos: 400 + 80 = <b>480 mil</b>. É o que o preço precisa cobrir além de imposto e lucro.",
+      "Fatia do preço que sobra para os custos: 1 − 0,10 − 0,10 = <b>0,80</b>.",
+      "Preço de venda: 480 ÷ 0,8. Como 48 ÷ 8 = 6, o resultado é <b>600 mil</b>.",
+      "BDI: 600 ÷ 400 − 1 = 1,5 − 1 = <b>0,5</b>."
+     ],
+     "resposta": "<b>BDI de 50%</b>. Checagem: 10% de 600 = 60 de imposto e 60 de lucro; 600 − 120 = 480, que são os custos. Quem soma os percentuais (20% de indiretos + 10% + 10%) chega a 40% e erra."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Custo direto de 250 mil reais, custos indiretos de 50 mil reais, impostos de 10% e lucro de 15%, ambos sobre o preço de venda. O BDI sobre o custo direto é:",
+     "alternativas": [
+      "33%",
+      "45%",
+      "50%",
+      "60%"
+     ],
+     "correta": 3,
+     "explicacao": "Custos: 250 + 50 = 300 mil. Preço de venda: 300 ÷ (1 − 0,10 − 0,15) = 300 ÷ 0,75 = 400 mil. BDI: 400 ÷ 250 − 1 = 1,6 − 1 = 60%. Quem marca 45% somou os percentuais (20% + 10% + 15%). Quem marca 50% aplicou imposto e lucro sobre o custo (300 × 1,25 = 375). Quem marca 33% dividiu pelo custo total (400 ÷ 300) em vez do custo direto."
+    },
+    {
+     "t": "conceito",
+     "titulo": "O que tem dentro do BDI",
+     "html": "<p>Fórmula do TCU (Acórdão 2.622/2013 – Plenário):</p><div class=\"formula\">BDI = <span class=\"frac\"><span>(1+AC+S+R+G)(1+DF)(1+L)</span><span>1 − I</span></span> − 1</div><table><thead><tr><th>sigla</th><th>parcela</th></tr></thead><tbody><tr><td>AC</td><td>administração central (a sede)</td></tr><tr><td>S, R, G</td><td>seguros, riscos, garantias</td></tr><tr><td>DF</td><td>despesas financeiras</td></tr><tr><td>L</td><td>lucro</td></tr><tr><td>I</td><td>tributos sobre o faturamento: PIS, COFINS, ISS, CPRB</td></tr></tbody></table><p>Reforma tributária: a CBS substitui PIS e COFINS a partir de 2027 e o IBS substitui o ISS aos poucos; no BDI continuam como tributos sobre o faturamento.</p><div class=\"callout\">Só os <b>tributos</b> ficam no denominador: incidem sobre o preço. O resto incide sobre o custo.</div>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "O que NÃO entra no BDI",
+     "html": "<svg viewBox=\"0 0 320 130\"><rect x=\"8\" y=\"8\" width=\"145\" height=\"46\" fill=\"none\" stroke=\"currentColor\"/><text x=\"80\" y=\"27\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Sede da empresa</text><text x=\"80\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">administração central</text><line x1=\"80\" y1=\"54\" x2=\"80\" y2=\"80\" stroke=\"currentColor\"/><polygon points=\"75,78 85,78 80,87\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"8\" y=\"88\" width=\"145\" height=\"34\" fill=\"none\" stroke=\"currentColor\"/><text x=\"80\" y=\"110\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">dentro do BDI</text><rect x=\"167\" y=\"8\" width=\"145\" height=\"46\" fill=\"none\" stroke=\"currentColor\"/><text x=\"239\" y=\"27\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Canteiro da obra</text><text x=\"239\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">administração local</text><line x1=\"239\" y1=\"54\" x2=\"239\" y2=\"80\" stroke=\"currentColor\"/><polygon points=\"234,78 244,78 239,87\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"167\" y=\"88\" width=\"145\" height=\"34\" fill=\"none\" stroke=\"currentColor\"/><text x=\"239\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">custo direto (planilha)</text></svg><ul><li><b>Administração local</b>, <b>canteiro</b> e <b>mobilização/desmobilização</b>: vão na planilha de <b>custos diretos</b> (Acórdão 2.622/2013, item 9.3.2.1).</li><li><b>IRPJ e CSLL</b>: tributos sobre o lucro, pessoais da empresa (Súmula TCU 254).</li></ul><p>Material ou equipamento de <b>mero fornecimento</b> leva <b>BDI reduzido</b> (Súmula TCU 253). Médias do TCU: edifícios, 22,12%; mero fornecimento, 14,02%.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "No orçamento de uma obra pública, qual destes itens deve aparecer na planilha de custos diretos, e não dentro do BDI?",
+     "alternativas": [
+      "Administração central",
+      "Administração local",
+      "Despesas financeiras",
+      "ISS",
+      "Lucro"
+     ],
+     "correta": 1,
+     "explicacao": "A administração local (engenheiro residente, mestre, almoxarife, vigia e despesas do canteiro) pode ser identificada e medida na obra, por isso o TCU manda discriminá-la na planilha de custos diretos, junto com canteiro e mobilização/desmobilização (Acórdão 2.622/2013, item 9.3.2.1). Administração central, despesas financeiras, lucro e ISS são parcelas da fórmula do BDI. O erro comum é confundir central (sede, no BDI) com local (obra, na planilha)."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra o BDI",
+     "html": "<ul><li>Na conta da prova, <b>imposto e lucro saem do preço de venda</b>: divida por (1 − impostos − lucro). Somar os percentuais ao custo é o distrator.</li><li><b>Base do BDI</b>: quase sempre o custo direto. Em uma prova o gabarito só fechou com custo direto + indireto. Se o seu resultado não está nas alternativas, troque a base.</li><li>Variante curta: dados preço e custo, <code>BDI = preço ÷ custo − 1</code>.</li><li>Na fórmula do TCU o lucro fica no numerador; na conta da VUNESP ele vai com os impostos para o denominador. Siga o enunciado.</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "ce02-l3",
+   "titulo": "Percentuais do orçamento: variação, participação e custo anual",
+   "min": 4,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "O cimento subiu 20%. O concreto sobe 20%?",
+     "html": "<p>Não. Só cresce a <b>fatia</b> do cimento. Se o cimento é 30% do custo do concreto, o aumento total é 20% de 30%. Variação do custo é variação do insumo vezes a participação dele:</p><svg viewBox=\"0 0 320 135\"><text x=\"10\" y=\"14\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">antes</text><rect x=\"10\" y=\"20\" width=\"84\" height=\"30\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"94\" y=\"20\" width=\"196\" height=\"30\" fill=\"none\" stroke=\"currentColor\"/><text x=\"52\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">cimento 30%</text><text x=\"192\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">outros insumos 70%</text><text x=\"10\" y=\"74\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">depois: só a fatia do cimento cresce 20%</text><rect x=\"10\" y=\"80\" width=\"84\" height=\"30\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"94\" y=\"80\" width=\"17\" height=\"30\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"111\" y=\"80\" width=\"196\" height=\"30\" fill=\"none\" stroke=\"currentColor\"/><text x=\"160\" y=\"128\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">aumento total = 20% de 30% = 6%</text></svg><div class=\"formula\">Δ custo = Δ insumo × participação</div><p>0,20 × 0,30 = 0,06 = <b>6%</b>. A alternativa \"20%\" está sempre lá para pegar quem não ponderou.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Variação ponderada passo a passo",
+     "enunciado": "O custo de 1 m³ de concreto é de 400 reais, dos quais 120 reais são de cimento. O preço do cimento sobe 20%. Em quantos por cento sobe o custo do concreto?",
+     "passos": [
+      "Participação do cimento: 120 ÷ 400 = <b>0,30</b>, ou 30% do custo.",
+      "Aumento em reais: 20% de 120 = <b>24</b>. Só o cimento mudou.",
+      "Novo custo: 400 + 24 = <b>424</b>.",
+      "Variação do custo: 24 ÷ 400 = <b>0,06</b>. Divide-se pelo custo antigo."
+     ],
+     "resposta": "<b>6%</b>. Atalho que dispensa os reais: 20% × 30% = 6%. O distrator principal é 20%, a variação do insumo sem ponderar."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "A mão de obra representa 40% do custo de um serviço. Um reajuste salarial aumenta a mão de obra em 10%. O custo do serviço aumenta:",
+     "alternativas": [
+      "4%",
+      "10%",
+      "14%",
+      "25%"
+     ],
+     "correta": 0,
+     "explicacao": "Variação do custo = variação do insumo × participação = 10% × 40% = 4%. Com números: serviço de 100, mão de obra 40; o reajuste soma 4; novo custo 104. Quem marca 10% repetiu a variação da mão de obra; 14% somou 10% com 4%; 25% dividiu 10 por 40."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Participação e relação: dois denominadores",
+     "html": "<table><thead><tr><th>parcela</th><th>R$</th></tr></thead><tbody><tr><td>Mão de obra</td><td>40</td></tr><tr><td>Materiais</td><td>60</td></tr><tr><td><b>Total</b></td><td><b>100</b></td></tr></tbody></table><ul><li><b>Participação</b> da mão de obra = parte ÷ <b>total</b> = 40 ÷ 100 = 40%.</li><li><b>Relação</b> mão de obra/material = 40 ÷ <b>60</b> ≈ 67%.</li><li><b>Economia</b> = (antes − depois) ÷ <b>antes</b>.</li></ul><div class=\"callout\">Antes de dividir, veja se o enunciado manda incluir os <b>encargos</b> na mão de obra. Com e sem encargos, as respostas são alternativas diferentes.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um serviço tem 20 reais de mão de obra sem encargos e 60 reais de materiais. Com 100% de encargos sociais, a participação da mão de obra no custo direto é:",
+     "alternativas": [
+      "25%",
+      "33%",
+      "40%",
+      "67%"
+     ],
+     "correta": 2,
+     "explicacao": "Mão de obra com encargos: 20 × 2 = 40. Custo direto: 40 + 60 = 100. Participação: 40 ÷ 100 = 40%. Quem marca 25% esqueceu os encargos (20 ÷ 80). Quem marca 33% fez 20 ÷ 60. Quem marca 67% dividiu pela parcela de materiais (40 ÷ 60): isso é a relação mão de obra/material, não a participação."
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Custo anual da construtora",
+     "enunciado": "Uma construtora tem custo fixo de 50 mil reais por mês e 10 operários. Cada operário executa 100 m² de alvenaria por mês, com custo variável de 100 reais por m². Qual é o custo anual da construtora?",
+     "passos": [
+      "Custo fixo do ano: 50.000 × 12 = <b>600.000</b>. O dado era mensal.",
+      "Produção do mês: 10 operários × 100 m² = <b>1.000 m²</b>.",
+      "Produção do ano: 1.000 × 12 = <b>12.000 m²</b>. A produtividade também era mensal.",
+      "Custo variável do ano: 12.000 m² × 100 = <b>1.200.000</b>.",
+      "Some as duas parcelas: 600.000 + 1.200.000 = <b>1.800.000</b>."
+     ],
+     "resposta": "<b>R$ 1.800.000,00 por ano</b>. O erro típico é levar para o ano só uma das parcelas: 600.000 + 100.000 = 700.000 ou 50.000 + 1.200.000 = 1.250.000."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra",
+     "html": "<ul><li><b>Insumo varia X%</b>: a resposta é X% × participação do insumo. O próprio X% é o distrator principal.</li><li><b>Participação</b> divide pelo total; <b>relação</b> divide pela outra parcela.</li><li><b>Economia ou aumento percentual</b>: divida sempre pelo valor antigo.</li><li><b>Custo anual</b>: confira a unidade de cada dado (por mês ou por ano) e leve tudo para o ano antes de somar: fixo mensal × 12 + área produzida no ano × custo por m².</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "ce02-l4",
+   "titulo": "Quantitativos, tipos de orçamento e tabelas de referência",
+   "min": 6,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Quantos m² de parede você paga?",
+     "html": "<p>Parede de 20 m × 3 m = 60 m², com duas janelas de 1 m² e um portão de 5 m².</p><svg viewBox=\"0 0 320 135\"><rect x=\"34\" y=\"15\" width=\"276\" height=\"90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"60\" y=\"40\" width=\"34\" height=\"34\" fill=\"none\" stroke=\"currentColor\"/><text x=\"77\" y=\"61\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">1 m²</text><rect x=\"120\" y=\"40\" width=\"34\" height=\"34\" fill=\"none\" stroke=\"currentColor\"/><text x=\"137\" y=\"61\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">1 m²</text><rect x=\"210\" y=\"35\" width=\"64\" height=\"70\" fill=\"none\" stroke=\"currentColor\"/><text x=\"242\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">5 m²</text><text x=\"172\" y=\"126\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">20 m</text><text x=\"16\" y=\"64\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">3 m</text></svg><p>A resposta depende do <b>critério de medição</b> que o enunciado informa:</p><ul><li>\"descontar todos os vãos\" → 60 − 7 = <b>53 m²</b>;</li><li>\"descontar só o que passar de 2 m² em cada vão\" → 60 − 3 = <b>57 m²</b>.</li></ul><div class=\"callout\">Aplique o critério <b>vão por vão</b>, nunca sobre a soma dos vãos.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Alvenaria com desconto de vãos",
+     "enunciado": "Uma parede tem 30 m de comprimento e 3 m de altura. Nela há 4 janelas de 1,5 m × 1,0 m, 1 porta de 1,0 m × 2,0 m e 1 portão de 3,0 m × 2,0 m. O critério de medição manda descontar apenas a área que exceder 2 m² em cada vão. Qual é a área de alvenaria a pagar?",
+     "passos": [
+      "Área bruta: 30 × 3 = <b>90 m²</b>.",
+      "Área de cada vão: janela 1,5 m²; porta 2,0 m²; portão 3,0 × 2,0 = 6,0 m².",
+      "Compare cada vão com 2 m². Janelas e porta não passam de 2 m²: desconto <b>zero</b>.",
+      "O portão passa em 6 − 2 = <b>4 m²</b>. Esse é o único desconto.",
+      "Área a pagar: 90 − 4 = <b>86 m²</b>."
+     ],
+     "resposta": "<b>86 m²</b>. Erros previstos: descontar todos os vãos (90 − 14 = 76) e aplicar os 2 m² sobre a soma dos vãos (90 − 12 = 78)."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma janela com vão de 1,00 m recebe verga e contraverga de concreto, cada uma com seção de 10 cm × 20 cm e passando 0,50 m para cada lado do vão. O volume total de concreto é:",
+     "alternativas": [
+      "0,02 m³",
+      "0,04 m³",
+      "0,06 m³",
+      "0,08 m³"
+     ],
+     "correta": 3,
+     "explicacao": "Comprimento de cada peça: 1,00 + 2 × 0,50 = 2,00 m. Seção: 0,10 × 0,20 = 0,02 m². Volume de uma peça: 2,00 × 0,02 = 0,04 m³. A janela tem verga (em cima) e contraverga (embaixo): 2 × 0,04 = 0,08 m³. Quem marca 0,04 esqueceu a contraverga; 0,06 somou o trespasse de um lado só; 0,02 usou só o vão e uma peça. Porta só tem verga."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Concreto, fôrma, aço e terra",
+     "html": "<svg viewBox=\"0 0 320 145\"><rect x=\"70\" y=\"15\" width=\"40\" height=\"100\" fill=\"none\" stroke=\"currentColor\"/><polyline points=\"66,15 66,119 114,119 114,15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><text x=\"58\" y=\"70\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">0,50 m</text><text x=\"90\" y=\"138\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">0,20 m</text><text x=\"126\" y=\"52\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" font-weight=\"bold\">traço grosso = fôrma</text><text x=\"126\" y=\"70\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">fundo + 2 laterais</text><text x=\"126\" y=\"100\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">concreto = seção cheia</text></svg><table><thead><tr><th>serviço</th><th>unidade</th><th>como medir</th></tr></thead><tbody><tr><td>Concreto</td><td>m³</td><td>volume da peça</td></tr><tr><td>Fôrma</td><td>m²</td><td>área em contato com o concreto</td></tr><tr><td>Aço</td><td>kg</td><td>comprimento × massa por metro (Ø10 = 0,617 kg/m)</td></tr><tr><td>Escavação</td><td>m³</td><td>volume no corte</td></tr></tbody></table><p>Viga de 0,20 × 0,50 m com 5 m: concreto 0,5 m³; fôrma (0,20 + 2 × 0,50) × 5 = 6 m².</p><p><b>Empolamento</b>: terra solta ocupa mais. <code>solto = corte × (1 + E)</code>. Com E = 25%, 100 m³ viram 125 m³.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Tipos de orçamento e precisão",
+     "html": "<table><thead><tr><th>tipo</th><th>fase</th><th>precisão</th></tr></thead><tbody><tr><td>Estimativa de custo</td><td>estudos preliminares</td><td>± 30%</td></tr><tr><td>Preliminar</td><td>anteprojeto</td><td>± 20%</td></tr><tr><td>Analítico (detalhado)</td><td>projeto básico</td><td>± 10%</td></tr><tr><td>Analítico definitivo</td><td>projeto executivo</td><td>± 5%</td></tr></tbody></table><p>Fonte: Ibraop, OT-IBR 004/2012. Quanto mais projeto, menor o erro.</p><p>A <b>estimativa</b> é área × um indicador, como o CUB. O <b>analítico</b> abre cada composição de custo unitário; o <b>sintético</b> mostra só serviço, quantidade e preço. Sintético e analítico são formas de apresentar, não níveis de precisão.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Na fase de estudos preliminares, o custo de uma escola foi obtido multiplicando a área construída pelo CUB. Esse orçamento é:",
+     "alternativas": [
+      "estimativa de custo, com precisão de ± 30%",
+      "orçamento preliminar, com precisão de ± 20%",
+      "orçamento analítico, com precisão de ± 10%",
+      "orçamento analítico definitivo, com precisão de ± 5%"
+     ],
+     "correta": 0,
+     "explicacao": "Área multiplicada por um indicador (como o CUB), na fase de estudos preliminares, é estimativa de custo, com faixa de ± 30% para edificações (Ibraop, OT-IBR 004/2012). O preliminar (± 20%) já levanta os principais serviços no anteprojeto; o analítico (± 10%) usa composições de custo unitário no projeto básico; o definitivo (± 5%) vem do projeto executivo com preços cotados."
+    },
+    {
+     "t": "conceito",
+     "titulo": "De onde vêm os preços",
+     "html": "<table><thead><tr><th>sistema</th><th>quem mantém</th><th>uso</th></tr></thead><tbody><tr><td><b>SINAPI</b></td><td>Caixa; o IBGE pesquisa os preços</td><td>obras em geral</td></tr><tr><td><b>SICRO</b></td><td>DNIT</td><td>infraestrutura de transportes</td></tr><tr><td><b>CUB</b></td><td>Sinduscon, todo mês</td><td>R$/m² de edificação (NBR 12721:2006)</td></tr><tr><td><b>TCPO</b></td><td>editora privada</td><td>composições de referência</td></tr></tbody></table><p>Obra pública: custo unitário menor ou igual à <b>mediana</b> do SINAPI ou do SICRO (Lei 14.133/2021, art. 23, § 2º, I). Município sem recurso da União pode adotar outro sistema de custos (§ 3º).</p>"
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar",
+     "html": "<ul><li><b>Preço unitário</b>: (MO × 2,25 + materiais) × 1,25, com 125% e 25%.</li><li><b>Preço de venda</b>: (CD + CI) ÷ (1 − impostos − lucro). BDI = PV ÷ CD − 1.</li><li><b>Insumo variou</b>: variação × participação.</li><li><b>Fora do BDI</b>: administração local, canteiro, mobilização, IRPJ e CSLL.</li><li><b>Medição</b>: o critério do enunciado, vão por vão. Verga passa dos dois lados; janela tem contraverga.</li><li><b>Empolamento</b>: solto = corte × (1 + E); do solto para o corte, divida por (1 + E).</li><li><b>Precisão</b>: 30, 20, 10, 5.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "ce02-f1",
+   "frente": "Qual é a fórmula do preço unitário com encargos sociais e BDI?",
+   "verso": "(mão de obra × (1 + encargos) + materiais) × (1 + BDI). Com 125% e 25%: (MO × 2,25 + materiais) × 1,25."
+  },
+  {
+   "id": "ce02-f2",
+   "frente": "Encargos sociais e BDI: cada um incide sobre o quê?",
+   "verso": "Encargos sociais: só sobre a mão de obra. BDI: sobre todo o custo direto (mão de obra já com encargos + materiais + equipamentos)."
+  },
+  {
+   "id": "ce02-f3",
+   "frente": "Encargos sociais de 125%: qual é o fator multiplicativo?",
+   "verso": "2,25 (100% do salário + 125%). De cabeça: dobro + um quarto. O fator 1,25 seria encargos de 25%."
+  },
+  {
+   "id": "ce02-f4",
+   "frente": "Como achar o preço de venda quando impostos e lucro são percentuais do preço?",
+   "verso": "PV = (custo direto + custo indireto) ÷ (1 − impostos − lucro). Ex.: custo 150, impostos 10%, lucro 15% → 150 ÷ 0,75 = 200."
+  },
+  {
+   "id": "ce02-f5",
+   "frente": "Como achar o BDI a partir do preço de venda e do custo direto?",
+   "verso": "BDI = PV ÷ CD − 1. Ex.: preço 600, custo direto 400 → 1,5 − 1 = 50%."
+  },
+  {
+   "id": "ce02-f6",
+   "frente": "Um insumo que é 30% do custo do serviço sobe 20%. Quanto sobe o custo do serviço?",
+   "verso": "6%. Variação do custo = variação do insumo × participação = 20% × 30%. Marcar 20% é o erro previsto."
+  },
+  {
+   "id": "ce02-f7",
+   "frente": "Qual a diferença entre participação da mão de obra e relação mão de obra/material?",
+   "verso": "Participação = mão de obra ÷ total. Relação = mão de obra ÷ materiais. Com MO 40 e materiais 60: participação 40%; relação ≈ 67%."
+  },
+  {
+   "id": "ce02-f8",
+   "frente": "Qual é a fórmula do BDI adotada pelo TCU (Acórdão 2.622/2013)?",
+   "verso": "BDI = (1 + AC + S + R + G) × (1 + DF) × (1 + L) ÷ (1 − I) − 1. Só os tributos (I) ficam no denominador, porque incidem sobre o preço."
+  },
+  {
+   "id": "ce02-f9",
+   "frente": "Quais tributos entram no BDI?",
+   "verso": "Os que incidem sobre o faturamento: PIS, COFINS, ISS e, na empresa desonerada, a CPRB. Reforma tributária (EC 132/2023): CBS substitui PIS e COFINS a partir de 2027 e o IBS substitui o ISS aos poucos; no BDI continuam no mesmo lugar, no denominador (1 − I)."
+  },
+  {
+   "id": "ce02-f10",
+   "frente": "IRPJ e CSLL podem entrar no BDI do orçamento de obra pública?",
+   "verso": "Não. São tributos de natureza direta e personalística, que oneram o próprio contratado (Súmula TCU 254)."
+  },
+  {
+   "id": "ce02-f11",
+   "frente": "Onde ficam administração local, canteiro de obras e mobilização/desmobilização?",
+   "verso": "Na planilha de custos diretos, discriminados, e não no BDI (Acórdão TCU 2.622/2013, item 9.3.2.1)."
+  },
+  {
+   "id": "ce02-f12",
+   "frente": "Qual a diferença entre administração central e administração local?",
+   "verso": "Central: a sede da empresa, rateada entre as obras dentro do BDI. Local: equipe e despesas do canteiro (engenheiro residente, mestre, almoxarife, vigia), custo direto na planilha."
+  },
+  {
+   "id": "ce02-f13",
+   "frente": "Quais são os BDI de referência do TCU para construção de edifícios?",
+   "verso": "20,34% (1º quartil), 22,12% (médio) e 25,00% (3º quartil). Acórdão 2.622/2013 – Plenário, item 9.1."
+  },
+  {
+   "id": "ce02-f14",
+   "frente": "O que é BDI diferenciado (reduzido)?",
+   "verso": "Taxa menor para itens de mero fornecimento de materiais e equipamentos relevantes (Súmula TCU 253). Referência do TCU: 11,10% / 14,02% / 16,80%."
+  },
+  {
+   "id": "ce02-f15",
+   "frente": "O que são os grupos A, B, C e D dos encargos sociais?",
+   "verso": "A: básicos sobre a folha (INSS, FGTS). B: dias pagos sem trabalho, com incidência de A (férias, 13º, feriados). C: indenizações da demissão (aviso prévio indenizado, multa do FGTS), que não recebem o grupo A diretamente. D: reincidências de um grupo sobre outro (ex.: A sobre B)."
+  },
+  {
+   "id": "ce02-f16",
+   "frente": "Quem tem taxa de encargos sociais maior: horista ou mensalista?",
+   "verso": "O horista. O salário mensal já remunera domingos e feriados; para o horista, esses dias pagos sem trabalho entram como encargo."
+  },
+  {
+   "id": "ce02-f17",
+   "frente": "O que são encargos complementares?",
+   "verso": "Custos ligados ao operário que não são percentual do salário: transporte, alimentação, EPI, ferramentas. Entram como custo na hora da mão de obra, não na taxa de encargos sociais."
+  },
+  {
+   "id": "ce02-f18",
+   "frente": "O que é a desoneração da folha e onde ela aparece no orçamento?",
+   "verso": "Troca da contribuição de 20% sobre a folha pela CPRB (4,5% da receita bruta na construção). Encargos sociais caem; a CPRB entra nos tributos do BDI. A Lei 14.973/2024 extingue o regime aos poucos (2025 a 2027)."
+  },
+  {
+   "id": "ce02-f19",
+   "frente": "Quais são as faixas de precisão dos tipos de orçamento (Ibraop, OT-IBR 004/2012)?",
+   "verso": "Estimativa de custo: ± 30%. Preliminar (anteprojeto): ± 20%. Analítico (projeto básico): ± 10%. Analítico definitivo (projeto executivo): ± 5%."
+  },
+  {
+   "id": "ce02-f20",
+   "frente": "SINAPI e SICRO: quem mantém e para que servem?",
+   "verso": "SINAPI: mantido pela Caixa, com preços pesquisados pelo IBGE; obras em geral. SICRO: DNIT; infraestrutura de transportes. O custo unitário deve ser menor ou igual à mediana (Lei 14.133/2021, art. 23, § 2º, I)."
+  },
+  {
+   "id": "ce02-f21",
+   "frente": "O que é o CUB?",
+   "verso": "Custo unitário básico de construção, em R$/m², calculado pelos sindicatos da construção conforme a NBR 12721:2006 e divulgado todo mês até o dia 5 (Lei 4.591/1964, art. 54). Serve para estimativas de custo."
+  },
+  {
+   "id": "ce02-f22",
+   "frente": "Como calcular o volume de concreto de vergas e contravergas?",
+   "verso": "(vão + trespasse dos dois lados) × seção da peça. Janela tem verga e contraverga; porta só tem verga."
+  },
+  {
+   "id": "ce02-f23",
+   "frente": "Em que unidade se mede fôrma e como calcular a de uma viga?",
+   "verso": "Em m², pela área em contato com o concreto. Viga: (fundo + 2 laterais) × comprimento. Ex.: 0,20 × 0,50 m com 5 m → (0,20 + 1,00) × 5 = 6 m²."
+  },
+  {
+   "id": "ce02-f24",
+   "frente": "Como passar do volume de terra no corte para o volume solto?",
+   "verso": "solto = corte × (1 + empolamento). Ex.: 100 m³ com 25% → 125 m³. No caminho inverso, divida por (1 + E); subtrair o percentual é o erro previsto."
+  },
+  {
+   "id": "ce02-f25",
+   "frente": "Como calcular a massa de aço a partir da planta de armação?",
+   "verso": "Some os comprimentos de cada bitola (número de barras × comprimento) e multiplique pela massa por metro. Ø5 = 0,154; Ø8 = 0,395; Ø10 = 0,617; Ø12,5 = 0,963 kg/m (aprox. 0,00617 × Ø², Ø em mm)."
+  },
+  {
+   "id": "ce02-f26",
+   "frente": "Como calcular a economia (ou redução) percentual de um custo?",
+   "verso": "(antes − depois) ÷ antes. Ex.: de 250 para 200 → 50 ÷ 250 = 20%. Dividir pelo valor novo (25%) é o erro previsto."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "ce02-q1",
+   "sub": "preço unitário com encargos e BDI",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na composição de 1 m² de um serviço, o custo da mão de obra é R$ 40,00 e o dos materiais é R$ 60,00. Adotando encargos sociais de 125% e BDI de 25%, o preço unitário do serviço é de",
+   "alternativas": [
+    "R$ 125,00.",
+    "R$ 150,00.",
+    "R$ 187,50.",
+    "R$ 281,25.",
+    "R$ 175,00."
+   ],
+   "correta": 2,
+   "explicacao": "Encargos sociais incidem só sobre a mão de obra; o BDI incide sobre todo o custo direto.<br>1) Mão de obra com encargos: 40 × 2,25 = 90,00.<br>2) Custo direto: 90 + 60 = 150,00.<br>3) Preço: 150 × 1,25 = R$ 187,50.<br>Distratores: R$ 125,00 esquece os encargos (100 × 1,25); R$ 150,00 esquece o BDI; R$ 281,25 aplica os encargos também sobre os materiais (100 × 2,25 × 1,25); R$ 175,00 soma as taxas em vez de aplicá-las em sequência (40 × 2,50 + 60 × 1,25)."
+  },
+  {
+   "id": "ce02-q2",
+   "sub": "composição de custo unitário e custo total",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Para a construção de uma escola municipal, a composição de 1 m² de alvenaria de vedação prevê: pedreiro, 0,8 h a R$ 20,00/h; servente, 0,8 h a R$ 15,00/h; blocos, 13 unidades a R$ 3,00 cada; argamassa, 0,02 m³ a R$ 400,00/m³. Considerando encargos sociais de 125% e BDI de 25%, o preço de 200 m² dessa alvenaria é de",
+   "alternativas": [
+    "R$ 27.500,00.",
+    "R$ 18.750,00.",
+    "R$ 22.000,00.",
+    "R$ 42.187,50.",
+    "R$ 25.150,00."
+   ],
+   "correta": 0,
+   "explicacao": "1) Mão de obra: 0,8 × 20 + 0,8 × 15 = 16 + 12 = R$ 28,00/m².<br>2) Materiais: 13 × 3 + 0,02 × 400 = 39 + 8 = R$ 47,00/m².<br>3) Mão de obra com encargos: 28 × 2,25 = 63,00.<br>4) Custo direto: 63 + 47 = 110,00; com BDI: 110 × 1,25 = R$ 137,50/m².<br>5) Total: 137,50 × 200 = R$ 27.500,00.<br>Distratores: R$ 18.750,00 esquece os encargos (75 × 1,25 × 200); R$ 22.000,00 esquece o BDI (110 × 200); R$ 42.187,50 aplica encargos sobre os materiais também (75 × 2,25 × 1,25 × 200); R$ 25.150,00 aplica o BDI só sobre a mão de obra ((63 × 1,25 + 47) × 200). O BDI incide sobre todo o custo direto, inclusive materiais."
+  },
+  {
+   "id": "ce02-q3",
+   "sub": "preço de venda com impostos e lucro",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O orçamento de uma obra soma R$ 360.000,00 de custo direto e R$ 40.000,00 de custo indireto. Os impostos correspondem a 10% e o lucro a 10%, ambos calculados sobre o preço de venda. O preço de venda da obra é de",
+   "alternativas": [
+    "R$ 480.000,00.",
+    "R$ 484.000,00.",
+    "R$ 490.000,00.",
+    "R$ 450.000,00.",
+    "R$ 500.000,00."
+   ],
+   "correta": 4,
+   "explicacao": "Como impostos e lucro são percentuais do próprio preço de venda, o custo representa o que sobra: 100% − 10% − 10% = 80% do preço.<br>1) Custo total: 360.000 + 40.000 = 400.000.<br>2) PV = 400.000 ÷ 0,80 = R$ 500.000,00.<br>Conferência: impostos 50.000 + lucro 50.000 + custo 400.000 = 500.000.<br>Distratores: R$ 480.000,00 soma os 20% ao custo (400.000 × 1,20), erro clássico; R$ 484.000,00 aplica 10% e 10% em cascata sobre o custo; R$ 490.000,00 divide só o custo direto por 0,80 e soma o indireto depois; R$ 450.000,00 esquece o custo indireto."
+  },
+  {
+   "id": "ce02-q4",
+   "sub": "cálculo do BDI a partir do preço de venda",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma obra tem custo direto de R$ 450.000,00 e custo indireto de R$ 90.000,00. Impostos de 15% e lucro de 10% incidem sobre o preço de venda. Sabendo que o BDI é o percentual a aplicar sobre o custo direto para obter o preço de venda, o BDI da obra é de",
+   "alternativas": [
+    "33,3%.",
+    "60%.",
+    "45%.",
+    "50%.",
+    "25%."
+   ],
+   "correta": 1,
+   "explicacao": "1) Custo total: 450.000 + 90.000 = 540.000.<br>2) Preço de venda: 540.000 ÷ (1 − 0,15 − 0,10) = 540.000 ÷ 0,75 = 720.000.<br>3) BDI = PV ÷ CD − 1 = 720.000 ÷ 450.000 − 1 = 1,6 − 1 = 60%.<br>Distratores: 33,3% usa como base o custo direto mais o indireto (720 ÷ 540 − 1), contrariando o enunciado; 50% acrescenta 25% sobre o custo em vez de dividir por 0,75 (540 × 1,25 = 675; 675 ÷ 450 − 1); 45% soma linearmente a parcela do indireto (20% do custo direto) com 25%; 25% considera só impostos e lucro, ignorando o custo indireto e o efeito de incidirem sobre o preço."
+  },
+  {
+   "id": "ce02-q5",
+   "sub": "variação percentual de insumo",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na estrutura de concreto armado de um edifício, o aço representa 25% do custo. Se o preço do aço subir 20% e os demais insumos não se alterarem, o custo da estrutura aumentará",
+   "alternativas": [
+    "20%.",
+    "15%.",
+    "25%.",
+    "5%.",
+    "45%."
+   ],
+   "correta": 3,
+   "explicacao": "O aumento do custo total é o aumento do insumo ponderado pela participação dele no custo.<br>1) Variação = 20% × 25% = 0,20 × 0,25 = 0,05 = 5%.<br>Conferência com números: custo 100, aço 25. Aço sobe 20%: 25 × 1,20 = 30. Novo custo = 75 + 30 = 105, ou seja, +5%.<br>Distratores: 20% é a variação bruta do insumo, a alternativa que a banca sempre oferece; 25% é a própria participação do aço; 45% soma os dois percentuais; 15% aplica os 20% sobre a parcela que não variou (20% × 75%)."
+  },
+  {
+   "id": "ce02-q6",
+   "sub": "variação percentual de insumos combinados",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Na composição de custo unitário de um serviço, os materiais representam 60% e a mão de obra 40% do custo. Se os materiais ficarem 10% mais baratos e a mão de obra ficar 15% mais cara, o custo unitário do serviço",
+   "alternativas": [
+    "não se altera.",
+    "aumenta 5%.",
+    "aumenta 2,5%.",
+    "aumenta 6%.",
+    "diminui 6%."
+   ],
+   "correta": 0,
+   "explicacao": "Cada variação pesa conforme a participação do insumo no custo.<br>1) Materiais: −10% × 60% = −6%.<br>2) Mão de obra: +15% × 40% = +6%.<br>3) Soma: −6% + 6% = 0. O custo não se altera.<br>Conferência: custo 100 = 60 + 40. Depois: 60 × 0,90 = 54 e 40 × 1,15 = 46; 54 + 46 = 100.<br>Distratores: \"aumenta 5%\" subtrai as variações brutas (15% − 10%) sem ponderar; \"aumenta 2,5%\" tira a média simples delas; \"aumenta 6%\" considera só a mão de obra; \"diminui 6%\" considera só os materiais."
+  },
+  {
+   "id": "ce02-q7",
+   "sub": "participação percentual no custo",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "A composição de custo unitário de um serviço apresenta R$ 45,00 de mão de obra, R$ 90,00 de materiais e R$ 15,00 de equipamentos. A participação da mão de obra no custo unitário é de",
+   "alternativas": [
+    "50%.",
+    "33,3%.",
+    "30%.",
+    "45%.",
+    "60%."
+   ],
+   "correta": 2,
+   "explicacao": "Participação = parcela ÷ total.<br>1) Total: 45 + 90 + 15 = R$ 150,00.<br>2) Participação da mão de obra: 45 ÷ 150 = 0,30 = 30%.<br>Distratores: 50% é a relação mão de obra/material (45 ÷ 90), outra pergunta que a banca também faz; 33,3% esquece os equipamentos no total (45 ÷ 135); 45% confunde o valor em reais com o percentual; 60% é a participação dos materiais (90 ÷ 150)."
+  },
+  {
+   "id": "ce02-q8",
+   "sub": "medição de alvenaria com desconto de vãos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma parede de 10,00 m de comprimento e 3,00 m de altura tem uma porta de 0,80 m × 2,10 m e uma janela de 2,00 m × 1,50 m. Pelo critério de medição adotado, vãos de até 2,00 m² não são descontados e, nos vãos maiores, desconta-se somente a parte da área que excede 2,00 m². A área de alvenaria a medir é de",
+   "alternativas": [
+    "30,00 m².",
+    "27,00 m².",
+    "25,32 m².",
+    "28,32 m².",
+    "29,00 m²."
+   ],
+   "correta": 4,
+   "explicacao": "O critério é aplicado vão por vão.<br>1) Área bruta: 10,00 × 3,00 = 30,00 m².<br>2) Porta: 0,80 × 2,10 = 1,68 m², menor que 2,00 m², logo nada se desconta.<br>3) Janela: 2,00 × 1,50 = 3,00 m²; desconta-se só o excesso: 3,00 − 2,00 = 1,00 m².<br>4) Área medida: 30,00 − 1,00 = 29,00 m².<br>Distratores: 30,00 m² não desconta nada; 27,00 m² desconta a janela inteira; 25,32 m² desconta todos os vãos inteiros (critério diferente do enunciado); 28,32 m² inverte a regra e desconta o vão pequeno (a porta) em vez do excesso do grande.",
+   "fonte": "Critério de medição dado no enunciado"
+  },
+  {
+   "id": "ce02-q9",
+   "sub": "quantitativo de vergas e contravergas",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Em uma edificação há 4 janelas com vão de 1,40 m e 2 portas com vão de 0,90 m. As janelas recebem verga e contraverga; as portas, apenas verga. Todas as peças têm seção de 0,15 m × 0,10 m e ultrapassam o vão em 0,30 m de cada lado. O volume total de concreto de vergas e contravergas é de",
+   "alternativas": [
+    "0,330 m³.",
+    "0,285 m³.",
+    "0,195 m³.",
+    "0,240 m³.",
+    "0,165 m³."
+   ],
+   "correta": 1,
+   "explicacao": "Comprimento de cada peça = vão + trespasse dos dois lados. Área da seção: 0,15 × 0,10 = 0,015 m².<br>1) Janela: 1,40 + 2 × 0,30 = 2,00 m; volume por peça: 2,00 × 0,015 = 0,030 m³. São 4 janelas × 2 peças = 8 peças: 0,240 m³.<br>2) Porta: 0,90 + 0,60 = 1,50 m; volume: 1,50 × 0,015 = 0,0225 m³. São 2 vergas: 0,045 m³.<br>3) Total: 0,240 + 0,045 = 0,285 m³.<br>Distratores: 0,330 m³ coloca contraverga também nas portas; 0,195 m³ esquece o trespasse; 0,240 m³ considera o trespasse de um lado só (8 × 1,70 × 0,015 + 2 × 1,20 × 0,015); 0,165 m³ esquece as contravergas das janelas."
+  },
+  {
+   "id": "ce02-q10",
+   "sub": "quantitativo de fôrmas",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma viga isolada de 0,15 m de largura, 0,50 m de altura e 6,00 m de comprimento terá fôrma no fundo e nas duas laterais, em toda a altura. A área de fôrma dessa viga é de",
+   "alternativas": [
+    "7,80 m².",
+    "6,00 m².",
+    "3,90 m².",
+    "6,90 m².",
+    "0,90 m²."
+   ],
+   "correta": 3,
+   "explicacao": "Fôrma mede-se pela área em contato com o concreto. A face superior da viga fica aberta para a concretagem, então não tem fôrma.<br>1) Perímetro com fôrma: fundo + 2 laterais = 0,15 + 2 × 0,50 = 1,15 m.<br>2) Área: 1,15 × 6,00 = 6,90 m².<br>Distratores: 7,80 m² inclui a face superior (perímetro completo, 2 × 0,65 × 6); 6,00 m² mede só as laterais; 3,90 m² conta o fundo e uma lateral só (0,65 × 6); 0,90 m² mede só o fundo."
+  },
+  {
+   "id": "ce02-q11",
+   "sub": "escavação e transporte com empolamento",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Serão escavados 200 m³ de solo, medidos no corte. O empolamento do solo é de 25% e cada caminhão transporta 8 m³ de material solto. O número mínimo de viagens para retirar todo o material é",
+   "alternativas": [
+    "32.",
+    "31.",
+    "25.",
+    "20.",
+    "19."
+   ],
+   "correta": 0,
+   "explicacao": "Ao ser escavado, o solo aumenta de volume (empolamento), e o caminhão é carregado com material solto.<br>1) Volume solto: 200 × (1 + 0,25) = 250 m³.<br>2) Viagens: 250 ÷ 8 = 31,25.<br>3) Não existe fração de viagem: são necessárias 32 viagens (a última parcialmente cheia).<br>Distratores: 31 arredonda para baixo e deixa material no terreno; 25 ignora o empolamento (200 ÷ 8); 20 divide por 1,25 em vez de multiplicar (160 ÷ 8), sentido usado só para voltar do solto ao corte; 19 subtrai 25% do volume (150 ÷ 8 = 18,75)."
+  },
+  {
+   "id": "ce02-q12",
+   "sub": "tipos e precisão de orçamento",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na fase de projeto básico de uma obra pública, elabora-se o orçamento detalhado (analítico), com composições de custos unitários e pesquisa de preços dos insumos. Segundo a orientação técnica do Ibraop sobre precisão de orçamentos, a faixa de precisão esperada para esse orçamento é de",
+   "alternativas": [
+    "± 5%.",
+    "± 20%.",
+    "± 10%.",
+    "± 30%.",
+    "± 15%."
+   ],
+   "correta": 2,
+   "explicacao": "A OT-IBR 004/2012 associa cada fase do projeto a um tipo de orçamento e a uma faixa de precisão:<br>• estimativa de custo (estudos preliminares; área × indicador): ± 30%;<br>• orçamento preliminar (anteprojeto): ± 20%;<br>• orçamento detalhado ou analítico (projeto básico): ± 10%;<br>• orçamento detalhado definitivo (projeto executivo): ± 5%.<br>Quanto mais desenvolvido o projeto, menor a incerteza. Distratores: ± 5% corresponde ao projeto executivo; ± 20% ao anteprojeto; ± 30% à estimativa paramétrica; ± 15% não é faixa do quadro.",
+   "fonte": "Ibraop, OT-IBR 004/2012"
+  },
+  {
+   "id": "ce02-q13",
+   "sub": "estimativa de custo por CUB",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Nos estudos preliminares de um prédio com 1.200 m² de área equivalente, o engenheiro estima o custo multiplicando essa área pelo CUB de R$ 2.500,00/m². O valor estimado e a precisão típica desse tipo de orçamento são, respectivamente,",
+   "alternativas": [
+    "R$ 3,0 milhões e ± 10%.",
+    "R$ 3,0 milhões e ± 5%.",
+    "R$ 3,0 milhões e ± 20%.",
+    "R$ 0,3 milhão e ± 30%.",
+    "R$ 3,0 milhões e ± 30%."
+   ],
+   "correta": 4,
+   "explicacao": "1) Estimativa: 1.200 × 2.500 = 3.000.000, ou seja, R$ 3,0 milhões.<br>2) Área × indicador de custo (como o CUB, divulgado mensalmente pelos sindicatos da construção) é a estimativa de custo, feita nos estudos preliminares, com precisão de ± 30% segundo a OT-IBR 004/2012.<br>Distratores: ± 10% é a faixa do orçamento analítico do projeto básico; ± 5%, do orçamento definitivo do projeto executivo; ± 20%, do orçamento preliminar do anteprojeto; R$ 0,3 milhão erra a ordem de grandeza da multiplicação.",
+   "fonte": "Ibraop, OT-IBR 004/2012, item 4.6, Quadro 1; Lei 4.591/1964, arts. 53 e 54"
+  },
+  {
+   "id": "ce02-q14",
+   "sub": "coeficientes de produtividade",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma equipe com 1 pedreiro e 2 serventes executa 16 m² de revestimento em uma jornada de 8 h. Com pedreiro a R$ 24,00/h e servente a R$ 16,00/h, o custo de mão de obra por m², sem encargos, é de",
+   "alternativas": [
+    "R$ 20,00.",
+    "R$ 28,00.",
+    "R$ 40,00.",
+    "R$ 44,00.",
+    "R$ 56,00."
+   ],
+   "correta": 1,
+   "explicacao": "O coeficiente da composição é horas trabalhadas ÷ produção.<br>1) Pedreiro: 1 × 8 h ÷ 16 m² = 0,5 h/m².<br>2) Serventes: 2 × 8 h ÷ 16 m² = 1,0 h/m².<br>3) Custo: 0,5 × 24 + 1,0 × 16 = 12 + 16 = R$ 28,00/m².<br>Distratores: R$ 20,00 esquece que são 2 serventes (0,5 × 16 para eles); R$ 40,00 soma os custos horários como se o coeficiente fosse 1 h/m²; R$ 44,00 usa o número de serventes como coeficiente (0,5 × 24 + 2 × 16); R$ 56,00 usa o número de trabalhadores como coeficiente de ambos (1 × 24 + 2 × 16)."
+  },
+  {
+   "id": "ce02-q15",
+   "sub": "consumo de material: sacos de cimento",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para concretar 5 m³ de uma laje, o traço adotado consome 350 kg de cimento por m³. Considerando perda de 10% e sacos de 50 kg, o número mínimo de sacos de cimento a comprar é",
+   "alternativas": [
+    "38.",
+    "35.",
+    "32.",
+    "39.",
+    "77."
+   ],
+   "correta": 3,
+   "explicacao": "1) Cimento líquido: 5 × 350 = 1.750 kg.<br>2) Com perda: 1.750 × 1,10 = 1.925 kg.<br>3) Sacos: 1.925 ÷ 50 = 38,5. Como não se compra meio saco e 38 não bastam, compram-se 39 sacos.<br>Distratores: 38 arredonda para baixo e falta cimento; 35 esquece a perda (1.750 ÷ 50); 32 subtrai a perda em vez de somar (1.575 ÷ 50 = 31,5); 77 usa saco de 25 kg (1.925 ÷ 25)."
+  },
+  {
+   "id": "ce02-q16",
+   "sub": "administração local e custo direto",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Segundo o entendimento do TCU para orçamentos de obras públicas, os custos de administração local, de canteiro de obras e de mobilização e desmobilização devem ser",
+   "alternativas": [
+    "discriminados na planilha de custos diretos.",
+    "incluídos na taxa de administração central do BDI.",
+    "incluídos no BDI como despesas indiretas.",
+    "pagos em parcelas mensais fixas, fora da planilha.",
+    "incorporados à taxa de encargos sociais da obra."
+   ],
+   "correta": 0,
+   "explicacao": "O Acórdão 2.622/2013 do TCU retirou do BDI os itens que podem ser quantificados e medidos na obra: administração local, canteiro e mobilização/desmobilização devem constar da planilha de custos diretos (item 9.3.2.1). Além disso, a administração local deve ter critério de medição proporcional à execução financeira da obra, e não valor mensal fixo (item 9.3.2.2).<br>Distratores: a administração central (sede da empresa) fica no BDI, mas não se confunde com a administração local (equipe e estrutura mantidas na obra); colocá-los no BDI como despesas indiretas era a prática que o acórdão corrigiu; parcelas mensais fixas contrariam o item 9.3.2.2; encargos sociais incidem só sobre a mão de obra.",
+   "fonte": "TCU, Acórdão 2.622/2013 – Plenário, itens 9.3.2.1 e 9.3.2.2"
+  },
+  {
+   "id": "ce02-q17",
+   "sub": "SINAPI, SICRO e custo de referência",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Pela Lei nº 14.133/2021, no orçamento de referência de uma obra de edificação, o primeiro parâmetro para definir o valor estimado é a composição de custos unitários menor ou igual à",
+   "alternativas": [
+    "média do SINAPI.",
+    "mediana do SICRO.",
+    "mediana do SINAPI.",
+    "média do SICRO.",
+    "menor cotação da TCPO."
+   ],
+   "correta": 2,
+   "explicacao": "O art. 23, § 2º, I, da Lei 14.133/2021 manda usar a composição de custos unitários menor ou igual à <b>mediana</b> do item correspondente do SICRO, para serviços e obras de infraestrutura de transportes, ou do SINAPI, para as demais obras e serviços de engenharia. Edificação, portanto, usa o SINAPI.<br>Os parâmetros seguintes, em ordem, são: pesquisa publicada em mídia especializada; contratações similares da Administração no período de 1 ano; base nacional de notas fiscais eletrônicas.<br>Distratores: \"média\" troca a estatística da lei; o SICRO (mantido pelo DNIT) é para infraestrutura de transportes; a TCPO é publicação privada de composições, não o parâmetro legal.",
+   "fonte": "Lei 14.133/2021, art. 23, § 2º, I"
+  },
+  {
+   "id": "ce02-q18",
+   "sub": "sistemas de referência de custos",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "O sistema de referência de custos da construção civil mantido pela Caixa Econômica Federal, com pesquisa de preços realizada pelo IBGE, usado como base para orçar obras de edificação com recursos da União, é o",
+   "alternativas": [
+    "SICRO.",
+    "CUB.",
+    "TCPO.",
+    "INCC.",
+    "SINAPI."
+   ],
+   "correta": 4,
+   "explicacao": "O SINAPI (Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil) é mantido pela Caixa, com pesquisa de preços pelo IBGE, e serve de referência para obras e serviços de engenharia em geral (Decreto 7.983/2013, art. 3º).<br>Distratores: o SICRO é mantido pelo DNIT e serve à infraestrutura de transportes (art. 4º); o CUB é o custo unitário básico por m² divulgado mensalmente pelos sindicatos da construção, usado em estimativas por área; a TCPO é tabela privada de composições; o INCC é índice de variação de custos usado para reajuste, não um sistema de composições.",
+   "fonte": "Decreto 7.983/2013, arts. 3º e 4º"
+  },
+  {
+   "id": "ce02-q19",
+   "sub": "administração local x central",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No orçamento de uma obra da Prefeitura, os salários do engenheiro residente, do mestre de obras e do almoxarife que ficam no canteiro durante toda a execução devem ser orçados, segundo a orientação do TCU, como",
+   "alternativas": [
+    "administração central, dentro do BDI.",
+    "despesa financeira, dentro do BDI.",
+    "encargo complementar da mão de obra.",
+    "administração local, nos custos diretos.",
+    "taxa de risco, dentro do BDI."
+   ],
+   "correta": 3,
+   "explicacao": "Equipe técnica e administrativa mantida na própria obra (engenheiro residente, mestre, almoxarife, apontador, vigia) e as despesas gerais do canteiro formam a administração local. Pelo Acórdão 2.622/2013 do TCU (item 9.3.2.1), a administração local deve ser discriminada na planilha de custos diretos, e não embutida no BDI, porque pode ser identificada e medida na obra; o mesmo acórdão pede critério de medição proporcional à execução, e não valor mensal fixo (item 9.3.2.2). Erros nos distratores: administração central é o custo da sede da empresa, rateado entre as obras, e essa sim fica no BDI; despesa financeira é o custo do capital de giro entre o desembolso e o recebimento; encargos complementares são alimentação, transporte, EPI e ferramentas do operário; taxa de risco cobre incertezas do contrato, não salários.",
+   "fonte": "TCU, Acórdão 2.622/2013 – Plenário, itens 9.3.2.1 e 9.3.2.2"
+  },
+  {
+   "id": "ce02-q20",
+   "sub": "tributos no BDI (IRPJ e CSLL)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma construtora informou, para a parcela de tributos do BDI de uma obra municipal, os percentuais sobre o preço: PIS 0,65%; COFINS 3,00%; ISS 3,00%; CPRB 4,50%; IRPJ 1,20%; CSLL 1,08%. Seguindo a jurisprudência do TCU, a parcela de tributos admissível no BDI é de",
+   "alternativas": [
+    "11,15%.",
+    "12,23%.",
+    "12,35%.",
+    "13,43%.",
+    "6,65%."
+   ],
+   "correta": 0,
+   "explicacao": "1) Pela Súmula TCU 254, IRPJ e CSLL não podem ser incluídos no BDI do orçamento, porque são tributos de natureza direta e personalística: incidem sobre o lucro da empresa, e não sobre o preço do serviço. 2) Ficam os tributos sobre o faturamento: PIS + COFINS + ISS + CPRB = 0,65 + 3,00 + 3,00 + 4,50 = 11,15%. Erros que levam aos distratores: somar todos os seis tributos dá 13,43%; manter só o IRPJ dá 12,35%; manter só a CSLL dá 12,23%; tirar a CPRB, por achar que ela é encargo social da folha, dá 6,65%. A CPRB, quando a empresa está no regime de desoneração, substitui contribuição sobre a folha por contribuição sobre a receita bruta e por isso entra na parcela de tributos do BDI.",
+   "fonte": "Súmula TCU 254; TCU, Acórdão 2.622/2013 – Plenário"
+  },
+  {
+   "id": "ce02-q21",
+   "sub": "BDI diferenciado para equipamentos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para uma escola municipal, o custo direto dos demais serviços é R$ 2.000.000,00, com BDI de 25%. Os elevadores, de mero fornecimento e custo de R$ 400.000,00, recebem BDI diferenciado de 15%. O preço total da obra é de",
+   "alternativas": [
+    "R$ 2.760.000,00.",
+    "R$ 2.800.000,00.",
+    "R$ 2.900.000,00.",
+    "R$ 2.960.000,00.",
+    "R$ 3.000.000,00."
+   ],
+   "correta": 3,
+   "explicacao": "Materiais e equipamentos de mero fornecimento, que representam parcela relevante do preço, recebem BDI reduzido (Súmula TCU 253; Decreto 7.983/2013, art. 9º, § 1º), porque a construtora não executa serviço sobre eles. Passos: 1) serviços: 2.000.000 × 1,25 = 2.500.000; 2) elevadores: 400.000 × 1,15 = 460.000; 3) total: 2.500.000 + 460.000 = 2.960.000. Distratores: aplicar 25% sobre tudo (2.400.000 × 1,25) dá 3.000.000; aplicar 15% sobre tudo dá 2.760.000; trocar as taxas (15% nos serviços e 25% nos elevadores) dá 2.800.000; esquecer o BDI dos elevadores dá 2.900.000.",
+   "fonte": "Súmula TCU 253; Decreto 7.983/2013, art. 9º, § 1º"
+  },
+  {
+   "id": "ce02-q22",
+   "sub": "fórmula do BDI do TCU",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "No orçamento-base de uma obra da Prefeitura, adotou-se a fórmula do TCU: BDI = [(1 + AC + S + R + G) × (1 + DF) × (1 + L) ÷ (1 − I)] − 1. Dados: administração central, seguros, riscos e garantias somam 5%; despesas financeiras consideradas nulas; lucro de 8%; tributos de 10%. O BDI resultante é de",
+   "alternativas": [
+    "23,0%.",
+    "24,7%.",
+    "26,0%.",
+    "25,6%.",
+    "29,9%."
+   ],
+   "correta": 2,
+   "explicacao": "Na fórmula do TCU as parcelas de custo se multiplicam em cascata e só os tributos ficam no denominador, porque incidem sobre o preço de venda. Passos: 1) (1 + 0,05) × (1 + 0) × (1 + 0,08) = 1,05 × 1,08 = 1,134; 2) 1,134 ÷ (1 − 0,10) = 1,134 ÷ 0,90 = 1,26; 3) BDI = 1,26 − 1 = 0,26 = 26,0%. Distratores: somar os percentuais (5 + 8 + 10) dá 23,0%; pôr os tributos no numerador, como 1,10, dá 1,05 × 1,08 × 1,10 − 1 ≈ 24,7%; somar AC e lucro sem cascata, (1 + 0,05 + 0,08) ÷ 0,90 − 1, dá ≈ 25,6%; jogar tudo no denominador, 1 ÷ (1 − 0,23) − 1, dá ≈ 29,9%.",
+   "fonte": "TCU, Acórdão 2.622/2013 – Plenário"
+  },
+  {
+   "id": "ce02-q23",
+   "sub": "encargos sociais: grupos e horista",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Ao conferir a tabela de encargos sociais usada no orçamento de uma creche municipal, o engenheiro da Prefeitura deve saber que",
+   "alternativas": [
+    "o aviso prévio indenizado é do grupo B e recebe a incidência do grupo A.",
+    "férias e 13º salário são do grupo B e recebem a incidência do grupo A.",
+    "o FGTS mensal é do grupo C, por ter natureza indenizatória.",
+    "a multa do FGTS na demissão é do grupo A, por incidir sobre a folha.",
+    "o mensalista tem taxa maior que o horista, pois recebe o repouso semanal."
+   ],
+   "correta": 1,
+   "explicacao": "Na classificação usada nas tabelas de referência (SINAPI): grupo A reúne os encargos básicos sobre a folha (INSS, FGTS e demais contribuições); grupo B, os dias pagos sem trabalho (férias, 13º, feriados, repouso), sobre os quais incide o grupo A; grupo C, as indenizações da demissão (aviso prévio indenizado, multa do FGTS), sem incidência do grupo A; grupo D, as reincidências de um grupo sobre outro. Por isso férias e 13º no grupo B, recebendo A, é a afirmação correta. O aviso prévio indenizado e a multa do FGTS são do grupo C; o FGTS mensal de 8% é básico, do grupo A. Quanto ao horista: sua taxa é maior que a do mensalista, porque o salário mensal já paga domingos e feriados, enquanto a hora do horista não os inclui; a afirmação de que o mensalista tem taxa maior inverte essa relação.",
+   "fonte": "Caixa, SINAPI – Metodologias e Conceitos (encargos sociais); Lei 8.036/1990, art. 15"
+  },
+  {
+   "id": "ce02-q24",
+   "sub": "custo horário com encargos",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Para um pedreiro horista com salário de R$ 20,00/h, a tabela de encargos traz: grupo A = 40%; grupo B = 50%; grupo C = 10%; grupo D = incidência de A sobre B. Os encargos complementares somam R$ 6,00/h e não recebem encargos sociais. O custo horário do pedreiro é de",
+   "alternativas": [
+    "R$ 44,00.",
+    "R$ 46,00.",
+    "R$ 50,00.",
+    "R$ 50,80.",
+    "R$ 57,20."
+   ],
+   "correta": 2,
+   "explicacao": "Passos: 1) grupo D, como definido no enunciado: 40% × 50% = 20%; 2) total de encargos: 40 + 50 + 10 + 20 = 120%; 3) salário com encargos: 20,00 × (1 + 1,20) = 20,00 × 2,20 = 44,00; 4) soma dos encargos complementares (alimentação, transporte, EPI etc.), que entram como valor por hora: 44,00 + 6,00 = 50,00. Distratores: esquecer o grupo D (total 100%) dá 20 × 2 + 6 = 46,00; esquecer os complementares dá 44,00; aplicar A também sobre C (D = 24%) dá 20 × 2,24 + 6 = 50,80; aplicar os encargos sociais também sobre os complementares dá 26 × 2,20 = 57,20. Atenção: a composição do grupo D varia de tabela para tabela; na prova, siga a definição dada.",
+   "fonte": "Caixa, SINAPI – Metodologias e Conceitos (encargos sociais e complementares)"
+  },
+  {
+   "id": "ce02-q25",
+   "sub": "desoneração da folha e CPRB",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma construtora que participa de licitação da Prefeitura recolhe a contribuição previdenciária sobre a receita bruta (CPRB), regime chamado de desoneração da folha. No orçamento da obra, a CPRB deve ser tratada como",
+   "alternativas": [
+    "tributo sobre o faturamento, na parcela de tributos do BDI.",
+    "encargo social do grupo A, em percentual sobre a mão de obra.",
+    "encargo complementar, somado ao custo horário do operário.",
+    "tributo sobre o lucro, excluído do BDI como o IRPJ.",
+    "custo de administração local, na planilha de custos diretos."
+   ],
+   "correta": 0,
+   "explicacao": "A CPRB substitui, total ou parcialmente, a contribuição patronal sobre a folha por uma contribuição sobre a receita bruta (Lei 12.546/2011, arts. 7º e 7º-A). Como incide sobre o faturamento, ela entra na parcela de tributos (I) do BDI, ao lado de PIS, COFINS e ISS, e a taxa de encargos sociais da mão de obra fica menor (tabela \"desonerada\"). Erros nos distratores: tratá-la como encargo do grupo A confunde a base de cálculo (receita, não folha); encargos complementares são alimentação, transporte, EPI e ferramentas; ela não é tributo sobre o lucro, como IRPJ e CSLL (Súmula TCU 254); e não tem relação com administração local. Observação: a Lei 14.973/2024 reduz a CPRB aos poucos de 2025 a 2027, enquanto a contribuição sobre a folha volta também aos poucos (nesses anos a empresa paga as duas, reduzidas); enquanto existir, a CPRB continua sendo tributo do BDI.",
+   "fonte": "Lei 12.546/2011, arts. 7º e 7º-A; Lei 14.973/2024; TCU, Acórdão 2.622/2013 – Plenário"
+  },
+  {
+   "id": "ce02-q26",
+   "sub": "encargos complementares",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na fiscalização da reforma de uma unidade de saúde, o engenheiro encontra na composição de custo os gastos com alimentação, transporte, EPI e ferramentas manuais dos operários. Na metodologia de referência de custos, esses gastos são",
+   "alternativas": [
+    "encargos sociais do grupo A, em percentual do salário.",
+    "despesas da administração central, dentro do BDI.",
+    "custos de mobilização, pagos no início da obra.",
+    "encargos complementares, somados ao custo da hora.",
+    "encargos sociais do grupo B, por serem pagos sem trabalho."
+   ],
+   "correta": 3,
+   "explicacao": "Alimentação, transporte, EPI, ferramentas e itens semelhantes são chamados de encargos complementares. Eles não são percentual sobre o salário, como os encargos sociais, e por isso entram como valor somado ao custo horário (ou mensal) da mão de obra na composição do serviço. Erros nos distratores: o grupo A é formado por contribuições sobre a folha (INSS, FGTS); o grupo B são dias pagos sem trabalho (férias, 13º, feriados); a administração central é o custo da sede da empresa, rateado no BDI; mobilização é transporte de equipe e equipamentos para a obra, item próprio da planilha de custos diretos.",
+   "fonte": "Caixa, SINAPI – Metodologias e Conceitos (encargos complementares)"
+  },
+  {
+   "id": "ce02-q27",
+   "sub": "parcela do BDI no preço total",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A pintura de 200 m² de paredes de uma escola municipal tem custo de mão de obra de R$ 4,00/m², sem encargos, e de materiais de R$ 6,00/m². Com encargos sociais de 125% e BDI de 25%, a parcela do preço total correspondente ao BDI é de",
+   "alternativas": [
+    "R$ 500,00.",
+    "R$ 750,00.",
+    "R$ 1.000,00.",
+    "R$ 3.000,00.",
+    "R$ 3.750,00."
+   ],
+   "correta": 1,
+   "explicacao": "A pergunta não é o preço, e sim só a fatia do BDI. Passos: 1) mão de obra com encargos: 4,00 × 2,25 = 9,00/m²; 2) custo direto unitário: 9,00 + 6,00 = 15,00/m²; 3) custo direto total: 15,00 × 200 = 3.000,00; 4) BDI: 25% de 3.000,00 = 750,00. Distratores: aplicar o BDI sem os encargos, (4 + 6) × 0,25 × 200, dá 500,00; 1.000,00 é a parcela dos encargos sociais (4 × 1,25 × 200), e não do BDI; 3.000,00 é o custo direto total; 3.750,00 é o preço total, resposta de quem não lê a pergunta até o fim.",
+   "fonte": "Decreto 7.983/2013, art. 2º, V e VI"
+  },
+  {
+   "id": "ce02-q28",
+   "sub": "composição de custo unitário com encargos e BDI",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Na composição de 1 m² de revestimento cerâmico de parede para um posto de saúde, foram previstos: azulejista, 0,60 h a R$ 25,00/h; servente, 0,60 h a R$ 15,00/h; placas cerâmicas, 1,10 m² a R$ 30,00/m²; argamassa colante, 5 kg a R$ 1,20/kg; rejunte, 0,5 kg a R$ 6,00/kg. Os salários não incluem encargos. Adotando encargos sociais de 125% e BDI de 25%, o preço unitário do revestimento é de",
+   "alternativas": [
+    "R$ 82,50/m².",
+    "R$ 96,00/m².",
+    "R$ 165,00/m².",
+    "R$ 185,63/m².",
+    "R$ 120,00/m²."
+   ],
+   "correta": 4,
+   "explicacao": "Passos: 1) mão de obra: 0,60 × 25 + 0,60 × 15 = 15 + 9 = 24,00; 2) com encargos (só na mão de obra): 24 × 2,25 = 54,00; 3) materiais: 1,10 × 30 + 5 × 1,20 + 0,5 × 6 = 33 + 6 + 3 = 42,00 (o coeficiente 1,10 já embute a perda da cerâmica); 4) custo direto: 54 + 42 = 96,00; 5) preço: 96 × 1,25 = 120,00/m². Distratores: esquecer os encargos dá (24 + 42) × 1,25 = 82,50; esquecer o BDI dá 96,00; somar as taxas (1 + 1,25 + 0,25 = 2,50) e aplicar sobre tudo dá 66 × 2,5 = 165,00; aplicar encargos também sobre materiais dá 66 × 2,25 × 1,25 ≈ 185,63. Regra: encargos sociais só na mão de obra; BDI sobre todo o custo direto.",
+   "fonte": "Decreto 7.983/2013, art. 2º, II (composição de custo unitário)"
+  },
+  {
+   "id": "ce02-q29",
+   "sub": "preço de venda e BDI",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No orçamento de um centro esportivo, o custo direto é de R$ 800 mil e o custo indireto, de R$ 50 mil. Os impostos (7%) e o lucro (8%) incidem sobre o preço de venda. O BDI, calculado sobre o custo direto, é de",
+   "alternativas": [
+    "15,0%.",
+    "17,6%.",
+    "25,0%.",
+    "21,3%.",
+    "22,2%."
+   ],
+   "correta": 2,
+   "explicacao": "Passos: 1) custos totais: 800 + 50 = 850 mil; 2) fração do preço que sobra para os custos: 1 − 0,07 − 0,08 = 0,85; 3) preço de venda: 850 ÷ 0,85 = 1.000 mil; 4) BDI sobre o custo direto: 1.000 ÷ 800 − 1 = 1,25 − 1 = 25,0%. Distratores: 15,0% é só imposto + lucro, sem o custo indireto; 17,6% sai de calcular o BDI sobre custo direto + indireto (1.000 ÷ 850 − 1) ou de esquecer o custo indireto (800 ÷ 0,85 ÷ 800 − 1); 21,3% é a soma simples 50/800 + 7% + 8%; 22,2% vem de aplicar imposto e lucro sobre o custo (850 × 1,15 = 977,5) em vez de sobre o preço. Checagem: 15% de 1.000 = 150; 1.000 − 150 = 850.",
+   "fonte": "Decreto 7.983/2013, art. 2º, V e VI"
+  },
+  {
+   "id": "ce02-q30",
+   "sub": "BDI e faixas de referência do TCU",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Ao analisar a planilha de uma creche (construção de edifício), o fiscal da Prefeitura encontrou custo direto de R$ 2.000.000,00 e preço global de R$ 2.560.000,00. Comparando o BDI com a referência do Acórdão TCU 2.622/2013, é correto afirmar que ele é de",
+   "alternativas": [
+    "28%, acima do 3º quartil da referência para edifícios.",
+    "28%, entre o 1º e o 3º quartil da referência para edifícios.",
+    "21,9%, entre o 1º quartil e a média da referência para edifícios.",
+    "21,9%, abaixo do 1º quartil da referência para edifícios.",
+    "28%, igual ao teto legal de BDI fixado pelo TCU para edifícios."
+   ],
+   "correta": 0,
+   "explicacao": "1) BDI = preço ÷ custo direto − 1 = 2.560.000 ÷ 2.000.000 − 1 = 1,28 − 1 = 28%. 2) O Acórdão 2.622/2013 (item 9.1) traz, para construção de edifícios, 1º quartil de 20,34%, média de 22,12% e 3º quartil de 25,00%. 28% fica acima do 3º quartil. Distratores: 21,9% vem de dividir o BDI pelo preço (560.000 ÷ 2.560.000), base errada, pois o BDI se aplica sobre o custo direto; dizer que 28% está entre os quartis é erro de memória dos valores. A opção que fala em teto legal está errada: os quartis do TCU são faixas de referência, não teto legal.",
+   "fonte": "TCU, Acórdão 2.622/2013 – Plenário, item 9.1"
+  },
+  {
+   "id": "ce02-q31",
+   "sub": "variação de dois insumos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No custo de um serviço de pavimentação de calçadas da Prefeitura, o cimento representa 30% e a mão de obra, 40%. Se o cimento subir 10% e a mão de obra cair 5%, mantidos os demais insumos, o custo do serviço terá",
+   "alternativas": [
+    "aumento de 3,0%.",
+    "aumento de 5,0%.",
+    "aumento de 2,5%.",
+    "aumento de 1,0%.",
+    "redução de 1,0%."
+   ],
+   "correta": 3,
+   "explicacao": "A variação do custo é a soma de cada variação multiplicada pela participação do insumo. Passos: 1) cimento: +10% × 0,30 = +3%; 2) mão de obra: −5% × 0,40 = −2%; 3) total: +3% − 2% = +1%. Checagem com custo de 100: cimento 30 vira 33; mão de obra 40 vira 38; demais 30; total 101. Distratores: 3,0% considera só o cimento; 5,0% subtrai as variações brutas (10 − 5) sem ponderar; 2,5% troca as participações (10% × 0,40 − 5% × 0,30); redução de 1,0% inverte o sinal."
+  },
+  {
+   "id": "ce02-q32",
+   "sub": "consumo de blocos com perdas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma parede de um almoxarifado municipal tem 40 m² brutos e dois vãos de janela de 2,00 m × 1,00 m. Pelo critério do contrato, todos os vãos são descontados. Com consumo de 12,5 blocos/m² e perda de 10%, a quantidade de blocos a adquirir é de",
+   "alternativas": [
+    "450.",
+    "495.",
+    "500.",
+    "550.",
+    "405."
+   ],
+   "correta": 1,
+   "explicacao": "Passos: 1) área dos vãos: 2 × (2,00 × 1,00) = 4 m²; 2) área líquida: 40 − 4 = 36 m²; 3) blocos sem perda: 36 × 12,5 = 450; 4) com perda de 10%: 450 × 1,10 = 495 blocos. Distratores: 450 esquece a perda; 500 não desconta os vãos (40 × 12,5); 550 não desconta os vãos e aplica a perda; 405 subtrai a perda em vez de somá-la (450 × 0,90). O critério de desconto de vãos varia entre tabelas e contratos; na prova, use exatamente o critério dado no enunciado."
+  },
+  {
+   "id": "ce02-q33",
+   "sub": "sacos de cimento em contrapiso",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um contrapiso de 60 m² e 5 cm de espessura será feito em uma sala de aula. A argamassa consome 400 kg de cimento por m³, e a perda prevista é de 10%. Arredondando para cima, o número de sacos de 50 kg a comprar é de",
+   "alternativas": [
+    "22.",
+    "24.",
+    "53.",
+    "264.",
+    "27."
+   ],
+   "correta": 4,
+   "explicacao": "Passos: 1) volume: 60 × 0,05 = 3 m³ (5 cm = 0,05 m); 2) cimento: 3 × 400 = 1.200 kg; 3) com perda: 1.200 × 1,10 = 1.320 kg; 4) sacos: 1.320 ÷ 50 = 26,4, arredondados para 27. Distratores: 24 esquece a perda (1.200 ÷ 50); 22 subtrai a perda (1.080 ÷ 50 = 21,6); 53 divide por sacos de 25 kg (1.320 ÷ 25 = 52,8); 264 converte 5 cm como 0,5 m (volume de 30 m³). Na compra, sempre se arredonda para cima, porque não se compra fração de saco."
+  },
+  {
+   "id": "ce02-q34",
+   "sub": "escavação com empolamento",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na escavação para o reservatório de uma praça, serão retirados 120 m³ de solo medidos no corte. O empolamento é de 30%, e cada caminhão transporta 6 m³ de material solto. Arredondando para cima, o número de viagens necessárias é de",
+   "alternativas": [
+    "14.",
+    "16.",
+    "26.",
+    "20.",
+    "34."
+   ],
+   "correta": 2,
+   "explicacao": "O solo escavado aumenta de volume ao ser solto. Passos: 1) volume solto = volume no corte × (1 + E) = 120 × 1,30 = 156 m³; 2) viagens: 156 ÷ 6 = 26. Distratores: 20 ignora o empolamento (120 ÷ 6); 16 divide por 1,30 em vez de multiplicar (120 ÷ 1,30 ≈ 92,3 m³; 92,3 ÷ 6 ≈ 15,4, arredondado para 16); 14 subtrai 30% (84 ÷ 6); 34 aplica o empolamento duas vezes (120 × 1,30 × 1,30 = 202,8 m³; 202,8 ÷ 6 = 33,8, arredondado para 34). Regra: do corte para o solto, multiplique por (1 + E); do solto para o corte, divida."
+  },
+  {
+   "id": "ce02-q35",
+   "sub": "precisão do orçamento preliminar",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na fase de anteprojeto de uma unidade básica de saúde, a Prefeitura elaborou um orçamento preliminar, com os principais serviços, no valor de R$ 4,0 milhões. Considerando a faixa de precisão usual desse tipo de orçamento, o custo real deve ficar entre",
+   "alternativas": [
+    "R$ 3,2 milhões e R$ 4,8 milhões.",
+    "R$ 2,8 milhões e R$ 5,2 milhões.",
+    "R$ 3,6 milhões e R$ 4,4 milhões.",
+    "R$ 3,8 milhões e R$ 4,2 milhões.",
+    "R$ 3,0 milhões e R$ 5,0 milhões."
+   ],
+   "correta": 0,
+   "explicacao": "Passos: 1) orçamento preliminar é o elaborado com base no anteprojeto, com quantidades e preços dos principais serviços; 2) sua precisão usual é de ± 20% (Ibraop, OT-IBR 004/2012); 3) 20% de 4,0 milhões = 0,8 milhão; faixa de 3,2 a 4,8 milhões. Distratores: ± 30% (2,8 a 5,2) é a estimativa de custo dos estudos preliminares, feita por área × indicador como o CUB; ± 10% (3,6 a 4,4) é o orçamento analítico do projeto básico; ± 5% (3,8 a 4,2) é o analítico definitivo do projeto executivo; ± 25% (3,0 a 5,0) não corresponde a nenhum tipo. Memorize: 30, 20, 10, 5.",
+   "fonte": "Ibraop, OT-IBR 004/2012"
+  },
+  {
+   "id": "ce02-q36",
+   "sub": "SINAPI e sistema próprio do município",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "A Prefeitura vai licitar uma creche paga apenas com recursos próprios do município, sem recursos da União. Segundo a Lei 14.133/2021, para definir o valor estimado da obra, a Prefeitura",
+   "alternativas": [
+    "deve usar a mediana do SINAPI, por ser obra de edificação.",
+    "pode usar outro sistema de custos adotado pelo município.",
+    "deve usar a mediana do SICRO, por ser obra municipal.",
+    "pode adotar o CUB do mês como custo unitário de cada serviço.",
+    "pode usar a média, e não a mediana, dos preços do SINAPI."
+   ],
+   "correta": 1,
+   "explicacao": "A regra geral do art. 23, § 2º, I, da Lei 14.133/2021 manda usar composições de custo unitário menores ou iguais à mediana do SINAPI (edificações e demais obras) ou do SICRO (infraestrutura de transportes). A exceção está no § 3º: Estados, Distrito Federal e Municípios, nas contratações sem recursos da União, podem definir o valor estimado por outros sistemas de custos adotados pelo próprio ente. Erros nos distratores: tratar o SINAPI como obrigatório ignora a exceção; o SICRO é para infraestrutura de transportes, não para municípios em geral; o CUB é indicador de custo por m² de edificação, usado em estimativa, e não custo unitário de serviço; a lei fala em mediana, não em média.",
+   "fonte": "Lei 14.133/2021, art. 23, §§ 2º e 3º"
+  },
+  {
+   "id": "ce02-q37",
+   "sub": "quantitativo de aço pela planta de armação",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "A planta de armação de uma viga indica 4 barras longitudinais de 10,0 mm com 5,00 m cada e 25 estribos de 5,0 mm com 1,20 m cada. Adote massa linear de 0,617 kg/m para 10,0 mm e de 0,154 kg/m para 5,0 mm. Sem considerar perdas, a massa total de aço é de",
+   "alternativas": [
+    "12,34 kg.",
+    "16,96 kg.",
+    "21,59 kg.",
+    "12,52 kg.",
+    "30,85 kg."
+   ],
+   "correta": 1,
+   "explicacao": "Calcule bitola por bitola: comprimento total × massa linear.<br>1) Longitudinais: 4 × 5,00 = 20,00 m; 20,00 × 0,617 = 12,34 kg.<br>2) Estribos: 25 × 1,20 = 30,00 m; 30,00 × 0,154 = 4,62 kg.<br>3) Total: 12,34 + 4,62 = 16,96 kg.<br>Distratores: 12,34 kg esquece os estribos; 21,59 kg troca as massas lineares entre as bitolas; 12,52 kg conta um estribo só; 30,85 kg usa 0,617 kg/m para todo o aço.",
+   "fonte": "Massas lineares nominais de barras e fios (NBR 7480); dados do enunciado"
+  },
+  {
+   "id": "ce02-q38",
+   "sub": "economia percentual de custo",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Ao trocar o método construtivo de um serviço, a Prefeitura reduziu o custo unitário de R$ 250,00/m² para R$ 200,00/m². A economia obtida, em porcentagem do custo original, é de",
+   "alternativas": [
+    "20%.",
+    "25%.",
+    "50%.",
+    "80%.",
+    "125%."
+   ],
+   "correta": 0,
+   "explicacao": "Economia percentual = (antes − depois) ÷ antes = (250 − 200) ÷ 250 = 50 ÷ 250 = 0,20 = 20%. Distratores: 25% divide pelo valor novo (50 ÷ 200); 50% confunde a diferença em reais com porcentagem; 80% é a razão depois ÷ antes (o que sobrou, não o que se economizou); 125% é antes ÷ depois.",
+   "fonte": "Cálculo de variação percentual"
+  }
+ ]
+}

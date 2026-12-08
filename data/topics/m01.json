@@ -1,0 +1,1040 @@
+{
+ "id": "m01",
+ "materia": "mat",
+ "titulo": "Operações com frações, decimais, potências e raízes",
+ "resumo": [
+  "<b>\"Do que restou\"</b>: acompanhe o que <b>fica</b> e multiplique. Gastou 2/5 e depois 1/3 do resto → sobra 3/5 × 2/3 = 2/5. Nunca some as frações gastas: é o erro que a VUNESP põe nas alternativas.",
+  "<b>Do pedaço ao total</b>: se 3/10 do total valem 360, divida pelo de cima (120) e multiplique pelo de baixo (1.200). Dividir por fração é multiplicar pela fração invertida.",
+  "<b>Soma e subtração</b> de frações exigem o mesmo denominador (mmc): 5/8 − 1/4 = 5/8 − 2/8 = 3/8. Somar cima com cima e baixo com baixo está errado.",
+  "<b>Multiplicação</b>: cima × cima, baixo × baixo; \"de\" quer dizer vezes. <b>Divisão</b>: repete a primeira, inverte a segunda e multiplica. Número misto vira fração antes: 2½ = 5/2.",
+  "<b>Equivalência e comparação</b>: multiplicar ou dividir em cima e embaixo pelo mesmo número não muda a fração (6/8 = 3/4). Para comparar, multiplique em cruz: 3/5 é menor que 5/8 porque 24 é menor que 25.",
+  "<b>Decimais</b>: na soma, vírgula embaixo de vírgula; na multiplicação, some as casas decimais (0,2 × 0,3 = 0,06); na divisão, ande a vírgula igual nos dois (1,2 ÷ 0,04 = 120 ÷ 4 = 30).",
+  "<b>Conversões</b>: 1/2 = 0,5; 1/4 = 0,25; 3/4 = 0,75; 1/5 = 0,2; 1/8 = 0,125. Dízima periódica simples: período sobre noves (0,666… = 6/9 = 2/3). Hora decimal vira minuto multiplicando por 60: 0,75 h = 45 min.",
+  "<b>Ordem das operações</b>: parênteses; depois potências e raízes; depois × e ÷; por último + e −. No mesmo nível, da esquerda para a direita: 2 + 3 × 4 = 14.",
+  "<b>Potências</b>: mesma base, vezes soma os expoentes e dividido subtrai; potência de potência multiplica; expoente zero dá 1 (base diferente de zero); expoente negativo inverte (10<sup>−2</sup> = 0,01). Perda repetida é potência, não linha reta: perder 1/4 três vezes deixa (3/4)<sup>3</sup> = 27/64.",
+  "<b>Raízes</b>: decore os quadrados de 11 a 16 (121, 144, 169, 196, 225, 256); quebre raiz grande em quadrados conhecidos (√324 = 2 × 9 = 18). Raiz não se distribui em soma: √(9 + 16) = 5, não 7."
+ ],
+ "normas": [],
+ "licoes": [
+  {
+   "id": "m01-l1",
+   "titulo": "Fração do que restou",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Gastou 2/5 e depois 1/3 do que sobrou",
+     "html": "<p>Você gastou <b>2/5</b> da verba. Depois, gastou <b>1/3 do que sobrou</b>. Que fração da verba ainda resta?</p><p>Quem soma 2/5 + 1/3 = 11/15 e responde 4/15 <b>erra</b>. O 1/3 não é da verba toda: é só do resto.</p><svg viewBox=\"0 0 320 92\"><rect x=\"20\" y=\"30\" width=\"112\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\"/><rect x=\"132\" y=\"30\" width=\"56\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"currentColor\"/><rect x=\"188\" y=\"30\" width=\"112\" height=\"34\" fill=\"none\" stroke=\"currentColor\"/><path d=\"M76 30V64M244 30V64\" fill=\"none\" stroke=\"currentColor\"/><text x=\"76\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">gastou 2/5</text><text x=\"160\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1/3 do resto</text><text x=\"244\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">sobrou 2/5</text></svg><p>Corte a verba em 5 partes. Saem 2, ficam 3. Um terço dessas 3 é 1 parte. Sobram <b>2 partes de 5</b>: 2/5.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Olhe para o que fica",
+     "html": "<p>Não acompanhe o que sai. Acompanhe o que <b>fica</b>: é o que falta para completar o inteiro.</p><table><thead><tr><th>gastou</th><th>fica</th></tr></thead><tbody><tr><td>1/4</td><td>3/4</td></tr><tr><td>2/5</td><td>3/5</td></tr><tr><td>1/3</td><td>2/3</td></tr></tbody></table><p>\"Do que restou\" quer dizer <b>vezes</b>. Para multiplicar frações: cima vezes cima, baixo vezes baixo.</p><div class=\"formula\"><span class=\"frac\"><span>3</span><span>5</span></span> × <span class=\"frac\"><span>2</span><span>3</span></span> = <span class=\"frac\"><span>6</span><span>15</span></span> = <span class=\"frac\"><span>2</span><span>5</span></span></div><p>Mnemônico: <b>fica vezes fica</b>.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Sobra depois de dois gastos",
+     "enunciado": "Uma equipe recebeu R$ 1.200,00 para pequenos reparos. Gastou 1/4 com cimento e, do que restou, gastou 1/3 com areia. Quantos reais sobraram?",
+     "passos": [
+      "Primeiro gasto: saiu 1/4, então <b>fica 3/4</b> (o que falta para completar 4/4).",
+      "Segundo gasto: saiu 1/3 do resto, então <b>fica 2/3 do resto</b>.",
+      "\"Do resto\" é vezes: 3/4 × 2/3 = 6/12. Cima vezes cima (3 × 2 = 6), baixo vezes baixo (4 × 3 = 12).",
+      "Simplifique dividindo em cima e embaixo por 6: 6/12 = <b>1/2</b>. Sobrou metade da verba.",
+      "Metade de 1.200 = <b>600</b>."
+     ],
+     "resposta": "<b>600 reais</b>. Checagem pelo caminho longo: 1/4 de 1.200 = 300, restam 900; 1/3 de 900 = 300; sobram 600. Fechou."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Metade de um lote de tubos foi usada na segunda-feira. Na terça, usou-se metade do que restava. Que fração do lote sobrou?",
+     "alternativas": [
+      "Nada (zero)",
+      "1/4",
+      "1/2",
+      "3/4"
+     ],
+     "correta": 1,
+     "explicacao": "Fica 1/2 e depois fica 1/2 do resto: 1/2 × 1/2 = 1/4. Quem responde zero somou 1/2 + 1/2, como se a segunda metade fosse do lote todo. Quem marca 1/2 parou na segunda-feira. E 3/4 é o que foi usado, não o que sobrou."
+    },
+    {
+     "t": "conceito",
+     "titulo": "O caminho de volta: do resto ao total",
+     "html": "<p>A banca costuma dar o que <b>sobrou em reais</b> e pedir o <b>total</b>. Suponha que sobraram 3/10 do total, e isso vale 360.</p><svg viewBox=\"0 0 320 96\"><rect x=\"20\" y=\"28\" width=\"84\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"currentColor\"/><rect x=\"104\" y=\"28\" width=\"196\" height=\"30\" fill=\"none\" stroke=\"currentColor\"/><path d=\"M48 28V58M76 28V58M132 28V58M160 28V58M188 28V58M216 28V58M244 28V58M272 28V58\" fill=\"none\" stroke=\"currentColor\"/><text x=\"62\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3 partes = 360</text><text x=\"62\" y=\"76\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 parte = 120</text><text x=\"216\" y=\"76\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">10 partes = 1.200</text></svg><ul><li>3 partes valem 360 → <b>divida pelo de cima</b>: 1 parte = 120.</li><li>O total tem 10 partes → <b>multiplique pelo de baixo</b>: 1.200.</li></ul><div class=\"callout\">É o mesmo que dividir pela fração: 360 ÷ 3/10 = 360 × 10/3 = 1.200. Dividir por fração é multiplicar pela fração invertida.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Três gastos e a volta ao total",
+     "enunciado": "Carlos recebeu um pagamento. Gastou 1/3 com contas; do que restou, gastou 1/4 no mercado; do novo resto, gastou 2/5 em uma ferramenta. Sobraram R$ 360,00. De quanto foi o pagamento?",
+     "passos": [
+      "Escreva o que fica em cada etapa: saiu 1/3 → fica <b>2/3</b>; saiu 1/4 → fica <b>3/4</b>; saiu 2/5 → fica <b>3/5</b>.",
+      "Multiplique os três: 2/3 × 3/4 × 3/5. Em cima: 2 × 3 × 3 = <b>18</b>. Embaixo: 3 × 4 × 5 = <b>60</b>.",
+      "Simplifique 18/60 dividindo em cima e embaixo por 6: <b>3/10</b>. Sobraram 3/10 do pagamento.",
+      "3/10 valem 360. Divida pelo de cima: 360 ÷ 3 = <b>120</b> (valor de 1/10).",
+      "Multiplique pelo de baixo: 120 × 10 = <b>1.200</b>."
+     ],
+     "resposta": "<b>1.200 reais</b>. Checagem de ida: 1.200 − 400 = 800; 800 − 200 = 600; 600 − 240 = 360. Fechou."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Ana gastou 2/5 do salário com aluguel e metade do restante no mercado. Sobraram R$ 900,00. Qual é o salário de Ana?",
+     "alternativas": [
+      "R$ 270,00",
+      "R$ 1.800,00",
+      "R$ 3.000,00",
+      "R$ 9.000,00"
+     ],
+     "correta": 2,
+     "explicacao": "Fica 3/5 e depois 1/2 do resto: 3/5 × 1/2 = 3/10. Se 3/10 valem 900, 1/10 vale 300 e o salário é 3.000. Conferindo: 3.000 − 1.200 = 1.800; metade de 1.800 = 900. Quem soma 2/5 + 1/2 = 9/10 acha que sobrou 1/10 e marca 9.000. Quem esquece o aluguel faz 900 × 2 = 1.800. E 270 é 3/10 de 900: multiplicou quando devia dividir."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra o \"do que restou\"",
+     "html": "<p>Este é o molde de fração mais repetido nas provas analisadas. Três cuidados:</p><ul><li><b>Leia a palavra depois da fração.</b> \"1/3 <u>do total</u>\" e \"1/3 <u>do restante</u>\" dão respostas diferentes.</li><li><b>A soma das frações costuma estar nas alternativas.</b> É o erro esperado.</li><li><b>Releia a última linha.</b> A banca pede a fração que sobrou, o total ou até a <b>soma dos algarismos</b> do total.</li></ul><div class=\"callout\">Checagem de 10 segundos: pegue o total que você achou e refaça os gastos na ordem. Tem de chegar ao valor que sobrou.</div>"
+    }
+   ]
+  },
+  {
+   "id": "m01-l2",
+   "titulo": "Somar partes e achar o todo",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "O marcador do tanque",
+     "html": "<p>O marcador do tanque de uma máquina estava em <b>1/4</b>. Depois de receber <b>60 litros</b> de diesel, foi para <b>3/4</b>. Qual é a capacidade do tanque?</p><svg viewBox=\"0 0 320 96\"><rect x=\"20\" y=\"30\" width=\"70\" height=\"32\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\"/><rect x=\"90\" y=\"30\" width=\"140\" height=\"32\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"currentColor\"/><rect x=\"230\" y=\"30\" width=\"70\" height=\"32\" fill=\"none\" stroke=\"currentColor\"/><path d=\"M160 30V62\" fill=\"none\" stroke=\"currentColor\"/><text x=\"55\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">antes</text><text x=\"160\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">entraram 60 L</text><text x=\"90\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1/4</text><text x=\"230\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3/4</text><text x=\"296\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">cheio</text></svg><p>Entraram 3/4 − 1/4 = 2/4, que é <b>metade do tanque</b>. Se metade são 60 litros, o tanque tem <b>120 litros</b>.</p><p>Foi fácil porque os pedaços tinham o mesmo tamanho (quartos). E se o marcador fosse de 1/4 para 5/8?</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Pedaços do mesmo tamanho",
+     "html": "<p>Só dá para somar ou subtrair frações com o <b>mesmo denominador</b> (o número de baixo).</p><svg viewBox=\"0 0 320 92\"><rect x=\"60\" y=\"10\" width=\"60\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"currentColor\"/><rect x=\"120\" y=\"10\" width=\"180\" height=\"26\" fill=\"none\" stroke=\"currentColor\"/><path d=\"M180 10V36M240 10V36\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"60\" y=\"52\" width=\"60\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"currentColor\"/><rect x=\"120\" y=\"52\" width=\"180\" height=\"26\" fill=\"none\" stroke=\"currentColor\"/><path d=\"M90 52V78M150 52V78M180 52V78M210 52V78M240 52V78M270 52V78\" fill=\"none\" stroke=\"currentColor\"/><text x=\"32\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">1/4</text><text x=\"32\" y=\"70\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">2/8</text></svg><p>1/4 e 2/8 são <b>frações equivalentes</b>: multiplique ou divida em cima e embaixo pelo mesmo número e o valor não muda. Dividir é <b>simplificar</b>: 6/8 = 3/4.</p><div class=\"formula\"><span class=\"frac\"><span>5</span><span>8</span></span> − <span class=\"frac\"><span>1</span><span>4</span></span> = <span class=\"frac\"><span>5</span><span>8</span></span> − <span class=\"frac\"><span>2</span><span>8</span></span> = <span class=\"frac\"><span>3</span><span>8</span></span></div><p>O denominador comum é o <b>mmc</b> dos denominadores. Depois, opere só os de cima.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Marcador com denominadores diferentes",
+     "enunciado": "O reservatório de uma obra marcava 1/4 da capacidade. Depois de receber 150 litros de água, passou a marcar 5/8. Qual é a capacidade do reservatório, em litros?",
+     "passos": [
+      "Os 150 litros são a diferença entre as duas marcações: 5/8 − 1/4.",
+      "Iguale os denominadores. O mmc de 8 e 4 é 8, e 1/4 = <b>2/8</b> (multiplique em cima e embaixo por 2).",
+      "Subtraia só os de cima: 5/8 − 2/8 = <b>3/8</b>. Então 3/8 do reservatório valem 150 litros.",
+      "Divida pelo de cima: 150 ÷ 3 = <b>50</b> litros (valor de 1/8).",
+      "Multiplique pelo de baixo: 50 × 8 = <b>400</b> litros."
+     ],
+     "resposta": "<b>400 litros</b>. Checagem: 1/4 de 400 = 100; 100 + 150 = 250; e 5/8 de 400 = 250. Fechou."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Quanto é 2/3 + 1/4?",
+     "alternativas": [
+      "3/7",
+      "3/12",
+      "11/12",
+      "2/12"
+     ],
+     "correta": 2,
+     "explicacao": "O mmc de 3 e 4 é 12. 2/3 = 8/12 e 1/4 = 3/12; somando os de cima, 11/12. Quem marca 3/7 somou cima com cima e baixo com baixo, o erro mais comum. 3/12 trocou o denominador mas esqueceu de ajustar os numeradores. 2/12 é a multiplicação das duas frações, não a soma."
+    },
+    {
+     "t": "conceito",
+     "titulo": "As contas com fração numa tabela",
+     "html": "<table><thead><tr><th>conta</th><th>regra</th><th>exemplo</th></tr></thead><tbody><tr><td>+ e −</td><td>mesmo denominador; opera os de cima</td><td>1/2 + 1/3 = 3/6 + 2/6 = 5/6</td></tr><tr><td>×</td><td>cima × cima, baixo × baixo</td><td>2/3 × 3/4 = 6/12 = 1/2</td></tr><tr><td>÷</td><td>repete a 1ª, inverte a 2ª e multiplica</td><td>3/4 ÷ 1/8 = 3/4 × 8/1 = 6</td></tr></tbody></table><p><b>Número misto</b>: 2½ é 2 inteiros mais ½. Vire fração antes de operar: inteiro × baixo + cima → (2 × 2 + 1)/2 = <b>5/2</b>.</p><div class=\"callout\">\"De\" é vezes: 3/4 <b>de</b> 2/3 = 3/4 × 2/3.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Fração de fração de um total",
+     "enunciado": "Dos candidatos inscritos em um processo seletivo, 3/4 compareceram à prova. Dos que compareceram, 1/5 foi reprovado e os outros 240 foram aprovados. Quantos inscritos faltaram à prova?",
+     "passos": [
+      "Dos que compareceram, 1/5 foi reprovado; então <b>4/5 deles</b> foram aprovados.",
+      "Aprovados em relação ao total: 4/5 <b>de</b> 3/4 = 4/5 × 3/4 = 12/20 = <b>3/5</b> dos inscritos.",
+      "3/5 dos inscritos valem 240. Divida pelo de cima: 240 ÷ 3 = <b>80</b> (valor de 1/5).",
+      "Multiplique pelo de baixo: 80 × 5 = <b>400</b> inscritos.",
+      "A pergunta é quem faltou: compareceram 3/4, faltou <b>1/4</b>. 400 ÷ 4 = <b>100</b>."
+     ],
+     "resposta": "<b>100 inscritos</b>. Checagem: compareceram 300; 1/5 de 300 = 60 reprovados; 300 − 60 = 240 aprovados. O total (400) e os que compareceram (300) são valores intermediários que costumam aparecer nas alternativas."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma barra de aço de 4½ m será cortada em pedaços de ¾ m. Quantos pedaços serão obtidos?",
+     "alternativas": [
+      "3",
+      "5",
+      "6",
+      "9"
+     ],
+     "correta": 2,
+     "explicacao": "4½ = 9/2. Dividir por 3/4 é multiplicar por 4/3: 9/2 × 4/3 = 36/6 = 6. Conferindo: 6 pedaços de 0,75 m somam 4,5 m. Quem multiplica sem inverter acha 27/8, pouco mais de 3. Quem marca 9 parou no numerador de 9/2. E 5 é só o arredondamento de 4,5."
+    },
+    {
+     "t": "dica",
+     "titulo": "Olho na banca: comparar e não parar no meio",
+     "html": "<ul><li><b>Comparar frações rápido:</b> multiplique em cruz. 3/5 ou 5/8? 3 × 8 = 24 e 5 × 5 = 25. Cada produto pertence à fração do numerador usado; o maior produto (25) aponta a maior: <b>5/8</b>.</li><li><b>\"Diminuiu em\" × \"passou a ser\":</b> se o tempo diminuiu em 1/4, passou a ser 3/4 do que era. As duas frações aparecem nas alternativas.</li><li><b>Valor intermediário:</b> o total achado no meio da conta quase sempre está entre as alternativas. A pergunta final costuma ser outra parte.</li></ul><div class=\"callout\">Parte de um valor: divide pelo de baixo, multiplica pelo de cima. Total a partir da parte: divide pelo de cima, multiplica pelo de baixo.</div>"
+    }
+   ]
+  },
+  {
+   "id": "m01-l3",
+   "titulo": "Decimais, dízimas e ordem das contas",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "0,2 × 0,3 não é 0,6",
+     "html": "<p>Quanto é <b>0,2 × 0,3</b>? Muita gente responde 0,6. O certo é <b>0,06</b>.</p><table><thead><tr><th>conta</th><th>regra</th><th>exemplo</th></tr></thead><tbody><tr><td>+ e −</td><td>vírgula embaixo de vírgula</td><td>2,5 + 0,75 = 3,25</td></tr><tr><td>×</td><td>multiplique sem vírgula; some as casas decimais</td><td>2 × 3 = 6, com 2 casas: 0,06</td></tr><tr><td>÷</td><td>ande a vírgula igual nos dois até sumir</td><td>1,5 ÷ 0,05 = 150 ÷ 5 = 30</td></tr></tbody></table><div class=\"callout\">Multiplicar por número menor que 1 <b>diminui</b>. Dividir por número menor que 1 <b>aumenta</b>.</div>"
+    },
+    {
+     "t": "dica",
+     "titulo": "Tabela para decorar: fração, decimal e %",
+     "html": "<table><thead><tr><th>fração</th><th>decimal</th><th>%</th></tr></thead><tbody><tr><td>1/2</td><td>0,5</td><td>50%</td></tr><tr><td>1/4</td><td>0,25</td><td>25%</td></tr><tr><td>3/4</td><td>0,75</td><td>75%</td></tr><tr><td>1/5</td><td>0,2</td><td>20%</td></tr><tr><td>1/8</td><td>0,125</td><td>12,5%</td></tr><tr><td>1/10</td><td>0,1</td><td>10%</td></tr></tbody></table><p><b>Fração → decimal:</b> divida o de cima pelo de baixo (3 ÷ 4 = 0,75). <b>Decimal → fração:</b> 0,75 = 75/100 = 3/4. <b>Decimal → %:</b> multiplique por 100.</p><div class=\"callout\">Atalho: multiplicar por 0,5 é dividir por 2; por 0,25 é dividir por 4; por 0,125 é dividir por 8.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Dinheiro com centavos, de cabeça",
+     "enunciado": "Um almoxarife comprou 12 sacos de argamassa a 7,50 reais cada e 4 conexões a 2,25 reais cada. Qual foi o total da compra?",
+     "passos": [
+      "Quebre 7,50 em 7 + 0,50. Parte inteira: 12 × 7 = <b>84</b>.",
+      "Parte decimal: 12 × 0,50 é metade de 12 = <b>6</b>. Argamassa: 84 + 6 = <b>90</b>.",
+      "Quebre 2,25 em 2 + 0,25. Parte inteira: 4 × 2 = <b>8</b>.",
+      "Parte decimal: 4 × 0,25 é 4 ÷ 4 = <b>1</b>. Conexões: 8 + 1 = <b>9</b>.",
+      "Some as duas compras: 90 + 9 = <b>99</b>."
+     ],
+     "resposta": "<b>99 reais</b>. Checagem: 12 × 7,5 = 90 e 4 × 2,25 = 9. Quebrar o decimal em inteiro mais fração conhecida dispensa a conta armada."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Quanto é 1,2 ÷ 0,04?",
+     "alternativas": [
+      "0,3",
+      "3",
+      "30",
+      "300"
+     ],
+     "correta": 2,
+     "explicacao": "Ande a vírgula duas casas nos dois números: 120 ÷ 4 = 30. Checagem: 30 × 0,04 = 1,2. As outras opções são o mesmo 3 com a vírgula no lugar errado: 0,3 e 3 vêm de andar a vírgula de menos, e 300, de andar a vírgula a mais."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Dízima periódica: o decimal que não acaba",
+     "html": "<p>1 ÷ 3 = 0,333… O 3 se repete para sempre: é uma <b>dízima periódica</b>, e o que se repete é o <b>período</b>.</p><p>Para voltar à fração (<b>fração geratriz</b>): período em cima, um <b>9</b> embaixo para cada algarismo do período.</p><table><thead><tr><th>dízima</th><th>geratriz</th></tr></thead><tbody><tr><td>0,333…</td><td>3/9 = 1/3</td></tr><tr><td>0,666…</td><td>6/9 = 2/3</td></tr><tr><td>0,2727…</td><td>27/99 = 3/11</td></tr></tbody></table><p><b>Dízima composta</b> (tem parte que não se repete antes do período): 0,1666… → (16 − 1)/90 = 15/90 = 1/6. Um <b>9</b> para cada algarismo que se repete, um <b>0</b> para cada um que não se repete.</p><div class=\"callout\">Na prova, a dízima aparece em <b>tempo</b>: 4,666… h é 4 h mais 2/3 de hora. Nunca leia os decimais como minutos.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Hora quebrada em horas e minutos",
+     "enunciado": "Uma equipe leva 14 horas para pavimentar 3 trechos iguais de calçada, sempre no mesmo ritmo. Quanto tempo ela leva em cada trecho, em horas e minutos?",
+     "passos": [
+      "Divida: 14 ÷ 3 = 4 e sobram 2. São <b>4 horas inteiras</b> e mais 2/3 de hora (no decimal, 4,666… h).",
+      "Converta só a fração: 2/3 de hora é 2/3 de 60 minutos.",
+      "Divide pelo de baixo, multiplica pelo de cima: 60 ÷ 3 = 20; 20 × 2 = <b>40 minutos</b>.",
+      "Junte as duas partes: <b>4 h 40 min</b>."
+     ],
+     "resposta": "<b>4 horas e 40 minutos</b>. Checagem: 3 × 4 h = 12 h; 3 × 40 min = 120 min = 2 h; total 14 h. Erro típico: ler 4,666… como 4 h 66 min. Decimal de hora vira minuto multiplicando por 60: 0,5 h = 30 min; 0,25 h = 15 min; 0,75 h = 45 min."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Ordem das operações",
+     "html": "<p>Quanto é <b>2 + 3 × 4</b>? Não é 20. A multiplicação vem antes: 2 + 12 = <b>14</b>.</p><svg viewBox=\"0 0 320 128\"><rect x=\"20\" y=\"6\" width=\"220\" height=\"26\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"40\" y=\"36\" width=\"220\" height=\"26\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"60\" y=\"66\" width=\"220\" height=\"26\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"80\" y=\"96\" width=\"220\" height=\"26\" fill=\"none\" stroke=\"currentColor\"/><text x=\"130\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1º  ( ) parênteses</text><text x=\"150\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2º  potências e raízes</text><text x=\"170\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3º  × e ÷</text><text x=\"190\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">4º  + e −</text></svg><p>No mesmo degrau, resolva da <b>esquerda para a direita</b>. Com vários agrupamentos, de dentro para fora: parênteses, colchetes, chaves.</p><div class=\"formula\">20 − 2 × (1 + 2)<sup>2</sup> = 20 − 2 × 9 = 20 − 18 = 2</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Qual é o valor de 10 − 2 × (1,5 + 0,5)<sup>2</sup>?",
+     "alternativas": [
+      "2",
+      "6",
+      "32",
+      "36"
+     ],
+     "correta": 0,
+     "explicacao": "Parênteses: 1,5 + 0,5 = 2. Potência: 2<sup>2</sup> = 4. Multiplicação: 2 × 4 = 8. Subtração: 10 − 8 = 2. Quem esquece a potência faz 10 − 2 × 2 = 6. Quem subtrai antes de multiplicar faz 8 × 4 = 32. Quem eleva ao quadrado só no fim faz 6 × 6 = 36."
+    }
+   ]
+  },
+  {
+   "id": "m01-l4",
+   "titulo": "Potências e raízes",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Perder metade duas vezes não zera",
+     "html": "<p>Uma vala perde <b>metade</b> da água que ainda tem a cada hora. Em 2 horas ela seca? <b>Não.</b> A segunda metade sai do que restou.</p><svg viewBox=\"0 0 320 124\"><rect x=\"40\" y=\"20\" width=\"40\" height=\"80\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><rect x=\"110\" y=\"60\" width=\"40\" height=\"40\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><rect x=\"180\" y=\"80\" width=\"40\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><rect x=\"250\" y=\"90\" width=\"40\" height=\"10\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><line x1=\"20\" y1=\"100\" x2=\"310\" y2=\"100\" stroke=\"currentColor\"/><text x=\"60\" y=\"14\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1</text><text x=\"130\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1/2</text><text x=\"200\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1/4</text><text x=\"270\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1/8</text><text x=\"60\" y=\"116\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">início</text><text x=\"130\" y=\"116\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 h</text><text x=\"200\" y=\"116\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2 h</text><text x=\"270\" y=\"116\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3 h</text></svg><p>Multiplicar o mesmo número várias vezes é uma <b>potência</b>:</p><div class=\"formula\">(1/2)<sup>3</sup> = 1/2 × 1/2 × 1/2 = 1/8</div><p>Em fração, eleve o de cima e o de baixo: (3/4)<sup>2</sup> = 9/16.</p><div class=\"callout\">2<sup>3</sup> é 2 × 2 × 2 = 8, não 2 × 3 = 6.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Quantas etapas até cair abaixo da metade?",
+     "enunciado": "Uma bomba retira, a cada hora, 1/4 da água que ainda está em uma vala. Depois de quantas horas completas a vala terá, pela primeira vez, menos da metade da água inicial?",
+     "passos": [
+      "Sai 1/4 por hora, então <b>fica 3/4</b> do que havia. Cada hora multiplica a água por 3/4.",
+      "Após 1 hora: <b>3/4</b>. Metade de 4 é 2, e 3 é maior que 2: ainda acima da metade.",
+      "Após 2 horas: 3/4 × 3/4 = <b>9/16</b>. Metade de 16 é 8, e 9 é maior que 8: ainda acima da metade.",
+      "Após 3 horas: 9/16 × 3/4 = <b>27/64</b>. Metade de 64 é 32, e 27 é menor que 32: abaixo da metade."
+     ],
+     "resposta": "<b>3 horas</b>. Erro típico: pensar em linha reta (\"1/4 por hora, então metade em 2 horas\"). A cada hora sai 1/4 de uma quantidade menor, por isso demora mais. Atalho: para comparar com 1/2, veja se o de cima passa da metade do de baixo."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um tratamento reduz uma mancha de umidade à metade a cada semana. Que fração da mancha inicial resta após 3 semanas?",
+     "alternativas": [
+      "1/8",
+      "1/6",
+      "1/3",
+      "Nada (zero)"
+     ],
+     "correta": 0,
+     "explicacao": "Fica 1/2 a cada semana: 1/2 × 1/2 × 1/2 = 1/8. Quem marca 1/6 fez 2 × 3 em vez de 2 × 2 × 2. Quem marca 1/3 dividiu por 3 semanas. Quem marca zero somou metades como se todas fossem da mancha inicial."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Regras de potência numa tabela",
+     "html": "<table><thead><tr><th>situação</th><th>exemplo</th></tr></thead><tbody><tr><td>mesma base, vezes: <b>soma</b> os expoentes</td><td>10<sup>2</sup> × 10<sup>3</sup> = 10<sup>5</sup></td></tr><tr><td>mesma base, dividido: <b>subtrai</b></td><td>2<sup>5</sup> ÷ 2<sup>2</sup> = 2<sup>3</sup> = 8</td></tr><tr><td>potência de potência: <b>multiplica</b></td><td>(10<sup>2</sup>)<sup>3</sup> = 10<sup>6</sup></td></tr><tr><td>expoente zero dá 1 (base diferente de zero)</td><td>7<sup>0</sup> = 1</td></tr><tr><td>expoente negativo: <b>inverte</b></td><td>10<sup>−2</sup> = 1/100 = 0,01</td></tr><tr><td>expoente 1/2 é raiz quadrada</td><td>9<sup>1/2</sup> = √9 = 3</td></tr></tbody></table><p><b>Notação científica</b>: número de 1 até menos de 10, vezes potência de 10. 25.000 = 2,5 × 10<sup>4</sup>; 0,003 = 3 × 10<sup>−3</sup>.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Raiz: o caminho de volta do quadrado",
+     "html": "<p>√49 = 7 porque 7<sup>2</sup> = 49. A raiz cúbica desfaz o cubo: <sup>3</sup>√125 = 5, pois 5 × 5 × 5 = 125.</p><table><tbody><tr><th>n</th><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td></tr><tr><th>n<sup>2</sup></th><td>121</td><td>144</td><td>169</td><td>196</td><td>225</td><td>256</td></tr></tbody></table><ul><li><b>Raiz grande:</b> quebre em quadrados conhecidos. √324 = √(4 × 81) = 2 × 9 = 18.</li><li><b>Raiz não exata:</b> tire o que der. √50 = √(25 × 2) = 5√2.</li><li><b>Estimar:</b> 50 fica entre 49 e 64; então √50 fica entre 7 e 8, bem perto de 7.</li></ul>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Expressão com raiz e potência",
+     "enunciado": "Calcule o valor da expressão E = 4 · <sup>3</sup>√x + √(x − 4) para x = 125.",
+     "passos": [
+      "Troque x por 125: E = 4 · <sup>3</sup>√125 + √(125 − 4).",
+      "Raiz cúbica: que número, multiplicado 3 vezes por ele mesmo, dá 125? 5 × 5 × 5 = 125. Então <sup>3</sup>√125 = <b>5</b>.",
+      "Dentro da outra raiz, resolva primeiro a conta: 125 − 4 = <b>121</b>.",
+      "√121 = <b>11</b>, porque 11 × 11 = 121.",
+      "Multiplicação antes da soma: 4 × 5 = 20; depois 20 + 11 = <b>31</b>."
+     ],
+     "resposta": "<b>E = 31</b>. Dois erros típicos: separar √(125 − 4) em √125 − √4 (raiz não se distribui em soma nem em subtração) e somar antes de multiplicar. Quando a banca dá expressão com raiz, o número escolhido é quadrado ou cubo perfeito."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um piso quadrado tem área de 576 m². Quanto mede o lado desse piso?",
+     "alternativas": [
+      "24 m",
+      "26 m",
+      "144 m",
+      "288 m"
+     ],
+     "correta": 0,
+     "explicacao": "O lado é a raiz da área. √576 = √(4 × 144) = 2 × 12 = 24. Conferindo: 24 × 24 = 576. O vizinho 26 também termina em 6 ao quadrado, mas 26 × 26 = 676. Quem marca 144 dividiu a área por 4, como se fosse perímetro. Quem marca 288 dividiu por 2: raiz quadrada não é metade."
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar deste tópico",
+     "html": "<ul><li><b>Do que restou:</b> multiplique as frações que <b>ficam</b>; nunca some as que saem.</li><li><b>Do pedaço ao total:</b> divide pelo de cima, multiplica pelo de baixo.</li><li><b>Soma e subtração</b> pedem denominador igual; <b>divisão</b> inverte a segunda fração.</li><li><b>Decimais:</b> na multiplicação, some as casas; hora decimal × 60 = minutos.</li><li><b>Ordem:</b> parênteses, potências e raízes, × e ÷, + e −.</li><li><b>Potência:</b> vezes soma expoentes; negativo inverte; perda repetida não é linha reta.</li><li><b>Raiz:</b> quadrados de 11 a 16; quebre em quadrados conhecidos.</li></ul><div class=\"callout\">√(9 + 16) = √25 = 5, e não 3 + 4 = 7. Raiz no denominador: 1/√2 = √2/2 (multiplique em cima e embaixo por √2).</div>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "m01-f1",
+   "frente": "Gastou 2/5 e depois 1/3 do restante. Que fração do total sobrou?",
+   "verso": "Multiplique o que fica: 3/5 × 2/3 = 6/15 = 2/5. Não some 2/5 + 1/3."
+  },
+  {
+   "id": "m01-f2",
+   "frente": "Se 3/10 do total valem 360, como achar o total?",
+   "verso": "Divida pelo de cima e multiplique pelo de baixo: 360 ÷ 3 = 120; 120 × 10 = 1.200."
+  },
+  {
+   "id": "m01-f3",
+   "frente": "Como somar frações de denominadores diferentes, como 2/3 + 1/4?",
+   "verso": "Iguale os denominadores pelo mmc e some só os de cima: 8/12 + 3/12 = 11/12."
+  },
+  {
+   "id": "m01-f4",
+   "frente": "Como dividir uma fração por outra?",
+   "verso": "Repita a primeira, inverta a segunda e multiplique. Ex.: 3/4 ÷ 1/8 = 3/4 × 8/1 = 6."
+  },
+  {
+   "id": "m01-f5",
+   "frente": "Como transformar o número misto 3¼ em fração?",
+   "verso": "Inteiro × de baixo + de cima, sobre o de baixo: (3 × 4 + 1)/4 = 13/4."
+  },
+  {
+   "id": "m01-f6",
+   "frente": "Qual é maior: 3/5 ou 5/8? Como comparar rápido?",
+   "verso": "5/8. Multiplique em cruz: 3 × 8 = 24 e 5 × 5 = 25; o maior produto aponta a fração maior."
+  },
+  {
+   "id": "m01-f7",
+   "frente": "Quanto é 0,2 × 0,3?",
+   "verso": "0,06. Multiplique sem vírgula (2 × 3 = 6) e some as casas decimais dos fatores (1 + 1 = 2 casas)."
+  },
+  {
+   "id": "m01-f8",
+   "frente": "Como dividir 1,2 por 0,04 sem errar a vírgula?",
+   "verso": "Ande a vírgula o mesmo número de casas nos dois: 120 ÷ 4 = 30."
+  },
+  {
+   "id": "m01-f9",
+   "frente": "Qual é a fração geratriz de 0,666…?",
+   "verso": "6/9 = 2/3. Dízima periódica simples: período em cima, um 9 embaixo para cada algarismo do período."
+  },
+  {
+   "id": "m01-f10",
+   "frente": "0,75 h são quantos minutos?",
+   "verso": "45 minutos (0,75 × 60). Decimal de hora nunca se lê direto como minutos."
+  },
+  {
+   "id": "m01-f11",
+   "frente": "Qual é a ordem das operações numa expressão?",
+   "verso": "Parênteses; depois potências e raízes; depois × e ÷; por último + e −. No mesmo nível, da esquerda para a direita."
+  },
+  {
+   "id": "m01-f12",
+   "frente": "Algo perde 1/4 do que ainda tem a cada etapa. Que fração resta após 3 etapas?",
+   "verso": "(3/4)<sup>3</sup> = 27/64, menos da metade. Fica 3/4 por etapa; multiplique, não subtraia 1/4 três vezes."
+  },
+  {
+   "id": "m01-f13",
+   "frente": "Quanto vale 10<sup>−2</sup>?",
+   "verso": "1/100 = 0,01. Expoente negativo inverte a base; não deixa o resultado negativo."
+  },
+  {
+   "id": "m01-f14",
+   "frente": "Quanto é √(9 + 16)?",
+   "verso": "√25 = 5. Não é 3 + 4 = 7: raiz não se distribui em soma nem em subtração."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "m01-q1",
+   "sub": "fração do restante",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "O almoxarifado de uma obra tinha 240 tubos de PVC. Na primeira semana, foi usado 1/5 desses tubos e, na segunda semana, foram usados 3/8 do que havia restado. O número de tubos que sobrou no almoxarifado ao final da segunda semana foi",
+   "alternativas": [
+    "120",
+    "72",
+    "102",
+    "168",
+    "192"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Primeira semana: 1/5 de 240 = 48 tubos usados; restam 240 − 48 = 192.</li><li>Segunda semana: 3/8 do que restou = 3/8 de 192 = 72 tubos usados.</li><li>Sobra: 192 − 72 = <b>120 tubos</b>.</li></ol>Atalho: o que fica é 4/5 × 5/8 = 1/2 do total, e metade de 240 é 120.<br>Distratores: 102 vem do erro clássico de somar 1/5 + 3/8 = 23/40 como se as duas frações fossem do total (sobraria 17/40 de 240); 72 é o que foi usado na segunda semana, não o que sobrou; 192 é o que restava ao fim da primeira semana (valor intermediário); 168 é 240 − 72, esquecendo o consumo da primeira semana. \"Do que restou\" sempre muda a base: a segunda fração incide sobre 192, não sobre 240."
+  },
+  {
+   "id": "m01-q2",
+   "sub": "fração do restante (volta ao total)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A verba de manutenção de uma escola municipal foi usada assim: 1/6 com material elétrico e, depois, 3/5 do valor restante com tinta. Ao final, sobraram R$ 1.400,00. O valor total da verba era de",
+   "alternativas": [
+    "R$ 2.800,00",
+    "R$ 4.200,00",
+    "R$ 3.500,00",
+    "R$ 5.600,00",
+    "R$ 6.000,00"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Depois do material elétrico, fica 1 − 1/6 = 5/6 da verba.</li><li>Gastar 3/5 do restante deixa 2/5 desse restante: 5/6 × 2/5 = 10/30 = 1/3 da verba.</li><li>Logo, 1/3 da verba = R$ 1.400,00, e a verba = 1.400 × 3 = <b>R$ 4.200,00</b>.</li></ol>Conferência: 1/6 de 4.200 = 700 (restam 3.500); 3/5 de 3.500 = 2.100 (restam 1.400).<br>Distratores: R$ 6.000,00 vem do erro de somar 1/6 + 3/5 = 23/30 como se ambas fossem do total (sobraria 7/30); R$ 3.500,00 é o valor que restava depois do material elétrico, ponto em que muitos param; R$ 2.800,00 e R$ 5.600,00 são múltiplos de 1.400 vizinhos da resposta (dobro e quádruplo), sem correspondência com um passo correto."
+  },
+  {
+   "id": "m01-q3",
+   "sub": "marcador de tanque (diferença de frações)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O marcador de combustível de um caminhão da prefeitura indicava 1/3 do tanque. Após o abastecimento com 150 litros de diesel, o marcador passou a indicar 3/4 do tanque. A capacidade total desse tanque é de",
+   "alternativas": [
+    "200 litros",
+    "300 litros",
+    "360 litros",
+    "450 litros",
+    "600 litros"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Os 150 litros correspondem à diferença entre as marcações: 3/4 − 1/3.</li><li>Igualando os denominadores (mmc 12): 9/12 − 4/12 = 5/12.</li><li>Se 5/12 do tanque = 150 L, então 1/12 = 30 L e o tanque inteiro = 12 × 30 = <b>360 litros</b>.</li></ol>Conferência: 1/3 de 360 = 120 L; 120 + 150 = 270 L = 3/4 de 360.<br>Distratores: 300 L vem de subtrair os numeradores sem igualar denominadores (3 − 1 = 2, achando 2/4 = 1/2 do tanque); 200 L considera que os 150 L são os 3/4 inteiros, ignorando o que já havia; 600 L usa o complemento 1/4 (o que falta para encher) no lugar da diferença; 450 L trata os 150 L como 1/3 do tanque."
+  },
+  {
+   "id": "m01-q4",
+   "sub": "fração de fração de um total",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Dos servidores convocados para um treinamento da prefeitura, 4/5 compareceram. Dos que compareceram, 3/8 concluíram todas as etapas, e os outros 300 presentes não concluíram. O número de servidores convocados que faltaram ao treinamento foi",
+   "alternativas": [
+    "180",
+    "200",
+    "480",
+    "120",
+    "600"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Entre os presentes, se 3/8 concluíram, os que não concluíram são 1 − 3/8 = 5/8 dos presentes.</li><li>5/8 dos presentes = 300 → 1/8 = 60 → presentes = 8 × 60 = 480.</li><li>Os presentes são 4/5 dos convocados: 1/5 = 480 ÷ 4 = 120 → convocados = 5 × 120 = 600.</li><li>Faltaram 1/5 dos convocados: 600 − 480 = <b>120 servidores</b>.</li></ol>Distratores: 600 (total de convocados) e 480 (presentes) são valores intermediários; 180 é o número dos que concluíram (3/8 de 480); 200 vem de usar 3/8 no lugar de 5/8 para os 300 que não concluíram (presentes = 800, convocados = 1.000, faltaram 200). Leia a última linha: a pergunta é sobre quem faltou, não sobre o total."
+  },
+  {
+   "id": "m01-q5",
+   "sub": "comparação de frações",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Três reservatórios de mesma capacidade abastecem um bairro. O reservatório azul está com 3/5 da capacidade, o verde com 5/8 e o cinza com 7/12. Em ordem crescente do volume de água armazenado, os reservatórios são",
+   "alternativas": [
+    "azul, verde e cinza",
+    "cinza, verde e azul",
+    "azul, cinza e verde",
+    "verde, azul e cinza",
+    "cinza, azul e verde"
+   ],
+   "correta": 4,
+   "explicacao": "Compare as frações duas a duas pela multiplicação cruzada (ou transforme em decimal).<ol><li>Azul × verde: 3/5 e 5/8 → 3 × 8 = 24 e 5 × 5 = 25; como 24 &lt; 25, 3/5 &lt; 5/8.</li><li>Cinza × azul: 7/12 e 3/5 → 7 × 5 = 35 e 12 × 3 = 36; como 35 &lt; 36, 7/12 &lt; 3/5.</li><li>Ordem crescente: 7/12 &lt; 3/5 &lt; 5/8, isto é, <b>cinza, azul e verde</b>.</li></ol>Em decimais: 7/12 ≈ 0,583; 3/5 = 0,6; 5/8 = 0,625.<br>Distratores: a sequência azul, verde e cinza ordena pelos numeradores (3, 5, 7), como se o numerador maior indicasse a fração maior; cinza, verde e azul ordena pelo denominador ao contrário (12, 8, 5), achando que denominador maior sempre dá fração menor; as demais ordens trocam apenas um par de frações próximas."
+  },
+  {
+   "id": "m01-q6",
+   "sub": "simplificação de frações",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma caixa com 48 lajotas foi aberta para reformar a calçada de uma praça, e 36 delas já foram assentadas. A fração irredutível que representa a parte das lajotas da caixa que já foi assentada é",
+   "alternativas": [
+    "3/4",
+    "1/4",
+    "1/3",
+    "2/3",
+    "4/3"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>A parte assentada é 36 de 48, ou seja, 36/48.</li><li>Simplifique dividindo numerador e denominador pelo mesmo número. O maior divisor comum de 36 e 48 é 12: 36 ÷ 12 = 3 e 48 ÷ 12 = 4.</li><li>Fração irredutível: <b>3/4</b> (3 e 4 não têm divisor comum além de 1).</li></ol>Também dá para simplificar aos poucos: 36/48 = 18/24 = 9/12 = 3/4.<br>Distratores: 1/4 é a parte que ainda falta assentar (12 de 48), confusão entre \"assentou\" e \"sobrou\"; 1/3 compara as que faltam com as assentadas (12/36), usando a base errada; 4/3 inverte numerador e denominador; 2/3 é uma fração vizinha que aparece quando se simplifica com divisores errados."
+  },
+  {
+   "id": "m01-q7",
+   "sub": "números mistos (divisão)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um tubo de cobre com 7½ metros de comprimento será cortado em pedaços de 1¼ metro cada, sem sobras. O número de pedaços obtidos será",
+   "alternativas": [
+    "5",
+    "6",
+    "7",
+    "10",
+    "30"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Transforme os números mistos em frações impróprias: 7½ = (7 × 2 + 1)/2 = 15/2 e 1¼ = (1 × 4 + 1)/4 = 5/4.</li><li>Divida multiplicando pelo inverso: 15/2 ÷ 5/4 = 15/2 × 4/5 = 60/10 = <b>6 pedaços</b>.</li></ol>Pelos decimais: 7,5 ÷ 1,25 = 750 ÷ 125 = 6. Conferência: 6 × 1¼ = 6 + 6/4 = 7½.<br>Distratores: 7 vem de dividir só as partes inteiras (7 ÷ 1), desprezando as frações; 30 vem de ignorar o inteiro de 1¼ e dividir 7½ por ¼; 5 e 10 são vizinhos da resposta, comuns quando se erra a conversão do número misto (por exemplo, lendo 1¼ como 1,5 dá 7,5 ÷ 1,5 = 5)."
+  },
+  {
+   "id": "m01-q8",
+   "sub": "soma de frações e parte do todo",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Três equipes vão pintar a fachada de um prédio público. A equipe Norte pintará 1/3 da fachada, a equipe Sul pintará 2/5, e a equipe Leste pintará os 120 m² restantes. A área total da fachada é de",
+   "alternativas": [
+    "192 m²",
+    "330 m²",
+    "450 m²",
+    "480 m²",
+    "400 m²"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Some as partes das equipes Norte e Sul com mmc 15: 1/3 + 2/5 = 5/15 + 6/15 = 11/15.</li><li>A equipe Leste fica com 1 − 11/15 = 4/15 da fachada.</li><li>4/15 da fachada = 120 m² → 1/15 = 30 m² → fachada = 15 × 30 = <b>450 m²</b>.</li></ol>Conferência: 150 + 180 + 120 = 450.<br>Distratores: 192 m² vem do erro de somar numerador com numerador e denominador com denominador (1/3 + 2/5 = 3/8), sobrando 5/8 para a equipe Leste; 330 m² é a área pintada pelas outras duas equipes (resposta parcial); 480 m² trata os 120 m² como 1/4 da fachada; 400 m² é um valor redondo vizinho, sem correspondência com um passo correto."
+  },
+  {
+   "id": "m01-q9",
+   "sub": "operações com decimais (dinheiro)",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Para a reforma de uma creche, a prefeitura comprou 24 galões de tinta a R$ 37,50 cada e 15 rolos de pintura a R$ 12,40 cada. O valor total dessa compra foi de",
+   "alternativas": [
+    "R$ 1.068,00",
+    "R$ 1.076,00",
+    "R$ 1.096,00",
+    "R$ 1.086,00",
+    "R$ 1.186,00"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Tinta: 24 × 37,50. Quebre o decimal: 24 × 37 = 888 e 24 × 0,50 = 12; total 900. (Ou: 4 × 37,50 = 150, e 24 = 6 × 4, então 6 × 150 = 900.)</li><li>Rolos: 15 × 12,40 = 15 × 12 + 15 × 0,40 = 180 + 6 = 186.</li><li>Total: 900 + 186 = <b>R$ 1.086,00</b>.</li></ol>Distratores: R$ 1.068,00 vem de ignorar os centavos (24 × 37 + 15 × 12 = 888 + 180), e ainda tem os algarismos da resposta trocados de lugar, um recurso típico da banca; R$ 1.076,00, R$ 1.096,00 e R$ 1.186,00 são vizinhos da resposta (diferença de 10 ou de 100 reais), que aparecem quando se erra uma das parcelas ou o \"vai um\" na soma. Confira sempre as casas decimais: 15 × 0,40 = 6,00, e não 0,60."
+  },
+  {
+   "id": "m01-q10",
+   "sub": "divisão de decimais",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um lote de 3,6 kg de parafusos será repartido em saquinhos de 0,15 kg cada, sem sobras, para distribuição às equipes de manutenção. O número de saquinhos que serão montados é",
+   "alternativas": [
+    "0,54",
+    "2,4",
+    "240",
+    "2.400",
+    "24"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Para dividir decimais, multiplique dividendo e divisor pela mesma potência de 10 até sumir a vírgula do divisor. Aqui, por 100: 3,6 ÷ 0,15 = 360 ÷ 15.</li><li>360 ÷ 15 = <b>24 saquinhos</b>.</li></ol>Conferência: 24 × 0,15 = 3,60 kg.<br>Distratores: 0,54 é o produto 3,6 × 0,15 (multiplicou em vez de dividir); 2,4 e 240 vêm de deslocar a vírgula de um lado só ou um número de casas diferente em cada termo (3,6 ÷ 1,5 = 2,4; 3,6 ÷ 0,015 = 240); 2.400 é outro deslocamento errado da vírgula. Lembre: dividir por um número menor que 1 aumenta o resultado, então a resposta tem de ser maior que 3,6, mas não absurda."
+  },
+  {
+   "id": "m01-q11",
+   "sub": "dízima periódica simples (geratriz)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em um relatório, a parte do orçamento de uma obra destinada a acabamentos apareceu como 0,363636…, com o grupo 36 repetindo-se indefinidamente. Essa parte, escrita como fração irredutível, é igual a",
+   "alternativas": [
+    "4/11",
+    "9/25",
+    "2/5",
+    "3/11",
+    "7/20"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>0,363636… é uma dízima periódica simples: o período 36 começa logo após a vírgula.</li><li>Geratriz: o período no numerador e, no denominador, um 9 para cada algarismo do período: 36/99.</li><li>Simplificando por 9: 36/99 = <b>4/11</b>.</li></ol>Conferência: 4 ÷ 11 = 0,3636…<br>Distratores: 9/25 vem de escrever 36/100, tratando a dízima como o decimal exato 0,36; 2/5 vem de usar 90 no denominador (36/90), regra que só vale quando há anteperíodo; 7/20 = 0,35 é um arredondamento grosseiro; 3/11 = 0,2727… é a geratriz de outra dízima, vizinha na forma. Regra rápida: 0,aaa… = a/9 e 0,abab… = ab/99."
+  },
+  {
+   "id": "m01-q12",
+   "sub": "dízima periódica composta (geratriz)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Na planilha de controle de uma obra, o consumo médio diário de água apareceu como 2,1666… m³, em que apenas o algarismo 6 se repete indefinidamente. Esse consumo, escrito como fração irredutível, em m³, é igual a",
+   "alternativas": [
+    "98/45",
+    "13/6",
+    "71/33",
+    "214/99",
+    "1083/500"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Separe a parte inteira: 2,1666… = 2 + 0,1666…</li><li>0,1666… é dízima composta: anteperíodo 1 (não se repete) e período 6.</li><li>Regra da geratriz composta: numerador = (anteperíodo seguido do período) − (anteperíodo) = 16 − 1 = 15; denominador = um 9 para cada algarismo do período e um 0 para cada algarismo do anteperíodo = 90. Logo, 0,1666… = 15/90 = 1/6.</li><li>Total: 2 + 1/6 = 12/6 + 1/6 = <b>13/6</b>.</li></ol>Conferência: 13 ÷ 6 = 2,1666…<br>Distratores: 98/45 = 2 + 16/90 esquece de subtrair o anteperíodo; 214/99 = 2 + 16/99 trata a dízima como simples de período 16; 71/33 = 2 + 15/99 usa denominador 99 em vez de 90; 1083/500 = 2,166 trunca a dízima como se fosse decimal exato."
+  },
+  {
+   "id": "m01-q13",
+   "sub": "conversão fração, decimal e porcentagem",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Do orçamento anual de uma secretaria municipal, 3/8 foram destinados à manutenção de prédios públicos. Em porcentagem, essa parte do orçamento corresponde a",
+   "alternativas": [
+    "0,375%",
+    "3,75%",
+    "37,5%",
+    "38%",
+    "62,5%"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Fração → decimal: divida o numerador pelo denominador: 3 ÷ 8 = 0,375. (Atalho: 1/8 = 0,125, então 3/8 = 3 × 0,125 = 0,375.)</li><li>Decimal → porcentagem: multiplique por 100, deslocando a vírgula duas casas para a direita: 0,375 × 100 = <b>37,5%</b>.</li></ol>Distratores: 0,375% esquece de multiplicar por 100 (escreve o decimal com o símbolo de porcentagem); 3,75% desloca a vírgula só uma casa; 38% arredonda sem necessidade, e a banca costuma colocar o valor exato entre as alternativas; 62,5% é o complemento 5/8, a parte do orçamento que não foi para manutenção. Vale decorar: 1/8 = 12,5%, 3/8 = 37,5%, 5/8 = 62,5%, 7/8 = 87,5%."
+  },
+  {
+   "id": "m01-q14",
+   "sub": "decimal de hora em minutos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma equipe de fiscalização inspeciona 6 km de rede de esgoto por hora, sempre no mesmo ritmo. Para inspecionar um trecho de 25 km, essa equipe levará",
+   "alternativas": [
+    "4 h e 01 min",
+    "4 h e 15 min",
+    "4 h e 16 min",
+    "4 h e 10 min",
+    "4 h e 17 min"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Tempo = 25 ÷ 6 = 4,1666… h, isto é, 4 horas inteiras e mais 1/6 de hora (sobra 1 km, que é 1/6 dos 6 km de cada hora).</li><li>Converta a parte decimal em minutos multiplicando por 60: 1/6 × 60 = 10 min.</li><li>Tempo total: <b>4 h e 10 min</b>.</li></ol>Conferência: em 4 h a equipe faz 24 km; o 1 km restante leva 60 ÷ 6 = 10 min.<br>Distratores: 4 h e 16 min (ou 4 h e 17 min, arredondando) vem de ler os algarismos depois da vírgula, 0,166… ou 0,17, como se fossem minutos — a pegadinha do tempo decimal; 4 h e 01 min usa o resto da divisão (1 km) como se fosse 1 minuto; 4 h e 15 min aproxima 1/6 de hora para 1/4 de hora. Hora tem 60 minutos, não 100."
+  },
+  {
+   "id": "m01-q15",
+   "sub": "fração do restante em três etapas",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma loja de materiais de construção vendeu, na segunda-feira, 1/5 dos tijolos que tinha em estoque. Na terça-feira, vendeu 3/8 dos tijolos que haviam restado e, na quarta-feira, vendeu 2/3 do que sobrou após a terça. Ao final da quarta-feira, restaram 1.450 tijolos. O número de tijolos vendidos na terça-feira foi",
+   "alternativas": [
+    "1.740",
+    "2.900",
+    "4.350",
+    "8.700",
+    "2.610"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Frações que ficam em cada dia: 4/5 (segunda), 5/8 (terça) e 1/3 (quarta).</li><li>Fração do estoque inicial que sobrou: 4/5 × 5/8 × 1/3 = 20/120 = 1/6.</li><li>1/6 do estoque = 1.450 → estoque inicial = 6 × 1.450 = 8.700 tijolos.</li><li>Segunda: vendeu 1/5 de 8.700 = 1.740; restaram 6.960.</li><li>Terça: vendeu 3/8 de 6.960 = 3 × 870 = <b>2.610 tijolos</b>; restaram 4.350.</li><li>Conferência da quarta: 2/3 de 4.350 = 2.900 vendidos; restaram 1.450.</li></ol>Distratores: todos são valores corretos de outras etapas — 8.700 (estoque inicial), 1.740 (vendas de segunda), 4.350 (o que restou após a terça) e 2.900 (vendas de quarta). Quem resolve tudo e não relê a pergunta marca um deles."
+  },
+  {
+   "id": "m01-q16",
+   "sub": "multiplicação de frações (fração de fração)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em um terreno da prefeitura, 2/3 da área podem receber construção. Dessa área edificável, 3/4 serão ocupados por uma unidade básica de saúde. A fração da área total do terreno que será ocupada pela unidade de saúde é",
+   "alternativas": [
+    "1/2",
+    "1/6",
+    "1/12",
+    "5/7",
+    "8/9"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>\"3/4 de 2/3\" indica multiplicação: 3/4 × 2/3.</li><li>Cancele antes de multiplicar: o 3 do numerador com o 3 do denominador, e o 2 com o 4: 3/4 × 2/3 = 6/12 = <b>1/2</b> do terreno.</li></ol>Distratores: 1/6 é a parte edificável que ficará livre (1/4 de 2/3), não a ocupada; 1/12 é a diferença 3/4 − 2/3, uma operação sem sentido no problema; 8/9 vem de dividir 2/3 por 3/4 em vez de multiplicar; 5/7 soma numeradores e denominadores (2 + 3 sobre 3 + 4), erro clássico de quem \"soma tudo\". Para checar: a parte ocupada tem de ser menor que a parte edificável (2/3), o que já elimina 8/9 e 5/7."
+  },
+  {
+   "id": "m01-q17",
+   "sub": "fração do restante (\"consumiu\" × \"sobrou\")",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A caixa d’água de uma escola estava cheia no início do dia. Pela manhã, foi consumido 1/3 da água e, à tarde, foi consumida metade da água que havia restado. Que fração da capacidade da caixa foi consumida nesse dia?",
+   "alternativas": [
+    "1/3",
+    "2/3",
+    "1/6",
+    "2/5",
+    "5/6"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Após a manhã, restam 1 − 1/3 = 2/3 da caixa.</li><li>À tarde, consome-se metade desse resto: 1/2 × 2/3 = 1/3 da caixa.</li><li>Consumo do dia: 1/3 + 1/3 = <b>2/3</b> da capacidade.</li></ol>Conferência pelo que sobrou: 2/3 × 1/2 = 1/3 sobrou; logo, foram consumidos 1 − 1/3 = 2/3.<br>Distratores: 1/3 é o que sobrou na caixa (pegadinha \"consumiu\" × \"ficou\"); 5/6 soma 1/3 + 1/2 como se a metade fosse da caixa cheia; 1/6 multiplica 1/3 × 1/2, frações que não se compõem assim; 2/5 soma numeradores e denominadores (1 + 1 sobre 3 + 2)."
+  },
+  {
+   "id": "m01-q18",
+   "sub": "frações e decimais em problema de consumo",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um caminhão-pipa da prefeitura percorreu 1.250 km em um mês. Do percurso, 2/5 foram em estrada de terra, onde o consumo é de 0,5 litro de diesel por km; no restante, asfaltado, o consumo é de 0,4 litro por km. Com o diesel a R$ 6,25 o litro, o gasto com combustível nesse mês foi de",
+   "alternativas": [
+    "R$ 1.562,50",
+    "R$ 3.125,00",
+    "R$ 3.437,50",
+    "R$ 3.593,75",
+    "R$ 3.906,25"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Terra: 2/5 de 1.250 = 500 km; asfalto: 1.250 − 500 = 750 km.</li><li>Litros na terra: 500 × 0,5 = 250 L; no asfalto: 750 × 0,4 = 300 L; total 550 L.</li><li>Custo: 550 × 6,25. Quebre: 550 × 6 = 3.300 e 550 × 0,25 = 550 ÷ 4 = 137,50. Total <b>R$ 3.437,50</b>.</li></ol>Distratores: R$ 3.125,00 usa 0,4 L/km no percurso todo (500 L); R$ 3.906,25 usa 0,5 L/km no percurso todo (625 L); R$ 3.593,75 troca os consumos, aplicando 0,5 no asfalto e 0,4 na terra (575 L); R$ 1.562,50 é só o gasto no trecho de terra (250 L), um valor intermediário."
+  },
+  {
+   "id": "m01-q19",
+   "sub": "frações e decimais juntos (adição e subtração)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "De uma tábua de 5 metros, um carpinteiro da prefeitura cortou dois pedaços: um de 1¾ metro e outro de 2,4 metros. O comprimento da sobra da tábua, em metros, é",
+   "alternativas": [
+    "0,95",
+    "1,25",
+    "1,60",
+    "0,85",
+    "4,15"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Escreva tudo na mesma forma. Em decimal, ¾ = 0,75, então 1¾ = 1,75 m.</li><li>Total cortado: 1,75 + 2,40 = 4,15 m (alinhe as vírgulas e complete com zero).</li><li>Sobra: 5,00 − 4,15 = <b>0,85 m</b>.</li></ol>Conferência em fração: 2,4 = 2⅖ = 12/5; 7/4 + 12/5 = 35/20 + 48/20 = 83/20; 100/20 − 83/20 = 17/20 = 0,85.<br>Distratores: 4,15 é o comprimento cortado, não a sobra; 1,60 ignora a fração ¾ (5 − 1 − 2,4); 1,25 ignora a parte decimal do segundo pedaço (5 − 1,75 − 2); 0,95 é o erro de \"empréstimo\" na subtração 5,00 − 4,15."
+  },
+  {
+   "id": "m01-q20",
+   "sub": "marcador de nível em duas etapas",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "A caixa d’água do almoxarifado estava com 3/4 da capacidade. Foram retirados 420 litros, e o nível caiu para 1/6 da capacidade. Para que o nível chegue a 2/3 da capacidade, a quantidade de água que deve ser colocada na caixa é de",
+   "alternativas": [
+    "120 litros",
+    "420 litros",
+    "480 litros",
+    "600 litros",
+    "360 litros"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>A retirada corresponde a 3/4 − 1/6. Com mmc 12: 9/12 − 2/12 = 7/12 da capacidade.</li><li>7/12 = 420 L → 1/12 = 60 L → capacidade = 12 × 60 = 720 L.</li><li>Para subir de 1/6 a 2/3: 2/3 − 1/6 = 4/6 − 1/6 = 3/6 = 1/2 da capacidade.</li><li>Metade de 720 = <b>360 litros</b>.</li></ol>Distratores: 480 L é 2/3 da capacidade, o nível final, e não o que falta colocar; 600 L é o que falta para encher a caixa toda (720 − 120); 120 L é o volume que ficou na caixa (1/6 de 720); 420 L repete a quantidade retirada, achando que basta devolvê-la (isso levaria a 3/4, e não a 2/3)."
+  },
+  {
+   "id": "m01-q21",
+   "sub": "dízima periódica simples e fração geratriz",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em um laudo de fiscalização, o índice de perda de material de uma obra pública aparece como 0,272727…, em que o grupo 27 se repete indefinidamente. Escrito na forma de fração irredutível, esse índice é igual a",
+   "alternativas": [
+    "27/100",
+    "3/10",
+    "3/11",
+    "2/9",
+    "7/25"
+   ],
+   "correta": 2,
+   "explicacao": "1) O número 0,272727… é uma dízima periódica simples: o período (27) começa logo depois da vírgula.<br>2) Regra da geratriz: período no numerador e um 9 para cada algarismo do período no denominador. Como o período tem 2 algarismos: 27/99.<br>3) Simplificando por 9: 27/99 = 3/11. Conferência: 3 ÷ 11 = 0,2727…<br>Distratores: 27/100 trata a dízima como decimal exato 0,27, ignorando que o 27 se repete; 3/10 vem de pôr 90 no denominador (27/90), regra que só vale para dízima composta; 2/9 usa só o primeiro algarismo como período (0,222…); 7/25 é 0,28, um arredondamento, não a fração exata."
+  },
+  {
+   "id": "m01-q22",
+   "sub": "dízima periódica composta",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "No rateio do orçamento de R$ 4,8 milhões de uma prefeitura, coube à Secretaria de Obras a parte correspondente a 0,1666… do total, em que apenas o algarismo 6 se repete. O valor destinado à Secretaria de Obras foi de",
+   "alternativas": [
+    "R$ 800.000,00",
+    "R$ 768.000,00",
+    "R$ 816.000,00",
+    "R$ 720.000,00",
+    "R$ 960.000,00"
+   ],
+   "correta": 0,
+   "explicacao": "1) 0,1666… é dízima periódica composta: o 1 não se repete (anteperíodo) e o 6 se repete (período).<br>2) Geratriz: numerador = (anteperíodo seguido do período) − (anteperíodo) = 16 − 1 = 15. Denominador = um 9 para o algarismo do período e um 0 para o algarismo do anteperíodo = 90. Fração: 15/90 = 1/6.<br>3) 1/6 de R$ 4,8 milhões = 4,8 ÷ 6 = 0,8 milhão = R$ 800.000,00.<br>Atalho mental: decore que 0,1666… = 1/6 (assim como 0,333… = 1/3).<br>Distratores: R$ 768.000,00 corta a dízima em 0,16 (0,16 × 4,8); R$ 816.000,00 arredonda para 0,17; R$ 720.000,00 usa 15/100, com 100 no lugar de 90 no denominador; R$ 960.000,00 arredonda grosseiramente para 0,2."
+  },
+  {
+   "id": "m01-q23",
+   "sub": "notação científica e potências de 10",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um reservatório elevado do serviço municipal de água tem capacidade de 4.500 m³. Sabendo que 1 m³ corresponde a 1.000 litros, a capacidade desse reservatório, em litros, escrita em notação científica, é",
+   "alternativas": [
+    "4,5 × 10<sup>3</sup> litros",
+    "4,5 × 10<sup>5</sup> litros",
+    "4,5 × 10<sup>9</sup> litros",
+    "4,5 × 10<sup>6</sup> litros",
+    "4,5 × 10<sup>7</sup> litros"
+   ],
+   "correta": 3,
+   "explicacao": "1) Converta: 4.500 m³ × 1.000 = 4.500.000 litros.<br>2) Notação científica é a × 10<sup>n</sup> com 1 ≤ a &lt; 10. Para chegar a 4,5, a vírgula anda 6 casas para a esquerda em 4.500.000, então n = 6.<br>3) Resultado: 4,5 × 10<sup>6</sup> litros. Outra forma: 4.500 = 4,5 × 10<sup>3</sup> e 1.000 = 10<sup>3</sup>; multiplicando, soma-se os expoentes: 10<sup>3+3</sup> = 10<sup>6</sup>.<br>Distratores: 4,5 × 10<sup>3</sup> esquece a conversão de m³ para litros; 4,5 × 10<sup>9</sup> multiplica os expoentes (3 × 3) em vez de somar; 4,5 × 10<sup>5</sup> e 4,5 × 10<sup>7</sup> são erros de contagem de casas, um a menos e um a mais."
+  },
+  {
+   "id": "m01-q24",
+   "sub": "expoente negativo e potências de 10",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na impermeabilização da laje de uma escola municipal, cada demão do produto forma uma película de 2 × 10<sup>−4</sup> m de espessura. Para que a película atinja 1,2 mm de espessura total, o número de demãos necessárias é",
+   "alternativas": [
+    "60",
+    "6",
+    "12",
+    "600",
+    "3"
+   ],
+   "correta": 1,
+   "explicacao": "1) Coloque tudo na mesma unidade. 1 mm = 10<sup>−3</sup> m, então 1,2 mm = 1,2 × 10<sup>−3</sup> m.<br>2) Expoente negativo não deixa o número negativo: 2 × 10<sup>−4</sup> m = 0,0002 m = 0,2 mm.<br>3) Número de demãos = 1,2 mm ÷ 0,2 mm = 12 ÷ 2 = 6.<br>Pela regra das potências: (1,2 × 10<sup>−3</sup>) ÷ (2 × 10<sup>−4</sup>) = 0,6 × 10<sup>−3−(−4)</sup> = 0,6 × 10 = 6.<br>Distratores: 60 aparece quando se escreve 1 mm = 10<sup>−2</sup> m (confusão com centímetro); 12 esquece o fator 2 e divide só por 10<sup>−4</sup>; 600 erra a conversão em mais duas casas; 3 divide 6 por 2 de novo, contando o fator 2 duas vezes."
+  },
+  {
+   "id": "m01-q25",
+   "sub": "expressão numérica e ordem das operações",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em uma planilha de medição de obra, uma célula foi programada para calcular, respeitando a ordem usual das operações, a expressão 18 − 12 ÷ 3 × 2 + 1. O valor exibido nessa célula é",
+   "alternativas": [
+    "17",
+    "5",
+    "9",
+    "6",
+    "11"
+   ],
+   "correta": 4,
+   "explicacao": "1) Primeiro vêm multiplicação e divisão, e entre elas a ordem é da esquerda para a direita: 12 ÷ 3 = 4; depois 4 × 2 = 8.<br>2) A expressão vira 18 − 8 + 1. Adição e subtração também vão da esquerda para a direita: 18 − 8 = 10; 10 + 1 = 11.<br>Distratores: 17 faz a multiplicação antes da divisão, como se fosse 12 ÷ (3 × 2) = 2, e então 18 − 2 + 1; 5 faz a subtração primeiro, (18 − 12) ÷ 3 × 2 + 1; 9 calcula 8 + 1 antes de subtrair, como 18 − (8 + 1); 6 agrupa (18 − 12) ÷ 3 e (2 + 1) e multiplica os dois resultados. Lembre: sem parênteses, divisão não tem prioridade sobre multiplicação; vale a ordem de leitura."
+  },
+  {
+   "id": "m01-q26",
+   "sub": "propriedades da potenciação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Ao conferir um fator de escala em um projeto de drenagem, um técnico da prefeitura precisou calcular o valor de (2<sup>5</sup> × 2<sup>3</sup>) ÷ (2<sup>2</sup>)<sup>3</sup>. O resultado correto é",
+   "alternativas": [
+    "8",
+    "512",
+    "4",
+    "1",
+    "32"
+   ],
+   "correta": 2,
+   "explicacao": "1) Produto de potências de mesma base: conserva a base e soma os expoentes. 2<sup>5</sup> × 2<sup>3</sup> = 2<sup>8</sup>.<br>2) Potência de potência: multiplica os expoentes. (2<sup>2</sup>)<sup>3</sup> = 2<sup>6</sup>.<br>3) Quociente de mesma base: subtrai os expoentes. 2<sup>8</sup> ÷ 2<sup>6</sup> = 2<sup>2</sup> = 4.<br>Conferência: 32 × 8 = 256 e 4<sup>3</sup> = 64; 256 ÷ 64 = 4.<br>Distratores: 8 soma os expoentes na potência de potência, (2<sup>2</sup>)<sup>3</sup> = 2<sup>5</sup>, e chega a 2<sup>3</sup>; 512 multiplica os expoentes no produto, 2<sup>15</sup> ÷ 2<sup>6</sup> = 2<sup>9</sup>; 1 lê (2<sup>2</sup>)<sup>3</sup> como 2 elevado a 2<sup>3</sup> = 2<sup>8</sup>; 32 usa só o expoente externo, 2<sup>8</sup> ÷ 2<sup>3</sup>."
+  },
+  {
+   "id": "m01-q27",
+   "sub": "expoente fracionário",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma fórmula empírica usada pela equipe técnica de uma prefeitura exige o cálculo de 8<sup>2/3</sup> + 16<sup>1/2</sup> − 27<sup>1/3</sup>. O valor dessa expressão é",
+   "alternativas": [
+    "5",
+    "3",
+    "9",
+    "−1",
+    "65"
+   ],
+   "correta": 0,
+   "explicacao": "Regra: a<sup>m/n</sup> é a raiz de índice n de a<sup>m</sup>. O denominador do expoente é o índice da raiz; o numerador é a potência.<br>1) 8<sup>2/3</sup>: raiz cúbica de 8 = 2; 2<sup>2</sup> = 4.<br>2) 16<sup>1/2</sup> = √16 = 4.<br>3) 27<sup>1/3</sup> = raiz cúbica de 27 = 3.<br>4) 4 + 4 − 3 = 5.<br>Distratores: 3 esquece o numerador 2 e usa só a raiz cúbica de 8 (2 + 4 − 3); 9 trata 16<sup>1/2</sup> como 16 ÷ 2 = 8 (4 + 8 − 3); −1 trata 27<sup>1/3</sup> como 27 ÷ 3 = 9 (4 + 4 − 9); 65 eleva 8 ao quadrado e esquece a raiz (64 + 4 − 3). Expoente fracionário nunca é multiplicação nem divisão pela fração."
+  },
+  {
+   "id": "m01-q28",
+   "sub": "simplificação de radicais",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Três painéis quadrados de uma fachada têm diagonais de √50 m, √18 m e √8 m. Somando as três diagonais e simplificando os radicais, obtém-se o comprimento total de",
+   "alternativas": [
+    "√76 m",
+    "10 m",
+    "16√2 m",
+    "10√2 m",
+    "20 m"
+   ],
+   "correta": 3,
+   "explicacao": "Raízes só se somam diretamente quando têm o mesmo radical. Por isso, simplifique cada uma, retirando os quadrados perfeitos:<br>1) √50 = √(25 × 2) = 5√2.<br>2) √18 = √(9 × 2) = 3√2.<br>3) √8 = √(4 × 2) = 2√2.<br>4) Somando os coeficientes: (5 + 3 + 2)√2 = 10√2 m (cerca de 14,1 m).<br>Distratores: √76 m soma os radicandos (50 + 18 + 8), erro clássico, pois a raiz não se distribui na soma; 10 m soma os coeficientes e esquece o √2; 20 m troca √2 por 2; 16√2 m retira o 9 de √18 sem tirar a raiz (9√2 em vez de 3√2)."
+  },
+  {
+   "id": "m01-q29",
+   "sub": "racionalização de denominadores",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em um cálculo de esforço em uma passarela municipal, um engenheiro obteve o valor 6/√3 kN. Racionalizando o denominador e simplificando, esse valor é igual a",
+   "alternativas": [
+    "6√3 kN",
+    "2√3 kN",
+    "3√3 kN",
+    "2 kN",
+    "18 kN"
+   ],
+   "correta": 1,
+   "explicacao": "Racionalizar é multiplicar numerador e denominador pelo mesmo radical, o que não muda o valor da fração.<br>1) 6/√3 × √3/√3 = 6√3/(√3 × √3) = 6√3/3.<br>2) Simplificando 6 por 3: 2√3 kN (cerca de 3,46 kN).<br>Conferência: 2√3 × √3 = 2 × 3 = 6, como devia ser.<br>Distratores: 6√3 kN multiplica o numerador por √3 e esquece de dividir por 3; 3√3 kN divide 6 por 2 em vez de 3; 2 kN divide 6 por 3 e perde o √3 do numerador; 18 kN multiplica 6 por 3 em vez de dividir."
+  },
+  {
+   "id": "m01-q30",
+   "sub": "estimativa de raiz não exata",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma praça municipal de formato quadrado terá 300 m² de área. Sem usar calculadora, é correto afirmar que a medida do lado dessa praça está",
+   "alternativas": [
+    "entre 16 m e 17 m",
+    "entre 18 m e 19 m",
+    "entre 17 m e 18 m",
+    "entre 30 m e 31 m",
+    "entre 75 m e 76 m"
+   ],
+   "correta": 2,
+   "explicacao": "1) Área do quadrado = lado². Então o lado é √300.<br>2) 300 não é quadrado perfeito; localize-o entre dois quadrados perfeitos consecutivos: 17² = 289 e 18² = 324.<br>3) Como 289 &lt; 300 &lt; 324, temos 17 &lt; √300 &lt; 18. O lado mede entre 17 m e 18 m (cerca de 17,3 m).<br>Distratores: entre 16 m e 17 m ou entre 18 m e 19 m vêm de errar um quadrado (16² = 256, 19² = 361); entre 30 m e 31 m divide 300 por 10, como se a raiz fosse tirar um zero; entre 75 m e 76 m divide 300 por 4, confundindo área com perímetro."
+  },
+  {
+   "id": "m01-q31",
+   "sub": "marcador de tanque com pergunta deslocada",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O marcador do tanque de um caminhão-pipa da prefeitura indicava 3/8 da capacidade. Após receber 2.200 litros de água, passou a indicar 5/6. Para encher completamente o tanque, ainda faltam",
+   "alternativas": [
+    "1.800 litros",
+    "3.000 litros",
+    "4.000 litros",
+    "4.800 litros",
+    "800 litros"
+   ],
+   "correta": 4,
+   "explicacao": "1) Os 2.200 litros correspondem à diferença entre as marcações: 5/6 − 3/8. Iguale os denominadores (mmc 24): 20/24 − 9/24 = 11/24.<br>2) 11/24 da capacidade = 2.200 L → 1/24 = 200 L → capacidade = 24 × 200 = 4.800 L.<br>3) Agora o tanque está em 5/6; falta 1/6 da capacidade: 4.800 ÷ 6 = 800 litros.<br>Atenção à pergunta final: não é a capacidade.<br>Distratores: 4.800 litros é a capacidade (parar no valor intermediário); 4.000 litros é quanto há no tanque agora (5/6 de 4.800); 1.800 litros é quanto havia antes (3/8 de 4.800); 3.000 litros calcula o que faltava antes do abastecimento (5/8 de 4.800)."
+  },
+  {
+   "id": "m01-q32",
+   "sub": "fração do restante com pergunta deslocada",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "A verba de uma reforma em um prédio da prefeitura foi distribuída assim: 1/3 do total foi para a fundação; 1/4 do que restou foi para a estrutura; 2/5 do novo restante foram para as instalações. Os R$ 216.000,00 que sobraram foram para o acabamento. O valor destinado às instalações foi de",
+   "alternativas": [
+    "R$ 144.000,00",
+    "R$ 120.000,00",
+    "R$ 240.000,00",
+    "R$ 288.000,00",
+    "R$ 720.000,00"
+   ],
+   "correta": 0,
+   "explicacao": "1) Trabalhe com o que fica a cada etapa: depois da fundação fica 2/3; depois da estrutura fica 3/4 disso; depois das instalações fica 3/5 disso.<br>2) Fração que sobra do total: 2/3 × 3/4 × 3/5 = 18/60 = 3/10.<br>3) 3/10 do total = R$ 216.000 → 1/10 = 72.000 → total = R$ 720.000.<br>4) Siga a verba: fundação 240.000, resta 480.000; estrutura 1/4 de 480.000 = 120.000, resta 360.000; instalações 2/5 de 360.000 = R$ 144.000. Conferência: 360.000 − 144.000 = 216.000.<br>Distratores: R$ 720.000 é o total (valor intermediário); R$ 240.000 é a fundação; R$ 120.000 é a estrutura; R$ 288.000 aplica 2/5 sobre o total, esquecendo que a fração incide sobre o restante."
+  },
+  {
+   "id": "m01-q33",
+   "sub": "fração de fração de um total",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Em um ano, a fiscalização municipal vistoriou 3/5 das obras particulares cadastradas. Das obras vistoriadas, 1/4 apresentou irregularidade. Das obras irregulares, 2/3 foram multadas e as demais receberam apenas advertência, num total de 18 advertências. O número de obras cadastradas que não foram vistoriadas foi",
+   "alternativas": [
+    "360",
+    "216",
+    "54",
+    "144",
+    "36"
+   ],
+   "correta": 3,
+   "explicacao": "1) Advertidas são o que sobra das irregulares depois das multadas: 1 − 2/3 = 1/3 das irregulares.<br>2) Fração do total que foi advertida: 3/5 × 1/4 × 1/3 = 3/60 = 1/20.<br>3) 1/20 do total = 18 → total = 18 × 20 = 360 obras cadastradas.<br>4) Não vistoriadas: 1 − 3/5 = 2/5 de 360 = 144.<br>Conferência: vistoriadas 216; irregulares 54; multadas 36; advertidas 18.<br>Distratores: 360 é o total de cadastradas (parar no meio); 216 são as vistoriadas, o complemento do pedido; 54 são as irregulares; 36 são as multadas. Releia sempre a última linha do enunciado antes de marcar."
+  },
+  {
+   "id": "m01-q34",
+   "sub": "potência repetida de fração",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "A cada passagem por um filtro da estação de tratamento municipal, a água perde 1/3 das impurezas que ainda contém. O menor número de passagens para que reste menos de 1/4 das impurezas iniciais é",
+   "alternativas": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correta": 2,
+   "explicacao": "Se a água perde 1/3 do que ainda tem, fica com 2/3 a cada passagem. A fração restante é uma potência, não uma subtração repetida.<br>1) 1 passagem: 2/3.<br>2) 2 passagens: (2/3)² = 4/9 (maior que 1/4).<br>3) 3 passagens: (2/3)³ = 8/27. Compare com 1/4 em cruz: 8 × 4 = 32 e 27 × 1 = 27; como 32 &gt; 27, 8/27 ainda é maior que 1/4.<br>4) 4 passagens: (2/3)<sup>4</sup> = 16/81. 16 × 4 = 64 &lt; 81, então 16/81 é menor que 1/4.<br>Resposta: 4 passagens.<br>Distrator principal: 3 vem do raciocínio linear, como se cada passagem retirasse 1/3 das impurezas iniciais (três passagens já zerariam a sujeira). 2 para cedo na comparação; 5 e 6 erram a comparação de frações."
+  },
+  {
+   "id": "m01-q35",
+   "sub": "substituição em expressão com raiz (raiz não se distribui)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para dimensionar rampas de acesso, um técnico da prefeitura usa a expressão L = √(x + 144) − √x. Para x = 25, o valor de L é",
+   "alternativas": [
+    "12",
+    "8",
+    "13",
+    "18",
+    "7"
+   ],
+   "correta": 1,
+   "explicacao": "1) Substitua x = 25 e resolva primeiro o que está dentro da raiz: x + 144 = 25 + 144 = 169.<br>2) √169 = 13 e √25 = 5.<br>3) L = 13 − 5 = 8.<br>Exceção que derruba candidatos: a raiz de uma soma não é a soma das raízes. √(25 + 144) é √169 = 13, e não √25 + √144 = 5 + 12 = 17.<br>Distratores: 12 vem exatamente desse erro, distribuindo a raiz: 5 + 12 − 5 = 12; 13 esquece de subtrair √x; 18 soma √x em vez de subtrair (13 + 5); 7 é vizinho numérico da resposta, típico de quem erra a raiz de 169."
+  },
+  {
+   "id": "m01-q36",
+   "sub": "conversão e comparação fração, decimal e porcentagem",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em um relatório da Secretaria de Obras, consta que a empreiteira X executou 3/8 de sua obra, a empreiteira Y executou 0,4 da sua e a empreiteira Z, 35% da sua. Em ordem crescente da parte executada, as empreiteiras são",
+   "alternativas": [
+    "X, Z, Y",
+    "Y, X, Z",
+    "X, Y, Z",
+    "Z, Y, X",
+    "Z, X, Y"
+   ],
+   "correta": 4,
+   "explicacao": "Para comparar, coloque tudo na mesma forma, de preferência decimal:<br>1) X: 3/8 = 0,375 (decore: 1/8 = 0,125, então 3/8 = 3 × 0,125 = 0,375).<br>2) Y: 0,4.<br>3) Z: 35% = 0,35.<br>4) Em ordem crescente: 0,35 &lt; 0,375 &lt; 0,4, ou seja, Z, X, Y.<br>Distratores: X, Z, Y aparece quando se acha que 3/8 vale 0,3 ou 0,33; Y, X, Z é a ordem decrescente; X, Y, Z segue apenas a ordem de apresentação; Z, Y, X troca 3/8 por 0,8 (lendo o 8 do denominador)."
+  },
+  {
+   "id": "m01-q37",
+   "sub": "multiplicação de decimais com dinheiro (cálculo mental)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "A prefeitura contratou a pintura de meio-fio pagando R$ 2,75 por metro pintado. Em uma rua, foram pintados 240 metros. O valor pago por esse trecho foi de",
+   "alternativas": [
+    "R$ 660,00",
+    "R$ 66,00",
+    "R$ 6.600,00",
+    "R$ 720,00",
+    "R$ 600,00"
+   ],
+   "correta": 0,
+   "explicacao": "Técnica de cabeça: quebre 2,75 em 2 + 0,75 (e 0,75 = 3/4).<br>1) 240 × 2 = 480.<br>2) 240 × 0,75 = 3/4 de 240 = 180.<br>3) 480 + 180 = R$ 660,00.<br>Conferência por outro caminho: 2,75 = 3 − 0,25; 240 × 3 = 720 e 240 × 0,25 = 60; 720 − 60 = 660.<br>Distratores: R$ 66,00 e R$ 6.600,00 erram a posição da vírgula (o produto deve ter 2 casas decimais, como o fator 2,75); R$ 720,00 arredonda o preço para R$ 3,00; R$ 600,00 usa R$ 2,50 por metro, lendo errado a parte decimal."
+  },
+  {
+   "id": "m01-q38",
+   "sub": "divisão de decimais",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No almoxarifado de uma obra pública, barras de aço de 7,2 m de comprimento serão cortadas em pedaços de 0,45 m, sem sobra. O número de pedaços obtidos de cada barra é",
+   "alternativas": [
+    "1,6",
+    "160",
+    "18",
+    "16",
+    "14"
+   ],
+   "correta": 3,
+   "explicacao": "Para dividir decimais, multiplique dividendo e divisor pela mesma potência de 10 até eliminar as vírgulas.<br>1) 7,2 ÷ 0,45: o divisor tem 2 casas, então multiplique os dois por 100: 720 ÷ 45.<br>2) 720 ÷ 45 = 16 (45 × 16 = 450 + 270 = 720).<br>3) Conferência: 16 × 0,45 = 7,20 m, sem sobra.<br>Distratores: 1,6 e 160 são erros de vírgula: 1,6 = 7,2 ÷ 4,5 (andou a vírgula só no divisor) e 160 = 72 ÷ 0,45 (andou só no dividendo); 18 arredonda o pedaço para 0,4 m (7,2 ÷ 0,4); 14 arredonda para 0,5 m (7,2 ÷ 0,5 = 14,4). Lembre: dividir por número menor que 1 dá resultado maior que o dividendo."
+  },
+  {
+   "id": "m01-q39",
+   "sub": "hora decimal convertida em minutos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Cada vistoria de habite-se leva, em média, 0,45 hora. Um fiscal fará 8 vistorias seguidas, sem intervalos, começando às 8 h. Ele deverá terminar às",
+   "alternativas": [
+    "11 h 06 min",
+    "11 h 36 min",
+    "12 h",
+    "14 h",
+    "11 h 24 min"
+   ],
+   "correta": 1,
+   "explicacao": "1) Tempo total: 8 × 0,45 h = 3,6 h.<br>2) A parte decimal de hora não é minuto: 0,6 h = 0,6 × 60 = 36 min. Logo, 3,6 h = 3 h 36 min.<br>3) Começando às 8 h: 8 h + 3 h 36 min = 11 h 36 min.<br>Outro caminho: 0,45 h = 0,45 × 60 = 27 min por vistoria; 8 × 27 = 216 min = 3 h 36 min.<br>Distratores: 11 h 06 min lê 0,6 h como 6 minutos; 12 h arredonda 3,6 h para 4 h; 14 h lê 0,45 h como 45 minutos (8 × 45 = 360 min = 6 h); 11 h 24 min confunde os 36 minutos com o que falta para completar a hora (60 − 36)."
+  },
+  {
+   "id": "m01-q40",
+   "sub": "números mistos: soma e subtração",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Para uma ligação de esgoto em um prédio público, um encanador cortou, de um tubo de 10 m, três trechos medindo 2 e 3/4 m, 1 e 5/6 m e 3 e 1/3 m. Desprezando perdas nos cortes, o comprimento de tubo que sobrou foi de",
+   "alternativas": [
+    "7 e 11/12 m",
+    "3 e 4/13 m",
+    "2 e 1/4 m",
+    "3 e 1/12 m",
+    "2 e 1/12 m"
+   ],
+   "correta": 4,
+   "explicacao": "1) Transforme os números mistos em frações impróprias (inteiro × denominador + numerador): 2 e 3/4 = 11/4; 1 e 5/6 = 11/6; 3 e 1/3 = 10/3.<br>2) Some com o mmc 12: 33/12 + 22/12 + 40/12 = 95/12 = 7 e 11/12 m usados.<br>3) Sobra: 10 − 95/12 = 120/12 − 95/12 = 25/12 = 2 e 1/12 m.<br>Atalho: some os inteiros (2 + 1 + 3 = 6) e as frações (9/12 + 10/12 + 4/12 = 23/12 = 1 e 11/12); total 7 e 11/12; falta 1/12 para 8, então sobram 2 m mais 1/12 m.<br>Distratores: 7 e 11/12 m é o que foi usado, não a sobra; 3 e 4/13 m soma numeradores e denominadores (9/13), erro proibido; 2 e 1/4 m arredonda o total para 7 e 3/4; 3 e 1/12 m faz 10 − 7 = 3 e, em vez de tirar 11/12 (pedindo emprestado 1 inteiro), acrescenta o 1/12 que falta para fechar 8."
+  }
+ ]
+}

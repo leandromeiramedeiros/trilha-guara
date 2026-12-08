@@ -1,0 +1,938 @@
+{
+ "id": "p01",
+ "materia": "pt",
+ "titulo": "Interpretação de textos",
+ "resumo": [
+  "<b>Interpretação é o maior bloco</b> da prova de Português da VUNESP: 3 a 4 das 10 questões. A resposta certa é sempre comprovada por um trecho do texto, nunca pelo que você sabe da vida real.",
+  "<b>Método</b>: leia o comando antes do texto, volte ao parágrafo indicado e confira cada pedaço da alternativa contra o texto. Uma palavra falsa derruba a alternativa inteira.",
+  "<b>“De acordo com o texto”</b> pede localizar: a correta é uma paráfrase fiel, com sinônimos, de 1 ou 2 informações do texto. Ela raramente repete as palavras do texto.",
+  "<b>“Permite concluir”</b> pede inferência: um passo curto além do texto, com pista escrita. Conclusão plausível no mundo real, mas sem apoio no texto, é extrapolação.",
+  "<b>Seis desvios dos distratores</b>: extrapolação (vai além), redução (apresenta um detalhe como se fosse a ideia central), contradição (diz o oposto), generalização (“alguns” vira “todos”; “apenas”, “sempre”, “nunca”), inversão de causa e consequência, meia verdade (começo certo, final falso).",
+  "<b>Ponto de vista do autor</b>: a tese costuma estar no último ou no penúltimo parágrafo. Opinião de entrevistado ou especialista (“segundo”, “para”, aspas) não é opinião do autor.",
+  "<b>Tira</b>: o humor nasce da quebra de expectativa no último quadro; leia fala e desenho juntos. Os erros típicos são a leitura literal e o sentimento errado atribuído ao personagem.",
+  "<b>Pressuposto</b> vem de uma palavra da frase (“parou de”, “voltou a”, “ainda”, “também”) e resiste à negação; <b>subentendido</b> depende do contexto, e quem fala pode negá-lo.",
+  "<b>Coesão referencial</b>: na questão “a expressão destacada diz respeito a...”, troque o pronome pelo candidato e releia; gênero e número precisam bater. Anáfora retoma o que veio antes; catáfora anuncia o que vem depois.",
+  "<b>Tipo × gênero</b>: tipos são 5 modos de organizar o texto (narrativo, descritivo, dissertativo-argumentativo, expositivo, injuntivo); gêneros são os formatos concretos (crônica, artigo de opinião, reportagem, conto, poema, tirinha). <b>Denotação</b> é sentido literal; <b>conotação</b> é sentido figurado."
+ ],
+ "normas": [],
+ "licoes": [
+  {
+   "id": "p01-l1",
+   "titulo": "“De acordo com o texto”: paráfrase e armadilhas",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "A resposta está no texto, não na sua cabeça",
+     "html": "<p><b>Caso:</b> o texto diz “a prefeitura retomou a obra da ponte em março”. Uma alternativa afirma: “a obra tinha parado por falta de verba”.</p><p>Você, engenheiro, sabe que obra pública costuma parar por isso. Marca. <b>Erra.</b> O texto não deu o motivo.</p><div class=\"callout\">Interpretação vale <b>3 a 4 das 10 questões</b> de Português. Regra de ouro: só é certo o que um trecho do texto comprova.</div>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Método em 3 passos",
+     "html": "<svg viewBox=\"0 0 320 64\"><rect x=\"4\" y=\"8\" width=\"88\" height=\"48\" rx=\"6\" fill=\"none\" stroke=\"currentColor\"/><text x=\"48\" y=\"28\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">1</text><text x=\"48\" y=\"46\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Comando</text><line x1=\"94\" y1=\"32\" x2=\"110\" y2=\"32\" stroke=\"currentColor\"/><polygon points=\"110,27 118,32 110,37\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"120\" y=\"8\" width=\"88\" height=\"48\" rx=\"6\" fill=\"none\" stroke=\"currentColor\"/><text x=\"164\" y=\"28\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">2</text><text x=\"164\" y=\"46\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Texto</text><line x1=\"210\" y1=\"32\" x2=\"226\" y2=\"32\" stroke=\"currentColor\"/><polygon points=\"226,27 234,32 226,37\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"236\" y=\"8\" width=\"80\" height=\"48\" rx=\"6\" fill=\"none\" stroke=\"currentColor\"/><text x=\"276\" y=\"28\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">3</text><text x=\"276\" y=\"46\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Conferir</text></svg><ol><li><b>Comando primeiro.</b> Leia o enunciado antes do texto: você já lê sabendo o que procurar.</li><li><b>Volte ao texto.</b> Vá ao parágrafo que o enunciado indica e releia o trecho.</li><li><b>Confira pedaço por pedaço.</b> Uma única palavra falsa derruba a alternativa inteira.</li></ol><p>A correta é uma <b>paráfrase</b>: a mesma informação, dita com outras palavras.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Texto: “Nos últimos dez anos, o número de ciclistas na cidade dobrou, mas a malha de ciclovias cresceu pouco.”<br>De acordo com o texto, é correto afirmar que",
+     "alternativas": [
+      "a cidade deixou de construir ciclovias.",
+      "a expansão das ciclovias não acompanhou o aumento de ciclistas.",
+      "o número de ciclistas dobrou porque faltam ciclovias.",
+      "todos os moradores passaram a pedalar."
+     ],
+     "correta": 1,
+     "explicacao": "A correta diz o mesmo que o texto com outras palavras: ciclistas dobraram, ciclovias cresceram pouco. “Deixou de construir” contradiz “cresceu pouco” (cresceu, ainda que pouco). “Porque faltam ciclovias” inventa uma causa. “Todos os moradores” generaliza: o texto só fala do número de ciclistas."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Quatro desvios clássicos",
+     "html": "<p>Toda alternativa errada de interpretação é uma paráfrase com <b>um desvio</b>. Aprenda a dar nome a ele.</p><table><thead><tr><th>Desvio</th><th>O que a alternativa faz</th></tr></thead><tbody><tr><td><b>Extrapolação</b></td><td>vai além: inventa causa, finalidade ou consequência</td></tr><tr><td><b>Redução</b></td><td>pega um detalhe verdadeiro e trata como o todo</td></tr><tr><td><b>Contradição</b></td><td>diz o oposto do texto</td></tr><tr><td><b>Generalização</b></td><td>troca “alguns” por “todos”; põe “apenas”, “sempre”, “nunca”</td></tr></tbody></table><p>Mnemônico: <b>além, aquém, contra, todos</b>.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Texto: “Alguns bairros da zona norte receberam asfalto novo neste ano.”<br>A alternativa “A zona norte foi inteiramente asfaltada neste ano” comete qual desvio?",
+     "alternativas": [
+      "Redução",
+      "Generalização",
+      "Contradição",
+      "Inversão de causa e consequência"
+     ],
+     "correta": 1,
+     "explicacao": "“Alguns bairros” virou “inteiramente”: o alcance foi ampliado do parcial para o total. É generalização. Não é contradição, porque a alternativa não nega o asfalto novo; ela exagera o alcance. Redução seria apresentar um detalhe do texto como se fosse a ideia central. E não há relação de causa na frase."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Mais dois: inversão e meia verdade",
+     "html": "<p><b>Inversão:</b> troca causa e efeito. Texto: “Como o trânsito piorou, muita gente passou a usar o metrô.” Isca: “O trânsito piorou porque muita gente passou a usar o metrô.”</p><p><b>Meia verdade:</b> a alternativa começa fiel ao texto e termina falsa.</p><svg viewBox=\"0 0 320 80\"><text x=\"160\" y=\"13\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">mas · pois · por isso</text><rect x=\"4\" y=\"22\" width=\"156\" height=\"34\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"160\" y=\"22\" width=\"156\" height=\"34\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"5 4\"/><line x1=\"160\" y1=\"17\" x2=\"160\" y2=\"61\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"82\" y=\"44\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">começo certo</text><text x=\"238\" y=\"44\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">final falso</text><text x=\"82\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">confere com o texto</text><text x=\"238\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">aqui mora o erro</text></svg><div class=\"callout\">Leia a alternativa <b>até o fim</b>. O erro costuma vir depois de “mas”, “pois” ou “por isso”.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Texto: “A campanha de vacinação atingiu 70% das crianças; entre os idosos, a adesão foi menor.”<br>Avalie a alternativa: “A campanha atingiu 70% das crianças, pois os idosos se recusaram a tomar a vacina.”",
+     "alternativas": [
+      "Está correta: repete o dado do texto.",
+      "É meia verdade: o dado inicial confere, mas a explicação final foi inventada.",
+      "É generalização: troca “crianças” por “toda a população”.",
+      "É inversão: troca a ordem entre crianças e idosos."
+     ],
+     "correta": 1,
+     "explicacao": "A primeira metade confere: 70% das crianças. Depois do “pois” vem o erro: o texto só diz que a adesão dos idosos foi menor; não fala em recusa nem liga uma coisa à outra. Quem lê só o começo marca como correta. A alternativa não generaliza (mantém “crianças”) nem troca os grupos."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra",
+     "html": "<ul><li>Comando quase sempre <b>afirmativo</b> (“é correto afirmar que”). Nas 17 provas analisadas não apareceu “exceto” nem “incorreta”.</li><li>A correta é <b>paráfrase com sinônimos</b>, e às vezes traz palavra culta para afastar você: “auspicioso” (promissor), “rechaçar” (rejeitar).</li><li><b>Número com outro dono:</b> o percentual é real, mas aplicado a outro grupo.</li><li><b>Verdade fora da pergunta:</b> está no texto, mas em outro parágrafo ou sobre outro personagem.</li><li>Palavras-alarme: “apenas”, “único”, “sempre”, “nunca”, “todos”.</li><li><b>Reescrita:</b> “a frase mantém o sentido em...” Confira se a versão nova diz o mesmo; um “sempre”, um “apenas” ou um conectivo de outro valor muda tudo.</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "p01-l2",
+   "titulo": "Inferência e ponto de vista do autor",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "O texto disse ou deixou concluir?",
+     "html": "<p>Você já procurou no texto uma frase que não estava lá? O comando pedia outra coisa. Três comandos, três tarefas:</p><table><thead><tr><th>Comando</th><th>Tarefa</th></tr></thead><tbody><tr><td>“De acordo com o texto...”</td><td><b>Localizar</b> o trecho e reconhecer a paráfrase</td></tr><tr><td>“As informações permitem concluir...”</td><td><b>Inferir</b>: um passo curto além do que está escrito</td></tr><tr><td>“O autor defende...”</td><td>Achar a <b>tese</b>: a opinião de quem assina</td></tr></tbody></table>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Inferência: um passo, não um salto",
+     "html": "<svg viewBox=\"0 0 320 76\"><rect x=\"4\" y=\"8\" width=\"92\" height=\"60\" rx=\"6\" fill=\"none\" stroke=\"currentColor\"/><text x=\"50\" y=\"30\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" font-weight=\"bold\">Dito</text><text x=\"50\" y=\"50\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">está escrito</text><line x1=\"97\" y1=\"38\" x2=\"106\" y2=\"38\" stroke=\"currentColor\"/><polygon points=\"106,33 113,38 106,43\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"114\" y=\"8\" width=\"92\" height=\"60\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" font-weight=\"bold\">Inferência</text><text x=\"160\" y=\"43\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">1 passo,</text><text x=\"160\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">com pista</text><line x1=\"207\" y1=\"38\" x2=\"216\" y2=\"38\" stroke=\"currentColor\" stroke-dasharray=\"3 3\"/><polygon points=\"216,33 223,38 216,43\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"224\" y=\"8\" width=\"92\" height=\"60\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"5 4\"/><text x=\"270\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" font-weight=\"bold\">Extrapolação</text><text x=\"270\" y=\"43\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">salto,</text><text x=\"270\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">sem pista</text></svg><p>Texto: “A prefeitura <b>retomou</b> a obra da ponte.”</p><ul><li><b>Inferência:</b> a obra estava parada. A pista é a palavra “retomou”.</li><li><b>Extrapolação:</b> a obra parou por falta de verba. Nenhuma palavra do texto sustenta isso.</li></ul><div class=\"callout\">Teste: aponte a palavra do texto que autoriza a conclusão. Não achou? É salto.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Texto: “Pela primeira vez em cinco anos, a biblioteca do bairro abriu em um sábado.”<br>As informações do texto permitem concluir que",
+     "alternativas": [
+      "a biblioteca passará a abrir todos os dias.",
+      "nos cinco anos anteriores, a biblioteca não abriu aos sábados.",
+      "a prefeitura contratou novos funcionários.",
+      "os moradores pediram a abertura aos sábados."
+     ],
+     "correta": 1,
+     "explicacao": "A pista é “pela primeira vez em cinco anos”: se foi a primeira vez, nesse período ela não abriu aos sábados. É um passo curto. As outras são plausíveis na vida real (contratação, pedido de moradores, abrir todos os dias), mas nenhuma palavra do texto as sustenta: são extrapolações."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Onde mora a tese",
+     "html": "<p><b>Tese</b> é a opinião que o texto inteiro defende. Em editorial e artigo de opinião, ela costuma aparecer no <b>último ou no penúltimo parágrafo</b>, depois dos dados e dos exemplos.</p><svg viewBox=\"0 0 320 92\"><text x=\"84\" y=\"17\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\">1º parágrafo</text><rect x=\"92\" y=\"6\" width=\"110\" height=\"14\" fill=\"none\" stroke=\"currentColor\"/><text x=\"210\" y=\"17\" text-anchor=\"start\" font-size=\"11\" fill=\"currentColor\">apoio: dados</text><text x=\"84\" y=\"39\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\">2º parágrafo</text><rect x=\"92\" y=\"28\" width=\"110\" height=\"14\" fill=\"none\" stroke=\"currentColor\"/><text x=\"210\" y=\"39\" text-anchor=\"start\" font-size=\"11\" fill=\"currentColor\">apoio: exemplos</text><text x=\"84\" y=\"61\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\">penúltimo</text><rect x=\"92\" y=\"50\" width=\"110\" height=\"14\" fill=\"currentColor\" stroke=\"currentColor\" fill-opacity=\"0.35\"/><text x=\"84\" y=\"83\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\">último</text><rect x=\"92\" y=\"72\" width=\"110\" height=\"14\" fill=\"currentColor\" stroke=\"currentColor\" fill-opacity=\"0.35\"/><polyline points=\"206,52 212,52 212,84 206,84\" fill=\"none\" stroke=\"currentColor\"/><text x=\"218\" y=\"72\" text-anchor=\"start\" font-size=\"12\" fill=\"currentColor\" font-weight=\"bold\">tese (em geral)</text></svg><p>Dado, exemplo e história são <b>apoio</b>. Julgamento sobre o que deve ser feito é <b>tese</b>. Pergunte: “o que o autor quer que eu pense ao terminar de ler?”</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Quem está falando?",
+     "html": "<table><thead><tr><th>Voz</th><th>Pista no texto</th></tr></thead><tbody><tr><td><b>Autor</b></td><td>afirma direto, sem atribuir a ninguém</td></tr><tr><td><b>Terceiro</b></td><td>“segundo”, “para”, “de acordo com”, aspas</td></tr><tr><td><b>Autor falando com o leitor</b></td><td>“você”, imperativo (“repare”), “nós” que inclui quem lê</td></tr></tbody></table><div class=\"callout\">Opinião de entrevistado ou especialista <b>não</b> é opinião do autor. Ele pode citar alguém justamente para discordar.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Texto: “Para os comerciantes da rua, o novo corredor de ônibus é um desastre. Os números, porém, mostram o contrário: as vendas cresceram.”<br>Do ponto de vista do autor, o corredor de ônibus",
+     "alternativas": [
+      "é um desastre para o comércio da rua.",
+      "não prejudicou as vendas, ao contrário do que dizem os comerciantes.",
+      "deveria ser desativado pela prefeitura.",
+      "beneficiou todos os moradores da cidade."
+     ],
+     "correta": 1,
+     "explicacao": "“Para os comerciantes” marca voz de terceiro: o “desastre” é opinião deles. O autor fala na frase seguinte, sem atribuir a ninguém: os números mostram o contrário. “Deveria ser desativado” é a tese oposta, e “todos os moradores” generaliza: o texto só trata das vendas da rua."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Em qual destes trechos de crônica o autor se dirige diretamente ao leitor?",
+     "alternativas": [
+      "“Eu nunca gostei de acordar cedo.”",
+      "“Repare como a cidade muda quando chove.”",
+      "“— Você vem ou não vem? — gritou o motorista.”",
+      "“Meu avô dizia que a pressa é inimiga da perfeição.”"
+     ],
+     "correta": 1,
+     "explicacao": "“Repare” é imperativo: uma ordem ou convite feito a quem lê. No trecho do motorista, o “você” é fala de personagem dirigida a outro personagem, não ao leitor. Os trechos com “eu” e “meu avô” estão na primeira pessoa do singular: o cronista fala de si, sem chamar o leitor."
+    },
+    {
+     "t": "dica",
+     "titulo": "Olho na banca: o tom do autor",
+     "html": "<p>A VUNESP também troca o <b>tom</b>:</p><ul><li><b>Ironia lida como elogio.</b> Ironia é dizer o contrário do que se pensa: “Que pontualidade! Só três horas de atraso.” Alternativa que diz que o autor “elogia” está errada.</li><li><b>Ponderado virando radical.</b> O autor aponta falhas e a alternativa diz que ele “condena totalmente”.</li><li>Em “o autor defende...”, os dois distratores fixos são a <b>tese oposta</b> e a <b>opinião de um terceiro</b> citado no texto.</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "p01-l3",
+   "titulo": "Tira: humor e o que fica implícito",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Por que a tira tem graça?",
+     "html": "<p>A tira aparece na maioria das provas da VUNESP, e a pergunta é quase sempre a mesma: <b>de onde vem o humor?</b></p><svg viewBox=\"0 0 320 90\"><rect x=\"4\" y=\"6\" width=\"100\" height=\"60\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"110\" y=\"6\" width=\"100\" height=\"60\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"216\" y=\"6\" width=\"100\" height=\"60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"14,56 94,42\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"120,42 200,22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"226,22 250,22 264,56 306,56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"54\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">expectativa</text><text x=\"168\" y=\"56\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">cresce</text><text x=\"288\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">quebra</text><text x=\"54\" y=\"82\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">quadro 1</text><text x=\"160\" y=\"82\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">quadro 2</text><text x=\"266\" y=\"82\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">último quadro</text></svg><p>Resposta-padrão: da <b>quebra de expectativa no último quadro</b>. Os primeiros quadros fazem você esperar uma coisa; o último entrega outra.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Leia a fala e o desenho",
+     "html": "<p><b>Tira descrita.</b> Quadro 1: o menino anuncia à mãe: “Decidi estudar o dia inteiro!”. Quadro 2: a mãe sorri, orgulhosa. Quadro 3: ele deita no sofá e completa: “Amanhã.”</p><ol><li><b>Expectativa:</b> ele vai estudar agora.</li><li><b>Quebra:</b> “amanhã” adia tudo.</li><li><b>Desenho:</b> o sorriso da mãe e o sofá contam metade da história.</li></ol><div class=\"callout\">O desenho pode confirmar ou desmentir a fala. Leia os dois.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Na tira do menino que promete estudar e completa “Amanhã”, o efeito de humor decorre",
+     "alternativas": [
+      "do orgulho que a mãe sente do filho.",
+      "do fato de o menino ser obrigado a estudar.",
+      "da palavra final, que contraria a dedicação anunciada no primeiro quadro.",
+      "da raiva do menino diante da cobrança da mãe."
+     ],
+     "correta": 2,
+     "explicacao": "O humor está na quebra: “Amanhã” desfaz a expectativa criada pelo anúncio do primeiro quadro. O orgulho da mãe existe, mas é o que monta a expectativa, não o que faz rir. Ninguém obriga o menino a nada e não há raiva nem cobrança: são sentimentos e fatos que a tira não mostra."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Pressuposto × subentendido",
+     "html": "<table><thead><tr><th></th><th>Pressuposto</th><th>Subentendido</th></tr></thead><tbody><tr><td>Vem</td><td>de uma <b>palavra</b> da frase</td><td>do <b>contexto</b></td></tr><tr><td>Dá para negar?</td><td>não: está embutido</td><td>sim: “eu não disse isso”</td></tr></tbody></table><p>“Ana <b>parou de</b> fumar.” Pressuposto: ela fumava.</p><p>“Está frio aqui, não?” Subentendido possível: feche a janela.</p><p>Palavras que carregam pressuposto: <b>parou de, voltou a, continua, ainda, já, também</b>.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "“O empreiteiro voltou a atrasar a entrega.”<br>A frase deixa pressuposto que o empreiteiro",
+     "alternativas": [
+      "vai perder o contrato.",
+      "já tinha atrasado a entrega antes.",
+      "nunca cumpre os prazos.",
+      "atrasou por falta de material."
+     ],
+     "correta": 1,
+     "explicacao": "“Voltou a” carrega o pressuposto de que o fato já aconteceu antes. Teste da negação: “O empreiteiro não voltou a atrasar a entrega” continua indicando que ele já atrasou uma vez. Perder o contrato e falta de material são extrapolações; “nunca cumpre” generaliza a partir de dois atrasos."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Literal × figurado",
+     "html": "<table><thead><tr><th>Denotação</th><th>Conotação</th></tr></thead><tbody><tr><td>sentido <b>literal</b>, de dicionário</td><td>sentido <b>figurado</b>, depende do contexto</td></tr><tr><td>“O muro de <b>pedra</b> caiu.”</td><td>“Ele tem coração de <b>pedra</b>.”</td></tr><tr><td>notícia, manual, bula</td><td>poema, crônica, tira, propaganda</td></tr></tbody></table><p>Muita tira faz graça com isso: um personagem fala em sentido figurado e o outro entende <b>ao pé da letra</b>.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Tira descrita. Quadro 1: o chefe diz ao estagiário: “Preciso que você quebre um galho para mim.” Quadro 2: o estagiário aparece no jardim, com um galho partido nas mãos.<br>O humor decorre de o estagiário",
+     "alternativas": [
+      "desobedecer ao chefe de propósito.",
+      "tomar em sentido literal uma expressão usada em sentido figurado.",
+      "demonstrar raiva do pedido do chefe.",
+      "usar uma expressão figurada que o chefe não entende."
+     ],
+     "correta": 1,
+     "explicacao": "“Quebrar um galho” é expressão figurada: fazer um favor. O estagiário entende ao pé da letra e quebra um galho de verdade; a graça vem desse choque entre conotação e denotação. Ele não desobedece nem sente raiva (sentimento errado), e quem usa a expressão figurada é o chefe, não ele."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra a tira",
+     "html": "<ul><li>Distrator mais comum: <b>leitura literal</b> da fala, ignorando a quebra do último quadro.</li><li>Segundo mais comum: <b>sentimento errado</b> do personagem (raiva onde há esperteza, tristeza onde há ironia).</li><li>“A fala deixa subentendido que...”: a correta é o que a fala <b>pressupõe</b>. As iscas trazem o contrário ou algo que a fala diz com todas as letras. Aqui a banca usa “subentendido” no sentido amplo de “implícito”.</li><li>As alternativas podem ter <b>uma palavra só</b> (“preguiça”, “vaidade”, “desconfiança”). Dê nome à atitude do personagem antes de ler as opções.</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "p01-l4",
+   "titulo": "Referência, parágrafos, título e gêneros",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "“Ele” quem?",
+     "html": "<p>“O engenheiro avisou o mestre de obras de que <b>ele</b> estava atrasado.” Quem estava atrasado? Não dá para saber: a frase é ambígua.</p><p>Texto bem escrito amarra cada pronome a um termo. Isso é <b>coesão referencial</b>, e a VUNESP pergunta: “a expressão destacada diz respeito a...”.</p><div class=\"callout\"><b>Método:</b> troque o pronome pelo candidato e releia. Gênero e número têm de bater: “elas” não retoma “o projeto”.</div>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Para trás ou para a frente",
+     "html": "<svg viewBox=\"0 0 320 144\"><text x=\"60\" y=\"44\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">a ponte</text><text x=\"145\" y=\"44\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">...</text><text x=\"230\" y=\"44\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">ela</text><path d=\"M230 30 Q145 0 64 28\" fill=\"none\" stroke=\"currentColor\"/><polygon points=\"56,32 68,24 69,34\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"160\" y=\"64\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">ANÁFORA: retoma o que veio antes</text><text x=\"60\" y=\"118\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">isto</text><text x=\"110\" y=\"118\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">:</text><text x=\"230\" y=\"118\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">capacete e botas</text><path d=\"M60 104 Q145 74 226 102\" fill=\"none\" stroke=\"currentColor\"/><polygon points=\"234,106 222,98 221,108\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"160\" y=\"138\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">CATÁFORA: anuncia o que vem depois</text></svg><ul><li><b>Anáfora:</b> “A <b>ponte</b> foi interditada. <b>Ela</b> passará por reforma.”</li><li><b>Catáfora:</b> “Na obra, exijo <b>isto</b>: <b>capacete e botas</b>.”</li></ul><p>Também retomam: sinônimos e nomes gerais (“a ponte” vira “a estrutura”) e a dupla <b>este</b> (o termo mais próximo) × <b>aquele</b> (o mais distante).</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "“Os fiscais vistoriaram as casas da encosta e condenaram duas. <b>Estas</b> serão demolidas.”<br>O termo destacado diz respeito",
+     "alternativas": [
+      "aos fiscais.",
+      "a todas as casas da encosta.",
+      "às duas casas condenadas.",
+      "à encosta."
+     ],
+     "correta": 2,
+     "explicacao": "Troque e releia: “As duas casas condenadas serão demolidas” mantém o sentido. “Estas” é feminino plural, o que elimina “os fiscais” e “a encosta”. A isca forte é “todas as casas da encosta”: é o substantivo próximo, mas o texto só condena duas; ler assim é generalizar."
+    },
+    {
+     "t": "conceito",
+     "titulo": "O que cada parágrafo faz",
+     "html": "<p>Comando: “No 2º parágrafo, o autor...”. A resposta é a <b>função</b> do parágrafo.</p><table><thead><tr><th>Função</th><th>Pista</th></tr></thead><tbody><tr><td>Apresenta ou define</td><td>abre o tema</td></tr><tr><td>Exemplifica</td><td>“por exemplo”, um caso, uma história</td></tr><tr><td>Compara ou contrapõe</td><td>“já”, “enquanto”, “por outro lado”</td></tr><tr><td>Conclui</td><td>“portanto”, “em suma”</td></tr></tbody></table><p><b>Título adequado</b> resume o texto <b>inteiro</b>. Iscas: título que cobre só um parágrafo ou que exagera.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um texto tem 3 parágrafos: o 1º conta que o autor ficou duas horas preso num ônibus; o 2º traz dados sobre o tempo gasto no trânsito das capitais; o 3º defende mais corredores exclusivos.<br>Um título adequado para o texto é",
+     "alternativas": [
+      "“Duas horas dentro de um ônibus”",
+      "“O fim definitivo dos congestionamentos”",
+      "“Tempo perdido no trânsito e uma saída possível”",
+      "“Os números do transporte nas capitais”"
+     ],
+     "correta": 2,
+     "explicacao": "O título certo cobre o texto inteiro: o problema (tempo perdido, parágrafos 1 e 2) e a proposta (corredores, parágrafo 3). “Duas horas dentro de um ônibus” cobre só o 1º parágrafo e “Os números...” só o 2º: redução. “O fim definitivo” exagera: o autor defende uma medida, não promete acabar com o problema."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Tipo × gênero",
+     "html": "<table><thead><tr><th>Tipo</th><th>O que faz</th><th>Pista</th></tr></thead><tbody><tr><td>Narrativo</td><td>conta fatos</td><td>personagens, tempo, ações</td></tr><tr><td>Descritivo</td><td>caracteriza</td><td>adjetivos</td></tr><tr><td>Dissertativo-argumentativo</td><td>defende opinião</td><td>tese e argumentos</td></tr><tr><td>Expositivo</td><td>explica, informa</td><td>sem defender opinião</td></tr><tr><td>Injuntivo</td><td>instrui</td><td>imperativo</td></tr></tbody></table><p><b>Gênero</b> é o formato concreto: crônica, conto, artigo de opinião, reportagem, poema, tirinha. Um mesmo gênero pode misturar tipos.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "“Antes de subir no andaime, vista o cinto de segurança. Confira as travas e só então comece o serviço.”<br>O tipo textual predominante e a finalidade do trecho são",
+     "alternativas": [
+      "narrativo: contar um fato ocorrido na obra.",
+      "descritivo: caracterizar o andaime.",
+      "injuntivo: orientar o leitor sobre como agir.",
+      "dissertativo-argumentativo: defender uma opinião."
+     ],
+     "correta": 2,
+     "explicacao": "“Vista”, “confira” e “comece” são verbos no imperativo: o trecho dá instruções, marca do tipo injuntivo, e sua finalidade é orientar. Não há personagens nem sequência de fatos passados (narrativo), nem lista de características do andaime (descritivo), nem tese com argumentos (dissertativo-argumentativo)."
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar",
+     "html": "<ol><li>Só vale o que o texto <b>comprova</b>.</li><li>Comando, texto, conferir pedaço por pedaço.</li><li>Desvios: <b>além</b> (extrapolação), <b>aquém</b> (redução), <b>contra</b> (contradição), <b>todos</b> (generalização), <b>inversão</b> e <b>meia verdade</b>.</li><li>Inferência: um passo com pista. Tese: fim do texto. Terceiro não é autor.</li><li>Tira: quebra de expectativa no último quadro; fala mais desenho.</li><li>Pronome: troque pelo candidato e releia.</li></ol><div class=\"callout\">A VUNESP quase não cobra a teoria pela teoria. Cobra a finalidade do texto (instruir, informar, defender) e que você <b>use</b> essas ideias para ler. Saber os nomes dos tipos ajuda a eliminar alternativas.</div>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "p01-f1",
+   "frente": "Qual é a diferença entre extrapolação e redução?",
+   "verso": "Extrapolação vai <b>além</b> do texto: inventa causa, finalidade ou consequência. Redução fica <b>aquém</b>: toma um detalhe verdadeiro como se fosse o texto todo."
+  },
+  {
+   "id": "p01-f2",
+   "frente": "Que palavras acendem o alarme de generalização numa alternativa?",
+   "verso": "“Todos”, “sempre”, “nunca”, “apenas”, “único”, e também “a maioria” quando o texto diz “alguns” ou “parte”."
+  },
+  {
+   "id": "p01-f3",
+   "frente": "O que é a alternativa “meia verdade”?",
+   "verso": "Começo fiel ao texto, final falso. O erro costuma vir depois de “mas”, “pois” ou “por isso”. Leia a alternativa até o fim."
+  },
+  {
+   "id": "p01-f4",
+   "frente": "“De acordo com o texto” × “permite concluir”: o que cada comando pede?",
+   "verso": "O primeiro pede <b>localizar</b>: a correta é paráfrase fiel de um trecho. O segundo pede <b>inferir</b>: um passo curto além do texto, com pista escrita."
+  },
+  {
+   "id": "p01-f5",
+   "frente": "Como separar inferência de extrapolação?",
+   "verso": "Aponte a palavra do texto que autoriza a conclusão. Se existe, é inferência. Se a conclusão só é plausível na vida real, é extrapolação."
+  },
+  {
+   "id": "p01-f6",
+   "frente": "Onde costuma estar a tese em editorial ou artigo de opinião, e qual é a armadilha?",
+   "verso": "No último ou no penúltimo parágrafo. Armadilha: tomar como do autor a opinião de um terceiro citado (“segundo”, “para”, aspas)."
+  },
+  {
+   "id": "p01-f7",
+   "frente": "De onde vem o humor de uma tira?",
+   "verso": "Da <b>quebra de expectativa no último quadro</b>, lendo fala e desenho juntos. Erros típicos: leitura literal e sentimento errado do personagem."
+  },
+  {
+   "id": "p01-f8",
+   "frente": "Pressuposto × subentendido: qual é a diferença?",
+   "verso": "Pressuposto vem de uma palavra da frase (“parou de”, “voltou a”, “ainda”) e resiste à negação. Subentendido depende do contexto, e quem fala pode negá-lo."
+  },
+  {
+   "id": "p01-f9",
+   "frente": "Como descobrir a que termo um pronome se refere?",
+   "verso": "Troque o pronome pelo candidato e releia: o sentido tem de se manter, e gênero e número têm de bater. Anáfora retoma o que veio antes; catáfora anuncia o que vem depois."
+  },
+  {
+   "id": "p01-f10",
+   "frente": "Como reconhecer o trecho em que o autor se dirige ao leitor?",
+   "verso": "Segunda pessoa (“você”), imperativo (“repare”, “pense”) ou “nós” que inclui quem lê. “Eu” e fala de personagem não contam."
+  },
+  {
+   "id": "p01-f11",
+   "frente": "Como ler um poema em questão de interpretação?",
+   "verso": "Leia verso a verso procurando o sentido <b>figurado</b> (conotação): o poema raramente fala só ao pé da letra. A resposta continua presa ao texto: aponte o verso que a comprova."
+  },
+  {
+   "id": "p01-f12",
+   "frente": "Comparação entre dois textos (prosa × poema): como achar o que eles têm em comum?",
+   "verso": "A correta vale para os <b>dois</b> textos. Isca típica: algo verdadeiro só para um deles (o dado da notícia, a linguagem figurada do poema)."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "p01-q1",
+   "sub": "método: o que cada comando pede",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em uma prova, a questão de interpretação traz o comando: “As informações do texto permitem concluir que…”. Esse comando pede que o candidato identifique",
+   "alternativas": [
+    "a cópia literal de uma frase do texto",
+    "uma inferência apoiada em pistas do próprio texto",
+    "a sua opinião pessoal sobre o tema tratado",
+    "uma conclusão verdadeira no mundo, mesmo ausente do texto",
+    "o resumo completo de todos os parágrafos"
+   ],
+   "correta": 1,
+   "explicacao": "“Permitem concluir” é o comando de inferência: a resposta vai um passo além do que está escrito, mas esse passo precisa ser autorizado por alguma palavra ou informação do texto. Por isso, a correta é a inferência apoiada em pistas do próprio texto. Os distratores reproduzem erros clássicos: a cópia literal é o que pede o comando “de acordo com o texto” (informação explícita), e mesmo ali a banca prefere a paráfrase; a opinião pessoal do candidato nunca é critério; a conclusão “verdadeira no mundo, mas ausente do texto” é a extrapolação, o distrator preferido da VUNESP nesse molde, porque parece sensata; o resumo de todos os parágrafos corresponde a perguntas de ideia central ou título, não de inferência. Método de prova: leia o comando antes do texto, volte ao trecho e procure a palavra que sustenta a conclusão; se não achar nenhuma, a alternativa é extrapolação.",
+   "fonte": "Perfil VUNESP de Língua Portuguesa (fontes/analise/portugues.md, §5, p01: moldes “permitem concluir” e “de acordo com o texto”)"
+  },
+  {
+   "id": "p01-q2",
+   "sub": "distrator: generalização",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Trecho: “Parte dos moradores do condomínio reclamou do barulho da obra vizinha.”<br>Assinale a conclusão autorizada pelo trecho.",
+   "alternativas": [
+    "Todos os moradores reclamaram do barulho da obra.",
+    "A obra vizinha descumpria o horário permitido.",
+    "Os moradores pediram a interdição da obra.",
+    "Houve moradores incomodados com o barulho.",
+    "Nenhum morador se incomodou com a obra vizinha."
+   ],
+   "correta": 3,
+   "explicacao": "O trecho diz que “parte dos moradores” reclamou. Logo, é seguro afirmar que houve moradores incomodados com o barulho: é uma paráfrase fiel, sem acréscimos. Cada distrator comete um desvio típico: trocar “parte” por “todos” é generalização (o quantificador foi ampliado); dizer que a obra descumpria o horário é extrapolação, porque o texto não informa por que havia barulho nem se ele era irregular; o pedido de interdição também é extrapolação, pois acrescenta uma consequência que o texto não menciona; afirmar que nenhum morador se incomodou é contradição direta. Na prova, sublinhe os quantificadores do texto (alguns, parte, a maioria, mais de um quarto) e compare-os com os da alternativa: qualquer troca por “todos”, “sempre”, “nunca” ou “apenas” costuma derrubar a opção.",
+   "fonte": "Perfil VUNESP de Língua Portuguesa (fontes/analise/portugues.md, §6: generalização e extrapolação)"
+  },
+  {
+   "id": "p01-q3",
+   "sub": "ideia central x detalhe",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Trecho: “No último ano, a cidade plantou 5 mil árvores. Nas ruas arborizadas, a calçada chega a ficar 10 °C mais fresca. Entre as medidas contra o calor urbano, nenhuma custa tão pouco quanto uma árvore.”<br>A ideia central do trecho é a de que",
+   "alternativas": [
+    "arborizar é o meio mais barato contra o calor.",
+    "a cidade plantou 5 mil árvores no último ano.",
+    "o calor urbano é causado só pela falta de árvores.",
+    "toda calçada arborizada fica 10 °C mais fresca.",
+    "as ruas sem árvores deveriam ser interditadas."
+   ],
+   "correta": 0,
+   "explicacao": "A ideia central é a afirmação que os demais dados sustentam. As duas primeiras frases trazem fatos (quantas árvores foram plantadas, quanto a calçada esfria); a terceira tira a conclusão: nenhuma medida contra o calor urbano custa tão pouco quanto a árvore, isto é, arborizar é a saída mais econômica. Os distratores: “a cidade plantou 5 mil árvores” é verdade, mas é detalhe (redução: apresenta um detalhe como se fosse a ideia central); “o calor é causado só pela falta de árvores” é extrapolação, pois o texto trata de uma forma de combater o calor, não de sua causa única; “toda calçada fica 10 °C mais fresca” é generalização, já que o texto diz “chega a ficar”, indicando um máximo, não uma regra; a interdição de ruas é extrapolação sem nenhum apoio. Dica: em ideia central, procure a frase que funciona como conclusão e pergunte se as outras servem de prova para ela.",
+   "fonte": "Perfil VUNESP de Língua Portuguesa (fontes/analise/portugues.md, §5 e §6); escopo p01: ideia central x detalhes"
+  },
+  {
+   "id": "p01-q4",
+   "sub": "distrator: troca de causa e consequência",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Trecho: “Como a ponte foi interditada, o trânsito no centro dobrou.”<br>De acordo com o trecho, é correto afirmar que",
+   "alternativas": [
+    "a ponte foi interditada por causa do trânsito intenso.",
+    "a interdição reduziu o fluxo de veículos no centro.",
+    "o aumento do trânsito decorre da interdição.",
+    "a ponte foi interditada por problemas na estrutura.",
+    "o trânsito dobrou em todas as regiões da cidade."
+   ],
+   "correta": 2,
+   "explicacao": "O “como” no início da frase introduz a causa: a ponte foi interditada (causa) e, por isso, o trânsito no centro dobrou (consequência). A correta parafraseia essa relação com “decorre de”. Os distratores: dizer que a ponte foi interditada por causa do trânsito é a inversão de causa e consequência, armadilha frequente da banca; afirmar que a interdição reduziu o fluxo contradiz “dobrou”; apontar problemas estruturais como motivo é extrapolação, porque o trecho não diz por que a ponte foi fechada, apenas que foi; dizer que o trânsito dobrou em toda a cidade é generalização, pois o texto fala só do centro. Para não cair na inversão, faça a pergunta “o que veio primeiro?”: a interdição aconteceu e o trânsito aumentou depois, como efeito.",
+   "fonte": "Perfil VUNESP de Língua Portuguesa (fontes/analise/portugues.md, §6: inversão de causa e efeito)"
+  },
+  {
+   "id": "p01-q5",
+   "sub": "inferência autorizada (pressuposto)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Trecho: “O bairro deixou de alagar depois que o córrego foi canalizado.”<br>A expressão “deixou de” permite afirmar, com segurança, que o bairro",
+   "alternativas": [
+    "nunca havia sofrido alagamentos.",
+    "alaga apenas em chuvas muito fortes.",
+    "foi o único a ter o córrego canalizado.",
+    "voltou a alagar após a canalização.",
+    "alagava antes da canalização."
+   ],
+   "correta": 4,
+   "explicacao": "Verbos que indicam mudança ou permanência de estado, como “deixar de”, “parar de”, “voltar a” e “continuar”, carregam um pressuposto: só deixa de fazer algo quem fazia antes. Assim, a frase garante que o bairro alagava antes de o córrego ser canalizado. Teste da negação: “O bairro não deixou de alagar” continua indicando que ele alagava, sinal de que essa informação é pressuposta. Os distratores: “nunca havia sofrido alagamentos” contradiz o pressuposto; “alaga apenas em chuvas fortes” contradiz “deixou de alagar” e ainda insere o restritivo “apenas”; “foi o único a ter o córrego canalizado” é extrapolação com “único”, pois o texto não compara bairros; “voltou a alagar” contradiz diretamente o trecho. Na VUNESP, inferência válida é a que aponta a palavra do texto que a autoriza; aqui, a palavra é “deixou”.",
+   "fonte": "Ducrot, O. Princípios de semântica linguística (dizer e não dizer): pressuposto e teste da negação"
+  },
+  {
+   "id": "p01-q6",
+   "sub": "opinião de terceiro x do autor",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Trecho: “Segundo o secretário de obras, o novo viaduto resolverá o congestionamento. Engenheiros de tráfego lembram, porém, que vias novas costumam atrair mais carros.”<br>É correto afirmar que o autor do trecho",
+   "alternativas": [
+    "garante que o viaduto acabará com o congestionamento.",
+    "relata uma promessa e lhe opõe uma ressalva técnica.",
+    "defende que o viaduto não deveria ser construído.",
+    "afirma que vias novas sempre pioram o trânsito.",
+    "concorda com o secretário e descarta a ressalva dos engenheiros."
+   ],
+   "correta": 1,
+   "explicacao": "O autor não fala por si: atribui a promessa ao secretário (“Segundo o secretário…”) e a ressalva aos engenheiros (“Engenheiros de tráfego lembram…”), ligando as duas vozes por “porém”, que marca oposição. Por isso, ele relata uma promessa oficial e lhe opõe uma ressalva técnica. Os distratores: “garante que o viaduto acabará com o congestionamento” atribui ao autor a opinião de um terceiro, erro que a banca explora muito; “defende que o viaduto não deveria ser construído” é extrapolação e tom errado, pois o trecho só levanta uma dúvida, sem condenar a obra; “vias novas sempre pioram o trânsito” troca “costumam” por “sempre” (generalização); “concorda com o secretário” contradiz o “porém”, que dá peso ao contraponto. Regra: o que vem depois de “segundo”, “para”, “de acordo com” ou entre aspas pertence a outra voz, não ao autor.",
+   "fonte": "Perfil VUNESP de Língua Portuguesa (fontes/analise/portugues.md, §5, tese do autor, e §6, inversão)"
+  },
+  {
+   "id": "p01-q7",
+   "sub": "tira: efeito de humor",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Tira. Quadro 1: o menino diz ao pai: “Hoje tirei a maior nota da turma!”. Quadro 2: o pai, orgulhoso, abraça o filho. Quadro 3: o menino completa: “A turma toda tirou zero. Eu tirei um.”<br>O efeito de humor decorre",
+   "alternativas": [
+    "da mentira do menino sobre a nota que recebeu.",
+    "da tristeza do menino por ter tirado nota baixa.",
+    "da injustiça do professor ao dar zero à turma.",
+    "da revelação de que a “maior nota” era baixa.",
+    "da raiva do pai diante do resultado do filho."
+   ],
+   "correta": 3,
+   "explicacao": "O humor de tira, na VUNESP, quase sempre nasce da quebra de expectativa no último quadro. Nos dois primeiros, a “maior nota da turma” leva o leitor e o pai a imaginar um ótimo desempenho; no terceiro, descobre-se que a maior nota foi um, porque todos tiraram zero. A fala era verdadeira, mas o sentido esperado se desfaz: é aí que está a graça. Os distratores: “mentira do menino” é leitura errada, pois ele de fato tirou a maior nota; “tristeza do menino” atribui ao personagem um sentimento que a tira não mostra (ele anuncia a nota com entusiasmo); “injustiça do professor” é extrapolação, já que nada indica que as notas foram injustas; “raiva do pai” contradiz o quadro 2 e inventa uma reação que não aparece. Dica: em tira, leia o último quadro primeiro e pergunte o que ele desmente nos anteriores.",
+   "fonte": "Perfil VUNESP de Língua Portuguesa (fontes/analise/portugues.md, §5, p01: tira e quebra de expectativa)"
+  },
+  {
+   "id": "p01-q8",
+   "sub": "reescrita com preservação de sentido",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Trecho: “Os moradores raramente usam a praça à noite, já que a iluminação é fraca.”<br>Assinale a reescrita que preserva o sentido original.",
+   "alternativas": [
+    "Como a iluminação é fraca, os moradores pouco usam a praça à noite.",
+    "Os moradores nunca usam a praça à noite, pois a iluminação é fraca.",
+    "Embora a iluminação seja fraca, os moradores pouco usam a praça à noite.",
+    "A iluminação é fraca porque os moradores quase não usam a praça à noite.",
+    "Se a iluminação fosse fraca, os moradores raramente usariam a praça à noite."
+   ],
+   "correta": 0,
+   "explicacao": "No original, “já que” introduz a causa (iluminação fraca) do fato principal (os moradores raramente usam a praça à noite). A reescrita correta mantém as duas ideias e a mesma relação: “como”, no início da frase, também expressa causa, e “pouco usam” equivale a “raramente usam”. Os distratores mudam o sentido de formas típicas: trocar “raramente” por “nunca” é generalização, pois o quantificador ficou absoluto; “embora” é concessivo: apresentaria a iluminação fraca como algo que deveria levar a mais uso, mas não levou, o que apaga a relação de causa do original; “a iluminação é fraca porque os moradores quase não usam” inverte causa e consequência; “se a iluminação fosse fraca” transforma em hipótese o que o original apresenta como fato. Ao comparar reescritas, confira três pontos: os quantificadores, o valor do conectivo e o modo verbal (fato x hipótese).",
+   "fonte": "Gramática normativa (Bechara, Moderna Gramática Portuguesa): conjunções causais e concessivas; perfil VUNESP §6"
+  },
+  {
+   "id": "p01-q9",
+   "sub": "finalidade do texto",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um folheto da prefeitura diz: “Não deixe água parada em pratos de vasos. Tampe a caixa-d’água. Denuncie terrenos com entulho à vigilância sanitária.”<br>A finalidade principal desse texto é",
+   "alternativas": [
+    "narrar a evolução de uma epidemia na cidade.",
+    "defender uma tese sobre a gestão municipal.",
+    "orientar a população sobre medidas de prevenção.",
+    "descrever as características do mosquito transmissor.",
+    "divulgar dados sobre os casos de dengue."
+   ],
+   "correta": 2,
+   "explicacao": "A finalidade de um texto se reconhece pela sua organização. O folheto é formado por verbos no imperativo (“não deixe”, “tampe”, “denuncie”), que dão instruções ao leitor: seu objetivo é orientar a população a adotar medidas de prevenção. Os distratores atribuem ao texto finalidades de outros gêneros: narrar a evolução de uma epidemia seria próprio de uma reportagem, com fatos em sequência no tempo; defender uma tese seria próprio de um artigo de opinião, com argumentos; descrever o mosquito exigiria características físicas, que o folheto não traz; divulgar dados exigiria números, também ausentes. Note ainda que “dengue” e “mosquito” nem aparecem no texto: são extrapolações a partir do conhecimento de mundo do leitor. Quando a banca pergunta a finalidade, observe a forma dos verbos e o que o texto pede ou oferece ao leitor.",
+   "fonte": "Marcuschi, “Gêneros textuais: definição e funcionalidade” (tipo injuntivo); perfil VUNESP §6 (extrapolação)"
+  },
+  {
+   "id": "p01-q10",
+   "sub": "ponto de vista do autor (tese)",
+   "dif": 2,
+   "calc": "papel",
+   "texto": "p01-t1",
+   "enunciado": "De acordo com o texto, o autor defende que",
+   "alternativas": [
+    "o uso excessivo do celular se resolve com disciplina individual.",
+    "o celular deve ser proibido em escolas e empresas do país.",
+    "os conselhos para desligar avisos do celular são inúteis.",
+    "as empresas de aplicativos devem ser punidas pelo seu lucro.",
+    "a atenção requer regras coletivas, e não só esforço pessoal."
+   ],
+   "correta": 4,
+   "explicacao": "A tese do autor aparece no último parágrafo, como é comum: “a atenção deveria ser tratada como […] um bem comum, que merece regras”, porque “certas batalhas não se vencem sozinho”. No terceiro parágrafo, ele já havia dito que o conselho individual é “útil, mas insuficiente”. Logo, defende regras coletivas que complementem o esforço pessoal. Os distratores: a solução pela disciplina individual é a opinião da psicóloga citada no segundo parágrafo, não a do autor (opinião de terceiro atribuída ao autor); “proibido em escolas e empresas do país” exagera, pois o texto cita restrições em sala e limites de horário como exemplos, não uma proibição geral (tom errado); chamar os conselhos de “inúteis” contradiz “útil”; punir empresas pelo lucro é extrapolação, já que o texto fala em limitar recursos feitos para viciar, não em punir lucros.",
+   "fonte": "Perfil VUNESP de Língua Portuguesa (fontes/analise/portugues.md, §5: tese no último parágrafo; §6: inversão e tom errado)"
+  },
+  {
+   "id": "p01-q11",
+   "sub": "informação explícita (paráfrase)",
+   "dif": 2,
+   "calc": "papel",
+   "texto": "p01-t1",
+   "enunciado": "De acordo com o texto, é correto afirmar que",
+   "alternativas": [
+    "a distração é um fenômeno surgido com os celulares.",
+    "os trabalhadores pesquisados olham o celular várias vezes por hora.",
+    "todos os trabalhadores do país consultam o celular a cada doze minutos.",
+    "a pesquisa concluiu que a distração é causada pelos aplicativos.",
+    "a maioria das pessoas vence a distração com força de vontade."
+   ],
+   "correta": 1,
+   "explicacao": "O segundo parágrafo informa que os 2.000 trabalhadores pesquisados consultam o celular, em média, a cada doze minutos no expediente. Como uma hora tem 60 minutos, isso dá cerca de cinco consultas por hora: “várias vezes por hora” é paráfrase fiel. Os distratores: dizer que a distração surgiu com os celulares contradiz “Não há nada de novo em se distrair”; “todos os trabalhadores do país” generaliza um dado que vale para os 2.000 pesquisados (número aplicado a outro referente); atribuir à pesquisa a conclusão de que os aplicativos causam a distração é inversão de vozes, pois essa ideia é do autor, enquanto a responsável pela pesquisa vê o problema como individual; “a maioria vence com força de vontade” contradiz o terceiro parágrafo: “Algumas pessoas conseguem; a maioria se cansa”. Em “de acordo com o texto”, procure a alternativa que diga o mesmo com outras palavras, sem acrescentar nem ampliar nada.",
+   "fonte": "Perfil VUNESP de Língua Portuguesa (fontes/analise/portugues.md, §6: generalização, número distorcido, inversão)"
+  },
+  {
+   "id": "p01-q12",
+   "sub": "relação entre parágrafos",
+   "dif": 3,
+   "calc": "papel",
+   "texto": "p01-t1",
+   "enunciado": "Em relação ao parágrafo anterior, o terceiro parágrafo do texto",
+   "alternativas": [
+    "apresenta dados de pesquisa que confirmam a tese do autor.",
+    "propõe medidas concretas para proteger a atenção coletiva.",
+    "descreve uma cena do cotidiano para introduzir o tema.",
+    "relativiza a solução citada, valendo-se de uma comparação.",
+    "rejeita por completo o conselho da psicóloga, tido como inútil."
+   ],
+   "correta": 3,
+   "explicacao": "O segundo parágrafo traz a pesquisa e a solução proposta pela psicóloga (disciplina individual). O terceiro abre com “O conselho é útil, mas insuficiente”: reconhece o valor da solução e, ao mesmo tempo, limita seu alcance, isto é, a relativiza. Para isso, usa uma comparação: pedir força de vontade contra equipes de engenheiros “é como pedir a um nadador que vença a correnteza”. Os distratores descrevem a função de outros parágrafos: os dados de pesquisa estão no segundo; as medidas concretas (escolas, empresas, leis) estão no quarto; a cena da sala de espera abre o primeiro. “Rejeita por completo o conselho, tido como inútil” é tom errado: o autor chama o conselho de “útil”, e não o descarta. Nesse molde, a VUNESP costuma usar como distratores justamente as funções dos parágrafos vizinhos; por isso, identifique primeiro o papel de cada parágrafo.",
+   "fonte": "Perfil VUNESP de Língua Portuguesa (fontes/analise/portugues.md, §5, p01: função do parágrafo; §6: tom errado)"
+  },
+  {
+   "id": "p01-q13",
+   "sub": "inferência autorizada",
+   "dif": 2,
+   "calc": "papel",
+   "texto": "p01-t2",
+   "enunciado": "As informações do texto permitem concluir que",
+   "alternativas": [
+    "os novos donos trocaram o relógio a pedido dos fregueses.",
+    "seu Arlindo não consertava o relógio por falta de dinheiro.",
+    "o narrador se valia do relógio adiantado para não se atrasar.",
+    "o relógio digital também atrasa, o que prejudica o narrador.",
+    "todos os moradores do bairro passaram a se atrasar após a reforma."
+   ],
+   "correta": 2,
+   "explicacao": "No último parágrafo, o narrador diz que passou a chegar atrasado porque perdeu “os vinte minutos de folga que o velho me dava”. Daí se conclui, com apoio no texto, que ele contava com o adiantamento do relógio antigo para chegar a tempo aos compromissos. Os distratores: o pedido dos fregueses é extrapolação e ainda contraria o texto, que diz que “ninguém propunha trocar a peça”; a falta de dinheiro é motivo inventado, pois seu Arlindo “recusava-se” a consertar e brincava com a culpa do relógio alheio; o relógio digital “também atrasa” contradiz “pontualíssimo” e “perfeito”; “todos os moradores” é generalização, porque o narrador fala só de si (“ando chegando atrasado”). Lembre-se: a inferência correta sempre aponta uma frase do texto que a sustenta.",
+   "fonte": "Perfil VUNESP de Língua Portuguesa (fontes/analise/portugues.md, §5: inferência; §6: extrapolação e generalização)"
+  },
+  {
+   "id": "p01-q14",
+   "sub": "sentido de expressão no contexto",
+   "dif": 1,
+   "calc": "papel",
+   "texto": "p01-t2",
+   "enunciado": "No segundo parágrafo, a afirmação de que o relógio “já fazia parte da paisagem” indica que ele",
+   "alternativas": [
+    "passara a ser algo familiar na rotina dos fregueses.",
+    "ficava pendurado ao lado de um quadro de paisagem.",
+    "era a peça de maior valor da padaria do bairro.",
+    "incomodava os clientes, que queriam um novo modelo.",
+    "estava em uma padaria cercada de campos e árvores."
+   ],
+   "correta": 0,
+   "explicacao": "“Fazer parte da paisagem” é expressão de sentido figurado: algo que, de tão presente, passou a ser visto como natural, e já ninguém pensa em mudar. O contexto confirma: “ninguém propunha trocar a peça”, e o relógio é comparado ao balcão de mármore e ao cheiro de pão, elementos permanentes do lugar. Logo, o relógio passara a ser algo familiar e aceito na rotina dos fregueses. Os distratores: o quadro de paisagem e a padaria cercada de campos são leituras literais da palavra “paisagem”, armadilha comum quando a expressão é figurada; “peça de maior valor” é extrapolação, pois o texto não fala em preço; “incomodava os clientes” contradiz o trecho, já que os clientes riam da brincadeira e não pediam a troca. Para descobrir o sentido de uma expressão, substitua-a por uma paráfrase e veja se a frase continua coerente com o resto do parágrafo.",
+   "fonte": "Gramática escolar (Bechara; Cegalla): denotação e conotação; perfil VUNESP §5, p01 (sentido de expressão)"
+  },
+  {
+   "id": "p01-q15",
+   "sub": "tom e ironia / sentido no contexto",
+   "dif": 3,
+   "calc": "papel",
+   "texto": "p01-t2",
+   "enunciado": "Na frase final, “Há precisões que só servem para nos lembrar do que perdemos”, o narrador",
+   "alternativas": [
+    "elogia a reforma, que corrigiu um defeito antigo da padaria.",
+    "critica os novos donos por um erro na instalação do relógio.",
+    "afirma que relógios precisos são sempre objetos inúteis.",
+    "admite que seus atrasos se devem a uma falha do relógio novo.",
+    "lamenta a perda que a exatidão do relógio novo lhe trouxe."
+   ],
+   "correta": 4,
+   "explicacao": "A frase fecha a crônica com tom melancólico: a “precisão” do relógio digital, em vez de ajudar, faz o narrador sentir falta dos vinte minutos de folga e do costume ligado ao relógio velho. Ele lamenta, portanto, a perda que a exatidão do relógio novo lhe trouxe. Há uma ironia: o defeito era útil, e a perfeição atrapalha. Os distratores: ler a frase como elogio à reforma é tom errado, pois o narrador fala em perda; criticar um “erro na instalação” é extrapolação, já que o relógio novo é “perfeito”; dizer que relógios precisos são “sempre” inúteis é generalização, pois a frase fala em “há precisões”, isto é, algumas; atribuir os atrasos a uma falha do relógio novo contradiz o texto: “Não por culpa do relógio novo, que é perfeito”. Em crônicas, a última frase costuma trazer a reflexão do cronista e o tom do texto.",
+   "fonte": "Perfil VUNESP de Língua Portuguesa (fontes/analise/portugues.md, §6: tom errado, generalização)"
+  },
+  {
+   "id": "p01-q16",
+   "sub": "finalidade do texto e gênero (aviso)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Leia o aviso: “Comunicamos aos moradores da Rua Ipê que, de 10 a 14 de março, o trânsito será interrompido das 8h às 17h para a troca da rede de esgoto. Utilize a Rua Cedro como desvio.” A finalidade principal desse texto é",
+   "alternativas": [
+    "defender a troca da rede de esgoto com argumentos técnicos.",
+    "narrar a história da obra de saneamento na Rua Ipê.",
+    "informar uma interdição e orientar o trajeto alternativo.",
+    "descrever o estado de conservação da rede de esgoto local.",
+    "convencer os moradores a apoiar a gestão da Prefeitura."
+   ],
+   "correta": 2,
+   "explicacao": "Para achar a finalidade, pergunte: o que o texto quer que o leitor saiba ou faça? O aviso informa um fato (o trânsito será interrompido em datas e horários definidos) e orienta uma ação, com verbo no imperativo (“Utilize a Rua Cedro”). Por isso combina exposição de informação e trecho injuntivo. Os distratores trocam o tipo textual: a opção de “defender com argumentos” descreveria texto argumentativo, mas o aviso não justifica a obra, só a menciona como motivo; “narrar a história” exigiria fatos encadeados no tempo, com personagens; “descrever o estado da rede” exigiria características da tubulação, que o texto nem cita; “convencer a apoiar a gestão” é extrapolação: atribui ao aviso uma intenção política que nenhuma palavra sustenta.",
+   "fonte": "Marcuschi, “Gêneros textuais: definição e funcionalidade” (tipos narrativo, descritivo, argumentativo, expositivo e injuntivo); perfil VUNESP em fontes/analise/portugues.md, §5."
+  },
+  {
+   "id": "p01-q17",
+   "sub": "humor em tira: sentido literal × figurado",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Numa tira, o prefeito diz ao engenheiro: “Essa ponte tem de sair do papel até dezembro!”. No último quadro, o engenheiro aparece recortando com tesoura o desenho da ponte na folha do projeto. O efeito de humor decorre do fato de",
+   "alternativas": [
+    "o prefeito usar um termo técnico que o engenheiro desconhece.",
+    "o engenheiro se recusar, irritado, a cumprir o prazo dado.",
+    "o prefeito tomar ao pé da letra o pedido feito pelo engenheiro.",
+    "o projeto da ponte ter sido desenhado na escala errada.",
+    "o engenheiro tomar ao pé da letra uma expressão figurada."
+   ],
+   "correta": 4,
+   "explicacao": "“Sair do papel” é expressão de sentido figurado (conotativo): significa deixar de ser projeto e virar obra real. No último quadro, o engenheiro age como se a expressão tivesse sentido literal (denotativo): tira fisicamente o desenho da folha. O humor nasce desse choque entre o sentido figurado pretendido e o literal executado, a quebra de expectativa típica do último quadro. Os distratores: a opção do “termo técnico” erra, porque “sair do papel” é expressão popular; a da recusa irritada atribui ao engenheiro um sentimento (irritação) que a tira não mostra, erro clássico de “sentimento errado”; a que diz que o prefeito tomou o pedido ao pé da letra inverte os papéis: quem fala em sentido figurado é o prefeito, quem entende literalmente é o engenheiro; a escala do desenho é detalhe inventado, sem apoio na cena descrita.",
+   "fonte": "Denotação × conotação (Bechara, Moderna Gramática Portuguesa; Cegalla); perfil VUNESP em fontes/analise/portugues.md, §5 (tira: efeito de humor)."
+  },
+  {
+   "id": "p01-q18",
+   "sub": "tipos × gêneros: heterogeneidade tipológica",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Uma reportagem sobre a nova ponte do município começa contando como um morador atravessava o rio de barco; depois, apresenta o custo e a extensão da obra; termina com uma fala do prefeito. Sobre esse texto, é correto afirmar que",
+   "alternativas": [
+    "a narração inicial faz dele um texto do gênero conto.",
+    "é uma reportagem que combina narração e exposição.",
+    "os dados numéricos fazem dele um texto injuntivo.",
+    "a fala do prefeito o transforma em artigo de opinião.",
+    "não pode ser reportagem, pois mistura tipos diferentes."
+   ],
+   "correta": 1,
+   "explicacao": "Tipo textual é o modo de organizar o texto (narrar, descrever, expor, argumentar, instruir); gênero é o formato social concreto (reportagem, conto, aviso, artigo de opinião). Um mesmo gênero quase sempre mistura tipos, e o texto continua sendo do seu gênero: a reportagem abre com um relato (narração) e segue com dados (exposição). Erros dos distratores: a opção do “conto” confunde tipo com gênero: ter um trecho narrativo não faz de uma reportagem um conto, que é ficção; a do texto “injuntivo” erra porque dado numérico é exposição, não instrução; injuntivo exige comando ao leitor, com imperativo; a do “artigo de opinião” erra porque citar a fala de alguém não converte a reportagem em artigo de opinião, que é o gênero em que o próprio autor defende uma tese; a que nega que seja reportagem faz generalização falsa: a mistura de tipos é a regra, não a exceção.",
+   "fonte": "Marcuschi, “Gêneros textuais: definição e funcionalidade” (tipos × gêneros; heterogeneidade tipológica)."
+  },
+  {
+   "id": "p01-q19",
+   "sub": "reescrita com preservação de sentido",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Assinale a alternativa que reescreve, sem alteração de sentido, a frase: “A medição só será paga se o fiscal aprovar o relatório.”",
+   "alternativas": [
+    "A medição será paga apenas se o fiscal aprovar o relatório.",
+    "A medição será paga, já que o fiscal aprovou o relatório.",
+    "Se o fiscal aprovar o relatório, a medição sempre será paga em dia.",
+    "O fiscal só aprovará o relatório se a medição for paga.",
+    "A medição será paga, embora o fiscal não aprove o relatório."
+   ],
+   "correta": 0,
+   "explicacao": "A frase original estabelece uma condição necessária: sem a aprovação do relatório, não há pagamento. “Só… se” equivale a “apenas se”, e a reescrita correta mantém os dois elementos: a restrição (“apenas”) e a condição (“se”). Os distratores mostram os desvios clássicos de reescrita: “já que o fiscal aprovou” troca condição por causa e transforma uma hipótese em fato consumado; “sempre” e “em dia” acrescentam informação que o original não garante: a aprovação é necessária, mas a frase não promete pagamento pontual; a opção “o fiscal só aprovará o relatório se a medição for paga” inverte a ordem da dependência, fazendo a aprovação depender do pagamento; “embora” é concessivo e diz o contrário: o pagamento ocorreria mesmo sem aprovação. Na prova, compare a reescrita com o original peça por peça: conectivo, quantificador e quem depende de quem.",
+   "fonte": "Paráfrase e valor dos conectivos (Bechara, Moderna Gramática Portuguesa: conjunções condicionais, causais e concessivas)."
+  },
+  {
+   "id": "p01-q20",
+   "sub": "distrator por generalização",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Leia: “Na vistoria, parte das escolas municipais apresentou infiltrações no telhado, e em duas delas as aulas foram suspensas.” De acordo com o trecho, é correto afirmar que",
+   "alternativas": [
+    "todas as escolas municipais tinham problemas de infiltração no telhado.",
+    "a maioria das escolas vistoriadas teve as aulas suspensas.",
+    "as infiltrações resultaram da falta de manutenção preventiva.",
+    "a vistoria achou infiltração em algumas escolas, não em todas.",
+    "nenhuma escola precisou interromper as aulas por infiltração."
+   ],
+   "correta": 3,
+   "explicacao": "“Parte das escolas” significa algumas, não todas. A alternativa correta apenas reformula essa informação com outras palavras, que é o que o comando “de acordo com o trecho” pede. Os distratores: “todas as escolas” é generalização (“parte” virou “todas”); “a maioria teve as aulas suspensas” é generalização numérica (“duas” escolas viraram “a maioria”); a “falta de manutenção preventiva” é extrapolação de causa: o trecho não diz por que surgiram as infiltrações, e “falta de manutenção”, embora plausível no mundo real, não está escrita; “nenhuma escola precisou interromper as aulas” é contradição direta: o trecho afirma que em duas escolas as aulas foram suspensas. Desconfie de palavras como “todos”, “maioria”, “nenhum”, “sempre”: elas costumam ser o ponto em que o distrator se afasta do texto.",
+   "fonte": "Perfil VUNESP em fontes/analise/portugues.md, §6 (generalização, extrapolação, contradição)."
+  },
+  {
+   "id": "p01-q21",
+   "sub": "causa × consequência",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Leia: “A compactação do aterro foi suspensa porque a chuva encharcou o solo, e o cronograma da obra atrasou uma semana.” Assinale a alternativa que respeita as relações de causa e consequência do trecho.",
+   "alternativas": [
+    "O atraso do cronograma provocou a suspensão da compactação.",
+    "O solo ficou encharcado porque a compactação foi suspensa.",
+    "A chuva atrasou o cronograma, mas não afetou a compactação.",
+    "A compactação encharcou o solo e, por isso, foi suspensa.",
+    "O solo encharcado levou à suspensão da compactação."
+   ],
+   "correta": 4,
+   "explicacao": "Monte a cadeia do trecho: chuva → solo encharcado → compactação suspensa → cronograma atrasado. O conectivo “porque” introduz a causa (a chuva encharcou o solo); a suspensão é a consequência. A alternativa correta preserva essa ordem com outras palavras (“levou à” = causou). Os distratores trocam elos da cadeia: a opção “o atraso do cronograma provocou a suspensão” põe o atraso, que é o último efeito, como causa da suspensão; “o solo ficou encharcado porque a compactação foi suspensa” inverte causa e consequência entre o solo encharcado e a suspensão; “não afetou a compactação” contradiz o trecho, pois a compactação foi justamente o serviço afetado; “a compactação encharcou o solo” atribui o encharcamento à própria compactação, e não à chuva. Na prova, desenhe a seta mentalmente antes de ler as alternativas.",
+   "fonte": "Perfil VUNESP em fontes/analise/portugues.md, §6 (inversão de causa e efeito)."
+  },
+  {
+   "id": "p01-q22",
+   "sub": "pressuposto (voltar a, ainda)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Leia: “A Prefeitura voltou a fiscalizar as calçadas do centro e ainda não multou nenhum comerciante.” A frase deixa pressuposto que",
+   "alternativas": [
+    "nenhum comerciante do centro descumpre as regras das calçadas.",
+    "a fiscalização é feita pela primeira vez nas calçadas do centro.",
+    "as calçadas do centro já haviam sido fiscalizadas antes.",
+    "a Prefeitura decidiu não aplicar multas no centro.",
+    "as calçadas dos outros bairros nunca foram fiscalizadas."
+   ],
+   "correta": 2,
+   "explicacao": "Pressuposto é a informação inscrita numa palavra da própria frase. “Voltar a” é verbo de mudança de estado: só se volta a fazer o que já se fez. Logo, a fiscalização já ocorrera antes. Teste da negação: “A Prefeitura não voltou a fiscalizar” ainda indica que houve fiscalização no passado, e o pressuposto resiste. Os distratores: “nenhum comerciante descumpre as regras” é extrapolação: não ter multado ainda não prova que ninguém descumpre regras; “fiscalização pela primeira vez” contradiz o pressuposto de “voltou a”; “decidiu não aplicar multas” contradiz o “ainda”, que indica algo que pode acontecer depois, e não uma decisão de não multar; “outros bairros nunca foram fiscalizados” é extrapolação: a frase nada diz sobre outros bairros.",
+   "fonte": "Ducrot, Princípios de semântica linguística (pressuposto × subentendido; teste da negação)."
+  },
+  {
+   "id": "p01-q23",
+   "sub": "coesão referencial: este × aquele",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Leia: “Sobre o aterro, o engenheiro e o fiscal divergiram: este exigia novo ensaio de compactação; aquele considerava suficiente o laudo anterior.” De acordo com o trecho, é correto afirmar que",
+   "alternativas": [
+    "o engenheiro exigia novo ensaio, e o fiscal aceitava o laudo anterior.",
+    "o fiscal exigia novo ensaio, e o engenheiro aceitava o laudo.",
+    "ambos exigiam novo ensaio, mas discordavam quanto ao laudo.",
+    "o fiscal e o engenheiro aceitavam o laudo anterior.",
+    "o trecho não permite saber quem exigia o novo ensaio."
+   ],
+   "correta": 1,
+   "explicacao": "Quando dois termos são citados em sequência, o demonstrativo “este” retoma o mais próximo, isto é, o último mencionado (“o fiscal”), e “aquele” retoma o mais distante, o primeiro mencionado (“o engenheiro”). Assim: o fiscal exigia novo ensaio; o engenheiro considerava o laudo suficiente. Os distratores: a opção que dá o novo ensaio ao engenheiro inverte a referência, erro de quem associa “este” ao primeiro termo da frase; as que põem os dois do mesmo lado (ambos exigindo novo ensaio ou ambos aceitando o laudo) contradizem a ideia de divergência, que exige posições opostas; a que diz que o trecho não permite saber supõe ambiguidade onde não há, porque o par este/aquele resolve a referência sem dúvida. Método: substitua cada pronome pelo candidato e releia a frase.",
+   "fonte": "Bechara, Moderna Gramática Portuguesa (demonstrativos na retomada de dois termos); Koch, A coesão textual (anáfora)."
+  },
+  {
+   "id": "p01-q24",
+   "sub": "opinião de terceiro atribuída a outro",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Uma nota da Prefeitura dizia: “Segundo a empresa contratada, a ponte será entregue em maio.” Na tribuna, um vereador afirmou: “A própria Prefeitura garantiu que a ponte fica pronta em maio.” Considerando apenas a nota, a fala do vereador",
+   "alternativas": [
+    "reproduz com fidelidade o que a nota da Prefeitura informa.",
+    "erra o mês previsto para a entrega da ponte.",
+    "contradiz a nota, que não fixa data de entrega.",
+    "atribui à Prefeitura uma previsão que era da empresa.",
+    "acerta, pois empresa e Prefeitura são a mesma fonte."
+   ],
+   "correta": 3,
+   "explicacao": "A expressão “segundo a empresa contratada” indica de quem é a previsão: da empresa. A Prefeitura apenas a divulga, sem garanti-la. O vereador desloca a autoria (“a própria Prefeitura garantiu”) e ainda transforma uma previsão de terceiro em compromisso. É o mesmo desvio que a VUNESP usa nos distratores de “ponto de vista do autor”: atribuir ao autor a opinião de alguém que ele cita. Os distratores: “reproduz com fidelidade” ignora a troca de fonte; “erra o mês” e “a nota não fixa data” erram o dado, pois o mês (maio) coincide e a nota fixa, sim, uma data; “empresa e Prefeitura são a mesma fonte” confunde quem contrata com quem é contratado: a empresa é fonte diferente da Prefeitura. Pistas de voz alheia: “segundo”, “para”, “de acordo com”, “conforme” e aspas.",
+   "fonte": "Perfil VUNESP em fontes/analise/portugues.md, §5 (tese do autor) e §6 (inversão: opinião de terceiro atribuída ao autor)."
+  },
+  {
+   "id": "p01-q25",
+   "texto": "p01-t11",
+   "sub": "dados numéricos descritos no texto",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "De acordo com as informações do texto, é correto afirmar que",
+   "alternativas": [
+    "a zona norte responde por mais da metade das ruas já recapeadas na cidade.",
+    "o programa cumpriu, até outubro, o que o cronograma original previa para o período.",
+    "a zona sul teve o menor avanço proporcional: um terço do que estava programado.",
+    "a zona leste avançou menos do que a zona sul, embora tenha a mesma meta de ruas.",
+    "as chuvas de setembro atrasaram igualmente as obras em todas as regiões."
+   ],
+   "correta": 2,
+   "explicacao": "Organize os dados do 2º parágrafo numa tabela mental: norte 18 de 20 (90%); leste 14 de 30 (cerca de 47%); sul 10 de 30 (um terço, cerca de 33%). Total: 42 de 80. A zona sul tem o menor avanço proporcional, e 10 de 30 é exatamente um terço. Os distratores: “mais da metade das ruas recapeadas” é número distorcido: os 90% da zona norte se referem às ruas dela; no total da cidade, 18 de 42 é menos da metade; “cumpriu o cronograma” é contradição: o cronograma previa 60 ruas até outubro e foram feitas 42; “a leste avançou menos que a sul” é inversão: a zona leste fez 14 e a sul, 10, então o leste avançou mais; “atrasaram igualmente” é generalização: a associação lembra que, apesar de a chuva atingir toda a cidade, o ritmo da zona norte se manteve, ou seja, o efeito não foi igual.",
+   "fonte": "Perfil VUNESP em fontes/analise/portugues.md, §6 (número distorcido, generalização, contradição)."
+  },
+  {
+   "id": "p01-q26",
+   "texto": "p01-t11",
+   "sub": "voz do autor × voz de terceiros",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Quanto à causa do atraso no recapeamento, o texto",
+   "alternativas": [
+    "afirma que as chuvas de setembro foram a causa do atraso na zona sul.",
+    "demonstra que a empresa da zona sul é a única responsável pelo atraso nas obras.",
+    "defende que a Câmara Municipal investigue a Secretaria de Obras.",
+    "indica que a zona norte não foi atingida pelas chuvas de setembro.",
+    "relata a versão do secretário e a dos moradores, sem tomar partido."
+   ],
+   "correta": 4,
+   "explicacao": "O texto é uma reportagem: o redator relata fatos e dá voz a fontes diferentes. A explicação das chuvas vem marcada como fala do secretário (“Para o secretário de Obras…”, “afirmou”); a contestação vem atribuída à associação de moradores. O redator não declara qual versão é a verdadeira. Os distratores: “afirma que as chuvas foram a causa” atribui ao autor a opinião de um terceiro (o secretário), desvio clássico; “única responsável” é extrapolação e generalização: as notificações à empresa são um dado, mas o texto não a declara “única responsável”; na opção da Câmara, quem protocolou pedido na Câmara foi a associação, e um pedido de informações não é defesa de investigação feita pelo autor; “a zona norte não foi atingida” é contradição: a associação diz que as chuvas atingiram toda a cidade, inclusive a zona norte.",
+   "fonte": "Perfil VUNESP em fontes/analise/portugues.md, §5 (ponto de vista) e §6 (inversão: opinião de terceiro atribuída ao autor)."
+  },
+  {
+   "id": "p01-q27",
+   "texto": "p01-t11",
+   "sub": "inferência a partir de parágrafos combinados",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Combinadas, as informações do quarto e do quinto parágrafos permitem concluir que",
+   "alternativas": [
+    "a meta de 80 ruas será cumprida até o fim do ano graças às novas frentes.",
+    "a empresa da zona sul terá o contrato rescindido no mês de novembro.",
+    "a contestação dos moradores encontra apoio em registros da própria secretaria.",
+    "o pedido da associação de moradores foi atendido pela Câmara Municipal.",
+    "as 38 ruas que faltam recapear ficam todas na zona sul da cidade."
+   ],
+   "correta": 2,
+   "explicacao": "A inferência válida se apoia numa palavra do texto. No 5º parágrafo, a própria secretaria informa que a empresa da zona sul recebeu duas notificações “por descumprimento de prazo”. Isso dá apoio, ao menos em parte, à contestação dos moradores (4º parágrafo), que não aceitam a chuva como explicação suficiente para o atraso dessa região. Os distratores: “a meta será cumprida graças às novas frentes” é extrapolação, pois as frentes “devem ser abertas” e a frase final é condicional (“Se a meta for mantida”), sem garantia de cumprimento; a rescisão do contrato é consequência plausível no mundo real, mas não está no texto; “o pedido foi atendido pela Câmara” vai além do texto, que diz apenas que o pedido foi protocolado; “as 38 ruas ficam todas na zona sul” é número distorcido: faltam 2 ruas no norte, 16 no leste e 20 no sul, ou seja, as 38 estão espalhadas pelas três regiões.",
+   "fonte": "Perfil VUNESP em fontes/analise/portugues.md, §5 (“As informações do texto permitem concluir”) e §6 (extrapolação)."
+  },
+  {
+   "id": "p01-q28",
+   "texto": "p01-t12",
+   "sub": "ironia e tom do cronista",
+   "dif": 1,
+   "calc": "papel",
+   "enunciado": "No terceiro parágrafo, ao dizer que não duvida da análise e ao imaginar uma equipe de especialistas estudando o buraco há três anos, o cronista",
+   "alternativas": [
+    "critica, por meio da ironia, a demora do poder público no reparo.",
+    "defende que reparos urbanos exigem estudos longos e cuidadosos.",
+    "relata uma vistoria que de fato durou três anos na Rua das Palmeiras.",
+    "elogia o rigor técnico com que a Prefeitura estuda os buracos.",
+    "acusa Dona Célia de exagerar nas reclamações à Prefeitura."
+   ],
+   "correta": 0,
+   "explicacao": "Ironia é dizer o contrário do que se pensa para criticar ou zombar. O cronista finge acreditar na “análise técnica”, mas o exagero (especialistas debruçados três anos sobre um buraco, comparando-o com buracos de outras cidades) e o desfecho do 4º parágrafo (dois homens mediram o buraco e foram embora) mostram que ele denuncia a demora da Prefeitura. Os distratores: a opção que “defende que reparos urbanos exigem estudos longos” e a que “elogia o rigor técnico” leem a ironia ao pé da letra, como defesa sincera ou elogio, o erro de “tom” mais cobrado; a que “relata uma vistoria que de fato durou três anos” toma a cena imaginada (“Imagino…”) como fato; a que “acusa Dona Célia” atribui ao cronista um sentimento que o texto não sustenta: ele trata Dona Célia com simpatia, e a comparação com colecionar selos raros reforça a paciência dela.",
+   "fonte": "Ironia (Cegalla, Novíssima Gramática da Língua Portuguesa); perfil VUNESP em fontes/analise/portugues.md, §6 (tom errado)."
+  },
+  {
+   "id": "p01-q29",
+   "texto": "p01-t12",
+   "sub": "interlocução com o leitor",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "O cronista se dirige diretamente ao leitor no trecho:",
+   "alternativas": [
+    "“Cuidado: obra da natureza”",
+    "“se você passar pela Rua das Palmeiras, desvie com carinho”",
+    "“Imagino uma equipe de especialistas debruçada sobre o buraco há três anos”",
+    "“Análise técnica: concluída”",
+    "“Alguém há de pensar que ninguém reclamou.”"
+   ],
+   "correta": 1,
+   "explicacao": "Interlocução com o leitor se marca por 2ª pessoa (“você”), imperativo dirigido a quem lê ou 1ª pessoa do plural inclusiva. No último parágrafo, o cronista usa “você” e o imperativo “desvie”, falando diretamente com quem lê a crônica. Os distratores: “Cuidado: obra da natureza” é um aviso, mas pertence à placa pintada pelo menino, voltada aos passantes da rua, não é o cronista falando ao leitor; “Imagino…” está na 1ª pessoa do singular: o cronista fala de si; “Análise técnica: concluída” é a anotação de Dona Célia, fala de personagem; em “Alguém há de pensar…”, “alguém” é pronome indefinido de 3ª pessoa: antecipa uma objeção possível, mas não se dirige ao leitor com “você”. Esse molde cai na VUNESP com distratores exatamente desses três tipos: 1ª pessoa do singular, fala de personagem e texto de outra voz.",
+   "fonte": "Perfil VUNESP em fontes/analise/portugues.md, §5 (“O cronista se dirige ao leitor em…”)."
+  },
+  {
+   "id": "p01-q30",
+   "texto": "p01-t12",
+   "sub": "denotação × conotação no mesmo trecho",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "No trecho “Um estudo dessa profundidade — e o buraco tem profundidade — não se faz às pressas” (3º parágrafo), o efeito de humor resulta de",
+   "alternativas": [
+    "a palavra “profundidade” aparecer primeiro em sentido figurado e depois em sentido literal.",
+    "as duas ocorrências de “profundidade” terem sentido literal, ligado à medida do buraco.",
+    "as duas ocorrências de “profundidade” terem sentido figurado, como elogio sincero ao estudo.",
+    "o cronista confundir o estudo técnico com a obra de reparo do buraco.",
+    "o trecho entre travessões reproduzir a fala de um dos técnicos da Prefeitura."
+   ],
+   "correta": 0,
+   "explicacao": "Em “estudo dessa profundidade”, a palavra tem sentido conotativo (figurado): estudo minucioso, aprofundado. No trecho entre travessões, “o buraco tem profundidade”, o sentido é denotativo (literal): o buraco é fundo, tem medida vertical. O jogo entre os dois sentidos da mesma palavra reforça a ironia: o único “aprofundamento” real é o do próprio buraco. Os distratores: a opção das “duas ocorrências em sentido literal” ignora o sentido figurado da primeira ocorrência; a das “duas em sentido figurado” ignora o sentido literal da segunda e ainda lê a ironia como elogio sincero (tom errado); na opção da confusão entre estudo e reparo, o cronista não confunde estudo com reparo: ele justamente zomba de que só houve “estudo”; na da fala de um técnico, o travessão aqui isola um comentário do próprio cronista, não introduz fala de personagem.",
+   "fonte": "Denotação × conotação (Bechara, Moderna Gramática Portuguesa; Cegalla, Novíssima Gramática da Língua Portuguesa)."
+  },
+  {
+   "id": "p01-q31",
+   "sub": "texto literário: poema e sentido figurado",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Leia o poema: “Minha rua tem um poste / que acende quando quer. / Os vizinhos já não brigam: / aprenderam a ver no escuro / o rosto de quem vier.”<br>Os versos “Os vizinhos já não brigam: / aprenderam a ver no escuro” sugerem que os vizinhos",
+   "alternativas": [
+    "consertaram o poste por conta própria, sem a prefeitura.",
+    "acostumaram-se ao defeito do poste e deixaram de brigar.",
+    "passaram a enxergar no escuro graças a lanternas novas.",
+    "brigam todas as noites por causa do poste apagado.",
+    "exigem da prefeitura a troca de todos os postes da rua."
+   ],
+   "correta": 1,
+   "explicacao": "O poste “acende quando quer”: funciona mal. “Já não brigam” pressupõe que antes os vizinhos brigavam (por causa do poste) e informa que pararam. “Aprenderam a ver no escuro” tem sentido figurado: em vez de resolver o problema, eles se adaptaram a ele. Logo, acostumaram-se ao defeito e deixaram de brigar. Há um tom de ironia: a falha virou rotina. Os distratores: “consertaram o poste” é extrapolação, pois o poema continua dizendo que ele acende quando quer; “lanternas novas” é leitura literal de “ver no escuro” e ainda inventa um objeto que não aparece; “brigam todas as noites” contradiz “já não brigam”; “exigem a troca de todos os postes” é extrapolação e generalização, já que o poema não fala em pedido nem em outros postes. Em poema, procure o sentido figurado, mas comprove-o com as palavras dos versos.",
+   "fonte": "Denotação × conotação e pressuposto (“já não”); perfil VUNESP em fontes/analise/portugues.md (textos literários em 4 das 17 provas)."
+  },
+  {
+   "id": "p01-q32",
+   "sub": "comparação entre textos (prosa × poema)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Texto 1 (notícia): “O bairro Santa Luzia completou dez anos sem nenhuma praça pública; as crianças brincam na rua.”<br>Texto 2 (poema): “Na rua sem praça, / a meninada não se cansa: / o asfalto vira campo, / o meio-fio, arquibancada.”<br>Os dois textos têm em comum o fato de",
+   "alternativas": [
+    "usarem linguagem predominantemente figurada para tratar do tema.",
+    "informarem há quanto tempo o bairro está sem praça pública.",
+    "mostrarem que, sem praça, as crianças fazem da rua lugar de brincar.",
+    "defenderem que a prefeitura construa uma praça no bairro.",
+    "criticarem as crianças por brincarem no asfalto da rua."
+   ],
+   "correta": 2,
+   "explicacao": "A notícia informa que não há praça e que as crianças brincam na rua; o poema mostra a “meninada” transformando o asfalto em campo e o meio-fio em arquibancada, numa “rua sem praça”. O ponto comum é a rua usada como lugar de brincar na falta de praça. Os distratores valem para um texto só ou para nenhum: a linguagem figurada (“o asfalto vira campo”) é do poema; a notícia usa linguagem literal; os “dez anos” sem praça aparecem só na notícia; a construção de uma praça é extrapolação, porque nenhum dos textos faz pedido ou proposta; a crítica às crianças atribui aos textos um julgamento que não existe: o poema, aliás, trata a brincadeira com simpatia. Na comparação entre textos, teste cada alternativa nos dois: a correta precisa valer para ambos.",
+   "fonte": "Perfil VUNESP em fontes/analise/portugues.md, §5 (variação: comparar dois textos, prosa × poema)."
+  }
+ ],
+ "textos": [
+  {
+   "id": "p01-t1",
+   "titulo": "A atenção como bem comum",
+   "autoria": "Texto original, escrito para este material",
+   "html": "<p>Em qualquer sala de espera, a cena se repete: cabeças baixas, polegares em movimento e, de vez em quando, um sobressalto, quando o nome chamado é o de alguém que não ouviu. Não há nada de novo em se distrair; novo é o fato de a distração ter virado modelo de negócio. Cada aplicativo disputa alguns segundos do nosso olhar, e são esses segundos, somados, que se convertem em lucro.</p><p>Uma pesquisa feita com 2.000 trabalhadores de escritório concluiu que eles consultam o celular, em média, a cada doze minutos durante o expediente. Para a psicóloga responsável pelo levantamento, o problema é individual e se resolve com disciplina: desligar avisos, guardar o aparelho na gaveta, reservar horários para as mensagens.</p><p>O conselho é útil, mas insuficiente. Pedir força de vontade a quem enfrenta equipes inteiras de engenheiros dedicadas a capturar sua atenção é como pedir a um nadador que vença a correnteza apenas batendo os braços com mais vigor. Algumas pessoas conseguem; a maioria se cansa.</p><p>Por isso, a atenção deveria ser tratada como se tratam o ar e a água: um bem comum, que merece regras. Escolas que restringem o uso do celular em sala, empresas que evitam mensagens fora do horário e leis que limitam recursos feitos para viciar não infantilizam ninguém. Apenas reconhecem que certas batalhas não se vencem sozinho.</p>"
+  },
+  {
+   "id": "p01-t2",
+   "titulo": "O relógio da padaria",
+   "autoria": "Texto original, escrito para este material",
+   "html": "<p>Na padaria da esquina havia um relógio de parede que nunca acertou a hora. Adiantava vinte minutos, e o bairro inteiro sabia disso. Quem entrava apressado olhava para ele, fazia a conta de cabeça e respirava aliviado: ainda dava tempo.</p><p>Seu Arlindo, o dono, recusava-se a consertá-lo. Dizia que o atraso dos fregueses era culpa do relógio da casa deles, não do seu. Os clientes riam, mas ninguém propunha trocar a peça; ela já fazia parte da paisagem, como o balcão de mármore e o cheiro de pão às seis da manhã.</p><p>Quando a padaria foi vendida, os novos donos reformaram tudo: luz branca, prateleiras de vidro, uma tela que anuncia promoções. O relógio foi para o lixo e, no lugar dele, instalaram um modelo digital, pontualíssimo.</p><p>Desde então, ando chegando atrasado a todos os compromissos. Não por culpa do relógio novo, que é perfeito, mas porque perdi os vinte minutos de folga que o velho me dava de presente todas as manhãs. Há precisões que só servem para nos lembrar do que perdemos.</p>"
+  },
+  {
+   "id": "p01-t11",
+   "titulo": "Recapeamento atinge 42 das 80 ruas previstas",
+   "autoria": "Texto original, escrito para este material",
+   "html": "<p>A Prefeitura de Vale Claro concluiu, até o fim de outubro, o recapeamento de 42 das 80 ruas previstas no programa municipal de pavimentação, segundo balanço divulgado pela Secretaria de Obras. O cronograma original previa, para o mesmo período, a conclusão de 60 ruas.</p><p>Os números variam por região. Na zona norte, 18 das 20 ruas programadas já receberam a nova camada asfáltica; na zona leste, 14 de 30; na zona sul, apenas 10 de 30.</p><p>Para o secretário de Obras, Paulo Ramos, o atraso se explica pelas chuvas de setembro, que impediram a aplicação do asfalto em 19 dias úteis. “Asfalto não se aplica sobre base molhada; preferimos atrasar a refazer”, afirmou.</p><p>Moradores da zona sul contestam a explicação. A associação do bairro Jardim das Acácias lembra que as chuvas atingiram toda a cidade, mas o ritmo na zona norte se manteve. A entidade protocolou pedido de informações na Câmara Municipal.</p><p>A secretaria informou que a empresa contratada para o lote da zona sul recebeu duas notificações por descumprimento de prazo e que novas frentes de trabalho devem ser abertas em novembro. Se a meta for mantida, as 38 ruas restantes terão de ser concluídas até o fim do ano.</p>"
+  },
+  {
+   "id": "p01-t12",
+   "titulo": "O buraco da Rua das Palmeiras",
+   "autoria": "Texto original, escrito para este material",
+   "html": "<p>Na Rua das Palmeiras há um buraco que já completou três aniversários. Nasceu pequeno, numa chuva de janeiro, e foi crescendo com a dedicação de quem não recebe visitas. Hoje tem nome — os vizinhos o chamam de Lago — e até uma placa improvisada, que um menino pintou: “Cuidado: obra da natureza”.</p><p>Alguém há de pensar que ninguém reclamou. Reclamaram. Dona Célia ligou para a Prefeitura onze vezes e guarda os números de protocolo numa caderneta, como quem coleciona selos raros. Em todas as ligações ouviu a mesma frase gentil: o pedido estava “em análise técnica”.</p><p>Não duvido da análise. Imagino uma equipe de especialistas debruçada sobre o buraco há três anos, medindo, fotografando, consultando normas, comparando-o com buracos de outras cidades. Um estudo dessa profundidade — e o buraco tem profundidade — não se faz às pressas.</p><p>Semana passada, enfim, apareceu um caminhão. Os moradores saíram às janelas. Dois homens desceram, olharam o Lago, mediram-no com uma trena e foram embora. Dona Célia anotou na caderneta: “Análise técnica: concluída”.</p><p>Talvez o tapem no próximo aniversário. Até lá, se você passar pela Rua das Palmeiras, desvie com carinho: o buraco também é patrimônio do bairro.</p>"
+  }
+ ]
+}
