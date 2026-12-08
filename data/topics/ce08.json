@@ -10,17 +10,17 @@
   "<b>Perfis laminados</b> (NBR 15980): <b>W</b> = I/H duplamente simétrico de abas paralelas; <b>HP</b> = H de abas paralelas; <b>I</b> = abas inclinadas; <b>U</b> = monossimétrico, abas inclinadas (cerca de 16,67%); <b>L</b> = cantoneira; <b>WT</b> = T cortado de W. Reparo por solda: soma das áreas soldadas até <b>15%</b> da área inspecionada.",
   "<b>Vergalhões</b> (NBR 7480): CA-25 (liso) e CA-50 (nervurado) são <b>barras laminadas a quente</b>; CA-60 é <b>fio</b> (até 10 mm) trefilado a frio. O número é o f<sub>yk</sub> em kN/cm²: CA-50 = 50 kN/cm² = <b>500 MPa</b>. CA-60 não tem patamar: escoamento convencional a 0,2%. E<sub>s</sub> = 210 GPa.",
   "<b>Madeira</b> é anisotrópica: retração <b>tangencial &gt; radial &gt; longitudinal</b>. Umidade de referência <b>12%</b> (NBR 7190-1:2022). Coníferas × folhosas. Preservação em <b>autoclave</b>. Derivados: compensado, MDF, MDP, OSB, MLC (vigas), CLT (painéis).",
-  "<b>Vidros de segurança</b> (NBR 7199:2016): <b>temperado</b> (quebra em pedaços pequenos, não se corta depois), <b>laminado</b> (película segura os cacos) e <b>aramado</b>. Insulado isola; refletivo faz controle solar.",
+  "<b>Vidros de segurança</b> (NBR 7199:2025): <b>temperado</b> (quebra em pedaços pequenos, não se corta depois) e <b>laminado</b> (película segura os cacos). O <b>aramado</b> (tela metálica) deixou de ser classificado como vidro de segurança na revisão de 2025. Insulado isola; refletivo faz controle solar.",
   "<b>Tinta</b> = resina (veículo) + pigmento + solvente + aditivos. Defeitos: <b>eflorescência</b> (sais + umidade), <b>saponificação</b> (alcalinidade do reboco fresco), <b>calcinação</b> (pó), <b>desagregamento</b> (reboco sem cura). Selador uniformiza; fundo preparador fixa o que esfarela."
  ],
  "normas": [
   "ABNT NBR 9575:2010 – Impermeabilização – Seleção e projeto",
   "ABNT NBR 9574:2008 – Execução de impermeabilização",
   "ABNT NBR 15980 – Perfis laminados de aço para uso estrutural – Dimensões e tolerâncias",
-  "ABNT NBR 7480 – Aço destinado a armaduras para estruturas de concreto armado – Requisitos",
+  "ABNT NBR 7480:2024 – Aço destinado às armaduras para estruturas de concreto armado – Requisitos",
   "ABNT NBR 6118:2023 – Projeto de estruturas de concreto (item 8.3, aço de armadura passiva)",
   "ABNT NBR 7190-1:2022 – Projeto de estruturas de madeira – Parte 1: Critérios de dimensionamento",
-  "ABNT NBR 7199:2016 – Vidros na construção civil – Projeto, execução e aplicações"
+  "ABNT NBR 7199:2025 – Aplicações de vidros na construção civil – Requisitos"
  ],
  "licoes": [
   {
@@ -188,7 +188,7 @@
     {
      "t": "conceito",
      "titulo": "Vidros: quem é de segurança",
-     "html": "<table><thead><tr><th>Vidro</th><th>Marca registrada</th></tr></thead><tbody><tr><td>Comum (float, recozido)</td><td>quebra em cacos cortantes</td></tr><tr><td><b>Temperado</b></td><td>bem mais resistente; quebra em pedaços pequenos; <b>não se corta nem fura depois</b></td></tr><tr><td><b>Laminado</b></td><td>lâminas + película (PVB): os cacos <b>ficam presos</b></td></tr><tr><td><b>Aramado</b></td><td>tela metálica dentro</td></tr><tr><td>Insulado</td><td>duas chapas com ar: isola calor e som</td></tr><tr><td>Refletivo</td><td>controle solar</td></tr></tbody></table><p>Temperado, laminado e aramado são de <b>segurança</b> (NBR 7199:2016).</p>"
+     "html": "<table><thead><tr><th>Vidro</th><th>Marca registrada</th></tr></thead><tbody><tr><td>Comum (float, recozido)</td><td>quebra em cacos cortantes</td></tr><tr><td><b>Temperado</b></td><td>bem mais resistente; quebra em pedaços pequenos; <b>não se corta nem fura depois</b></td></tr><tr><td><b>Laminado</b></td><td>lâminas + película (PVB): os cacos <b>ficam presos</b></td></tr><tr><td>Aramado</td><td>tela metálica dentro; <b>não</b> é mais de segurança (NBR 7199:2025)</td></tr><tr><td>Insulado</td><td>duas chapas com ar: isola calor e som</td></tr><tr><td>Refletivo</td><td>controle solar</td></tr></tbody></table><p>Temperado e laminado são de <b>segurança</b> (NBR 7199:2025). O aramado era vidro de segurança até a edição de 2016; a revisão de 2025 o retirou dessa classe.</p>"
     },
     {
      "t": "conceito",
@@ -314,12 +314,12 @@
   {
    "id": "ce08-f19",
    "frente": "Na NBR 7190-1:2022, o que indicam as letras C e D nas classes de resistência da madeira?",
-   "verso": "<b>C</b> = coníferas (ex.: pinus); <b>D</b> = folhosas/dicotiledôneas (ex.: ipê). O número é o f<sub>c0k</sub> em MPa."
+   "verso": "<b>C</b> = coníferas (ex.: pinus); <b>D</b> = folhosas/dicotiledôneas (ex.: ipê). Nas nativas (D20 a D60), o número é o f<sub>c0,k</sub> em MPa; as de reflorestamento (C14 a C50, D18 a D70) são classificadas pela resistência à flexão."
   },
   {
    "id": "ce08-f20",
-   "frente": "Vidro em cobertura ou claraboia, sobre pessoas: qual tipo usar?",
-   "verso": "Vidro que <b>retém os cacos</b>: <b>laminado</b> (ou aramado). Temperado comum se desfaz e os pedaços caem."
+   "frente": "Vidro sobre pessoas (cobertura, claraboia): que comportamento na quebra se busca e qual vidro o tem?",
+   "verso": "<b>Reter os cacos</b>: o <b>laminado</b> (a película segura os pedaços). Temperado se desfaz e os pedaços caem; o aramado deixou de ser vidro de segurança na NBR 7199:2025."
   }
  ],
  "questoes": [
@@ -413,7 +413,7 @@
    "sub": "regularização: caimento",
    "dif": 1,
    "calc": "mental",
-   "enunciado": "Num terraço, o ralo fica a 6,0 m da parede mais distante. A regularização terá o caimento mínimo exigido pela NBR 9574:2008. A diferença mínima de cota entre o ponto junto a essa parede e o ralo é de",
+   "enunciado": "Num terraço, o ralo fica a 6,0 m da parede mais distante. A regularização terá o caimento mínimo exigido pela NBR 9575:2010. A diferença mínima de cota entre o ponto junto a essa parede e o ralo é de",
    "alternativas": [
     "0,6 cm",
     "3 cm",
@@ -422,8 +422,8 @@
     "60 cm"
    ],
    "correta": 2,
-   "explicacao": "<ol><li>A NBR 9574:2008 pede regularização (cimento e areia, traço 1:3) com <b>caimento mínimo de 1%</b> em direção aos ralos.</li><li>1% de 6,0 m = 0,01 × 600 cm = <b>6 cm</b>.</li></ol>De onde vêm os erros:<ul><li>0,6 cm: usou 0,1% ou errou a conversão de metros para centímetros;</li><li>3 cm: adotou 0,5%, que a NBR 9575 só admite em calhas e áreas internas; terraço é área externa;</li><li>12 cm: adotou 2%, que é admissível, mas não é o mínimo pedido;</li><li>60 cm: usou 10%.</li></ul>Atalho: com 1%, cada metro de distância dá 1 cm de desnível.",
-   "fonte": "NBR 9574:2008 e NBR 9575:2010 (caimento da regularização)"
+   "explicacao": "<ol><li>A NBR 9575:2010 (item 5.7) exige inclinação mínima de <b>1%</b> do substrato das áreas horizontais em direção aos coletores (ralos).</li><li>1% de 6,0 m = 0,01 × 600 cm = <b>6 cm</b>.</li></ol>De onde vêm os erros:<ul><li>0,6 cm: usou 0,1% ou errou a conversão de metros para centímetros;</li><li>3 cm: adotou 0,5%, que a NBR 9575 só admite em calhas e áreas internas; terraço é área externa;</li><li>12 cm: adotou 2%, que é admissível, mas não é o mínimo pedido;</li><li>60 cm: usou 10%.</li></ul>Atalho: com 1%, cada metro de distância dá 1 cm de desnível.",
+   "fonte": "NBR 9575:2010, item 5.7"
   },
   {
    "id": "ce08-q7",
@@ -464,7 +464,7 @@
    "sub": "ensaio de estanqueidade",
    "dif": 2,
    "calc": "mental",
-   "enunciado": "Concluída a manta no box de um banheiro, e antes da proteção mecânica, faz-se o ensaio de estanqueidade com lâmina d'água sobre a área impermeabilizada, com os ralos vedados. Segundo os cadernos de encargos de obras públicas, a duração mínima desse ensaio é de",
+   "enunciado": "Concluída a manta no box de um banheiro, e antes da proteção mecânica, faz-se o ensaio de estanqueidade com lâmina d'água sobre a área impermeabilizada, com os ralos vedados. Segundo a NBR 9574:2008, a duração mínima desse ensaio é de",
    "alternativas": [
     "12 h",
     "24 h",
@@ -473,8 +473,8 @@
     "7 dias"
    ],
    "correta": 3,
-   "explicacao": "O ensaio de estanqueidade (teste de lâmina d'água) deixa a área impermeabilizada cheia, com os ralos tampados, por no mínimo <b>72 horas</b>, prática consagrada na literatura técnica de impermeabilização e nos cadernos de encargos de obras públicas. Nesse período procura-se mancha ou gotejamento na face inferior da laje.<br>Por que antes da proteção mecânica: se houver falha, a manta ainda está exposta e o reparo é localizado; depois do contrapiso e do revestimento, achar o vazamento significa demolir.<br>Os distratores (12 h, 24 h e 48 h) são curtos demais para revelar infiltrações lentas; 7 dias confunde com a idade mínima da regularização para sistemas que exigem substrato seco.",
-   "fonte": "Caderno de encargos SUDECAP/PBH, cap. 9 (impermeabilização)"
+   "explicacao": "O ensaio de estanqueidade (teste de lâmina d'água) deixa a área impermeabilizada cheia, com os ralos tampados, por no mínimo <b>72 horas</b>, conforme a NBR 9574:2008 (execução de impermeabilização); os cadernos de encargos de obras públicas repetem o prazo. Nesse período procura-se mancha ou gotejamento na face inferior da laje.<br>Por que antes da proteção mecânica: se houver falha, a manta ainda está exposta e o reparo é localizado; depois do contrapiso e do revestimento, achar o vazamento significa demolir.<br>Os distratores (12 h, 24 h e 48 h) são curtos demais para revelar infiltrações lentas; 7 dias confunde com a idade mínima da regularização para sistemas que exigem substrato seco.",
+   "fonte": "NBR 9574:2008 (teste de estanqueidade, mínimo 72 h)"
   },
   {
    "id": "ce08-q10",
@@ -518,13 +518,13 @@
    "enunciado": "Sobre os aços destinados a armaduras para concreto armado, classificados pela NBR 7480, é correto afirmar:",
    "alternativas": [
     "O CA-50 é fio trefilado a frio e pode ter superfície lisa.",
-    "O CA-25 deve ter obrigatoriamente superfície nervurada.",
+    "O CA-60 é barra laminada a quente, com diâmetro acima de 10 mm.",
     "O CA-50 tem resistência característica de escoamento de 50 MPa.",
     "O CA-60 apresenta patamar de escoamento bem definido.",
     "O CA-60 é fio obtido por trefilação, com diâmetro de até 10 mm."
    ],
    "correta": 4,
-   "explicacao": "<ul><li><b>Correta</b>: o CA-60 é <b>fio</b>, obtido por <b>trefilação a frio</b>, com diâmetro nominal até 10 mm (NBR 7480).</li><li>CA-50 como fio trefilado e liso: errado. CA-25 e CA-50 são <b>barras laminadas a quente</b>, e o CA-50 é obrigatoriamente <b>nervurado</b>.</li><li>CA-25 nervurado: errado. O CA-25 é <b>liso</b>.</li><li>CA-50 com 50 MPa: errado. O número é o f<sub>yk</sub> em kN/cm²: 50 kN/cm² = <b>500 MPa</b>. É o erro de unidade preferido das bancas.</li><li>CA-60 com patamar: errado. O trabalho a frio elimina o patamar; o escoamento do CA-60 é convencional, a 0,2% de deformação permanente (NBR 6118, item 8.3).</li></ul>",
+   "explicacao": "<ul><li><b>Correta</b>: o CA-60 é <b>fio</b>, obtido por <b>trefilação a frio</b>, com diâmetro nominal até 10 mm (NBR 7480).</li><li>CA-50 como fio trefilado e liso: errado. CA-25 e CA-50 são <b>barras laminadas a quente</b>, e o CA-50 é obrigatoriamente <b>nervurado</b>.</li><li>CA-60 como barra laminada a quente acima de 10 mm: errado. Fio tem diâmetro de até 10 mm e é obtido a frio; laminação a quente é a das barras.</li><li>CA-50 com 50 MPa: errado. O número é o f<sub>yk</sub> em kN/cm²: 50 kN/cm² = <b>500 MPa</b>. É o erro de unidade preferido das bancas.</li><li>CA-60 com patamar: errado. O trabalho a frio elimina o patamar; o escoamento do CA-60 é convencional, a 0,2% de deformação permanente (NBR 6118, item 8.3).</li></ul>",
    "fonte": "NBR 7480; NBR 6118:2023, item 8.3"
   },
   {
@@ -678,7 +678,7 @@
    ],
    "correta": 2,
    "explicacao": "O vidro temperado é aquecido e resfriado bruscamente: a superfície fica comprimida e o miolo tracionado, em equilíbrio. Isso o torna bem mais resistente e faz com que, ao quebrar, se fragmente em pedaços pequenos, por isso é vidro de segurança. A contrapartida: <b>depois da têmpera ele não pode ser cortado, furado nem desbastado</b>, porque qualquer intervenção rompe o equilíbrio de tensões e a peça estilhaça inteira.<br>Logo, cortes, furos e recortes têm de ser feitos <b>antes</b> da têmpera, e uma peça com medida errada deve ser refeita.<br>Os distratores propõem justamente cortar, lixar ou furar a peça já temperada; o reaquecimento local também não resolve, pois desfaz a têmpera de forma descontrolada.",
-   "fonte": "Conceito consagrado; NBR 7199:2016 (vidros na construção civil)"
+   "fonte": "Conceito consagrado; NBR 7199:2025 (aplicações de vidros na construção civil)"
   },
   {
    "id": "ce08-q22",
@@ -694,8 +694,8 @@
     "Insulado: duas chapas com câmara de ar, melhora o isolamento."
    ],
    "correta": 4,
-   "explicacao": "<ul><li><b>Correta</b>: o vidro <b>insulado</b> (duplo) une duas ou mais chapas separadas por câmara de ar ou gás, o que melhora o isolamento térmico e acústico.</li><li><b>Laminado</b>: a película (PVB) entre as lâminas <b>retém os cacos</b>; quem se desfaz em fragmentos pequenos é o temperado. As duas descrições foram trocadas, pegadinha frequente.</li><li><b>Aramado</b>: tem tela metálica incorporada, que segura os pedaços na quebra; é vidro de segurança, não de controle solar. Controle solar é função do vidro <b>refletivo</b>.</li><li><b>Float comum</b> (recozido): é o vidro plano básico, sem têmpera e <b>não</b> é de segurança.</li></ul>Vidros de segurança: temperado, laminado e aramado.",
-   "fonte": "Conceito consagrado; NBR 7199:2016"
+   "explicacao": "<ul><li><b>Correta</b>: o vidro <b>insulado</b> (duplo) une duas ou mais chapas separadas por câmara de ar ou gás, o que melhora o isolamento térmico e acústico.</li><li><b>Laminado</b>: a película (PVB) entre as lâminas <b>retém os cacos</b>; quem se desfaz em fragmentos pequenos é o temperado. As duas descrições foram trocadas, pegadinha frequente.</li><li><b>Aramado</b>: tem tela metálica incorporada, que segura parte dos pedaços na quebra; não é vidro de controle solar. Atenção: a NBR 7199:2025 deixou de classificá-lo como vidro de segurança (a edição de 2016 ainda o incluía). Controle solar é função do vidro <b>refletivo</b>.</li><li><b>Float comum</b> (recozido): é o vidro plano básico, sem têmpera e <b>não</b> é de segurança.</li></ul>Vidros de segurança (NBR 7199:2025): temperado e laminado.",
+   "fonte": "Conceito consagrado; NBR 7199:2025"
   },
   {
    "id": "ce08-q23",
