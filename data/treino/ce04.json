@@ -1,0 +1,588 @@
+{
+ "id": "ce04",
+ "roteiros": [
+  {
+   "id": "ce04-r1",
+   "titulo": "Limite de aditivo e novo aditivo",
+   "reconhecer": "Valor de contrato e pergunta pelo maior acréscimo ou supressão; palavras \"construção\", \"reforma\", \"já recebeu um aditivo\".",
+   "passos": [
+    "Classifique o objeto: obra ou serviço (25%) ou reforma de edifício ou equipamento (50%, só para acréscimo).",
+    "Veja se pede acréscimo ou supressão: a supressão fica em 25%, mesmo em reforma.",
+    "Calcule o percentual sobre o valor inicial atualizado, nunca sobre o valor já aditado.",
+    "Desconte os acréscimos já feitos: novo aditivo = teto − o que já foi acrescido."
+   ],
+   "armadilha": "Esquecer de descontar o aditivo anterior, ou aplicar os 50% a obra nova ou à supressão.",
+   "exemplo": "ce04-q2"
+  },
+  {
+   "id": "ce04-r2",
+   "titulo": "Aditivos sucessivos (porcentagem composta)",
+   "reconhecer": "Dois aditivos seguidos, um de acréscimo e outro de supressão, e a expressão \"sobre o valor já alterado\".",
+   "passos": [
+    "Sublinhe a base de cada percentual: valor inicial ou valor já alterado.",
+    "Se a base é o valor alterado, troque cada percentual por fator: +20% vira 1,2; −10% vira 0,9.",
+    "Multiplique o valor inicial pelos fatores, na ordem dada.",
+    "Se a base é sempre o valor inicial, some os percentuais e aplique uma vez só.",
+    "Confira: +x% seguido de −x% sobre o novo valor termina abaixo do inicial."
+   ],
+   "armadilha": "Achar que +20% e −20% se anulam: 1,2 × 0,8 = 0,96, o contrato fica 4% menor.",
+   "exemplo": "ce04-q3"
+  },
+  {
+   "id": "ce04-r3",
+   "titulo": "Proposta abaixo do orçado: 75% e 85%",
+   "reconhecer": "Valor orçado pela Administração e valor de proposta; pergunta se é inexequível ou se exige garantia adicional.",
+   "passos": [
+    "Calcule 75% do orçado: abaixo disso a proposta é inexequível.",
+    "Calcule 85% do orçado: abaixo disso o vencedor presta garantia adicional.",
+    "Situe a proposta entre os dois cortes (ou divida proposta ÷ orçado).",
+    "Se pedir o valor da garantia adicional, faça orçado − proposta."
+   ],
+   "armadilha": "Usar o corte de 70% da Lei 8.666, ou tratar os 85% como corte de inexequibilidade.",
+   "exemplo": "ce04-q6"
+  },
+  {
+   "id": "ce04-r4",
+   "titulo": "Quem faz o quê: fiscal, recebimento, documentos",
+   "reconhecer": "Pergunta de atribuição: quem recebe a obra, o que cabe ao fiscal técnico, qual documento ou regime de execução se usa.",
+   "passos": [
+    "Ache a palavra-chave: provisório, definitivo, campo, trabalhista, opinião, causa, projeto básico.",
+    "Recebimento: provisório pelo responsável pela fiscalização; definitivo por servidor ou comissão designada.",
+    "Fiscal técnico: campo, medições, notificar falhas. Administrativo: trabalhista, prazos, garantias. Gestor: coordena.",
+    "Documento: vistoria constata, perícia investiga a causa, laudo relata e conclui, parecer opina.",
+    "Regime: quem faz o projeto básico? Contratado = integrada; Administração = semi-integrada."
+   ],
+   "armadilha": "Trocar provisório por definitivo, ou dar ao fiscal técnico tarefa do fiscal administrativo ou do gestor.",
+   "exemplo": "ce04-q8"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "ce04-g1",
+   "q": "ce04-q2",
+   "roteiro": "ce04-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Que tipo de contrato é este e qual o teto de acréscimo?",
+     "opcoes": [
+      "Reforma de edifício: até 50%",
+      "Obra ou serviço comum: até 25%"
+     ],
+     "correta": 0,
+     "dica": "Releia o objeto: construção nova ou reforma de prédio?",
+     "explica": "Reforma de prédio escolar: acréscimo até 50% do valor inicial atualizado (Lei 14.133/2021, art. 125)."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Sobre qual valor se calcula esse teto?",
+     "opcoes": [
+      "Valor inicial atualizado: R$ 960 mil",
+      "Valor já aditado: R$ 1.140 mil",
+      "Aditivo anterior: R$ 180 mil"
+     ],
+     "correta": 0,
+     "dica": "A base do art. 125 não muda com os aditivos.",
+     "explica": "A base é sempre o valor inicial atualizado, R$ 960.000,00. Usar 1.140 mil leva ao distrator de R$ 390 mil."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o teto de todos os acréscimos somados?",
+     "valor": 480000,
+     "unidade": "R$",
+     "dica": "Metade do valor inicial.",
+     "explica": "50% de 960.000 = R$ 480.000,00. Esse teto vale para a soma de todos os acréscimos."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "O que fazer com os R$ 180 mil já acrescidos?",
+     "opcoes": [
+      "Descontar do teto",
+      "Ignorar: o teto vale para cada aditivo",
+      "Somar ao teto"
+     ],
+     "correta": 0,
+     "dica": "O teto é da soma dos acréscimos, não de cada um.",
+     "explica": "Os 180 mil já consumiram parte do teto: eles saem dos 480 mil."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o valor máximo do novo aditivo?",
+     "valor": 300000,
+     "unidade": "R$",
+     "dica": "Teto menos o que já foi usado.",
+     "explica": "480.000 − 180.000 = R$ 300.000,00."
+    }
+   ],
+   "fecho": "Reforma: 50% de 960 mil = 480 mil; menos os 180 mil já acrescidos = R$ 300 mil. Os erros típicos: não descontar (480 mil) ou usar 25% de obra nova (240 mil ou 60 mil)."
+  },
+  {
+   "id": "ce04-g2",
+   "q": "ce04-q3",
+   "roteiro": "ce04-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "A supressão de 20% incide sobre qual valor?",
+     "opcoes": [
+      "Sobre o valor já alterado",
+      "Sobre o valor inicial de R$ 2 milhões"
+     ],
+     "correta": 0,
+     "dica": "Leia o fim da segunda frase do enunciado.",
+     "explica": "O enunciado diz \"calculada sobre o valor já alterado\": a base da supressão é o valor depois do acréscimo."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual montagem dá o valor final?",
+     "opcoes": [
+      "2.000.000 × 1,2 × 0,8",
+      "2.000.000 × (1 + 0,2 − 0,2)",
+      "2.000.000 × 0,8"
+     ],
+     "correta": 0,
+     "dica": "Base nova a cada passo: multiplique fatores.",
+     "explica": "Com base alterada, os fatores se multiplicam: +20% = 1,2 e −20% = 0,8. Somar os percentuais daria 2 milhões, o erro clássico."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o valor do contrato após o acréscimo?",
+     "valor": 2400000,
+     "unidade": "R$",
+     "dica": "2.000.000 × 1,2.",
+     "explica": "2.000.000 × 1,20 = R$ 2.400.000,00."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "De quanto é a supressão de 20% sobre o valor alterado?",
+     "valor": 480000,
+     "unidade": "R$",
+     "dica": "10% de 2.400.000 é 240.000; dobre.",
+     "explica": "20% de 2.400.000 = R$ 480.000,00."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o valor final do contrato?",
+     "valor": 1920000,
+     "unidade": "R$",
+     "dica": "Valor alterado menos a supressão.",
+     "explica": "2.400.000 − 480.000 = R$ 1.920.000,00, ou 2.000.000 × 0,96."
+    }
+   ],
+   "fecho": "2.000.000 × 1,2 = 2.400.000; menos 20% dele (480.000) = R$ 1.920.000. Quem acha que +20% e −20% se anulam marca 2 milhões; o efeito real é −4%."
+  },
+  {
+   "id": "ce04-g3",
+   "q": "ce04-q4",
+   "roteiro": "ce04-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual limite vale para o acréscimo nesta reforma?",
+     "opcoes": [
+      "50% do valor inicial",
+      "25% do valor inicial",
+      "20% do valor inicial"
+     ],
+     "correta": 0,
+     "dica": "Ginásio é edifício. O que a lei dá para reforma?",
+     "explica": "Acréscimo em reforma de edifício ou equipamento: até 50% (Lei 14.133/2021, art. 125)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o acréscimo máximo?",
+     "valor": 400000,
+     "unidade": "R$",
+     "dica": "Metade de 800 mil.",
+     "explica": "50% de 800.000 = R$ 400.000,00."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "E o limite da supressão nesta reforma?",
+     "opcoes": [
+      "Fica em 25%",
+      "Sobe para 50%, como o acréscimo"
+     ],
+     "correta": 0,
+     "dica": "Os 50% da reforma valem para qual tipo de alteração?",
+     "explica": "O art. 125 eleva para 50% apenas os acréscimos em reforma; a supressão continua em 25%."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual a supressão máxima?",
+     "valor": 200000,
+     "unidade": "R$",
+     "dica": "Um quarto de 800 mil.",
+     "explica": "25% de 800.000 = R$ 200.000,00."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Resposta, na ordem acréscimo e supressão:",
+     "opcoes": [
+      "R$ 400.000,00 e R$ 200.000,00.",
+      "R$ 400.000,00 e R$ 400.000,00.",
+      "R$ 200.000,00 e R$ 400.000,00."
+     ],
+     "correta": 0,
+     "dica": "Confira a ordem pedida no enunciado.",
+     "explica": "Acréscimo de R$ 400 mil (50%) e supressão de R$ 200 mil (25%)."
+    }
+   ],
+   "fecho": "Reforma: acréscimo até 50% (400 mil), supressão só até 25% (200 mil). O erro mais comum é estender os 50% à supressão e marcar 400 mil nos dois."
+  },
+  {
+   "id": "ce04-g4",
+   "q": "ce04-q5",
+   "roteiro": "ce04-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual corte define a proposta inexequível em obra, pela Lei 14.133/2021?",
+     "opcoes": [
+      "Abaixo de 75% do orçado",
+      "Abaixo de 70% do orçado",
+      "Abaixo de 85% do orçado"
+     ],
+     "correta": 0,
+     "dica": "70% era a lei antiga.",
+     "explica": "Art. 59, §4º: inexequível abaixo de 75% do valor orçado pela Administração. Os 70% eram da Lei 8.666/1993."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Uma proposta entre 75% e 85% do orçado é:",
+     "opcoes": [
+      "Exequível, com garantia adicional",
+      "Inexequível"
+     ],
+     "correta": 0,
+     "dica": "Os 85% disparam outra consequência, não a desclassificação.",
+     "explica": "Abaixo de 85% exige-se garantia adicional (art. 59, §5º); a proposta não fica inexequível. Por isso 85% (R$ 2.040.000) é distrator."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto é 25% de R$ 2.400.000?",
+     "valor": 600000,
+     "unidade": "R$",
+     "dica": "Um quarto: divida por 4.",
+     "explica": "2.400.000 ÷ 4 = R$ 600.000,00. Tirar 25% é o jeito fácil de achar 75%."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Abaixo de que valor a proposta é inexequível?",
+     "valor": 1800000,
+     "unidade": "R$",
+     "dica": "Orçado menos o quarto que você achou.",
+     "explica": "2.400.000 − 600.000 = R$ 1.800.000,00 (75% do orçado)."
+    }
+   ],
+   "fecho": "Lei 14.133: inexequível abaixo de 75% do orçado; 75% de 2,4 milhões = R$ 1,8 milhão. Quem usa os 70% da Lei 8.666 marca 1,68 milhão; quem usa 85% marca 2,04 milhões."
+  },
+  {
+   "id": "ce04-g5",
+   "q": "ce04-q6",
+   "roteiro": "ce04-r3",
+   "passos": [
+    {
+     "tipo": "numero",
+     "pergunta": "A proposta corresponde a que percentual do orçado?",
+     "valor": 80,
+     "unidade": "%",
+     "dica": "Divida 3,2 por 4.",
+     "explica": "3.200.000 ÷ 4.000.000 = 0,8, ou seja, 80% do orçado."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Comparada ao corte de inexequibilidade, a proposta é:",
+     "opcoes": [
+      "Exequível: 80% não é inferior a 75%",
+      "Inexequível: 80% é inferior a 85%"
+     ],
+     "correta": 0,
+     "dica": "Qual é o corte de inexequibilidade em obras?",
+     "explica": "Inexequível só abaixo de 75% (art. 59, §4º). 80% está acima: exequível."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "E quanto à garantia adicional?",
+     "opcoes": [
+      "É exigida: 80% é inferior a 85%",
+      "É dispensada, porque a proposta é exequível"
+     ],
+     "correta": 0,
+     "dica": "O gatilho da garantia adicional é outro percentual.",
+     "explica": "Art. 59, §5º: proposta inferior a 85% do orçado exige garantia adicional, sem prejuízo das demais."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é a conclusão?",
+     "opcoes": [
+      "é exequível, mas exige garantia adicional.",
+      "é inexequível e deve ser desclassificada.",
+      "é exequível e dispensa qualquer garantia extra."
+     ],
+     "correta": 0,
+     "dica": "Junte os dois cortes.",
+     "explica": "80% fica entre 75% e 85%: exequível, com garantia adicional."
+    }
+   ],
+   "fecho": "80% do orçado: acima de 75% (exequível) e abaixo de 85% (garantia adicional, de orçado − proposta = R$ 800 mil). Quem trata 85% como corte desclassifica; quem lembra só dos 75% esquece a garantia."
+  },
+  {
+   "id": "ce04-g6",
+   "q": "ce04-q7",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Que limite a questão pede?",
+     "opcoes": [
+      "Garantia contratual (art. 98)",
+      "Limite de aditivo (art. 125)",
+      "Garantia adicional da proposta (art. 59)"
+     ],
+     "correta": 0,
+     "dica": "Fala de garantia exigida no contrato, não de alteração nem de proposta barata.",
+     "explica": "É a garantia contratual do art. 98. Usar os 25% de aditivo leva ao distrator de R$ 750 mil."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual teto se aplica a este contrato?",
+     "opcoes": [
+      "10%: majorada por complexidade e riscos",
+      "5%: garantia comum",
+      "30%: seguro-garantia de grande vulto"
+     ],
+     "correta": 0,
+     "dica": "O edital justificou complexidade e riscos, e a obra não é de grande vulto.",
+     "explica": "Comum: até 5%. Com justificativa de complexidade técnica e riscos: até 10% (art. 98). Os 30% são só para grande vulto (art. 99)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o valor máximo da garantia?",
+     "valor": 300000,
+     "unidade": "R$",
+     "dica": "Um décimo de 3 milhões.",
+     "explica": "10% de 3.000.000 = R$ 300.000,00."
+    }
+   ],
+   "fecho": "Garantia contratual: 5% comum, 10% se justificada, 30% só em grande vulto. Aqui, 10% de 3 milhões = R$ 300 mil. Sem a majoração daria 150 mil; com o teto de grande vulto, 900 mil."
+  },
+  {
+   "id": "ce04-g7",
+   "q": "ce04-q13",
+   "roteiro": "ce04-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Na empreitada por preço unitário, o que se paga na medição?",
+     "opcoes": [
+      "Quantidade medida × preço unitário",
+      "Quantidade prevista × preço unitário",
+      "Saldo ainda não executado × preço unitário"
+     ],
+     "correta": 0,
+     "dica": "Preço certo de unidades determinadas: paga-se o que foi feito.",
+     "explica": "Preço unitário (art. 6º, XXVIII): paga-se o efetivamente medido. Pagar o previsto é raciocínio de preço global."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos m³ entram na conta?",
+     "valor": 1500,
+     "unidade": "m³",
+     "dica": "O que a fiscalização mediu no mês?",
+     "explica": "Entram os 1.500 m³ medidos, não os 2.000 m³ previstos."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o valor a pagar?",
+     "valor": 60000,
+     "unidade": "R$",
+     "dica": "1.500 × 40: faça 15 × 4 e acrescente os zeros.",
+     "explica": "1.500 × 40 = R$ 60.000,00."
+    }
+   ],
+   "fecho": "Preço unitário paga o medido: 1.500 m³ × R$ 40 = R$ 60 mil. Quem paga o previsto marca 80 mil; quem calcula o saldo (500 m³) marca 20 mil."
+  }
+ ],
+ "vf": [
+  {
+   "id": "ce04-v1",
+   "afirmacao": "Em contrato de obra nova, o contratado é obrigado a aceitar acréscimos ou supressões de até 25% do valor inicial atualizado.",
+   "certo": true,
+   "porque": "Lei 14.133/2021, art. 125: até 25% para obra ou serviço; os 50% valem só para acréscimo em reforma."
+  },
+  {
+   "id": "ce04-v2",
+   "afirmacao": "Em reforma de edifício, o contratado é obrigado a aceitar supressões de até 50% do valor inicial atualizado.",
+   "certo": false,
+   "porque": "Os 50% valem só para acréscimo em reforma; a supressão continua limitada a 25% (art. 125)."
+  },
+  {
+   "id": "ce04-v3",
+   "afirmacao": "Em reforma de edifício ou equipamento, o limite de acréscimo unilateral é de 50% do valor inicial atualizado do contrato.",
+   "certo": true,
+   "porque": "Lei 14.133/2021, art. 125: acréscimos em reforma de edifício ou equipamento até 50%."
+  },
+  {
+   "id": "ce04-v4",
+   "afirmacao": "Uma reforma de R$ 600 mil que já teve aditivo de R$ 100 mil admite novo acréscimo de até R$ 300 mil.",
+   "certo": false,
+   "porque": "50% de 600 mil = 300 mil é o teto de todos os acréscimos; descontados os 100 mil já feitos, sobram R$ 200 mil."
+  },
+  {
+   "id": "ce04-v5",
+   "afirmacao": "Acréscimo de 10% seguido de supressão de 10% calculada sobre o valor já alterado deixa o contrato 1% abaixo do inicial.",
+   "certo": true,
+   "porque": "Sobre o valor alterado, os fatores se multiplicam: 1,1 × 0,9 = 0,99."
+  },
+  {
+   "id": "ce04-v6",
+   "afirmacao": "Um contrato que recebe acréscimo de 20% e depois supressão de 20% sobre o valor já alterado volta ao valor inicial.",
+   "certo": false,
+   "porque": "1,2 × 0,8 = 0,96: o valor final fica 4% abaixo do inicial."
+  },
+  {
+   "id": "ce04-v7",
+   "afirmacao": "Em obras e serviços de engenharia, a proposta inferior a 75% do valor orçado pela Administração é considerada inexequível.",
+   "certo": true,
+   "porque": "Lei 14.133/2021, art. 59, §4º. Na antiga Lei 8.666, o corte era 70%."
+  },
+  {
+   "id": "ce04-v8",
+   "afirmacao": "Pela Lei 14.133/2021, é inexequível a proposta de obra inferior a 70% do valor orçado pela Administração.",
+   "certo": false,
+   "porque": "70% era o corte da Lei 8.666/1993; na Lei 14.133/2021 o corte é 75% (art. 59, §4º)."
+  },
+  {
+   "id": "ce04-v9",
+   "afirmacao": "Proposta de obra inferior a 85% do valor orçado é inexequível e deve ser desclassificada.",
+   "certo": false,
+   "porque": "Abaixo de 85% a proposta exige garantia adicional; inexequível é só abaixo de 75% (art. 59, §§4º e 5º)."
+  },
+  {
+   "id": "ce04-v10",
+   "afirmacao": "A garantia adicional exigida de proposta inferior a 85% do orçado é igual à diferença entre o valor orçado e a proposta.",
+   "certo": true,
+   "porque": "Art. 59, §5º: os 85% são só o gatilho; o valor da garantia vai até o orçado (100%)."
+  },
+  {
+   "id": "ce04-v11",
+   "afirmacao": "Obra orçada em R$ 2 milhões com proposta de R$ 1,6 milhão: a proposta é exequível, mas exige garantia adicional de R$ 400 mil.",
+   "certo": true,
+   "porque": "75% de 2 milhões = 1,5 milhão (1,6 está acima); 85% = 1,7 milhão (1,6 está abaixo). Garantia: 2 milhões − 1,6 milhão = 400 mil."
+  },
+  {
+   "id": "ce04-v12",
+   "afirmacao": "A garantia contratual comum é de até 5% do valor inicial, podendo chegar a 10% se justificada pela complexidade técnica e pelos riscos.",
+   "certo": true,
+   "porque": "Lei 14.133/2021, art. 98."
+  },
+  {
+   "id": "ce04-v13",
+   "afirmacao": "Em obra de grande vulto, o seguro-garantia com cláusula de retomada pode chegar a 50% do valor inicial do contrato.",
+   "certo": false,
+   "porque": "Art. 99: até 30% do valor inicial do contrato."
+  },
+  {
+   "id": "ce04-v14",
+   "afirmacao": "Quem escolhe a modalidade de garantia contratual, entre caução, seguro-garantia e fiança bancária, é a Administração.",
+   "certo": false,
+   "porque": "A escolha cabe ao contratado, entre as modalidades previstas no art. 96, §1º."
+  },
+  {
+   "id": "ce04-v15",
+   "afirmacao": "Na contratação integrada, o contratado elabora o projeto básico e o projeto executivo.",
+   "certo": true,
+   "porque": "Lei 14.133/2021, art. 6º, XXXII. Na semi-integrada, o contratado recebe o básico pronto e faz só o executivo."
+  },
+  {
+   "id": "ce04-v16",
+   "afirmacao": "Na contratação semi-integrada, o contratado elabora os projetos básico e executivo, partindo de um anteprojeto.",
+   "certo": false,
+   "porque": "Isso é a contratação integrada. Na semi-integrada, o projeto básico vem da Administração e o contratado faz só o executivo."
+  },
+  {
+   "id": "ce04-v17",
+   "afirmacao": "Na empreitada por preço unitário, paga-se a quantidade prevista no contrato, ainda que a quantidade medida seja menor.",
+   "certo": false,
+   "porque": "Paga-se o que foi efetivamente medido: quantidade medida × preço unitário (art. 6º, XXVIII)."
+  },
+  {
+   "id": "ce04-v18",
+   "afirmacao": "O recebimento provisório de obra é feito pelo responsável pelo acompanhamento e fiscalização, mediante termo detalhado.",
+   "certo": true,
+   "porque": "Lei 14.133/2021, art. 140, I, a."
+  },
+  {
+   "id": "ce04-v19",
+   "afirmacao": "O recebimento definitivo de obra é feito pelo responsável pelo acompanhamento e fiscalização, mediante termo detalhado.",
+   "certo": false,
+   "porque": "O definitivo é de servidor ou comissão designada (art. 140, I, b); no Decreto 11.246/2022, do gestor ou comissão. O fiscal faz o provisório."
+  },
+  {
+   "id": "ce04-v20",
+   "afirmacao": "Após o recebimento definitivo, o contratado responde pela solidez e segurança da obra por no mínimo 5 anos.",
+   "certo": true,
+   "porque": "Lei 14.133/2021, art. 140, §6º; o edital e o contrato podem admitir prazo maior."
+  },
+  {
+   "id": "ce04-v21",
+   "afirmacao": "Pelo Código Civil, o dono da obra deve propor a ação contra o empreiteiro em 90 dias do aparecimento do vício.",
+   "certo": false,
+   "porque": "Art. 618, parágrafo único: 180 dias do aparecimento do vício ou defeito, dentro dos 5 anos de garantia."
+  },
+  {
+   "id": "ce04-v22",
+   "afirmacao": "O fiscal do contrato anota em registro próprio todas as ocorrências relacionadas à execução.",
+   "certo": true,
+   "porque": "Lei 14.133/2021, art. 117, §1º. Na prática, o diário de obra ou Livro de Ordem."
+  },
+  {
+   "id": "ce04-v23",
+   "afirmacao": "Verificar a regularidade trabalhista e previdenciária da contratada é atribuição típica do fiscal técnico.",
+   "certo": false,
+   "porque": "Isso é do fiscal administrativo. O fiscal técnico acompanha a execução, confere medições e notifica a contratada para corrigir falhas."
+  },
+  {
+   "id": "ce04-v24",
+   "afirmacao": "Pela Lei 6.496/1977, todo contrato, escrito ou verbal, de obra ou serviço de engenharia fica sujeito à ART.",
+   "certo": true,
+   "porque": "Lei 6.496/1977, art. 1º: sujeição à Anotação de Responsabilidade Técnica."
+  },
+  {
+   "id": "ce04-v25",
+   "afirmacao": "A perda de valor de um prédio bem conservado, cuja planta ficou inadequada ao uso atual, é depreciação física.",
+   "certo": false,
+   "porque": "É depreciação funcional (obsolescência). A física vem do desgaste e da deterioração dos materiais."
+  },
+  {
+   "id": "ce04-v26",
+   "afirmacao": "Parecer técnico é a opinião fundamentada de especialista sobre uma questão, sem necessidade de perícia.",
+   "certo": true,
+   "porque": "O laudo pressupõe perícia, que investiga a causa; o parecer é opinião técnica fundamentada."
+  },
+  {
+   "id": "ce04-v27",
+   "afirmacao": "Pela Lei 14.133/2021, a construção de uma unidade de saúde, que não é serviço comum de engenharia, pode ser licitada por pregão.",
+   "certo": false,
+   "porque": "Pregão não serve para obra; vale para serviço comum de engenharia (art. 29, parágrafo único). Para obra, a modalidade é a concorrência."
+  },
+  {
+   "id": "ce04-v28",
+   "afirmacao": "Na Lei 14.133/2021, a sanção de impedimento de licitar e contratar dura até 5 anos.",
+   "certo": false,
+   "porque": "Art. 156: impedimento até 3 anos; declaração de inidoneidade de 3 a 6 anos."
+  },
+  {
+   "id": "ce04-v29",
+   "afirmacao": "Em contrato de escopo predefinido, se a obra não for concluída no período firmado, a vigência é prorrogada automaticamente.",
+   "certo": true,
+   "porque": "Lei 14.133/2021, art. 111. Se houver culpa do contratado, ele fica em mora e sujeito a sanções."
+  },
+  {
+   "id": "ce04-v30",
+   "afirmacao": "Fato imprevisível que eleva extraordinariamente o preço de um insumo justifica o restabelecimento do equilíbrio econômico-financeiro.",
+   "certo": true,
+   "porque": "Art. 124, II, d. O reajuste por índice repõe inflação ordinária, não choque extraordinário."
+  }
+ ]
+}

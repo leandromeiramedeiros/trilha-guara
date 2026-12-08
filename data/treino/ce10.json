@@ -1,0 +1,691 @@
+{
+ "id": "ce10",
+ "roteiros": [
+  {
+   "id": "ce10-r1",
+   "titulo": "Viga isostática: momento máximo",
+   "reconhecer": "Viga biapoiada, com balanço, Gerber ou inclinada; pede momento máximo, reação ou o momento que traciona as fibras superiores ou inferiores.",
+   "passos": [
+    "Desenhe a viga, os apoios e as cargas; troque cada carga distribuída por q × comprimento, no meio do trecho.",
+    "Sublinhe a fibra que o comando pede: inferior é o vão (positivo); superior é balanço, engaste ou apoio com balanço.",
+    "Resolva antes, na viga Gerber, o trecho que se apoia na rótula e leve a reação, invertida, ao trecho que o sustenta.",
+    "Aplique a fórmula pronta: q·L²/8, P·L/4 ou P·a·b/L no vão; q·a²/2 ou P·a no balanço.",
+    "Subtraia o balanço do vão (q·L²/8 − q·a²/2); some as parcelas se as cargas dão máximo no mesmo ponto.",
+    "Confira pelo equilíbrio: ache as reações e o momento das forças de um lado, onde o cortante zera."
+   ],
+   "armadilha": "Marcar o momento sobre o apoio quando o comando pede a fibra inferior, ou esquecer o ÷ 2 do balanço (q·a² em vez de q·a²/2).",
+   "exemplo": "ce10-q3"
+  },
+  {
+   "id": "ce10-r2",
+   "titulo": "Treliça: força numa barra",
+   "reconhecer": "Treliça de banzos paralelos ou tesoura, com cargas nos nós; pede a força numa barra, se ela é tracionada ou comprimida, ou quais barras são nulas.",
+   "passos": [
+    "Calcule as reações; com carga simétrica, cada apoio leva metade da carga total.",
+    "Procure barras nulas: nó sem carga com 2 barras não alinhadas, ou com 3 barras sendo 2 alinhadas.",
+    "Corte até 3 barras (barra no meio do vão) e some momentos no ponto onde as outras duas se cruzam.",
+    "Divida esse momento pela altura da treliça para achar a força no banzo.",
+    "Defina o sentido: biapoiada com carga para baixo comprime o banzo superior e traciona o inferior.",
+    "Use o método dos nós para barra junto ao apoio: equilíbrio vertical e horizontal, com seno e cosseno."
+   ],
+   "armadilha": "Acertar o módulo e errar o sentido, ou esquecer a carga do nó que fica entre o apoio e o polo de momentos.",
+   "exemplo": "ce10-q37"
+  },
+  {
+   "id": "ce10-r3",
+   "titulo": "Tensões e deformações: tudo em kN e cm",
+   "reconhecer": "Seção retangular ou circular, barra ou cabo; pede tensão de flexão, cisalhamento ou torção, alongamento, flecha ou altura mínima da seção.",
+   "passos": [
+    "Passe tudo para kN e cm: kN·m × 100 = kN·cm; MPa ÷ 10 = kN/cm²; GPa × 100 = kN/cm².",
+    "Escolha a fórmula: M/W com W = b·h²/6; 1,5·V/A; T·r/J; N·L/(E·A); P·L³/(48·E·I).",
+    "Ponha h na direção da carga: a altura entra ao quadrado em W e ao cubo em I.",
+    "Calcule o ΔL de cada trecho, se a barra tiver trechos, e some; não use área média.",
+    "Converta o resultado no fim: kN/cm² × 10 = MPa; cm × 10 = mm."
+   ],
+   "armadilha": "Usar V/A no cisalhamento, trocar base e altura ou esquecer de passar kN/cm² para MPa: cada um desses erros está nas alternativas.",
+   "exemplo": "ce10-q11"
+  },
+  {
+   "id": "ce10-r4",
+   "titulo": "Hiperestática e arco triarticulado: fórmula pronta",
+   "reconhecer": "Viga engastada-apoiada ou biengastada com carga uniforme, ou arco/pórtico triarticulado ou atirantado; pede reação, momento, empuxo ou força no tirante.",
+   "passos": [
+    "Identifique os vínculos: engaste + apoio, dois engastes, ou dois apoios fixos com rótula no topo.",
+    "Calcule a carga total q·L antes de tudo.",
+    "Dê 5/8 de q·L ao engaste e 3/8 ao apoio na engastada-apoiada; momento no engaste q·L²/8.",
+    "Use q·L²/12 nos engastes e q·L²/24 no meio na biengastada; reações q·L/2.",
+    "Divida M₀ = q·L²/8 pela flecha f para ter o empuxo H do triarticulado; no atirantado, H é a tração do tirante."
+   ],
+   "armadilha": "Trocar as reações (o engaste, mais rígido, leva 5/8) ou parar em M₀ sem dividir pela flecha f.",
+   "exemplo": "ce10-q39"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "ce10-g1",
+   "q": "ce10-q3",
+   "roteiro": "ce10-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "Momento sobre o apoio, tracionando em cima",
+      "Momento no meio do vão, tracionando embaixo",
+      "Maior momento da viga, em módulo"
+     ],
+     "correta": 1,
+     "dica": "Releia o final do enunciado: qual ponto e qual fibra?",
+     "explica": "Pede o momento no meio do vão de 6 m, que traciona as fibras inferiores (positivo)."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como montar o momento no meio do vão?",
+     "opcoes": [
+      "q·L²/8 do vão mais q·a²/2 do balanço",
+      "q·L²/8 usando os 10 m da viga inteira",
+      "q·L²/8 do vão menos q·a²/2 do balanço"
+     ],
+     "correta": 2,
+     "dica": "Os balanços puxam as pontas do vão para baixo: ajudam ou atrapalham o vão?",
+     "explica": "Os balanços aliviam o vão: M no meio = q·L²/8 − q·a²/2, com L = 6 m (entre apoios) e a = 2 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale o momento sobre cada apoio, q·a²/2?",
+     "valor": 20,
+     "unidade": "kN·m",
+     "dica": "q = 10 kN/m e a = 2 m.",
+     "explica": "10 × 2² ÷ 2 = 10 × 4 ÷ 2 = 20 kN·m, tracionando as fibras superiores."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto valeria o vão de 6 m sozinho, q·L²/8?",
+     "valor": 45,
+     "unidade": "kN·m",
+     "dica": "L² = 36.",
+     "explica": "10 × 36 ÷ 8 = 45 kN·m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o momento no meio do vão?",
+     "valor": 25,
+     "unidade": "kN·m",
+     "dica": "Vão menos balanço.",
+     "explica": "45 − 20 = 25 kN·m, tracionando as fibras inferiores. Conferência: reações de 50 kN; 50 × 3 − 50 × 2,5 = 150 − 125 = 25."
+    }
+   ],
+   "fecho": "Balanço q·a²/2 = 20; vão isolado q·L²/8 = 45; meio do vão 45 − 20 = 25 kN·m. Erros típicos: marcar 20 (fibra superior), 45 (ignora os balanços) ou 65 (soma em vez de subtrair)."
+  },
+  {
+   "id": "ce10-g2",
+   "q": "ce10-q5",
+   "roteiro": "ce10-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Por qual trecho começar?",
+     "opcoes": [
+      "Pelo trecho AC, que tem o engaste",
+      "Pela viga inteira, de uma vez",
+      "Pelo trecho CB, que se apoia na rótula"
+     ],
+     "correta": 2,
+     "dica": "Qual trecho cairia se o outro sumisse?",
+     "explica": "CB não tem estabilidade própria: apoia-se na rótula C. Resolva-o primeiro, como biapoiado em C e B."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a reação do trecho CB na rótula C?",
+     "valor": 30,
+     "unidade": "kN",
+     "dica": "Carga total do trecho CB, dividida entre dois apoios simétricos.",
+     "explica": "10 × 6 = 60 kN, simétrica: 30 kN em C e 30 kN em B."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a rótula passa para o trecho AC?",
+     "opcoes": [
+      "Momento de 45 kN·m em C",
+      "Força de 30 kN para baixo, na ponta C",
+      "Nada, porque a rótula zera tudo"
+     ],
+     "correta": 1,
+     "dica": "A rótula zera o momento, mas e a força?",
+     "explica": "A rótula transmite força (cortante), não momento. A reação de 30 kN volta invertida, para baixo, na ponta C de AC."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Que esquema o trecho AC vira e qual fórmula usar?",
+     "opcoes": [
+      "Balanço de 2 m com carga na ponta: M = P·a",
+      "Balanço com os 60 kN na ponta: M = 60 × 2",
+      "Biapoiada com carga no meio: M = P·L/4"
+     ],
+     "correta": 0,
+     "dica": "AC é engastado em A e livre em C, onde chega uma força.",
+     "explica": "AC é um balanço de 2 m engastado em A com 30 kN na ponta: M = P·a."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale o momento no engaste A?",
+     "valor": 60,
+     "unidade": "kN·m",
+     "dica": "P = 30 kN, a = 2 m.",
+     "explica": "30 × 2 = 60 kN·m, tracionando as fibras superiores."
+    }
+   ],
+   "fecho": "Resolva CB biapoiado (30 kN em C), leve 30 kN para baixo à ponta do balanço AC e faça P·a = 30 × 2 = 60 kN·m. Erros típicos: 120 (carga toda na ponta) e 0 (rótula com engaste)."
+  },
+  {
+   "id": "ce10-g3",
+   "q": "ce10-q37",
+   "roteiro": "ce10-r2",
+   "passos": [
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a reação em cada apoio?",
+     "valor": 15,
+     "unidade": "kN",
+     "dica": "Três cargas de 10 kN, simétricas.",
+     "explica": "Carga total 3 × 10 = 30 kN, simétrica: 15 kN em cada apoio."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Em torno de que ponto somar os momentos?",
+     "opcoes": [
+      "Do apoio da esquerda",
+      "Do nó onde se cruzam as outras duas barras cortadas",
+      "Do meio do banzo superior cortado"
+     ],
+     "correta": 1,
+     "dica": "Escolha o ponto que faz sumir as duas forças que você não quer.",
+     "explica": "Ritter: o polo é o cruzamento da diagonal e do banzo inferior cortados, o nó inferior do meio do vão (x = 4 m)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o momento das forças à esquerda do corte em relação a esse polo?",
+     "valor": 40,
+     "unidade": "kN·m",
+     "dica": "Reação × 4 m, menos a carga do nó em x = 2 m × seu braço.",
+     "explica": "15 × 4 − 10 × 2 = 60 − 20 = 40 kN·m. A carga do nó x = 4 m está no próprio polo e não dá momento."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a força no banzo superior, em módulo?",
+     "valor": 20,
+     "unidade": "kN",
+     "dica": "Força no banzo = momento ÷ altura da treliça.",
+     "explica": "40 ÷ 2 = 20 kN."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é a resposta completa?",
+     "opcoes": [
+      "20 kN, tração",
+      "40 kN, compressão",
+      "20 kN, compressão"
+     ],
+     "correta": 2,
+     "dica": "Treliça biapoiada com carga para baixo funciona como viga no vão.",
+     "explica": "Momento positivo: banzo superior comprimido, inferior tracionado."
+    }
+   ],
+   "fecho": "Reações 15 kN; polo no nó inferior do meio; M = 15 × 4 − 10 × 2 = 40; força = 40 ÷ 2 = 20 kN, compressão. Erros típicos: 30 kN (esquece a carga em x = 2 m) e tração (sentido trocado)."
+  },
+  {
+   "id": "ce10-g4",
+   "q": "ce10-q11",
+   "roteiro": "ce10-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual fórmula dá a tensão normal máxima de flexão?",
+     "opcoes": [
+      "σ = 1,5·V/A",
+      "σ = M/W, com W = b·h²/12",
+      "σ = M/W, com W = b·h²/6"
+     ],
+     "correta": 2,
+     "dica": "Tensão normal vem do momento; b·h³/12 é a inércia, não W.",
+     "explica": "σ = M/W, com W = b·h²/6 e h na direção da carga: 30 cm, eixo de maior inércia."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale W?",
+     "valor": 1500,
+     "unidade": "cm³",
+     "dica": "b = 10 cm e h = 30 cm.",
+     "explica": "10 × 30² ÷ 6 = 10 × 900 ÷ 6 = 1.500 cm³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto é o momento de 15 kN·m em kN·cm?",
+     "valor": 1500,
+     "unidade": "kN·cm",
+     "dica": "1 kN·m = 100 kN·cm.",
+     "explica": "15 × 100 = 1.500 kN·cm."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale σ em kN/cm²?",
+     "valor": 1,
+     "unidade": "kN/cm²",
+     "dica": "M ÷ W.",
+     "explica": "1.500 ÷ 1.500 = 1 kN/cm²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "E em MPa?",
+     "valor": 10,
+     "unidade": "MPa",
+     "dica": "1 kN/cm² = 10 MPa.",
+     "explica": "1 × 10 = 10 MPa: máxima nas bordas, nula na linha neutra."
+    }
+   ],
+   "fecho": "W = 10 × 900 ÷ 6 = 1.500 cm³; M = 1.500 kN·cm; σ = 1 kN/cm² = 10 MPa. Erros típicos: 1 MPa (sem converter), 20 MPa (W com ÷ 12) e 30 MPa (base e altura trocadas)."
+  },
+  {
+   "id": "ce10-g5",
+   "q": "ce10-q42",
+   "roteiro": "ce10-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual tensão de cisalhamento comparar com a admissível?",
+     "opcoes": [
+      "τ média = V/A",
+      "τ máx = 1,5·V/A, na linha neutra",
+      "τ máx = 2·V/A"
+     ],
+     "correta": 1,
+     "dica": "Na seção retangular, o cisalhamento é parabólico. Qual o fator do pico?",
+     "explica": "Na seção retangular, τ máx = 1,5·V/A, na linha neutra. V/A é só a média."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale 1,5 MPa em kN/cm²?",
+     "valor": 0.15,
+     "unidade": "kN/cm²",
+     "dica": "Divida MPa por 10.",
+     "explica": "1,5 ÷ 10 = 0,15 kN/cm²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a área mínima, A = 1,5·V/τ?",
+     "valor": 180,
+     "unidade": "cm²",
+     "dica": "1,5 × 18 = 27; agora divida por 0,15.",
+     "explica": "1,5 × 18 ÷ 0,15 = 27 ÷ 0,15 = 180 cm²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a altura mínima da seção?",
+     "valor": 18,
+     "unidade": "cm",
+     "dica": "h = A ÷ b, com b = 10 cm.",
+     "explica": "180 ÷ 10 = 18 cm. Conferência: 1,5 × 18 ÷ 180 = 0,15 kN/cm² = 1,5 MPa."
+    }
+   ],
+   "fecho": "τ máx = 1,5·V/A; 1,5 MPa = 0,15 kN/cm²; A = 27 ÷ 0,15 = 180 cm²; h = 18 cm. Erro preferido da banca: usar V/A e achar 12 cm; erros de conversão dão 1,8 ou 180 cm."
+  },
+  {
+   "id": "ce10-g6",
+   "q": "ce10-q13",
+   "roteiro": "ce10-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Como montar o alongamento da barra de dois trechos?",
+     "opcoes": [
+      "ΔL = N·L/(E·A) em cada trecho, depois somar",
+      "Usar a área média (7,5 cm²) nos 2 m",
+      "Usar a menor área nos 2 m"
+     ],
+     "correta": 0,
+     "dica": "ΔL é inversamente proporcional à área: média de áreas não funciona.",
+     "explica": "Cada trecho tem sua área: calcule N·L/(E·A) de cada um e some."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale E = 200 GPa em kN/cm²?",
+     "valor": 20000,
+     "unidade": "kN/cm²",
+     "dica": "1 GPa = 100 kN/cm².",
+     "explica": "200 × 100 = 20.000 kN/cm²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Alongamento do trecho de 10 cm², em cm?",
+     "valor": 0.05,
+     "unidade": "cm",
+     "dica": "N = 100 kN, L = 1 m = 100 cm.",
+     "explica": "100 × 100 ÷ (20.000 × 10) = 10.000 ÷ 200.000 = 0,05 cm."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Alongamento do trecho de 5 cm², em cm?",
+     "valor": 0.1,
+     "unidade": "cm",
+     "dica": "Metade da área...",
+     "explica": "100 × 100 ÷ (20.000 × 5) = 10.000 ÷ 100.000 = 0,10 cm: metade da área, o dobro do alongamento."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Alongamento total, em cm?",
+     "valor": 0.15,
+     "unidade": "cm",
+     "dica": "Some os dois trechos.",
+     "explica": "0,05 + 0,10 = 0,15 cm."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "E em mm?",
+     "valor": 1.5,
+     "unidade": "mm",
+     "dica": "1 cm = 10 mm.",
+     "explica": "0,15 × 10 = 1,5 mm."
+    }
+   ],
+   "fecho": "E = 20.000 kN/cm²; trechos de 0,05 e 0,10 cm; total 0,15 cm = 1,5 mm. Erros típicos: uma só área nos 2 m (1,0 ou 2,0 mm), área média (1,33 mm) e 0,15 mm (cm lido como mm)."
+  },
+  {
+   "id": "ce10-g7",
+   "q": "ce10-q45",
+   "roteiro": "ce10-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual fórmula de flecha usar?",
+     "opcoes": [
+      "5·q·L⁴/(384·E·I)",
+      "P·L³/(48·E·I)",
+      "P·L³/(3·E·I)"
+     ],
+     "correta": 1,
+     "dica": "Biapoiada, carga concentrada no meio.",
+     "explica": "Biapoiada com P no meio: f = P·L³/(48·E·I). P·L³/(3·E·I) é do balanço; a de 384 é de carga uniforme."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale E = 10 GPa em kN/cm²?",
+     "valor": 1000,
+     "unidade": "kN/cm²",
+     "dica": "1 GPa = 100 kN/cm².",
+     "explica": "10 × 100 = 1.000 kN/cm²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale I da seção 10 × 30 cm?",
+     "valor": 22500,
+     "unidade": "cm⁴",
+     "dica": "I = b·h³/12, com h = 30 cm (30³ = 27.000).",
+     "explica": "10 × 27.000 ÷ 12 = 22.500 cm⁴."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale o numerador P·L³? (L = 300 cm, L³ = 27.000.000)",
+     "valor": 270000000,
+     "unidade": "kN·cm³",
+     "dica": "P = 10 kN.",
+     "explica": "10 × 27.000.000 = 270.000.000."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale o denominador 48·E·I?",
+     "valor": 1080000000,
+     "unidade": "kN·cm²",
+     "dica": "48 × 1.000 × 22.500.",
+     "explica": "48 × 1.000 × 22.500 = 1.080.000.000."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a flecha, em cm?",
+     "valor": 0.25,
+     "unidade": "cm",
+     "dica": "Corte os zeros: 270 ÷ 1.080.",
+     "explica": "270.000.000 ÷ 1.080.000.000 = 0,25 cm."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "E em mm?",
+     "valor": 2.5,
+     "unidade": "mm",
+     "dica": "1 cm = 10 mm.",
+     "explica": "0,25 × 10 = 2,5 mm."
+    }
+   ],
+   "fecho": "f = P·L³/(48·E·I) com E = 1.000 kN/cm² e I = 22.500 cm⁴ dá 0,25 cm = 2,5 mm. Erros típicos: 0,25 mm (unidade lida errada), 22,5 mm (base e altura trocadas), 40 mm (fórmula do balanço)."
+  },
+  {
+   "id": "ce10-g8",
+   "q": "ce10-q39",
+   "roteiro": "ce10-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Como se classifica a viga engastada-apoiada?",
+     "opcoes": [
+      "Isostática: 3 reações para 3 equações",
+      "Hipostática: faltam vínculos",
+      "Hiperestática: 4 reações para 3 equações"
+     ],
+     "correta": 2,
+     "dica": "Conte: engaste dá 3 reações, apoio móvel dá 1.",
+     "explica": "3 + 1 = 4 reações para 3 equações: hiperestática. Só o equilíbrio não resolve; use a fórmula tabelada."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a carga total q·L?",
+     "valor": 80,
+     "unidade": "kN",
+     "dica": "q = 16 kN/m e L = 5 m.",
+     "explica": "16 × 5 = 80 kN."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Que fração da carga total vai para o engaste?",
+     "opcoes": [
+      "3/8 de q·L",
+      "5/8 de q·L",
+      "1/2 de q·L"
+     ],
+     "correta": 1,
+     "dica": "O engaste é mais rígido e puxa mais carga.",
+     "explica": "Engaste 5·q·L/8; apoio simples 3·q·L/8. Metade a metade só na biapoiada."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale a reação vertical no engaste?",
+     "valor": 50,
+     "unidade": "kN",
+     "dica": "5/8 de 80.",
+     "explica": "80 ÷ 8 × 5 = 50 kN; o apoio fica com 30 kN, e 50 + 30 = 80 confere."
+    }
+   ],
+   "fecho": "Carga total 16 × 5 = 80 kN; engaste 5/8 × 80 = 50 kN e apoio 3/8 × 80 = 30 kN. Erros típicos: 30 (reações trocadas), 40 (como biapoiada) e 80 (carga total)."
+  }
+ ],
+ "vf": [
+  {
+   "id": "ce10-v1",
+   "afirmacao": "Na viga biapoiada com carga uniforme q, o momento fletor máximo vale q·L²/8, no meio do vão.",
+   "certo": true,
+   "porque": "Reações de q·L/2 em cada apoio e momento máximo q·L²/8 no meio, onde o cortante zera."
+  },
+  {
+   "id": "ce10-v2",
+   "afirmacao": "Na viga biapoiada com carga concentrada P no meio do vão, o momento fletor máximo vale P·L/8.",
+   "certo": false,
+   "porque": "Com P no meio, o momento máximo é P·L/4, embaixo da carga; cada reação vale P/2."
+  },
+  {
+   "id": "ce10-v3",
+   "afirmacao": "No balanço de comprimento a com carga uniforme q, o momento no engaste vale q·a².",
+   "certo": false,
+   "porque": "Vale q·a²/2: a resultante q·a atua no meio do balanço, a a/2 do engaste."
+  },
+  {
+   "id": "ce10-v4",
+   "afirmacao": "No balanço com carga para baixo, o momento no engaste traciona as fibras superiores.",
+   "certo": true,
+   "porque": "A ponta desce e a face de cima estica: momento negativo, tracionando as fibras superiores."
+  },
+  {
+   "id": "ce10-v5",
+   "afirmacao": "Em viga com dois balanços iguais e carga uniforme, o momento no meio do vão é q·L²/8 menos o momento do balanço.",
+   "certo": true,
+   "porque": "Os balanços aliviam o vão: M no meio = q·L²/8 − q·a²/2; sobre o apoio, q·a²/2 tracionando em cima."
+  },
+  {
+   "id": "ce10-v6",
+   "afirmacao": "No vão de uma viga biapoiada com carga para baixo, o momento fletor traciona as fibras superiores.",
+   "certo": false,
+   "porque": "No vão da biapoiada o momento é positivo e traciona as fibras inferiores; tração em cima ocorre no balanço e no engaste."
+  },
+  {
+   "id": "ce10-v7",
+   "afirmacao": "Na viga Gerber, a rótula não transmite força cortante de um trecho para o outro.",
+   "certo": false,
+   "porque": "A rótula tem momento zero, mas transmite força: a reação do trecho apoiado nela passa, invertida, ao trecho que o sustenta."
+  },
+  {
+   "id": "ce10-v8",
+   "afirmacao": "Em viga inclinada com carga vertical por metro de projeção horizontal, o momento máximo se calcula com o comprimento inclinado.",
+   "certo": false,
+   "porque": "Usa-se o vão em planta: M máx = q·L²/8 com L horizontal. O comprimento inclinado só entra se a carga for dada por metro de viga."
+  },
+  {
+   "id": "ce10-v9",
+   "afirmacao": "Na viga Gerber, resolve-se primeiro o trecho que se apoia na rótula.",
+   "certo": true,
+   "porque": "Esse trecho não tem estabilidade própria; sua reação na rótula vira carga no trecho que o sustenta."
+  },
+  {
+   "id": "ce10-v10",
+   "afirmacao": "Em trecho de viga sem carga distribuída, o cortante é constante e o momento fletor varia em reta.",
+   "certo": true,
+   "porque": "Sem carga no trecho: cortante constante e momento linear. Com carga uniforme: cortante em reta inclinada e momento em parábola."
+  },
+  {
+   "id": "ce10-v11",
+   "afirmacao": "Viga engastada numa extremidade e com apoio móvel na outra tem 4 reações e é hiperestática.",
+   "certo": true,
+   "porque": "O engaste dá 3 reações e o apoio móvel dá 1: são 4 incógnitas para 3 equações de equilíbrio no plano."
+  },
+  {
+   "id": "ce10-v12",
+   "afirmacao": "O apoio de 2º gênero (fixo, articulação) impede a rotação e fornece 3 reações.",
+   "certo": false,
+   "porque": "O 2º gênero dá 2 reações (impede subir/descer e deslizar). Quem impede girar é o engaste, de 3º gênero, com 3 reações."
+  },
+  {
+   "id": "ce10-v13",
+   "afirmacao": "Na treliça biapoiada com cargas para baixo, o banzo superior é tracionado e o inferior, comprimido.",
+   "certo": false,
+   "porque": "É o contrário: banzo superior comprimido e inferior tracionado, como as fibras de uma viga. Na treliça em balanço, inverte."
+  },
+  {
+   "id": "ce10-v14",
+   "afirmacao": "Num nó de treliça sem carga com três barras, duas delas alinhadas, a terceira barra tem esforço nulo.",
+   "certo": true,
+   "porque": "Na direção perpendicular às barras alinhadas, só a terceira tem componente; sem carga no nó, ela tem de ser zero."
+  },
+  {
+   "id": "ce10-v15",
+   "afirmacao": "No método das seções, cortam-se até 3 barras e somam-se os momentos no ponto em que as outras duas barras cortadas se cruzam.",
+   "certo": true,
+   "porque": "No cruzamento das outras duas barras cortadas sobra só a força procurada. Em banzos paralelos, força no banzo = momento ÷ altura."
+  },
+  {
+   "id": "ce10-v16",
+   "afirmacao": "A condição b + r = 2·n basta para garantir que uma treliça plana é isostática.",
+   "certo": false,
+   "porque": "É só condição necessária: o arranjo também precisa ser estável, triangulado e com reações não todas paralelas nem concorrentes."
+  },
+  {
+   "id": "ce10-v17",
+   "afirmacao": "Em seção retangular, a tensão de cisalhamento máxima na flexão vale V/A.",
+   "certo": false,
+   "porque": "V/A é só a média. O máximo é 1,5·V/A, na linha neutra; nas bordas é zero."
+  },
+  {
+   "id": "ce10-v18",
+   "afirmacao": "O módulo resistente à flexão da seção retangular vale W = b·h²/12.",
+   "certo": false,
+   "porque": "W = b·h²/6, com h na direção da carga. O b·h³/12 é o momento de inércia I."
+  },
+  {
+   "id": "ce10-v19",
+   "afirmacao": "Na flexão de seção retangular, a tensão normal é nula na linha neutra e máxima nas bordas.",
+   "certo": true,
+   "porque": "σ = M/W, com W = b·h²/6: zero na linha neutra e máxima nas bordas, tração de um lado e compressão do outro."
+  },
+  {
+   "id": "ce10-v20",
+   "afirmacao": "Dobrar a altura de uma viga retangular biapoiada, mantendo carga, vão, largura e material, divide a flecha por 8.",
+   "certo": true,
+   "porque": "A flecha P·L³/(48·E·I) é inversa a I, e I = b·h³/12: dobrar h multiplica I por 8."
+  },
+  {
+   "id": "ce10-v21",
+   "afirmacao": "1 kN/cm² equivale a 10 MPa.",
+   "certo": true,
+   "porque": "1 kN/cm² = 10 MPa; também 1 kN·m = 100 kN·cm e 1 GPa = 100 kN/cm²."
+  },
+  {
+   "id": "ce10-v22",
+   "afirmacao": "Na torção de eixo circular maciço, a tensão de cisalhamento é máxima no centro do eixo.",
+   "certo": false,
+   "porque": "τ = T·r/J, com J = π·d<sup>4</sup>/32: é zero no centro e máxima na superfície."
+  },
+  {
+   "id": "ce10-v23",
+   "afirmacao": "1 GPa equivale a 10 kN/cm².",
+   "certo": false,
+   "porque": "1 GPa = 100 kN/cm²; por isso 200 GPa = 20.000 kN/cm²."
+  },
+  {
+   "id": "ce10-v24",
+   "afirmacao": "Numa barra tracionada, o trecho com metade da área alonga o dobro do outro trecho de mesmo comprimento.",
+   "certo": true,
+   "porque": "ΔL = N·L/(E·A) é inversamente proporcional à área: metade da área, o dobro do alongamento."
+  },
+  {
+   "id": "ce10-v25",
+   "afirmacao": "A tensão térmica numa barra com dilatação totalmente impedida não depende do comprimento da barra.",
+   "certo": true,
+   "porque": "σ = E·α·ΔT. O comprimento só entra no alongamento livre, ΔL = α·ΔT·L."
+  },
+  {
+   "id": "ce10-v26",
+   "afirmacao": "Uma barra com as extremidades impedidas de se deslocar, quando aquecida, fica tracionada.",
+   "certo": false,
+   "porque": "Aquecida, ela quer alongar e é impedida: surge compressão, σ = E·α·ΔT. No resfriamento, a tensão é de tração."
+  },
+  {
+   "id": "ce10-v27",
+   "afirmacao": "Na viga engastada-apoiada com carga uniforme, o apoio simples recebe a reação de 5·q·L/8.",
+   "certo": false,
+   "porque": "O engaste recebe 5·q·L/8 e o apoio simples, 3·q·L/8; o momento no engaste é q·L²/8."
+  },
+  {
+   "id": "ce10-v28",
+   "afirmacao": "No arco triarticulado com carga uniforme e rótula no meio, o empuxo horizontal vale H = q·L²/(4·f).",
+   "certo": false,
+   "porque": "H = q·L²/(8·f), sendo f a altura da rótula. No arco atirantado, essa é a tração do tirante."
+  },
+  {
+   "id": "ce10-v29",
+   "afirmacao": "Na viga biengastada com carga uniforme, o momento nos engastes vale q·L²/12.",
+   "certo": true,
+   "porque": "Nos engastes q·L²/12, tracionando em cima; no meio do vão q·L²/24, tracionando embaixo."
+  },
+  {
+   "id": "ce10-v30",
+   "afirmacao": "A função principal do contraventamento é resistir às ações horizontais e dar estabilidade global ao edifício.",
+   "certo": true,
+   "porque": "O contraventamento resiste às ações horizontais; as cargas verticais descem por laje → viga → pilar → fundação."
+  }
+ ]
+}

@@ -1,0 +1,759 @@
+{
+ "id": "ce03",
+ "roteiros": [
+  {
+   "id": "ce03-r1",
+   "titulo": "Prazo e caminho crítico da rede",
+   "reconhecer": "Atividades por letra seguidas das durações, em figura ou tabela de precedência. Pede o prazo mínimo ou as atividades que não podem atrasar.",
+   "passos": [
+    "Marque o início (atividade sem predecessora) e o fim (atividade que não é predecessora de ninguém; pode haver dois).",
+    "Liste todos os caminhos do início ao fim; atividade com duas predecessoras abre um caminho para cada uma.",
+    "Some as durações de cada caminho e escreva a soma ao lado dele.",
+    "Fique com o maior: ele é o prazo e o caminho crítico.",
+    "Se pedir quem não pode atrasar, liste todas as atividades do maior caminho, inclusive as comuns a todos."
+   ],
+   "armadilha": "Somar todas as durações, pegar o caminho mais curto ou o de mais atividades. Atividades em paralelo não se somam.",
+   "exemplo": "ce03-q7"
+  },
+  {
+   "id": "ce03-r2",
+   "titulo": "Folga de caminho ou de atividade",
+   "reconhecer": "Pede a folga total ou livre de uma atividade, a folga de um caminho, ou a data mais cedo ou mais tarde de uma atividade.",
+   "passos": [
+    "Ache o prazo: some cada caminho e fique com o mais longo.",
+    "Folga total: pegue o caminho mais longo que passa pela atividade e faça prazo − esse caminho.",
+    "Folga livre: faça a ida e calcule menor início cedo das sucessoras − término cedo da atividade.",
+    "Data mais tarde: na volta, pegue o menor início tarde das sucessoras e desconte a duração.",
+    "Confira a ordem pedida (livre e total, ou total e livre) antes de marcar."
+   ],
+   "armadilha": "Fazer prazo − duração da própria atividade, achar a folga livre igual à total, ou usar o maior valor na volta.",
+   "exemplo": "ce03-q24"
+  },
+  {
+   "id": "ce03-r3",
+   "titulo": "Cronograma físico-financeiro",
+   "reconhecer": "Tabela serviço × mês com percentuais e coluna de peso. Pede a primeira medição, o valor de um mês ou o acumulado até o mês N.",
+   "passos": [
+    "Circule no comando: \"até o mês N\" (acumulado) ou \"no mês N\", \"apenas o mês N\" (só aquele mês).",
+    "Em cada mês necessário, multiplique o % do serviço no mês pelo peso do serviço.",
+    "Some os produtos do mês: é o % da obra naquele mês.",
+    "Se for acumulado, some os meses de 1 até N.",
+    "Multiplique o % final pelo valor da obra."
+   ],
+   "armadilha": "Usar só o mês N quando o comando pede o acumulado (ou o contrário) e somar os % da tabela sem os pesos.",
+   "exemplo": "ce03-q12"
+  },
+  {
+   "id": "ce03-r4",
+   "titulo": "Curva ABC: finalidade e classes",
+   "reconhecer": "Lista de insumos com custos, ou pergunta sobre a finalidade da Curva ABC. Pede a classe A, a classe B ou o item do topo.",
+   "passos": [
+    "Calcule o custo total de cada item: quantidade × preço unitário.",
+    "Ordene do maior para o menor custo total.",
+    "Calcule o % de cada item e acumule linha a linha.",
+    "Corte nas faixas do enunciado (por exemplo, A até 80% e B até 95%).",
+    "Em pergunta conceitual, procure \"poucos itens, maior parte do custo\"."
+   ],
+   "armadilha": "Ordenar pelo preço unitário ou pela quantidade, cortar pelo número de itens ou confundir com caminho crítico e folga.",
+   "exemplo": "ce03-q20"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "ce03-g1",
+   "q": "ce03-q7",
+   "roteiro": "ce03-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que define o prazo mínimo da obra?",
+     "opcoes": [
+      "A duração do caminho mais longo",
+      "A soma de todas as durações",
+      "A duração do caminho mais curto",
+      "O caminho com mais atividades"
+     ],
+     "correta": 0,
+     "dica": "A obra só acaba quando o ramo mais demorado acaba.",
+     "explica": "Prazo = caminho mais longo do início ao fim. A soma de todas ignora que há atividades em paralelo."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quais são os caminhos do início ao fim?",
+     "opcoes": [
+      "A-B-D-F e A-C-E-F",
+      "A-B-C-D-E-F",
+      "A-B-D-E-F e A-C-F"
+     ],
+     "correta": 0,
+     "dica": "De A saem dois ramos (B e C). F junta os dois.",
+     "explica": "B e C dependem de A; D segue B, E segue C; F depende de D e de E. Dois caminhos: A-B-D-F e A-C-E-F."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto dura o caminho A-B-D-F?",
+     "valor": 17,
+     "unidade": "dias",
+     "dica": "Some as quatro durações.",
+     "explica": "3 + 5 + 6 + 3 = 17 dias."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto dura o caminho A-C-E-F?",
+     "valor": 12,
+     "unidade": "dias",
+     "dica": "Some as quatro durações.",
+     "explica": "3 + 4 + 2 + 3 = 12 dias. É o caminho mais curto, com 5 dias de folga."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o prazo mínimo da obra?",
+     "valor": 17,
+     "unidade": "dias",
+     "dica": "Fique com o maior caminho.",
+     "explica": "O maior é A-B-D-F, com 17 dias: caminho crítico e prazo."
+    }
+   ],
+   "fecho": "Liste os dois caminhos, some cada um (17 e 12) e fique com o maior: 17 dias. A soma de todas (23) e o caminho mais curto (12) são os distratores."
+  },
+  {
+   "id": "ce03-g2",
+   "q": "ce03-q11",
+   "roteiro": "ce03-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Quais atividades encerram a obra?",
+     "opcoes": [
+      "G e H",
+      "Só G",
+      "Só H"
+     ],
+     "correta": 0,
+     "dica": "Releia o fim do enunciado.",
+     "explica": "O enunciado diz que G e H encerram a obra: há dois finais, e os caminhos terminam em um ou no outro."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "De quem depende a atividade E?",
+     "opcoes": [
+      "De B e de C",
+      "Só de C",
+      "De D"
+     ],
+     "correta": 0,
+     "dica": "Veja as predecessoras entre parênteses.",
+     "explica": "E (7; B e C): duas predecessoras, então passam por E dois caminhos, um vindo de B e outro de C."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual lista de caminhos está completa?",
+     "opcoes": [
+      "A-B-D-G, A-B-E-G, A-C-E-G e A-C-F-H",
+      "A-B-D-G, A-C-E-G e A-C-F-H",
+      "A-B-D-E-G e A-C-F-H"
+     ],
+     "correta": 0,
+     "dica": "Não esqueça a ligação de B para E.",
+     "explica": "De B saem D e E; de C saem E e F. São quatro caminhos. D e E não ficam em série: ambos vêm depois de B."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto dura A-B-D-G?",
+     "valor": 19,
+     "unidade": "dias",
+     "dica": "4 + 6 + 5 + 4.",
+     "explica": "4 + 6 + 5 + 4 = 19 dias."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto dura A-B-E-G?",
+     "valor": 21,
+     "unidade": "dias",
+     "dica": "Troque D (5) por E (7).",
+     "explica": "4 + 6 + 7 + 4 = 21 dias."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto dura A-C-E-G?",
+     "valor": 18,
+     "unidade": "dias",
+     "dica": "4 + 3 + 7 + 4.",
+     "explica": "4 + 3 + 7 + 4 = 18 dias. E ainda há A-C-F-H = 4 + 3 + 2 + 6 = 15 dias."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é o caminho crítico e o prazo?",
+     "opcoes": [
+      "A-B-E-G, com 21 dias",
+      "A-B-D-G, com 19 dias",
+      "A-B-D-E-G, com 26 dias",
+      "A-C-E-G, com 18 dias"
+     ],
+     "correta": 0,
+     "dica": "Compare 19, 21, 18 e 15.",
+     "explica": "O maior é A-B-E-G, com 21 dias. A-B-D-E-G (26) não existe: D e E correm em paralelo."
+    }
+   ],
+   "fecho": "Com dois finais e E dependendo de B e C, são quatro caminhos: 19, 21, 18 e 15. O crítico é A-B-E-G, 21 dias. Erro típico: esquecer a ligação B→E e parar em 19."
+  },
+  {
+   "id": "ce03-g3",
+   "q": "ce03-q24",
+   "roteiro": "ce03-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "A folga total de B",
+      "O prazo da obra",
+      "A duração do caminho de B"
+     ],
+     "correta": 0,
+     "dica": "Leia o comando até o fim.",
+     "explica": "Pede a folga total de B, em dias. Prazo e duração do caminho são contas intermediárias, e também distratores."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto dura o caminho A-B-E?",
+     "valor": 11,
+     "unidade": "dias",
+     "dica": "Some A, B e E.",
+     "explica": "3 + 5 + 3 = 11 dias."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto dura o caminho A-C-D-E?",
+     "valor": 12,
+     "unidade": "dias",
+     "dica": "Some A, C, D e E.",
+     "explica": "3 + 2 + 4 + 3 = 12 dias. É o caminho crítico: prazo de 12 dias."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como montar a folga total de B?",
+     "opcoes": [
+      "Prazo − duração do caminho de B",
+      "Prazo − duração de B",
+      "Zero, pois B é a atividade mais longa"
+     ],
+     "correta": 0,
+     "dica": "Folga é o que sobra no caminho de B até alcançar o prazo.",
+     "explica": "Folga total = prazo − caminho mais longo que passa por B. Prazo − duração de B dá 7, um distrator."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a folga total de B?",
+     "valor": 1,
+     "unidade": "dia",
+     "dica": "12 − 11.",
+     "explica": "12 − 11 = 1 dia. Pelas datas: B começa cedo no dia 3 e pode começar até 9 − 5 = 4; 4 − 3 = 1."
+    }
+   ],
+   "fecho": "Prazo = maior caminho (A-C-D-E, 12 dias). B só está em A-B-E (11): folga = 12 − 11 = 1 dia. Erro típico: achar B crítica por ser a mais longa, ou fazer 12 − 5."
+  },
+  {
+   "id": "ce03-g4",
+   "q": "ce03-q25",
+   "roteiro": "ce03-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Em que ordem a resposta vem?",
+     "opcoes": [
+      "Folga livre, depois folga total",
+      "Folga total, depois folga livre"
+     ],
+     "correta": 0,
+     "dica": "Releia o comando: \"A folga livre e a folga total...\".",
+     "explica": "O comando pede livre e total, nessa ordem. Inverter a ordem é um distrator."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o prazo da obra (caminho A-B-E-G)?",
+     "valor": 18,
+     "unidade": "dias",
+     "dica": "4 + 6 + 5 + 3.",
+     "explica": "A-B-E-G = 4 + 6 + 5 + 3 = 18 dias: é o mais longo."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto dura o caminho de C, A-C-D-F-G?",
+     "valor": 14,
+     "unidade": "dias",
+     "dica": "Some as cinco durações.",
+     "explica": "4 + 2 + 3 + 2 + 3 = 14 dias."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a folga total de C?",
+     "valor": 4,
+     "unidade": "dias",
+     "dica": "Prazo − caminho de C.",
+     "explica": "18 − 14 = 4 dias. Pelas datas: C começa cedo em 4 e pode começar até 8."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como se calcula a folga livre de C?",
+     "opcoes": [
+      "Início cedo de D − término cedo de C",
+      "Início tarde de C − início cedo de C",
+      "Prazo − duração do caminho de C"
+     ],
+     "correta": 0,
+     "dica": "Folga livre olha a sucessora, não a obra.",
+     "explica": "Folga livre = menor início cedo das sucessoras − término cedo. As outras duas fórmulas dão a folga total."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Término cedo de C, que é também o início cedo de D?",
+     "valor": 6,
+     "unidade": "dia",
+     "dica": "A termina no dia 4; C dura 2.",
+     "explica": "C vai do dia 4 ao 6, e D começa logo no 6. Folga livre de C = 6 − 6 = 0."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Folga livre e folga total de C:",
+     "opcoes": [
+      "0 e 4 dias",
+      "4 e 4 dias",
+      "4 e 0 dias",
+      "2 e 4 dias"
+     ],
+     "correta": 0,
+     "dica": "Livre primeiro.",
+     "explica": "Livre 0 e total 4. A folga de 4 dias é do ramo C-D-F inteiro e só aparece como folga livre em F."
+    }
+   ],
+   "fecho": "Prazo 18, caminho de C 14: folga total 4. C termina cedo no 6 e D começa cedo no 6: folga livre 0. Erros típicos: livre igual à total (4 e 4) ou inverter a ordem."
+  },
+  {
+   "id": "ce03-g5",
+   "q": "ce03-q12",
+   "roteiro": "ce03-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "\"Acumulado até o fim do mês 2\" pede:",
+     "opcoes": [
+      "Mês 1 + mês 2",
+      "Só o mês 2",
+      "Metade da obra, pois são 2 de 4 meses"
+     ],
+     "correta": 0,
+     "dica": "\"Até\" junta os meses.",
+     "explica": "Acumulado = soma dos meses 1 e 2. Só o mês 2 dá R$ 175.000,00; metade da obra supõe avanço linear."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como achar o % da obra num mês?",
+     "opcoes": [
+      "Soma de (% do serviço × peso)",
+      "Soma direta dos % da tabela",
+      "Média dos % dos serviços"
+     ],
+     "correta": 0,
+     "dica": "Cada % da tabela é do serviço, não da obra.",
+     "explica": "% da obra no mês = soma de (% do serviço no mês × peso do serviço)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o % da obra no mês 1?",
+     "valor": 30,
+     "unidade": "%",
+     "dica": "Fundação 100% × 20%; estrutura 25% × 40%.",
+     "explica": "20% + 10% = 30% da obra."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o % da obra no mês 2?",
+     "valor": 35,
+     "unidade": "%",
+     "dica": "Estrutura 50% × 40%; alvenaria 50% × 30%.",
+     "explica": "20% + 15% = 35% da obra."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o % acumulado até o mês 2?",
+     "valor": 65,
+     "unidade": "%",
+     "dica": "Some os dois meses.",
+     "explica": "30% + 35% = 65%."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale esse acumulado em reais?",
+     "valor": 325000,
+     "unidade": "R$",
+     "dica": "65% de 500.000.",
+     "explica": "0,65 × 500.000 = R$ 325.000,00."
+    }
+   ],
+   "fecho": "Mês 1 = 30%, mês 2 = 35%, acumulado 65% de R$ 500.000,00 = R$ 325.000,00. Erro típico: responder só o mês 2 (R$ 175.000,00)."
+  },
+  {
+   "id": "ce03-g6",
+   "q": "ce03-q35",
+   "roteiro": "ce03-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que o comando pede?",
+     "opcoes": [
+      "Só o mês 3",
+      "O acumulado até o mês 3"
+     ],
+     "correta": 0,
+     "dica": "Procure a palavra \"apenas\".",
+     "explica": "\"Referente apenas ao mês 3\": não acumule. O acumulado até o mês 3 (R$ 520.000) é o distrator."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quais serviços trabalham no mês 3?",
+     "opcoes": [
+      "Estrutura e alvenaria",
+      "Estrutura, alvenaria e cobertura",
+      "Só a estrutura"
+     ],
+     "correta": 0,
+     "dica": "Leia a coluna do mês 3 serviço por serviço.",
+     "explica": "Estrutura (50% no mês 3) e alvenaria (50% no mês 3). Fundações acabam no mês 2; cobertura é do mês 4."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto a estrutura soma, em % da obra, no mês 3?",
+     "valor": 20,
+     "unidade": "%",
+     "dica": "50% × 40%.",
+     "explica": "50% × 40% = 20% da obra."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "E a alvenaria, em % da obra, no mês 3?",
+     "valor": 10,
+     "unidade": "%",
+     "dica": "50% × 20%.",
+     "explica": "50% × 20% = 10% da obra. Total do mês 3: 30%."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o valor a medir no mês 3?",
+     "valor": 240000,
+     "unidade": "R$",
+     "dica": "30% de 800.000.",
+     "explica": "0,30 × 800.000 = R$ 240.000."
+    }
+   ],
+   "fecho": "Só o mês 3: estrutura 20% + alvenaria 10% = 30% de R$ 800.000 = R$ 240.000. Aqui a pegadinha é inversa: o acumulado (R$ 520.000) é o distrator."
+  },
+  {
+   "id": "ce03-g7",
+   "q": "ce03-q20",
+   "roteiro": "ce03-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é o primeiro passo?",
+     "opcoes": [
+      "Ordenar do maior para o menor custo",
+      "Separar 20% dos itens para a classe A",
+      "Acumular na ordem do enunciado"
+     ],
+     "correta": 0,
+     "dica": "A lista veio fora de ordem de propósito.",
+     "explica": "Sem ordenar, não há curva ABC: concreto 40%, aço 25%, fôrmas 15%, blocos 6%, argamassa 5%, tintas 4%, ferragens 3%, pregos 2%."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o acumulado após concreto, aço e fôrmas?",
+     "valor": 80,
+     "unidade": "%",
+     "dica": "40 + 25 + 15.",
+     "explica": "40% + 25% + 15% = 80%: fecha a classe A (até 80%)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o acumulado já incluindo as tintas?",
+     "valor": 95,
+     "unidade": "%",
+     "dica": "Some blocos, argamassa e tintas aos 80%.",
+     "explica": "80% + 6% + 5% + 4% = 95%. Exatamente 95% ainda é classe B pelo enunciado."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quais insumos são da classe B?",
+     "opcoes": [
+      "blocos, argamassa e tintas",
+      "blocos e argamassa, apenas",
+      "fôrmas, blocos e argamassa",
+      "tintas, ferragens e pregos"
+     ],
+     "correta": 0,
+     "dica": "B vai de mais de 80% até 95%.",
+     "explica": "Blocos (86%), argamassa (91%) e tintas (95%). Ferragens e pregos passam de 95%: classe C."
+    }
+   ],
+   "fecho": "Ordene, calcule o % e acumule: A até 80% (concreto, aço, fôrmas), B até 95% (blocos, argamassa, tintas). Erro típico: cortar pelo número de itens ou deixar as tintas de fora."
+  },
+  {
+   "id": "ce03-g8",
+   "q": "ce03-q28",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual fórmula dá o tempo esperado de cada atividade?",
+     "opcoes": [
+      "(a + 4m + b) ÷ 6",
+      "(a + m + b) ÷ 3",
+      "(a + b) ÷ 2"
+     ],
+     "correta": 0,
+     "dica": "O mais provável tem peso 4.",
+     "explica": "te = (a + 4m + b) ÷ 6. A média simples é o distrator que leva a 19 dias no caminho."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o tempo esperado de A (2, 5, 14)?",
+     "valor": 6,
+     "unidade": "dias",
+     "dica": "2 + 20 + 14, dividido por 6.",
+     "explica": "(2 + 20 + 14) ÷ 6 = 36 ÷ 6 = 6 dias."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Com B = 6 e C = 5 dias, qual o tempo esperado do caminho?",
+     "valor": 17,
+     "unidade": "dias",
+     "dica": "Some os três tempos esperados.",
+     "explica": "6 + 6 + 5 = 17 dias."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como achar o desvio-padrão do caminho?",
+     "opcoes": [
+      "Somar as variâncias e tirar a raiz",
+      "Somar os desvios-padrão",
+      "Somar as variâncias e parar aí"
+     ],
+     "correta": 0,
+     "dica": "Só uma dessas grandezas se soma.",
+     "explica": "Variâncias se somam; o desvio do caminho é a raiz da soma. Somar desvios dá 5; parar na variância dá 9."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o desvio-padrão de A?",
+     "valor": 2,
+     "unidade": "dias",
+     "dica": "(b − a) ÷ 6.",
+     "explica": "(14 − 2) ÷ 6 = 12 ÷ 6 = 2; variância 4. B: desvio 1, variância 1. C: desvio 2, variância 4."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Com variâncias 4, 1 e 4, qual a variância do caminho?",
+     "valor": 9,
+     "unidade": "dias²",
+     "dica": "Some as três.",
+     "explica": "4 + 1 + 4 = 9. O desvio do caminho é √9 = 3 dias."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Tempo esperado e desvio-padrão do caminho:",
+     "opcoes": [
+      "17 e 3 dias",
+      "17 e 5 dias",
+      "17 e 9 dias",
+      "15 e 3 dias"
+     ],
+     "correta": 0,
+     "dica": "Desvio = raiz da variância.",
+     "explica": "Tempo esperado 17 dias; desvio √9 = 3 dias."
+    }
+   ],
+   "fecho": "Tempos esperados 6 + 6 + 5 = 17; variâncias 4 + 1 + 4 = 9; desvio √9 = 3 dias. Erro típico: somar os desvios (5) ou dar a variância (9) como desvio."
+  }
+ ],
+ "vf": [
+  {
+   "id": "ce03-v1",
+   "afirmacao": "Numa rede PERT-CPM, o prazo mínimo da obra é a duração do caminho mais longo entre o início e o fim.",
+   "certo": true,
+   "porque": "O caminho mais longo é o crítico e define o prazo; a soma de todas as atividades é o distrator."
+  },
+  {
+   "id": "ce03-v2",
+   "afirmacao": "Numa rede PERT-CPM, o prazo mínimo da obra é a soma das durações de todas as atividades.",
+   "certo": false,
+   "porque": "Atividades em paralelo não se somam: o prazo é a duração do caminho mais longo."
+  },
+  {
+   "id": "ce03-v3",
+   "afirmacao": "O caminho crítico de uma rede é o caminho com o maior número de atividades.",
+   "certo": false,
+   "porque": "É o caminho de maior duração. Ter mais atividades não faz um caminho ser crítico: só a soma dos dias decide."
+  },
+  {
+   "id": "ce03-v4",
+   "afirmacao": "Com o prazo da obra igual à duração do caminho mais longo, as atividades do caminho crítico têm folga total zero.",
+   "certo": true,
+   "porque": "Não sobra tempo no caminho mais longo: qualquer atraso numa atividade crítica atrasa a obra."
+  },
+  {
+   "id": "ce03-v5",
+   "afirmacao": "A folga de um caminho não crítico é a duração do caminho crítico menos a duração desse caminho.",
+   "certo": true,
+   "porque": "Ex.: crítico de 20 dias e caminho de 14 dias: folga de 20 − 14 = 6 dias."
+  },
+  {
+   "id": "ce03-v6",
+   "afirmacao": "A folga total de uma atividade é o prazo da obra menos a duração da própria atividade.",
+   "certo": false,
+   "porque": "Folga total = início tarde − início cedo, ou prazo − duração do caminho mais longo que passa pela atividade."
+  },
+  {
+   "id": "ce03-v7",
+   "afirmacao": "A folga total de uma atividade é o seu início mais tarde menos o seu início mais cedo.",
+   "certo": true,
+   "porque": "Ex.: início cedo no dia 4 e início tarde no dia 9: folga total de 9 − 4 = 5 dias."
+  },
+  {
+   "id": "ce03-v8",
+   "afirmacao": "No cálculo de ida, o início mais cedo de uma atividade é o menor término cedo entre as suas predecessoras.",
+   "certo": false,
+   "porque": "Na ida pega-se o maior término cedo das predecessoras. O menor é a regra da volta (início tarde das sucessoras)."
+  },
+  {
+   "id": "ce03-v9",
+   "afirmacao": "A folga livre é o atraso que uma atividade aguenta sem atrasar nenhuma de suas sucessoras.",
+   "certo": true,
+   "porque": "Folga livre = menor início cedo das sucessoras − término cedo. A folga total é o atraso que não atrasa a obra."
+  },
+  {
+   "id": "ce03-v10",
+   "afirmacao": "A folga livre de uma atividade pode ser maior que a sua folga total.",
+   "certo": false,
+   "porque": "A folga livre é sempre menor ou igual à folga total."
+  },
+  {
+   "id": "ce03-v11",
+   "afirmacao": "Uma atividade com folga total de 1 dia e folga livre zero, se atrasar 1 dia, empurra a sucessora, mas não atrasa a obra.",
+   "certo": true,
+   "porque": "Folga livre zero: o atraso empurra a sucessora. Folga total 1: o atraso de 1 dia ainda cabe no prazo."
+  },
+  {
+   "id": "ce03-v12",
+   "afirmacao": "Na aceleração (crashing), a primeira atividade a encurtar é a crítica de maior custo por dia ganho.",
+   "certo": false,
+   "porque": "Começa-se pela atividade crítica de menor custo por dia ganho."
+  },
+  {
+   "id": "ce03-v13",
+   "afirmacao": "Encurtar uma atividade que tem folga reduz o prazo da obra.",
+   "certo": false,
+   "porque": "Só encurtar atividade crítica reduz o prazo; a atividade com folga apenas ganha mais folga."
+  },
+  {
+   "id": "ce03-v14",
+   "afirmacao": "Ao encurtar uma atividade do caminho crítico, outro caminho pode passar a ser o crítico.",
+   "certo": true,
+   "porque": "Ex.: B reduzida de 10 para 6 dias: A-B-E cai para 16, mas A-C-D-E, com 19, vira o crítico e define o prazo."
+  },
+  {
+   "id": "ce03-v15",
+   "afirmacao": "No PERT probabilístico, o tempo esperado é a média simples (a + m + b) ÷ 3.",
+   "certo": false,
+   "porque": "Tempo esperado = (a + 4m + b) ÷ 6, com peso 4 para o valor mais provável."
+  },
+  {
+   "id": "ce03-v16",
+   "afirmacao": "No PERT probabilístico, o desvio-padrão de uma atividade é (b − a) ÷ 6.",
+   "certo": true,
+   "porque": "Ex.: a = 4 e b = 16 dão desvio de 12 ÷ 6 = 2 e variância de 4."
+  },
+  {
+   "id": "ce03-v17",
+   "afirmacao": "No PERT, o desvio-padrão de um caminho é a soma dos desvios-padrão das suas atividades.",
+   "certo": false,
+   "porque": "Somam-se as variâncias, e o desvio do caminho é a raiz dessa soma. Ex.: 4 + 1 + 4 = 9, desvio de 3."
+  },
+  {
+   "id": "ce03-v18",
+   "afirmacao": "No cronograma físico-financeiro, o % da obra num mês é a soma de (% do serviço no mês × peso do serviço).",
+   "certo": true,
+   "porque": "Ex.: 100% × 20% + 25% × 40% = 20% + 10% = 30% da obra no mês 1."
+  },
+  {
+   "id": "ce03-v19",
+   "afirmacao": "No cronograma físico-financeiro, o \"acumulado até o mês 3\" é o percentual executado apenas no mês 3.",
+   "certo": false,
+   "porque": "É a soma dos meses 1, 2 e 3. Usar só o mês 3 é o distrator da banca."
+  },
+  {
+   "id": "ce03-v20",
+   "afirmacao": "Se a curva S do realizado está abaixo da curva S do previsto, a obra está atrasada.",
+   "certo": true,
+   "porque": "A curva S mostra o avanço acumulado: abaixo do previsto, executou-se menos do que o planejado até a data."
+  },
+  {
+   "id": "ce03-v21",
+   "afirmacao": "Na Curva ABC, os itens da classe A são poucos e concentram a maior parte do custo.",
+   "certo": true,
+   "porque": "Faixas típicas: A ≈ 20% dos itens e 80% do custo. Os cortes variam conforme o autor."
+  },
+  {
+   "id": "ce03-v22",
+   "afirmacao": "A Curva ABC ordena os insumos pelo preço unitário, do maior para o menor.",
+   "certo": false,
+   "porque": "O critério é o custo total (quantidade × preço unitário): o cimento, barato, pode ser classe A pelo volume."
+  },
+  {
+   "id": "ce03-v23",
+   "afirmacao": "A Curva ABC serve para identificar as atividades que não podem atrasar sem atrasar a obra.",
+   "certo": false,
+   "porque": "Essas formam o caminho crítico do PERT-CPM. A Curva ABC aponta os poucos itens que somam a maior parte do custo."
+  },
+  {
+   "id": "ce03-v24",
+   "afirmacao": "No método das flechas (ADM), a atividade fica na seta e os nós representam eventos.",
+   "certo": true,
+   "porque": "No ADM só há relação término-início. No PDM, a atividade fica no bloco (nó) e as setas são dependências."
+  },
+  {
+   "id": "ce03-v25",
+   "afirmacao": "No método das flechas, a atividade fantasma tem duração, mas não consome recursos.",
+   "certo": false,
+   "porque": "A atividade fantasma não tem duração nem recurso: só representa uma dependência."
+  },
+  {
+   "id": "ce03-v26",
+   "afirmacao": "O método dos blocos (PDM) admite as relações término-início, início-início, término-término e início-término.",
+   "certo": true,
+   "porque": "O PDM aceita as quatro relações; o método das flechas (ADM) só representa término-início."
+  },
+  {
+   "id": "ce03-v27",
+   "afirmacao": "O nivelamento de recursos desloca atividades críticas dentro de suas folgas para tirar picos do histograma.",
+   "certo": false,
+   "porque": "Atividades críticas têm folga zero. O nivelamento desloca as atividades não críticas dentro de suas folgas."
+  },
+  {
+   "id": "ce03-v28",
+   "afirmacao": "No valor agregado, o IDC é VA ÷ CR, e IDC menor que 1 indica custo acima do orçado.",
+   "certo": true,
+   "porque": "Ex.: VA de 400 e CR de 500 dão IDC de 0,8: gastou-se mais do que o orçado para o que foi feito."
+  },
+  {
+   "id": "ce03-v29",
+   "afirmacao": "No valor agregado, o IDP (índice de prazo) é calculado como VA ÷ CR.",
+   "certo": false,
+   "porque": "IDP = VA ÷ VP (prazo). VA ÷ CR é o IDC, que mede custo."
+  },
+  {
+   "id": "ce03-v30",
+   "afirmacao": "Na linha de balanço com o tempo no eixo horizontal e as unidades no vertical, linha de serviço mais inclinada indica ritmo mais lento.",
+   "certo": false,
+   "porque": "A inclinação é o ritmo: com o tempo na horizontal, linha mais íngreme significa mais unidades por tempo, ou seja, equipe mais rápida."
+  }
+ ]
+}

@@ -1,0 +1,620 @@
+{
+ "id": "ce05",
+ "roteiros": [
+  {
+   "id": "ce05-r1",
+   "titulo": "Número da NR-18 (no máximo / no mínimo)",
+   "reconhecer": "O enunciado cita a NR-18 e pede um valor com \"no máximo\", \"no mínimo\" ou \"superior a\". As alternativas trazem números vizinhos da mesma norma.",
+   "passos": [
+    "Sublinhe o objeto exato: escada coletiva, escada de mão, rampa, torre, grua, elevador.",
+    "Circule a palavra de sentido: máximo, mínimo ou superior a.",
+    "Escreva na margem o número que você lembra para esse objeto, antes de ler as alternativas.",
+    "Risque as alternativas que são número de outro objeto (0,20 m é degrau, não travessa de rampa).",
+    "Marque o valor que bate com o objeto e com o sentido."
+   ],
+   "armadilha": "Trocar números gêmeos: 42 × 72 km/h na grua, 15 × 24 m no elevador, 0,20 × 0,40 × 0,80 m nas escadas e rampas.",
+   "exemplo": "ce05-q1"
+  },
+  {
+   "id": "ce05-r2",
+   "titulo": "Conta com regra da norma (fator ou fração)",
+   "reconhecer": "O enunciado dá uma medida da obra (base da torre, altura do apoio, carga do cabo) e pede o limite pela NR-18.",
+   "passos": [
+    "Escreva a regra: torre = 4 × menor lado; cabo = ruptura 5 × carga; extensível = base entre 1/5 e 1/3 da altura.",
+    "Escolha a medida certa do enunciado: o MENOR lado, a carga de trabalho, a altura do apoio.",
+    "Faça a conta no papel, uma operação por vez.",
+    "Em faixa (escada extensível), calcule os dois limites e marque a alternativa que cai entre eles.",
+    "Confira se não usou o lado maior ou outro fator: esses resultados errados estão nas alternativas."
+   ],
+   "armadilha": "Usar o lado maior da base (ou a média dos lados) na torre, ou aplicar fator 3 ou 10 no cabo de aço em vez de 5.",
+   "exemplo": "ce05-q7"
+  },
+  {
+   "id": "ce05-r3",
+   "titulo": "Afirmações I, II e III sobre a NR-18",
+   "reconhecer": "Lista de afirmações numeradas e \"Está correto o que se afirma em\". Cada afirmação errada costuma trocar um único número.",
+   "passos": [
+    "Julgue cada afirmação sozinha e escreva C ou E ao lado dela.",
+    "Procure o número de cada afirmação e compare com o valor que você decorou para aquele item.",
+    "Desconfie de número vizinho: metade do valor, valor da escada portátil, valor do texto antigo.",
+    "Junte as afirmações C e marque a alternativa que traz exatamente essa combinação."
+   ],
+   "armadilha": "Aceitar número plausível (0,25 m no degrau, 1,5 m de folga da grua) ou valor do texto antigo da NR-18, como a calha de entulho a 45°.",
+   "exemplo": "ce05-q2"
+  },
+  {
+   "id": "ce05-r4",
+   "titulo": "Adicional: insalubridade × periculosidade",
+   "reconhecer": "O enunciado dá salário, salário mínimo e exposição a agente insalubre e/ou atividade perigosa, e pede o valor do adicional.",
+   "passos": [
+    "Anote as bases: insalubridade sobre o salário mínimo; periculosidade sobre o salário.",
+    "Calcule a insalubridade pelo grau: 10%, 20% ou 40% do salário mínimo.",
+    "Calcule a periculosidade: 30% do salário, sem gratificações e prêmios.",
+    "Lembre que não se acumulam: se pedir o mais vantajoso, marque o maior dos dois."
+   ],
+   "armadilha": "Somar os dois adicionais ou aplicar o percentual sobre a base trocada (40% do salário, 30% do salário mínimo).",
+   "exemplo": "ce05-q24"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "ce05-g1",
+   "q": "ce05-q7",
+   "roteiro": "ce05-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "A torre não é estaiada nem fixada. Qual regra da NR-18 limita a altura?",
+     "opcoes": [
+      "4 × a menor dimensão da base",
+      "4 × a maior dimensão da base",
+      "5 × a menor dimensão da base"
+     ],
+     "correta": 0,
+     "dica": "A torre tomba primeiro para o lado mais estreito.",
+     "explica": "Item 18.12.3: altura máxima de 4 vezes a menor dimensão da base. O 5 é o fator do cabo de aço, outro item."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Base de 1,5 m × 2,0 m. Qual medida entra na conta?",
+     "opcoes": [
+      "1,5 m (menor lado)",
+      "2,0 m (maior lado)",
+      "1,75 m (média dos lados)"
+     ],
+     "correta": 0,
+     "dica": "Releia a regra: é a menor dimensão.",
+     "explica": "Menor dimensão = 1,5 m. Com 2,0 m daria 8,0 m; com a média, 7,0 m. Os dois estão nas alternativas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual a altura máxima da torre?",
+     "valor": 6,
+     "unidade": "m",
+     "dica": "Multiplique o menor lado por 4.",
+     "explica": "4 × 1,5 = 6,0 m. Acima disso, a torre tem de ser estaiada ou fixada à estrutura."
+    }
+   ],
+   "fecho": "Regra 18.12.3: 4 × menor lado. Menor lado 1,5 m, então 4 × 1,5 = 6,0 m. Erro típico: usar o lado maior (8,0 m) ou somar os lados (14,0 m)."
+  },
+  {
+   "id": "ce05-g2",
+   "q": "ce05-q6",
+   "roteiro": "ce05-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Onde fica a base da escada extensível pela NR-18?",
+     "opcoes": [
+      "Entre 1/5 e 1/3 da altura",
+      "A pelo menos 1 m da parede",
+      "Entre 1/3 e 1/2 da altura"
+     ],
+     "correta": 0,
+     "dica": "É uma faixa dada por duas frações da altura.",
+     "explica": "Item 18.8.6.18: base afastada entre 1/5 e 1/3 da altura. O 1 m é quanto a escada passa do nível superior."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Apoio a 6,0 m de altura. Qual o afastamento mínimo da base?",
+     "valor": 1.2,
+     "unidade": "m",
+     "dica": "O limite menor usa a fração menor: 1/5.",
+     "explica": "6,0 ÷ 5 = 1,20 m. Mais perto que isso, a escada fica quase vertical e pode tombar para trás."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "E o afastamento máximo da base?",
+     "valor": 2,
+     "unidade": "m",
+     "dica": "Agora use 1/3 da altura.",
+     "explica": "6,0 ÷ 3 = 2,00 m. Mais longe que isso, a base tende a escorregar."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual afastamento cai na faixa de 1,20 m a 2,00 m?",
+     "opcoes": [
+      "1,00 m",
+      "1,50 m",
+      "2,40 m",
+      "3,00 m"
+     ],
+     "correta": 1,
+     "dica": "Compare cada valor com os dois limites.",
+     "explica": "Só 1,50 m está entre 1,20 e 2,00 m. 1,00 m é 1/6 da altura; 2,40 m é 2/5; 3,00 m é metade."
+    }
+   ],
+   "fecho": "Faixa da extensível: 1/5 a 1/3 da altura. 6,0 ÷ 5 = 1,20 m e 6,0 ÷ 3 = 2,00 m; só 1,50 m está dentro. Erro típico: escolher valor fora da faixa por achar a escada mais firme."
+  },
+  {
+   "id": "ce05-g3",
+   "q": "ce05-q16",
+   "roteiro": "ce05-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "Carga de ruptura mínima do cabo",
+      "Carga máxima de trabalho do cabo",
+      "Resistência mínima dos fios"
+     ],
+     "correta": 0,
+     "dica": "A carga de trabalho já foi dada: 1.200 kgf.",
+     "explica": "Pede a carga de ruptura mínima. A resistência dos fios (160 kgf/mm²) é outro requisito do mesmo item."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Pelo Anexo II, a carga de ruptura é, no mínimo, quantas vezes a carga de trabalho?",
+     "opcoes": [
+      "5 vezes",
+      "3 vezes",
+      "10 vezes",
+      "2 vezes"
+     ],
+     "correta": 0,
+     "dica": "É o mesmo número de dedos de uma mão.",
+     "explica": "Anexo II, item 3: carga de ruptura de no mínimo 5 vezes a carga máxima de trabalho."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual a carga de ruptura mínima?",
+     "valor": 6000,
+     "unidade": "kgf",
+     "dica": "Multiplique 1.200 pelo fator.",
+     "explica": "5 × 1.200 = 6.000 kgf."
+    }
+   ],
+   "fecho": "Ruptura ≥ 5 × carga de trabalho: 5 × 1.200 = 6.000 kgf. Os distratores usam fatores errados: 1,5 (1.800), 2 (2.400), 3 (3.600) e 10 (12.000)."
+  },
+  {
+   "id": "ce05-g4",
+   "q": "ce05-q24",
+   "roteiro": "ce05-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Sobre que base incide o adicional de insalubridade?",
+     "opcoes": [
+      "Salário mínimo",
+      "Salário do operário",
+      "Salário com gratificações"
+     ],
+     "correta": 0,
+     "dica": "Insalubridade e periculosidade usam bases diferentes.",
+     "explica": "NR-15, item 15.2: insalubridade de 10%, 20% ou 40% do salário mínimo, conforme o grau."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Grau máximo, salário mínimo de R$ 1.500,00. Quanto vale a insalubridade?",
+     "valor": 600,
+     "unidade": "R$",
+     "dica": "Grau máximo é o maior dos três percentuais.",
+     "explica": "40% de 1.500 = 0,40 × 1.500 = R$ 600,00."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Salário de R$ 4.000,00. Quanto vale a periculosidade?",
+     "valor": 1200,
+     "unidade": "R$",
+     "dica": "Periculosidade incide sobre o salário do operário.",
+     "explica": "NR-16, item 16.2: 30% do salário = 0,30 × 4.000 = R$ 1.200,00."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Exposto aos dois ao mesmo tempo, o que ele recebe?",
+     "opcoes": [
+      "Um só adicional, à escolha dele",
+      "A soma dos dois adicionais",
+      "Sempre o de insalubridade"
+     ],
+     "correta": 0,
+     "dica": "Os adicionais não se acumulam.",
+     "explica": "Item 16.2.1: o empregado opta por um deles. Somar daria R$ 1.800,00, distrator da questão."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o adicional mais vantajoso?",
+     "valor": 1200,
+     "unidade": "R$",
+     "dica": "Compare os dois valores que você calculou.",
+     "explica": "R$ 1.200,00 (periculosidade) é maior que R$ 600,00 (insalubridade)."
+    }
+   ],
+   "fecho": "Insalubridade 40% × 1.500 = 600; periculosidade 30% × 4.000 = 1.200; não se acumulam, vale a maior: R$ 1.200,00. Erros típicos: somar (1.800) ou trocar as bases (1.600 e 450)."
+  },
+  {
+   "id": "ce05-g5",
+   "q": "ce05-q15",
+   "roteiro": "ce05-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que decide se o elevador de passageiros é obrigatório?",
+     "opcoes": [
+      "Altura da construção igual ou superior a 24 m",
+      "Altura da construção igual ou superior a 10 m",
+      "Haver escada coletiva sem patamar"
+     ],
+     "correta": 0,
+     "dica": "São dois números do elevador: um decide se é obrigatório, outro quando instalar.",
+     "explica": "Item 18.11.21: obrigatório em construção com altura igual ou superior a 24 m. Os 10 m são do transporte motorizado de materiais."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "A obra terá 33 m. O elevador é obrigatório?",
+     "opcoes": [
+      "Sim, porque 33 m ≥ 24 m",
+      "Não, só a partir de 40 m",
+      "Não, se houver escada coletiva"
+     ],
+     "correta": 0,
+     "dica": "Compare 33 com o limite que você escolheu.",
+     "explica": "33 m passa dos 24 m: obrigatório. A escada coletiva não substitui o elevador."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "A partir de quando o elevador deve estar instalado?",
+     "opcoes": [
+      "é obrigatório e deve estar instalado, no máximo, a partir de 15 m",
+      "é obrigatório, mas só precisa ser instalado quando a obra atingir 24 m",
+      "é obrigatório e deve estar instalado a partir de 10 m, com o guincho"
+     ],
+     "correta": 0,
+     "dica": "O critério de instalação é o deslocamento vertical atual, não a altura final.",
+     "explica": "Item 18.11.21.1: instalado, no máximo, a partir de 15 m de deslocamento vertical."
+    }
+   ],
+   "fecho": "Primeiro a obrigatoriedade (altura final ≥ 24 m: 33 m, obrigatório), depois a instalação (no máximo a partir de 15 m). Erro típico: esperar a obra chegar a 24 m para instalar."
+  },
+  {
+   "id": "ce05-g6",
+   "q": "ce05-q4",
+   "roteiro": "ce05-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Uma rampa de 10° é admitida pela NR-18?",
+     "opcoes": [
+      "Sim, o ângulo é inferior a 15°",
+      "Não, passa de 6°",
+      "Não, rampa só até 5°"
+     ],
+     "correta": 0,
+     "dica": "Há um limite para existir rampa e outro para exigir travessas.",
+     "explica": "Item 18.8.2: rampa com ângulo inferior a 15°. 10° atende."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Ela precisa de peças transversais para apoio dos pés?",
+     "opcoes": [
+      "Sim, a inclinação passa de 6°",
+      "Não, só acima de 15°",
+      "Não, só se for passarela"
+     ],
+     "correta": 0,
+     "dica": "Qual inclinação dispara a exigência de travessas?",
+     "explica": "Item 18.8.7.2: inclinação superior a 6° exige peças transversais."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com que espaçamento máximo?",
+     "opcoes": [
+      "0,40 m",
+      "0,20 m",
+      "0,30 m",
+      "0,80 m"
+     ],
+     "correta": 0,
+     "dica": "É o mesmo número do desnível que exige escada ou rampa.",
+     "explica": "0,40 m, no máximo. 0,20 m é o degrau da escada coletiva; 0,30 m vem das escadas portáteis; 0,80 m é a largura mínima da rampa."
+    }
+   ],
+   "fecho": "10° é menor que 15° (rampa admitida) e maior que 6° (exige travessas): espaçamento máximo de 0,40 m. Erro típico: trazer número das escadas (0,20 ou 0,30 m)."
+  },
+  {
+   "id": "ce05-g7",
+   "q": "ce05-q2",
+   "roteiro": "ce05-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "I. A largura mínima da escada coletiva é de 0,80 m.",
+     "opcoes": [
+      "Certa",
+      "Errada"
+     ],
+     "correta": 0,
+     "dica": "Lembre o mnemônico 8 – 2 – 29.",
+     "explica": "Certa: item 18.8.6.1, largura mínima de 0,80 m."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "II. A altura entre degraus deve ser uniforme e de, no máximo, 0,25 m.",
+     "opcoes": [
+      "Certa",
+      "Errada"
+     ],
+     "correta": 1,
+     "dica": "Confira o número: qual é o degrau máximo da escada coletiva?",
+     "explica": "Errada: o máximo é 0,20 m. O 0,25 m vem do espaçamento entre degraus das escadas portáteis (0,25 a 0,30 m)."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "III. O patamar intermediário deve ter a mesma largura da escada.",
+     "opcoes": [
+      "Certa",
+      "Errada"
+     ],
+     "correta": 0,
+     "dica": "Pense no patamar a cada 2,90 m: que largura ele tem?",
+     "explica": "Certa: patamar com a mesma largura da escada e comprimento mínimo igual a essa largura."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Está correto o que se afirma em",
+     "opcoes": [
+      "I e III, apenas",
+      "I, II e III",
+      "I, apenas",
+      "I e II, apenas"
+     ],
+     "correta": 0,
+     "dica": "Junte as que você marcou como certas.",
+     "explica": "I certa, II errada, III certa: I e III, apenas."
+    }
+   ],
+   "fecho": "Julgue uma por uma: I certa (0,80 m), II errada (degrau máximo 0,20 m, não 0,25 m), III certa. Erro típico: aceitar 0,25 m por parecer razoável e marcar as três."
+  },
+  {
+   "id": "ce05-g8",
+   "q": "ce05-q13",
+   "roteiro": "ce05-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "I. A grua deve ter alarme sonoro automático que indique vento acima de 42 km/h.",
+     "opcoes": [
+      "Certa",
+      "Errada"
+     ],
+     "correta": 0,
+     "dica": "Qual dos dois números do vento liga o alarme?",
+     "explica": "Certa: item 18.10.1.33, alarme para vento acima de 42 km/h."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "II. Com vento acima de 42 km/h e até 72 km/h, a operação depende de análise de risco e permissão de trabalho.",
+     "opcoes": [
+      "Certa",
+      "Errada"
+     ],
+     "correta": 0,
+     "dica": "Entre 42 e 72 km/h a operação é proibida ou condicionada?",
+     "explica": "Certa: item 18.10.1.34. Acima de 72 km/h, proibida em qualquer condição."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "III. A ponta da lança e o cabo de levantamento devem ficar a, no mínimo, 1,5 m de qualquer obstáculo.",
+     "opcoes": [
+      "Certa",
+      "Errada"
+     ],
+     "correta": 1,
+     "dica": "A banca gosta de cortar o valor pela metade.",
+     "explica": "Errada: o item 18.10.1.34 exige no mínimo 3 m de qualquer obstáculo."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Está correto o que se afirma em",
+     "opcoes": [
+      "I e II, apenas",
+      "I e III, apenas",
+      "I, apenas",
+      "II e III, apenas"
+     ],
+     "correta": 0,
+     "dica": "Junte as que você marcou como certas.",
+     "explica": "I certa, II certa, III errada: I e II, apenas."
+    }
+   ],
+   "fecho": "42 km/h liga o alarme e exige AR e PT; 72 km/h proíbe; folga de 3 m, não 1,5 m. Erro típico: achar que acima de 42 km/h tudo é proibido e julgar II errada."
+  }
+ ],
+ "vf": [
+  {
+   "id": "ce05-v1",
+   "afirmacao": "Na escada fixa de uso coletivo, a NR-18 exige patamar intermediário, no máximo, a cada 2,90 m de altura.",
+   "certo": true,
+   "porque": "Item 18.8.6.1: patamar no máximo a cada 2,90 m de altura, com a mesma largura da escada."
+  },
+  {
+   "id": "ce05-v2",
+   "afirmacao": "A escada fixa de uso coletivo deve ter largura mínima de 0,80 m.",
+   "certo": true,
+   "porque": "Item 18.8.6.1: largura mínima de 0,80 m, degrau de no máximo 0,20 m e patamar a cada 2,90 m."
+  },
+  {
+   "id": "ce05-v3",
+   "afirmacao": "Na escada fixa de uso coletivo, a altura entre degraus pode chegar a 0,25 m.",
+   "certo": false,
+   "porque": "O máximo é 0,20 m (18.8.6.1). O 0,25 m é do espaçamento entre degraus das escadas portáteis (0,25 a 0,30 m)."
+  },
+  {
+   "id": "ce05-v4",
+   "afirmacao": "Pela NR-18, a diferença de nível superior a 0,40 m entre pisos exige escada ou rampa.",
+   "certo": true,
+   "porque": "Item 18.8.1: desnível superior a 0,40 m exige escada ou rampa como meio de circulação."
+  },
+  {
+   "id": "ce05-v5",
+   "afirmacao": "Rampa de canteiro com inclinação superior a 6° deve ter peças transversais espaçadas, no máximo, 0,20 m.",
+   "certo": false,
+   "porque": "O espaçamento máximo é 0,40 m (18.8.7.2). O 0,20 m é a altura máxima entre degraus da escada coletiva."
+  },
+  {
+   "id": "ce05-v6",
+   "afirmacao": "A rampa provisória do canteiro deve ter ângulo de inclinação inferior a 15°.",
+   "certo": true,
+   "porque": "Item 18.8.2: rampa com ângulo inferior a 15°; acima de 6°, travessas a cada 0,40 m."
+  },
+  {
+   "id": "ce05-v7",
+   "afirmacao": "A escada de mão tem no máximo 7 m de extensão e ultrapassa o piso superior em pelo menos 1 m.",
+   "certo": true,
+   "porque": "Item 18.8.6.13: escada de mão com no máximo 7 m, passando 1 m do piso superior."
+  },
+  {
+   "id": "ce05-v8",
+   "afirmacao": "A escada dupla, de abrir, pode ter no máximo 7 m de comprimento quando fechada.",
+   "certo": false,
+   "porque": "A escada dupla tem no máximo 6 m fechada (18.8.6.16). Os 7 m são o limite da escada de mão."
+  },
+  {
+   "id": "ce05-v9",
+   "afirmacao": "A base da escada extensível deve ficar afastada entre 1/5 e 1/3 da altura do ponto de apoio.",
+   "certo": true,
+   "porque": "Item 18.8.6.18: base entre 1/5 e 1/3 da altura; com apoio a 6 m, entre 1,2 m e 2,0 m."
+  },
+  {
+   "id": "ce05-v10",
+   "afirmacao": "A torre de andaime não estaiada nem fixada pode subir até 4 vezes a maior dimensão da base.",
+   "certo": false,
+   "porque": "O limite é 4 vezes a MENOR dimensão da base (18.12.3). Base 1,5 m × 2,0 m: 4 × 1,5 = 6,0 m."
+  },
+  {
+   "id": "ce05-v11",
+   "afirmacao": "Pelo texto vigente da NR-18, no guarda-corpo o travessão superior fica a 1,20 m, o intermediário a 0,70 m e o rodapé tem no mínimo 0,20 m.",
+   "certo": false,
+   "porque": "O rodapé tem no mínimo 0,15 m (18.9.4.2, texto vigente). Sequência: 1,20 – 0,70 – 0,15 m; o 0,20 m é da redação antiga."
+  },
+  {
+   "id": "ce05-v12",
+   "afirmacao": "A proteção contra quedas na periferia da edificação é obrigatória desde os serviços de concretagem da primeira laje.",
+   "certo": true,
+   "porque": "Item 18.9.4: proteção de periferia desde o início dos serviços necessários à concretagem da primeira laje."
+  },
+  {
+   "id": "ce05-v13",
+   "afirmacao": "Pela NR-18, a operação de grua é proibida em qualquer condição com vento acima de 42 km/h.",
+   "certo": false,
+   "porque": "A proibição absoluta é acima de 72 km/h. Acima de 42 km/h, a operação exige análise de risco específica e permissão de trabalho."
+  },
+  {
+   "id": "ce05-v14",
+   "afirmacao": "Com vento acima de 42 km/h e até 72 km/h, a grua só pode operar com análise de risco específica e permissão de trabalho.",
+   "certo": true,
+   "porque": "Item 18.10.1.34: acima de 42 km/h, só com análise de risco e permissão de trabalho; acima de 72 km/h, proibido."
+  },
+  {
+   "id": "ce05-v16",
+   "afirmacao": "O elevador de passageiros é obrigatório em construção com altura igual ou superior a 15 m.",
+   "certo": false,
+   "porque": "É obrigatório a partir de 24 m de altura (18.11.21). Os 15 m são o deslocamento a partir do qual ele deve estar instalado."
+  },
+  {
+   "id": "ce05-v17",
+   "afirmacao": "Na obra que exige elevador de passageiros, ele deve estar instalado, no máximo, a partir de 15 m de deslocamento vertical.",
+   "certo": true,
+   "porque": "Item 18.11.21.1: instalação, no máximo, a partir de 15 m de deslocamento vertical."
+  },
+  {
+   "id": "ce05-v18",
+   "afirmacao": "Pelo Anexo II da NR-18, o cabo de aço deve ter carga de ruptura de, no mínimo, 3 vezes a carga máxima de trabalho.",
+   "certo": false,
+   "porque": "O fator mínimo é 5 vezes a carga de trabalho. Carga de 1.200 kgf exige ruptura de 6.000 kgf."
+  },
+  {
+   "id": "ce05-v19",
+   "afirmacao": "Os fios do cabo de aço devem ter resistência à tração de, no mínimo, 160 kgf/mm².",
+   "certo": true,
+   "porque": "Anexo II, item 3: fios com no mínimo 160 kgf/mm², valor já cobrado pela VUNESP."
+  },
+  {
+   "id": "ce05-v20",
+   "afirmacao": "Após acidente fatal, a liberação do local pelo órgão regional deve ocorrer em até 48 horas do protocolo da comunicação.",
+   "certo": false,
+   "porque": "O prazo é de até 72 horas do protocolo da comunicação (18.16.23)."
+  },
+  {
+   "id": "ce05-v21",
+   "afirmacao": "Em acidente fatal, a empresa deve comunicar o fato de imediato e por escrito ao órgão regional e isolar o local.",
+   "certo": true,
+   "porque": "Item 18.16.23: comunicar de imediato e por escrito, isolar o local e aguardar a liberação em até 72 horas."
+  },
+  {
+   "id": "ce05-v22",
+   "afirmacao": "O equipamento motorizado de transporte vertical de materiais é obrigatório em obras com altura igual ou superior a 24 m.",
+   "certo": false,
+   "porque": "Para materiais, o limite é 10 m (18.10.1.4). Os 24 m obrigam o elevador de passageiros."
+  },
+  {
+   "id": "ce05-v23",
+   "afirmacao": "O PGR substituiu o PCMAT e, em regra, é elaborado por profissional legalmente habilitado em segurança do trabalho.",
+   "certo": true,
+   "porque": "Item 18.4.2. Exceção: canteiro de até 7 m de altura e até 10 trabalhadores admite profissional qualificado."
+  },
+  {
+   "id": "ce05-v24",
+   "afirmacao": "Pela ordem de prioridade da NR-1, o EPI deve ser adotado antes das medidas de proteção coletiva.",
+   "certo": false,
+   "porque": "Ordem (1.4.1): eliminar o risco, proteção coletiva, medidas administrativas e, por último, EPI."
+  },
+  {
+   "id": "ce05-v25",
+   "afirmacao": "A NR-35 considera trabalho em altura a atividade com risco de queda e diferença de nível acima de 2,0 m.",
+   "certo": true,
+   "porque": "Item 35.2.1: diferença de nível acima de 2,0 m do nível inferior, com risco de queda."
+  },
+  {
+   "id": "ce05-v26",
+   "afirmacao": "Pela NR-35, o treinamento periódico de trabalho em altura deve ser feito a cada ano.",
+   "certo": false,
+   "porque": "O periódico é a cada 2 anos, com 8 horas no mínimo, como o inicial (35.4.2.1 e 35.4.2.2)."
+  },
+  {
+   "id": "ce05-v27",
+   "afirmacao": "O adicional de periculosidade corresponde a 30% do salário mínimo.",
+   "certo": false,
+   "porque": "Periculosidade é 30% do salário do empregado (16.2). O salário mínimo é a base da insalubridade: 10%, 20% ou 40%."
+  },
+  {
+   "id": "ce05-v28",
+   "afirmacao": "Pelo texto vigente da NR-18, a remoção de entulho é feita por equipamentos ou por calhas fechadas.",
+   "certo": true,
+   "porque": "Item 18.16.16: equipamentos ou calhas fechadas. A inclinação de 45° cobrada em 2021 não está no texto atual."
+  },
+  {
+   "id": "ce05-v29",
+   "afirmacao": "Escavação com profundidade superior a 1,25 m só começa com liberação e autorização de profissional legalmente habilitado.",
+   "certo": true,
+   "porque": "Item 18.7.2.3: acima de 1,25 m, liberação e autorização de profissional legalmente habilitado."
+  },
+  {
+   "id": "ce05-v30",
+   "afirmacao": "Pela NR-1, perigo é a combinação da probabilidade de ocorrer a lesão com a severidade dessa lesão.",
+   "certo": false,
+   "porque": "Essa é a definição de risco. Perigo é a fonte, situação ou ato com potencial de causar lesão ou agravo à saúde."
+  }
+ ]
+}

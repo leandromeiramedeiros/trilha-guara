@@ -1,0 +1,637 @@
+{
+ "id": "ce20",
+ "roteiros": [
+  {
+   "id": "ce20-r1",
+   "titulo": "Número da especificação (controle de execução)",
+   "reconhecer": "“Segundo a DNIT…, deve-se determinar … a cada…”, “tolerância”, “espessura mínima”: a banca quer o número exato da norma daquela camada.",
+   "passos": [
+    "Sublinhe a camada ou o serviço: concreto asfáltico, reforço do subleito, base, solo-cimento.",
+    "Sublinhe o parâmetro pedido: frequência, tolerância, temperatura ou espessura.",
+    "Escreva no papel o número da ficha daquela camada antes de ler as alternativas.",
+    "Risque as alternativas com números reais de outra camada (700 m² é do ligante do CBUQ; 100 m é do reforço).",
+    "Confira se a unidade bate: m² de pista, m de pista, % da ótima."
+   ],
+   "armadilha": "Distrator montado com número verdadeiro de outra especificação: 700 m² no reforço, ± 0,3 do ligante na umidade, 15 cm no lugar do mínimo de 10 cm.",
+   "exemplo": "ce20-q18"
+  },
+  {
+   "id": "ce20-r2",
+   "titulo": "Valor medido contra a faixa da norma",
+   "reconhecer": "Valores medidos na obra (espessura, massa específica, temperatura) ou extensão × largura, e a pergunta: qual atende, qual está fora, quantos ensaios.",
+   "passos": [
+    "Escreva a regra da norma: faixa (GC de 97% a 101%, espessura ± 5%) ou frequência (700 m²).",
+    "Converta as unidades: km em m, porcentagem em decimal.",
+    "Calcule os dois limites da faixa, ou a área do trecho.",
+    "Compare cada valor com os limites, ou divida a área pela frequência.",
+    "Releia a pergunta: ela quer o valor que atende ou o único fora?"
+   ],
+   "armadilha": "Esquecer o teto da faixa: GC acima de 101% e agregado acima de 177 °C também reprovam. “Mais denso” não é “melhor”.",
+   "exemplo": "ce20-q28"
+  },
+  {
+   "id": "ce20-r3",
+   "titulo": "Curva horizontal: v² = g·R·(e + f)",
+   "reconhecer": "Curva com velocidade de projeto, superelevação em % e coeficiente de atrito; pede raio mínimo, velocidade máxima ou superelevação.",
+   "passos": [
+    "Escreva v² = g·R·(e + f) e circule a incógnita.",
+    "Divida a velocidade em km/h por 3,6 antes de elevar ao quadrado.",
+    "Passe e para decimal e some com f; sem superelevação, use só f.",
+    "Isole a incógnita e faça uma conta por linha.",
+    "Se o enunciado pedir km/h no fim, multiplique v por 3,6."
+   ],
+   "armadilha": "Usar a velocidade em km/h direto na fórmula: o raio sai muitas vezes maior e esse número está entre as alternativas.",
+   "exemplo": "ce20-q5"
+  },
+  {
+   "id": "ce20-r4",
+   "titulo": "Tráfego e estaca: contas de uma linha",
+   "reconhecer": "Intervalo médio entre veículos, contagem em minutos, posição de PC e PT em estacas.",
+   "passos": [
+    "Para o fluxo, divida 3.600 pelo intervalo em segundos.",
+    "Para estaca, passe tudo para metros: uma estaca = 20 m.",
+    "Do PC ao PT, some o arco D = π·R·AC/180°, e não a tangente.",
+    "Volte para estacas: divida por 20; o quociente são as estacas e o resto, os metros."
+   ],
+   "armadilha": "Multiplicar 3.600 pelo intervalo, ou somar ao PC a tangente T (que leva ao PI) em vez do desenvolvimento D.",
+   "exemplo": "ce20-q8"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "ce20-g1",
+   "q": "ce20-q5",
+   "roteiro": "ce20-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual relação monta esta questão?",
+     "opcoes": [
+      "v² = g·R·(e + f), com v em m/s",
+      "v² = g·R·(e + f), com v em km/h",
+      "R = v² ÷ (e + f), sem o g"
+     ],
+     "correta": 0,
+     "dica": "A fórmula vem do equilíbrio de forças: unidades do SI.",
+     "explica": "v² = g·R·(e + f), com v em m/s. Usar km/h dá 3.240 m; esquecer o g dá 2.500 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale 90 km/h em m/s?",
+     "valor": 25,
+     "unidade": "m/s",
+     "dica": "Divida por 3,6.",
+     "explica": "90 ÷ 3,6 = 25 m/s; v² = 625."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale e + f em decimal?",
+     "valor": 0.25,
+     "dica": "10% vira 0,10.",
+     "explica": "0,10 + 0,15 = 0,25."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o raio mínimo R?",
+     "valor": 250,
+     "unidade": "m",
+     "dica": "R = v² ÷ [g × (e + f)].",
+     "explica": "R = 625 ÷ (10 × 0,25) = 625 ÷ 2,5 = 250 m."
+    }
+   ],
+   "fecho": "Converta 90 km/h em 25 m/s, some e + f = 0,25 e faça R = 625 ÷ 2,5 = 250 m. O erro clássico é usar 90 direto e chegar a 3.240 m."
+  },
+  {
+   "id": "ce20-g2",
+   "q": "ce20-q7",
+   "roteiro": "ce20-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Sem superelevação, o que fica no lugar de (e + f)?",
+     "opcoes": [
+      "Só o atrito: f = 0,15",
+      "0,30, contando o atrito duas vezes",
+      "Só e, que vale zero"
+     ],
+     "correta": 0,
+     "dica": "Quem segura o carro numa pista plana?",
+     "explica": "Com e = 0, só o atrito segura: v² = g·R·f. Usar 0,30 dá 75 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale 54 km/h em m/s?",
+     "valor": 15,
+     "unidade": "m/s",
+     "dica": "Divida por 3,6.",
+     "explica": "54 ÷ 3,6 = 15 m/s."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale v²?",
+     "valor": 225,
+     "unidade": "m²/s²",
+     "dica": "Eleve 15 ao quadrado.",
+     "explica": "15 × 15 = 225. Esquecer o quadrado leva a 10 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o raio mínimo R?",
+     "valor": 150,
+     "unidade": "m",
+     "dica": "R = v² ÷ (g × f).",
+     "explica": "R = 225 ÷ (10 × 0,15) = 225 ÷ 1,5 = 150 m."
+    }
+   ],
+   "fecho": "Sem superelevação, só f: 54 km/h = 15 m/s, v² = 225 e R = 225 ÷ 1,5 = 150 m. Usar 54 sem converter dá 1.944 m; esquecer o g dá 1.500 m."
+  },
+  {
+   "id": "ce20-g3",
+   "q": "ce20-q21",
+   "roteiro": "ce20-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "A superelevação e",
+      "A soma e + f",
+      "O raio mínimo"
+     ],
+     "correta": 0,
+     "dica": "O raio já foi dado: 450 m.",
+     "explica": "Pede a superelevação e. A soma e + f é só um passo intermediário."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale 108 km/h em m/s?",
+     "valor": 30,
+     "unidade": "m/s",
+     "dica": "Divida por 3,6.",
+     "explica": "108 ÷ 3,6 = 30 m/s; v² = 900."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale e + f?",
+     "valor": 0.2,
+     "dica": "e + f = v² ÷ (g × R).",
+     "explica": "900 ÷ (10 × 450) = 900 ÷ 4.500 = 0,20."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como tirar e de e + f = 0,20?",
+     "opcoes": [
+      "Subtrair o atrito: 0,20 − 0,14",
+      "Somar o atrito: 0,20 + 0,14",
+      "Ficar com 0,20"
+     ],
+     "correta": 0,
+     "dica": "O atrito já está dentro da soma.",
+     "explica": "e = 0,20 − 0,14 = 0,06. Somar dá 34%; parar em 0,20 dá 20%."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual a superelevação, em %?",
+     "valor": 6,
+     "unidade": "%",
+     "dica": "Multiplique o decimal por 100.",
+     "explica": "0,06 = 6%. Cuidado para não escrever 0,6%."
+    }
+   ],
+   "fecho": "108 km/h = 30 m/s; e + f = 900 ÷ 4.500 = 0,20; e = 0,20 − 0,14 = 6%. O erro típico é parar na soma (20%) ou somar o atrito (34%)."
+  },
+  {
+   "id": "ce20-g4",
+   "q": "ce20-q8",
+   "roteiro": "ce20-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Do PC ao PT, que comprimento se soma ao estaqueamento?",
+     "opcoes": [
+      "O desenvolvimento D (o arco)",
+      "A tangente T",
+      "Duas tangentes, 2T"
+     ],
+     "correta": 0,
+     "dica": "O carro vai do PC ao PT andando sobre a curva.",
+     "explica": "PC → PT pelo arco D. A tangente T leva do PC ao PI (dá 48 + 13,20 m)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale D = π·R·AC/180°?",
+     "valor": 314,
+     "unidade": "m",
+     "dica": "60/180 = 1/3; 300 × 1/3 = 100.",
+     "explica": "D = 3,14 × 300 × 60/180 = 3,14 × 100 = 314 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas estacas inteiras de 20 m cabem em 314 m?",
+     "valor": 15,
+     "unidade": "estacas",
+     "dica": "15 × 20 = ?",
+     "explica": "15 × 20 = 300 m; 16 × 20 = 320 m passa de 314."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos metros sobram além das estacas inteiras?",
+     "valor": 14,
+     "unidade": "m",
+     "dica": "314 − 300.",
+     "explica": "314 − 300 = 14 m. Não leia 15,7 estacas como “15 + 7 m”."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual a estaca do PT, partindo do PC na 40 + 0,00 m?",
+     "opcoes": [
+      "55 + 14,00 m",
+      "55 + 7,00 m",
+      "48 + 13,20 m"
+     ],
+     "correta": 0,
+     "dica": "Some as estacas inteiras à 40 e acrescente o resto.",
+     "explica": "40 + 15 = 55; mais 14,00 m: 55 + 14,00 m."
+    }
+   ],
+   "fecho": "D = 3,14 × 300 × 60/180 = 314 m = 15 estacas + 14 m; PT = 55 + 14,00 m. Somar a tangente leva ao PI, não ao PT."
+  },
+  {
+   "id": "ce20-g5",
+   "q": "ce20-q3",
+   "roteiro": "ce20-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual relação transforma intervalo em fluxo horário?",
+     "opcoes": [
+      "veículos/h = 3.600 ÷ intervalo (s)",
+      "veículos/h = 3.600 × intervalo (s)",
+      "veículos/h = 60 ÷ intervalo (s)"
+     ],
+     "correta": 0,
+     "dica": "Quanto menor o intervalo, mais carros passam.",
+     "explica": "Fluxo é o inverso do intervalo. Multiplicar dá 8.640; usar 60 dá veículos por minuto (25)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos segundos tem uma hora?",
+     "valor": 3600,
+     "unidade": "s",
+     "dica": "60 min × 60 s.",
+     "explica": "60 × 60 = 3.600 s."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o fluxo horário?",
+     "valor": 1500,
+     "unidade": "veículos/h",
+     "dica": "Tire a vírgula dos dois lados: 36.000 ÷ 24.",
+     "explica": "3.600 ÷ 2,4 = 36.000 ÷ 24 = 1.500 veículos/h. Conferência: 1.500 × 2,4 = 3.600."
+    }
+   ],
+   "fecho": "Veículos/h = 3.600 ÷ 2,4 = 1.500. Erros típicos: dividir por 24 (150), multiplicar (8.640) ou arredondar o intervalo para 3 s (1.200)."
+  },
+  {
+   "id": "ce20-g6",
+   "q": "ce20-q26",
+   "roteiro": "ce20-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual frequência da DNIT 031/2006-ES vale para o teor de ligante?",
+     "opcoes": [
+      "Uma extração a cada 700 m² de pista",
+      "Uma a cada 100 m de pista",
+      "Uma em cada estaca de 20 m"
+     ],
+     "correta": 0,
+     "dica": "A unidade é de área, não de comprimento.",
+     "explica": "Item 7.2.1: uma determinação a cada 700 m², tolerância ± 0,3. Os 100 m são do reforço do subleito."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale 2,1 km em metros?",
+     "valor": 2100,
+     "unidade": "m",
+     "dica": "Multiplique por 1.000.",
+     "explica": "2,1 × 1.000 = 2.100 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual a área da pista?",
+     "valor": 21000,
+     "unidade": "m²",
+     "dica": "Extensão × largura.",
+     "explica": "2.100 × 10 = 21.000 m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas determinações, no mínimo?",
+     "valor": 30,
+     "unidade": "ensaios",
+     "dica": "Divida a área por 700.",
+     "explica": "21.000 ÷ 700 = 30."
+    }
+   ],
+   "fecho": "Área = 2.100 × 10 = 21.000 m²; 21.000 ÷ 700 = 30 extrações. Usar só uma faixa de 5 m dá 15; dividir por 1.000 dá 21."
+  },
+  {
+   "id": "ce20-g7",
+   "q": "ce20-q28",
+   "roteiro": "ce20-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Que grau de compactação a DNIT 031/2006-ES aceita?",
+     "opcoes": [
+      "De 97% a 101%",
+      "De 97% a 100%",
+      "Acima de 97%, sem teto"
+     ],
+     "correta": 0,
+     "dica": "A edição de 2006 tem teto acima de 100%.",
+     "explica": "Item 7.2.2: 97% a 101%. A faixa de 97% a 100% é da revisão de 2024."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como se calcula o GC?",
+     "opcoes": [
+      "Massa do corpo de prova ÷ massa de projeto × 100",
+      "Massa de projeto ÷ massa do corpo de prova × 100"
+     ],
+     "correta": 0,
+     "dica": "O projeto é a referência: fica embaixo.",
+     "explica": "GC = extraído ÷ projeto × 100. Dividir por 2,50 é o mesmo que multiplicar por 40."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o GC do corpo com 2,42 g/cm³?",
+     "valor": 96.8,
+     "unidade": "%",
+     "dica": "2,42 × 40.",
+     "explica": "2,42 × 40 = 96,8%: abaixo de 97%. Não arredonde para 97."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o GC do corpo com 2,54 g/cm³?",
+     "valor": 101.6,
+     "unidade": "%",
+     "dica": "2,54 × 40.",
+     "explica": "2,54 × 40 = 101,6%: acima do teto de 101%."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o GC do corpo com 2,45 g/cm³?",
+     "valor": 98,
+     "unidade": "%",
+     "dica": "2,45 × 40.",
+     "explica": "2,45 × 40 = 98,0%: dentro da faixa."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual massa específica atende?",
+     "opcoes": [
+      "2,45 g/cm³",
+      "2,42 g/cm³",
+      "2,54 g/cm³"
+     ],
+     "correta": 0,
+     "dica": "Só um GC ficou entre 97% e 101%.",
+     "explica": "2,45 g/cm³ dá 98%. 2,40 e 2,42 ficam abaixo; 2,54 e 2,56 passam do teto."
+    }
+   ],
+   "fecho": "GC = extraído ÷ 2,50 × 100 (atalho: × 40). Só 2,45 dá 98%, dentro de 97% a 101%. O erro típico é achar que mais denso é melhor e marcar 2,54 ou 2,56."
+  },
+  {
+   "id": "ce20-g8",
+   "q": "ce20-q24",
+   "roteiro": "ce20-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual a regra da temperatura dos agregados?",
+     "opcoes": [
+      "10 °C a 15 °C acima do ligante, sem passar de 177 °C",
+      "10 °C a 15 °C abaixo do ligante",
+      "5 °C a 10 °C acima do ligante"
+     ],
+     "correta": 0,
+     "dica": "O agregado entra mais quente que o CAP, mas há um teto.",
+     "explica": "Item 5.4.3: 10 °C a 15 °C acima do ligante, sem ultrapassar 177 °C."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o limite inferior para o CAP a 165 °C?",
+     "valor": 175,
+     "unidade": "°C",
+     "dica": "Some o acréscimo mínimo.",
+     "explica": "165 + 10 = 175 °C."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Pela regra pura, qual seria o limite superior?",
+     "valor": 180,
+     "unidade": "°C",
+     "dica": "Some o acréscimo máximo.",
+     "explica": "165 + 15 = 180 °C, que passa do teto de 177 °C."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual a faixa final dos agregados?",
+     "opcoes": [
+      "175 °C a 177 °C",
+      "175 °C a 180 °C",
+      "165 °C a 177 °C"
+     ],
+     "correta": 0,
+     "dica": "O teto corta o limite de cima.",
+     "explica": "O limite superior vira 177 °C: faixa de 175 °C a 177 °C."
+    }
+   ],
+   "fecho": "165 + 10 = 175 e 165 + 15 = 180, mas o teto de 177 °C corta: 175 °C a 177 °C. O erro típico é esquecer o teto e marcar 175 °C a 180 °C."
+  }
+ ],
+ "vf": [
+  {
+   "id": "ce20-v1",
+   "afirmacao": "No concreto asfáltico (DNIT 031/2006-ES), o agregado miúdo deve ter equivalente de areia igual ou superior a 55%.",
+   "certo": true,
+   "porque": "Item 5.1.2.2: equivalente de areia ≥ 55%. 50% é o limite do desgaste Los Angeles do agregado graúdo."
+  },
+  {
+   "id": "ce20-v2",
+   "afirmacao": "No concreto asfáltico (DNIT 031/2006-ES), o teor de ligante é determinado por extração, no mínimo, a cada 100 m de pista.",
+   "certo": false,
+   "porque": "É uma extração a cada 700 m² de pista. A cada 100 m é a umidade e a massa específica do reforço do subleito."
+  },
+  {
+   "id": "ce20-v3",
+   "afirmacao": "A tolerância do teor de ligante do concreto asfáltico em relação ao de projeto é de ± 0,3.",
+   "certo": true,
+   "porque": "DNIT 031/2006-ES, item 7.2.1: tolerância de ± 0,3 no teor de ligante, uma extração a cada 700 m²."
+  },
+  {
+   "id": "ce20-v4",
+   "afirmacao": "Na usina de concreto asfáltico, os agregados são aquecidos de 5 °C a 10 °C acima da temperatura do ligante.",
+   "certo": false,
+   "porque": "São 10 °C a 15 °C acima do ligante, sem passar de 177 °C (DNIT 031/2006-ES, item 5.4.3)."
+  },
+  {
+   "id": "ce20-v5",
+   "afirmacao": "O CAP do concreto asfáltico deve ser aquecido entre 107 °C e 177 °C.",
+   "certo": true,
+   "porque": "DNIT 031/2006-ES, item 5.4.2: temperatura do CAP não inferior a 107 °C nem superior a 177 °C."
+  },
+  {
+   "id": "ce20-v6",
+   "afirmacao": "O concreto asfáltico pode ser executado com temperatura ambiente de 10 °C, desde que não esteja chovendo.",
+   "certo": false,
+   "porque": "Não se executa em dia de chuva nem com temperatura ambiente de 10 °C ou menos: só acima de 10 °C."
+  },
+  {
+   "id": "ce20-v7",
+   "afirmacao": "Pela DNIT 031/2006-ES, o grau de compactação aceito no concreto asfáltico vai de 97% a 101%.",
+   "certo": true,
+   "porque": "Item 7.2.2: GC de 97% a 101%. A faixa de 97% a 100% é da revisão DNIT 031/2024-ES."
+  },
+  {
+   "id": "ce20-v8",
+   "afirmacao": "A espessura do concreto asfáltico admite variação de ± 10% em relação à espessura de projeto.",
+   "certo": false,
+   "porque": "A tolerância é de ± 5% da espessura de projeto (DNIT 031/2006-ES, item 7.3)."
+  },
+  {
+   "id": "ce20-v9",
+   "afirmacao": "No acabamento do concreto asfáltico, a régua de 3,00 m é colocada paralela ao eixo e a de 1,20 m, em ângulo reto com ele.",
+   "certo": false,
+   "porque": "É o contrário: a de 3,00 m fica em ângulo reto com o eixo (transversal) e a de 1,20 m, paralela a ele."
+  },
+  {
+   "id": "ce20-v10",
+   "afirmacao": "Sob as réguas de acabamento do concreto asfáltico, a folga máxima admitida é de 0,5 cm.",
+   "certo": true,
+   "porque": "DNIT 031/2006-ES, item 7.3: até 0,5 cm (5 mm) com qualquer das réguas, de 3,00 m e de 1,20 m."
+  },
+  {
+   "id": "ce20-v11",
+   "afirmacao": "No reforço do subleito, a camada compactada deve ter entre 10 cm e 20 cm de espessura.",
+   "certo": true,
+   "porque": "DNIT 138/2010-ES: camada compactada de 10 cm a 20 cm; acima de 20 cm, subdividir."
+  },
+  {
+   "id": "ce20-v12",
+   "afirmacao": "Quando a camada de solo-cimento passa de 20 cm, ela é subdividida em camadas parciais de no mínimo 15 cm.",
+   "certo": false,
+   "porque": "O mínimo de cada camada parcial é 10 cm depois de compactada; 30 cm pode ser feito em duas de 15 cm ou três de 10 cm."
+  },
+  {
+   "id": "ce20-v13",
+   "afirmacao": "No reforço do subleito (DNIT 138/2010-ES), a umidade antes da compactação deve estar em ± 1% da umidade ótima.",
+   "certo": false,
+   "porque": "A tolerância é de ± 2% da ótima, com umidade e massa específica determinadas a cada 100 m de pista, por camada."
+  },
+  {
+   "id": "ce20-v14",
+   "afirmacao": "A camada destinada a resistir e distribuir os esforços do tráfego, sobre a qual se constrói o revestimento, é a sub-base.",
+   "certo": false,
+   "porque": "É a base. A sub-base complementa a base; o revestimento recebe o rolamento."
+  },
+  {
+   "id": "ce20-v15",
+   "afirmacao": "A regularização do subleito tem espessura variável e não é propriamente uma camada do pavimento.",
+   "certo": true,
+   "porque": "Regularização é a operação que conforma o leito transversal e longitudinalmente, com espessura variável."
+  },
+  {
+   "id": "ce20-v16",
+   "afirmacao": "O reforço do subleito é executado com material de qualidade superior à do subleito.",
+   "certo": true,
+   "porque": "O reforço tem CBR maior que o do subleito e expansão ≤ 1%; serve para reduzir a espessura da sub-base."
+  },
+  {
+   "id": "ce20-v17",
+   "afirmacao": "Um pavimento com base de solo-cimento e revestimento de concreto asfáltico é classificado como semirrígido.",
+   "certo": true,
+   "porque": "Semirrígido é o de base cimentada (solo-cimento, BGTC) sob revestimento asfáltico."
+  },
+  {
+   "id": "ce20-v18",
+   "afirmacao": "No pavimento flexível, a placa de revestimento absorve quase toda a tensão e transmite pressões baixas ao subleito.",
+   "certo": false,
+   "porque": "Isso descreve o rígido (placa de concreto). No flexível, todas as camadas deformam e dividem a carga."
+  },
+  {
+   "id": "ce20-v19",
+   "afirmacao": "No ensaio CBR, o solo é compactado, penetrado pelo pistão e, por fim, imerso para medir a expansão.",
+   "certo": false,
+   "porque": "A ordem é compactar, imergir medindo a expansão e só então penetrar com o pistão."
+  },
+  {
+   "id": "ce20-v20",
+   "afirmacao": "O material de sub-base deve ter CBR ≥ 20%, índice de grupo zero e expansão ≤ 1%.",
+   "certo": true,
+   "porque": "IPR-719: sub-base com CBR ≥ 20%, IG = 0 e expansão ≤ 1%."
+  },
+  {
+   "id": "ce20-v21",
+   "afirmacao": "O material de base deve ter expansão máxima de 1% no ensaio CBR.",
+   "certo": false,
+   "porque": "A base admite expansão ≤ 0,5%; o limite de 1% é da sub-base e do reforço."
+  },
+  {
+   "id": "ce20-v22",
+   "afirmacao": "Para N ≤ 5 × 10<sup>6</sup>, admite-se material de base com CBR ≥ 60%.",
+   "certo": true,
+   "porque": "Base: CBR ≥ 80%, ou ≥ 60% quando N ≤ 5 × 10<sup>6</sup>; expansão ≤ 0,5%, LL ≤ 25% e IP ≤ 6%."
+  },
+  {
+   "id": "ce20-v23",
+   "afirmacao": "O subleito deve ter CBR mínimo de 20% e expansão máxima de 2%.",
+   "certo": false,
+   "porque": "O subleito precisa de CBR ≥ 2% e expansão ≤ 2%. CBR ≥ 20% é da sub-base."
+  },
+  {
+   "id": "ce20-v24",
+   "afirmacao": "No método do DNER, o coeficiente estrutural K do concreto betuminoso é 2,00 e o da camada granular é 1,00.",
+   "certo": true,
+   "porque": "K = 2,00 para concreto betuminoso e 1,00 para granular, em R·K<sub>R</sub> + B·K<sub>B</sub> ≥ H<sub>20</sub>."
+  },
+  {
+   "id": "ce20-v25",
+   "afirmacao": "No método do DNER, o número N conta as repetições do eixo-padrão simples de 10 t.",
+   "certo": false,
+   "porque": "O eixo-padrão é o eixo simples de 8,2 t (18.000 lb)."
+  },
+  {
+   "id": "ce20-v26",
+   "afirmacao": "Na fórmula v² = g·R·(e + f), a velocidade em km/h deve ser dividida por 3,6 antes de elevar ao quadrado.",
+   "certo": true,
+   "porque": "A fórmula usa v em m/s: 72 km/h ÷ 3,6 = 20 m/s. Usar 72 direto dá 2.592 m em vez de 200 m."
+  },
+  {
+   "id": "ce20-v27",
+   "afirmacao": "Em curva circular simples, a estaca do PT é obtida somando à estaca do PC o comprimento da tangente T.",
+   "certo": false,
+   "porque": "Do PC ao PT soma-se o desenvolvimento D = π·R·AC/180°. A tangente T leva do PC ao PI."
+  },
+  {
+   "id": "ce20-v28",
+   "afirmacao": "Se passa em média um veículo a cada 4 s, o fluxo é de 900 veículos por hora.",
+   "certo": true,
+   "porque": "Veículos/h = 3.600 ÷ intervalo em segundos: 3.600 ÷ 4 = 900."
+  },
+  {
+   "id": "ce20-v29",
+   "afirmacao": "Pelo CTB, a velocidade máxima de uma via arterial urbana, sem sinalização, é de 80 km/h.",
+   "certo": false,
+   "porque": "Arterial: 60 km/h. Os 80 km/h são da via de trânsito rápido; coletora 40 e local 30."
+  },
+  {
+   "id": "ce20-v30",
+   "afirmacao": "A pintura de ligação é obrigatória quando passam mais de 7 dias entre a imprimação e o revestimento, mesmo sem tráfego.",
+   "certo": true,
+   "porque": "DNIT 031/2006-ES, item 5.4.1: mais de 7 dias já basta. Usa-se emulsão RR-1C diluída, 0,3 a 0,4 l/m² residual."
+  }
+ ]
+}

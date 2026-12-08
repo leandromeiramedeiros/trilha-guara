@@ -1,0 +1,788 @@
+{
+ "id": "m12",
+ "roteiros": [
+  {
+   "id": "m12-r1",
+   "titulo": "Bloco ou cubo: volume em m³ ou litros",
+   "reconhecer": "Dá as três medidas (ou a aresta) e pede volume, concreto em m³ ou capacidade em litros. Muitas vezes mistura metro com centímetro.",
+   "passos": [
+    "Escreva as três medidas e passe todas para a mesma unidade antes de multiplicar (10 cm = 0,1 m).",
+    "Se a resposta é em litros, prefira decímetros: 50 cm = 5 dm, e dm³ já é litro.",
+    "Multiplique as três medidas; no cubo, a × a × a (não 3 × a).",
+    "Converta: m³ × 1.000 = litros; 1 cm³ = 1 mL; 1.000 cm³ = 1 L.",
+    "Confira a ordem de grandeza: laje de 40 m² com 10 cm de espessura dá 4 m³, não 400."
+   ],
+   "armadilha": "Multiplicar sem converter os centímetros (8 × 5 × 10 = 400) ou usar 1 m³ = 100 L. Somar as medidas em vez de multiplicar também vira alternativa.",
+   "exemplo": "m12-q21"
+  },
+  {
+   "id": "m12-r2",
+   "titulo": "Caminho de volta: nível, base ou aresta",
+   "reconhecer": "Dá o volume (às vezes em litros) e pede a altura da água, a área da base, as medidas do fundo ou a aresta do cubo.",
+   "passos": [
+    "Passe o volume para a unidade das medidas: litros ÷ 1.000 = m³; ou use 1 L = 1 dm³.",
+    "Calcule a área da base: comprimento × largura.",
+    "Divida: altura = volume ÷ área da base; área da base = volume ÷ altura.",
+    "Cubo: procure o volume em dm³ nos cubos perfeitos 8, 27, 64, 125, 216 e 1.000.",
+    "Converta para a unidade pedida: m × 100 = cm; dm × 10 = cm."
+   ],
+   "armadilha": "Inverter a divisão (área ÷ volume), dividir por uma medida só da base, ou marcar a aresta em dm como se fosse cm (6 dm virar 6 cm).",
+   "exemplo": "m12-q5"
+  },
+  {
+   "id": "m12-r3",
+   "titulo": "Encher: o que falta ÷ vazão",
+   "reconhecer": "Reservatório que já tem água (ou está a certo nível) e torneira, bomba ou retirada com vazão em L/min ou L/h. Pede o tempo.",
+   "passos": [
+    "Calcule a capacidade e passe para a unidade da vazão (vazão em L/min: volume em litros).",
+    "Subtraia o que já tem: falta = capacidade − atual. Com níveis, faça área da base × subida.",
+    "Com entrada e saída ao mesmo tempo, use a vazão líquida: entra − sai.",
+    "Divida: tempo = volume que falta ÷ vazão.",
+    "Passe os minutos para h e min dividindo por 60: 314 min = 5 h 14 min."
+   ],
+   "armadilha": "Dividir a capacidade inteira, somar as vazões de entrada e saída, ou ler 300 min como 3 h (a hora tem 60 min, não 100).",
+   "exemplo": "m12-q6"
+  },
+  {
+   "id": "m12-r4",
+   "titulo": "Prisma, cilindro e Pitágoras escondido",
+   "reconhecer": "A base não é retângulo: rampa ou peça triangular, vala em trapézio, tanque ou poço circular. Ou a aresta vem de uma hipotenusa ou diagonal.",
+   "passos": [
+    "Ache a base: a face que se repete ao longo da peça. Na rampa, é o triângulo do perfil.",
+    "Se falta um lado, use Pitágoras ou os ternos 3-4-5, 6-8-10 e 5-12-13.",
+    "Calcule a área da base: triângulo retângulo = cateto × cateto ÷ 2; círculo = π × r², com r = diâmetro ÷ 2.",
+    "Multiplique pela altura (ou comprimento) da peça: V = área da base × altura.",
+    "Diferença de dois cubos: calcule cada volume e só depois subtraia."
+   ],
+   "armadilha": "Usar o diâmetro como raio, trocar r² por 2r, esquecer o ÷ 2 do triângulo ou subtrair as arestas antes de elevar ao cubo.",
+   "exemplo": "m12-q7"
+  },
+  {
+   "id": "m12-r5",
+   "titulo": "Fração e porcentagem no volume",
+   "reconhecer": "O volume vem ligado a fração ou porcentagem: \"está com 3/4\", \"corresponde a 40% do total\", \"o comprimento aumentará 20%\".",
+   "passos": [
+    "Sublinhe onde está o percentual: no volume (parte do total) ou nas medidas (fator de aumento)?",
+    "Fração da capacidade: calcule a capacidade e multiplique pela fração (9 m³ × 2/3 = 6 m³).",
+    "Volume é x% do total: divida pelo percentual (24.000 ÷ 0,4) ou ache 10% e multiplique por 10.",
+    "Percentual nas medidas: troque cada aumento por fator (+20% → 1,2) e multiplique os fatores.",
+    "Releia a pergunta: a parte, o total, o que falta ou o aumento? Os outros viram alternativa."
+   ],
+   "armadilha": "Marcar a capacidade quando pediam 2/3 dela, calcular 40% de 24.000 em vez de dividir, ou somar os percentuais (20% + 25% = 45%).",
+   "exemplo": "m12-q9"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "m12-g1",
+   "q": "m12-q21",
+   "roteiro": "m12-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "As medidas são 8 m, 5 m e 10 cm. Antes de multiplicar, o que fazer com os 10 cm?",
+     "opcoes": [
+      "Trocar por 0,1 m",
+      "Usar 10 como está",
+      "Trocar por 0,01 m",
+      "Trocar por 1 m"
+     ],
+     "correta": 0,
+     "dica": "Quantos centímetros tem 1 metro?",
+     "explica": "1 m = 100 cm, então 10 cm = 0,1 m. Usar 10 dá 400; usar 0,01 dá 0,4; usar 1 m dá 40. Todos estão nas alternativas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Área da laje: 8 × 5 = ?",
+     "valor": 40,
+     "unidade": "m²",
+     "dica": "Comprimento vezes largura.",
+     "explica": "8 × 5 = 40 m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Volume de concreto: 40 × 0,1 = ?",
+     "valor": 4,
+     "unidade": "m³",
+     "dica": "Multiplicar por 0,1 é dividir por 10.",
+     "explica": "40 × 0,1 = 4 m³: um décimo de 40."
+    }
+   ],
+   "fecho": "Converta antes: 10 cm = 0,1 m. Depois 8 × 5 × 0,1 = 4 m³. Erro típico: multiplicar 8 × 5 × 10 = 400, misturando metro com centímetro."
+  },
+  {
+   "id": "m12-g2",
+   "q": "m12-q3",
+   "roteiro": "m12-r5",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "A água que há na caixa (2/3)",
+      "A capacidade total da caixa",
+      "O que falta para encher (1/3)"
+     ],
+     "correta": 0,
+     "dica": "Releia a última frase: \"o volume de água nessa caixa\".",
+     "explica": "Pede a água que está lá: 2/3 da capacidade. A capacidade total e o 1/3 que falta aparecem como alternativas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Capacidade em m³: 3 × 2 × 1,5 = ?",
+     "valor": 9,
+     "unidade": "m³",
+     "dica": "Faça 3 × 2 primeiro e depois × 1,5.",
+     "explica": "3 × 2 = 6 e 6 × 1,5 = 9 m³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto é 2/3 de 9 m³?",
+     "valor": 6,
+     "unidade": "m³",
+     "dica": "Divida por 3 e multiplique por 2.",
+     "explica": "9 ÷ 3 = 3 e 3 × 2 = 6 m³."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "6 m³ em litros é:",
+     "opcoes": [
+      "6.000 L",
+      "600 L",
+      "60.000 L"
+     ],
+     "correta": 0,
+     "dica": "Quantos litros cabem em 1 m³?",
+     "explica": "1 m³ = 1.000 L: 6 × 1.000 = 6.000 L. 600 L usa 1 m³ = 100 L; 60.000 L usa 1 m³ = 10.000 L."
+    }
+   ],
+   "fecho": "Capacidade 3 × 2 × 1,5 = 9 m³; 2/3 de 9 = 6 m³ = 6.000 L. Erro típico: marcar a capacidade (9.000 L) ou o que falta (3.000 L)."
+  },
+  {
+   "id": "m12-g3",
+   "q": "m12-q5",
+   "roteiro": "m12-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Que relação dá a altura da água?",
+     "opcoes": [
+      "Altura = volume ÷ área do fundo",
+      "Altura = área do fundo ÷ volume",
+      "Altura = volume ÷ uma das medidas do fundo"
+     ],
+     "correta": 0,
+     "dica": "Volume = área da base × altura. Desfaça a multiplicação.",
+     "explica": "Altura = volume ÷ área da base. Inverter dá 125 cm; dividir só por 2,5 ou só por 2 dá 160 cm ou 200 cm."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "4.000 L em m³ = ?",
+     "valor": 4,
+     "unidade": "m³",
+     "dica": "De litros para m³, divida por 1.000.",
+     "explica": "4.000 ÷ 1.000 = 4 m³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Área do fundo: 2,5 × 2 = ?",
+     "valor": 5,
+     "unidade": "m²",
+     "dica": "Comprimento vezes largura do fundo.",
+     "explica": "2,5 × 2 = 5 m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Altura em metros: 4 ÷ 5 = ?",
+     "valor": 0.8,
+     "unidade": "m",
+     "dica": "O resultado é menor que 1.",
+     "explica": "4 ÷ 5 = 0,8 m. Cabe na caixa, que tem 1 m de altura."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "0,8 m em centímetros = ?",
+     "valor": 80,
+     "unidade": "cm",
+     "dica": "1 m = 100 cm.",
+     "explica": "0,8 × 100 = 80 cm."
+    }
+   ],
+   "fecho": "4.000 L = 4 m³; fundo 2,5 × 2 = 5 m²; altura 4 ÷ 5 = 0,8 m = 80 cm. Erro típico: inverter a divisão (5 ÷ 4 = 1,25 m), que nem caberia na caixa."
+  },
+  {
+   "id": "m12-g4",
+   "q": "m12-q4",
+   "roteiro": "m12-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Primeiro passo com os 216 litros:",
+     "opcoes": [
+      "Trocar por 216 dm³",
+      "Trocar por 216 m³",
+      "Trocar por 216 cm³"
+     ],
+     "correta": 0,
+     "dica": "Qual volume vale exatamente 1 litro?",
+     "explica": "1 L = 1 dm³, então 216 L = 216 dm³. Tratar como 216 m³ leva a 600 cm."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como achar a aresta a partir de V = 216?",
+     "opcoes": [
+      "Achar o número que, vezes ele mesmo três vezes, dá 216",
+      "Dividir 216 por 3",
+      "Dividir 216 pelas 6 faces"
+     ],
+     "correta": 0,
+     "dica": "No cubo, V = a × a × a.",
+     "explica": "V = a³, então procure o cubo perfeito. Dividir por 3 (72 cm) confunde a³ com 3a; dividir por 6 dá 36 cm."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Aresta em decímetros = ?",
+     "valor": 6,
+     "unidade": "dm",
+     "dica": "Cubos perfeitos: 8, 27, 64, 125, 216...",
+     "explica": "6 × 6 × 6 = 216, então a = 6 dm."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "6 dm em centímetros = ?",
+     "valor": 60,
+     "unidade": "cm",
+     "dica": "1 dm = 10 cm.",
+     "explica": "6 × 10 = 60 cm."
+    }
+   ],
+   "fecho": "216 L = 216 dm³; 6 × 6 × 6 = 216, aresta 6 dm = 60 cm. Erro típico: marcar 6 cm, esquecendo que a aresta saiu em decímetros."
+  },
+  {
+   "id": "m12-g5",
+   "q": "m12-q19",
+   "roteiro": "m12-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "O perímetro do fundo",
+      "A área do fundo",
+      "Um comprimento mais uma largura"
+     ],
+     "correta": 0,
+     "dica": "A mureta vai em todo o contorno do fundo.",
+     "explica": "Contorno é perímetro: os quatro lados. A área do fundo (40 m²) e a soma de dois lados (13 m) são alternativas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "80.000 L em m³ = ?",
+     "valor": 80,
+     "unidade": "m³",
+     "dica": "Divida por 1.000.",
+     "explica": "80.000 ÷ 1.000 = 80 m³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Área do fundo = volume ÷ altura = ?",
+     "valor": 40,
+     "unidade": "m²",
+     "dica": "A altura é 2 m.",
+     "explica": "80 ÷ 2 = 40 m²."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Que medidas o fundo tem (produto 40, diferença 3)?",
+     "opcoes": [
+      "5 m e 8 m",
+      "4 m e 10 m",
+      "2 m e 20 m"
+     ],
+     "correta": 0,
+     "dica": "Teste os pares que dão 40 e veja qual tem diferença 3.",
+     "explica": "5 × 8 = 40 e 8 − 5 = 3. Os pares 4 e 10 ou 2 e 20 dão área 40, mas não diferença 3: levam a 28 m e 44 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Perímetro: 2 × (5 + 8) = ?",
+     "valor": 26,
+     "unidade": "m",
+     "dica": "Some os quatro lados.",
+     "explica": "5 + 8 = 13 e 2 × 13 = 26 m."
+    }
+   ],
+   "fecho": "80.000 L = 80 m³; fundo 80 ÷ 2 = 40 m²; lados 5 m e 8 m; perímetro 2 × 13 = 26 m. Erro típico: parar em 13 m (só um comprimento e uma largura)."
+  },
+  {
+   "id": "m12-g6",
+   "q": "m12-q6",
+   "roteiro": "m12-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Que volume entra na conta do tempo?",
+     "opcoes": [
+      "O que falta: 5.000 − 1.400",
+      "A capacidade: 5.000",
+      "O que já tem: 1.400",
+      "A soma: 5.000 + 1.400"
+     ],
+     "correta": 0,
+     "dica": "A bomba só precisa colocar o que ainda não está lá.",
+     "explica": "Tempo = volume que falta ÷ vazão. Usar 5.000 dá 2 h 05 min; usar 1.400 dá 35 min; somar dá 2 h 40 min."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto falta: 5.000 − 1.400 = ?",
+     "valor": 3600,
+     "unidade": "L",
+     "dica": "Capacidade menos o que já tem.",
+     "explica": "5.000 − 1.400 = 3.600 L."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Tempo em minutos: 3.600 ÷ 40 = ?",
+     "valor": 90,
+     "unidade": "min",
+     "dica": "Corte um zero de cada lado: 360 ÷ 4.",
+     "explica": "3.600 ÷ 40 = 90 min."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "90 minutos em horas e minutos:",
+     "opcoes": [
+      "1 h 30 min",
+      "1 h 50 min"
+     ],
+     "correta": 0,
+     "dica": "A hora tem 60 minutos.",
+     "explica": "90 = 60 + 30: 1 h 30 min. Ler 1,5 h como 1 h 50 min é a pegadinha: 0,5 h são 30 min."
+    }
+   ],
+   "fecho": "Falta 5.000 − 1.400 = 3.600 L; 3.600 ÷ 40 = 90 min = 1 h 30 min. Erro típico: dividir a capacidade inteira (5.000 ÷ 40)."
+  },
+  {
+   "id": "m12-g7",
+   "q": "m12-q15",
+   "roteiro": "m12-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Que volume o reservatório precisa ganhar?",
+     "opcoes": [
+      "Só a camada entre 0,5 m e 1,5 m",
+      "O reservatório inteiro, de 2 m",
+      "Do nível atual até o topo"
+     ],
+     "correta": 0,
+     "dica": "A pergunta é quando a água atinge 1,5 m, não quando enche.",
+     "explica": "O nível sobe 1,5 − 0,5 = 1 m. O reservatório inteiro (40 m³) leva a 100 min; até o topo (30 m³), a 75 min."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Volume da camada: 5 × 4 × 1 = ?",
+     "valor": 20,
+     "unidade": "m³",
+     "dica": "Área do fundo × subida do nível.",
+     "explica": "Fundo 5 × 4 = 20 m²; × 1 m de subida = 20 m³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "20 m³ em litros = ?",
+     "valor": 20000,
+     "unidade": "L",
+     "dica": "As vazões estão em litros. 1 m³ = 1.000 L.",
+     "explica": "20 × 1.000 = 20.000 L."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Que vazão usar?",
+     "opcoes": [
+      "500 − 100 = 400 L/min",
+      "500 L/min",
+      "500 + 100 = 600 L/min"
+     ],
+     "correta": 0,
+     "dica": "Enquanto a bomba põe, a cidade tira.",
+     "explica": "Vazão líquida = entra − sai = 400 L/min. Só a entrada dá 40 min; somar dá 33 min 20 s."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Tempo: 20.000 ÷ 400 = ?",
+     "valor": 50,
+     "unidade": "min",
+     "dica": "Corte dois zeros de cada lado: 200 ÷ 4.",
+     "explica": "20.000 ÷ 400 = 50 min."
+    }
+   ],
+   "fecho": "Subida de 1 m: 20 × 1 = 20 m³ = 20.000 L; vazão líquida 500 − 100 = 400 L/min; 20.000 ÷ 400 = 50 min. Erro típico: ignorar a retirada (40 min)."
+  },
+  {
+   "id": "m12-g8",
+   "q": "m12-q7",
+   "roteiro": "m12-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Volume 160 cm³ e altura 5 cm. O que sai de 160 ÷ 5?",
+     "opcoes": [
+      "A área da base (o triângulo)",
+      "A medida do cateto",
+      "O volume de um cubo"
+     ],
+     "correta": 0,
+     "dica": "Volume do prisma = área da base × altura.",
+     "explica": "160 ÷ 5 desfaz o × altura e dá a área da base. Tomar esse valor como cateto leva à alternativa 32 cm."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Área da base: 160 ÷ 5 = ?",
+     "valor": 32,
+     "unidade": "cm²",
+     "dica": "Divida o volume pela altura.",
+     "explica": "160 ÷ 5 = 32 cm²."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com catetos iguais a x, que equação vale?",
+     "opcoes": [
+      "x × x ÷ 2 = 32",
+      "x × x = 32",
+      "x × 2 = 32"
+     ],
+     "correta": 0,
+     "dica": "Área do triângulo retângulo = cateto × cateto ÷ 2.",
+     "explica": "x × x ÷ 2 = 32. Esquecer o ÷ 2 deixa x × x = 32, sem valor exato; x × 2 = 32 leva a 16 cm."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Desfaça o ÷ 2: x × x = ?",
+     "valor": 64,
+     "unidade": "cm²",
+     "dica": "Multiplique os dois lados por 2.",
+     "explica": "32 × 2 = 64. Dividir por 2 em vez de multiplicar dá 16 e leva a 4 cm."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Cada cateto mede:",
+     "valor": 8,
+     "unidade": "cm",
+     "dica": "Que número vezes ele mesmo dá 64?",
+     "explica": "8 × 8 = 64, então x = 8 cm. Conferência: 8 × 8 ÷ 2 = 32 e 32 × 5 = 160."
+    }
+   ],
+   "fecho": "Área da base 160 ÷ 5 = 32 cm²; x × x ÷ 2 = 32, x × x = 64, x = 8 cm. Erros típicos: parar em 32 ou esquecer a raiz e marcar 64."
+  },
+  {
+   "id": "m12-g9",
+   "q": "m12-q12",
+   "roteiro": "m12-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O diâmetro é 2 m. Que raio entra na fórmula π × r² × altura?",
+     "opcoes": [
+      "1 m",
+      "2 m"
+     ],
+     "correta": 0,
+     "dica": "O raio é metade do diâmetro.",
+     "explica": "r = 2 ÷ 2 = 1 m. Usar 2 m como raio leva à alternativa 20 h 56 min."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Volume: 3,14 × 1 × 1 × 2 = ?",
+     "valor": 6.28,
+     "unidade": "m³",
+     "dica": "r² = 1 × 1 = 1.",
+     "explica": "3,14 × 1 × 2 = 6,28 m³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "6,28 m³ em litros = ?",
+     "valor": 6280,
+     "unidade": "L",
+     "dica": "Vazão em litros: multiplique por 1.000.",
+     "explica": "6,28 × 1.000 = 6.280 L."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Tempo: 6.280 ÷ 20 = ?",
+     "valor": 314,
+     "unidade": "min",
+     "dica": "Corte um zero: 628 ÷ 2.",
+     "explica": "6.280 ÷ 20 = 314 min."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "314 minutos em horas e minutos:",
+     "opcoes": [
+      "5 h 14 min",
+      "3 h 14 min"
+     ],
+     "correta": 0,
+     "dica": "Cada hora tem 60 minutos: quantas horas cabem em 314?",
+     "explica": "5 × 60 = 300; 314 − 300 = 14. São 5 h 14 min. Ler 3 h 14 min trata a hora como se tivesse 100 minutos."
+    }
+   ],
+   "fecho": "r = 1 m; V = 3,14 × 1 × 2 = 6,28 m³ = 6.280 L; 6.280 ÷ 20 = 314 min = 5 h 14 min. Erros típicos: diâmetro como raio e ler 314 min como 3 h 14 min."
+  },
+  {
+   "id": "m12-g10",
+   "q": "m12-q34",
+   "roteiro": "m12-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Como achar a aresta da caixa maior (diagonal do retângulo 30 × 40)?",
+     "opcoes": [
+      "Pitágoras: d² = 30² + 40²",
+      "Somar os lados: 30 + 40",
+      "Usar o lado maior, 40"
+     ],
+     "correta": 0,
+     "dica": "A diagonal é a hipotenusa do triângulo formado pelos dois lados.",
+     "explica": "A diagonal é hipotenusa: Pitágoras. Somar os lados (70 cm) leva à alternativa 279."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Diagonal: √(900 + 1.600) = ?",
+     "valor": 50,
+     "unidade": "cm",
+     "dica": "Terno 3, 4, 5 multiplicado por 10.",
+     "explica": "900 + 1.600 = 2.500 e 50 × 50 = 2.500, então d = 50 cm."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como achar quanto a maior comporta a mais?",
+     "opcoes": [
+      "Calcular cada volume e subtrair",
+      "Subtrair as arestas e elevar ao cubo"
+     ],
+     "correta": 0,
+     "dica": "a³ − b³ é igual a (a − b)³?",
+     "explica": "Volumes se subtraem depois de calculados. (5 − 4)³ = 1 é a alternativa-armadilha."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Caixa maior: aresta 50 cm = 5 dm. Volume em litros?",
+     "valor": 125,
+     "unidade": "L",
+     "dica": "Em dm, o volume sai direto em litros.",
+     "explica": "5 × 5 × 5 = 125 dm³ = 125 L."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Caixa menor: aresta 40 cm = 4 dm. Volume em litros?",
+     "valor": 64,
+     "unidade": "L",
+     "dica": "4 × 4 × 4.",
+     "explica": "4 × 4 × 4 = 64 dm³ = 64 L."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Diferença: 125 − 64 = ?",
+     "valor": 61,
+     "unidade": "L",
+     "dica": "Subtraia os volumes.",
+     "explica": "125 − 64 = 61 L."
+    }
+   ],
+   "fecho": "Pitágoras dá aresta 50 cm = 5 dm; volumes 125 L e 64 L; diferença 61 L. Erro típico: subtrair as arestas antes, (5 − 4)³ = 1."
+  },
+  {
+   "id": "m12-g11",
+   "q": "m12-q9",
+   "roteiro": "m12-r5",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "A capacidade do reservatório (o total)",
+      "A água das 4 caixas",
+      "40% da água das 4 caixas"
+     ],
+     "correta": 0,
+     "dica": "A água das caixas é só 40% de quê?",
+     "explica": "Pede o total, do qual a água das caixas é 40%. A água das caixas (24.000 L) e 40% dela (9.600 L) são alternativas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Volume de uma caixa: 2,5 × 2 × 1,2 = ?",
+     "valor": 6,
+     "unidade": "m³",
+     "dica": "Faça 2,5 × 2 primeiro.",
+     "explica": "2,5 × 2 = 5 e 5 × 1,2 = 6 m³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quatro caixas, em m³ = ?",
+     "valor": 24,
+     "unidade": "m³",
+     "dica": "Multiplique por 4.",
+     "explica": "4 × 6 = 24 m³, ou seja, 24.000 L."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "24.000 L são 40% da capacidade C. Como achar C?",
+     "opcoes": [
+      "24.000 ÷ 0,4",
+      "24.000 × 0,4",
+      "24.000 + 40% de 24.000"
+     ],
+     "correta": 0,
+     "dica": "O valor conhecido é a parte, não o total.",
+     "explica": "0,4 × C = 24.000, logo C = 24.000 ÷ 0,4. Multiplicar dá 9.600 L; somar 40% dá 33.600 L."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Capacidade: 24.000 ÷ 0,4 = ?",
+     "valor": 60000,
+     "unidade": "L",
+     "dica": "Se 40% valem 24.000, quanto vale 10%?",
+     "explica": "10% = 6.000 L e 100% = 60.000 L."
+    }
+   ],
+   "fecho": "Uma caixa 6 m³; quatro 24 m³ = 24.000 L; 24.000 ÷ 0,4 = 60.000 L. Erro típico: parar nos 24.000 L ou calcular 40% deles (9.600 L)."
+  },
+  {
+   "id": "m12-g12",
+   "q": "m12-q26",
+   "roteiro": "m12-r5",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Comprimento +20% e largura +25%. Como combinar os aumentos?",
+     "opcoes": [
+      "Multiplicar os fatores 1,2 e 1,25",
+      "Somar 20% + 25%",
+      "Usar só o maior, 25%",
+      "Subtrair 25% − 20%"
+     ],
+     "correta": 0,
+     "dica": "O volume é um produto das medidas.",
+     "explica": "Fatores se multiplicam. Somar dá 45%, o erro mais cobrado; só o maior dá 25%; subtrair dá 5%."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Fator do volume: 1,2 × 1,25 = ?",
+     "valor": 1.5,
+     "dica": "1,25 é 1 mais um quarto: 1,2 + 0,3.",
+     "explica": "1,2 × 1,25 = 1,5. A altura não muda: fator 1."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Fator 1,5 quer dizer aumento de:",
+     "opcoes": [
+      "50%",
+      "150%"
+     ],
+     "correta": 0,
+     "dica": "Fator 1 é o volume antigo, 100%.",
+     "explica": "1,5 = 150% do volume antigo, aumento de 150% − 100% = 50%. Ler o fator como aumento dá 150%."
+    }
+   ],
+   "fecho": "Fatores 1,2 × 1,25 = 1,5: o novo volume é 150% do antigo, aumento de 50%. Erro típico: somar 20% + 25% = 45%."
+  }
+ ],
+ "vf": [
+  {
+   "id": "m12-v1",
+   "afirmacao": "1 m³ corresponde a 1.000 litros.",
+   "certo": true,
+   "porque": "Um cubo de 1 m de aresta tem 10 × 10 × 10 = 1.000 dm³, e cada dm³ é 1 L."
+  },
+  {
+   "id": "m12-v2",
+   "afirmacao": "O volume de um cubo de aresta 4 é 12.",
+   "certo": false,
+   "porque": "V = a³ = 4 × 4 × 4 = 64. O 12 vem de 3 × 4, que não é a³."
+  },
+  {
+   "id": "m12-v3",
+   "afirmacao": "1 cm³ equivale a 1 mL, então 1.000 cm³ equivalem a 1 litro.",
+   "certo": true,
+   "porque": "1 cm³ = 1 mL e 1 L = 1 dm³ = 1.000 cm³ = 1.000 mL."
+  },
+  {
+   "id": "m12-v4",
+   "afirmacao": "Uma laje de 5 m por 4 m com 10 cm de espessura consome 200 m³ de concreto.",
+   "certo": false,
+   "porque": "10 cm = 0,1 m: 5 × 4 × 0,1 = 2 m³. O 200 vem de multiplicar sem converter os centímetros."
+  },
+  {
+   "id": "m12-v5",
+   "afirmacao": "Se as três medidas de um bloco retangular dobram, o volume fica 8 vezes maior.",
+   "certo": true,
+   "porque": "Os fatores das medidas se multiplicam: 2 × 2 × 2 = 8."
+  },
+  {
+   "id": "m12-v6",
+   "afirmacao": "Aumentar o comprimento de um bloco em 20% e a largura em 50% aumenta o volume em 70%.",
+   "certo": false,
+   "porque": "Os fatores se multiplicam: 1,2 × 1,5 = 1,8, aumento de 80%. Somar os percentuais é o erro."
+  },
+  {
+   "id": "m12-v7",
+   "afirmacao": "A altura da água num tanque em forma de bloco é o volume dividido pela área da base.",
+   "certo": true,
+   "porque": "Altura = volume ÷ área da base. Ex.: 6 m³ sobre base de 12 m² → 0,5 m."
+  },
+  {
+   "id": "m12-v8",
+   "afirmacao": "Num cilindro de 2 m de diâmetro, o raio usado no cálculo do volume é 2 m.",
+   "certo": false,
+   "porque": "O raio é metade do diâmetro: 2 ÷ 2 = 1 m. Usar o diâmetro como raio é a pegadinha clássica do cilindro."
+  },
+  {
+   "id": "m12-v9",
+   "afirmacao": "Se 600 L correspondem a 30% da capacidade de uma caixa, a capacidade é de 2.000 L.",
+   "certo": true,
+   "porque": "600 ÷ 0,3 = 2.000 L. De cabeça: 10% = 200 L e 100% = 2.000 L."
+  },
+  {
+   "id": "m12-v10",
+   "afirmacao": "Uma caixa de 2.000 L com 500 L, recebendo 25 L por minuto, enche em 80 minutos.",
+   "certo": false,
+   "porque": "Falta 2.000 − 500 = 1.500 L; 1.500 ÷ 25 = 60 minutos. Os 80 minutos vêm de dividir a capacidade inteira."
+  },
+  {
+   "id": "m12-v11",
+   "afirmacao": "O volume de um cone é 1/3 do volume de um cilindro de mesma base e mesma altura.",
+   "certo": true,
+   "porque": "Cone e pirâmide valem 1/3 de área da base × altura: o cone cabe três vezes no cilindro."
+  },
+  {
+   "id": "m12-v12",
+   "afirmacao": "A diferença entre os volumes de dois cubos de arestas 5 e 4 é igual a 1.",
+   "certo": false,
+   "porque": "Calcule os volumes primeiro: 125 − 64 = 61. O 1 vem de subtrair as arestas antes."
+  },
+  {
+   "id": "m12-v13",
+   "afirmacao": "A área lateral de um bloco retangular é o perímetro da base vezes a altura.",
+   "certo": true,
+   "porque": "Base de 3 m × 2 m e altura de 1 m: perímetro 10 m × 1 m = 10 m² de paredes."
+  },
+  {
+   "id": "m12-v14",
+   "afirmacao": "Um tanque sem tampa com base de 3 m × 2 m e altura de 1 m tem 22 m² de área interna a impermeabilizar.",
+   "certo": false,
+   "porque": "Sem tampa: fundo 6 m² + paredes 10 m² = 16 m². Os 22 m² incluem a tampa, que não existe."
+  },
+  {
+   "id": "m12-v15",
+   "afirmacao": "Com uma bomba pondo 500 L/min e uma saída tirando 100 L/min ao mesmo tempo, o reservatório ganha 600 L por minuto.",
+   "certo": false,
+   "porque": "Vazão líquida = entra − sai = 500 − 100 = 400 L/min."
+  },
+  {
+   "id": "m12-v16",
+   "afirmacao": "Um recipiente cúbico com capacidade de 64 litros tem aresta interna de 40 cm.",
+   "certo": true,
+   "porque": "64 L = 64 dm³; 4 × 4 × 4 = 64, aresta 4 dm = 40 cm."
+  }
+ ]
+}

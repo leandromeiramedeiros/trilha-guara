@@ -1,0 +1,775 @@
+{
+ "id": "m04",
+ "roteiros": [
+  {
+   "id": "m04-r1",
+   "titulo": "Razão com total ou diferença: método das partes",
+   "reconhecer": "\"Para cada 3… há 5…\", \"razão de 7 para 2\" e um número: o total, a diferença ou a quantidade de um dos grupos.",
+   "passos": [
+    "Escreva cada grupo em partes: A = 3 partes, B = 5 partes, na ordem do enunciado.",
+    "Veja o que o número dado é: total (some as partes), diferença (subtraia as partes) ou um grupo só.",
+    "Divida esse número pelas partes certas: é o tamanho de uma parte.",
+    "Releia a última linha e multiplique as partes do que se pede (total, diferença, um grupo ou fração)."
+   ],
+   "armadilha": "Marcar o tamanho de uma parte ou um dos grupos quando se pede a diferença ou o total; ler 2 para 7 como 2/7 do total.",
+   "exemplo": "m04-q1"
+  },
+  {
+   "id": "m04-r2",
+   "titulo": "Razão que muda: entrou, saiu, transferiu",
+   "reconhecer": "Uma razão antes, uma mudança (chegaram, saíram, foram transferidos) e uma razão nova ou \"ficaram iguais\".",
+   "passos": [
+    "Escreva o antes com k: A = 3k e B = 5k.",
+    "Mexa só em quem mudou: entrou soma, saiu subtrai; na transferência um ganha e o outro perde.",
+    "Iguale à razão nova e multiplique em X (ou iguale os dois, se ficaram iguais).",
+    "Isole k.",
+    "Releia a pergunta: total antes, total depois ou um grupo depois? Monte com k."
+   ],
+   "armadilha": "Parar em k, dar o total antes quando se pede depois, ou esquecer que na transferência os dois lados mudam.",
+   "exemplo": "m04-q17"
+  },
+  {
+   "id": "m04-r3",
+   "titulo": "Divisão diretamente proporcional e sociedade",
+   "reconhecer": "\"Dividido em partes diretamente proporcionais a…\", prêmio por anos de serviço, lucro proporcional ao capital (e ao tempo).",
+   "passos": [
+    "Calcule antes os pesos disfarçados: \"4 horas a mais que\", média dos outros, tempo de quem entrou depois.",
+    "Se o peso é capital e tempo, multiplique capital × tempo de cada sócio.",
+    "Some os pesos e divida o total: é o valor de uma parte.",
+    "Multiplique as partes de quem se pede; se pedir diferença, faça maior − menor."
+   ],
+   "armadilha": "Usar \"4 horas a mais\" como se fossem as horas da pessoa, esquecer o tempo na sociedade ou marcar a parte em vez da diferença.",
+   "exemplo": "m04-q15"
+  },
+  {
+   "id": "m04-r4",
+   "titulo": "Divisão inversa e mista",
+   "reconhecer": "\"Inversamente proporcional a…\" (faltas, distância), sozinha ou junto com \"diretamente proporcional a…\".",
+   "passos": [
+    "Circule a palavra \"inversamente\" no enunciado.",
+    "Inversa pura: inverta os números e multiplique pelo MMC dos denominadores.",
+    "Mista: peso = número da direta ÷ número da inversa.",
+    "Some os pesos, divida o total e multiplique pela parte pedida.",
+    "Confira: na inversa, o maior número leva a menor parte."
+   ],
+   "armadilha": "Dividir direto quando o enunciado diz inversamente: esse valor já está nas alternativas.",
+   "exemplo": "m04-q26"
+  },
+  {
+   "id": "m04-r5",
+   "titulo": "Escala e razões com unidade",
+   "reconhecer": "Planta, mapa ou maquete com escala 1:n; ou velocidade, consumo, densidade, razão entre medidas em unidades diferentes.",
+   "passos": [
+    "Ponha as duas medidas na mesma unidade (cm com cm, minutos em horas).",
+    "Escala, comprimento: real = desenho × n. Área: multiplique por n².",
+    "Razão com nome: escreva a conta (distância ÷ tempo, massa ÷ volume) na ordem pedida.",
+    "Converta o resultado para a unidade das alternativas: 1 m = 100 cm; 1 m² = 10.000 cm²."
+   ],
+   "armadilha": "Multiplicar a área só por n, ler 1 h 20 min como 1,2 h, ou dividir sem converter a unidade.",
+   "exemplo": "m04-q24"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "m04-g1",
+   "q": "m04-q1",
+   "roteiro": "m04-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "O número de serventes",
+      "Quanto os serventes superam os pedreiros",
+      "O tamanho de uma parte"
+     ],
+     "correta": 1,
+     "dica": "Releia o fim: \"supera … em\".",
+     "explica": "Pede a diferença serventes − pedreiros. Serventes e uma parte são etapas, e estão nas alternativas."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "64 é o total. Como achar uma parte?",
+     "opcoes": [
+      "64 ÷ (3 + 5)",
+      "64 ÷ 5",
+      "64 ÷ 2, meio a meio"
+     ],
+     "correta": 0,
+     "dica": "O total é formado pelos dois grupos juntos.",
+     "explica": "Total ÷ soma das partes: 64 ÷ 8."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale uma parte?",
+     "valor": 8,
+     "unidade": "trabalhadores",
+     "dica": "64 ÷ 8.",
+     "explica": "64 ÷ 8 = 8 trabalhadores por parte."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Serventes têm 2 partes a mais (5 − 3). Quanto superam os pedreiros?",
+     "valor": 16,
+     "unidade": "trabalhadores",
+     "dica": "Diferença em partes × tamanho de uma parte.",
+     "explica": "2 × 8 = 16. Conferindo: 40 − 24 = 16."
+    }
+   ],
+   "fecho": "8 partes; 64 ÷ 8 = 8 por parte; diferença 5 − 3 = 2 partes = 16. Erro típico: marcar 8 (uma parte) ou 40 (serventes)."
+  },
+  {
+   "id": "m04-g2",
+   "q": "m04-q9",
+   "roteiro": "m04-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que são os 450 m²?",
+     "opcoes": [
+      "A diferença entre construída e livre",
+      "A área livre",
+      "A área total"
+     ],
+     "correta": 0,
+     "dica": "\"Supera … em\" fala de quanto uma tem a mais.",
+     "explica": "450 m² é a diferença: o que a construída tem a mais que a livre."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Então uma parte vale:",
+     "opcoes": [
+      "450 ÷ (7 − 2)",
+      "450 ÷ (7 + 2)",
+      "450 ÷ 2"
+     ],
+     "correta": 0,
+     "dica": "A diferença também é contada em partes.",
+     "explica": "A diferença corresponde a 7 − 2 = 5 partes: 450 ÷ 5."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale uma parte?",
+     "valor": 90,
+     "unidade": "m²",
+     "dica": "450 ÷ 5.",
+     "explica": "450 ÷ 5 = 90 m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "A pergunta é a área total (7 + 2 partes). Quanto dá?",
+     "valor": 810,
+     "unidade": "m²",
+     "dica": "9 partes de 90.",
+     "explica": "9 × 90 = 810 m². Conferindo: 630 − 180 = 450."
+    }
+   ],
+   "fecho": "Diferença = 5 partes; 450 ÷ 5 = 90; total = 9 partes = 810 m². Erro típico: tratar 450 como a área livre (2.025) ou marcar 630, a construída."
+  },
+  {
+   "id": "m04-g3",
+   "q": "m04-q36",
+   "roteiro": "m04-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "A razão 5 para 3 compara:",
+     "opcoes": [
+      "Parte com parte: aprovados com reprovados",
+      "Parte com o total de pedidos"
+     ],
+     "correta": 0,
+     "dica": "Quem está de cada lado do \"para\"?",
+     "explica": "Aprovados para reprovados: parte com parte. A pergunta pede parte com o todo."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas partes tem o total?",
+     "valor": 8,
+     "unidade": "partes",
+     "dica": "Some as partes.",
+     "explica": "5 + 3 = 8 partes."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Que fração do total é de reprovados?",
+     "opcoes": [
+      "3/8",
+      "3/5",
+      "5/8"
+     ],
+     "correta": 0,
+     "dica": "Reprovados têm 3 das 8 partes.",
+     "explica": "3/8. A fração 3/5 é reprovados para aprovados; 5/8 são os aprovados."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "3/8 em porcentagem?",
+     "valor": 37.5,
+     "unidade": "%",
+     "dica": "1/8 = 12,5%.",
+     "explica": "3 × 12,5% = 37,5%."
+    }
+   ],
+   "fecho": "5 + 3 = 8 partes; reprovados 3/8 = 37,5%. Erro típico: usar 3/5 = 60%, lendo parte com parte como fração do total."
+  },
+  {
+   "id": "m04-g4",
+   "q": "m04-q17",
+   "roteiro": "m04-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Antes A = 3k e B = 5k. Depois de passar 20 de B para A:",
+     "opcoes": [
+      "A = 3k + 20 e B = 5k − 20",
+      "A = 3k + 20 e B = 5k",
+      "A = 3k − 20 e B = 5k + 20"
+     ],
+     "correta": 0,
+     "dica": "Quem dá perde, quem recebe ganha.",
+     "explica": "A ganha 20 e B perde 20. O total 8k não muda."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual equação vem da nova razão 7 para 9?",
+     "opcoes": [
+      "9(3k + 20) = 7(5k − 20)",
+      "7(3k + 20) = 9(5k − 20)",
+      "(3k + 20) + (5k − 20) = 7 + 9"
+     ],
+     "correta": 0,
+     "dica": "(3k + 20)/(5k − 20) = 7/9; multiplique em X.",
+     "explica": "Produto dos extremos = produto dos meios: 9(3k + 20) = 7(5k − 20)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "27k + 180 = 35k − 140. Quanto vale k?",
+     "valor": 40,
+     "dica": "Passe os k para um lado e os números para o outro.",
+     "explica": "180 + 140 = 35k − 27k → 320 = 8k → k = 40."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "O total é 3k + 5k = 8k. Quantas caixas?",
+     "valor": 320,
+     "unidade": "caixas",
+     "dica": "8 × 40.",
+     "explica": "8 × 40 = 320. Conferindo: depois 140 e 180; 140/180 = 7/9."
+    }
+   ],
+   "fecho": "A = 3k + 20, B = 5k − 20; 9(3k + 20) = 7(5k − 20) → k = 40; total 8k = 320. Erro típico: parar em k = 40 ou marcar 140 e 180, os almoxarifados depois."
+  },
+  {
+   "id": "m04-g5",
+   "q": "m04-q32",
+   "roteiro": "m04-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Antes Projetos = 5k e Fiscalização = 3k. Depois de 6 transferidos de Projetos:",
+     "opcoes": [
+      "Projetos 5k − 6; Fiscalização 3k + 6",
+      "Projetos 5k + 6; Fiscalização 3k − 6",
+      "Projetos 5k − 6; Fiscalização 3k"
+     ],
+     "correta": 0,
+     "dica": "Saem de Projetos e entram na Fiscalização.",
+     "explica": "Projetos perde 6 e Fiscalização ganha 6."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com a nova razão 7 para 5, a equação é:",
+     "opcoes": [
+      "5(5k − 6) = 7(3k + 6)",
+      "7(5k − 6) = 5(3k + 6)",
+      "5k − 6 = 3k + 6"
+     ],
+     "correta": 0,
+     "dica": "(5k − 6)/(3k + 6) = 7/5; multiplique em X.",
+     "explica": "5(5k − 6) = 7(3k + 6) → 25k − 30 = 21k + 42."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "25k − 30 = 21k + 42. Quanto vale k?",
+     "valor": 18,
+     "dica": "4k = 30 + 42.",
+     "explica": "4k = 72 → k = 18."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "Fiscalização depois: 3k + 6",
+      "Fiscalização antes: 3k",
+      "Total: 8k"
+     ],
+     "correta": 0,
+     "dica": "\"Após a transferência, o setor de Fiscalização…\"",
+     "explica": "Fiscalização depois da transferência: 3k + 6."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos servidores ficaram na Fiscalização?",
+     "valor": 60,
+     "unidade": "servidores",
+     "dica": "3 × 18 + 6.",
+     "explica": "54 + 6 = 60. Conferindo: Projetos 84; 84/60 = 7/5."
+    }
+   ],
+   "fecho": "5(5k − 6) = 7(3k + 6) → k = 18; Fiscalização depois = 3 × 18 + 6 = 60. Erro típico: marcar 54, a Fiscalização antes da transferência."
+  },
+  {
+   "id": "m04-g6",
+   "q": "m04-q18",
+   "roteiro": "m04-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Antes homens = 4k e mulheres = 3k. Saem 2 homens e entram 6 mulheres:",
+     "opcoes": [
+      "Homens 4k − 2; mulheres 3k + 6",
+      "Homens 4k + 2; mulheres 3k − 6",
+      "Homens 4k − 2; mulheres 3k"
+     ],
+     "correta": 0,
+     "dica": "Saiu subtrai, entrou soma.",
+     "explica": "Homens 4k − 2; mulheres 3k + 6."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "\"Mesmo número de homens e de mulheres\" vira:",
+     "opcoes": [
+      "4k − 2 = 3k + 6",
+      "(4k − 2)/(3k + 6) = 4/3",
+      "4k + 3k = 2 + 6"
+     ],
+     "correta": 0,
+     "dica": "A razão nova é 1 para 1.",
+     "explica": "Ficaram iguais: 4k − 2 = 3k + 6. A razão 4/3 é a antiga."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale k?",
+     "valor": 8,
+     "dica": "Isole k: 4k − 3k = 6 + 2.",
+     "explica": "4k − 3k = 6 + 2, então k = 8."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "Total inicial: 7k",
+      "Total depois: 7k + 4",
+      "Homens no início: 4k"
+     ],
+     "correta": 0,
+     "dica": "\"O número inicial de alunos\".",
+     "explica": "Total inicial = 4k + 3k = 7k."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual era o total inicial?",
+     "valor": 56,
+     "unidade": "alunos",
+     "dica": "7 × 8.",
+     "explica": "7 × 8 = 56. Conferindo: 32 e 24 antes; 30 e 30 depois."
+    }
+   ],
+   "fecho": "4k − 2 = 3k + 6 → k = 8; total inicial 7k = 56. Erro típico: marcar 60, o total depois das mudanças, ou 8, o valor de k."
+  },
+  {
+   "id": "m04-g7",
+   "q": "m04-q15",
+   "roteiro": "m04-r3",
+   "passos": [
+    {
+     "tipo": "numero",
+     "pergunta": "Bruno fez 4 horas a mais que Ana (12 h). Quantas horas fez Bruno?",
+     "valor": 16,
+     "unidade": "h",
+     "dica": "\"A mais que\" é soma.",
+     "explica": "12 + 4 = 16 h. Usar 4 como peso de Bruno é o primeiro distrator."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "E Carla?",
+     "opcoes": [
+      "14 h, média de 12 e 16",
+      "28 h, soma de 12 e 16",
+      "8 h, média de 12 e 4"
+     ],
+     "correta": 0,
+     "dica": "Média de dois = soma ÷ 2.",
+     "explica": "(12 + 16) ÷ 2 = 14 h."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Soma dos pesos?",
+     "valor": 42,
+     "unidade": "h",
+     "dica": "12 + 16 + 14.",
+     "explica": "12 + 16 + 14 = 42."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Valor de cada hora (uma parte)?",
+     "valor": 200,
+     "unidade": "R$",
+     "dica": "8.400 ÷ 42.",
+     "explica": "8.400 ÷ 42 = 200."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto recebe Bruno?",
+     "valor": 3200,
+     "unidade": "R$",
+     "dica": "Horas de Bruno × valor da hora.",
+     "explica": "16 × 200 = 3.200. Ana 2.400, Carla 2.800; soma 8.400."
+    }
+   ],
+   "fecho": "Pesos 12, 16 e 14 (soma 42); 8.400 ÷ 42 = 200; Bruno 16 × 200 = R$ 3.200,00. Erro típico: usar 4 como horas de Bruno ou somar em vez de tirar a média."
+  },
+  {
+   "id": "m04-g8",
+   "q": "m04-q29",
+   "roteiro": "m04-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "\"Proporcionais ao capital e ao tempo\": qual o peso de cada sócio?",
+     "opcoes": [
+      "Capital × tempo",
+      "Só o capital",
+      "Capital ÷ tempo"
+     ],
+     "correta": 0,
+     "dica": "Direta às duas grandezas.",
+     "explica": "Direta a capital e a tempo: peso = capital × tempo."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Rui entrou 3 meses depois, numa sociedade de 8 meses. Quantos meses ficou?",
+     "valor": 5,
+     "unidade": "meses",
+     "dica": "8 − 3.",
+     "explica": "8 − 3 = 5 meses."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Peso de Rui, em mil reais × mês: 40 × 5 = ?",
+     "valor": 200,
+     "dica": "Em mil × mês.",
+     "explica": "40 × 5 = 200. Marta: 30 × 8 = 240.",
+     "unidade": "mil × mês"
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "240 e 200 simplificados por 40 dão 6 e 5 (11 partes). Quanto vale uma parte?",
+     "valor": 2800,
+     "unidade": "R$",
+     "dica": "30.800 ÷ 11.",
+     "explica": "30.800 ÷ 11 = 2.800."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto recebe Rui?",
+     "valor": 14000,
+     "unidade": "R$",
+     "dica": "Rui tem 5 partes.",
+     "explica": "5 × 2.800 = 14.000. Marta: 16.800; soma 30.800."
+    }
+   ],
+   "fecho": "Pesos 30 × 8 = 240 e 40 × 5 = 200 → 6 : 5; 30.800 ÷ 11 = 2.800; Rui = 14.000. Erro típico: ignorar o tempo e dividir só pelo capital (17.600)."
+  },
+  {
+   "id": "m04-g9",
+   "q": "m04-q26",
+   "roteiro": "m04-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Inversamente às distâncias: quem recebe mais?",
+     "opcoes": [
+      "A frente mais próxima (2 km)",
+      "A frente mais distante (10 km)"
+     ],
+     "correta": 0,
+     "dica": "Na inversa, o maior número leva a menor parte.",
+     "explica": "Inversa: menor distância, maior parte."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quais pesos usar para 2, 5 e 10 km?",
+     "opcoes": [
+      "5, 2 e 1",
+      "2, 5 e 10",
+      "10, 5 e 2"
+     ],
+     "correta": 0,
+     "dica": "Inverta (1/2, 1/5, 1/10) e multiplique pelo MMC 10.",
+     "explica": "1/2, 1/5 e 1/10 × 10 = 5, 2 e 1. Usar 2, 5 e 10 é dividir direto."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Soma 8 partes. Quanto vale uma parte?",
+     "valor": 170,
+     "unidade": "m",
+     "dica": "1.360 ÷ 8.",
+     "explica": "1.360 ÷ 8 = 170 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "A mais próxima tem 5 partes e a mais distante 1. Quanto a mais recebe a mais próxima?",
+     "valor": 680,
+     "unidade": "m",
+     "dica": "(5 − 1) partes × 170.",
+     "explica": "4 × 170 = 680 m (850 − 170)."
+    }
+   ],
+   "fecho": "Inversos × 10: pesos 5, 2 e 1; 1.360 ÷ 8 = 170; diferença 4 partes = 680 m. Erro típico: dividir direto (640) ou marcar 850, a parte da mais próxima."
+  },
+  {
+   "id": "m04-g10",
+   "q": "m04-q27",
+   "roteiro": "m04-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Direta às vistorias e inversa às faltas: qual o peso de cada fiscal?",
+     "opcoes": [
+      "Vistorias ÷ faltas",
+      "Vistorias × faltas",
+      "Só as vistorias"
+     ],
+     "correta": 0,
+     "dica": "Direta a A e inversa a B.",
+     "explica": "Peso = A ÷ B: A = 12 ÷ 2 = 6; B = 15 ÷ 3 = 5; C = 8 ÷ 1 = 8."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Soma dos pesos 6, 5 e 8?",
+     "valor": 19,
+     "unidade": "partes",
+     "dica": "Some os três.",
+     "explica": "6 + 5 + 8 = 19."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale uma parte?",
+     "valor": 420,
+     "unidade": "R$",
+     "dica": "7.980 ÷ 19.",
+     "explica": "7.980 ÷ 19 = 420."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quem fez o maior número de vistorias?",
+     "opcoes": [
+      "O fiscal B, com 15",
+      "O fiscal C, que tem o maior peso",
+      "O fiscal A, com 12"
+     ],
+     "correta": 0,
+     "dica": "Olhe as vistorias, não o peso.",
+     "explica": "B fez 15 vistorias. C tem o maior peso, mas não fez mais vistorias."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto recebeu o fiscal B?",
+     "valor": 2100,
+     "unidade": "R$",
+     "dica": "Peso de B × uma parte.",
+     "explica": "5 × 420 = 2.100. A 2.520, C 3.360; soma 7.980."
+    }
+   ],
+   "fecho": "Pesos 6, 5 e 8 (vistorias ÷ faltas); 7.980 ÷ 19 = 420; B = 5 × 420 = R$ 2.100,00. Erro típico: ignorar as faltas (3.420) ou dar a maior parte, de C (3.360)."
+  },
+  {
+   "id": "m04-g11",
+   "q": "m04-q24",
+   "roteiro": "m04-r5",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Escala 1:500 e uma ÁREA. Como passar para o real?",
+     "opcoes": [
+      "Multiplicar por 500² = 250.000",
+      "Multiplicar por 500",
+      "Dividir por 500"
+     ],
+     "correta": 0,
+     "dica": "Área tem duas dimensões.",
+     "explica": "Comprimento × n; área × n² = 500 × 500 = 250.000."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "24 cm² × 250.000 = ? cm²",
+     "valor": 6000000,
+     "unidade": "cm²",
+     "dica": "24 × 25 e acrescente os zeros.",
+     "explica": "24 × 250.000 = 6.000.000 cm²."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Para passar cm² para m², divida por:",
+     "opcoes": [
+      "10.000",
+      "100",
+      "1.000"
+     ],
+     "correta": 0,
+     "dica": "1 m = 100 cm; o metro quadrado é 100 × 100.",
+     "explica": "1 m² = 10.000 cm²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Área real em m²?",
+     "valor": 600,
+     "unidade": "m²",
+     "dica": "6.000.000 ÷ 10.000.",
+     "explica": "600 m². Conferindo por lados: 6 cm × 4 cm vira 30 m × 20 m = 600 m²."
+    }
+   ],
+   "fecho": "Área × n²: 24 × 250.000 = 6.000.000 cm² = 600 m². Erro típico: multiplicar só por 500 (1,2 m²) ou dividir por 1.000 na conversão (6.000 m²)."
+  },
+  {
+   "id": "m04-g12",
+   "q": "m04-q22",
+   "roteiro": "m04-r5",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "36 minutos em horas é:",
+     "opcoes": [
+      "36/60 = 0,6 h",
+      "0,36 h",
+      "0,5 h"
+     ],
+     "correta": 0,
+     "dica": "A hora tem 60 minutos, não 100.",
+     "explica": "36 ÷ 60 = 0,6 h. Ler 0,36 h é o erro que dá 125 km/h."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Velocidade média é:",
+     "opcoes": [
+      "45 ÷ 0,6",
+      "45 × 0,6",
+      "45 ÷ 36"
+     ],
+     "correta": 0,
+     "dica": "Distância ÷ tempo, com o tempo em horas.",
+     "explica": "v = 45 km ÷ 0,6 h. Já 45 ÷ 36 dá km por minuto."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto dá a velocidade?",
+     "valor": 75,
+     "unidade": "km/h",
+     "dica": "45 ÷ 0,6 = 450 ÷ 6.",
+     "explica": "450 ÷ 6 = 75 km/h."
+    }
+   ],
+   "fecho": "36 min = 0,6 h; 45 ÷ 0,6 = 75 km/h. Erro típico: usar 0,36 h (125 km/h) ou dividir 45 por 36 e chamar de km/h."
+  }
+ ],
+ "vf": [
+  {
+   "id": "m04-v1",
+   "afirmacao": "Na razão 3 para 5 com 64 no total, cada parte vale 8.",
+   "certo": true,
+   "porque": "3 + 5 = 8 partes; 64 ÷ 8 = 8. Os grupos têm 24 e 40."
+  },
+  {
+   "id": "m04-v2",
+   "afirmacao": "Na razão 7 para 2 com 45 de diferença, uma parte vale 45 ÷ 9 = 5.",
+   "certo": false,
+   "porque": "Com a diferença, divida pela diferença das partes: 45 ÷ (7 − 2) = 9."
+  },
+  {
+   "id": "m04-v3",
+   "afirmacao": "Se vendidos e não vendidos estão na razão 2 para 3, foram vendidos 2/5 do total.",
+   "certo": true,
+   "porque": "São 2 + 3 = 5 partes, 2 delas vendidas. A fração 2/3 compara parte com parte."
+  },
+  {
+   "id": "m04-v4",
+   "afirmacao": "Se, para cada 2 aprovados, houve 7 reprovados, os aprovados são 2/7 do total de candidatos.",
+   "certo": false,
+   "porque": "2 + 7 = 9 partes; aprovados são 2/9 do total. 2/7 é aprovados para reprovados."
+  },
+  {
+   "id": "m04-v5",
+   "afirmacao": "Na divisão inversamente proporcional, o maior número recebe a menor parte.",
+   "certo": true,
+   "porque": "Inversa a 2, 3 e 6 dá partes 3, 2 e 1: o 6 fica com 1 parte."
+  },
+  {
+   "id": "m04-v6",
+   "afirmacao": "Dividir inversamente proporcional a 2, 3 e 6, nessa ordem, é dividir nas partes 1, 2 e 3, respectivamente.",
+   "certo": false,
+   "porque": "Inverta (1/2, 1/3, 1/6) e multiplique pelo MMC 6: partes 3, 2 e 1, nessa ordem. O 2 recebe a maior parte."
+  },
+  {
+   "id": "m04-v7",
+   "afirmacao": "Numa divisão diretamente proporcional a A e inversamente proporcional a B, o peso de cada um é A ÷ B.",
+   "certo": true,
+   "porque": "Peso = A ÷ B. Ex.: 12 vistorias e 2 faltas dão peso 6."
+  },
+  {
+   "id": "m04-v8",
+   "afirmacao": "Na regra de sociedade proporcional ao capital e ao tempo, o peso de cada sócio é capital ÷ tempo.",
+   "certo": false,
+   "porque": "O peso é capital × tempo: 4 mil por 6 meses dá 24."
+  },
+  {
+   "id": "m04-v9",
+   "afirmacao": "Na escala 1:100, 1 cm² no desenho corresponde a 1 m² na realidade.",
+   "certo": true,
+   "porque": "Área × 100² = 10.000, e 1 m² = 10.000 cm²."
+  },
+  {
+   "id": "m04-v10",
+   "afirmacao": "Na escala 1:n, a área real é a área no desenho multiplicada por n.",
+   "certo": false,
+   "porque": "Área se multiplica por n². Na 1:500, 24 cm² viram 24 × 250.000 cm² = 600 m²."
+  },
+  {
+   "id": "m04-v11",
+   "afirmacao": "Para calcular a velocidade média, 1 h 20 min deve ser escrito como 1,2 h.",
+   "certo": false,
+   "porque": "20 min = 1/3 h, então 1 h 20 min = 4/3 h. Minuto não é décimo de hora."
+  },
+  {
+   "id": "m04-v12",
+   "afirmacao": "Para a razão entre uma viga de 4,5 m e um pilar de 90 cm, converta as duas medidas para a mesma unidade antes de dividir.",
+   "certo": true,
+   "porque": "4,5 m = 450 cm; 450 ÷ 90 = 5, razão sem unidade."
+  },
+  {
+   "id": "m04-v13",
+   "afirmacao": "Se A = 3k e B = 5k e 20 caixas passam de B para A, a equação usa A = 3k + 20 e B = 5k.",
+   "certo": false,
+   "porque": "Quem dá também muda: B = 5k − 20. Numa transferência, o total não muda."
+  },
+  {
+   "id": "m04-v14",
+   "afirmacao": "Com 280 sacos e razão 3:4 entre vendidos e não vendidos, faltam vender 20 sacos para os dois grupos ficarem iguais.",
+   "certo": true,
+   "porque": "Vendidos 120 e não vendidos 160; cada grupo deve ter 140; 140 − 120 = 20."
+  },
+  {
+   "id": "m04-v15",
+   "afirmacao": "Na argamassa de 1 lata de cimento para 4 de areia, com 36 latas de areia a mistura tem 40 latas ao todo.",
+   "certo": false,
+   "porque": "Areia são 4 partes: 36 ÷ 4 = 9 latas de cimento. Total 36 + 9 = 45."
+  },
+  {
+   "id": "m04-v16",
+   "afirmacao": "Consumo médio é a razão entre a distância percorrida e o combustível gasto.",
+   "certo": true,
+   "porque": "Consumo = distância ÷ combustível: 360 km com 30 L dá 12 km/L."
+  }
+ ]
+}

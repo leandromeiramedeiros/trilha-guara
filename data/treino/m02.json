@@ -1,0 +1,814 @@
+{
+ "id": "m02",
+ "roteiros": [
+  {
+   "id": "m02-r1",
+   "titulo": "MDC de grupos: kits e equipes",
+   "reconhecer": "\"Maior número de kits (equipes, lotes) iguais, sem sobra\", com duas ou três quantidades. A pergunta costuma ser a composição: itens por kit ou diferença.",
+   "passos": [
+    "Sublinhe a última frase: o que se pede é número de kits, itens por kit ou diferença dentro do kit?",
+    "Se as quantidades vierem em fração de um total, calcule cada quantidade antes.",
+    "Escreva as quantidades lado a lado e divida só pelos primos que dividem todas; pare quando nenhum dividir.",
+    "Multiplique os primos usados: esse MDC é o número de kits.",
+    "Leia a última linha da conta: é o que vai em cada kit. Some ou subtraia conforme a pergunta."
+   ],
+   "armadilha": "Marcar o próprio MDC (número de kits) quando a pergunta é quantos itens há em cada kit. O MDC quase sempre está entre as alternativas.",
+   "exemplo": "m02-q6"
+  },
+  {
+   "id": "m02-r2",
+   "titulo": "MDC em medidas: barras e pisos",
+   "reconhecer": "\"Pedaços iguais do maior tamanho possível\", \"maior ladrilho (placa) quadrado\", sem sobra nem corte. Medidas em metros com vírgula.",
+   "passos": [
+    "Converta todas as medidas para centímetros (3,60 m = 360 cm).",
+    "Calcule o MDC das medidas: é o tamanho do pedaço ou o lado do ladrilho.",
+    "Divida cada medida pelo MDC.",
+    "Barras e cabos: some os quocientes. Piso: multiplique os dois quocientes de cada ambiente.",
+    "Dois ambientes: use o MDC das quatro medidas e some as peças dos dois."
+   ],
+   "armadilha": "Responder o MDC (tamanho) quando se pede a quantidade, ou somar os quocientes num piso, que pede produto.",
+   "exemplo": "m02-q9"
+  },
+  {
+   "id": "m02-r3",
+   "titulo": "MMC de reencontro: horário e dia",
+   "reconhecer": "\"A cada… e a cada…\", \"juntos de novo\", \"voltam a coincidir\": ônibus, plantões, luzes, bombas. A resposta é um horário ou um dia da semana.",
+   "passos": [
+    "Se houver pausa, monte o ciclo de cada um: trabalho + pausa.",
+    "Ache o MMC pela tabuada do maior: o primeiro número que todos os outros dividem.",
+    "Converta: passou de 60 min, escreva em horas e minutos (72 min = 1 h 12 min).",
+    "Some ao instante inicial. Dia da semana: tire os múltiplos de 7 e conte a sobra a partir do dia seguinte."
+   ],
+   "armadilha": "Marcar o MMC puro, usar o produto dos intervalos (múltiplo comum, não o menor) ou contar o próprio dia inicial como dia 1.",
+   "exemplo": "m02-q15"
+  },
+  {
+   "id": "m02-r4",
+   "titulo": "Sobra (ou falta) comum e faixa",
+   "reconhecer": "\"Em grupos de 6, de 8 ou de 10, sempre sobram 3\" ou \"faltariam 3 para completar\", com uma faixa: \"entre 200 e 300\".",
+   "passos": [
+    "Decida o ajuste: sobra r, então N − r é múltiplo comum; falta r, então N + r é múltiplo comum.",
+    "Calcule o MMC dos divisores.",
+    "Liste os múltiplos do MMC perto da faixa.",
+    "Devolva o ajuste (+ r na sobra, − r na falta) e fique com o único valor dentro da faixa.",
+    "Releia a pergunta: às vezes ela pede algo calculado a partir de N."
+   ],
+   "armadilha": "Esquecer de devolver o resto (marcar o múltiplo puro) ou tratar \"faltam\" como \"sobram\".",
+   "exemplo": "m02-q14"
+  },
+  {
+   "id": "m02-r5",
+   "titulo": "Contagem de doses e coincidências",
+   "reconhecer": "\"Quantas doses (vistorias, vezes)\" até uma coincidência, \"inclusive\", \"contando a primeira\", ou \"depois das 18h\".",
+   "passos": [
+    "Calcule o MMC: é o intervalo entre coincidências.",
+    "Se pede a k-ésima coincidência e o início é a 1ª, o tempo é (k − 1) × MMC.",
+    "Para cada evento, conte: tempo ÷ intervalo + 1, porque o instante zero conta.",
+    "Tire o +1 se o início não conta (\"depois das 18h\") ou se o contorno é fechado.",
+    "Some as contagens de todos os eventos."
+   ],
+   "armadilha": "Esquecer a dose do instante zero, ou multiplicar o MMC por k em vez de k − 1.",
+   "exemplo": "m02-q19"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "m02-g1",
+   "q": "m02-q6",
+   "roteiro": "m02-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "O número de kits",
+      "Quantos itens há em cada kit",
+      "O total de itens recebidos"
+     ],
+     "correta": 1,
+     "dica": "Releia a última frase: \"Cada kit terá, ao todo, quantos itens?\".",
+     "explica": "Pede os itens de cada kit. O número de kits é só um passo do caminho."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "\"Maior número de kits idênticos, usando todos os itens\" pede:",
+     "opcoes": [
+      "MDC de 48, 72 e 120",
+      "MMC de 48, 72 e 120",
+      "Soma 48 + 72 + 120"
+     ],
+     "correta": 0,
+     "dica": "É repartir sem sobra ou coincidir de novo?",
+     "explica": "Repartir sem sobra é MDC. A soma (240) é o total de itens, um distrator."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale o MDC de 48, 72 e 120 (o número de kits)?",
+     "valor": 24,
+     "unidade": "kits",
+     "dica": "Divida os três juntos por 2 enquanto todos forem pares; depois tente o 3.",
+     "explica": "÷2 → 24, 36, 60; ÷2 → 12, 18, 30; ÷2 → 6, 9, 15; ÷3 → 2, 3, 5. MDC = 2 × 2 × 2 × 3 = 24 kits."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "A última linha da conta foi 2, 3 e 5. Quantos itens tem cada kit?",
+     "valor": 10,
+     "unidade": "itens",
+     "dica": "A última linha é o que vai em cada kit: some.",
+     "explica": "2 capacetes + 3 pares de luvas + 5 óculos = 10 itens. Quem marca 24 respondeu o número de kits."
+    }
+   ],
+   "fecho": "MDC de 48, 72 e 120 = 24 kits; cada kit leva 2 + 3 + 5 = 10 itens. Erro típico: marcar 24, o número de kits."
+  },
+  {
+   "id": "m02-g2",
+   "q": "m02-q16",
+   "roteiro": "m02-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "O número de equipes",
+      "Quantos técnicos a mais que engenheiros em cada equipe",
+      "Quantos técnicos a mais que engenheiros no total"
+     ],
+     "correta": 1,
+     "dica": "Releia o fim: \"Em cada equipe, o número de técnicos supera…\".",
+     "explica": "É a diferença dentro de uma equipe. A diferença no total (60 − 36 = 24) é distrator."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "MDC de 36 e 60: quantas equipes?",
+     "valor": 12,
+     "unidade": "equipes",
+     "dica": "Divida os dois por 2, por 2 e por 3.",
+     "explica": "36 = 2² × 3² e 60 = 2² × 3 × 5. MDC = 2² × 3 = 12 equipes."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos engenheiros em cada equipe?",
+     "valor": 3,
+     "unidade": "engenheiros",
+     "dica": "Divida os engenheiros pelo número de equipes.",
+     "explica": "36 ÷ 12 = 3 engenheiros."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos técnicos em cada equipe?",
+     "valor": 5,
+     "unidade": "técnicos",
+     "dica": "Divida os técnicos pelo número de equipes.",
+     "explica": "60 ÷ 12 = 5 técnicos."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Em cada equipe, os técnicos superam os engenheiros em quanto?",
+     "valor": 2,
+     "dica": "Subtraia as quantidades de uma equipe.",
+     "explica": "5 − 3 = 2. Os valores 3, 5 e 12 também aparecem entre as alternativas."
+    }
+   ],
+   "fecho": "MDC de 36 e 60 = 12 equipes, cada uma com 3 engenheiros e 5 técnicos; diferença 5 − 3 = 2. Erro típico: parar no 12 ou usar a diferença total, 24."
+  },
+  {
+   "id": "m02-g3",
+   "q": "m02-q32",
+   "roteiro": "m02-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é o primeiro passo no papel?",
+     "opcoes": [
+      "Calcular quantas mudas há de cada espécie",
+      "Calcular o MDC de 180, 5 e 3",
+      "Calcular o MMC dos denominadores 5 e 3"
+     ],
+     "correta": 0,
+     "dica": "O MDC trabalha com as quantidades que serão repartidas.",
+     "explica": "Primeiro ache as quantidades; só depois aplique o MDC."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas mudas de ipê (2/5 de 180)?",
+     "valor": 72,
+     "unidade": "mudas",
+     "dica": "Divida 180 por 5 e multiplique por 2.",
+     "explica": "180 ÷ 5 = 36; 36 × 2 = 72 ipês."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas mudas de quaresmeira (1/3 de 180)?",
+     "valor": 60,
+     "unidade": "mudas",
+     "dica": "Divida 180 por 3.",
+     "explica": "180 ÷ 3 = 60 quaresmeiras."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas mudas de manacá (as demais)?",
+     "valor": 48,
+     "unidade": "mudas",
+     "dica": "Tire do total as duas espécies já calculadas.",
+     "explica": "180 − 72 − 60 = 48 manacás."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "MDC de 72, 60 e 48: quantos lotes?",
+     "valor": 12,
+     "unidade": "lotes",
+     "dica": "Divida os três por 2, por 2 e por 3.",
+     "explica": "÷2 → 36, 30, 24; ÷2 → 18, 15, 12; ÷3 → 6, 5, 4. MDC = 2 × 2 × 3 = 12 lotes."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas mudas tem cada lote?",
+     "valor": 15,
+     "unidade": "mudas",
+     "dica": "Some a última linha da conta (6, 5 e 4).",
+     "explica": "6 + 5 + 4 = 15 mudas. Conferência: 180 ÷ 12 = 15. Quem marca 12 parou no número de lotes."
+    }
+   ],
+   "fecho": "Quantidades 72, 60 e 48; MDC = 12 lotes; cada lote 6 + 5 + 4 = 15 mudas. Erro típico: marcar 12, o número de lotes."
+  },
+  {
+   "id": "m02-g4",
+   "q": "m02-q9",
+   "roteiro": "m02-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Antes do MDC, como você escreve as medidas 3,00 m e 4,20 m?",
+     "opcoes": [
+      "300 cm e 420 cm",
+      "3 e 4,2",
+      "30 cm e 42 cm"
+     ],
+     "correta": 0,
+     "dica": "O MDC trabalha com números inteiros e o lado é pedido em centímetros.",
+     "explica": "1 m = 100 cm: 300 cm e 420 cm. Assim se evita a vírgula."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Lado do maior ladrilho: MDC de 300 e 420?",
+     "valor": 60,
+     "unidade": "cm",
+     "dica": "Tire o zero dos dois e guarde o 10: MDC de 30 e 42.",
+     "explica": "MDC de 30 e 42 é 6; devolvendo o 10, 60 cm. Pela fatoração: 2² × 3 × 5 = 60."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos ladrilhos cabem no lado de 300 cm?",
+     "valor": 5,
+     "unidade": "ladrilhos",
+     "dica": "Divida o lado pelo MDC.",
+     "explica": "300 ÷ 60 = 5."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos ladrilhos cabem no lado de 420 cm?",
+     "valor": 7,
+     "unidade": "ladrilhos",
+     "dica": "Divida o lado pelo MDC.",
+     "explica": "420 ÷ 60 = 7."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Num piso, como juntar 5 e 7?",
+     "opcoes": [
+      "Multiplicar: 5 × 7",
+      "Somar: 5 + 7"
+     ],
+     "correta": 0,
+     "dica": "Pense em fileiras e colunas.",
+     "explica": "Área se cobre por linhas × colunas. Somar (12) é regra de barra, não de piso."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos ladrilhos ao todo?",
+     "valor": 35,
+     "unidade": "ladrilhos",
+     "dica": "Faça a conta escolhida no passo anterior.",
+     "explica": "5 × 7 = 35 ladrilhos."
+    }
+   ],
+   "fecho": "300 e 420 cm; lado = MDC = 60 cm; 5 × 7 = 35 ladrilhos. Erros típicos: somar 5 + 7 = 12 ou marcar o lado, 60."
+  },
+  {
+   "id": "m02-g5",
+   "q": "m02-q10",
+   "roteiro": "m02-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "O comprimento de cada pedaço",
+      "O total de pedaços",
+      "Os pedaços do maior rolo"
+     ],
+     "correta": 1,
+     "dica": "Releia o fim: \"O total de pedaços obtidos será\".",
+     "explica": "Pede o total de pedaços. O comprimento (MDC) é só o caminho."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Comprimento de cada pedaço: MDC de 90, 150 e 210?",
+     "valor": 30,
+     "unidade": "m",
+     "dica": "Tire o zero comum, guarde o 10 e ache o MDC de 9, 15 e 21.",
+     "explica": "MDC de 9, 15 e 21 é 3; vezes 10, 30 m."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Cada rolo dá 3, 5 e 7 pedaços. Como chegar ao total?",
+     "opcoes": [
+      "Somar: 3 + 5 + 7",
+      "Multiplicar: 3 × 5 × 7"
+     ],
+     "correta": 0,
+     "dica": "Os rolos são separados: não é um piso.",
+     "explica": "90 ÷ 30 = 3, 150 ÷ 30 = 5 e 210 ÷ 30 = 7. Rolos separados somam; multiplicar (105) é distrator."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Total de pedaços?",
+     "valor": 15,
+     "unidade": "pedaços",
+     "dica": "Faça a conta escolhida.",
+     "explica": "3 + 5 + 7 = 15 pedaços."
+    }
+   ],
+   "fecho": "MDC de 90, 150 e 210 = 30 m; pedaços 3 + 5 + 7 = 15. Erros típicos: marcar 30, o comprimento, ou multiplicar e chegar a 105."
+  },
+  {
+   "id": "m02-g6",
+   "q": "m02-q17",
+   "roteiro": "m02-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "A placa é a mesma nos dois ambientes. O lado dela é o MDC de quê?",
+     "opcoes": [
+      "Das quatro medidas, em centímetros",
+      "Das duas medidas de cada ambiente, separadamente",
+      "Das áreas dos dois ambientes"
+     ],
+     "correta": 0,
+     "dica": "A mesma placa precisa caber em todas as medidas.",
+     "explica": "Em cm: 270, 450, 180 e 360. O lado é o MDC das quatro."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "MDC de 270, 450, 180 e 360?",
+     "valor": 90,
+     "unidade": "cm",
+     "dica": "Tire o zero e ache o MDC de 27, 45, 18 e 36; devolva o 10.",
+     "explica": "MDC de 27, 45, 18 e 36 é 9; vezes 10, 90 cm."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Placas no ambiente de 270 × 450 cm?",
+     "valor": 15,
+     "unidade": "placas",
+     "dica": "Divida cada lado por 90 e multiplique.",
+     "explica": "270 ÷ 90 = 3 e 450 ÷ 90 = 5; 3 × 5 = 15 placas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Placas no ambiente de 180 × 360 cm?",
+     "valor": 8,
+     "unidade": "placas",
+     "dica": "Divida cada lado por 90 e multiplique.",
+     "explica": "180 ÷ 90 = 2 e 360 ÷ 90 = 4; 2 × 4 = 8 placas."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como juntar os dois ambientes?",
+     "opcoes": [
+      "Somar: 15 + 8",
+      "Multiplicar: 15 × 8",
+      "Somar todos os quocientes: 3 + 5 + 2 + 4"
+     ],
+     "correta": 0,
+     "dica": "Dentro de cada piso se multiplica; entre pisos diferentes, não.",
+     "explica": "Cada ambiente é um piso separado: some as placas. 15 × 8 = 120 e 3 + 5 + 2 + 4 = 14 são distratores."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Total de placas nos dois ambientes?",
+     "valor": 23,
+     "unidade": "placas",
+     "dica": "Faça a conta escolhida.",
+     "explica": "15 + 8 = 23 placas."
+    }
+   ],
+   "fecho": "MDC das quatro medidas = 90 cm; 3 × 5 = 15 e 2 × 4 = 8; total 15 + 8 = 23. Erros típicos: somar todos os quocientes (14) ou multiplicar os ambientes (120)."
+  },
+  {
+   "id": "m02-g7",
+   "q": "m02-q15",
+   "roteiro": "m02-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "\"Próxima saída simultânea\" das linhas de 18 e de 24 minutos pede:",
+     "opcoes": [
+      "MMC de 18 e 24",
+      "MDC de 18 e 24",
+      "Soma 18 + 24",
+      "Produto 18 × 24"
+     ],
+     "correta": 0,
+     "dica": "É coincidir de novo, e a primeira vez.",
+     "explica": "Coincidir de novo é MMC. A soma (42), o MDC (6) e o produto (432) geram distratores."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "MMC de 18 e 24?",
+     "valor": 72,
+     "unidade": "min",
+     "dica": "Percorra a tabuada do 24 até o 18 dividir.",
+     "explica": "24 não, 48 não, 72 sim (72 ÷ 18 = 4). MMC = 72 min."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "72 min é 1 hora e quantos minutos?",
+     "valor": 12,
+     "unidade": "min",
+     "dica": "Tire 60 minutos.",
+     "explica": "72 − 60 = 12: 72 min = 1 h 12 min."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "6h40 + 1 h 12 min dá:",
+     "opcoes": [
+      "7h52",
+      "7h22",
+      "9h04",
+      "13h52"
+     ],
+     "correta": 0,
+     "dica": "Some as horas e depois os minutos: 40 + 12.",
+     "explica": "40 + 12 = 52 min, menos de 60; a hora passa de 6 para 7: 7h52."
+    }
+   ],
+   "fecho": "MMC de 18 e 24 = 72 min = 1 h 12 min; 6h40 + 1h12 = 7h52. Erros típicos: somar os intervalos (7h22) ou usar a segunda coincidência (9h04)."
+  },
+  {
+   "id": "m02-g8",
+   "q": "m02-q8",
+   "roteiro": "m02-r3",
+   "passos": [
+    {
+     "tipo": "numero",
+     "pergunta": "As coletas voltam a coincidir em quantos dias (MMC de 4 e 6)?",
+     "valor": 12,
+     "unidade": "dias",
+     "dica": "Tabuada do 6 até o 4 dividir.",
+     "explica": "6 não, 12 sim. MMC = 12 dias."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Tirando a semana completa, quantos dias sobram?",
+     "valor": 5,
+     "unidade": "dias",
+     "dica": "Tire 7 de 12: uma semana volta ao mesmo dia.",
+     "explica": "12 − 7 = 5 dias de sobra. Depois de 7 dias é terça de novo."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Ao contar os 5 dias, qual é o dia 1?",
+     "opcoes": [
+      "A quarta-feira",
+      "A própria terça-feira"
+     ],
+     "correta": 0,
+     "dica": "Conte a partir do dia seguinte.",
+     "explica": "O dia 1 é a quarta. Contar a terça como dia 1 leva ao sábado, um distrator."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quarta (1), quinta (2), sexta (3), sábado (4)… O dia 5 é:",
+     "opcoes": [
+      "domingo",
+      "sábado",
+      "segunda-feira",
+      "sexta-feira"
+     ],
+     "correta": 0,
+     "dica": "Avance mais um dia depois do sábado.",
+     "explica": "O dia 5 é domingo."
+    }
+   ],
+   "fecho": "MMC de 4 e 6 = 12 dias = 7 + 5; 5 dias depois de terça, contando a partir de quarta, dá domingo. Erro típico: contar a terça como dia 1 e marcar sábado."
+  },
+  {
+   "id": "m02-g9",
+   "q": "m02-q18",
+   "roteiro": "m02-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual ciclo usar para cada bomba?",
+     "opcoes": [
+      "Trabalho + pausa: 40 e 60 min",
+      "Só o trabalho: 30 e 50 min",
+      "Só a pausa: 10 e 10 min"
+     ],
+     "correta": 0,
+     "dica": "A bomba só é religada depois de funcionar e parar.",
+     "explica": "Ciclo = trabalho + pausa: 30 + 10 = 40 min e 50 + 10 = 60 min. Usar só o trabalho dá MMC 150 min (9h00), distrator."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "MMC de 40 e 60?",
+     "valor": 120,
+     "unidade": "min",
+     "dica": "Tabuada do 60 até o 40 dividir.",
+     "explica": "60 não (40 não divide), 120 sim. MMC = 120 min."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "120 min são quantas horas?",
+     "valor": 2,
+     "unidade": "h",
+     "dica": "Cada hora tem 60 min.",
+     "explica": "120 ÷ 60 = 2 h."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "6h30 + 2 h dá:",
+     "opcoes": [
+      "8h30",
+      "9h00",
+      "8h10",
+      "7h30"
+     ],
+     "correta": 0,
+     "dica": "Some só as horas.",
+     "explica": "6h30 + 2h = 8h30."
+    }
+   ],
+   "fecho": "Ciclos de 40 e 60 min (trabalho + pausa); MMC = 120 min = 2 h; 6h30 + 2h = 8h30. Erro típico: ignorar a pausa e chegar a 9h00."
+  },
+  {
+   "id": "m02-g10",
+   "q": "m02-q14",
+   "roteiro": "m02-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Sobram sempre 3 tijolos. Qual é a montagem?",
+     "opcoes": [
+      "Total − 3 é múltiplo de 6, 8 e 10",
+      "Total é múltiplo de 6, 8 e 10",
+      "Total + 3 é múltiplo de 6, 8 e 10"
+     ],
+     "correta": 0,
+     "dica": "Tire a sobra e as pilhas fecham.",
+     "explica": "Sem os 3 que sobram, o resto se divide exatamente: total − 3 é múltiplo do MMC."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "MMC de 6, 8 e 10?",
+     "valor": 120,
+     "dica": "Fatore: 6 = 2 × 3, 8 = 2³, 10 = 2 × 5.",
+     "explica": "Todos os primos com o maior expoente: 2³ × 3 × 5 = 120."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual múltiplo de 120, somado a 3, cai entre 200 e 300?",
+     "opcoes": [
+      "240",
+      "120",
+      "360"
+     ],
+     "correta": 0,
+     "dica": "Teste 120 + 3, 240 + 3 e 360 + 3.",
+     "explica": "123 fica abaixo de 200 e 363 acima de 300. Só 240 + 3 serve."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos tijolos tem o lote?",
+     "valor": 243,
+     "unidade": "tijolos",
+     "dica": "Devolva a sobra ao múltiplo escolhido.",
+     "explica": "240 + 3 = 243. Conferência: 243 = 6 × 40 + 3 = 8 × 30 + 3 = 10 × 24 + 3."
+    }
+   ],
+   "fecho": "Total − 3 é múltiplo do MMC de 6, 8 e 10, que é 120; na faixa, 240 + 3 = 243. Erros típicos: marcar 240 (sem devolver a sobra) ou 237 (subtrair)."
+  },
+  {
+   "id": "m02-g11",
+   "q": "m02-q27",
+   "roteiro": "m02-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Faltariam sempre 3 lajotas para completar a pilha. Qual é a montagem?",
+     "opcoes": [
+      "N + 3 é múltiplo de 12, 15 e 18",
+      "N − 3 é múltiplo de 12, 15 e 18",
+      "N é múltiplo de 12, 15 e 18"
+     ],
+     "correta": 0,
+     "dica": "O que fecharia todas as pilhas: tirar ou acrescentar 3?",
+     "explica": "Somando 3 lajotas, todas as pilhas fechariam: N + 3 é múltiplo comum. Tratar \"faltam\" como \"sobram\" (N − 3) é a pegadinha."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "MMC de 12, 15 e 18?",
+     "valor": 180,
+     "dica": "Fatore: 12 = 2² × 3, 15 = 3 × 5, 18 = 2 × 3².",
+     "explica": "2² × 3² × 5 = 180."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Que múltiplo de 180 é N + 3, com N entre 300 e 400?",
+     "valor": 360,
+     "dica": "Liste 180, 360, 540 e veja qual, menos 3, fica na faixa.",
+     "explica": "180 − 3 = 177 fica fora; 360 − 3 = 357 fica dentro; 540 − 3 passa de 400. N + 3 = 360."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas lajotas há no canteiro?",
+     "valor": 357,
+     "unidade": "lajotas",
+     "dica": "Desfaça o ajuste: N = 360 − 3.",
+     "explica": "N = 360 − 3 = 357. Quem soma 3 marca 363; quem esquece o ajuste marca 360."
+    }
+   ],
+   "fecho": "\"Faltam 3\" quer dizer N + 3 múltiplo do MMC de 12, 15 e 18, que é 180; N + 3 = 360, então N = 357. Erro típico: tratar a falta como sobra e marcar 363."
+  },
+  {
+   "id": "m02-g12",
+   "q": "m02-q19",
+   "roteiro": "m02-r5",
+   "passos": [
+    {
+     "tipo": "numero",
+     "pergunta": "A cada quantas horas os três remédios coincidem (MMC de 6, 8 e 12)?",
+     "valor": 24,
+     "unidade": "h",
+     "dica": "Tabuada do 12 até o 6 e o 8 dividirem.",
+     "explica": "12 não (8 não divide), 24 sim. MMC = 24 h."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "O início é a 1ª coincidência. Quanto tempo até a 3ª?",
+     "opcoes": [
+      "(3 − 1) × 24 = 48 h",
+      "3 × 24 = 72 h",
+      "24 h"
+     ],
+     "correta": 0,
+     "dica": "Entre a 1ª e a 3ª há quantos intervalos?",
+     "explica": "Da 1ª à 3ª são 2 intervalos: 2 × 24 = 48 h. Usar 72 h é distrator."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como contar as doses de um remédio em 48 h, incluindo a do início?",
+     "opcoes": [
+      "Tempo ÷ intervalo + 1",
+      "Tempo ÷ intervalo"
+     ],
+     "correta": 0,
+     "dica": "Há uma dose em cada ponta do período.",
+     "explica": "A dose do instante zero conta: tempo ÷ intervalo + 1."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Doses do remédio de 6 em 6 h?",
+     "valor": 9,
+     "unidade": "doses",
+     "dica": "48 ÷ 6 e some 1.",
+     "explica": "48 ÷ 6 + 1 = 9 doses."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Doses do remédio de 8 em 8 h?",
+     "valor": 7,
+     "unidade": "doses",
+     "dica": "48 ÷ 8 e some 1.",
+     "explica": "48 ÷ 8 + 1 = 7 doses."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Doses do remédio de 12 em 12 h?",
+     "valor": 5,
+     "unidade": "doses",
+     "dica": "48 ÷ 12 e some 1.",
+     "explica": "48 ÷ 12 + 1 = 5 doses."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Total de doses?",
+     "valor": 21,
+     "unidade": "doses",
+     "dica": "Some as doses dos três remédios.",
+     "explica": "9 + 7 + 5 = 21 doses. Sem a dose inicial daria 18."
+    }
+   ],
+   "fecho": "MMC = 24 h; a 3ª coincidência vem após 2 × 24 = 48 h; doses 9 + 7 + 5 = 21. Erros típicos: esquecer a dose inicial (18) ou usar 72 h (30)."
+  }
+ ],
+ "vf": [
+  {
+   "id": "m02-v1",
+   "afirmacao": "\"Maior número possível de kits iguais, sem sobra\" é frase de MDC.",
+   "certo": true,
+   "porque": "Repartir sem sobra é MDC. O MDC dá o número de kits; cada quantidade ÷ MDC dá a composição."
+  },
+  {
+   "id": "m02-v2",
+   "afirmacao": "Com 36 capacetes e 60 pares de luvas no maior número de kits iguais, sem sobra, cada kit tem 12 itens.",
+   "certo": false,
+   "porque": "12 é o número de kits (o MDC). Cada kit leva 3 capacetes + 5 pares de luvas = 8 itens."
+  },
+  {
+   "id": "m02-v3",
+   "afirmacao": "Ao cortar duas barras em pedaços iguais do maior tamanho, o total de pedaços é a soma dos quocientes de cada barra pelo MDC.",
+   "certo": true,
+   "porque": "Barras de 180 e 300 cm: pedaço de 60 cm; 3 + 5 = 8 pedaços."
+  },
+  {
+   "id": "m02-v4",
+   "afirmacao": "Num piso de 240 cm × 400 cm, com o maior ladrilho quadrado possível, usam-se 3 + 5 = 8 ladrilhos.",
+   "certo": false,
+   "porque": "Piso multiplica: lado = MDC = 80 cm e 3 × 5 = 15 ladrilhos. Somar é regra de barra."
+  },
+  {
+   "id": "m02-v5",
+   "afirmacao": "O MMC de 12, 16 e 24 é 48.",
+   "certo": true,
+   "porque": "Tabuada do 24: o 24 não serve (16 não divide), o 48 serve."
+  },
+  {
+   "id": "m02-v6",
+   "afirmacao": "Na decomposição simultânea para o MDC, divide-se enquanto pelo menos um dos números for divisível pelo primo.",
+   "certo": false,
+   "porque": "Essa é a regra do MMC. No MDC, só se divide pelo primo que divide todos, e para-se quando nenhum divide."
+  },
+  {
+   "id": "m02-v7",
+   "afirmacao": "Um número que deixa sobra 1 nas divisões por 4, por 5 e por 6 é um múltiplo de 60 mais 1.",
+   "certo": true,
+   "porque": "N = múltiplo do MMC + sobra. O MMC de 4, 5 e 6 é 60; entre 50 e 100, o número é 61."
+  },
+  {
+   "id": "m02-v8",
+   "afirmacao": "Se faltam 3 lajotas para completar pilhas de 12, de 15 ou de 18, o total é um múltiplo de 180 mais 3.",
+   "certo": false,
+   "porque": "Faltar é o espelho de sobrar: N + 3 é múltiplo de 180, então N = múltiplo − 3 (entre 300 e 400, 357)."
+  },
+  {
+   "id": "m02-v9",
+   "afirmacao": "Um remédio de 6 em 6 horas, com a primeira dose na hora zero, dá 5 doses em 24 horas, contando a última.",
+   "certo": true,
+   "porque": "24 ÷ 6 = 4 intervalos; ocorrências = tempo ÷ intervalo + 1 = 5 doses."
+  },
+  {
+   "id": "m02-v10",
+   "afirmacao": "Numa cerca em volta de um terreno retangular, com estaca em cada canto, o número de estacas é o número de vãos mais 1.",
+   "certo": false,
+   "porque": "Contorno fechado: estacas = vãos, pois a última coincide com a primeira. Terreno de 84 m × 60 m com vão de 12 m: 288 ÷ 12 = 24 estacas."
+  },
+  {
+   "id": "m02-v11",
+   "afirmacao": "Para dois números inteiros positivos, o MMC vezes o MDC é igual ao produto dos dois números.",
+   "certo": true,
+   "porque": "12 e 18: 36 × 6 = 216 = 12 × 18. A relação vale só para dois números."
+  },
+  {
+   "id": "m02-v12",
+   "afirmacao": "Para três números, o MMC pode ser obtido dividindo o produto deles pelo MDC.",
+   "certo": false,
+   "porque": "MMC × MDC = a × b vale só para dois números. Com 4, 6 e 10: 240 ÷ 2 = 120, mas o MMC é 60."
+  },
+  {
+   "id": "m02-v13",
+   "afirmacao": "Uma bomba que trabalha 50 min e descansa 10 min entra no cálculo do MMC com ciclo de 60 min.",
+   "certo": true,
+   "porque": "Ciclo com pausa = trabalho + pausa: 50 + 10 = 60 min."
+  },
+  {
+   "id": "m02-v14",
+   "afirmacao": "Um reencontro 12 dias depois de uma segunda-feira cai numa sexta-feira.",
+   "certo": false,
+   "porque": "12 − 7 = 5; contando a partir de terça, 5 dias depois de segunda é sábado. A sexta sai de contar a própria segunda como dia 1."
+  },
+  {
+   "id": "m02-v15",
+   "afirmacao": "Pelo algoritmo de Euclides, o MDC de 84 e 60 é 12, o último divisor antes do resto zero.",
+   "certo": true,
+   "porque": "84 ÷ 60 resto 24; 60 ÷ 24 resto 12; 24 ÷ 12 resto 0. O último divisor, 12, é o MDC."
+  },
+  {
+   "id": "m02-v16",
+   "afirmacao": "O número 1 é primo, pois só é divisível por 1 e por ele mesmo.",
+   "certo": false,
+   "porque": "Primo tem exatamente dois divisores. O 1 tem um só, então não é primo; o menor primo é 2."
+  }
+ ]
+}

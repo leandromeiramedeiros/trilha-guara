@@ -1,0 +1,645 @@
+{
+ "id": "ce11",
+ "roteiros": [
+  {
+   "id": "ce11-r1",
+   "titulo": "Armadura mínima: qual peça, qual taxa",
+   "reconhecer": "Pilar, viga, viga alta ou laje armada em uma direção, com dimensões e às vezes N<sub>d</sub>; pede a armadura mínima ou o espaçamento máximo.",
+   "passos": [
+    "Identifique a peça: pilar, viga, pele (h > 60 cm) ou secundária de laje. Cada uma tem a sua taxa.",
+    "Calcule a área bruta b × h em cm²; na laje, anote a armadura principal em cm²/m.",
+    "Aplique a taxa: pilar 0,4%; viga 0,15%; pele 0,10% em cada face; laje 20% da principal.",
+    "No pilar, faça também 0,15 × N<sub>d</sub> ÷ 43,5 e fique com o maior; na laje, compare com 0,9 cm²/m.",
+    "Confira o espaçamento pedido: pele ≤ 20 cm; secundária de laje ≤ 33 cm."
+   ],
+   "armadilha": "Marcar o critério que perdeu (a outra conta do pilar), usar a taxa da peça vizinha ou dividir a pele entre as duas faces.",
+   "exemplo": "ce11-q33"
+  },
+  {
+   "id": "ce11-r2",
+   "titulo": "CA-50: força, área e momento com f<sub>yd</sub>",
+   "reconhecer": "Tirante, barra ou viga de aço CA-50; o enunciado dá força de cálculo, área de aço ou braço z e pede a outra grandeza.",
+   "passos": [
+    "Escreva f<sub>yd</sub> = 500 ÷ 1,15 ≈ 43,5 kN/cm² antes de qualquer conta.",
+    "Pedida a área: divida a força de cálculo (kN) por 43,5; o resultado sai em cm².",
+    "Pedida a força: multiplique a área total (número de barras × área de uma) por 43,5.",
+    "Pedido o momento: faça a força A<sub>s</sub> × 43,5 e multiplique pelo braço z em metros.",
+    "Confira se a força já é de cálculo: não multiplique de novo por 1,4."
+   ],
+   "armadilha": "Usar 50 kN/cm² (o f<sub>yk</sub>, sem o 1,15) ou deixar z em cm e marcar kN·cm como se fosse kN·m.",
+   "exemplo": "ce11-q7"
+  },
+  {
+   "id": "ce11-r3",
+   "titulo": "Viga protendida: tensão numa fibra",
+   "reconhecer": "Viga retangular com protensão P, cabo a uma distância e abaixo do CG e momento ou carga externa; pede a tensão na fibra inferior ou superior.",
+   "passos": [
+    "Calcule A = b·h e W = b·h²/6, tudo em cm ou tudo em m.",
+    "Se vier carga distribuída em viga biapoiada, ache M = q·L²/8.",
+    "Calcule as três parcelas separadas: P/A, P·e/W e M/W.",
+    "Monte os sinais da fibra pedida: inferior P/A + P·e/W − M/W; superior P/A − P·e/W + M/W.",
+    "Leia o sinal: positivo é compressão, negativo é tração. Converta: 1 kN/cm² = 10 MPa."
+   ],
+   "armadilha": "Omitir uma parcela ou trocar o sinal de P·e/W ou de M/W: a banca põe cada um desses erros numa alternativa.",
+   "exemplo": "ce11-q8"
+  },
+  {
+   "id": "ce11-r4",
+   "titulo": "Valor de norma aplicado numa conta curta",
+   "reconhecer": "Viga T, cobrimento com agregado, linha neutra máxima ou seção de pilar; o enunciado dá a peça e pede um limite da NBR 6118.",
+   "passos": [
+    "Identifique a regra pela peça: aba colaborante, cobrimento por CAA, x/d ou dimensão do pilar.",
+    "Na viga T, tome cada aba como o menor entre 10% de a e metade da distância livre; some a alma.",
+    "No cobrimento, leia a CAA e a peça (laje tem 5 mm a menos) e multiplique por 1,2 para a brita.",
+    "Na ductilidade, use x ≤ 0,45d se f<sub>ck</sub> ≤ 50 MPa.",
+    "No pilar, teste o lado (≥ 19 cm, ou 14 a 19 com γ<sub>n</sub>) e a área (≥ 360 cm²)."
+   ],
+   "armadilha": "Usar o valor da peça vizinha (cobrimento de laje na viga), dividir por 1,2 em vez de multiplicar ou esquecer a alma da viga T.",
+   "exemplo": "ce11-q2"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "ce11-g1",
+   "q": "ce11-q1",
+   "roteiro": "ce11-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Pilar, CA-50, com N<sub>d</sub> dado. Qual regra dá a armadura longitudinal mínima?",
+     "opcoes": [
+      "O maior entre 0,15·N<sub>d</sub>/f<sub>yd</sub> e 0,4% A<sub>c</sub>",
+      "A soma de 0,15·N<sub>d</sub>/f<sub>yd</sub> e 0,4% A<sub>c</sub>",
+      "O menor entre 0,15·N<sub>d</sub>/f<sub>yd</sub> e 0,4% A<sub>c</sub>",
+      "8% de A<sub>c</sub>"
+     ],
+     "correta": 0,
+     "dica": "A norma dá duas contas para o pilar. O que se faz com elas?",
+     "explica": "NBR 6118:2023, 17.3.5.3.1: calcule os dois critérios e adote o maior. 8% é o teto, não o mínimo."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Critério da força, primeira conta: quanto vale 0,15 × N<sub>d</sub>?",
+     "valor": 261,
+     "unidade": "kN",
+     "dica": "N<sub>d</sub> = 1.740 kN. Faça 0,1 × 1.740 e some a metade disso.",
+     "explica": "0,15 × 1.740 = 174 + 87 = 261 kN."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Divida pela resistência de cálculo do aço (43,5 kN/cm²). Quantos cm²?",
+     "valor": 6,
+     "unidade": "cm²",
+     "dica": "Quantas vezes 43,5 cabe em 261? Teste 43,5 × 6.",
+     "explica": "261 ÷ 43,5 = 6,0 cm², porque 43,5 × 6 = 261."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Critério da área: quanto é 0,4% da seção de 20 cm × 50 cm?",
+     "valor": 4,
+     "unidade": "cm²",
+     "dica": "A<sub>c</sub> = 20 × 50. Depois 1% dessa área, vezes 0,4.",
+     "explica": "A<sub>c</sub> = 1.000 cm²; 0,4% de 1.000 = 4,0 cm²."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual armadura mínima o pilar exige?",
+     "opcoes": [
+      "6,0 cm²",
+      "4,0 cm²",
+      "10,0 cm²"
+     ],
+     "correta": 0,
+     "dica": "Compare as duas contas e aplique a regra do primeiro passo.",
+     "explica": "Vale o maior: 6,0 cm² (força) > 4,0 cm² (área). O 4,0 é o critério perdedor; o 10,0 soma os dois."
+    }
+   ],
+   "fecho": "Pilar: faça 0,15·N<sub>d</sub> ÷ 43,5 = 6,0 cm² e 0,4% de A<sub>c</sub> = 4,0 cm², e fique com o maior, 6,0 cm². O erro típico é marcar a conta que perdeu ou dividir por 50."
+  },
+  {
+   "id": "ce11-g2",
+   "q": "ce11-q4",
+   "roteiro": "ce11-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "A viga de 20 cm × 80 cm precisa de armadura de pele?",
+     "opcoes": [
+      "Sim: h = 80 cm passa de 60 cm",
+      "Não: a largura de 20 cm dispensa a pele",
+      "Sim, mas só porque o concreto é acima de C30"
+     ],
+     "correta": 0,
+     "dica": "O gatilho da armadura de pele é uma das dimensões da viga.",
+     "explica": "A pele é exigida quando h > 60 cm. Aqui h = 80 cm."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual taxa e onde ela vale?",
+     "opcoes": [
+      "0,10% de A<sub>c,alma</sub> em cada face",
+      "0,10% de A<sub>c,alma</sub> dividido entre as duas faces",
+      "0,15% de A<sub>c,alma</sub> em cada face"
+     ],
+     "correta": 0,
+     "dica": "A taxa da pele é menor que a da armadura mínima de flexão e vale por face.",
+     "explica": "NBR 6118:2023, 17.3.5.2.3: 0,10% da área da alma em CADA face. 0,15% é a taxa mínima de flexão."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a área da alma, A<sub>c,alma</sub>?",
+     "valor": 1600,
+     "unidade": "cm²",
+     "dica": "Largura vezes altura, em cm.",
+     "explica": "20 × 80 = 1.600 cm²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto dá 0,10% dessa área, por face?",
+     "valor": 1.6,
+     "unidade": "cm²",
+     "dica": "0,10% é dividir por 1.000.",
+     "explica": "1.600 ÷ 1.000 = 1,6 cm² em cada face."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Área por face e espaçamento máximo das barras de pele:",
+     "opcoes": [
+      "1,6 cm² por face e 20 cm",
+      "1,6 cm² por face e 33 cm",
+      "0,8 cm² por face e 20 cm"
+     ],
+     "correta": 0,
+     "dica": "O 33 cm é de outra peça.",
+     "explica": "Pele: espaçamento ≤ 20 cm. O 33 cm é da armadura secundária de laje; o 0,8 dividiu a taxa entre as faces."
+    }
+   ],
+   "fecho": "h > 60 cm exige pele: 0,10% × 1.600 = 1,6 cm² em cada face, barras a no máximo 20 cm. Os erros clássicos são dividir entre as faces e trazer os 33 cm da laje."
+  },
+  {
+   "id": "ce11-g3",
+   "q": "ce11-q5",
+   "roteiro": "ce11-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Laje armada em uma direção: como se acha a armadura secundária mínima?",
+     "opcoes": [
+      "O maior entre 20% da principal e 0,9 cm²/m",
+      "O menor entre 20% da principal e 0,9 cm²/m",
+      "Só o piso de 0,9 cm²/m"
+     ],
+     "correta": 0,
+     "dica": "São mínimos: a armadura tem de atender a todos ao mesmo tempo.",
+     "explica": "A secundária deve ter pelo menos 20% da principal e no mínimo 0,9 cm²/m: vale o maior."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto é 20% da principal de 5,0 cm²/m?",
+     "valor": 1,
+     "unidade": "cm²/m",
+     "dica": "20% é um quinto.",
+     "explica": "0,20 × 5,0 = 1,0 cm²/m, maior que 0,9 cm²/m: vale 1,0."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Área mínima e espaçamento máximo da armadura de distribuição:",
+     "opcoes": [
+      "1,0 cm²/m e 33 cm",
+      "1,0 cm²/m e 20 cm",
+      "0,9 cm²/m e 33 cm"
+     ],
+     "correta": 0,
+     "dica": "O 20 cm é o limite de outra armadura da mesma laje.",
+     "explica": "Secundária: espaçamento ≤ 33 cm. O 20 cm (e 2h) é o limite da armadura principal; o 0,9 é o piso que perdeu."
+    }
+   ],
+   "fecho": "20% de 5,0 = 1,0 cm²/m, que vence o piso de 0,9; barras a no máximo 33 cm. A banca troca o espaçamento pelo da principal (20 cm) ou põe o piso que perdeu."
+  },
+  {
+   "id": "ce11-g4",
+   "q": "ce11-q7",
+   "roteiro": "ce11-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Aço escoando, braço z dado. Qual montagem dá o momento resistente de cálculo?",
+     "opcoes": [
+      "M = A<sub>s</sub> · f<sub>yd</sub> · z",
+      "M = A<sub>s</sub> · f<sub>yk</sub> · z",
+      "M = A<sub>s</sub> · f<sub>yd</sub> · z ÷ 1,4"
+     ],
+     "correta": 0,
+     "dica": "Momento de cálculo usa a resistência de cálculo, uma vez só.",
+     "explica": "Força no aço = A<sub>s</sub>·f<sub>yd</sub>; vezes o braço z dá o momento. f<sub>yk</sub> dá 80 kN·m; dividir por 1,4 dá 49,7."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Força no aço: 4,0 cm² × 43,5 kN/cm² = ?",
+     "valor": 174,
+     "unidade": "kN",
+     "dica": "4 × 40 mais 4 × 3,5.",
+     "explica": "4 × 43,5 = 160 + 14 = 174 kN."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Momento com z = 40 cm: força × braço, em kN·cm.",
+     "valor": 6960,
+     "unidade": "kN·cm",
+     "dica": "174 × 4 e acrescente um zero.",
+     "explica": "174 × 40 = 6.960 kN·cm."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Converta para kN·m.",
+     "valor": 69.6,
+     "unidade": "kN·m",
+     "dica": "1 m = 100 cm.",
+     "explica": "6.960 ÷ 100 = 69,6 kN·m. Dividir por 1.000 dá 6,96, o distrator."
+    }
+   ],
+   "fecho": "R<sub>s</sub> = 4,0 × 43,5 = 174 kN; M = 174 × 40 = 6.960 kN·cm = 69,6 kN·m. Erros típicos: usar 50 kN/cm² (80 kN·m) ou converter por 1.000."
+  },
+  {
+   "id": "ce11-g5",
+   "q": "ce11-q20",
+   "roteiro": "ce11-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão dá e o que pede?",
+     "opcoes": [
+      "Dá a área das barras e pede a força de cálculo",
+      "Dá a força e pede a área de aço",
+      "Dá a força e pede o número de barras"
+     ],
+     "correta": 0,
+     "dica": "Releia: o enunciado traz barras com área conhecida.",
+     "explica": "É o molde da área de aço invertido: força = área × f<sub>yd</sub>."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a área total de aço?",
+     "valor": 8,
+     "unidade": "cm²",
+     "dica": "Número de barras vezes a área de uma.",
+     "explica": "4 × 2,0 = 8,0 cm². Contar só duas barras leva ao 174 kN."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual resistência do aço usar?",
+     "opcoes": [
+      "43,5 kN/cm² (500 ÷ 1,15)",
+      "50 kN/cm² (o f<sub>yk</sub> do CA-50)",
+      "500 ÷ 1,4, o coeficiente do concreto"
+     ],
+     "correta": 0,
+     "dica": "Força de cálculo pede resistência de cálculo, com o γ do aço.",
+     "explica": "f<sub>yd</sub> = 500 ÷ 1,15 ≈ 435 MPa = 43,5 kN/cm². Com 50 sai 400 kN; com 1,4 sai 286 kN."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Força máxima de cálculo: 8,0 × 43,5 = ?",
+     "valor": 348,
+     "unidade": "kN",
+     "dica": "8 × 40 mais 8 × 3,5.",
+     "explica": "320 + 28 = 348 kN."
+    }
+   ],
+   "fecho": "Área total 4 × 2,0 = 8,0 cm²; força = 8,0 × 43,5 = 348 kN. O distrator mais forte é 400 kN, que usa f<sub>yk</sub> sem dividir por 1,15."
+  },
+  {
+   "id": "ce11-g6",
+   "q": "ce11-q8",
+   "roteiro": "ce11-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Cabo abaixo do centroide, compressão positiva. Qual é a tensão na fibra inferior?",
+     "opcoes": [
+      "P/A + P·e/W − M/W",
+      "P/A − P·e/W + M/W",
+      "P/A + P·e/W + M/W"
+     ],
+     "correta": 0,
+     "dica": "Embaixo: a protensão excêntrica comprime e a carga traciona.",
+     "explica": "Na fibra inferior P/A e P·e/W comprimem (+) e o momento das cargas traciona (−). A segunda opção é a da fibra superior."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Módulo resistente W = b·h²/6 da seção 30 cm × 60 cm:",
+     "valor": 18000,
+     "unidade": "cm³",
+     "dica": "60² = 3.600; vezes 30; divida por 6.",
+     "explica": "30 × 3.600 ÷ 6 = 18.000 cm³. A área é 30 × 60 = 1.800 cm²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "P/A, com P = 900 kN e A = 1.800 cm²:",
+     "valor": 0.5,
+     "unidade": "kN/cm²",
+     "dica": "900 é metade de 1.800.",
+     "explica": "900 ÷ 1.800 = 0,5 kN/cm²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "P·e/W, com e = 20 cm:",
+     "valor": 1,
+     "unidade": "kN/cm²",
+     "dica": "900 × 20 e divida por 18.000.",
+     "explica": "900 × 20 = 18.000 kN·cm; 18.000 ÷ 18.000 = 1,0 kN/cm²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "M/W, com M = 180 kN·m (passe para kN·cm):",
+     "valor": 1,
+     "unidade": "kN/cm²",
+     "dica": "kN·m × 100 = kN·cm.",
+     "explica": "180 kN·m = 18.000 kN·cm; 18.000 ÷ 18.000 = 1,0 kN/cm²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Some com os sinais da fibra inferior. Quanto dá, em kN/cm²?",
+     "valor": 0.5,
+     "unidade": "kN/cm²",
+     "dica": "0,5 + 1,0 − 1,0.",
+     "explica": "0,5 + 1,0 − 1,0 = 0,5 kN/cm²."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Converta (1 kN/cm² = 10 MPa) e leia o sinal:",
+     "opcoes": [
+      "5 MPa de compressão",
+      "5 MPa de tração",
+      "15 MPa de compressão"
+     ],
+     "correta": 0,
+     "dica": "Positivo, nesta convenção, é compressão.",
+     "explica": "0,5 kN/cm² = 5 MPa, positivo: compressão. 15 MPa de compressão omite o momento externo; 5 MPa de tração omite P·e/W."
+    }
+   ],
+   "fecho": "W = 18.000 cm³; P/A = 0,5, P·e/W = 1,0 e M/W = 1,0 kN/cm²; σ = 0,5 + 1,0 − 1,0 = 0,5 kN/cm² = 5 MPa de compressão. A banca omite uma parcela ou troca um sinal."
+  },
+  {
+   "id": "ce11-g7",
+   "q": "ce11-q2",
+   "roteiro": "ce11-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Viga T com nervura vizinha a 120 cm. Como se acha cada aba b<sub>1</sub>?",
+     "opcoes": [
+      "O menor entre 0,10·a e 0,5·b<sub>2</sub>",
+      "Só 0,10·a, os 10% do vão",
+      "O maior entre 0,10·a e 0,5·b<sub>2</sub>"
+     ],
+     "correta": 0,
+     "dica": "São dois limites; a aba tem de respeitar os dois.",
+     "explica": "NBR 6118:2023, 14.6.2.2: b<sub>1</sub> ≤ 0,10·a e ≤ metade da distância livre à vizinha. Vale o menor."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Viga biapoiada de 10 m: quanto vale 0,10·a, em cm?",
+     "valor": 100,
+     "unidade": "cm",
+     "dica": "Na biapoiada, a é o próprio vão: 1.000 cm.",
+     "explica": "0,10 × 1.000 = 100 cm."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "E 0,5·b<sub>2</sub>, com b<sub>2</sub> = 120 cm?",
+     "valor": 60,
+     "unidade": "cm",
+     "dica": "Metade da distância livre.",
+     "explica": "0,5 × 120 = 60 cm, menor que 100: b<sub>1</sub> = 60 cm de cada lado."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Largura colaborante b<sub>f</sub> = b<sub>w</sub> + 2·b<sub>1</sub>:",
+     "valor": 140,
+     "unidade": "cm",
+     "dica": "Não esqueça a alma de 20 cm.",
+     "explica": "20 + 2 × 60 = 140 cm. Esquecer a alma dá 120; usar só os 10% dá 220."
+    }
+   ],
+   "fecho": "Cada aba é o menor entre 10% do vão (100 cm) e metade de b<sub>2</sub> (60 cm): b<sub>f</sub> = 20 + 60 + 60 = 140 cm. O erro típico é achar que os 10% sempre governam."
+  },
+  {
+   "id": "ce11-g8",
+   "q": "ce11-q15",
+   "roteiro": "ce11-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Viga de concreto armado, CAA III, Δc = 10 mm. Qual é o cobrimento nominal?",
+     "opcoes": [
+      "40 mm",
+      "35 mm",
+      "30 mm",
+      "45 mm"
+     ],
+     "correta": 0,
+     "dica": "Viga e pilar: 25, 30, 40, 50 mm para CAA I a IV.",
+     "explica": "Tabela 7.2, viga/pilar em CAA III: 40 mm. 35 mm é de laje; 30 mm é CAA II; 45 mm é viga protendida."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como o agregado graúdo se liga ao cobrimento?",
+     "opcoes": [
+      "d<sub>máx</sub> ≤ 1,2 × c<sub>nom</sub>",
+      "d<sub>máx</sub> ≤ c<sub>nom</sub> ÷ 1,2",
+      "d<sub>máx</sub> ≤ c<sub>nom</sub>"
+     ],
+     "correta": 0,
+     "dica": "A brita pode ser um pouco maior que o cobrimento.",
+     "explica": "Item 7.4.7.6: d<sub>máx</sub> ≤ 1,2 × c<sub>nom</sub>. Dividir por 1,2 é o distrator."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Dimensão máxima do agregado: 1,2 × 40 mm = ?",
+     "valor": 48,
+     "unidade": "mm",
+     "dica": "40 mais 20% de 40.",
+     "explica": "40 + 8 = 48 mm. Resposta: 40 mm e 48 mm."
+    }
+   ],
+   "fecho": "Viga em CAA III: c<sub>nom</sub> = 40 mm; brita até 1,2 × 40 = 48 mm. A banca troca pela coluna da laje (35 mm), pela CAA vizinha ou divide por 1,2."
+  }
+ ],
+ "vf": [
+  {
+   "id": "ce11-v1",
+   "afirmacao": "A armadura longitudinal mínima de pilar é o maior valor entre 0,15·N<sub>d</sub>/f<sub>yd</sub> e 0,4% da área de concreto.",
+   "certo": true,
+   "porque": "Calculam-se os dois critérios e vale o maior (NBR 6118:2023, 17.3.5.3.1). O critério que perde vira distrator."
+  },
+  {
+   "id": "ce11-v2",
+   "afirmacao": "A armadura longitudinal máxima de pilar é de 4% de A<sub>c</sub>, contando a sobreposição das emendas.",
+   "certo": false,
+   "porque": "No pilar o teto é 8% de A<sub>c</sub>, já contando as emendas. O limite de 4% é da viga, fora das emendas."
+  },
+  {
+   "id": "ce11-v3",
+   "afirmacao": "Em viga retangular de concreto C25 e aço CA-50, a armadura mínima de flexão é 0,15% da seção bruta b × h.",
+   "certo": true,
+   "porque": "Tabela 17.3: ρ<sub>mín</sub> = 0,15% para C20 a C30, aplicada sobre b·h, não sobre b·d."
+  },
+  {
+   "id": "ce11-v4",
+   "afirmacao": "A armadura de pele só é exigida em vigas com altura maior que 80 cm.",
+   "certo": false,
+   "porque": "O gatilho é h > 60 cm: uma viga de 70 cm ou de 80 cm já leva pele, com 0,10% de A<sub>c,alma</sub> em cada face."
+  },
+  {
+   "id": "ce11-v5",
+   "afirmacao": "A armadura de pele vale 0,10% de A<sub>c,alma</sub>, dividido entre as duas faces da viga.",
+   "certo": false,
+   "porque": "São 0,10% de A<sub>c,alma</sub> em cada face, com barras espaçadas no máximo 20 cm."
+  },
+  {
+   "id": "ce11-v6",
+   "afirmacao": "Na laje armada em uma direção, a armadura secundária deve ter pelo menos 20% da principal e 0,9 cm²/m.",
+   "certo": true,
+   "porque": "Valem os dois mínimos ao mesmo tempo (fica o maior), com barras a no máximo 33 cm."
+  },
+  {
+   "id": "ce11-v7",
+   "afirmacao": "O espaçamento máximo das barras da armadura secundária de laje armada em uma direção é de 20 cm.",
+   "certo": false,
+   "porque": "A secundária vai a no máximo 33 cm. O limite de 20 cm (e 2h) é da armadura principal."
+  },
+  {
+   "id": "ce11-v8",
+   "afirmacao": "Para o aço CA-50, f<sub>yd</sub> = 500 ÷ 1,15 ≈ 435 MPa, ou 43,5 kN/cm².",
+   "certo": true,
+   "porque": "O 500 MPa é o f<sub>yk</sub>; o valor de cálculo divide por γ<sub>s</sub> = 1,15. Como 1 kN/cm² = 10 MPa, 435 MPa = 43,5 kN/cm²."
+  },
+  {
+   "id": "ce11-v9",
+   "afirmacao": "Em combinações normais de ações, o coeficiente de ponderação da resistência do aço é γ<sub>s</sub> = 1,4.",
+   "certo": false,
+   "porque": "Em combinações normais, γ<sub>s</sub> = 1,15. O 1,4 é o γ<sub>c</sub> do concreto (Tabela 12.1)."
+  },
+  {
+   "id": "ce11-v10",
+   "afirmacao": "Uma força de tração de cálculo de 870 kN exige 20 cm² de aço CA-50.",
+   "certo": true,
+   "porque": "A<sub>s</sub> = 870 ÷ 43,5 = 20 cm². Quem divide por 50 acha 17,4 cm², área menor que a necessária."
+  },
+  {
+   "id": "ce11-v11",
+   "afirmacao": "Uma armadura CA-50 de 10 cm² resiste a 500 kN de tração de cálculo.",
+   "certo": false,
+   "porque": "Resiste a 10 × 43,5 = 435 kN. Os 500 kN usam o f<sub>yk</sub>, sem dividir por 1,15."
+  },
+  {
+   "id": "ce11-v12",
+   "afirmacao": "No domínio 3, o concreto atinge o encurtamento de 3,5‰ e o aço já escoou: a ruptura é dúctil, com aviso.",
+   "certo": true,
+   "porque": "É a viga subarmada, econômica: os dois materiais trabalham no máximo e a peça fissura antes de romper."
+  },
+  {
+   "id": "ce11-v13",
+   "afirmacao": "Na flexão simples, o domínio 4 tem ruptura dúctil, com o aço escoando.",
+   "certo": false,
+   "porque": "No domínio 4 o aço não escoa e a ruptura é frágil, sem aviso. Ele é proibido na flexão simples."
+  },
+  {
+   "id": "ce11-v14",
+   "afirmacao": "Para f<sub>ck</sub> ≤ 50 MPa, a NBR 6118:2023 garante a ductilidade de vigas limitando x/d a 0,63.",
+   "certo": false,
+   "porque": "O limite é x/d ≤ 0,45. O 0,63d é o fim do domínio 3 no CA-50; a faixa de 0,45d a 0,63d também é proibida."
+  },
+  {
+   "id": "ce11-v15",
+   "afirmacao": "Em viga protendida com o cabo abaixo do CG, a parcela P·e/W comprime a fibra inferior e traciona a superior.",
+   "certo": true,
+   "porque": "A excentricidade abaixo do CG comprime embaixo e traciona em cima. Já o momento das cargas faz o contrário."
+  },
+  {
+   "id": "ce11-v16",
+   "afirmacao": "Com compressão positiva, a tensão na fibra inferior de viga protendida vale P/A − P·e/W + M/W.",
+   "certo": false,
+   "porque": "É P/A + P·e/W − M/W: a protensão excêntrica comprime embaixo e a carga traciona embaixo."
+  },
+  {
+   "id": "ce11-v17",
+   "afirmacao": "Na pré-tração, o cabo é esticado antes da concretagem, em apoios fora da peça, e a aderência é inicial.",
+   "certo": true,
+   "porque": "NBR 6118:2023, 3.1.7: apoios independentes da peça (pista), antes do lançamento do concreto; a força passa ao concreto quando os fios são soltos."
+  },
+  {
+   "id": "ce11-v18",
+   "afirmacao": "A cordoalha engraxada e plastificada caracteriza pós-tração com aderência posterior.",
+   "certo": false,
+   "porque": "Ela só se liga ao concreto nas ancoragens: é pós-tração sem aderência. Com aderência posterior há bainha com nata injetada."
+  },
+  {
+   "id": "ce11-v19",
+   "afirmacao": "A relaxação do aço é uma perda imediata de protensão, que ocorre na transferência.",
+   "certo": false,
+   "porque": "É progressiva, com a retração e a fluência. Imediatas são atrito, escorregamento na ancoragem e encurtamento elástico."
+  },
+  {
+   "id": "ce11-v20",
+   "afirmacao": "Na sigla CP 190 RB, o 190 indica f<sub>ptk</sub> de 1.900 MPa e RB indica relaxação baixa.",
+   "certo": true,
+   "porque": "CP 190 RB 12,7: aço para concreto protendido, 1.900 MPa, relaxação baixa, 12,7 mm. RN seria relaxação normal."
+  },
+  {
+   "id": "ce11-v21",
+   "afirmacao": "Viga de concreto armado em CAA II, com Δc = 10 mm, tem cobrimento nominal de 30 mm.",
+   "certo": true,
+   "porque": "Viga e pilar: 25, 30, 40 e 50 mm para CAA I a IV. A laje tem 5 mm a menos: 25 mm na CAA II."
+  },
+  {
+   "id": "ce11-v22",
+   "afirmacao": "No concreto armado em CAA III, a relação a/c máxima é 0,60 e a classe mínima é C30.",
+   "certo": false,
+   "porque": "CAA III: a/c ≤ 0,55 e C30. O 0,60 é da CAA II, que pede C25 (Tabela 7.1)."
+  },
+  {
+   "id": "ce11-v23",
+   "afirmacao": "A dimensão máxima do agregado graúdo é limitada ao cobrimento nominal dividido por 1,2.",
+   "certo": false,
+   "porque": "É d<sub>máx</sub> ≤ 1,2 × c<sub>nom</sub>: com 40 mm de cobrimento, brita de até 48 mm."
+  },
+  {
+   "id": "ce11-v24",
+   "afirmacao": "Em viga T biapoiada, cada aba colaborante é o menor valor entre 10% do vão e metade da distância livre à viga vizinha.",
+   "certo": true,
+   "porque": "b<sub>1</sub> ≤ 10% de a, a distância entre momentos nulos (o vão, na biapoiada), e também ≤ metade da distância livre à viga vizinha."
+  },
+  {
+   "id": "ce11-v25",
+   "afirmacao": "A espessura mínima de laje maciça de piso sem balanço é de 8 cm.",
+   "certo": true,
+   "porque": "Item 13.2.4.1: cobertura sem balanço 7 cm, piso sem balanço 8 cm, balanço 10 cm."
+  },
+  {
+   "id": "ce11-v26",
+   "afirmacao": "Na execução, a dobra de uma barra deve ficar a pelo menos 10 φ de uma emenda soldada.",
+   "certo": true,
+   "porque": "Regra da NBR 14931 (edição de 2004), mantida na edição de 2023: dobra a no mínimo 10 φ da solda."
+  },
+  {
+   "id": "ce11-v27",
+   "afirmacao": "Pela NBR 14931, o escoramento só pode ser retirado após 21 dias, prazo fixo da norma.",
+   "certo": false,
+   "porque": "A norma não fixa dias: fôrmas e escoramentos saem quando o concreto resistir às ações sem deformações além das tolerâncias."
+  },
+  {
+   "id": "ce11-v28",
+   "afirmacao": "O ELS-W é o estado em que as aberturas das fissuras ficam iguais aos máximos especificados pela norma.",
+   "certo": true,
+   "porque": "ELS-W trata da abertura das fissuras. O ELS-F é o início da formação delas; o ELS-DEF, as deformações excessivas."
+  },
+  {
+   "id": "ce11-v29",
+   "afirmacao": "O deslocamento-limite de viga que sustenta parede de alvenaria, após a construção da parede, é L/250.",
+   "certo": false,
+   "porque": "É L/500 e no máximo 10 mm (vale o menor). O L/250 é o limite de aceitabilidade visual."
+  }
+ ]
+}

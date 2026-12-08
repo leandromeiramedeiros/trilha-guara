@@ -1,0 +1,643 @@
+{
+ "id": "ce17",
+ "roteiros": [
+  {
+   "id": "ce17-r1",
+   "titulo": "Tomadas de uso geral: número e potência",
+   "reconhecer": "Dá as medidas de cozinha, área de serviço, sala ou dormitório e pede o número mínimo de tomadas, a potência total ou a corrente do circuito.",
+   "passos": [
+    "Classifique o cômodo: cozinha, copa, serviço e lavanderia usam 3,5 m; sala e dormitório usam 5 m.",
+    "Calcule o perímetro: 2 × (lado + lado). Não use a área.",
+    "Divida o perímetro pelo passo e arredonde para cima: a fração vira mais uma tomada.",
+    "Atribua VA: área molhada, 600 VA nas 3 primeiras e 100 VA nas demais; sala e dormitório, 100 VA cada.",
+    "Se pedir corrente, divida o total em VA pela tensão do circuito."
+   ],
+   "armadilha": "Trocar 3,5 m por 5 m, pôr 600 VA em todas as tomadas ou arredondar 4,3 para 4.",
+   "exemplo": "ce17-q2"
+  },
+  {
+   "id": "ce17-r2",
+   "titulo": "Carga mínima de iluminação",
+   "reconhecer": "Pede a carga de iluminação (VA) de um cômodo a partir das medidas, às vezes somada à carga das tomadas.",
+   "passos": [
+    "Calcule a área (lado × lado): na iluminação vale a área, não o perímetro.",
+    "Se a área for até 6 m², pare: a carga é 100 VA.",
+    "Acima disso, subtraia 6 m² e divida o excedente por 4.",
+    "Fique só com a parte inteira: 3,5 blocos valem 3 blocos.",
+    "Some 100 VA + 60 VA por bloco inteiro."
+   ],
+   "armadilha": "Arredondar os blocos para cima, como se fosse tomada, ou dividir a área total por 4 sem descontar os 6 m².",
+   "exemplo": "ce17-q5"
+  },
+  {
+   "id": "ce17-r3",
+   "titulo": "Fator de potência, kVA e corrente",
+   "reconhecer": "Dá potência ativa e reativa, ou motor com tensão, FP e rendimento, e pede fator de potência, potência aparente ou corrente de projeto.",
+   "passos": [
+    "Anote P (W), Q (var), V, FP e η; veja se a potência dada é a útil, no eixo.",
+    "Se for útil, divida pelo rendimento para achar a potência absorvida da rede.",
+    "Para o FP, faça S = √(P² + Q²) e FP = P ÷ S; procure o triângulo 3-4-5.",
+    "Para a corrente, escolha: mono I = P ÷ (V × FP); tri I = P ÷ (√3 × V × FP).",
+    "Confira: FP fica entre 0 e 1; rendimento e FP aumentam a corrente."
+   ],
+   "armadilha": "Fazer Q ÷ P ou Q ÷ S no FP, multiplicar pelo rendimento em vez de dividir ou esquecer o √3 no trifásico.",
+   "exemplo": "ce17-q8"
+  },
+  {
+   "id": "ce17-r4",
+   "titulo": "Esquema de aterramento pelas letras",
+   "reconhecer": "Figura ou descrição de fonte, neutro, PE e massas, pedindo o nome do esquema: TN-S, TN-C, TN-C-S, TT ou IT.",
+   "passos": [
+    "Olhe a fonte: diretamente aterrada é T; isolada ou aterrada por impedância é I.",
+    "Olhe as massas: eletrodo próprio é T; ligadas ao neutro da fonte (por PE ou PEN) é N.",
+    "Se for TN, olhe neutro e proteção: separados é S; um só condutor PEN é C.",
+    "PEN no início e separado depois é TN-C-S; depois de separar, não volta a juntar."
+   ],
+   "armadilha": "Ler a 2ª letra T (massas em eletrodo próprio) como se fosse a 1ª (fonte aterrada), ou chamar de TN-S o que começa com PEN.",
+   "exemplo": "ce17-q10"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "ce17-g1",
+   "q": "ce17-q2",
+   "roteiro": "ce17-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual regra de tomadas vale para a cozinha?",
+     "opcoes": [
+      "1 a cada 3,5 m de perímetro; 600 VA nas 3 primeiras",
+      "1 a cada 5 m de perímetro; 100 VA cada",
+      "1 a cada 3,5 m² de área; 600 VA cada"
+     ],
+     "correta": 0,
+     "dica": "Cozinha é área molhada: passo curto e tomada forte.",
+     "explica": "Cozinha, copa, área de serviço e lavanderia: 1 tomada a cada 3,5 m de perímetro ou fração, 600 VA nas 3 primeiras e 100 VA nas demais."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o perímetro da cozinha de 3,0 m × 4,5 m?",
+     "valor": 15,
+     "unidade": "m",
+     "dica": "Some as quatro paredes: 2 × (lado + lado).",
+     "explica": "2 × (3,0 + 4,5) = 2 × 7,5 = 15 m."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "15 ÷ 3,5 ≈ 4,3. Quantas tomadas, no mínimo?",
+     "opcoes": [
+      "4 tomadas: despreza o 0,3",
+      "5 tomadas: a fração conta",
+      "3 tomadas: usa o passo de 5 m"
+     ],
+     "correta": 1,
+     "dica": "A norma diz \"ou fração\".",
+     "explica": "A fração conta como mais uma tomada: 4,3 vira 5 tomadas."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como atribuir a potência às 5 tomadas?",
+     "opcoes": [
+      "600 VA em todas as 5",
+      "600 VA nas 3 primeiras e 100 VA nas outras 2",
+      "100 VA em todas, como na sala"
+     ],
+     "correta": 1,
+     "dica": "Os 600 VA não valem para todas.",
+     "explica": "Área molhada: 600 VA para cada uma das 3 primeiras e 100 VA para cada excedente."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual a potência mínima total das tomadas?",
+     "valor": 2000,
+     "unidade": "VA",
+     "dica": "3 × 600 + 2 × 100.",
+     "explica": "3 × 600 = 1.800 VA; 2 × 100 = 200 VA; total = 2.000 VA."
+    }
+   ],
+   "fecho": "Perímetro 15 m, 15 ÷ 3,5 ≈ 4,3 → 5 tomadas; 3 × 600 + 2 × 100 = 2.000 VA. Erros típicos: 600 VA em todas (3.000 VA) ou arredondar para 4 tomadas (1.900 VA)."
+  },
+  {
+   "id": "ce17-g2",
+   "q": "ce17-q4",
+   "roteiro": "ce17-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede para o dormitório de 3,0 m × 4,0 m?",
+     "opcoes": [
+      "Só a carga de iluminação",
+      "Só a carga das tomadas",
+      "Iluminação + tomadas, somadas"
+     ],
+     "correta": 2,
+     "dica": "Releia: \"carga total prevista para o cômodo\".",
+     "explica": "Pede a carga total: iluminação (pela área) somada às tomadas (pelo perímetro)."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Área de 12 m²: sobram 6 m² acima dos primeiros 6 m². Quantos blocos de 60 VA?",
+     "opcoes": [
+      "1 bloco: só contam 4 m² inteiros",
+      "2 blocos: 1,5 arredonda para cima",
+      "3 blocos: 12 ÷ 4 = 3"
+     ],
+     "correta": 0,
+     "dica": "Na iluminação a fração NÃO conta.",
+     "explica": "6 ÷ 4 = 1,5; só conta 1 bloco inteiro de 4 m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual a carga de iluminação?",
+     "valor": 160,
+     "unidade": "VA",
+     "dica": "100 VA dos primeiros 6 m² mais os blocos.",
+     "explica": "100 + 1 × 60 = 160 VA."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Perímetro de 14 m, sala/dormitório a cada 5 m. Quantas tomadas?",
+     "valor": 3,
+     "unidade": "tomadas",
+     "dica": "14 ÷ 5 = 2,8; e a fração?",
+     "explica": "14 ÷ 5 = 2,8; na tomada a fração conta: 3 tomadas, 100 VA cada = 300 VA."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual a carga total do cômodo?",
+     "valor": 460,
+     "unidade": "VA",
+     "dica": "Iluminação + 3 tomadas de 100 VA.",
+     "explica": "160 + 300 = 460 VA."
+    }
+   ],
+   "fecho": "Luz pela área: 100 + 60 = 160 VA (1 bloco inteiro). Tomadas pelo perímetro: 14 ÷ 5 = 2,8 → 3 × 100 = 300 VA. Total 460 VA. Erro típico: 2 blocos de luz (520 VA)."
+  },
+  {
+   "id": "ce17-g3",
+   "q": "ce17-q6",
+   "roteiro": "ce17-r1",
+   "passos": [
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o perímetro da área de serviço de 2,0 m × 3,5 m?",
+     "valor": 11,
+     "unidade": "m",
+     "dica": "2 × (lado + lado).",
+     "explica": "2 × (2,0 + 3,5) = 2 × 5,5 = 11 m."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "11 ÷ 3,5 ≈ 3,1. Quantas tomadas, no mínimo?",
+     "opcoes": [
+      "3 tomadas: despreza o 0,1",
+      "4 tomadas: a fração conta",
+      "3 tomadas: usa o passo de 5 m"
+     ],
+     "correta": 1,
+     "dica": "Qualquer fração de 3,5 m pede mais uma tomada.",
+     "explica": "A fração conta: 3,1 vira 4 tomadas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual a potência total das 4 tomadas?",
+     "valor": 1900,
+     "unidade": "VA",
+     "dica": "Área de serviço: 600 VA nas 3 primeiras, 100 VA na 4ª.",
+     "explica": "3 × 600 + 1 × 100 = 1.900 VA."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Circuito monofásico de 127 V, FP = 1. Como achar a corrente?",
+     "opcoes": [
+      "I = S ÷ 127",
+      "I = S ÷ 220",
+      "I = S ÷ (√3 × 127)"
+     ],
+     "correta": 0,
+     "dica": "Use a tensão dada no enunciado; o circuito é monofásico.",
+     "explica": "Monofásico com FP 1: I = S ÷ V, com V = 127 V."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual a corrente de projeto, aproximadamente?",
+     "valor": 15,
+     "tol": 0.1,
+     "unidade": "A",
+     "dica": "Confira multiplicando: 127 × 15.",
+     "explica": "1.900 ÷ 127 ≈ 15,0 A (127 × 15 = 1.905)."
+    }
+   ],
+   "fecho": "Perímetro 11 m → 4 tomadas → 1.900 VA → 1.900 ÷ 127 ≈ 15,0 A. Erros típicos: 3 tomadas (14,2 A) ou dividir por 220 V (8,6 A)."
+  },
+  {
+   "id": "ce17-g4",
+   "q": "ce17-q7",
+   "roteiro": "ce17-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "No triângulo de potências, qual é a hipotenusa?",
+     "opcoes": [
+      "S, a potência aparente",
+      "P, a potência ativa",
+      "Q, a potência reativa"
+     ],
+     "correta": 0,
+     "dica": "S² = P² + Q².",
+     "explica": "P e Q são os catetos; S, a aparente, é a hipotenusa."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Com P = 12 kW e Q = 9 kvar, quanto vale S?",
+     "valor": 15,
+     "unidade": "kVA",
+     "dica": "É o triângulo 3-4-5 multiplicado por 3.",
+     "explica": "S = √(144 + 81) = √225 = 15 kVA."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual razão dá o fator de potência?",
+     "opcoes": [
+      "P ÷ S",
+      "Q ÷ S",
+      "Q ÷ P"
+     ],
+     "correta": 0,
+     "dica": "FP é a parte da potência que vira trabalho.",
+     "explica": "FP = P ÷ S (ativa sobre aparente). Q ÷ S é o seno; Q ÷ P é a tangente."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o fator de potência?",
+     "valor": 0.8,
+     "dica": "12 ÷ 15.",
+     "explica": "FP = 12 ÷ 15 = 0,80."
+    }
+   ],
+   "fecho": "S = √(12² + 9²) = 15 kVA e FP = 12 ÷ 15 = 0,80. Erros típicos: 9 ÷ 12 = 0,75 (tangente) e 9 ÷ 15 = 0,60 (seno)."
+  },
+  {
+   "id": "ce17-g5",
+   "q": "ce17-q8",
+   "roteiro": "ce17-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "A potência de 11,88 kW é útil (no eixo). O que fazer com ela?",
+     "opcoes": [
+      "Dividir pelo rendimento 0,9",
+      "Multiplicar pelo rendimento 0,9",
+      "Usar direto, sem rendimento"
+     ],
+     "correta": 0,
+     "dica": "A rede entrega mais do que o eixo devolve.",
+     "explica": "Potência absorvida = útil ÷ η: o rendimento aumenta a potência pedida à rede."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual a potência elétrica absorvida?",
+     "valor": 13200,
+     "unidade": "W",
+     "dica": "11.880 ÷ 0,9.",
+     "explica": "11.880 ÷ 0,9 = 13.200 W."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual fórmula da corrente usar?",
+     "opcoes": [
+      "I = P ÷ (√3 × V × FP)",
+      "I = P ÷ (V × FP)",
+      "I = P × FP ÷ (√3 × V)"
+     ],
+     "correta": 0,
+     "dica": "O motor é trifásico e V é a tensão de linha.",
+     "explica": "Trifásico: I = P ÷ (√3 × V × FP). Sem o √3 é a fórmula monofásica."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale o denominador √3 × V × FP, com √3 × 380 ≈ 660?",
+     "valor": 528,
+     "dica": "660 × 0,8.",
+     "explica": "660 × 0,8 = 528."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual a corrente de projeto?",
+     "valor": 25,
+     "unidade": "A",
+     "dica": "13.200 ÷ 528.",
+     "explica": "13.200 ÷ 528 = 25 A."
+    }
+   ],
+   "fecho": "11.880 ÷ 0,9 = 13.200 W; I = 13.200 ÷ (660 × 0,8) = 25 A. Erros típicos: esquecer o rendimento (22,5 A), o FP (20 A) ou o √3 (43,4 A)."
+  },
+  {
+   "id": "ce17-g6",
+   "q": "ce17-q31",
+   "roteiro": "ce17-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Fator de demanda 0,7 sobre 60 kW instalados. Como achar a demanda ativa?",
+     "opcoes": [
+      "60 × 0,7",
+      "60 ÷ 0,7",
+      "60 × 0,84"
+     ],
+     "correta": 0,
+     "dica": "Fator de demanda = demanda máxima ÷ potência instalada, menor que 1.",
+     "explica": "Demanda = 0,7 × 60 kW: nem todas as cargas funcionam ao mesmo tempo."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual a demanda ativa?",
+     "valor": 42,
+     "unidade": "kW",
+     "dica": "0,7 × 60.",
+     "explica": "0,7 × 60 = 42 kW."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com FP 0,84, como passar de kW para kVA?",
+     "opcoes": [
+      "S = P ÷ FP",
+      "S = P × FP"
+     ],
+     "correta": 0,
+     "dica": "A aparente é sempre maior ou igual à ativa.",
+     "explica": "S = P ÷ FP: dividir por um número menor que 1 aumenta o valor."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual a demanda em potência aparente?",
+     "valor": 50,
+     "unidade": "kVA",
+     "dica": "42 ÷ 0,84; confira com 50 × 0,84.",
+     "explica": "42 ÷ 0,84 = 50 kVA (50 × 0,84 = 42)."
+    }
+   ],
+   "fecho": "Demanda ativa = 0,7 × 60 = 42 kW; aparente = 42 ÷ 0,84 = 50 kVA. Erros típicos: parar em 42 e chamar de kVA, ou multiplicar pelo FP (35,3 kVA)."
+  },
+  {
+   "id": "ce17-g7",
+   "q": "ce17-q26",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "A soma das áreas dos 2 condutores",
+      "A área de cada condutor",
+      "A área livre que sobra no tubo"
+     ],
+     "correta": 0,
+     "dica": "Releia o fim do enunciado.",
+     "explica": "Pede a soma máxima das áreas externas dos dois condutores."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual a taxa máxima de ocupação com 2 condutores?",
+     "opcoes": [
+      "31%",
+      "40%",
+      "53%"
+     ],
+     "correta": 0,
+     "dica": "Com 2 condutores a taxa é a menor das três.",
+     "explica": "53% com 1 condutor, 31% com 2 e 40% com 3 ou mais."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual a soma máxima das áreas dos condutores no tubo de 400 mm²?",
+     "valor": 124,
+     "unidade": "mm²",
+     "dica": "0,31 × 400.",
+     "explica": "0,31 × 400 = 124 mm²."
+    }
+   ],
+   "fecho": "2 condutores → 31%; 0,31 × 400 = 124 mm². Erros típicos: usar 40% (160 mm²), que vale a partir de 3 condutores, ou 53% (212 mm²)."
+  },
+  {
+   "id": "ce17-g8",
+   "q": "ce17-q29",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual a fórmula do método dos lúmens?",
+     "opcoes": [
+      "Φ = E × A ÷ (u × d)",
+      "Φ = E × A × u × d",
+      "Φ = E × A ÷ d"
+     ],
+     "correta": 0,
+     "dica": "Os fatores são perdas: o fluxo instalado tem de ser maior que o útil.",
+     "explica": "Φ = E × A ÷ (u × d): divide-se pelo fator de utilização e pelo de depreciação."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale E × A (500 lux numa sala de 8 m × 10 m)?",
+     "valor": 40000,
+     "unidade": "lm",
+     "dica": "Área = 8 × 10; lux = lm/m².",
+     "explica": "A = 80 m²; 500 × 80 = 40.000 lm."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale u × d (0,5 e 0,8)?",
+     "valor": 0.4,
+     "dica": "Multiplique os dois fatores.",
+     "explica": "0,5 × 0,8 = 0,4."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o fluxo total a instalar?",
+     "valor": 100000,
+     "unidade": "lm",
+     "dica": "40.000 ÷ 0,4.",
+     "explica": "40.000 ÷ 0,4 = 100.000 lm."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Com luminárias de 5.000 lm, quantas no mínimo?",
+     "valor": 20,
+     "unidade": "luminárias",
+     "dica": "Fluxo total ÷ fluxo de cada luminária.",
+     "explica": "100.000 ÷ 5.000 = 20 luminárias."
+    }
+   ],
+   "fecho": "E × A = 40.000 lm; ÷ (0,5 × 0,8) = 100.000 lm; ÷ 5.000 = 20 luminárias. Erros típicos: ignorar os fatores (8) ou multiplicar por eles em vez de dividir."
+  }
+ ],
+ "vf": [
+  {
+   "id": "ce17-v1",
+   "afirmacao": "Em cozinha, copa, área de serviço e lavanderia, prevê-se no mínimo 1 tomada de uso geral a cada 3,5 m de perímetro ou fração.",
+   "certo": true,
+   "porque": "NBR 5410:2004, 9.5.2.2: áreas molhadas têm passo de 3,5 m de perímetro, e a fração conta como mais uma tomada."
+  },
+  {
+   "id": "ce17-v2",
+   "afirmacao": "Em sala e dormitório, prevê-se no mínimo 1 tomada de uso geral a cada 3,5 m de perímetro ou fração.",
+   "certo": false,
+   "porque": "Sala e dormitório: 1 tomada a cada 5 m de perímetro ou fração. O passo de 3,5 m é das áreas molhadas."
+  },
+  {
+   "id": "ce17-v3",
+   "afirmacao": "Na cozinha, como regra geral, as 3 primeiras tomadas de uso geral recebem 600 VA cada e as demais, 100 VA cada.",
+   "certo": true,
+   "porque": "Regra geral: 600 VA nas 3 primeiras e 100 VA nas excedentes. Se essas áreas somarem mais de 6 tomadas, admite-se 600 VA só nas 2 primeiras."
+  },
+  {
+   "id": "ce17-v4",
+   "afirmacao": "Uma sala com 16 m de perímetro exige no mínimo 3 tomadas de uso geral, pois a fração de 3,2 é desprezada.",
+   "certo": false,
+   "porque": "16 ÷ 5 = 3,2, e na tomada a fração conta: são 4 tomadas."
+  },
+  {
+   "id": "ce17-v5",
+   "afirmacao": "Na carga mínima de iluminação, acima dos primeiros 6 m² somam-se 60 VA para cada 4 m² inteiros.",
+   "certo": true,
+   "porque": "100 VA nos primeiros 6 m² + 60 VA por bloco inteiro de 4 m²; a fração de bloco não conta."
+  },
+  {
+   "id": "ce17-v6",
+   "afirmacao": "Um dormitório de 12 m² tem carga mínima de iluminação de 220 VA.",
+   "certo": false,
+   "porque": "12 − 6 = 6 m², só 1 bloco inteiro de 4 m²: 100 + 60 = 160 VA. Os 220 VA são de um cômodo de 14 m²."
+  },
+  {
+   "id": "ce17-v7",
+   "afirmacao": "Com P = 4 kW e Q = 3 kvar, a potência aparente é de 5 kVA e o fator de potência é 0,8.",
+   "certo": true,
+   "porque": "S = √(16 + 9) = 5 kVA; FP = P ÷ S = 4 ÷ 5 = 0,8 (triângulo 3-4-5)."
+  },
+  {
+   "id": "ce17-v8",
+   "afirmacao": "O fator de potência é a razão entre a potência reativa e a potência aparente.",
+   "certo": false,
+   "porque": "FP = P ÷ S, ativa sobre aparente. Q ÷ S é o seno do ângulo, ligado à parcela reativa."
+  },
+  {
+   "id": "ce17-v9",
+   "afirmacao": "Em circuito trifásico, a corrente vale I = P ÷ (√3 × V × FP), com V de linha (fase-fase).",
+   "certo": true,
+   "porque": "É a fórmula trifásica; no monofásico não entra o √3: I = P ÷ (V × FP)."
+  },
+  {
+   "id": "ce17-v10",
+   "afirmacao": "Para achar a potência que um motor absorve da rede, multiplica-se a potência útil (no eixo) pelo rendimento.",
+   "certo": false,
+   "porque": "Divide-se pelo rendimento: 1.760 W ÷ 0,8 = 2.200 W. A rede entrega mais do que o eixo devolve."
+  },
+  {
+   "id": "ce17-v11",
+   "afirmacao": "No esquema TN-C-S, depois que o PEN se separa em neutro e PE, os dois podem voltar a ser reunidos.",
+   "certo": false,
+   "porque": "Depois da separação, N e PE não voltam a se juntar; reuni-los faria a corrente de retorno circular pelo PE e pelas massas."
+  },
+  {
+   "id": "ce17-v12",
+   "afirmacao": "No esquema TT, as massas ficam ligadas a um eletrodo de aterramento independente do eletrodo da fonte.",
+   "certo": true,
+   "porque": "TT: fonte aterrada (1ª T) e massas em eletrodo próprio (2ª T). Na prática, o desligamento na falta depende do DR."
+  },
+  {
+   "id": "ce17-v13",
+   "afirmacao": "Na designação dos esquemas de aterramento, a primeira letra indica a situação das massas em relação à terra.",
+   "certo": false,
+   "porque": "A 1ª letra indica a alimentação (T aterrada, I isolada); a 2ª indica as massas (T eletrodo próprio, N ligadas ao neutro)."
+  },
+  {
+   "id": "ce17-v14",
+   "afirmacao": "No esquema IT, a primeira falta à terra não desliga a instalação, o que o torna indicado onde a continuidade é vital, como salas cirúrgicas.",
+   "certo": true,
+   "porque": "IT: fonte isolada da terra ou aterrada por impedância; a 1ª falta é apenas sinalizada, garantindo a continuidade."
+  },
+  {
+   "id": "ce17-v15",
+   "afirmacao": "Quando identificado por cor, o condutor neutro deve ser verde-amarelo.",
+   "certo": false,
+   "porque": "Neutro: azul-claro. Verde-amarelo (ou verde) é a cor do condutor de proteção, o PE (NBR 5410:2004, 6.1.5.3)."
+  },
+  {
+   "id": "ce17-v16",
+   "afirmacao": "Para fase de cobre de 50 mm², a seção mínima do condutor de proteção (PE) é de 25 mm².",
+   "certo": true,
+   "porque": "Fase acima de 35 mm²: PE mínimo igual à metade da fase, 50 ÷ 2 = 25 mm²."
+  },
+  {
+   "id": "ce17-v17",
+   "afirmacao": "Num circuito com fases de 25 mm², o PE mínimo deve ter a mesma seção das fases.",
+   "certo": false,
+   "porque": "Fase de 16 a 35 mm²: PE de 16 mm². PE igual à fase só vale para fase até 16 mm²."
+  },
+  {
+   "id": "ce17-v18",
+   "afirmacao": "Com 3 ou mais condutores, a taxa máxima de ocupação do eletroduto é de 40%.",
+   "certo": true,
+   "porque": "Taxas máximas: 53% com 1 condutor, 31% com 2 e 40% com 3 ou mais."
+  },
+  {
+   "id": "ce17-v19",
+   "afirmacao": "Com 2 condutores no eletroduto, a taxa máxima de ocupação é de 53%.",
+   "certo": false,
+   "porque": "Com 2 condutores a taxa é de 31%, a menor das três; 53% vale para 1 condutor."
+  },
+  {
+   "id": "ce17-v20",
+   "afirmacao": "A seção mínima de condutor de cobre é de 1,5 mm² em circuito de iluminação e de 2,5 mm² em circuito de tomadas.",
+   "certo": true,
+   "porque": "NBR 5410:2004 (Tabela 47): 1,5 mm² para iluminação e 2,5 mm² para força, categoria das tomadas."
+  },
+  {
+   "id": "ce17-v21",
+   "afirmacao": "Uma lâmpada comandada de 5 pontos exige 2 interruptores paralelos e 3 intermediários.",
+   "certo": true,
+   "porque": "Intermediários = pontos − 2 = 5 − 2 = 3, colocados entre os 2 paralelos das pontas."
+  },
+  {
+   "id": "ce17-v22",
+   "afirmacao": "No trecho entre dois interruptores paralelos (three-way) passam a fase e o neutro.",
+   "certo": false,
+   "porque": "Entre os paralelos passam 2 condutores de retorno; a fase chega ao 1º interruptor e o neutro vai direto à lâmpada."
+  },
+  {
+   "id": "ce17-v23",
+   "afirmacao": "No disjuntor termomagnético, o disparador térmico é o que atua quase de imediato no curto-circuito.",
+   "certo": false,
+   "porque": "O térmico atua na sobrecarga, com retardo; o magnético é o que atua quase de imediato no curto-circuito."
+  },
+  {
+   "id": "ce17-v24",
+   "afirmacao": "Pela NBR 5410:2004, o DR de 30 mA é obrigatório nos circuitos de garagens e de áreas externas.",
+   "certo": true,
+   "porque": "A lista do DR de 30 mA inclui banheiros, cozinhas, copas, lavanderias, áreas de serviço, garagens e áreas externas."
+  },
+  {
+   "id": "ce17-v25",
+   "afirmacao": "O SPDA externo é formado pelos subsistemas de captação, de descidas e de aterramento.",
+   "certo": true,
+   "porque": "Captação recebe o raio, descidas conduzem a corrente e aterramento a dispersa no solo; o SPDA interno faz a equipotencialização."
+  },
+  {
+   "id": "ce17-v26",
+   "afirmacao": "A NBR 5419 exige que a resistência de aterramento do SPDA não passe de 10 Ω.",
+   "certo": false,
+   "porque": "A norma não fixa valor de resistência de aterramento; o que garante a proteção é o arranjo do eletrodo (anel ou fundação)."
+  },
+  {
+   "id": "ce17-v27",
+   "afirmacao": "A classe de proteção do SPDA é definida pelo gerenciamento de risco, tratado na NBR 5419-2.",
+   "certo": true,
+   "porque": "A parte 2 da NBR 5419 calcula o risco, decide se a estrutura precisa de proteção e indica a classe do SPDA."
+  },
+  {
+   "id": "ce17-v28",
+   "afirmacao": "Condutor de aterramento de cobre enterrado sem proteção contra corrosão pode ter seção mínima de 16 mm².",
+   "certo": false,
+   "porque": "Sem proteção contra corrosão, o cobre enterrado exige 50 mm²; 16 mm² vale quando há proteção só contra corrosão (NBR 5410:2004, Tabela 52)."
+  }
+ ]
+}

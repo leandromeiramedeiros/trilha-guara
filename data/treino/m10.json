@@ -1,0 +1,809 @@
+{
+ "id": "m10",
+ "roteiros": [
+  {
+   "id": "m10-r1",
+   "titulo": "Média dada: valor que falta, entrou, saiu",
+   "reconhecer": "O enunciado dá uma média pronta e pede um valor: o que falta na lista, quem entrou, quem saiu ou o valor corrigido.",
+   "passos": [
+    "Escreva cada média como soma: soma = média × quantidade.",
+    "Conte de novo a quantidade: entrou um é n + 1; saiu um é n − 1; valor corrigido não muda n.",
+    "Subtraia as somas: soma exigida − conhecidos, soma nova − antiga, ou antiga − nova.",
+    "Teste o sentido: média subiu, quem entrou vale mais que a média antiga.",
+    "Releia a última linha: a banca costuma pedir outro valor ou uma diferença."
+   ],
+   "armadilha": "Subtrair as médias (a diferença das médias não é o valor de ninguém) ou multiplicar a média nova pela quantidade antiga.",
+   "exemplo": "m10-q15"
+  },
+  {
+   "id": "m10-r2",
+   "titulo": "Dois grupos juntados ou percentuais de bases diferentes",
+   "reconhecer": "Dois grupos de tamanhos diferentes, cada um com sua média ou seu percentual, e a pergunta é sobre os grupos juntos.",
+   "passos": [
+    "Anote, para cada grupo, o tamanho e a média (ou o percentual).",
+    "Calcule a soma de cada grupo: tamanho × média (ou a quantidade: percentual × total do grupo).",
+    "Some as somas e some os tamanhos.",
+    "Divida a soma total pelo total de elementos.",
+    "Confira: o resultado fica mais perto da média do grupo maior."
+   ],
+   "armadilha": "Tirar a média das médias (ou dos percentuais), que só vale quando os grupos têm o mesmo tamanho.",
+   "exemplo": "m10-q25"
+  },
+  {
+   "id": "m10-r3",
+   "titulo": "Gráfico de setores: parte, porcentagem e ângulo",
+   "reconhecer": "Gráfico de pizza ou setores: a banca dá a quantidade, a porcentagem ou o ângulo de uma fatia e pede outro desses três.",
+   "passos": [
+    "Ache o total somando todas as categorias, inclusive \"não responderam\".",
+    "Transforme o dado em fração do círculo: parte ÷ total ou ângulo ÷ 360°.",
+    "Simplifique a fração: 90° = 1/4, 60° = 1/6, 1% = 3,6°.",
+    "Aplique a fração ao que foi pedido: 360°, 100% ou o total.",
+    "Se a pergunta compara dois setores, divida um ângulo pelo outro, sem o total."
+   ],
+   "armadilha": "Ler o ângulo como quantidade ou porcentagem (54° não é 54%) e deixar \"não opinaram\" fora do total.",
+   "exemplo": "m10-q2"
+  },
+  {
+   "id": "m10-r4",
+   "titulo": "Variação percentual em tabela ou gráfico",
+   "reconhecer": "Valores de dois períodos (colunas, linhas, tabela) e a pergunta é aumento ou redução percentual; às vezes com quantidade e valor total.",
+   "passos": [
+    "Marque qual valor é o antigo: ele é a base.",
+    "Se a tabela dá quantidade e valor total, calcule o valor unitário de cada período.",
+    "Faça novo − antigo; o sinal diz se aumentou ou caiu.",
+    "Divida a diferença pelo valor antigo e passe para porcentagem."
+   ],
+   "armadilha": "Calcular a variação do valor total em vez da do valor unitário, ou dividir a diferença pelo valor novo.",
+   "exemplo": "m10-q12"
+  },
+  {
+   "id": "m10-r5",
+   "titulo": "Tabela de balanço com células vazias",
+   "reconhecer": "Tabela com estoque inicial, entradas, saídas e final por período, algumas células apagadas, e a pergunta combina duas delas.",
+   "passos": [
+    "Escreva a regra: final = inicial + entradas − saídas.",
+    "Comece pela linha que tem uma só célula vazia.",
+    "Leve o estoque final dessa linha para o inicial do período seguinte.",
+    "Resolva as outras linhas, uma incógnita por vez.",
+    "Releia a pergunta e combine as células pedidas."
+   ],
+   "armadilha": "Repetir o estoque inicial do primeiro período no seguinte, em vez de usar o final do período anterior.",
+   "exemplo": "m10-q32"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "m10-g1",
+   "q": "m10-q21",
+   "roteiro": "m10-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "Quantas obras ele deve vistoriar na sexta",
+      "A média de segunda a quinta",
+      "O total de obras da semana"
+     ],
+     "correta": 0,
+     "dica": "Leia a última frase do enunciado.",
+     "explica": "Pede o número de obras da sexta-feira para a média dos 5 dias ser 14."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é a primeira conta?",
+     "opcoes": [
+      "Soma exigida: 14 × 5",
+      "Média dos quatro dias conhecidos: 52 ÷ 4",
+      "Repetir a meta: 14 obras na sexta"
+     ],
+     "correta": 0,
+     "dica": "Média dada? Volte para a soma.",
+     "explica": "Com a média dada, a primeira conta é a soma que ela exige: média × quantidade de dias."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas obras os 5 dias precisam somar?",
+     "valor": 70,
+     "unidade": "obras",
+     "dica": "Multiplique a média pela quantidade de dias.",
+     "explica": "14 × 5 = 70 obras."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas obras ele já vistoriou de segunda a quinta?",
+     "valor": 52,
+     "unidade": "obras",
+     "dica": "Some em pares: 12 + 15 e 9 + 16.",
+     "explica": "12 + 15 = 27 e 9 + 16 = 25; 27 + 25 = 52 obras."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas obras ele deve vistoriar na sexta?",
+     "valor": 18,
+     "unidade": "obras",
+     "dica": "O que falta da soma exigida.",
+     "explica": "70 − 52 = 18 obras. Pelos desvios: −2, +1, −5, +2 somam −4; a sexta compensa: 14 + 4 = 18."
+    }
+   ],
+   "fecho": "Soma exigida 14 × 5 = 70, menos o que já foi feito (52): 18 obras. Quem responde 14 repete a meta; 13 é a média dos quatro dias conhecidos."
+  },
+  {
+   "id": "m10-g2",
+   "q": "m10-q15",
+   "roteiro": "m10-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Como achar o salário de quem entrou?",
+     "opcoes": [
+      "Soma depois − soma antes",
+      "Média nova − queda da média: 3.100 − 100",
+      "Média das duas médias"
+     ],
+     "correta": 0,
+     "dica": "Quem entrou é o que fez a soma crescer.",
+     "explica": "Quem entrou = soma nova − soma antiga. As médias não se subtraem."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Depois da contratação, por quanto se multiplica a média de R$ 3.100,00?",
+     "opcoes": [
+      "9",
+      "10",
+      "11"
+     ],
+     "correta": 1,
+     "dica": "Eram 9 e entrou mais um.",
+     "explica": "Entrou um: a quantidade passa a 9 + 1 = 10."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual era a soma dos salários antes, em reais?",
+     "valor": 28800,
+     "unidade": "reais",
+     "dica": "Média antiga × quantidade antiga.",
+     "explica": "9 × 3.200 = R$ 28.800,00."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a soma dos salários depois, em reais?",
+     "valor": 31000,
+     "unidade": "reais",
+     "dica": "Média nova × quantidade nova.",
+     "explica": "10 × 3.100 = R$ 31.000,00."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o salário do novo funcionário, em reais?",
+     "valor": 2200,
+     "unidade": "reais",
+     "dica": "Diferença entre as duas somas.",
+     "explica": "31.000 − 28.800 = R$ 2.200,00. A média caiu, então ele ganha menos que 3.200: coerente."
+    }
+   ],
+   "fecho": "Soma antes 9 × 3.200 = 28.800; soma depois 10 × 3.100 = 31.000; o novo ganha R$ 2.200,00. Quem subtrai a queda da média (3.100 − 100) marca R$ 3.000,00."
+  },
+  {
+   "id": "m10-g3",
+   "q": "m10-q22",
+   "roteiro": "m10-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Como achar o salário de quem saiu?",
+     "opcoes": [
+      "Soma antiga − soma nova",
+      "Soma nova − soma antiga",
+      "Média antiga + diferença das médias"
+     ],
+     "correta": 0,
+     "dica": "Quem saiu levou embora uma parte da soma.",
+     "explica": "Saiu alguém: soma antiga − soma nova."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "A média nova, R$ 2.400,00, multiplica qual quantidade?",
+     "opcoes": [
+      "7, os que ficaram",
+      "8, a equipe original"
+     ],
+     "correta": 0,
+     "dica": "A média nova é dos que ficaram.",
+     "explica": "Saiu um: 8 − 1 = 7. Multiplicar por 8 dá 19.200 e leva ao distrator de R$ 800,00."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual era a soma dos 8 salários, em reais?",
+     "valor": 20000,
+     "unidade": "reais",
+     "dica": "8 vezes a média antiga.",
+     "explica": "8 × 2.500 = R$ 20.000,00."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a soma dos 7 salários que ficaram, em reais?",
+     "valor": 16800,
+     "unidade": "reais",
+     "dica": "7 × 2.400: faça 7 × 24 e acrescente os zeros.",
+     "explica": "7 × 2.400 = R$ 16.800,00."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual era o salário do operário desligado, em reais?",
+     "valor": 3200,
+     "unidade": "reais",
+     "dica": "Soma antiga menos soma nova.",
+     "explica": "20.000 − 16.800 = R$ 3.200,00. A média caiu depois da saída, então ele ganhava mais que 2.500: confere."
+    }
+   ],
+   "fecho": "Soma dos 8: 20.000; soma dos 7: 16.800; saiu quem ganhava R$ 3.200,00. O erro típico é multiplicar a média nova por 8 e achar R$ 800,00."
+  },
+  {
+   "id": "m10-g4",
+   "q": "m10-q24",
+   "roteiro": "m10-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Ao corrigir o valor errado, o que muda?",
+     "opcoes": [
+      "Só a soma; continuam 10 caminhões",
+      "A soma e a quantidade de caminhões",
+      "Só a média, que ganha a diferença inteira"
+     ],
+     "correta": 0,
+     "dica": "Nenhum caminhão entrou nem saiu.",
+     "explica": "Na correção, a quantidade não muda; a soma muda pela diferença (certo − errado)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a soma registrada, com o erro?",
+     "valor": 78,
+     "unidade": "m³",
+     "dica": "Média × quantidade.",
+     "explica": "10 × 7,8 = 78 m³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto a soma deve aumentar com a correção?",
+     "valor": 2,
+     "unidade": "m³",
+     "dica": "Valor certo menos valor anotado.",
+     "explica": "8 − 6 = 2 m³ a mais."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a soma correta?",
+     "valor": 80,
+     "unidade": "m³",
+     "dica": "Soma registrada mais a diferença.",
+     "explica": "78 + 2 = 80 m³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o volume médio correto por caminhão?",
+     "valor": 8,
+     "unidade": "m³",
+     "dica": "Divida pela mesma quantidade de caminhões.",
+     "explica": "80 ÷ 10 = 8,0 m³. Atalho: 7,8 + 2 ÷ 10 = 7,8 + 0,2 = 8,0."
+    }
+   ],
+   "fecho": "A soma sobe 2 m³ e a quantidade continua 10: a média sobe 2 ÷ 10 = 0,2 e vai a 8,0 m³. Quem soma os 2 direto na média marca 9,8 m³."
+  },
+  {
+   "id": "m10-g5",
+   "q": "m10-q38",
+   "roteiro": "m10-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Por onde começar?",
+     "opcoes": [
+      "Transformar cada média em soma",
+      "Supor que a intermediária é igual à média, 300",
+      "Subtrair as médias: 320 − 300"
+     ],
+     "correta": 0,
+     "dica": "Média dada? Volte para a soma.",
+     "explica": "Cada média vira soma: 3 propostas com média 300 e 2 com média 320."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto somam as três propostas, em mil reais?",
+     "valor": 900,
+     "unidade": "mil reais",
+     "dica": "Média × quantidade.",
+     "explica": "3 × 300 = R$ 900 mil."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto somam as duas mais caras, em mil reais?",
+     "valor": 640,
+     "unidade": "mil reais",
+     "dica": "Média delas × 2.",
+     "explica": "2 × 320 = R$ 640 mil."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a proposta mais barata, em mil reais?",
+     "valor": 260,
+     "unidade": "mil reais",
+     "dica": "É o que sobra da soma das três.",
+     "explica": "900 − 640 = R$ 260 mil."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a proposta mais cara, em mil reais?",
+     "valor": 350,
+     "unidade": "mil reais",
+     "dica": "Use a diferença entre a mais cara e a mais barata.",
+     "explica": "260 + 90 = R$ 350 mil."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a proposta intermediária, em mil reais?",
+     "valor": 290,
+     "unidade": "mil reais",
+     "dica": "Tire a mais cara da soma das duas mais caras.",
+     "explica": "640 − 350 = R$ 290 mil. Conferência: 260 + 290 + 350 = 900."
+    }
+   ],
+   "fecho": "Somas 900 e 640 dão a mais barata (260); com a diferença de 90, a mais cara é 350; a intermediária é 640 − 350 = R$ 290 mil. Quem para antes marca 260 ou 350."
+  },
+  {
+   "id": "m10-g6",
+   "q": "m10-q25",
+   "roteiro": "m10-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é a montagem certa?",
+     "opcoes": [
+      "(20 × 9.000 + 30 × 4.000) ÷ 50",
+      "(9.000 + 4.000) ÷ 2",
+      "(20 × 4.000 + 30 × 9.000) ÷ 50"
+     ],
+     "correta": 0,
+     "dica": "Os grupos têm tamanhos diferentes.",
+     "explica": "Grupos de tamanhos diferentes: soma das somas ÷ total de pessoas. A média das médias dá 6.500; trocar os pesos dá 7.000."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto somam os salários dos engenheiros, em reais?",
+     "valor": 180000,
+     "unidade": "reais",
+     "dica": "Quantidade de engenheiros × salário médio.",
+     "explica": "20 × 9.000 = R$ 180.000,00."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto somam os salários dos técnicos, em reais?",
+     "valor": 120000,
+     "unidade": "reais",
+     "dica": "Quantidade de técnicos × salário médio.",
+     "explica": "30 × 4.000 = R$ 120.000,00."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o salário médio dos 50 servidores, em reais?",
+     "valor": 6000,
+     "unidade": "reais",
+     "dica": "Soma geral ÷ total de servidores.",
+     "explica": "180.000 + 120.000 = 300.000; 300.000 ÷ 50 = R$ 6.000,00. Fica perto de 4.000 porque os técnicos são maioria."
+    }
+   ],
+   "fecho": "Some as somas (300.000) e divida pelos 50 servidores: R$ 6.000,00. A média das médias, R$ 6.500,00, é a armadilha: só valeria com grupos do mesmo tamanho."
+  },
+  {
+   "id": "m10-g7",
+   "q": "m10-q33",
+   "roteiro": "m10-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Como juntar os dois percentuais?",
+     "opcoes": [
+      "Voltar às quantidades de obras irregulares",
+      "Tirar a média: (40 + 25) ÷ 2",
+      "Somar: 40 + 25"
+     ],
+     "correta": 0,
+     "dica": "As regiões têm totais diferentes de obras.",
+     "explica": "Percentuais de totais diferentes não se somam nem aceitam média simples: volte às quantidades."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas obras irregulares havia no norte?",
+     "valor": 24,
+     "unidade": "obras",
+     "dica": "40% de 60.",
+     "explica": "10% de 60 = 6; 40% = 4 × 6 = 24 obras."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas obras irregulares havia no sul?",
+     "valor": 35,
+     "unidade": "obras",
+     "dica": "25% é um quarto.",
+     "explica": "25% de 140 = 140 ÷ 4 = 35 obras."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas obras irregulares nas duas regiões juntas?",
+     "valor": 59,
+     "unidade": "obras",
+     "dica": "Some as duas quantidades.",
+     "explica": "24 + 35 = 59 obras irregulares."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas obras foram fiscalizadas ao todo?",
+     "valor": 200,
+     "unidade": "obras",
+     "dica": "Some os totais das regiões.",
+     "explica": "60 + 140 = 200 obras."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a porcentagem de obras irregulares nas duas regiões?",
+     "valor": 29.5,
+     "unidade": "%",
+     "dica": "Divida por 2 o que está sobre 200: fica sobre 100.",
+     "explica": "59 ÷ 200 = 29,5 ÷ 100 = 29,5%. Fica mais perto de 25% porque o sul tem mais obras."
+    }
+   ],
+   "fecho": "Volte às quantidades: 24 + 35 = 59 irregulares em 200 obras, ou 29,5%. A média simples dos percentuais (32,5%) ignora o tamanho de cada região."
+  },
+  {
+   "id": "m10-g8",
+   "q": "m10-q2",
+   "roteiro": "m10-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é o total que o círculo inteiro representa?",
+     "opcoes": [
+      "200: a favor, contra e não opinaram",
+      "160: só quem opinou",
+      "100: os moradores a favor"
+     ],
+     "correta": 0,
+     "dica": "O gráfico tem as três categorias.",
+     "explica": "O total inclui todas as categorias: 100 + 60 + 40 = 200. Tirar os 40 leva ao distrator de 225°."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Que porcentagem do total está a favor?",
+     "valor": 50,
+     "unidade": "%",
+     "dica": "100 em 200.",
+     "explica": "100 ÷ 200 = 1/2 = 50%."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto mede o setor dos moradores a favor?",
+     "valor": 180,
+     "unidade": "°",
+     "dica": "Metade do círculo.",
+     "explica": "50% de 360° = 180°."
+    }
+   ],
+   "fecho": "Total com todas as categorias (200), fatia a favor 1/2, ângulo 180°. Quem deixa os 40 sem opinião de fora divide 100 por 160 e marca 225°."
+  },
+  {
+   "id": "m10-g9",
+   "q": "m10-q28",
+   "roteiro": "m10-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é a montagem?",
+     "opcoes": [
+      "(135 ÷ 360) × 480",
+      "135 vistorias: cada grau é uma vistoria",
+      "(135 ÷ 100) × 480"
+     ],
+     "correta": 0,
+     "dica": "O círculo inteiro, 360°, representa as 480 vistorias.",
+     "explica": "Do ângulo para a quantidade: parte = (ângulo ÷ 360°) × total."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Que fração do círculo é 135°?",
+     "opcoes": [
+      "3/8",
+      "1/3",
+      "1/2"
+     ],
+     "correta": 0,
+     "dica": "Divida 135 e 360 por 45.",
+     "explica": "135 = 3 × 45 e 360 = 8 × 45: 135° = 3/8. Arredondar para 1/3 leva a 160."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale 1/8 das 480 vistorias?",
+     "valor": 60,
+     "unidade": "vistorias",
+     "dica": "Divida 480 por 8.",
+     "explica": "480 ÷ 8 = 60 vistorias."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas vistorias tiveram autuação?",
+     "valor": 180,
+     "unidade": "vistorias",
+     "dica": "Você quer 3 oitavos.",
+     "explica": "3 × 60 = 180 vistorias. Conferência: 37,5 × 3,6° = 135°."
+    }
+   ],
+   "fecho": "135° = 3/8 do círculo; 3/8 de 480 = 3 × 60 = 180 vistorias. Quem lê o ângulo como quantidade marca 135."
+  },
+  {
+   "id": "m10-g10",
+   "q": "m10-q3",
+   "roteiro": "m10-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "A diferença entre materiais e mão de obra",
+      "O valor destinado a materiais",
+      "A soma dos dois setores"
+     ],
+     "correta": 0,
+     "dica": "Leia a última frase.",
+     "explica": "Pede a diferença entre os dois valores. Os valores de cada setor são só passos do caminho."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a diferença entre os dois ângulos?",
+     "valor": 60,
+     "unidade": "°",
+     "dica": "Ângulos são proporcionais aos valores: subtraia antes, converta uma vez.",
+     "explica": "150° − 90° = 60°."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Que parte do círculo são 60°?",
+     "opcoes": [
+      "1/6",
+      "1/3",
+      "60%"
+     ],
+     "correta": 0,
+     "dica": "Quantas vezes 60 cabe em 360?",
+     "explica": "360 ÷ 60 = 6: 60° é 1/6 do círculo."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a diferença entre os valores, em reais?",
+     "valor": 120000,
+     "unidade": "reais",
+     "dica": "1/6 do orçamento.",
+     "explica": "720.000 ÷ 6 = R$ 120.000,00. Pelo caminho longo: 300.000 − 180.000 = 120.000."
+    }
+   ],
+   "fecho": "Subtraia os ângulos (60°), converta uma vez (1/6) e aplique ao orçamento: R$ 120.000,00. Quem trata 60° como 60 mil reais marca R$ 60.000,00."
+  },
+  {
+   "id": "m10-g11",
+   "q": "m10-q12",
+   "roteiro": "m10-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual variação a questão pede?",
+     "opcoes": [
+      "Do preço por tonelada",
+      "Do valor total gasto",
+      "Da quantidade comprada"
+     ],
+     "correta": 0,
+     "dica": "Releia: \"o preço por tonelada\".",
+     "explica": "Pede o preço por tonelada: calcule o valor unitário de cada ano antes de comparar."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual era o preço por tonelada em 2025, em reais?",
+     "valor": 400,
+     "unidade": "reais/t",
+     "dica": "Valor total ÷ quantidade.",
+     "explica": "60.000 ÷ 150 = R$ 400,00 por tonelada."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o preço por tonelada em 2026, em reais?",
+     "valor": 440,
+     "unidade": "reais/t",
+     "dica": "79.200 ÷ 180: corte um zero e divida 7.920 por 18.",
+     "explica": "79.200 ÷ 180 = R$ 440,00 por tonelada. Conferência: 180 × 440 = 79.200."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto o preço por tonelada subiu, em reais?",
+     "valor": 40,
+     "unidade": "reais",
+     "dica": "Novo menos antigo.",
+     "explica": "440 − 400 = R$ 40,00 a mais por tonelada."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual foi a variação do preço por tonelada?",
+     "opcoes": [
+      "aumento de 10%",
+      "aumento de 32%",
+      "aumento de 40%"
+     ],
+     "correta": 0,
+     "dica": "Divida a diferença pelo preço antigo.",
+     "explica": "40 ÷ 400 = 0,10 = 10%. 32% é a variação do total; 40% lê os R$ 40,00 como porcentagem."
+    }
+   ],
+   "fecho": "Preço unitário 400 → 440, aumento de 40 sobre a base 400: 10%. A armadilha preferida é a variação do total (60.000 → 79.200), 32%."
+  },
+  {
+   "id": "m10-g12",
+   "q": "m10-q32",
+   "roteiro": "m10-r5",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "Saídas de março − entradas de fevereiro",
+      "Estoque final de janeiro",
+      "Saídas de março"
+     ],
+     "correta": 0,
+     "dica": "Leia a última frase.",
+     "explica": "Pede a diferença entre duas células: saídas de março menos entradas de fevereiro."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o estoque final de janeiro?",
+     "valor": 140,
+     "unidade": "sacos",
+     "dica": "Inicial + entradas − saídas.",
+     "explica": "120 + 300 − 280 = 140 sacos."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é o estoque inicial de fevereiro?",
+     "opcoes": [
+      "140, o final de janeiro",
+      "120, o mesmo inicial de janeiro",
+      "Zero, pois a célula está apagada"
+     ],
+     "correta": 0,
+     "dica": "O final de um mês passa para o mês seguinte.",
+     "explica": "O estoque final de janeiro (140) é o inicial de fevereiro. Usar 120 leva ao distrator 100."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos sacos entraram em fevereiro?",
+     "valor": 300,
+     "unidade": "sacos",
+     "dica": "140 + entradas − 350 = 90.",
+     "explica": "Entradas = 90 + 350 − 140 = 300 sacos."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos sacos saíram em março?",
+     "valor": 420,
+     "unidade": "sacos",
+     "dica": "90 + 400 − saídas = 70.",
+     "explica": "Saídas = 90 + 400 − 70 = 420 sacos."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a diferença pedida?",
+     "valor": 120,
+     "unidade": "sacos",
+     "dica": "Saídas de março menos entradas de fevereiro.",
+     "explica": "420 − 300 = 120 sacos."
+    }
+   ],
+   "fecho": "Janeiro fecha em 140, que abre fevereiro; entradas de fevereiro 300, saídas de março 420; diferença 120. Repetir o inicial 120 em fevereiro leva a 100."
+  }
+ ],
+ "vf": [
+  {
+   "id": "m10-v1",
+   "afirmacao": "Se a média de 5 valores é 30, a soma desses 5 valores é 150.",
+   "certo": true,
+   "porque": "Soma = média × quantidade: 5 × 30 = 150."
+  },
+  {
+   "id": "m10-v2",
+   "afirmacao": "Num grupo de 6 pessoas com média 40, entrou mais uma: a soma nova é a média nova multiplicada por 6.",
+   "certo": false,
+   "porque": "Entrou um, a quantidade passa a 7 (n + 1): a soma nova é 7 × a média nova."
+  },
+  {
+   "id": "m10-v3",
+   "afirmacao": "Se a média de um grupo subiu com a entrada de um elemento, esse elemento vale mais que a média antiga.",
+   "certo": true,
+   "porque": "Média subiu → quem entrou vale mais que a média antiga; se a média caiu, vale menos."
+  },
+  {
+   "id": "m10-v4",
+   "afirmacao": "Se a média de 5 valores caiu quando um deles foi retirado, o valor retirado era menor que a média antiga.",
+   "certo": false,
+   "porque": "Era maior: 5 valores com média 20 somam 100; os 4 restantes, com média 18, somam 72; saiu 28, mais que 20."
+  },
+  {
+   "id": "m10-v5",
+   "afirmacao": "Juntando 20 operários com média de 9 peças e 5 operários com média de 4 peças, a média geral é 6,5 peças.",
+   "certo": false,
+   "porque": "Somas: 180 + 20 = 200 peças em 25 operários, média 8. O 6,5 é a média das médias, que só vale com grupos do mesmo tamanho."
+  },
+  {
+   "id": "m10-v6",
+   "afirmacao": "Quando dois grupos de tamanhos diferentes e médias diferentes são juntados, a média geral fica mais perto da média do grupo maior.",
+   "certo": true,
+   "porque": "A média geral é a soma das somas ÷ total de elementos, e o grupo maior pesa mais nessa soma."
+  },
+  {
+   "id": "m10-v7",
+   "afirmacao": "A média de 5 notas era 6, mas uma nota lançada como 3 era 8. Corrigido o erro, a média passa a 11.",
+   "certo": false,
+   "porque": "A média muda a diferença ÷ quantidade: 6 + 5 ÷ 5 = 7. O 11 soma a diferença direto na média."
+  },
+  {
+   "id": "m10-v8",
+   "afirmacao": "Os valores 40, 50, 0 e 70 têm média 40, porque o zero também conta na quantidade.",
+   "certo": true,
+   "porque": "O zero não muda a soma, mas entra na contagem: 160 ÷ 4 = 40."
+  },
+  {
+   "id": "m10-v9",
+   "afirmacao": "Num gráfico de setores, uma categoria com 10% do total ocupa um setor de 36°.",
+   "certo": true,
+   "porque": "Total = 100% = 360°, então 10% = 36° e 1% = 3,6°."
+  },
+  {
+   "id": "m10-v10",
+   "afirmacao": "Num gráfico de setores, um setor de 54° representa 54% do total.",
+   "certo": false,
+   "porque": "1% do círculo vale 3,6°: 54 ÷ 3,6 = 15%."
+  },
+  {
+   "id": "m10-v11",
+   "afirmacao": "Para calcular os ângulos de um gráfico de setores, a categoria \"não responderam\" fica fora do total.",
+   "certo": false,
+   "porque": "O total inclui todas as categorias, também \"não responderam\". Ex.: 100, 60 e 40 somam 200, e 60 em 200 dá 108°."
+  },
+  {
+   "id": "m10-v12",
+   "afirmacao": "Se um setor mede 90° e outro mede 60°, a quantidade do segundo é 2/3 da do primeiro, mesmo sem saber o total.",
+   "certo": true,
+   "porque": "Ângulos e quantidades são proporcionais: 60 ÷ 90 = 2/3."
+  },
+  {
+   "id": "m10-v13",
+   "afirmacao": "Na variação percentual entre dois períodos, a diferença entre os valores é dividida pelo valor novo.",
+   "certo": false,
+   "porque": "A base é o valor antigo: (novo − antigo) ÷ antigo. De 80 para 100: 20 ÷ 80 = 25%."
+  },
+  {
+   "id": "m10-v14",
+   "afirmacao": "Com quantidade e valor total de dois anos na tabela, a variação do preço se calcula pelos valores unitários, não pelos totais.",
+   "certo": true,
+   "porque": "Valor unitário = total ÷ quantidade: 4.000 ÷ 200 = 20 e 4.500 ÷ 250 = 18, redução de 10%, embora o total tenha subido."
+  },
+  {
+   "id": "m10-v15",
+   "afirmacao": "Numa tabela de balanço de estoque, o estoque final é o inicial mais as saídas menos as entradas.",
+   "certo": false,
+   "porque": "Final = inicial + entradas − saídas, e o final de um período é o inicial do seguinte."
+  },
+  {
+   "id": "m10-v16",
+   "afirmacao": "Se na terça 25% das fiscalizações acharam irregularidade, então 3 em cada 4 fiscalizações da terça não acharam.",
+   "certo": true,
+   "porque": "25% acharam, logo 75% não acharam, e 75% = 3/4, qualquer que seja o número de fiscalizações do dia."
+  }
+ ]
+}

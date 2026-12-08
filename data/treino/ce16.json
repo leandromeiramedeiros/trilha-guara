@@ -1,0 +1,646 @@
+{
+ "id": "ce16",
+ "roteiros": [
+  {
+   "id": "ce16-r1",
+   "titulo": "Empolamento: corte, solto e viagens",
+   "reconhecer": "Volume \"no corte\" ou \"no terreno\", volume \"solto\" ou \"na caçamba\", empolamento em %, relação 0,80, caminhões de tantos m³.",
+   "passos": [
+    "Escreva ao lado de cada volume dado o estado dele: corte ou solto.",
+    "Escreva o que a questão pede e em que estado: corte, solto ou viagens.",
+    "Vá do corte ao solto multiplicando por (1 + E); volte dividindo por (1 + E).",
+    "Se der a relação corte ÷ solto (ex.: 0,80), multiplique o solto por ela para achar o corte.",
+    "Para viagens, divida o volume SOLTO pela caçamba.",
+    "Confira: o solto tem de ser maior que o corte."
+   ],
+   "armadilha": "Multiplicar por (1 − E) para voltar do solto ao corte, ou dividir o volume no corte pela caçamba, esquecendo o empolamento.",
+   "exemplo": "ce16-q2"
+  },
+  {
+   "id": "ce16-r2",
+   "titulo": "Corte, solto e compactado pelas massas específicas",
+   "reconhecer": "Três massas específicas (corte, solto, compactado) e um volume em um dos estados; pede outro volume, o empolamento ou o fator de contração.",
+   "passos": [
+    "Transforme o volume dado em massa: volume × γ do estado em que ele está.",
+    "Divida essa massa pelo γ do estado pedido: o resultado é o volume nesse estado.",
+    "Para o empolamento, faça γ corte ÷ γ solto − 1.",
+    "Confira: γ maior, volume menor (compactado &lt; corte &lt; solto em volume)."
+   ],
+   "armadilha": "Aplicar o empolamento direto sobre o volume compactado, pulando a contração, ou multiplicar por γ quando era para dividir.",
+   "exemplo": "ce16-q5"
+  },
+  {
+   "id": "ce16-r3",
+   "titulo": "Volumes: platô, seções e diagrama de massas",
+   "reconhecer": "Área em planta e cotas; duas seções e a distância entre elas; ou diagrama de massas com escalas e preço por m³·km.",
+   "passos": [
+    "Platô: multiplique a área em planta pela diferença de cotas.",
+    "Seções: some as duas áreas, divida por 2 e multiplique pela distância.",
+    "Diagrama: converta 1 cm² em m³·m (escala vertical × escala horizontal).",
+    "Multiplique pela área medida, passe de m³·m para m³·km (÷ 1.000) e multiplique pelo preço.",
+    "Se pedir caminhão, aplique o empolamento só no fim."
+   ],
+   "armadilha": "Somar as áreas e esquecer o ÷ 2; no diagrama, esquecer de converter metros em quilômetros.",
+   "exemplo": "ce16-q6"
+  },
+  {
+   "id": "ce16-r4",
+   "titulo": "Empuxo ativo de Rankine",
+   "reconhecer": "Muro de paramento vertical liso, solo seco com γ e φ, altura H; pede empuxo por metro e o ponto de aplicação.",
+   "passos": [
+    "Decida o estado: solo empurrando o muro que cede é ativo, use Ka.",
+    "Calcule Ka = tg²(45° − φ/2); com φ = 30°, Ka = 1/3.",
+    "Calcule a pressão na base: Ka · γ · H.",
+    "Faça a área do triângulo: ½ × pressão na base × H.",
+    "Ponha a resultante a H/3 da base; sobrecarga q soma Ka · q · H, a H/2."
+   ],
+   "armadilha": "Esquecer o ½ ou o Ka, usar Kp = 3, ou pôr a resultante a H/2 como se o diagrama fosse retangular.",
+   "exemplo": "ce16-q15"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "ce16-g1",
+   "q": "ce16-q1",
+   "roteiro": "ce16-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Em que estado está o volume que a questão pede?",
+     "opcoes": [
+      "No corte (terreno natural)",
+      "Solto (transportado)",
+      "Compactado"
+     ],
+     "correta": 1,
+     "dica": "Releia o fim do enunciado: \"volume ... a ser transportado\".",
+     "explica": "Pede o volume solto: é o que ocupa as caçambas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a área em planta do platô?",
+     "valor": 800,
+     "unidade": "m²",
+     "dica": "Multiplique os dois lados do retângulo.",
+     "explica": "40 × 20 = 800 m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o volume no corte (estado natural)?",
+     "valor": 800,
+     "unidade": "m³",
+     "dica": "Altura de corte = cota do terreno − cota do platô.",
+     "explica": "101,00 − 100,00 = 1,0 m. Volume = 800 × 1,0 = 800 m³, medido no corte."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como passar do volume no corte para o solto, com E = 25%?",
+     "opcoes": [
+      "800 × 1,25",
+      "800 × 0,75",
+      "800 × 0,80",
+      "800 + 25"
+     ],
+     "correta": 0,
+     "dica": "Escavado, o solo incha.",
+     "explica": "Corte → solto: × (1 + E) = × 1,25. Multiplicar por 0,75 ou 0,80 encolhe o solo; somar 25 trata a porcentagem como m³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o volume solto a transportar?",
+     "valor": 1000,
+     "unidade": "m³",
+     "dica": "Um quarto de 800 é 200.",
+     "explica": "800 × 1,25 = 800 + 200 = 1.000 m³."
+    }
+   ],
+   "fecho": "Área × altura dá o volume no corte (800 m³); o transporte usa solto: 800 × 1,25 = 1.000 m³. O erro típico é multiplicar por (1 − E) e marcar 600."
+  },
+  {
+   "id": "ce16-g2",
+   "q": "ce16-q2",
+   "roteiro": "ce16-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "A caçamba de 10 m³ é medida em qual estado do solo?",
+     "opcoes": [
+      "Solto",
+      "No corte",
+      "Compactado"
+     ],
+     "correta": 0,
+     "dica": "O enunciado diz \"10 m³ de material...\". Leia até o fim.",
+     "explica": "Caçamba leva material solto. Então os 1.500 m³ do corte precisam virar volume solto antes de dividir."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual conta dá o volume solto?",
+     "opcoes": [
+      "1.500 × 1,20",
+      "1.500 × 0,80",
+      "1.500 ÷ 0,80",
+      "1.500 ÷ 1,20"
+     ],
+     "correta": 0,
+     "dica": "Do corte para o solto, o volume aumenta 20%.",
+     "explica": "V solto = V corte × (1 + E) = 1.500 × 1,20. Dividir por 1,20 é o caminho de volta; × 0,80 aplica (1 − E)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o volume solto?",
+     "valor": 1800,
+     "unidade": "m³",
+     "dica": "20% de 1.500 é 300.",
+     "explica": "1.500 × 1,20 = 1.500 + 300 = 1.800 m³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas viagens, no mínimo?",
+     "valor": 180,
+     "unidade": "viagens",
+     "dica": "Volume solto ÷ capacidade da caçamba.",
+     "explica": "1.800 ÷ 10 = 180 viagens."
+    }
+   ],
+   "fecho": "Converta o corte em solto (1.500 × 1,20 = 1.800 m³) e só então divida pela caçamba: 180 viagens. Quem divide 1.500 direto marca 150."
+  },
+  {
+   "id": "ce16-g3",
+   "q": "ce16-q3",
+   "roteiro": "ce16-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Os 1.500 m³ recebidos estão em qual estado?",
+     "opcoes": [
+      "Solto",
+      "No corte",
+      "Compactado"
+     ],
+     "correta": 0,
+     "dica": "Onde eles foram medidos?",
+     "explica": "Foram medidos nas caçambas: volume solto."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "E o que a questão pede?",
+     "opcoes": [
+      "Volume no corte de origem",
+      "Volume solto",
+      "Empolamento"
+     ],
+     "correta": 0,
+     "dica": "\"Volume que esse material ocupava...\"",
+     "explica": "Pede o volume no corte: o caminho é de volta, do solto para o corte."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "A relação V corte ÷ V solto é 0,80. Qual conta dá o corte?",
+     "opcoes": [
+      "1.500 × 0,80",
+      "1.500 ÷ 0,80",
+      "1.500 × 0,75"
+     ],
+     "correta": 0,
+     "dica": "Isole V corte na relação dada.",
+     "explica": "V corte = V solto × 0,80. Dividir por 0,80 é a conta de ida; × 0,75 vem de achar E = 25% e aplicar (1 − E)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual era o volume no corte?",
+     "valor": 1200,
+     "unidade": "m³",
+     "dica": "0,8 × 1.500 = 8 × 150.",
+     "explica": "1.500 × 0,80 = 1.200 m³. Conferência: 0,80 → E = 25%, e 1.200 × 1,25 = 1.500 m³ soltos."
+    }
+   ],
+   "fecho": "Marque o estado de cada volume: o dado é solto, o pedido é corte. Corte = solto × 0,80 = 1.200 m³. Dividir por 0,80 (1.875) inverte o sentido."
+  },
+  {
+   "id": "ce16-g4",
+   "q": "ce16-q4",
+   "roteiro": "ce16-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual volume está no corte e qual está solto?",
+     "opcoes": [
+      "Corte 400 m³; solto 520 m³",
+      "Corte 520 m³; solto 400 m³"
+     ],
+     "correta": 0,
+     "dica": "Escavado, o solo aumenta de volume.",
+     "explica": "Os 400 m³ foram medidos no corte; depois de escavados, ocupam 520 m³ soltos."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual foi o aumento de volume?",
+     "valor": 120,
+     "unidade": "m³",
+     "dica": "Solto menos corte.",
+     "explica": "520 − 400 = 120 m³."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Por qual volume dividir o aumento para achar o empolamento?",
+     "opcoes": [
+      "Pelo volume no corte, 400",
+      "Pelo volume solto, 520",
+      "Por 1.000"
+     ],
+     "correta": 0,
+     "dica": "O empolamento é medido em relação ao estado natural.",
+     "explica": "E = aumento ÷ V corte. Dividir por 520 dá 23%, a base errada."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o empolamento?",
+     "valor": 30,
+     "unidade": "%",
+     "dica": "120 ÷ 400 = 12 ÷ 40.",
+     "explica": "120 ÷ 400 = 0,30 = 30%. Equivale a 520 ÷ 400 − 1 = 1,30 − 1."
+    }
+   ],
+   "fecho": "E = (solto − corte) ÷ corte = 120 ÷ 400 = 30%. Os distratores dividem pela base errada (23%), invertem a razão (77%) ou esquecem de subtrair 1 (130%)."
+  },
+  {
+   "id": "ce16-g5",
+   "q": "ce16-q5",
+   "roteiro": "ce16-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que se conserva entre jazida, caminhão e aterro?",
+     "opcoes": [
+      "A massa",
+      "O volume",
+      "A massa específica"
+     ],
+     "correta": 0,
+     "dica": "Uma tonelada continua uma tonelada.",
+     "explica": "A massa não muda; só o volume. Por isso a ponte entre os estados é a massa."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a massa de solo do aterro de 900 m³ compactados?",
+     "valor": 1800,
+     "unidade": "t",
+     "dica": "Volume compactado × γ compactado.",
+     "explica": "900 × 2,0 = 1.800 t."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual conta dá o volume solto?",
+     "opcoes": [
+      "1.800 ÷ 1,5",
+      "1.800 ÷ 1,8",
+      "1.800 × 1,5",
+      "900 × 1,20"
+     ],
+     "correta": 0,
+     "dica": "Massa ÷ γ do estado pedido.",
+     "explica": "V solto = massa ÷ γ solto. ÷ 1,8 dá o volume no corte; 900 × 1,20 aplica o empolamento sobre o compactado, sem a contração."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o volume solto a transportar?",
+     "valor": 1200,
+     "unidade": "m³",
+     "dica": "1.800 ÷ 1,5 = 18.000 ÷ 15.",
+     "explica": "1.800 ÷ 1,5 = 1.200 m³. Conferência: no corte, 1.800 ÷ 1,8 = 1.000 m³; 1.000 × 1,20 = 1.200."
+    }
+   ],
+   "fecho": "Passe tudo por massa: 900 × 2,0 = 1.800 t; 1.800 ÷ 1,5 = 1.200 m³ soltos. O erro típico é aplicar 20% direto sobre os 900 m³ e marcar 1.080."
+  },
+  {
+   "id": "ce16-g6",
+   "q": "ce16-q6",
+   "roteiro": "ce16-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual montagem é a do método das áreas médias?",
+     "opcoes": [
+      "(30 + 50) ÷ 2 × 20",
+      "(30 + 50) × 20",
+      "(50 − 30) × 20",
+      "50 × 20"
+     ],
+     "correta": 0,
+     "dica": "O nome do método já diz: média das áreas.",
+     "explica": "V = (A₁ + A₂) ÷ 2 × d. Somar sem dividir dobra o volume; a diferença das áreas não é a média."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a área média?",
+     "valor": 40,
+     "unidade": "m²",
+     "dica": "Some e divida por 2.",
+     "explica": "(30 + 50) ÷ 2 = 80 ÷ 2 = 40 m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o volume de corte entre as seções?",
+     "valor": 800,
+     "unidade": "m³",
+     "dica": "Área média × distância.",
+     "explica": "40 × 20 = 800 m³. Fica entre 30 × 20 = 600 e 50 × 20 = 1.000, como deve."
+    }
+   ],
+   "fecho": "Média das áreas vezes a distância: (30 + 50) ÷ 2 × 20 = 800 m³. Quem esquece o ÷ 2 marca 1.600."
+  },
+  {
+   "id": "ce16-g7",
+   "q": "ce16-q8",
+   "roteiro": "ce16-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que mede a área entre a curva e a linha de compensação?",
+     "opcoes": [
+      "O momento de transporte (volume × distância)",
+      "O volume de bota-fora",
+      "O volume de corte do trecho"
+     ],
+     "correta": 0,
+     "dica": "Ordenada é volume, abscissa é distância.",
+     "explica": "Área = volume × distância = momento de transporte."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale 1 cm² do desenho, em m³·m?",
+     "valor": 100000,
+     "unidade": "m³·m",
+     "dica": "Escala vertical × escala horizontal.",
+     "explica": "1.000 m³ × 100 m = 100.000 m³·m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o momento de transporte, em m³·m?",
+     "valor": 1200000,
+     "unidade": "m³·m",
+     "dica": "Área medida × valor de cada cm².",
+     "explica": "12 × 100.000 = 1.200.000 m³·m."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "O preço é por m³·km. O que fazer com 1.200.000 m³·m?",
+     "opcoes": [
+      "Dividir por 1.000: 1.200 m³·km",
+      "Multiplicar direto pelo preço",
+      "Dividir por 6.000 m³ e multiplicar pelo preço"
+     ],
+     "correta": 0,
+     "dica": "1 km = 1.000 m.",
+     "explica": "1.200.000 ÷ 1.000 = 1.200 m³·km. Multiplicar direto dá R$ 6.000.000,00."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o custo de transporte do trecho?",
+     "valor": 6000,
+     "unidade": "R$",
+     "dica": "Momento em m³·km × R$ 5,00.",
+     "explica": "1.200 × 5,00 = R$ 6.000,00. Conferência: DMT = 1.200.000 ÷ 6.000 = 200 m; 6.000 × 0,2 × 5 = 6.000."
+    }
+   ],
+   "fecho": "Cada cm² vale 1.000 × 100 = 100.000 m³·m; 12 cm² dão 1.200 m³·km; × R$ 5,00 = R$ 6.000,00. O erro típico é não passar metros para km."
+  },
+  {
+   "id": "ce16-g8",
+   "q": "ce16-q15",
+   "roteiro": "ce16-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O solo empurra o muro. Qual coeficiente de Rankine usar?",
+     "opcoes": [
+      "Ka = tg²(45° − φ/2)",
+      "Kp = tg²(45° + φ/2)",
+      "Nenhum: ½ · γ · H²"
+     ],
+     "correta": 0,
+     "dica": "Muro que arrima solo e cede um pouco: estado ativo.",
+     "explica": "Empuxo ativo usa Ka. Kp é do passivo (muro empurrado contra o solo); sem coeficiente, dá 144 kN/m."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com φ = 30°, quanto vale Ka?",
+     "opcoes": [
+      "1/3",
+      "3",
+      "1/2"
+     ],
+     "correta": 0,
+     "dica": "tg²(45° − 15°) = tg²30°.",
+     "explica": "Ka = tg²30° = 1/3. O 3 é o Kp para φ = 30°."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a pressão ativa na base do muro (Ka · γ · H)?",
+     "valor": 24,
+     "unidade": "kPa",
+     "dica": "1/3 de 18 é 6.",
+     "explica": "(1/3) × 18 × 4 = 6 × 4 = 24 kPa."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o empuxo ativo por metro (área do triângulo)?",
+     "valor": 48,
+     "unidade": "kN/m",
+     "dica": "½ × base do triângulo × altura.",
+     "explica": "½ × 24 × 4 = 48 kN/m. Mesmo que ½ × (1/3) × 18 × 16."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Resultado final: empuxo e posição da resultante?",
+     "opcoes": [
+      "48 kN/m, a 1,33 m da base.",
+      "48 kN/m, a 2,00 m da base.",
+      "96 kN/m, a 1,33 m da base."
+     ],
+     "correta": 0,
+     "dica": "Diagrama de pressão triangular.",
+     "explica": "Triângulo: a resultante fica a H/3 = 4/3 ≈ 1,33 m da base. H/2 seria de diagrama retangular; 96 esquece o ½."
+    }
+   ],
+   "fecho": "Ka = 1/3; pressão na base 24 kPa; Ea = ½ × 24 × 4 = 48 kN/m, a H/3 ≈ 1,33 m da base. Erros típicos: esquecer o ½ (96) ou pôr a resultante a H/2."
+  }
+ ],
+ "vf": [
+  {
+   "id": "ce16-v1",
+   "afirmacao": "Para passar do volume no corte ao volume solto, multiplica-se o volume no corte por (1 + E).",
+   "certo": true,
+   "porque": "V solto = V corte × (1 + E). Com E = 25%, 1 m³ no corte vira 1,25 m³ solto."
+  },
+  {
+   "id": "ce16-v2",
+   "afirmacao": "Para voltar do volume solto ao volume no corte, multiplica-se o volume solto por (1 − E).",
+   "certo": false,
+   "porque": "Divide-se por (1 + E): 600 m³ soltos com E = 20% dão 600 ÷ 1,2 = 500 m³ no corte. O (1 − E) dá 480, o distrator clássico."
+  },
+  {
+   "id": "ce16-v3",
+   "afirmacao": "Uma relação de 0,80 entre o volume no corte e o volume solto corresponde a empolamento de 20%.",
+   "certo": false,
+   "porque": "1 ÷ 0,80 = 1,25: o empolamento é de 25%. Os 20% vêm de fazer 1 − 0,80."
+  },
+  {
+   "id": "ce16-v4",
+   "afirmacao": "O número de viagens de caminhão é o volume solto dividido pela capacidade da caçamba.",
+   "certo": true,
+   "porque": "A caçamba é medida em volume solto. Quem divide o volume no corte esquece o empolamento."
+  },
+  {
+   "id": "ce16-v5",
+   "afirmacao": "Um corte de 1.200 m³ com empolamento de 25% exige 120 viagens de caminhões de 10 m³.",
+   "certo": false,
+   "porque": "Volume solto = 1.200 × 1,25 = 1.500 m³; 1.500 ÷ 10 = 150 viagens."
+  },
+  {
+   "id": "ce16-v6",
+   "afirmacao": "Pelas massas específicas, o empolamento vale E = γ corte ÷ γ solto − 1.",
+   "certo": true,
+   "porque": "A massa não muda, só o volume. Ex.: 1,5 ÷ 1,2 − 1 = 25%."
+  },
+  {
+   "id": "ce16-v7",
+   "afirmacao": "Com γ no corte = 1,5 t/m³ e γ compactado = 2,0 t/m³, 1.000 m³ medidos no corte rendem cerca de 1.333 m³ de aterro compactado.",
+   "certo": false,
+   "porque": "A massa se conserva: 1.000 × 1,5 = 1.500 t; 1.500 ÷ 2,0 = 750 m³ compactados. Compactado, o solo encolhe; o valor maior inverte a razão."
+  },
+  {
+   "id": "ce16-v8",
+   "afirmacao": "Um solo que ocupava 400 m³ no corte e passou a 520 m³ soltos tem empolamento de 23%.",
+   "certo": false,
+   "porque": "E = (520 − 400) ÷ 400 = 30%. Os 23% dividem o aumento pelo volume solto, a base errada."
+  },
+  {
+   "id": "ce16-v9",
+   "afirmacao": "O volume de um platô é a área em planta multiplicada pela altura média de corte ou de aterro.",
+   "certo": true,
+   "porque": "Ex.: 20 m × 30 m rebaixado 1,5 m dá 600 × 1,5 = 900 m³, medidos no corte."
+  },
+  {
+   "id": "ce16-v10",
+   "afirmacao": "Pelo método das áreas médias, o volume entre duas seções é V = (A<sub>1</sub> + A<sub>2</sub>) ÷ 2 × d.",
+   "certo": true,
+   "porque": "Média das áreas extremas vezes a distância. Ex.: (40 + 60) ÷ 2 × 20 = 1.000 m³."
+  },
+  {
+   "id": "ce16-v11",
+   "afirmacao": "Duas seções de 30 m² e 50 m², distantes 20 m, delimitam 1.600 m³ pelo método das áreas médias.",
+   "certo": false,
+   "porque": "(30 + 50) ÷ 2 × 20 = 800 m³. Os 1.600 m³ somam as áreas e esquecem de dividir por 2."
+  },
+  {
+   "id": "ce16-v12",
+   "afirmacao": "No diagrama de massas (Brückner), o ramo ascendente indica trecho de aterro.",
+   "certo": false,
+   "porque": "A ordenada é o volume acumulado: ramo que sobe = corte; ramo que desce = aterro."
+  },
+  {
+   "id": "ce16-v13",
+   "afirmacao": "No diagrama de massas, o ponto de máximo marca a passagem de corte para aterro.",
+   "certo": true,
+   "porque": "Até o máximo a curva sobe (corte); depois desce (aterro). O mínimo marca a passagem de aterro para corte."
+  },
+  {
+   "id": "ce16-v14",
+   "afirmacao": "No diagrama de massas, a área entre a curva e a linha de compensação é o momento de transporte.",
+   "certo": true,
+   "porque": "Área = volume × distância = momento de transporte; DMT = momento ÷ volume transportado."
+  },
+  {
+   "id": "ce16-v15",
+   "afirmacao": "Empréstimo é o local que recebe o excesso de solo do corte que não foi usado no aterro.",
+   "certo": false,
+   "porque": "Quem recebe o excesso é o bota-fora. Empréstimo é o local de onde se tira solo quando falta para o aterro."
+  },
+  {
+   "id": "ce16-v16",
+   "afirmacao": "Para compactar o aterro de uma argila, o rolo mais indicado é o pé de carneiro.",
+   "certo": true,
+   "porque": "As patas penetram e amassam o solo coesivo de baixo para cima. O liso vibratório é para areias e pedregulhos."
+  },
+  {
+   "id": "ce16-v17",
+   "afirmacao": "Areias e pedregulhos são compactados de preferência com rolo pé de carneiro.",
+   "certo": false,
+   "porque": "Granulares pedem rolo liso vibratório: a vibração rearranja os grãos. Pé de carneiro é para argila."
+  },
+  {
+   "id": "ce16-v18",
+   "afirmacao": "A motoniveladora é a máquina que escava, carrega, transporta e espalha o material em camadas.",
+   "certo": false,
+   "porque": "Quem faz as quatro operações é o motoscraper. A motoniveladora espalha e acerta o greide."
+  },
+  {
+   "id": "ce16-v19",
+   "afirmacao": "Pela DNIT 106/2009-ES, rocha sã extraída com uso contínuo de explosivo é material de 3ª categoria.",
+   "certo": true,
+   "porque": "3ª categoria: rocha sã e blocos com mais de 1 m de diâmetro (ou 2 m³ ou mais), só com explosivo contínuo."
+  },
+  {
+   "id": "ce16-v20",
+   "afirmacao": "Pela DNIT 106/2009-ES, rocha alterada que exige escarificador pesado é material de 1ª categoria.",
+   "certo": false,
+   "porque": "É 2ª categoria. A 1ª é solo, escavado com equipamento convencional, como a lâmina do trator."
+  },
+  {
+   "id": "ce16-v21",
+   "afirmacao": "O grau de compactação é o γ<sub>d</sub> de campo dividido pelo γ<sub>d</sub> máximo do ensaio de compactação, vezes 100.",
+   "certo": true,
+   "porque": "GC = γd campo ÷ γd máx × 100. Ex.: 1,62 ÷ 1,80 = 0,90, ou seja, 90%."
+  },
+  {
+   "id": "ce16-v22",
+   "afirmacao": "Com γ<sub>d máx</sub> = 1,90 g/cm³ e γ<sub>d campo</sub> = 1,71 g/cm³, o grau de compactação é 111%.",
+   "certo": false,
+   "porque": "GC = 1,71 ÷ 1,90 × 100 = 90%. Os 111% invertem a divisão (1,90 ÷ 1,71)."
+  },
+  {
+   "id": "ce16-v23",
+   "afirmacao": "Pela teoria de Rankine, com φ = 30°, o coeficiente ativo vale 1/3 e o passivo vale 3.",
+   "certo": true,
+   "porque": "Ka = tg²(45° − φ/2) = tg²30° = 1/3; Kp = tg²(45° + φ/2) = 3."
+  },
+  {
+   "id": "ce16-v24",
+   "afirmacao": "O empuxo ativo de solo seco, sem sobrecarga, atua a H/2 da base do muro.",
+   "certo": false,
+   "porque": "A pressão cresce em triângulo, então a resultante fica a H/3 da base. H/2 é de diagrama retangular, como o da sobrecarga."
+  },
+  {
+   "id": "ce16-v25",
+   "afirmacao": "O coeficiente de empuxo em repouso é maior que o coeficiente de empuxo passivo.",
+   "certo": false,
+   "porque": "A ordem é ativo &lt; repouso &lt; passivo: Ka &lt; K0 &lt; Kp. O repouso é intermediário."
+  },
+  {
+   "id": "ce16-v26",
+   "afirmacao": "O empuxo passivo é mobilizado quando o muro é empurrado contra o solo.",
+   "certo": true,
+   "porque": "Empurrado contra o solo, a tensão cresce até o passivo (resistência máxima). Afastando-se, cai até o ativo."
+  },
+  {
+   "id": "ce16-v27",
+   "afirmacao": "Água acumulada atrás de um muro de arrimo soma pressão hidrostática ao empuxo do solo.",
+   "certo": true,
+   "porque": "Com a drenagem colmatada o empuxo total cresce; por isso barbacãs, dreno de areia ou brita e geotêxtil."
+  },
+  {
+   "id": "ce16-v28",
+   "afirmacao": "No solo grampeado, as barras são tirantes protendidos, com trecho livre e trecho ancorado.",
+   "certo": false,
+   "porque": "Os grampos são passivos, sem protensão. Tirantes protendidos com trecho livre e ancorado são da cortina atirantada."
+  },
+  {
+   "id": "ce16-v29",
+   "afirmacao": "Em barragens de terra, o filtro deve ser impermeável para impedir o piping.",
+   "certo": false,
+   "porque": "O filtro é permeável: deixa a água passar e retém as partículas, impedindo o piping. Pouco permeável é o núcleo."
+  }
+ ]
+}

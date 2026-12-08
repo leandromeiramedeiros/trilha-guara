@@ -1,0 +1,651 @@
+{
+ "id": "ce12",
+ "roteiros": [
+  {
+   "id": "ce12-r1",
+   "titulo": "Limite por fração: vão ou altura ÷ divisor",
+   "reconhecer": "Pede flecha máxima de viga de aço, deslocamento do topo do prédio, prumo de pilar pré-moldado ou deslocamento de painel de steel frame.",
+   "passos": [
+    "Sublinhe O QUE se mede: flecha de viga, topo do prédio, prumo de pilar ou painel de steel frame.",
+    "Escreva a fração dessa linha: viga de piso L/350; topo dos pilares H/400; prumo 1/300; painel altura ÷ 400.",
+    "Escolha a medida certa: vão da viga, altura TOTAL do prédio ou altura do próprio pilar.",
+    "Converta para mm (ou cm, no prumo) antes de dividir: 7,0 m = 7.000 mm.",
+    "Divida e confira multiplicando de volta; no prumo, veja se não passou do teto de 2,5 cm."
+   ],
+   "armadilha": "Pegar o divisor da linha vizinha (350 × 400 × 300) ou usar a altura de um andar quando o limite é do prédio inteiro.",
+   "exemplo": "ce12-q3"
+  },
+  {
+   "id": "ce12-r2",
+   "titulo": "Valor de cálculo: coeficiente certo, lado certo",
+   "reconhecer": "Dá Z e fy, fk e kmod, ou um peso próprio característico, e pede MRd, fd, força resistente ou valor de cálculo da ação.",
+   "passos": [
+    "Decida se é AÇÃO (multiplica: peso próprio × 1,25) ou RESISTÊNCIA (divide: ÷ 1,10 no aço, ÷ γw na madeira).",
+    "Escreva a fórmula antes dos números: MRd = Z · fy ÷ 1,10 ou fd = kmod · fk ÷ γw.",
+    "Junte os kmod multiplicando (kmod1 × kmod2) e use o γ que o enunciado manda.",
+    "Acerte as unidades: 250 MPa = 25 kN/cm²; kN·cm ÷ 100 = kN·m; MPa × mm² = N.",
+    "Confira a ordem de grandeza: resistência de cálculo fica abaixo da característica."
+   ],
+   "armadilha": "Multiplicar por 1,10 em vez de dividir, trocar γa1 = 1,10 por γa2 = 1,35, ou esquecer um dos kmod.",
+   "exemplo": "ce12-q5"
+  },
+  {
+   "id": "ce12-r3",
+   "titulo": "Madeira: correção de umidade para 12%",
+   "reconhecer": "Ensaio de madeira a U% (diferente de 12%) com resistência ou módulo de elasticidade; pede o valor referido a 12% de umidade.",
+   "passos": [
+    "Identifique a grandeza: resistência (f) usa fator 3; módulo de elasticidade (E) usa fator 2.",
+    "Calcule U − 12 com sinal: abaixo de 12% dá negativo.",
+    "Monte o fator: 1 + 3 × (U − 12) ÷ 100 ou 1 + 2 × (U − 12) ÷ 100.",
+    "Multiplique o valor do ensaio pelo fator.",
+    "Confira o sentido: ensaio úmido sobe ao corrigir; ensaio mais seco que 12% desce."
+   ],
+   "armadilha": "Usar o fator 2 na resistência (ou 3 no módulo), esquecer o sinal negativo abaixo de 12% ou usar U em vez de U − 12.",
+   "exemplo": "ce12-q7"
+  },
+  {
+   "id": "ce12-r4",
+   "titulo": "Conferir medidas contra a tolerância",
+   "reconhecer": "Lista de medições (I, II, III…) ou de seções para julgar se atendem: tolerâncias de montagem de pré-moldados ou seção mínima de madeira.",
+   "passos": [
+    "Escreva ao lado de cada item o limite dele: pilar ±1,0 cm; bloco ±4,0 cm; prumo 1/300; peça principal 50 cm² e 5 cm.",
+    "Calcule o limite que depende de medida: prumo de pilar de 6 m = 600 ÷ 300 = 2,0 cm.",
+    "Marque ✓ ou ✗ em cada item, comparando valor medido com limite.",
+    "Na madeira, cheque área E espessura: falhar em uma já reprova.",
+    "Só depois procure a alternativa com exatamente os itens ✓."
+   ],
+   "armadilha": "Esquecer que ±1,0 cm do pilar vale também em elevação, dar ao bloco folga maior que 4,0 cm ou aprovar peça fina só pela área.",
+   "exemplo": "ce12-q33"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "ce12-g1",
+   "q": "ce12-q3",
+   "roteiro": "ce12-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "A viga é de piso, de aço. Qual limite de deslocamento vertical vale?",
+     "opcoes": [
+      "Vão ÷ 350",
+      "Vão ÷ 400",
+      "Vão ÷ 300"
+     ],
+     "correta": 0,
+     "dica": "Viga de piso que suporta parede: a fração que a VUNESP mais cobra.",
+     "explica": "Viga de piso: L/350 (NBR 8800:2008, Tabela C.1). O 400 é do topo dos pilares (H/400) e o 300 é do prumo de pré-moldado (1/300)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o vão em milímetros?",
+     "valor": 7000,
+     "unidade": "mm",
+     "dica": "1 m = 1.000 mm.",
+     "explica": "7,0 m × 1.000 = 7.000 mm. Converter antes evita resposta em metro."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Flecha máxima: 7.000 ÷ 350 = ?",
+     "valor": 20,
+     "unidade": "mm",
+     "dica": "3,5 m dá 10 mm; 7,0 m é o dobro.",
+     "explica": "7.000 ÷ 350 = 20 mm. Checagem: 20 × 350 = 7.000."
+    }
+   ],
+   "fecho": "Viga de piso → L/350; 7.000 mm ÷ 350 = 20 mm. O erro típico é trocar a linha da tabela e dividir por outro número."
+  },
+  {
+   "id": "ce12-g2",
+   "q": "ce12-q4",
+   "roteiro": "ce12-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual deslocamento a questão pede?",
+     "opcoes": [
+      "Topo dos pilares em relação à base",
+      "Entre dois pavimentos seguidos",
+      "Flecha vertical de uma viga"
+     ],
+     "correta": 0,
+     "dica": "Releia o fim do enunciado: \"do topo dos pilares em relação à base\".",
+     "explica": "É o deslocamento horizontal do prédio inteiro: topo em relação à base."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Que fração da altura vale para o topo dos pilares?",
+     "opcoes": [
+      "H/400",
+      "H/350",
+      "H/300"
+     ],
+     "correta": 0,
+     "dica": "É o mesmo divisor do painel de light steel frame.",
+     "explica": "Topo dos pilares de edifício de 2 ou mais pavimentos: H/400 (NBR 8800:2008, Tabela C.1). L/350 é de viga de piso; 1/300 é prumo de pré-moldado."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual H entra na conta?",
+     "opcoes": [
+      "12 m, a altura total",
+      "3,0 m, a altura de um andar"
+     ],
+     "correta": 0,
+     "dica": "O limite é do topo do prédio em relação à base.",
+     "explica": "H é a altura total: 12 m = 12.000 mm. Usar um andar de 3,0 m dá 7,5 mm, um dos distratores."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Deslocamento máximo: 12.000 ÷ 400 = ?",
+     "valor": 30,
+     "unidade": "mm",
+     "dica": "12.000 ÷ 4 = 3.000; depois corte os dois zeros.",
+     "explica": "12.000 ÷ 400 = 30 mm. Checagem: 30 × 400 = 12.000."
+    }
+   ],
+   "fecho": "Topo dos pilares → H/400 com a altura total: 12.000 ÷ 400 = 30 mm. Os erros são aplicar a fração a um andar só ou trocar o divisor."
+  },
+  {
+   "id": "ce12-g3",
+   "q": "ce12-q2",
+   "roteiro": "ce12-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "Desvio de prumo (verticalidade) do pilar",
+      "Posição do pilar em planta e em elevação",
+      "Posição do bloco sobre a fundação"
+     ],
+     "correta": 0,
+     "dica": "\"Desvio máximo no topo\" de um pilar já montado.",
+     "explica": "É a verticalidade: ±1/300 da altura. A posição em planta e elevação é outra tolerância (±1,0 cm)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Altura do pilar em centímetros?",
+     "valor": 540,
+     "unidade": "cm",
+     "dica": "1 m = 100 cm.",
+     "explica": "5,4 m × 100 = 540 cm. A resposta sai direto em cm, como nas alternativas."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual divisão monta o desvio admitido?",
+     "opcoes": [
+      "540 ÷ 300",
+      "540 ÷ 400",
+      "540 ÷ 200"
+     ],
+     "correta": 0,
+     "dica": "O enunciado dá a fração da NBR 9062:2017.",
+     "explica": "Prumo: 1/300 da altura. Dividir por 400 é confundir com o H/400 do aço (dá 1,35 cm)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Desvio máximo: 540 ÷ 300 = ?",
+     "valor": 1.8,
+     "unidade": "cm",
+     "dica": "Cada 3 m de altura dá 1 cm.",
+     "explica": "540 ÷ 300 = 1,8 cm, abaixo do teto de 2,5 cm. Checagem: 1,8 × 300 = 540."
+    }
+   ],
+   "fecho": "Prumo de pré-moldado = altura ÷ 300: 540 cm ÷ 300 = 1,8 cm. O erro típico é marcar 1,0 cm (posição do pilar) ou dividir por 400."
+  },
+  {
+   "id": "ce12-g4",
+   "q": "ce12-q5",
+   "roteiro": "ce12-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Seção compacta, sem flambagem. Qual a fórmula do momento resistente de cálculo?",
+     "opcoes": [
+      "MRd = Z · fy ÷ 1,10",
+      "MRd = Z · fy × 1,10",
+      "MRd = Z · fy ÷ 1,35"
+     ],
+     "correta": 0,
+     "dica": "Resistência se divide pelo coeficiente do escoamento.",
+     "explica": "MRd = Z · fy ÷ γa1, com γa1 = 1,10. Multiplicar dá 302,5; dividir por 1,35 (γa2, ruptura) dá 204."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "fy = 250 MPa vale quantos kN/cm²?",
+     "valor": 25,
+     "unidade": "kN/cm²",
+     "dica": "Para passar de MPa a kN/cm², divida por 10.",
+     "explica": "250 MPa = 25 kN/cm². Assim Z em cm³ vezes fy em kN/cm² dá kN·cm."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Momento de plastificação: Mpl = 1.100 × 25 = ?",
+     "valor": 27500,
+     "unidade": "kN·cm",
+     "dica": "1.000 × 25 mais 100 × 25.",
+     "explica": "1.100 × 25 = 27.500 kN·cm."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Mpl em kN·m?",
+     "valor": 275,
+     "unidade": "kN·m",
+     "dica": "1 m = 100 cm.",
+     "explica": "27.500 ÷ 100 = 275 kN·m. Dividir por 1.000 dá o distrator de 25 kN·m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "MRd = 275 ÷ 1,10 = ?",
+     "valor": 250,
+     "unidade": "kN·m",
+     "dica": "Que número vezes 1,1 dá 275?",
+     "explica": "275 ÷ 1,10 = 250 kN·m. Checagem: 250 × 1,10 = 275."
+    }
+   ],
+   "fecho": "MRd = Z · fy ÷ 1,10 = 1.100 × 25 ÷ 1,10 = 25.000 kN·cm = 250 kN·m. Esquecer o 1,10 dá 275; multiplicar por ele dá 302,5."
+  },
+  {
+   "id": "ce12-g5",
+   "q": "ce12-q7",
+   "roteiro": "ce12-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "A grandeza é resistência à compressão. Qual fator vai na correção?",
+     "opcoes": [
+      "3, o da resistência",
+      "2, o do módulo de elasticidade"
+     ],
+     "correta": 0,
+     "dica": "Macete R3E2.",
+     "explica": "Resistência: fator 3. O fator 2 é do módulo de elasticidade e leva ao distrator de 58 MPa."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Diferença de umidade U − 12 = ?",
+     "valor": 8,
+     "unidade": "%",
+     "dica": "U é a umidade do ensaio.",
+     "explica": "20 − 12 = 8. Usar U = 20 direto dá o fator 1,6 e o distrator de 80 MPa."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Fator: 1 + 3 × 8 ÷ 100 = ?",
+     "valor": 1.24,
+     "dica": "3 × 8 = 24; 24 ÷ 100 = 0,24.",
+     "explica": "1 + 0,24 = 1,24."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Corrigida para 12%, a resistência fica maior ou menor que 50 MPa?",
+     "opcoes": [
+      "Maior: a madeira secou no cálculo",
+      "Menor: secar enfraquece a madeira"
+     ],
+     "correta": 0,
+     "dica": "Madeira seca é mais resistente.",
+     "explica": "Ensaio úmido trazido para 12% sobe. Subtrair a correção dá o distrator de 38 MPa."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "f12 = 50 × 1,24 = ?",
+     "valor": 62,
+     "unidade": "MPa",
+     "dica": "50 × 1 mais 50 × 0,24.",
+     "explica": "50 + 12 = 62 MPa."
+    }
+   ],
+   "fecho": "U − 12 = 8; fator 1 + 3 × 8 ÷ 100 = 1,24; 50 × 1,24 = 62 MPa. Trocar o fator 3 pelo 2 (58) e errar o sentido (38) são as armadilhas."
+  },
+  {
+   "id": "ce12-g6",
+   "q": "ce12-q8",
+   "roteiro": "ce12-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "A grandeza é módulo de elasticidade. Qual fator vai na correção?",
+     "opcoes": [
+      "2, o do módulo de elasticidade",
+      "3, o da resistência"
+     ],
+     "correta": 0,
+     "dica": "R3E2: o E fica com o 2.",
+     "explica": "Módulo de elasticidade: fator 2. Usar 3 dá o distrator de 18.800 MPa."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "U − 12 = ? (atenção ao sinal)",
+     "valor": -2,
+     "unidade": "%",
+     "dica": "O ensaio foi a 10%, abaixo da referência.",
+     "explica": "10 − 12 = −2. O sinal negativo é o ponto da questão."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Fator: 1 + 2 × (−2) ÷ 100 = ?",
+     "valor": 0.96,
+     "dica": "2 × (−2) = −4; −4 ÷ 100 = −0,04.",
+     "explica": "1 − 0,04 = 0,96. Ignorar o sinal dá 1,04 e o distrator de 20.800 MPa."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "E12 = 20.000 × 0,96 = ?",
+     "valor": 19200,
+     "unidade": "MPa",
+     "dica": "Tire 4% de 20.000.",
+     "explica": "20.000 − 800 = 19.200 MPa. A madeira estava mais seca que 12%, então o módulo cai."
+    }
+   ],
+   "fecho": "Fator 2, U − 12 = −2, fator 0,96: 20.000 × 0,96 = 19.200 MPa. Ignorar o sinal dá 20.800; usar o fator 3 dá 18.800."
+  },
+  {
+   "id": "ce12-g7",
+   "q": "ce12-q26",
+   "roteiro": "ce12-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Como os dois kmod entram no cálculo?",
+     "opcoes": [
+      "Multiplicados: kmod1 × kmod2",
+      "Só o kmod1, da duração da carga",
+      "Só o menor dos dois"
+     ],
+     "correta": 0,
+     "dica": "Na NBR 7190:2022, o kmod é um produto.",
+     "explica": "kmod = kmod1 × kmod2 (o kmod3 de 1997 saiu). Usar só 0,70 leva ao distrator de 200 kN."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "kmod = 0,70 × 0,90 = ?",
+     "valor": 0.63,
+     "dica": "7 × 9 = 63.",
+     "explica": "0,70 × 0,90 = 0,63."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Que coeficiente divide a resistência, nesta questão?",
+     "opcoes": [
+      "1,4, o γwc dado no enunciado",
+      "1,8",
+      "Nenhum: kmod já basta"
+     ],
+     "correta": 0,
+     "dica": "Use o γ que o enunciado manda.",
+     "explica": "O enunciado dá γwc = 1,4. Dividir por 1,8 dá 140 kN; esquecer o γ dá 252 kN."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "fc0,d = 0,63 × 40 ÷ 1,4 = ?",
+     "valor": 18,
+     "unidade": "MPa",
+     "dica": "Primeiro 0,63 × 40; depois divida por 1,4.",
+     "explica": "0,63 × 40 = 25,2; 25,2 ÷ 1,4 = 18 MPa."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Área da seção 10 cm × 10 cm em mm²?",
+     "valor": 10000,
+     "unidade": "mm²",
+     "dica": "10 cm = 100 mm.",
+     "explica": "100 mm × 100 mm = 10.000 mm² (= 100 cm²)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "NRd = 18 N/mm² × 10.000 mm² = ? (em kN)",
+     "valor": 180,
+     "unidade": "kN",
+     "dica": "Dá em newtons; divida por 1.000.",
+     "explica": "18 × 10.000 = 180.000 N = 180 kN."
+    }
+   ],
+   "fecho": "kmod = 0,70 × 0,90 = 0,63; fd = 0,63 × 40 ÷ 1,4 = 18 MPa; 18 × 10.000 mm² = 180 kN. Esquecer o kmod2 dá 200 kN."
+  },
+  {
+   "id": "ce12-g8",
+   "q": "ce12-q33",
+   "roteiro": "ce12-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "I. Pilar deslocado 0,8 cm em planta. Atende?",
+     "opcoes": [
+      "Atende: limite ±1,0 cm",
+      "Não atende: limite ±0,5 cm"
+     ],
+     "correta": 0,
+     "dica": "Macete: pilar 1, bloco 4.",
+     "explica": "Pilar em planta e em elevação: ±1,0 cm. 0,8 cm está dentro."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "II. Bloco pré-moldado sobre a fundação deslocado 4,5 cm em planta. Atende?",
+     "opcoes": [
+      "Não atende: limite ±4,0 cm",
+      "Atende: 4,5 cm é quase o limite de ±4,0 cm"
+     ],
+     "correta": 0,
+     "dica": "Pilar 1, bloco 4.",
+     "explica": "Blocos sobre a fundação, em planta: ±4,0 cm. 4,5 cm passou."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "III. Pilar de 6 m: desvio de prumo admitido (1/300 da altura) = ?",
+     "valor": 2,
+     "unidade": "cm",
+     "dica": "Passe 6 m para cm e divida por 300.",
+     "explica": "600 cm ÷ 300 = 2,0 cm. O registro de 1,8 cm atende."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "IV. Topo do pilar 1,5 cm acima da cota de projeto. Atende?",
+     "opcoes": [
+      "Não atende: elevação também tem ±1,0 cm",
+      "Atende: a tolerância de ±1,0 cm é só em planta"
+     ],
+     "correta": 0,
+     "dica": "Releia: a tolerância do pilar vale em planta E em elevação.",
+     "explica": "Pilar em elevação: ±1,0 cm. 1,5 cm está fora."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quais registros estão dentro da tolerância?",
+     "opcoes": [
+      "I e III, apenas",
+      "I, III e IV, apenas",
+      "I, II e III, apenas"
+     ],
+     "correta": 0,
+     "dica": "Junte só os ✓.",
+     "explica": "I ✓, II ✗, III ✓, IV ✗."
+    }
+   ],
+   "fecho": "Pilar ±1,0 cm em planta e elevação, bloco ±4,0 cm, prumo 600 ÷ 300 = 2,0 cm: ficam I e III. O erro comum é aceitar IV achando que ±1,0 cm vale só em planta."
+  }
+ ],
+ "vf": [
+  {
+   "id": "ce12-v1",
+   "afirmacao": "Pela NBR 9062:2017, a tolerância de montagem de pilares pré-moldados é de ±1,0 cm, em planta e em elevação.",
+   "certo": true,
+   "porque": "Pilares: ±1,0 cm em planta e em elevação, o valor mais cobrado do tópico."
+  },
+  {
+   "id": "ce12-v2",
+   "afirmacao": "Pela NBR 9062:2017, a tolerância de montagem de pilares pré-moldados, em planta, é de ±4,0 cm.",
+   "certo": false,
+   "porque": "Pilares: ±1,0 cm. O ±4,0 cm é a tolerância em planta de blocos pré-moldados sobre a fundação."
+  },
+  {
+   "id": "ce12-v3",
+   "afirmacao": "A tolerância de verticalidade de pilar pré-moldado é ±1/300 da altura, limitada a 2,5 cm.",
+   "certo": true,
+   "porque": "Prumo: ±1/300 da altura do pilar, no máximo 2,5 cm (NBR 9062:2017)."
+  },
+  {
+   "id": "ce12-v4",
+   "afirmacao": "Um pilar pré-moldado de 6 m de altura tem desvio de prumo máximo admitido de 1,5 cm.",
+   "certo": false,
+   "porque": "O máximo é 600 cm ÷ 300 = 2,0 cm. O 1,5 cm é o de um pilar de 4,5 m."
+  },
+  {
+   "id": "ce12-v5",
+   "afirmacao": "Na fabricação, um painel ou laje pré-moldada de 6 m admite tolerância de ±15 mm no comprimento.",
+   "certo": true,
+   "porque": "Painel ou laje de 6 m: ±15 mm no comprimento (NBR 9062:2017); a tolerância cresce com o tamanho da peça."
+  },
+  {
+   "id": "ce12-v6",
+   "afirmacao": "Todo elemento pré-moldado é pré-fabricado.",
+   "certo": false,
+   "porque": "É o inverso: todo pré-fabricado é pré-moldado. Pré-fabricado exige instalação industrial permanente e controle de qualidade."
+  },
+  {
+   "id": "ce12-v7",
+   "afirmacao": "Pré-fabricado é o pré-moldado executado em instalação industrial permanente, com controle de qualidade.",
+   "certo": true,
+   "porque": "Essa é a diferença: fábrica permanente e controle de qualidade. Ambos são moldados fora do local definitivo."
+  },
+  {
+   "id": "ce12-v8",
+   "afirmacao": "O colarinho é a parede saliente que contorna o cálice do bloco de fundação, com espessura mínima de 15 cm.",
+   "certo": true,
+   "porque": "Colarinho: parede do cálice, mínimo de 15 cm (NBR 9062:2017, item 7.7.5.1)."
+  },
+  {
+   "id": "ce12-v9",
+   "afirmacao": "Colarinho é a saliência do pilar pré-moldado sobre a qual a viga se apoia.",
+   "certo": false,
+   "porque": "Essa saliência é o consolo. Colarinho é a parede que contorna o cálice da fundação."
+  },
+  {
+   "id": "ce12-v10",
+   "afirmacao": "Dente Gerber é o recorte feito na extremidade da viga pré-moldada para apoiá-la no consolo.",
+   "certo": true,
+   "porque": "Dente Gerber: recorte na ponta da viga, para apoiá-la no consolo ou em outra viga."
+  },
+  {
+   "id": "ce12-v11",
+   "afirmacao": "Pela NBR 8800:2008, a flecha máxima de viga de aço de piso é L/350.",
+   "certo": true,
+   "porque": "Viga de piso: L/350 (Tabela C.1). Com vão de 4,2 m: 4.200 ÷ 350 = 12 mm."
+  },
+  {
+   "id": "ce12-v12",
+   "afirmacao": "Em edifício de aço de 2 ou mais pavimentos, o deslocamento horizontal do topo dos pilares em relação à base é limitado a H/350.",
+   "certo": false,
+   "porque": "O limite é H/400, com H igual à altura total. L/350 é o limite de flecha de viga de piso."
+  },
+  {
+   "id": "ce12-v13",
+   "afirmacao": "Em combinação normal, o peso próprio de estrutura metálica é majorado por 1,4.",
+   "certo": false,
+   "porque": "Peso próprio de estrutura metálica: γg = 1,25. Peso de 40 kN vira 50 kN de cálculo."
+  },
+  {
+   "id": "ce12-v14",
+   "afirmacao": "A NBR 8800:2008 prevê, em coberturas comuns, sobrecarga característica mínima de 0,25 kN/m², em projeção horizontal.",
+   "certo": true,
+   "porque": "Sobrecarga mínima de cobertura: 0,25 kN/m² em projeção horizontal. É de cobertura, não de piso."
+  },
+  {
+   "id": "ce12-v15",
+   "afirmacao": "No aço, o coeficiente γa1, usado no escoamento e na instabilidade, vale 1,35.",
+   "certo": false,
+   "porque": "γa1 = 1,10. O 1,35 é o γa2, dos estados-limites de ruptura."
+  },
+  {
+   "id": "ce12-v16",
+   "afirmacao": "Em viga de aço de seção compacta, sem flambagem lateral, o momento resistente de cálculo é Z · fy ÷ 1,10, sendo Z o módulo plástico.",
+   "certo": true,
+   "porque": "MRd = Mpl ÷ γa1 = Z · fy ÷ 1,10. Com Z = 1.100 cm³ e fy = 25 kN/cm²: 250 kN·m."
+  },
+  {
+   "id": "ce12-v17",
+   "afirmacao": "Na barra de aço tracionada, a resistência de cálculo é o maior valor entre o escoamento da seção bruta e a ruptura da seção líquida efetiva.",
+   "certo": false,
+   "porque": "Adota-se o menor dos dois estados-limites. Com 500 kN e 533 kN, vale 500 kN."
+  },
+  {
+   "id": "ce12-v18",
+   "afirmacao": "Em peças pintadas, o espaçamento máximo entre parafusos é 24 vezes a espessura da parte ligada mais espessa, sem passar de 300 mm.",
+   "certo": false,
+   "porque": "Usa-se a parte ligada menos espessa: chapas de 10 mm e 16 mm dão 24 × 10 = 240 mm."
+  },
+  {
+   "id": "ce12-v19",
+   "afirmacao": "Na ligação por atrito, parafusos de alta resistência protendidos fazem a força passar pelo atrito entre as chapas.",
+   "certo": true,
+   "porque": "Por atrito: protensão controlada aperta as chapas e o esforço passa pelo atrito, sem deslizamento. Indicada para vibração e fadiga."
+  },
+  {
+   "id": "ce12-v20",
+   "afirmacao": "Na correção da madeira para 12% de umidade, a resistência usa o fator 3 e o módulo de elasticidade usa o fator 2.",
+   "certo": true,
+   "porque": "f12 = fU · [1 + 3(U − 12)/100] e E12 = EU · [1 + 2(U − 12)/100]. Macete R3E2."
+  },
+  {
+   "id": "ce12-v21",
+   "afirmacao": "Madeira ensaiada com 20% de umidade, ao ter a resistência referida a 12%, apresenta valor menor que o do ensaio.",
+   "certo": false,
+   "porque": "Sobe: fator 1 + 3 × 8 ÷ 100 = 1,24. Madeira seca é mais resistente; 50 MPa vira 62 MPa."
+  },
+  {
+   "id": "ce12-v22",
+   "afirmacao": "Madeira ensaiada com 10% de umidade tem o módulo de elasticidade reduzido ao ser corrigido para 12%.",
+   "certo": true,
+   "porque": "U − 12 = −2; fator 1 + 2 × (−2) ÷ 100 = 0,96. 20.000 MPa vira 19.200 MPa."
+  },
+  {
+   "id": "ce12-v23",
+   "afirmacao": "A resistência de cálculo da madeira é fd = kmod · fk ÷ γw.",
+   "certo": true,
+   "porque": "fd = kmod · fk ÷ γw. Com kmod = 0,60, fk = 42 MPa e γw = 1,4: 18 MPa."
+  },
+  {
+   "id": "ce12-v24",
+   "afirmacao": "Na NBR 7190:2022, o kmod é o produto kmod1 × kmod2 × kmod3.",
+   "certo": false,
+   "porque": "Na edição de 2022, kmod = kmod1 × kmod2; o kmod3 da edição de 1997 saiu."
+  },
+  {
+   "id": "ce12-v25",
+   "afirmacao": "Peça principal isolada de madeira com seção de 4 cm × 15 cm atende à seção mínima, pois tem mais de 50 cm².",
+   "certo": false,
+   "porque": "Tem 60 cm², mas a espessura de 4 cm fica abaixo de 5 cm. Área e espessura valem juntas."
+  },
+  {
+   "id": "ce12-v26",
+   "afirmacao": "Painel de parede em light steel frame com 3,0 m de altura admite deslocamento horizontal máximo de 6,0 mm.",
+   "certo": false,
+   "porque": "O limite é altura ÷ 400 (NBR 16970-2:2022): 3.000 ÷ 400 = 7,5 mm."
+  },
+  {
+   "id": "ce12-v27",
+   "afirmacao": "OSB é um painel de tiras de madeira orientadas em camadas cruzadas, prensadas com resina.",
+   "certo": true,
+   "porque": "OSB: oriented strand board. Fecha e contraventa paredes de steel frame e wood frame; não é compensado nem MDF."
+  },
+  {
+   "id": "ce12-v28",
+   "afirmacao": "Assim como o light steel frame, o drywall é sistema estrutural de perfis de aço.",
+   "certo": false,
+   "porque": "Drywall usa perfis de aço com placas de gesso, mas só como vedação. O light steel frame é estrutural."
+  },
+  {
+   "id": "ce12-v29",
+   "afirmacao": "No steel deck, a fôrma de aço fica incorporada à laje e funciona como armadura positiva.",
+   "certo": true,
+   "porque": "Steel deck: fôrma que fica e vira armadura positiva. Sobre apoios de laje contínua ainda é preciso armadura negativa."
+  },
+  {
+   "id": "ce12-v30",
+   "afirmacao": "Na laje pré-fabricada, a vigota VP é a treliçada.",
+   "certo": false,
+   "porque": "VP é protendida; a treliçada é a VT; a VC é de concreto armado com armadura simples."
+  }
+ ]
+}

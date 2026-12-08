@@ -1,0 +1,709 @@
+{
+ "id": "ce02",
+ "roteiros": [
+  {
+   "id": "ce02-r1",
+   "titulo": "Preço unitário com encargos e BDI",
+   "reconhecer": "Lista de insumos (mão de obra e materiais) com coeficiente e preço, mais encargos sociais (125%) e BDI (25%); pede o preço do m² ou da área toda.",
+   "passos": [
+    "Separe duas colunas no papel, mão de obra e materiais; em cada linha, faça coeficiente × preço.",
+    "Some cada coluna: total da mão de obra sem encargos e total dos materiais.",
+    "Multiplique só a mão de obra pelo fator dos encargos: 125% vira 2,25 (dobro + um quarto).",
+    "Some os materiais à mão de obra com encargos: esse é o custo direto.",
+    "Multiplique o custo direto por 1 + BDI: 25% vira 1,25 (some um quarto).",
+    "Releia o comando: se pede a área toda, multiplique pela área no fim."
+   ],
+   "armadilha": "Esquecer os encargos, pôr encargos também nos materiais, esquecer o BDI ou somar as taxas (125% + 25% = 150%): cada erro é uma alternativa.",
+   "exemplo": "ce02-q2"
+  },
+  {
+   "id": "ce02-r2",
+   "titulo": "Preço de venda e BDI",
+   "reconhecer": "Dados custo direto, custo indireto e percentuais de impostos e de lucro sobre o preço de venda; pede o preço de venda ou o BDI.",
+   "passos": [
+    "Some custo direto e custo indireto: é o que o preço precisa cobrir.",
+    "Calcule a fatia do preço que sobra para os custos: 1 − impostos − lucro.",
+    "Divida o custo total por essa fatia: PV = (CD + CI) ÷ (1 − i − L).",
+    "Ache o BDI sobre o custo direto: BDI = PV ÷ CD − 1.",
+    "Confira: impostos e lucro (em % do PV) somados aos custos dão o PV.",
+    "Se o resultado não está nas alternativas, refaça o BDI com a base CD + CI."
+   ],
+   "armadilha": "Multiplicar o custo por 1 + impostos + lucro em vez de dividir por 1 − impostos − lucro, ou calcular o BDI sobre o custo total quando o enunciado pede o custo direto.",
+   "exemplo": "ce02-q4"
+  },
+  {
+   "id": "ce02-r3",
+   "titulo": "Variação e participação percentual",
+   "reconhecer": "Um insumo sobe ou desce X% e pede a variação do custo; ou pede quanto a mão de obra (ou um material) representa do custo.",
+   "passos": [
+    "Anote a participação de cada insumo no custo: parte ÷ total.",
+    "Multiplique a variação de cada insumo pela participação dele.",
+    "Some os efeitos com sinal: alta soma, queda subtrai.",
+    "Na participação, divida pelo total; na relação, divida pela outra parcela.",
+    "Em economia ou aumento percentual, divida a diferença pelo valor antigo.",
+    "Confira com custo 100: aplique as variações às fatias e some."
+   ],
+   "armadilha": "Marcar a própria variação do insumo (ex.: 20%) sem ponderar pela participação, ou dividir pela parcela errada (relação no lugar da participação).",
+   "exemplo": "ce02-q31"
+  },
+  {
+   "id": "ce02-r4",
+   "titulo": "Quantitativos: vãos, vergas, terra e sacos",
+   "reconhecer": "Pede área de alvenaria com vãos, volume de vergas e contravergas, viagens de caminhão com empolamento ou sacos de cimento com perda.",
+   "passos": [
+    "Desenhe a parede ou a peça e anote cada medida em metros.",
+    "Aplique o critério de medição do enunciado vão por vão, nunca sobre a soma dos vãos.",
+    "Nas vergas, some o trespasse dos dois lados; janela tem verga e contraverga, porta só verga.",
+    "No empolamento, multiplique o corte por (1 + E); na perda, multiplique o consumo por (1 + perda).",
+    "Arredonde para cima viagens e sacos: não existe fração de viagem nem de saco."
+   ],
+   "armadilha": "Subtrair o percentual (empolamento ou perda) em vez de multiplicar por (1 + taxa), contar o trespasse de um lado só ou arredondar para baixo.",
+   "exemplo": "ce02-q9"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "ce02-g1",
+   "q": "ce02-q2",
+   "roteiro": "ce02-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "O preço de 1 m² de alvenaria",
+      "O preço dos 200 m² de alvenaria",
+      "O custo direto dos 200 m², sem BDI"
+     ],
+     "correta": 1,
+     "dica": "Releia o fim do enunciado: preço de quanto?",
+     "explica": "Pede o preço de 200 m², com encargos e BDI. Calcule o m² e multiplique por 200 no fim."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto custa a mão de obra de 1 m², sem encargos?",
+     "valor": 28,
+     "unidade": "R$/m²",
+     "dica": "Coeficiente × preço do pedreiro, mais o do servente.",
+     "explica": "Pedreiro 0,8 × 20 = 16; servente 0,8 × 15 = 12. Soma: 28 reais por m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto custam os materiais de 1 m²?",
+     "valor": 47,
+     "unidade": "R$/m²",
+     "dica": "Blocos e argamassa: quantidade × preço de cada um.",
+     "explica": "Blocos 13 × 3 = 39; argamassa 0,02 × 400 = 8. Soma: 47 reais por m²."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como montar o preço do m²?",
+     "opcoes": [
+      "(28 + 47) × 2,25 × 1,25",
+      "(28 × 2,25 + 47) × 1,25",
+      "28 × 2,25 × 1,25 + 47",
+      "(28 + 47) × 1,25"
+     ],
+     "correta": 1,
+     "dica": "Encargos existem onde há salário. O BDI vale para o quê?",
+     "explica": "Encargos só na mão de obra; BDI sobre todo o custo direto. As outras montagens põem encargos nos materiais, tiram o BDI dos materiais ou esquecem os encargos."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o custo direto de 1 m² (mão de obra com encargos + materiais)?",
+     "valor": 110,
+     "unidade": "R$/m²",
+     "dica": "28 × 2,25: o dobro mais um quarto.",
+     "explica": "28 × 2,25 = 56 + 7 = 63. Custo direto: 63 + 47 = 110 reais por m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o preço de 1 m², com BDI de 25%?",
+     "valor": 137.5,
+     "unidade": "R$/m²",
+     "dica": "Some um quarto de 110.",
+     "explica": "110 × 1,25 = 110 + 27,50 = 137,50 reais por m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o preço dos 200 m²?",
+     "valor": 27500,
+     "unidade": "R$",
+     "dica": "Multiplique o preço do m² pela área.",
+     "explica": "137,50 × 200 = 27.500 reais."
+    }
+   ],
+   "fecho": "Mão de obra 28 × 2,25 = 63; mais 47 de materiais = 110; × 1,25 = 137,50 por m²; × 200 = 27.500. Erros previstos: sem encargos (18.750), sem BDI (22.000), encargos nos materiais (42.187,50)."
+  },
+  {
+   "id": "ce02-g2",
+   "q": "ce02-q27",
+   "roteiro": "ce02-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "O preço total da pintura",
+      "Só a parcela do BDI no preço total",
+      "Só a parcela dos encargos sociais"
+     ],
+     "correta": 1,
+     "dica": "Leia a pergunta até o fim: qual parcela?",
+     "explica": "Pede só a fatia do BDI, não o preço. O preço total (3.750) é distrator para quem não lê até o fim."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Sobre que base se calcula o BDI?",
+     "opcoes": [
+      "Custo direto, com a mão de obra já com encargos",
+      "Mão de obra sem encargos + materiais",
+      "Preço total da pintura"
+     ],
+     "correta": 0,
+     "dica": "Os encargos entram antes ou depois do BDI?",
+     "explica": "O BDI incide sobre todo o custo direto: mão de obra com encargos + materiais. Sem os encargos, a conta dá 500, um distrator."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto custa a mão de obra por m², com encargos de 125%?",
+     "valor": 9,
+     "unidade": "R$/m²",
+     "dica": "4 × 2,25: o dobro mais um quarto.",
+     "explica": "4 × 2,25 = 8 + 1 = 9 reais por m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o custo direto por m²?",
+     "valor": 15,
+     "unidade": "R$/m²",
+     "dica": "Some os materiais, que não levam encargos.",
+     "explica": "9 + 6 = 15 reais por m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o custo direto dos 200 m²?",
+     "valor": 3000,
+     "unidade": "R$",
+     "dica": "Custo por m² × área.",
+     "explica": "15 × 200 = 3.000 reais. Atenção: 3.000 também está nas alternativas, mas é o custo direto, não o BDI."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a parcela do BDI, 25% do custo direto?",
+     "valor": 750,
+     "unidade": "R$",
+     "dica": "Um quarto de 3.000.",
+     "explica": "3.000 × 0,25 = 750 reais. O preço total seria 3.000 + 750 = 3.750."
+    }
+   ],
+   "fecho": "Mão de obra 4 × 2,25 = 9; + 6 de materiais = 15 por m²; × 200 = 3.000 de custo direto; BDI = 25% de 3.000 = 750. Erros: BDI sem encargos (500), marcar o custo direto (3.000) ou o preço (3.750)."
+  },
+  {
+   "id": "ce02-g3",
+   "q": "ce02-q4",
+   "roteiro": "ce02-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Sobre que valor incidem os impostos e o lucro?",
+     "opcoes": [
+      "Sobre o custo direto",
+      "Sobre o custo total (direto + indireto)",
+      "Sobre o preço de venda"
+     ],
+     "correta": 2,
+     "dica": "O enunciado diz onde eles incidem.",
+     "explica": "Incidem sobre o preço de venda. Então os custos ocupam 1 − 0,15 − 0,10 = 0,75 do preço."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o custo total que o preço precisa cobrir?",
+     "valor": 540,
+     "unidade": "mil R$",
+     "dica": "Custo direto + custo indireto.",
+     "explica": "450 + 90 = 540 mil reais."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como montar o preço de venda?",
+     "opcoes": [
+      "540 × 1,25",
+      "540 ÷ 0,75",
+      "450 ÷ 0,75 + 90"
+     ],
+     "correta": 1,
+     "dica": "Se 25% do preço vai para imposto e lucro, o custo é que fatia do preço?",
+     "explica": "PV = (CD + CI) ÷ (1 − i − L) = 540 ÷ 0,75. Multiplicar por 1,25 aplica imposto e lucro sobre o custo e leva ao distrator de 50%."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o preço de venda?",
+     "valor": 720,
+     "unidade": "mil R$",
+     "dica": "Dividir por 0,75 é o mesmo que multiplicar por 4 e dividir por 3.",
+     "explica": "540 ÷ 0,75 = 540 × 4 ÷ 3 = 720 mil. Conferência: 25% de 720 = 180; 720 − 180 = 540."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como calcular o BDI pedido?",
+     "opcoes": [
+      "720 ÷ 450 − 1",
+      "720 ÷ 540 − 1",
+      "(720 − 450) ÷ 720"
+     ],
+     "correta": 0,
+     "dica": "O enunciado diz sobre qual custo se aplica o BDI.",
+     "explica": "BDI = PV ÷ CD − 1, com o custo direto (450). Dividir por 540 dá 33,3%, distrator que usa a base errada."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o BDI?",
+     "valor": 60,
+     "unidade": "%",
+     "dica": "720 ÷ 450: simplifique por 90.",
+     "explica": "720 ÷ 450 = 8 ÷ 5 = 1,6; 1,6 − 1 = 0,6 = 60%."
+    }
+   ],
+   "fecho": "Custos 540 mil ÷ 0,75 = 720 mil de preço; BDI = 720 ÷ 450 − 1 = 60%. Erros: 540 × 1,25 (dá 50%), base CD + CI (33,3%) e soma simples dos percentuais (45%)."
+  },
+  {
+   "id": "ce02-g4",
+   "q": "ce02-q29",
+   "roteiro": "ce02-r2",
+   "passos": [
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o custo total (direto + indireto)?",
+     "valor": 850,
+     "unidade": "mil R$",
+     "dica": "Some as duas parcelas de custo.",
+     "explica": "800 + 50 = 850 mil reais."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como montar o preço de venda?",
+     "opcoes": [
+      "850 × 1,15",
+      "850 ÷ 0,85",
+      "800 ÷ 0,85 + 50"
+     ],
+     "correta": 1,
+     "dica": "Impostos e lucro são percentuais de quem?",
+     "explica": "Impostos (7%) e lucro (8%) saem do preço: os custos ocupam 1 − 0,07 − 0,08 = 0,85 dele. PV = 850 ÷ 0,85."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o preço de venda?",
+     "valor": 1000,
+     "unidade": "mil R$",
+     "dica": "850 ÷ 0,85 = 85.000 ÷ 85.",
+     "explica": "850 ÷ 0,85 = 1.000 mil. Checagem: 15% de 1.000 = 150; 1.000 − 150 = 850."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Sobre qual valor se calcula o BDI?",
+     "opcoes": [
+      "Custo direto: 800",
+      "Custo total: 850",
+      "Preço de venda: 1.000"
+     ],
+     "correta": 0,
+     "dica": "Releia: \"calculado sobre o custo direto\".",
+     "explica": "O enunciado manda usar o custo direto. Com a base 850, o BDI daria 17,6%, um distrator."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o BDI?",
+     "valor": 25,
+     "unidade": "%",
+     "dica": "1.000 ÷ 800 − 1.",
+     "explica": "1.000 ÷ 800 = 1,25; 1,25 − 1 = 0,25 = 25,0%."
+    }
+   ],
+   "fecho": "Custos 850 mil ÷ 0,85 = 1.000 mil de preço; BDI = 1.000 ÷ 800 − 1 = 25%. Erros: só imposto + lucro (15%), base CD + CI (17,6%), imposto e lucro sobre o custo (22,2%)."
+  },
+  {
+   "id": "ce02-g5",
+   "q": "ce02-q31",
+   "roteiro": "ce02-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Como montar a variação do custo do serviço?",
+     "opcoes": [
+      "Some a variação de cada insumo × a participação dele",
+      "Subtraia as variações brutas: 10% − 5%",
+      "Considere só o insumo que sobe"
+     ],
+     "correta": 0,
+     "dica": "Cada insumo muda só a sua fatia do custo.",
+     "explica": "Variação do custo = soma de (variação do insumo × participação). Subtrair as brutas dá 5%, distrator."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto o cimento (30% do custo, +10%) acrescenta ao custo, em %?",
+     "valor": 3,
+     "unidade": "%",
+     "dica": "10% de 30%.",
+     "explica": "+10% × 0,30 = +3%."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos pontos percentuais a mão de obra (40% do custo, −5%) tira do custo?",
+     "valor": 2,
+     "unidade": "%",
+     "dica": "5% de 40%.",
+     "explica": "−5% × 0,40 = −2%."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é o efeito no custo do serviço?",
+     "opcoes": [
+      "aumento de 1,0%",
+      "aumento de 3,0%",
+      "aumento de 5,0%",
+      "redução de 1,0%"
+     ],
+     "correta": 0,
+     "dica": "Some com sinal: +3 e −2.",
+     "explica": "+3% − 2% = +1%. Checagem com custo 100: cimento 30 vira 33; mão de obra 40 vira 38; demais 30; total 101."
+    }
+   ],
+   "fecho": "Cimento +10% × 0,30 = +3%; mão de obra −5% × 0,40 = −2%; total +1%. Erros: só o cimento (3%), variações brutas (5%) ou sinal invertido (redução de 1%)."
+  },
+  {
+   "id": "ce02-g6",
+   "q": "ce02-q7",
+   "roteiro": "ce02-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Como montar a participação da mão de obra?",
+     "opcoes": [
+      "Mão de obra ÷ custo total (com equipamentos)",
+      "Mão de obra ÷ materiais",
+      "Mão de obra ÷ (mão de obra + materiais)"
+     ],
+     "correta": 0,
+     "dica": "Participação é parte ÷ todo. O que forma o todo?",
+     "explica": "Participação = parte ÷ total, e o total inclui os equipamentos. Dividir pelos materiais é a relação mão de obra/material (50%)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o custo unitário total?",
+     "valor": 150,
+     "unidade": "R$",
+     "dica": "Mão de obra + materiais + equipamentos.",
+     "explica": "45 + 90 + 15 = 150 reais."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a participação da mão de obra?",
+     "valor": 30,
+     "unidade": "%",
+     "dica": "45 ÷ 150: simplifique por 15.",
+     "explica": "45 ÷ 150 = 3 ÷ 10 = 0,30 = 30%."
+    }
+   ],
+   "fecho": "Total 45 + 90 + 15 = 150; participação 45 ÷ 150 = 30%. Erros: relação mão de obra/material (45 ÷ 90 = 50%) e total sem equipamentos (45 ÷ 135 ≈ 33,3%)."
+  },
+  {
+   "id": "ce02-g7",
+   "q": "ce02-q9",
+   "roteiro": "ce02-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Quais peças cada vão recebe?",
+     "opcoes": [
+      "Janela: verga e contraverga; porta: só verga",
+      "Janela e porta: verga e contraverga",
+      "Janela e porta: só verga"
+     ],
+     "correta": 0,
+     "dica": "Releia o enunciado: o que recebem as janelas e o que recebem as portas?",
+     "explica": "4 janelas × 2 peças = 8 peças; 2 portas × 1 verga = 2 peças."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a área da seção de cada peça?",
+     "valor": 0.015,
+     "tol": 0.0001,
+     "unidade": "m²",
+     "dica": "0,15 × 0,10.",
+     "explica": "0,15 × 0,10 = 0,015 m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o comprimento de cada peça das janelas?",
+     "valor": 2,
+     "unidade": "m",
+     "dica": "Vão + trespasse dos dois lados.",
+     "explica": "1,40 + 2 × 0,30 = 2,00 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o volume das 8 peças das janelas?",
+     "valor": 0.24,
+     "tol": 0.0001,
+     "unidade": "m³",
+     "dica": "Uma peça: 2,00 × 0,015. Depois, × 8.",
+     "explica": "2,00 × 0,015 = 0,030 m³ por peça; 8 × 0,030 = 0,240 m³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o volume das 2 vergas das portas?",
+     "valor": 0.045,
+     "tol": 0.0001,
+     "unidade": "m³",
+     "dica": "Comprimento: 0,90 + 0,60. Depois, × seção × 2.",
+     "explica": "0,90 + 0,60 = 1,50 m; 1,50 × 0,015 = 0,0225 m³; 2 × 0,0225 = 0,045 m³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o volume total de concreto?",
+     "valor": 0.285,
+     "tol": 0.0001,
+     "unidade": "m³",
+     "dica": "Janelas + portas.",
+     "explica": "0,240 + 0,045 = 0,285 m³."
+    }
+   ],
+   "fecho": "Seção 0,015 m²; janelas 8 × 2,00 × 0,015 = 0,240; portas 2 × 1,50 × 0,015 = 0,045; total 0,285 m³. Erros: contraverga nas portas (0,330), sem trespasse (0,195), sem contravergas (0,165)."
+  },
+  {
+   "id": "ce02-g8",
+   "q": "ce02-q11",
+   "roteiro": "ce02-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Que volume o caminhão transporta?",
+     "opcoes": [
+      "O volume no corte, 200 m³",
+      "O volume solto, maior que o do corte",
+      "O volume solto, menor que o do corte"
+     ],
+     "correta": 1,
+     "dica": "Terra escavada fica mais fofa ou mais compacta?",
+     "explica": "Ao ser escavado, o solo empola e ocupa mais volume. O caminhão leva material solto."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como passar do corte para o solto?",
+     "opcoes": [
+      "200 × 1,25",
+      "200 ÷ 1,25",
+      "200 × 0,75"
+     ],
+     "correta": 0,
+     "dica": "solto = corte × (1 + E).",
+     "explica": "solto = corte × (1 + E) = 200 × 1,25. Dividir por 1,25 é o caminho inverso (do solto para o corte) e leva a 20 viagens."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o volume solto?",
+     "valor": 250,
+     "unidade": "m³",
+     "dica": "Some um quarto de 200.",
+     "explica": "200 × 1,25 = 200 + 50 = 250 m³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto dá 250 ÷ 8, sem arredondar?",
+     "valor": 31.25,
+     "tol": 0.001,
+     "unidade": "viagens",
+     "dica": "8 × 31 = 248; sobram 2.",
+     "explica": "250 ÷ 8 = 31,25 viagens."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o número mínimo de viagens?",
+     "valor": 32,
+     "unidade": "viagens",
+     "dica": "Pode sobrar terra no terreno?",
+     "explica": "Não existe fração de viagem: 31 deixam 2 m³ para trás. São 32 viagens, a última parcialmente cheia."
+    }
+   ],
+   "fecho": "Solto = 200 × 1,25 = 250 m³; 250 ÷ 8 = 31,25; arredonde para cima: 32 viagens. Erros: arredondar para baixo (31), ignorar o empolamento (25), dividir por 1,25 (20)."
+  }
+ ],
+ "vf": [
+  {
+   "id": "ce02-v1",
+   "afirmacao": "No preço unitário, os encargos sociais incidem só sobre a mão de obra, e o BDI incide sobre todo o custo direto.",
+   "certo": true,
+   "porque": "Encargos existem onde há salário. O BDI incide sobre mão de obra com encargos + materiais + equipamentos."
+  },
+  {
+   "id": "ce02-v2",
+   "afirmacao": "No preço unitário, o BDI incide só sobre a mão de obra com encargos, e os materiais entram sem BDI.",
+   "certo": false,
+   "porque": "O BDI incide sobre todo o custo direto, inclusive materiais: (MO × 2,25 + materiais) × 1,25."
+  },
+  {
+   "id": "ce02-v3",
+   "afirmacao": "Encargos sociais de 125% equivalem a multiplicar a mão de obra sem encargos por 2,25.",
+   "certo": true,
+   "porque": "100% do salário + 125% de encargos = 225%, fator 2,25 (dobro + um quarto)."
+  },
+  {
+   "id": "ce02-v4",
+   "afirmacao": "Encargos sociais de 125% e BDI de 25% podem ser somados em uma taxa única de 150%, aplicada sobre todo o custo.",
+   "certo": false,
+   "porque": "As taxas têm bases diferentes e se aplicam em sequência: (MO × 2,25 + materiais) × 1,25. Somar é distrator previsto."
+  },
+  {
+   "id": "ce02-v5",
+   "afirmacao": "Com 40 reais de mão de obra e 60 de materiais por m², encargos de 125% e BDI de 25%, o preço do m² é 187,50 reais.",
+   "certo": true,
+   "porque": "40 × 2,25 = 90; 90 + 60 = 150 de custo direto; 150 × 1,25 = 187,50."
+  },
+  {
+   "id": "ce02-v6",
+   "afirmacao": "Com custo de 150 mil reais, impostos de 10% e lucro de 15%, ambos sobre o preço de venda, o preço de venda é 187,5 mil reais.",
+   "certo": false,
+   "porque": "Imposto e lucro são % do preço: 150 ÷ 0,75 = 200 mil. Fazer 150 × 1,25 = 187,5 é o erro previsto."
+  },
+  {
+   "id": "ce02-v7",
+   "afirmacao": "Quando impostos e lucro são percentuais do preço de venda, o preço é o custo total dividido por (1 − impostos − lucro).",
+   "certo": true,
+   "porque": "PV = (CD + CI) ÷ (1 − i − L). Ex.: custos de 400.000 com 10% + 10% → 400.000 ÷ 0,80 = 500.000."
+  },
+  {
+   "id": "ce02-v9",
+   "afirmacao": "Se o cimento representa 30% do custo de um serviço e seu preço sobe 20%, o custo do serviço sobe 6%.",
+   "certo": true,
+   "porque": "Variação do custo = variação do insumo × participação = 20% × 30% = 6%."
+  },
+  {
+   "id": "ce02-v10",
+   "afirmacao": "Se o aço representa 25% do custo de uma estrutura e seu preço sobe 20%, o custo da estrutura sobe 20%.",
+   "certo": false,
+   "porque": "Só a fatia do aço cresce: 20% × 25% = 5%. A própria variação do insumo é o distrator principal."
+  },
+  {
+   "id": "ce02-v11",
+   "afirmacao": "Com mão de obra de 40 reais e materiais de 60 reais, a participação da mão de obra no custo é de cerca de 67%.",
+   "certo": false,
+   "porque": "Participação = parte ÷ total = 40 ÷ 100 = 40%. O valor ≈ 67% (40 ÷ 60) é a relação mão de obra/material."
+  },
+  {
+   "id": "ce02-v12",
+   "afirmacao": "Um custo unitário que cai de 250 para 200 reais representa economia de 25%.",
+   "certo": false,
+   "porque": "Economia = (antes − depois) ÷ antes = 50 ÷ 250 = 20%. Dividir pelo valor novo (25%) é o erro previsto."
+  },
+  {
+   "id": "ce02-v13",
+   "afirmacao": "Transporte, alimentação, EPI e ferramentas dos operários são encargos complementares e entram como custo na hora da mão de obra.",
+   "certo": true,
+   "porque": "Não são percentual do salário, como os encargos sociais: entram como valor somado ao custo horário do operário."
+  },
+  {
+   "id": "ce02-v14",
+   "afirmacao": "Administração local, canteiro e mobilização/desmobilização devem ser discriminados na planilha de custos diretos, e não no BDI.",
+   "certo": true,
+   "porque": "Acórdão TCU 2.622/2013, item 9.3.2.1: são itens que podem ser identificados e medidos na obra."
+  },
+  {
+   "id": "ce02-v15",
+   "afirmacao": "A administração central da empresa deve ser discriminada na planilha de custos diretos da obra, fora do BDI.",
+   "certo": false,
+   "porque": "A administração central (a sede) é rateada entre as obras dentro do BDI; a administração local é que vai para a planilha."
+  },
+  {
+   "id": "ce02-v16",
+   "afirmacao": "O salário do engenheiro residente que fica no canteiro deve ser orçado como administração central, dentro do BDI.",
+   "certo": false,
+   "porque": "Engenheiro residente, mestre e almoxarife do canteiro são administração local, discriminada nos custos diretos."
+  },
+  {
+   "id": "ce02-v17",
+   "afirmacao": "IRPJ e CSLL, por incidirem sobre o faturamento, entram na parcela de tributos do BDI de obra pública.",
+   "certo": false,
+   "porque": "IRPJ e CSLL são tributos de natureza direta e personalística e não podem entrar no BDI (Súmula TCU 254)."
+  },
+  {
+   "id": "ce02-v18",
+   "afirmacao": "PIS, COFINS e ISS são tributos sobre o faturamento e fazem parte do BDI.",
+   "certo": true,
+   "porque": "Entram no BDI os tributos sobre o faturamento: PIS, COFINS, ISS e, na empresa desonerada, a CPRB."
+  },
+  {
+   "id": "ce02-v19",
+   "afirmacao": "Na desoneração da folha, a CPRB entra na taxa de encargos sociais, como percentual sobre a mão de obra.",
+   "certo": false,
+   "porque": "A CPRB incide sobre a receita bruta: vai para os tributos do BDI, e a taxa de encargos sociais fica menor."
+  },
+  {
+   "id": "ce02-v20",
+   "afirmacao": "Os BDI de referência do TCU para construção de edifícios são 20,34%, 22,12% e 25,00%.",
+   "certo": true,
+   "porque": "Acórdão 2.622/2013: 1º quartil 20,34%, média 22,12% e 3º quartil 25,00%."
+  },
+  {
+   "id": "ce02-v21",
+   "afirmacao": "Itens de mero fornecimento de materiais e equipamentos recebem BDI maior que o dos serviços, pelo risco da compra.",
+   "certo": false,
+   "porque": "Mero fornecimento leva BDI reduzido (Súmula TCU 253): referência de 11,10% / 14,02% / 16,80%."
+  },
+  {
+   "id": "ce02-v22",
+   "afirmacao": "Com BDI de 25% sobre 2.000.000 de serviços e de 15% sobre 400.000 de elevadores de mero fornecimento, o preço total é 2.960.000.",
+   "certo": true,
+   "porque": "2.000.000 × 1,25 = 2.500.000; 400.000 × 1,15 = 460.000; soma 2.960.000."
+  },
+  {
+   "id": "ce02-v23",
+   "afirmacao": "A estimativa de custo por área × CUB, feita nos estudos preliminares, tem precisão típica de ± 30%.",
+   "certo": true,
+   "porque": "OT-IBR 004/2012: estimativa ± 30%; preliminar ± 20%; analítico ± 10%; definitivo ± 5%."
+  },
+  {
+   "id": "ce02-v24",
+   "afirmacao": "O orçamento analítico, elaborado na fase de projeto básico, tem precisão de ± 5%.",
+   "certo": false,
+   "porque": "Analítico (projeto básico): ± 10%. O ± 5% é do analítico definitivo, no projeto executivo."
+  },
+  {
+   "id": "ce02-v25",
+   "afirmacao": "O orçamento preliminar, feito na fase de anteprojeto, tem precisão de ± 30%.",
+   "certo": false,
+   "porque": "Preliminar (anteprojeto): ± 20%. O ± 30% é da estimativa de custo dos estudos preliminares."
+  },
+  {
+   "id": "ce02-v26",
+   "afirmacao": "Pela Lei 14.133/2021, em regra, o custo unitário de referência de obra pública deve ser menor ou igual à mediana do SINAPI ou do SICRO.",
+   "certo": true,
+   "porque": "Art. 23, § 2º, I: mediana do SINAPI (obras em geral) ou do SICRO (infraestrutura de transportes)."
+  },
+  {
+   "id": "ce02-v27",
+   "afirmacao": "O SICRO, mantido pela Caixa com pesquisa de preços do IBGE, é a referência para obras de edificação.",
+   "certo": false,
+   "porque": "Caixa e IBGE estão no SINAPI, para obras em geral; o SICRO é do DNIT, para infraestrutura de transportes."
+  },
+  {
+   "id": "ce02-v28",
+   "afirmacao": "Município que licita obra sem recursos da União pode definir o valor estimado por outro sistema de custos adotado por ele.",
+   "certo": true,
+   "porque": "Lei 14.133/2021, art. 23, § 3º: exceção à regra do SINAPI/SICRO nas contratações sem recursos da União."
+  },
+  {
+   "id": "ce02-v29",
+   "afirmacao": "Com empolamento de 25%, 100 m³ de solo medidos no corte viram 125 m³ de material solto.",
+   "certo": true,
+   "porque": "solto = corte × (1 + E) = 100 × 1,25 = 125 m³. Do solto para o corte, divide-se por (1 + E)."
+  },
+  {
+   "id": "ce02-v30",
+   "afirmacao": "Na medição de alvenaria, quando o critério desconta só o que excede 2 m², o desconto é calculado sobre a soma das áreas dos vãos.",
+   "certo": false,
+   "porque": "O critério se aplica vão por vão: desconta-se só o excesso de cada vão acima de 2 m²."
+  }
+ ]
+}

@@ -1,0 +1,950 @@
+{
+ "id": "m05",
+ "roteiros": [
+  {
+   "id": "m05-r1",
+   "titulo": "Composta: conte o trabalho em máquina-horas",
+   "reconhecer": "Três ou mais grandezas mudam juntas: máquinas (ou operários), horas por dia, dias e produção. A pergunta é uma delas na situação nova.",
+   "passos": [
+    "Escreva as duas situações em linhas: máquinas, h/dia, dias, produção. Marque com x o que se pede.",
+    "Multiplique máquinas × h/dia × dias da situação completa: é o esforço (máquina-horas).",
+    "Divida a produção por esse esforço: é a taxa (o que 1 máquina faz em 1 hora).",
+    "Divida a produção nova pela taxa: é o esforço novo.",
+    "Divida o esforço novo pelo que já conhece da situação nova (se o x é a produção, multiplique esforço × taxa).",
+    "Converta o decimal de hora: × 60 = minutos (6,25 h = 6 h 15 min)."
+   ],
+   "armadilha": "Ler 7,25 h como 7 h 25 min, ou marcar a taxa ou o total de máquina-horas, que aparecem como alternativas.",
+   "exemplo": "m05-q4"
+  },
+  {
+   "id": "m05-r2",
+   "titulo": "Inversa simples: tempo a mais, a menos ou fração",
+   "reconhecer": "Mais gente (bombas, torneiras, caminhões, operários) faz o MESMO serviço em menos tempo. Pede o novo tempo, \"a mais\", \"diminui em\" ou \"passa a ser\".",
+   "passos": [
+    "Sublinhe a pergunta: novo tempo, diferença (a mais / a menos) ou fração (diminui em / passa a ser)?",
+    "Passe horas e minutos para minutos: 2 h 40 min = 160 min.",
+    "Teste o dobro: dobrou a equipe, o tempo cai à metade? É inversa: o produto fica fixo.",
+    "Multiplique equipe × tempo (bomba-minutos) e divida pela nova equipe.",
+    "Responda o pedido: subtraia para \"a mais\"; faça 1 − fração nova para \"diminui em\"."
+   ],
+   "armadilha": "Marcar o novo tempo quando a pergunta é \"a mais\", ou a fração que o tempo passa a ser (5/8) quando a pergunta é quanto diminui (3/8).",
+   "exemplo": "m05-q3"
+  },
+  {
+   "id": "m05-r3",
+   "titulo": "Mudança no meio ou rendimento diferente",
+   "reconhecer": "A equipe ou a jornada muda depois de alguns dias, ou alguém \"rende o dobro\" ou \"50% a mais\". Pede tempo total, atraso ou horas do último dia.",
+   "passos": [
+    "Converta todos para o trabalhador-padrão: o dobro = 2; 50% a mais = 1,5.",
+    "Calcule o trabalho total: equipe × tempo previsto (operário-dias ou operário-horas).",
+    "Calcule o já feito com a equipe inicial e subtraia: total − já feito = resto.",
+    "Divida o resto pelo que a nova equipe faz por dia (ou por hora): é o tempo do resto.",
+    "Some o tempo já passado se pedem o total; subtraia o previsto se pedem o atraso."
+   ],
+   "armadilha": "Aplicar a nova equipe à obra inteira, como se nada tivesse sido feito, ou marcar o tempo total quando a pergunta é o atraso.",
+   "exemplo": "m05-q5"
+  },
+  {
+   "id": "m05-r4",
+   "titulo": "Direta com conversão e embalagens",
+   "reconhecer": "Consumo por pessoa, por m² ou por hora, em g ou kg, e a resposta pedida em pacotes, sacos ou latas.",
+   "passos": [
+    "Ache o valor de 1: consumo por refeição, por aluno, por m² ou por hora.",
+    "Multiplique por todas as grandezas diretas: pessoas, dias, área.",
+    "Converta a unidade: gramas ÷ 1.000 = quilogramas.",
+    "Divida pelo tamanho da embalagem.",
+    "Arredonde para cima para comprar; para baixo só se pedirem quantas embalagens cheias dá para montar."
+   ],
+   "armadilha": "Arredondar 40,8 pacotes para 40 (falta material) ou marcar a massa em kg no lugar do número de pacotes.",
+   "exemplo": "m05-q7"
+  },
+  {
+   "id": "m05-r5",
+   "titulo": "Incógnita no dado: n sacos e n + 4 sacos",
+   "reconhecer": "O enunciado não dá a quantidade: \"certo número de sacos\" e depois \"4 sacos a mais\", cada compra alimentando tantos animais por tantos dias.",
+   "passos": [
+    "Chame de n a 1ª quantidade e escreva a 2ª como n + 4.",
+    "Multiplique animais × dias em cada situação (cão-dias).",
+    "Iguale os sacos por cão-dia: n/120 = (n + 4)/180.",
+    "Multiplique em cruz e isole n.",
+    "Releia a pergunta: ela pede n ou n + 4?"
+   ],
+   "armadilha": "Parar em n quando a pergunta é a 2ª compra, ou esquecer os dias (ou os animais) ao montar a razão.",
+   "exemplo": "m05-q12"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "m05-g1",
+   "q": "m05-q4",
+   "roteiro": "m05-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "Horas por dia de cada máquina",
+      "Total de máquina-horas",
+      "Peças por máquina-hora"
+     ],
+     "correta": 0,
+     "dica": "Releia o fim do enunciado: \"cada máquina deverá trabalhar, por dia\".",
+     "explica": "Pede horas por dia. Total de máquina-horas e taxa são etapas do caminho, não a resposta."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Esforço da situação conhecida: 4 máquinas × 6 h × 5 dias = ?",
+     "valor": 120,
+     "unidade": "máquina-horas",
+     "dica": "Multiplique as três grandezas da situação completa.",
+     "explica": "4 × 6 × 5 = 120 máquina-horas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Taxa: quantas peças 1 máquina faz em 1 hora?",
+     "valor": 10,
+     "unidade": "peças",
+     "dica": "Produção ÷ esforço: 1.200 ÷ 120.",
+     "explica": "1.200 ÷ 120 = 10 peças por máquina-hora."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Esforço necessário para 1.740 peças?",
+     "valor": 174,
+     "unidade": "máquina-horas",
+     "dica": "Produção nova ÷ taxa.",
+     "explica": "1.740 ÷ 10 = 174 máquina-horas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Na situação nova você conhece 6 máquinas e 4 dias. Quantas horas por dia?",
+     "valor": 7.25,
+     "unidade": "h",
+     "dica": "Divida 174 por 6 × 4.",
+     "explica": "6 × 4 = 24; 174 ÷ 24 = 7,25 h por dia."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "7,25 h em horas e minutos é:",
+     "opcoes": [
+      "7 horas e 15 minutos",
+      "7 horas e 25 minutos",
+      "7 horas e 45 minutos"
+     ],
+     "correta": 0,
+     "dica": "A hora tem 60 minutos, não 100.",
+     "explica": "0,25 h × 60 = 15 min. Ler o decimal como minutos (7 h 25 min) é a pegadinha da banca."
+    }
+   ],
+   "fecho": "Esforço 4 × 6 × 5 = 120; taxa 1.200 ÷ 120 = 10; esforço novo 1.740 ÷ 10 = 174; 174 ÷ (6 × 4) = 7,25 h = 7 h 15 min. Erro típico: ler 7,25 h como 7 h 25 min."
+  },
+  {
+   "id": "m05-g2",
+   "q": "m05-q16",
+   "roteiro": "m05-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Quantas máquinas trabalham na situação nova?",
+     "opcoes": [
+      "5, porque uma foi para manutenção",
+      "6, as mesmas de antes",
+      "7, uma a mais para compensar"
+     ],
+     "correta": 0,
+     "dica": "Procure no enunciado o que aconteceu com uma das máquinas.",
+     "explica": "Uma das 6 foi para manutenção: restam 6 − 1 = 5 máquinas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Esforço conhecido: 6 máquinas × 8 h × 5 dias = ?",
+     "valor": 240,
+     "unidade": "máquina-horas",
+     "dica": "Multiplique as três grandezas da situação completa.",
+     "explica": "6 × 8 × 5 = 240 máquina-horas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Taxa: quantos blocos por máquina-hora?",
+     "valor": 60,
+     "unidade": "blocos",
+     "dica": "14.400 ÷ 240.",
+     "explica": "14.400 ÷ 240 = 60 blocos por máquina-hora."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Esforço necessário para 7.680 blocos?",
+     "valor": 128,
+     "unidade": "máquina-horas",
+     "dica": "Produção nova ÷ taxa.",
+     "explica": "7.680 ÷ 60 = 128 máquina-horas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Com 5 máquinas por 4 dias, quantas horas por dia?",
+     "valor": 6.4,
+     "unidade": "h",
+     "dica": "Divida 128 por 5 × 4.",
+     "explica": "5 × 4 = 20; 128 ÷ 20 = 6,4 h por dia."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "6,4 h em horas e minutos é:",
+     "opcoes": [
+      "6 horas e 24 minutos",
+      "6 horas e 40 minutos",
+      "6 horas e 4 minutos"
+     ],
+     "correta": 0,
+     "dica": "Multiplique só a parte decimal por 60.",
+     "explica": "0,4 h × 60 = 24 min. 6 h 40 min lê o decimal como minutos; 6 h 4 min confunde 0,4 h com 4 min."
+    }
+   ],
+   "fecho": "Taxa 14.400 ÷ 240 = 60; esforço 7.680 ÷ 60 = 128; com 5 máquinas: 128 ÷ 20 = 6,4 h = 6 h 24 min. Erros típicos: usar 6 máquinas (dá 5 h 20 min) ou ler 6,4 h como 6 h 40 min."
+  },
+  {
+   "id": "m05-g3",
+   "q": "m05-q10",
+   "roteiro": "m05-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Comparando com os dias: mais operários e menos horas por dia são, cada um,",
+     "opcoes": [
+      "operários: inversa; horas/dia: inversa",
+      "operários: inversa; horas/dia: direta",
+      "operários: direta; horas/dia: direta"
+     ],
+     "correta": 0,
+     "dica": "Teste do dobro com cada um: dobrou os operários, os dias…? Dobrou as horas por dia, os dias…?",
+     "explica": "Mais operários → menos dias; mais horas por dia → menos dias. As duas são inversas aos dias."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Pelas setas, que expressão dá os dias?",
+     "opcoes": [
+      "6 × 10/12 × 8/5",
+      "6 × 12/10 × 5/8",
+      "6 × 10/12",
+      "6 × 8/5"
+     ],
+     "correta": 0,
+     "dica": "As inversas entram com a razão invertida: velho sobre novo.",
+     "explica": "Inversas entram invertidas: 10/12 e 8/5. 6 × 12/10 × 5/8 trata as duas como diretas; as outras esquecem uma das mudanças."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Primeiro pedaço: 6 × 10/12 = ?",
+     "valor": 5,
+     "unidade": "dias",
+     "dica": "60 ÷ 12.",
+     "explica": "6 × 10 = 60; 60 ÷ 12 = 5."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Agora 5 × 8/5 = ?",
+     "valor": 8,
+     "unidade": "dias",
+     "dica": "O 5 de cima cancela com o 5 de baixo.",
+     "explica": "5 × 8/5 = 8 dias."
+    }
+   ],
+   "fecho": "As duas grandezas são inversas aos dias: x = 6 × 10/12 × 8/5 = 8 dias. Pelo produto: 10 × 8 × 6 = 480; 480 ÷ (12 × 5) = 8. Tratar tudo como direta dá 4,5 dias."
+  },
+  {
+   "id": "m05-g4",
+   "q": "m05-q19",
+   "roteiro": "m05-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "Quantas betoneiras alugar, além das 4",
+      "Quantas betoneiras no total",
+      "Quantas horas por dia operar"
+     ],
+     "correta": 0,
+     "dica": "Leia \"o menor número de betoneiras que ela deverá alugar\".",
+     "explica": "Pede só as alugadas: total necessário menos as 4 que a construtora já tem."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Esforço conhecido: 4 × 6 h × 6 dias = ?",
+     "valor": 144,
+     "unidade": "betoneira-h",
+     "dica": "Betoneiras × horas por dia × dias.",
+     "explica": "4 × 6 × 6 = 144 betoneira-horas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Taxa: m³ por betoneira-hora?",
+     "valor": 2,
+     "unidade": "m³",
+     "dica": "288 ÷ 144.",
+     "explica": "288 ÷ 144 = 2 m³ por betoneira-hora."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Esforço necessário para 500 m³?",
+     "valor": 250,
+     "unidade": "betoneira-h",
+     "dica": "Produção nova ÷ taxa.",
+     "explica": "500 ÷ 2 = 250 betoneira-horas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Cada betoneira trabalha 5 dias × 8 h = 40 h. Quantas betoneiras são precisas (conta exata)?",
+     "valor": 6.25,
+     "unidade": "betoneiras",
+     "dica": "250 ÷ 40.",
+     "explica": "250 ÷ 40 = 6,25 betoneiras."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Deu 6,25. Quantas betoneiras no total?",
+     "opcoes": [
+      "7, arredondando para cima",
+      "6, arredondando para baixo"
+     ],
+     "correta": 0,
+     "dica": "Com 6, quantos m³ saem em 40 h cada?",
+     "explica": "Com 6: 6 × 40 × 2 = 480 m³, não chega a 500. Máquinas, como embalagens, arredondam para cima: 7."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas a construtora precisa alugar?",
+     "valor": 3,
+     "unidade": "betoneiras",
+     "dica": "Total necessário menos as que ela já tem.",
+     "explica": "7 − 4 = 3 betoneiras alugadas."
+    }
+   ],
+   "fecho": "Taxa 288 ÷ 144 = 2; esforço 500 ÷ 2 = 250; 250 ÷ 40 = 6,25 → 7 betoneiras; alugar 7 − 4 = 3. Erros típicos: marcar 7 (o total) ou arredondar para 6 e alugar 2."
+  },
+  {
+   "id": "m05-g5",
+   "q": "m05-q3",
+   "roteiro": "m05-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "Quanto o tempo aumenta",
+      "O novo tempo com 4 bombas",
+      "O tempo de 1 bomba sozinha"
+     ],
+     "correta": 0,
+     "dica": "Leia o final: \"será maior em\".",
+     "explica": "\"Maior em\" pede a diferença entre o novo tempo e o antigo, não o novo tempo."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "2 horas e 40 minutos em minutos?",
+     "valor": 160,
+     "unidade": "min",
+     "dica": "Cada hora tem 60 min.",
+     "explica": "2 × 60 + 40 = 120 + 40 = 160 min."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Número de bombas e tempo para esvaziar são:",
+     "opcoes": [
+      "inversas: o produto fica fixo",
+      "diretas: a razão fica fixa"
+     ],
+     "correta": 0,
+     "dica": "Com o dobro de bombas, o reservatório esvazia em quanto tempo?",
+     "explica": "Menos bombas, mais tempo: inversa. Bombas × tempo é constante."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Trabalho: 5 bombas × 160 min = ?",
+     "valor": 800,
+     "unidade": "bomba-min",
+     "dica": "Multiplique a equipe pelo tempo.",
+     "explica": "5 × 160 = 800 bomba-minutos."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Com 4 bombas, quantos minutos?",
+     "valor": 200,
+     "unidade": "min",
+     "dica": "800 ÷ 4.",
+     "explica": "800 ÷ 4 = 200 min = 3 h 20 min."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos minutos a mais?",
+     "valor": 40,
+     "unidade": "min",
+     "dica": "Novo tempo − tempo antigo.",
+     "explica": "200 − 160 = 40 minutos a mais."
+    }
+   ],
+   "fecho": "160 min × 5 bombas = 800; com 4 bombas, 800 ÷ 4 = 200 min; a mais: 200 − 160 = 40 min. Erro típico: marcar 3 h 20 min, que é o novo tempo, não o acréscimo."
+  },
+  {
+   "id": "m05-g6",
+   "q": "m05-q6",
+   "roteiro": "m05-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "\"O tempo diminuirá em\" pede:",
+     "opcoes": [
+      "a fração que sai do tempo",
+      "a fração que o tempo passa a ser"
+     ],
+     "correta": 0,
+     "dica": "\"Diminui em\" é o que some; \"passa a ser\" é o que fica.",
+     "explica": "\"Diminui em\" pede o que saiu do tempo. A fração que fica também costuma estar nas alternativas."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com 8 registros no lugar de 5, o novo tempo é:",
+     "opcoes": [
+      "5/8 de T",
+      "8/5 de T",
+      "3/5 de T"
+     ],
+     "correta": 0,
+     "dica": "Inversa: 5 × T = 8 × T novo.",
+     "explica": "5 × T = 8 × T novo, então T novo = 5/8 de T. 8/5 trata como direta."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Conferindo com número: se 5 registros levam 40 min, quanto levam 8?",
+     "valor": 25,
+     "unidade": "min",
+     "dica": "5 × 40 = 200 registro-minutos; divida por 8.",
+     "explica": "200 ÷ 8 = 25 min. Caiu 15 min."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Em que fração o tempo diminui?",
+     "opcoes": [
+      "3/8",
+      "5/8",
+      "3/5"
+     ],
+     "correta": 0,
+     "dica": "1 − fração nova.",
+     "explica": "1 − 5/8 = 3/8. Conferência: 15/40 = 3/8. 5/8 é quanto passa a ser; 3/5 divide os registros a mais pelos 5, como direta."
+    }
+   ],
+   "fecho": "Inversa: o tempo passa a 5/8 e diminui 1 − 5/8 = 3/8. Teste: 40 min viram 25 min, caem 15 min, e 15/40 = 3/8. Erro típico: marcar 5/8, o que o tempo passa a ser."
+  },
+  {
+   "id": "m05-g7",
+   "q": "m05-q5",
+   "roteiro": "m05-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "O atraso em relação às 4 h previstas",
+      "O tempo total de enchimento",
+      "O tempo depois do fechamento"
+     ],
+     "correta": 0,
+     "dica": "Leia o final: \"em relação ao previsto, o enchimento atrasou\".",
+     "explica": "Pede o atraso: tempo total − 4 h previstas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Trabalho total: 6 torneiras × 4 h = ?",
+     "valor": 24,
+     "unidade": "torneira-h",
+     "dica": "Equipe × tempo previsto.",
+     "explica": "6 × 4 = 24 torneira-horas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Já feito na 1ª hora, com as 6 abertas?",
+     "valor": 6,
+     "unidade": "torneira-h",
+     "dica": "Equipe inicial × tempo decorrido.",
+     "explica": "6 × 1 = 6 torneira-horas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto falta?",
+     "valor": 18,
+     "unidade": "torneira-h",
+     "dica": "Total − já feito.",
+     "explica": "24 − 6 = 18 torneira-horas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Com 4 torneiras abertas, em quantas horas sai o resto?",
+     "valor": 4.5,
+     "unidade": "h",
+     "dica": "Resto ÷ nova equipe (6 − 2 = 4).",
+     "explica": "18 ÷ 4 = 4,5 h = 4 h 30 min."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Tempo total desde o início, em horas?",
+     "valor": 5.5,
+     "unidade": "h",
+     "dica": "Some a 1ª hora.",
+     "explica": "1 + 4,5 = 5,5 h = 5 h 30 min."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual foi o atraso?",
+     "opcoes": [
+      "1 hora e 30 minutos",
+      "1 hora e 50 minutos",
+      "2 horas"
+     ],
+     "correta": 0,
+     "dica": "Tempo total − previsto; e 0,5 h = 30 min.",
+     "explica": "5,5 − 4 = 1,5 h = 1 h 30 min. 2 horas sai de aplicar as 4 torneiras à caixa inteira; 1 h 50 min lê 1,5 h como 1 h 50 min."
+    }
+   ],
+   "fecho": "Total 24; feito 6; resto 18 ÷ 4 = 4,5 h; total 5,5 h; atraso 1 h 30 min. Erro típico: refazer tudo com 4 torneiras (24 ÷ 4 = 6 h) e marcar 2 horas."
+  },
+  {
+   "id": "m05-g8",
+   "q": "m05-q15",
+   "roteiro": "m05-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "De onde sai a taxa (metros por operário-hora)?",
+     "opcoes": [
+      "Do 1º dia: tem operários, horas e metros",
+      "Dos 420 m divididos pelos 3 dias",
+      "Do 3º dia"
+     ],
+     "correta": 0,
+     "dica": "Qual dia informa a produção feita?",
+     "explica": "Só o 1º dia dá operários, horas e metros feitos. É dele que sai a taxa."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Esforço do 1º dia: 4 operários × 8 h = ?",
+     "valor": 32,
+     "unidade": "operário-h",
+     "dica": "Operários × horas.",
+     "explica": "4 × 8 = 32 operário-horas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Taxa: metros por operário-hora?",
+     "valor": 3,
+     "unidade": "m",
+     "dica": "96 ÷ 32.",
+     "explica": "96 ÷ 32 = 3 m por operário-hora."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "2º dia: 5 × 6 = 30 operário-horas. Quantos metros foram feitos?",
+     "valor": 90,
+     "unidade": "m",
+     "dica": "Esforço × taxa.",
+     "explica": "30 × 3 = 90 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos metros faltam para o 3º dia?",
+     "valor": 234,
+     "unidade": "m",
+     "dica": "Desconte os dois dias: 420 − 96 − 90.",
+     "explica": "420 − 96 − 90 = 234 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Esforço do 3º dia, em operário-horas?",
+     "valor": 78,
+     "unidade": "operário-h",
+     "dica": "Metros que faltam ÷ taxa.",
+     "explica": "234 ÷ 3 = 78 operário-horas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Com 12 operários, quantas horas cada um?",
+     "valor": 6.5,
+     "unidade": "h",
+     "dica": "78 ÷ 12.",
+     "explica": "78 ÷ 12 = 6,5 h."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "6,5 h em horas e minutos é:",
+     "opcoes": [
+      "6 horas e 30 minutos",
+      "6 horas e 50 minutos",
+      "9 horas"
+     ],
+     "correta": 0,
+     "dica": "0,5 h é meia hora.",
+     "explica": "0,5 × 60 = 30 min. 6 h 50 min lê o decimal como minutos; 9 horas esquece de descontar o 2º dia."
+    }
+   ],
+   "fecho": "Taxa do 1º dia: 96 ÷ 32 = 3 m; 2º dia fez 90 m; faltam 234 m = 78 operário-horas; 78 ÷ 12 = 6,5 h = 6 h 30 min. Erro típico: não descontar o 2º dia (dá 9 horas)."
+  },
+  {
+   "id": "m05-g9",
+   "q": "m05-q27",
+   "roteiro": "m05-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "O atraso em relação aos 18 dias",
+      "O total de dias da reforma",
+      "Os dias depois da troca de equipe"
+     ],
+     "correta": 0,
+     "dica": "Leia: \"em relação ao prazo inicial, a reforma terminou com um atraso de\".",
+     "explica": "Pede o atraso: total de dias − 18."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Serviço total: 10 operários × 18 dias = ?",
+     "valor": 180,
+     "unidade": "operário-dia",
+     "dica": "Equipe × prazo previsto.",
+     "explica": "10 × 18 = 180 operário-dias."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Em 6 dias foram feitos 10 × 6 = 60. Quanto falta?",
+     "valor": 120,
+     "unidade": "operário-dia",
+     "dica": "Total − já feito.",
+     "explica": "180 − 60 = 120 operário-dias."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "A nova equipe vale quantos operários-padrão?",
+     "opcoes": [
+      "8: ficaram 6, e o novo vale 2",
+      "7: ficaram 6, mais 1 contratado",
+      "6: só os que ficaram"
+     ],
+     "correta": 0,
+     "dica": "Saíram 4 dos 10; o contratado rende o dobro.",
+     "explica": "10 − 4 = 6 ficam; o novo vale 2. Equipe: 6 + 2 = 8 operários-padrão."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Em quantos dias a nova equipe faz o resto?",
+     "valor": 15,
+     "unidade": "dias",
+     "dica": "120 ÷ 8.",
+     "explica": "120 ÷ 8 = 15 dias."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Total de dias desde o início?",
+     "valor": 21,
+     "unidade": "dias",
+     "dica": "Some os 6 dias iniciais.",
+     "explica": "6 + 15 = 21 dias."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Atraso em relação aos 18 dias?",
+     "valor": 3,
+     "unidade": "dias",
+     "dica": "Total − previsto.",
+     "explica": "21 − 18 = 3 dias de atraso."
+    }
+   ],
+   "fecho": "Total 180; feito 60; resto 120 ÷ 8 operários-padrão = 15 dias; total 21; atraso 3 dias. Erros típicos: marcar 15 ou 21, ou aplicar a nova equipe à obra inteira (180 ÷ 8 = 22,5)."
+  },
+  {
+   "id": "m05-g10",
+   "q": "m05-q33",
+   "roteiro": "m05-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "Pacotes de 5 kg para 20 dias",
+      "Quilos de arroz para 20 dias",
+      "Pacotes para 1 dia"
+     ],
+     "correta": 0,
+     "dica": "Leia o final: \"o número mínimo de pacotes a comprar\".",
+     "explica": "Pede pacotes inteiros para os 20 dias letivos. A massa em kg é etapa, não resposta."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Arroz por dia, em gramas: 360 alunos × 80 g = ?",
+     "valor": 28800,
+     "unidade": "g",
+     "dica": "36 × 8 = 288; acrescente os zeros.",
+     "explica": "360 × 80 = 28.800 g por dia."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "28.800 g em quilogramas?",
+     "valor": 28.8,
+     "unidade": "kg",
+     "dica": "Divida por 1.000.",
+     "explica": "28.800 ÷ 1.000 = 28,8 kg."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Em 20 dias, quantos kg?",
+     "valor": 576,
+     "unidade": "kg",
+     "dica": "28,8 × 20 = 28,8 × 2 × 10.",
+     "explica": "28,8 × 20 = 576 kg."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos pacotes de 5 kg, na conta exata?",
+     "valor": 115.2,
+     "unidade": "pacotes",
+     "dica": "576 ÷ 5.",
+     "explica": "576 ÷ 5 = 115,2 pacotes."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quantos pacotes comprar?",
+     "opcoes": [
+      "116",
+      "115",
+      "576"
+     ],
+     "correta": 0,
+     "dica": "Com 115 pacotes, quantos kg você teria?",
+     "explica": "115 × 5 = 575 kg: faltaria 1 kg. Para comprar, arredonde para cima: 116. 576 é a massa em kg."
+    }
+   ],
+   "fecho": "360 × 80 g = 28,8 kg por dia; × 20 = 576 kg; 576 ÷ 5 = 115,2 → 116 pacotes. Erros típicos: arredondar para baixo (115) ou marcar 576, a massa."
+  },
+  {
+   "id": "m05-g11",
+   "q": "m05-q12",
+   "roteiro": "m05-r5",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "Sacos da 2ª compra",
+      "Sacos da 1ª compra",
+      "Dias de ração"
+     ],
+     "correta": 0,
+     "dica": "Releia a última frase do enunciado.",
+     "explica": "Pede a 2ª compra, que tem 4 sacos a mais que a 1ª."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "1ª compra alimenta 15 cães por 8 dias. Quantos cão-dias?",
+     "valor": 120,
+     "unidade": "cão-dias",
+     "dica": "Cães × dias.",
+     "explica": "15 × 8 = 120 cão-dias."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "2ª compra alimenta 12 cães por 15 dias. Quantos cão-dias?",
+     "valor": 180,
+     "unidade": "cão-dias",
+     "dica": "Cães × dias.",
+     "explica": "12 × 15 = 180 cão-dias."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com n sacos na 1ª compra, qual equação vale?",
+     "opcoes": [
+      "n/120 = (n + 4)/180",
+      "n/180 = (n + 4)/120",
+      "n × 120 = (n + 4) × 180"
+     ],
+     "correta": 0,
+     "dica": "Os sacos por cão-dia são os mesmos nas duas compras.",
+     "explica": "Sacos ÷ cão-dias é constante (direta): n/120 = (n + 4)/180. Trocar os denominadores ou usar produto monta como inversa."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Resolva: 180n = 120n + 480. Quanto é n?",
+     "valor": 8,
+     "unidade": "sacos",
+     "dica": "Passe 120n para a esquerda.",
+     "explica": "60n = 480 → n = 8."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos sacos na 2ª compra?",
+     "valor": 12,
+     "unidade": "sacos",
+     "dica": "A 2ª tem 4 a mais que a 1ª.",
+     "explica": "8 + 4 = 12 sacos. Checagem: 8/120 = 12/180 = 1/15."
+    }
+   ],
+   "fecho": "Cão-dias: 120 e 180. n/120 = (n + 4)/180 → 60n = 480 → n = 8; a 2ª compra é 8 + 4 = 12. Erro típico: parar em 8, a 1ª compra."
+  },
+  {
+   "id": "m05-g12",
+   "q": "m05-q35",
+   "roteiro": "m05-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "A máquina nova rende 50% a mais. Ela vale quantas máquinas antigas?",
+     "opcoes": [
+      "1,5",
+      "0,5",
+      "2"
+     ],
+     "correta": 0,
+     "dica": "Uma antiga inteira mais metade de uma antiga.",
+     "explica": "1 + 50% de 1 = 1,5 máquina antiga."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Juntas, as duas valem quantas máquinas antigas?",
+     "valor": 2.5,
+     "unidade": "antigas",
+     "dica": "Some a antiga com a nova convertida.",
+     "explica": "1 + 1,5 = 2,5 máquinas antigas."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "O serviço vale 1 × 12 = 12 máquina-horas. Como sai o tempo?",
+     "opcoes": [
+      "12 ÷ 2,5",
+      "12 × 1,5",
+      "12 ÷ 2"
+     ],
+     "correta": 0,
+     "dica": "Trabalho total ÷ equipe convertida.",
+     "explica": "Tempo = 12 ÷ 2,5. 12 × 1,5 faz render mais demorar mais; 12 ÷ 2 trata as máquinas como iguais."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto dá 12 ÷ 2,5, em horas?",
+     "valor": 4.8,
+     "unidade": "h",
+     "dica": "Multiplique em cima e embaixo por 2: 24 ÷ 5.",
+     "explica": "12 ÷ 2,5 = 24 ÷ 5 = 4,8 h."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "4,8 h em horas e minutos é:",
+     "opcoes": [
+      "4 h 48 min.",
+      "4 h 8 min.",
+      "6 h."
+     ],
+     "correta": 0,
+     "dica": "0,8 × 60.",
+     "explica": "0,8 h × 60 = 48 min. 4 h 8 min lê 0,8 como 8 minutos."
+    }
+   ],
+   "fecho": "Converta a equipe: 1 + 1,5 = 2,5 antigas; 12 ÷ 2,5 = 4,8 h = 4 h 48 min. Erros típicos: tratar as máquinas como iguais (6 h) ou ler 0,8 h como 8 min."
+  }
+ ],
+ "vf": [
+  {
+   "id": "m05-v1",
+   "afirmacao": "Número de operários e dias para concluir o mesmo serviço são grandezas inversamente proporcionais.",
+   "certo": true,
+   "porque": "Dobrando os operários, os dias caem à metade: o produto operários × dias fica constante."
+  },
+  {
+   "id": "m05-v2",
+   "afirmacao": "Em grandezas inversamente proporcionais, a razão entre elas é constante.",
+   "certo": false,
+   "porque": "Na inversa o constante é o produto. Razão constante é a marca da direta."
+  },
+  {
+   "id": "m05-v3",
+   "afirmacao": "Uma regra de três que dá 6,25 h corresponde a 6 h 25 min.",
+   "certo": false,
+   "porque": "Decimal da hora × 60: 0,25 × 60 = 15 min. Então 6,25 h = 6 h 15 min."
+  },
+  {
+   "id": "m05-v4",
+   "afirmacao": "0,75 h corresponde a 45 minutos.",
+   "certo": true,
+   "porque": "Decimal da hora × 60: 0,75 × 60 = 45 min."
+  },
+  {
+   "id": "m05-v5",
+   "afirmacao": "Trocando 3 válvulas iguais por 4, o tempo para esvaziar o tanque diminui em 3/4.",
+   "certo": false,
+   "porque": "Com 4 válvulas no lugar de 3, o tempo passa a ser 3/4 e diminui em 1/4."
+  },
+  {
+   "id": "m05-v6",
+   "afirmacao": "Se 4 máquinas fazem um serviço em 6 h, 3 máquinas iguais fazem o mesmo serviço com 2 h a mais.",
+   "certo": true,
+   "porque": "4 × 6 = 24 máquina-horas; 24 ÷ 3 = 8 h; a mais: 8 − 6 = 2 h."
+  },
+  {
+   "id": "m05-v7",
+   "afirmacao": "Velocidade de um caminhão e distância percorrida em 2 horas são grandezas inversamente proporcionais.",
+   "certo": false,
+   "porque": "Com o tempo fixo, o dobro da velocidade percorre o dobro da distância: direta. Velocidade é inversa ao tempo, não à distância."
+  },
+  {
+   "id": "m05-v8",
+   "afirmacao": "Idade e altura de uma criança crescem juntas, mas não são grandezas proporcionais.",
+   "certo": true,
+   "porque": "A razão entre elas não é constante. Crescer junto não basta para ser direta."
+  },
+  {
+   "id": "m05-v9",
+   "afirmacao": "Se a conta deu 9,9 sacos de argamassa, devem ser comprados 9 sacos.",
+   "certo": false,
+   "porque": "Para comprar o necessário, arredonde para cima: 10 sacos. Com 9 faltaria argamassa."
+  },
+  {
+   "id": "m05-v10",
+   "afirmacao": "Na composta pelo produto, a taxa é a produção dividida por máquinas × horas por dia × dias.",
+   "certo": true,
+   "porque": "Taxa = produção ÷ (máquinas × h/dia × dias); depois, esforço novo = produção nova ÷ taxa."
+  },
+  {
+   "id": "m05-v11",
+   "afirmacao": "No método das setas, cada grandeza é comparada com a grandeza da coluna vizinha.",
+   "certo": false,
+   "porque": "Compare cada grandeza só com a coluna do x; as inversas entram com a razão invertida."
+  },
+  {
+   "id": "m05-v12",
+   "afirmacao": "Quando a equipe muda no meio da obra, o tempo restante é o trabalho total dividido pela nova equipe.",
+   "certo": false,
+   "porque": "Desconte o que já foi feito: total − já feito = resto; o tempo do resto é o resto ÷ nova equipe."
+  },
+  {
+   "id": "m05-v13",
+   "afirmacao": "Um trabalhador que rende 50% a mais que o padrão vale 1,5 trabalhador-padrão.",
+   "certo": true,
+   "porque": "\"Rende 50% a mais\" vale 1,5. Converta a equipe e divida o trabalho total por ela."
+  },
+  {
+   "id": "m05-v14",
+   "afirmacao": "Se 6 pintores pintam um galpão em 12 dias, 4 pintores iguais pintam o mesmo galpão em 8 dias.",
+   "certo": false,
+   "porque": "Inversa: 6 × 12 = 72 pintor-dias; 72 ÷ 4 = 18 dias. 8 dias sai de montar como direta."
+  },
+  {
+   "id": "m05-v15",
+   "afirmacao": "Para saber quantas embalagens cheias dá para montar, o resultado da divisão se arredonda para baixo.",
+   "certo": true,
+   "porque": "Embalagens cheias que dá para montar: para baixo. Para comprar sacos e pacotes: para cima."
+  },
+  {
+   "id": "m05-v16",
+   "afirmacao": "Com 6 torneiras iguais no lugar de 4, o tempo para encher a caixa passa a ser 2/3 do original.",
+   "certo": true,
+   "porque": "Inversa: 4 × T = 6 × T novo, então T novo = 4/6 = 2/3 de T; diminui 1/3."
+  }
+ ]
+}

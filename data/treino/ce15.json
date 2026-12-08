@@ -1,0 +1,595 @@
+{
+ "id": "ce15",
+ "roteiros": [
+  {
+   "id": "ce15-r1",
+   "titulo": "Qual é a estaca? (processo executivo)",
+   "reconhecer": "O enunciado descreve equipamento e material (sonda, pilão, trado, argamassa, macaco) e pede o nome da estaca.",
+   "passos": [
+    "Sublinhe no enunciado o equipamento e o material que preenche o furo.",
+    "Decida se a estaca é cravada (empurra o solo) ou escavada (tira o solo).",
+    "Ligue a palavra-chave: piteira → Strauss; pilão → Franki; argamassa → raiz; macaco → mega.",
+    "Se aparece trado, separe: manual → broca; contínuo com concreto pela haste → hélice contínua.",
+    "Desempate pelo detalhe: base alargada (Franki), armadura depois (hélice), armada inteira (raiz)."
+   ],
+   "armadilha": "Confundir Strauss com Franki porque as duas usam tubo: a Strauss tem piteira e concreto apiloado; a Franki, pilão e base alargada.",
+   "exemplo": "ce15-q1"
+  },
+  {
+   "id": "ce15-r2",
+   "titulo": "Valor da NBR 6122 com conta curta",
+   "reconhecer": "Cita a NBR 6122 e dá uma área, uma carga ou um alívio: sapata com carga excêntrica, viga alavanca, peso próprio.",
+   "passos": [
+    "Identifique a regra: área comprimida, alívio da viga alavanca ou peso próprio da sapata.",
+    "Leia a condição: solicitações características (2/3) ou de cálculo (1/2)?",
+    "Aplique o percentual sobre a grandeza certa: os 50% da alavanca valem sobre o alívio, não sobre a carga.",
+    "Faça a conta e confira o sentido: o alívio se subtrai da carga; o peso próprio se soma."
+   ],
+   "armadilha": "Trocar 2/3 por 50% (ou o contrário) e descontar o alívio inteiro da viga alavanca, em vez de só a metade.",
+   "exemplo": "ce15-q9"
+  },
+  {
+   "id": "ce15-r3",
+   "titulo": "Área da sapata e número de estacas",
+   "reconhecer": "Dá a carga do pilar e a tensão admissível do solo ou a carga de uma estaca; pede área, lados da sapata ou número de estacas.",
+   "passos": [
+    "Some o peso próprio se o enunciado cita a norma: carga permanente × 1,05.",
+    "Converta a tensão: MPa × 1.000 = kN/m² (0,25 MPa = 250 kN/m²).",
+    "Para estaca, ache a carga admissível: ruptura ÷ FS (2,0 em método semiempírico).",
+    "Divida a carga pela tensão (área) ou pela carga admissível de uma estaca (número de estacas).",
+    "Arredonde o número de estacas para cima; se pedir abas iguais, use L − B = a − b."
+   ],
+   "armadilha": "Esquecer os 5% de peso próprio, arredondar o número de estacas para baixo ou errar a conversão de MPa para kN/m².",
+   "exemplo": "ce15-q18"
+  },
+  {
+   "id": "ce15-r4",
+   "titulo": "Bloco sobre estacas: biela e tirante",
+   "reconhecer": "Bloco rígido sobre 2 ou 3 estacas, carga P no pilar e o ângulo da biela (sen α, cos α ou os catetos do triângulo).",
+   "passos": [
+    "Divida a carga pelo número de estacas: R = P/2 ou R = P/3.",
+    "Ache sen α e tg α; com catetos 0,6 e 0,8, a hipotenusa é 1,0.",
+    "Calcule a biela: C = R ÷ sen α.",
+    "Se pedir o tirante, calcule T = R ÷ tg α (ou C × cos α)."
+   ],
+   "armadilha": "Dividir por cos α em vez de sen α, ou usar a carga total do pilar no lugar da reação de uma estaca.",
+   "exemplo": "ce15-q17"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "ce15-g1",
+   "q": "ce15-q6",
+   "roteiro": "ce15-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Antes de dividir, o que a NBR 6122 manda somar à carga permanente de 1.000 kN?",
+     "opcoes": [
+      "Nada: usa só os 1.000 kN do pilar",
+      "Peso próprio de no mínimo 5% da carga permanente",
+      "Peso próprio de no mínimo 10% da carga permanente"
+     ],
+     "correta": 1,
+     "dica": "O enunciado fala em peso próprio mínimo exigido pela norma.",
+     "explica": "A NBR 6122 manda considerar o peso próprio da sapata com no mínimo 5% da carga vertical permanente. Sem ele, a resposta cai em 4,0 m²; com 10%, em 4,4 m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a carga total que vai para o solo?",
+     "valor": 1050,
+     "unidade": "kN",
+     "dica": "Carga × 1,05.",
+     "explica": "1.000 + 5% de 1.000 = 1.000 + 50 = 1.050 kN."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale 0,25 MPa em kN/m²?",
+     "valor": 250,
+     "unidade": "kN/m²",
+     "dica": "1 MPa = 1.000 kPa e 1 kPa = 1 kN/m².",
+     "explica": "0,25 MPa = 250 kPa = 250 kN/m². Errar essa conversão leva aos distratores 42 m² e 0,42 m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a área mínima da base?",
+     "valor": 4.2,
+     "unidade": "m²",
+     "dica": "Área = carga ÷ tensão admissível.",
+     "explica": "A = 1.050 ÷ 250 = 4,2 m²."
+    }
+   ],
+   "fecho": "Some 5% de peso próprio (1.050 kN), converta 0,25 MPa em 250 kN/m² e divida: 4,2 m². O erro típico é esquecer o peso próprio e marcar 4,0 m²."
+  },
+  {
+   "id": "ce15-g2",
+   "q": "ce15-q18",
+   "roteiro": "ce15-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Como se monta a conta do número de estacas?",
+     "opcoes": [
+      "(carga + 5% de peso próprio) ÷ carga admissível da estaca",
+      "Carga do pilar ÷ carga admissível, sem peso próprio",
+      "(carga + 5%) ÷ (carga admissível ÷ 2,0)"
+     ],
+     "correta": 0,
+     "dica": "A carga admissível da estaca já tem o fator de segurança embutido.",
+     "explica": "O bloco pesa no mínimo 5% da carga permanente (NBR 6122), e a carga admissível já incorpora o FS. Dividir de novo por 2,0 leva às 9 estacas; esquecer o peso próprio leva às 4."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a carga total sobre as estacas?",
+     "valor": 2100,
+     "unidade": "kN",
+     "dica": "2.000 × 1,05.",
+     "explica": "5% de 2.000 = 100 kN; 2.000 + 100 = 2.100 kN."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto dá a divisão da carga total pela carga admissível de uma estaca?",
+     "valor": 4.2,
+     "dica": "Divida por 500.",
+     "explica": "2.100 ÷ 500 = 4,2."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o número mínimo de estacas?",
+     "valor": 5,
+     "unidade": "estacas",
+     "dica": "Pode haver 4,2 estacas na obra?",
+     "explica": "Número de estacas se arredonda para cima: 4,2 → 5. Com 4 estacas, a carga passaria da admissível."
+    }
+   ],
+   "fecho": "2.000 × 1,05 = 2.100 kN; 2.100 ÷ 500 = 4,2, arredondado para cima: 5 estacas. A armadilha é marcar 4, esquecendo o peso próprio ou arredondando para baixo."
+  },
+  {
+   "id": "ce15-g3",
+   "q": "ce15-q27",
+   "roteiro": "ce15-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "A estaca tem 1.000 kN de ruptura por método semiempírico. Qual carga por estaca entra na conta?",
+     "opcoes": [
+      "1.000 kN, a própria ruptura",
+      "Ruptura ÷ FS 2,0",
+      "Ruptura ÷ FS 3,0"
+     ],
+     "correta": 1,
+     "dica": "Fundação profunda, método semiempírico: qual é o FS global?",
+     "explica": "Pela NBR 6122, fundação profunda por método semiempírico usa FS = 2,0. O FS 3,0 é o da fundação rasa; usar a ruptura direto esquece o FS."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a carga admissível de uma estaca?",
+     "valor": 500,
+     "unidade": "kN",
+     "dica": "Ruptura ÷ FS.",
+     "explica": "1.000 ÷ 2,0 = 500 kN."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a carga total, com o peso próprio mínimo do bloco?",
+     "valor": 2100,
+     "unidade": "kN",
+     "dica": "Peso próprio mínimo: 5% da carga permanente.",
+     "explica": "2.000 × 1,05 = 2.100 kN."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto dá a carga total dividida pela carga admissível de uma estaca?",
+     "valor": 4.2,
+     "dica": "Divida por 500.",
+     "explica": "2.100 ÷ 500 = 4,2."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o número mínimo de estacas?",
+     "valor": 5,
+     "unidade": "estacas",
+     "dica": "Estaca não se divide: para que lado se arredonda?",
+     "explica": "Arredonda-se sempre para cima: 4,2 → 5 estacas."
+    }
+   ],
+   "fecho": "Admissível = 1.000 ÷ 2,0 = 500 kN; carga = 2.000 × 1,05 = 2.100 kN; 2.100 ÷ 500 = 4,2 → 5 estacas. Quem usa a ruptura sem FS chega a 3; quem usa FS 3,0, a 7."
+  },
+  {
+   "id": "ce15-g4",
+   "q": "ce15-q17",
+   "roteiro": "ce15-r4",
+   "passos": [
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto cada estaca recebe do pilar de 1.200 kN?",
+     "valor": 600,
+     "unidade": "kN",
+     "dica": "A carga é centrada e o bloco tem duas estacas.",
+     "explica": "R = P/2 = 1.200 ÷ 2 = 600 kN."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual relação dá a força de compressão na biela?",
+     "opcoes": [
+      "C = R ÷ sen α",
+      "C = R ÷ cos α",
+      "C = R × cos α",
+      "C = P ÷ sen α, com a carga total"
+     ],
+     "correta": 0,
+     "dica": "A componente vertical da biela equilibra a reação da estaca.",
+     "explica": "C × sen α = R, logo C = R ÷ sen α (α medido a partir da horizontal). Dividir por cos α dá 1.000 kN; usar P inteiro dá 1.500 kN."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a força de compressão em cada biela?",
+     "valor": 750,
+     "unidade": "kN",
+     "dica": "Divida a reação por 0,8.",
+     "explica": "C = 600 ÷ 0,8 = 750 kN. O tirante seria T = 750 × 0,6 = 450 kN, outro distrator."
+    }
+   ],
+   "fecho": "R = 1.200 ÷ 2 = 600 kN; C = 600 ÷ 0,8 = 750 kN. Cuidado: 450 kN é o tirante e 600 kN é só a reação da estaca."
+  },
+  {
+   "id": "ce15-g5",
+   "q": "ce15-q9",
+   "roteiro": "ce15-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Pela NBR 6122, sobre o que incidem os 50% da viga alavanca?",
+     "opcoes": [
+      "Sobre o alívio de 160 kN",
+      "Sobre a carga de 1.000 kN do pilar",
+      "Sobre nada: desconta-se o alívio inteiro"
+     ],
+     "correta": 0,
+     "dica": "A norma limita quanto do alívio pode ser aproveitado.",
+     "explica": "Só 50% do alívio entra no projeto da fundação. Aplicar 50% sobre a carga dá 500 kN; descontar o alívio inteiro dá 840 kN."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto do alívio pode ser descontado?",
+     "valor": 80,
+     "unidade": "kN",
+     "dica": "Metade de 160.",
+     "explica": "50% de 160 = 80 kN."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "O que se faz com esses 80 kN?",
+     "opcoes": [
+      "Subtrair da carga do pilar",
+      "Somar à carga do pilar"
+     ],
+     "correta": 0,
+     "dica": "Alívio quer dizer que a carga diminui ou aumenta?",
+     "explica": "A viga alavanca puxa o pilar interno para cima: a carga diminui. Somar leva ao distrator 1.080 kN."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Para que carga se dimensiona a fundação do pilar interno?",
+     "valor": 920,
+     "unidade": "kN",
+     "dica": "1.000 menos o que você achou.",
+     "explica": "1.000 − 80 = 920 kN."
+    }
+   ],
+   "fecho": "Só metade do alívio vale: 50% de 160 = 80 kN, e 1.000 − 80 = 920 kN. O erro mais comum é descontar o alívio inteiro e marcar 840 kN."
+  },
+  {
+   "id": "ce15-g6",
+   "q": "ce15-q7",
+   "roteiro": "ce15-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Com solicitações características, qual fração mínima da base deve ficar comprimida?",
+     "opcoes": [
+      "2/3 da área total",
+      "50% da área total",
+      "1/3 da área total",
+      "75% da área total"
+     ],
+     "correta": 0,
+     "dica": "Característica = 2/3; cálculo = metade.",
+     "explica": "NBR 6122: 2/3 com solicitações características e 50% com solicitações de cálculo. A troca entre os dois é a pegadinha preferida da banca."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a área total da sapata?",
+     "valor": 6,
+     "unidade": "m²",
+     "dica": "Multiplique os lados.",
+     "explica": "2,0 × 3,0 = 6,0 m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a área comprimida mínima?",
+     "valor": 4,
+     "unidade": "m²",
+     "dica": "2/3 da área total.",
+     "explica": "2/3 × 6,0 = 4,0 m²."
+    }
+   ],
+   "fecho": "Área total 6,0 m²; com solicitações características vale 2/3: 4,0 m². Quem usa 50% (regra das solicitações de cálculo) marca 3,0 m²."
+  },
+  {
+   "id": "ce15-g7",
+   "q": "ce15-q16",
+   "roteiro": "ce15-r3",
+   "passos": [
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale 0,25 MPa em kN/m²?",
+     "valor": 250,
+     "unidade": "kN/m²",
+     "dica": "MPa × 1.000 = kN/m².",
+     "explica": "0,25 MPa = 250 kPa = 250 kN/m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a área mínima da sapata?",
+     "valor": 4.6,
+     "unidade": "m²",
+     "dica": "Carga ÷ tensão admissível; o peso próprio já está incluído.",
+     "explica": "A = 1.150 ÷ 250 = 4,6 m²."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a condição de abas iguais impõe aos lados da sapata?",
+     "opcoes": [
+      "L − B = 0,50 − 0,20 = 0,30 m",
+      "L = B: sapata quadrada",
+      "L ÷ B = 50 ÷ 20: lados proporcionais ao pilar"
+     ],
+     "correta": 0,
+     "dica": "Se cada aba é igual, a diferença entre os lados da sapata repete a do pilar.",
+     "explica": "Com o mesmo balanço nas duas direções, L − B = a − b = 0,50 − 0,20 = 0,30 m. A sapata quadrada sob pilar retangular dá abas diferentes."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual par de lados atende B × (B + 0,30) = 4,6?",
+     "opcoes": [
+      "2,0 m × 2,3 m",
+      "2,15 m × 2,15 m",
+      "1,5 m × 3,0 m",
+      "2,3 m × 2,3 m"
+     ],
+     "correta": 0,
+     "dica": "Teste B = 2,0 de cabeça.",
+     "explica": "2,0 × 2,3 = 4,6 m², com abas de (2,0 − 0,2)/2 = 0,9 m e (2,3 − 0,5)/2 = 0,9 m. 1,5 × 3,0 = 4,5 m² não basta; os quadrados têm abas desiguais."
+    }
+   ],
+   "fecho": "A = 1.150 ÷ 250 = 4,6 m²; abas iguais dão L = B + 0,30; B = 2,0 fecha: 2,0 × 2,3 = 4,6. A armadilha é a sapata quadrada, que atende à área mas não às abas."
+  },
+  {
+   "id": "ce15-g8",
+   "q": "ce15-q1",
+   "roteiro": "ce15-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "A sonda tira o solo de dentro do tubo. A estaca é cravada ou escavada?",
+     "opcoes": [
+      "Escavada: a sonda retira o solo",
+      "Cravada: o tubo empurra o solo para o lado"
+     ],
+     "correta": 0,
+     "dica": "Quem empurra o solo é pilão ou martelo; aqui o solo sai.",
+     "explica": "Com tripé e piteira o solo é retirado por dentro do revestimento: estaca escavada. Isso já afasta a Franki, cravada por golpes de pilão."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Que detalhe do enunciado separa esta estaca da raiz e da hélice contínua?",
+     "opcoes": [
+      "Concreto lançado e apiloado enquanto o tubo sobe",
+      "Furo preenchido com argamassa de cimento e areia",
+      "Concreto bombeado pela haste e armadura colocada depois"
+     ],
+     "correta": 0,
+     "dica": "Releia como o concreto entra no furo.",
+     "explica": "Concreto apiloado com retirada do tubo é a assinatura da Strauss. Argamassa é da raiz; concreto pela haste com armadura depois, da hélice contínua."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Tripé, piteira, tubo de revestimento e concreto apiloado: que estaca é?",
+     "opcoes": [
+      "Strauss",
+      "Franki",
+      "raiz",
+      "broca"
+     ],
+     "correta": 0,
+     "dica": "Piteira é a palavra-chave.",
+     "explica": "É a estaca Strauss (NBR 6122). A broca é feita com trado manual e sem revestimento."
+    }
+   ],
+   "fecho": "Piteira dentro de tubo de revestimento e concreto apiloado enquanto o tubo sobe: Strauss. O erro comum é marcar Franki por causa do tubo; a Franki tem pilão e base alargada."
+  }
+ ],
+ "vf": [
+  {
+   "id": "ce15-v1",
+   "afirmacao": "Pela NBR 6122, fundação rasa tem a base a uma profundidade menor que 2 vezes a sua menor dimensão.",
+   "certo": true,
+   "porque": "É o critério da norma para fundação rasa (direta ou superficial): profundidade menor que 2 vezes a menor dimensão."
+  },
+  {
+   "id": "ce15-v2",
+   "afirmacao": "Pela NBR 6122, fundação profunda tem a ponta a mais de 5 vezes a menor dimensão em planta e no mínimo 3,0 m de profundidade.",
+   "certo": false,
+   "porque": "O fator é 8: a ponta fica a mais de 8 vezes a menor dimensão em planta e a no mínimo 3,0 m."
+  },
+  {
+   "id": "ce15-v3",
+   "afirmacao": "Uma sapata de 2,0 m de largura com a base a 3,5 m de profundidade é fundação rasa.",
+   "certo": true,
+   "porque": "2 × 2,0 = 4,0 m e 3,5 m é menor que 4,0 m: é rasa, mesmo abaixo de 3 m."
+  },
+  {
+   "id": "ce15-v4",
+   "afirmacao": "Uma estaca de 30 cm com a ponta a 2,7 m é fundação profunda, pois 2,7 m passa de 8 vezes 0,30 m.",
+   "certo": false,
+   "porque": "8 × 0,30 = 2,4 m é atendido, mas a ponta a 2,7 m não chega ao mínimo de 3,0 m exigido para fundação profunda."
+  },
+  {
+   "id": "ce15-v5",
+   "afirmacao": "Pela NBR 6122, a menor dimensão em planta de uma sapata deve ser de no mínimo 60 cm.",
+   "certo": true,
+   "porque": "A norma fixa a dimensão mínima da sapata em 60 cm; 50 cm é o distrator vizinho."
+  },
+  {
+   "id": "ce15-v6",
+   "afirmacao": "Pela NBR 6122, o lastro de concreto magro sob uma sapata deve ter espessura mínima de 3 cm.",
+   "certo": false,
+   "porque": "O lastro de concreto magro deve ter no mínimo 5 cm."
+  },
+  {
+   "id": "ce15-v7",
+   "afirmacao": "Sapata na divisa com vizinhos deve ficar a no mínimo 1,0 m de profundidade, salvo se apoiada em rocha.",
+   "certo": false,
+   "porque": "Na divisa, a profundidade mínima é de 1,5 m, salvo apoio em rocha."
+  },
+  {
+   "id": "ce15-v8",
+   "afirmacao": "O peso próprio de sapata ou bloco de coroamento deve ser considerado com no mínimo 5% da carga vertical permanente.",
+   "certo": true,
+   "porque": "A NBR 6122 exige no mínimo 5% da carga vertical permanente; na conta, carga × 1,05."
+  },
+  {
+   "id": "ce15-v9",
+   "afirmacao": "Verificada com solicitações de cálculo, a sapata com carga excêntrica deve ter área comprimida de no mínimo 2/3 da área total.",
+   "certo": false,
+   "porque": "Com solicitações de cálculo o mínimo é 50% da área; 2/3 vale para solicitações características."
+  },
+  {
+   "id": "ce15-v10",
+   "afirmacao": "Com solicitações características, a área comprimida de uma sapata sob carga excêntrica deve ser de no mínimo 2/3 da área total.",
+   "certo": true,
+   "porque": "Características: 2/3 da área total; de cálculo: 50%. Numa sapata de 6,0 m², o mínimo característico é 4,0 m²."
+  },
+  {
+   "id": "ce15-v11",
+   "afirmacao": "O alívio que a viga alavanca causa no pilar interno pode ser descontado integralmente no projeto da fundação desse pilar.",
+   "certo": false,
+   "porque": "A NBR 6122 só deixa considerar 50% do alívio causado pela viga alavanca."
+  },
+  {
+   "id": "ce15-v12",
+   "afirmacao": "Se a viga alavanca alivia em 160 kN um pilar interno de 1.000 kN, a fundação desse pilar é dimensionada para 920 kN.",
+   "certo": true,
+   "porque": "Só 50% do alívio vale: 50% de 160 = 80 kN; 1.000 − 80 = 920 kN."
+  },
+  {
+   "id": "ce15-v13",
+   "afirmacao": "Radier é a fundação rasa com rigidez para receber e distribuir mais de 50% das cargas da estrutura.",
+   "certo": false,
+   "porque": "O radier recebe e distribui mais de 70% das cargas da estrutura."
+  },
+  {
+   "id": "ce15-v14",
+   "afirmacao": "O bloco de fundação rasa é de concreto armado, com armadura dimensionada para resistir à tração.",
+   "certo": false,
+   "porque": "O bloco não tem armadura: a tração é resistida pelo próprio material (concreto simples, alvenaria ou pedra). Quem leva armadura é a sapata."
+  },
+  {
+   "id": "ce15-v15",
+   "afirmacao": "Sapata associada é a sapata comum a mais de um pilar, usada quando as sapatas isoladas se sobrepõem.",
+   "certo": true,
+   "porque": "A NBR 6122 define a sapata associada como comum a dois pilares, usada quando as isoladas se sobrepõem; a corrida recebe carga distribuída linearmente."
+  },
+  {
+   "id": "ce15-v16",
+   "afirmacao": "Na estaca Strauss, a sonda (piteira) escava dentro de um tubo de revestimento, e o concreto é apiloado enquanto o tubo é retirado.",
+   "certo": true,
+   "porque": "Tripé, piteira e tubo de revestimento, com concreto lançado e apiloado enquanto o tubo sobe: é a Strauss."
+  },
+  {
+   "id": "ce15-v17",
+   "afirmacao": "A estaca Franki é executada com trado helicoidal contínuo, e o concreto é bombeado pela haste central.",
+   "certo": false,
+   "porque": "Trado contínuo e concreto pela haste são da hélice contínua. A Franki é cravada por golpes de pilão e tem base alargada."
+  },
+  {
+   "id": "ce15-v18",
+   "afirmacao": "Na estaca hélice contínua monitorada, a armadura é posicionada no furo antes da concretagem.",
+   "certo": false,
+   "porque": "Como o furo é preenchido enquanto o trado sobe, a armadura só entra depois da concretagem, no concreto fresco."
+  },
+  {
+   "id": "ce15-v19",
+   "afirmacao": "A estaca raiz é perfurada por rotação com revestimento recuperado, preenchida com argamassa e armada em todo o comprimento.",
+   "certo": true,
+   "porque": "Argamassa de cimento e areia mais armadura em todo o comprimento é a assinatura da estaca raiz."
+  },
+  {
+   "id": "ce15-v20",
+   "afirmacao": "A microestaca é preenchida com argamassa de cimento e areia lançada no furo revestido.",
+   "certo": false,
+   "porque": "A microestaca é injetada com calda de cimento por um tubo com válvulas; argamassa de cimento e areia é da estaca raiz."
+  },
+  {
+   "id": "ce15-v21",
+   "afirmacao": "A estaca broca é perfurada com trado manual, tem no mínimo 3,0 m e suporta cargas de até 300 kN.",
+   "certo": false,
+   "porque": "Trado manual e mínimo de 3,0 m estão certos, mas a carga vai até 100 kN."
+  },
+  {
+   "id": "ce15-v22",
+   "afirmacao": "A estaca mega é introduzida no solo por macaco hidráulico que reage contra uma estrutura existente ou montada para isso.",
+   "certo": true,
+   "porque": "Estaca de reação, mega ou prensada: macaco hidráulico contra uma estrutura. Não vibra e é clássica em reforço."
+  },
+  {
+   "id": "ce15-v23",
+   "afirmacao": "Por gerar pouca vibração, a estaca Franki é indicada ao lado de um sobrado antigo e trincado.",
+   "certo": false,
+   "porque": "A Franki é cravada por golpes de pilão e é a que mais vibra. Junto a prédios frágeis e em reforço, usam-se raiz ou mega."
+  },
+  {
+   "id": "ce15-v24",
+   "afirmacao": "Em camada de areia fina submersa, a estaca Strauss é desaconselhada, pois é executada acima do nível d'água.",
+   "certo": true,
+   "porque": "A Strauss é feita acima do nível d'água; em areia submersa a areia flui para dentro do tubo e contamina o concreto apiloado."
+  },
+  {
+   "id": "ce15-v25",
+   "afirmacao": "O fator de segurança global de fundação rasa é 3,0 e cai para 2,0 com duas ou mais provas de carga.",
+   "certo": true,
+   "porque": "Rasa: FS 3,0, ou 2,0 com duas ou mais provas de carga. Profunda por método semiempírico: 2,0, ou 1,6 com provas de carga."
+  },
+  {
+   "id": "ce15-v26",
+   "afirmacao": "Em estaca cuja capacidade é estimada por método semiempírico, o fator de segurança global é 3,0.",
+   "certo": false,
+   "porque": "Fundação profunda por método semiempírico usa FS 2,0; o 3,0 é o da fundação rasa."
+  },
+  {
+   "id": "ce15-v27",
+   "afirmacao": "Nega é a parcela elástica da penetração da estaca provocada por um golpe do martelo.",
+   "certo": false,
+   "porque": "Nega é a penetração permanente por golpe, medida em série de 10 golpes. A parcela elástica é o repique."
+  },
+  {
+   "id": "ce15-v28",
+   "afirmacao": "O atrito negativo aumenta a capacidade de carga da estaca, pois o solo que recalca passa a ajudá-la.",
+   "certo": false,
+   "porque": "O solo que recalca mais que a estaca a puxa para baixo: é carga adicional, que deve ser considerada no projeto."
+  },
+  {
+   "id": "ce15-v29",
+   "afirmacao": "Em bloco sobre 2 estacas com carga P no pilar, a força na biela é C = R ÷ sen α, com R = P/2 e α o ângulo com a horizontal.",
+   "certo": true,
+   "porque": "Cada estaca recebe R = P/2; a biela vale C = R ÷ sen α e o tirante T = R ÷ tg α."
+  },
+  {
+   "id": "ce15-v30",
+   "afirmacao": "Num bloco sobre 3 estacas com P = 900 kN e sen α = 0,75, cada biela recebe 300 kN.",
+   "certo": false,
+   "porque": "300 kN é a reação de cada estaca (900 ÷ 3). A biela vale C = 300 ÷ 0,75 = 400 kN."
+  }
+ ]
+}

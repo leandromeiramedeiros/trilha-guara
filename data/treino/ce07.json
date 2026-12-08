@@ -1,0 +1,716 @@
+{
+ "id": "ce07",
+ "roteiros": [
+  {
+   "id": "ce07-r1",
+   "titulo": "Traço em massa para volume",
+   "reconhecer": "Argamassa ou concreto com traço em massa (ex.: 1:2:8) e uma massa unitária para cada material (a banca às vezes chama de massa específica); a pergunta pede o traço em volume.",
+   "passos": [
+    "Escreva a massa unitária embaixo de cada número do traço, sem os zeros (1.200 vira 1,2).",
+    "Calcule o fator de cada material: massa unitária do cimento ÷ massa unitária do material.",
+    "Multiplique cada número do traço pelo seu fator; o cimento continua 1.",
+    "Confira: material mais leve que o cimento sobe; mais pesado desce.",
+    "Marque a alternativa; se a conta deu dízima, reveja a divisão."
+   ],
+   "armadilha": "Dividir e escrever 1 para o cimento sem normalizar (1:2:6 em vez de 1:2,5:7,5), multiplicar pela massa específica ou repetir o traço em massa.",
+   "exemplo": "ce07-q2"
+  },
+  {
+   "id": "ce07-r2",
+   "titulo": "Concreto 1:a:b:x: areia, inchamento e água",
+   "reconhecer": "Traço 1:a:b:x e consumo de cimento C em kg/m³; pede volume de areia seca ou úmida, massa de areia entregue ou água a pôr na betoneira.",
+   "passos": [
+    "Ache a parcela pedida no traço: areia é o 2º número, brita o 3º, água o último.",
+    "Calcule a massa em 1 m³: C × parcela.",
+    "Para volume, divida pela massa unitária (kg ÷ kg/m³ = m³).",
+    "Areia úmida: multiplique o volume seco por (1 + inchamento); se o dado já é úmido, divida.",
+    "Areia com umidade: desconte da água do traço a massa seca da areia × umidade."
+   ],
+   "armadilha": "Esquecer o inchamento (dá a alternativa vizinha), dividir por (1 + inchamento) quando era multiplicar, ou somar a água da areia em vez de descontar.",
+   "exemplo": "ce07-q4"
+  },
+  {
+   "id": "ce07-r3",
+   "titulo": "Consumo de cimento pelo volume absoluto",
+   "reconhecer": "Traço 1:a:b:x com massas específicas em t/m³ e \"sem ar incorporado\"; pede kg de cimento por m³ ou sacos para a obra.",
+   "passos": [
+    "Pense em 1 kg de cimento e faça uma coluna com os litros de cada material.",
+    "Divida cada parcela pela sua massa específica: 1/γ<sub>c</sub>, a/γ<sub>a</sub>, b/γ<sub>b</sub>.",
+    "Some a água direto: x kg de água = x litros.",
+    "Divida 1.000 L pela soma: é o consumo C, em kg/m³.",
+    "Se a questão pede a obra, multiplique pelo volume e divida pelo saco de 50 kg."
+   ],
+   "armadilha": "Esquecer a água na soma (consumo maior), somar as parcelas em massa sem dividir por γ, ou parar no consumo de 1 m³ quando a obra tem vários.",
+   "exemplo": "ce07-q5"
+  },
+  {
+   "id": "ce07-r4",
+   "titulo": "Valor de norma: camada, aderência, sigla",
+   "reconhecer": "\"Conforme a norma vigente\" e alternativas com números ou siglas vizinhas: altura de camada, aderência em MPa ou kPa, tipo de cimento.",
+   "passos": [
+    "Sublinhe o objeto exato: adensamento manual ou vibrador, gesso ou argamassa colante, tipo de cimento.",
+    "Escreva na margem o valor que você lembra antes de ler as alternativas.",
+    "Confira a unidade das alternativas: 0,20 MPa = 200 kPa.",
+    "Se houver conta (número de camadas), divida a altura pelo limite e arredonde para cima.",
+    "Para sigla, monte por partes: tipo, classe e sufixo RS ou BC."
+   ],
+   "armadilha": "Trocar valores gêmeos: 20 cm do manual pela camada do vibrador, 0,20 MPa do gesso por 0,50 MPa da colante, CP II-E (composto) por CP III (alto-forno).",
+   "exemplo": "ce07-q30"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "ce07-g1",
+   "q": "ce07-q1",
+   "roteiro": "ce07-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O traço está em massa e a questão pede volume. O que fazer com cada número do traço?",
+     "opcoes": [
+      "Dividir pela massa unitária do seu material",
+      "Multiplicar pela massa unitária do seu material",
+      "Nada: o traço em massa vale para volume"
+     ],
+     "correta": 0,
+     "dica": "Volume = massa ÷ ...",
+     "explica": "Volume = massa ÷ massa unitária. Multiplicar dá 1:1,33:10,67 e não fazer nada dá 1:2:8; as duas estão nas alternativas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Fator da cal = massa unitária do cimento ÷ massa unitária da cal. Quanto vale?",
+     "valor": 1.5,
+     "dica": "Corte os zeros: 12 ÷ 8.",
+     "explica": "1.200 ÷ 800 = 1,5. Fator maior que 1: a cal é mais leve que o cimento, o número dela vai subir."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o número da cal no traço em volume?",
+     "valor": 3,
+     "dica": "Multiplique a parcela da cal pelo fator.",
+     "explica": "2 × 1,5 = 3."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Fator da areia = massa unitária do cimento ÷ massa unitária da areia. Quanto vale?",
+     "valor": 0.75,
+     "dica": "12 ÷ 16; simplifique por 4.",
+     "explica": "1.200 ÷ 1.600 = 3/4 = 0,75. Fator menor que 1: a areia é mais pesada que o cimento, o número dela vai descer."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o número da areia no traço em volume?",
+     "valor": 6,
+     "dica": "8 × 3/4: divida por 4 e multiplique por 3.",
+     "explica": "8 × 0,75 = 6."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é o traço em volume?",
+     "opcoes": [
+      "1:3:6",
+      "1:2,5:5",
+      "1:3:8"
+     ],
+     "correta": 0,
+     "dica": "Cimento 1, cal e areia pelos fatores.",
+     "explica": "1:3:6. O 1:2,5:5 dividiu mas não normalizou pelo cimento; o 1:3:8 converteu só a cal."
+    }
+   ],
+   "fecho": "Fator = massa unitária do cimento ÷ massa unitária do material: cal 2 × 1,5 = 3; areia 8 × 0,75 = 6. Traço 1:3:6. Erros típicos: multiplicar pela massa, repetir o traço ou esquecer de normalizar."
+  },
+  {
+   "id": "ce07-g2",
+   "q": "ce07-q2",
+   "roteiro": "ce07-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "A massa específica do cimento é 1,25 t/m³, não 1,0. O que isso muda?",
+     "opcoes": [
+      "Depois de dividir, é preciso normalizar pelo resultado do cimento",
+      "Nada: o cimento é sempre 1 no traço",
+      "Só o cimento é dividido; cal e areia ficam como estão"
+     ],
+     "correta": 0,
+     "dica": "1 ÷ 1,25 dá 1?",
+     "explica": "1 ÷ 1,25 = 0,8, não 1. Para o cimento voltar a ser 1, todos os resultados são divididos por 0,8. (A rigor esses valores são massas unitárias; a banca os chama de massas específicas e a conta é a mesma.)"
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Cimento: 1 ÷ 1,25 = ?",
+     "valor": 0.8,
+     "dica": "1,25 = 5/4; dividir por 5/4 é multiplicar por 4/5.",
+     "explica": "1 ÷ 1,25 = 0,8."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Cal: 1,5 ÷ 0,75 = ?",
+     "valor": 2,
+     "dica": "0,75 cabe quantas vezes em 1,5?",
+     "explica": "1,5 ÷ 0,75 = 2."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Areia: 9 ÷ 1,5 = ?",
+     "valor": 6,
+     "dica": "1,5 × 6 = ?",
+     "explica": "9 ÷ 1,5 = 6. Até aqui o traço está 0,8 : 2 : 6."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Normalize a cal: 2 ÷ 0,8 = ?",
+     "valor": 2.5,
+     "dica": "Dividir por 0,8 é multiplicar por 1,25.",
+     "explica": "2 ÷ 0,8 = 2,5."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Normalize a areia: 6 ÷ 0,8 = ?",
+     "valor": 7.5,
+     "dica": "6 × 1,25 = 6 + 1,5.",
+     "explica": "6 ÷ 0,8 = 7,5."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é o traço em volume?",
+     "opcoes": [
+      "1:2,5:7,5",
+      "1:2:6",
+      "1:2,5:9"
+     ],
+     "correta": 0,
+     "dica": "Use os números já normalizados.",
+     "explica": "1:2,5:7,5. O 1:2:6 é de quem escreveu 1 para o cimento sem normalizar; o 1:2,5:9 converteu só a cal."
+    }
+   ],
+   "fecho": "Divida cada parcela pela massa específica (0,8 : 2 : 6) e normalize por 0,8: 1:2,5:7,5. Erro mais traiçoeiro: escrever 1 no cimento e deixar 2 e 6, que dá 1:2:6."
+  },
+  {
+   "id": "ce07-g3",
+   "q": "ce07-q4",
+   "roteiro": "ce07-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "No traço 1:2,5:3,5:0,55, qual número é a areia?",
+     "opcoes": [
+      "2,5",
+      "3,5",
+      "0,55"
+     ],
+     "correta": 0,
+     "dica": "Ordem: cimento : areia : brita : água.",
+     "explica": "Areia = 2,5. Usar 3,5 (a brita) leva a 0,700 m³, que está nas alternativas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Massa de areia em 1 m³ de concreto:",
+     "valor": 800,
+     "unidade": "kg",
+     "dica": "Consumo de cimento × parcela da areia.",
+     "explica": "320 × 2,5 = 800 kg (320 × 2 = 640, mais metade de 320 = 160)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Volume de areia seca:",
+     "valor": 0.5,
+     "unidade": "m³",
+     "dica": "Massa ÷ massa unitária seca.",
+     "explica": "800 ÷ 1.600 = 0,500 m³."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como entra o inchamento de 25%?",
+     "opcoes": [
+      "Multiplica o volume seco por 1,25",
+      "Divide o volume seco por 1,25",
+      "Multiplica o volume seco por 0,75"
+     ],
+     "correta": 0,
+     "dica": "Areia úmida ocupa mais ou menos espaço?",
+     "explica": "V úmido = V seco × (1 + inchamento). Dividir dá 0,400 m³ e multiplicar por 0,75 dá 0,375 m³: os dois reduzem o volume, o contrário do inchamento."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Volume de areia úmida:",
+     "valor": 0.625,
+     "unidade": "m³",
+     "dica": "0,5 × 1,25.",
+     "explica": "0,500 × 1,25 = 0,625 m³."
+    }
+   ],
+   "fecho": "Areia = C × a ÷ massa unitária × (1 + inchamento) = 320 × 2,5 ÷ 1.600 × 1,25 = 0,625 m³. Esquecer o inchamento dá 0,500 m³, a alternativa vizinha."
+  },
+  {
+   "id": "ce07-g4",
+   "q": "ce07-q21",
+   "roteiro": "ce07-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Os 6,0 m³ entregues são de areia úmida. Como chegar ao volume seco?",
+     "opcoes": [
+      "Dividir por 1,2",
+      "Multiplicar por 1,2",
+      "Multiplicar por 0,8"
+     ],
+     "correta": 0,
+     "dica": "V úmido = V seco × 1,2. Aqui o dado é o úmido.",
+     "explica": "É o caminho inverso: V seco = V úmido ÷ 1,2. Tirar 20% (× 0,8) não é o mesmo que dividir por 1,2."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Volume de areia seca:",
+     "valor": 5,
+     "unidade": "m³",
+     "dica": "6 ÷ 1,2 = 60 ÷ 12.",
+     "explica": "6,0 ÷ 1,2 = 5,0 m³."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com o volume seco, como sai a massa seca?",
+     "opcoes": [
+      "Volume seco × massa unitária seca",
+      "Volume seco ÷ massa unitária seca",
+      "Volume úmido × massa unitária seca"
+     ],
+     "correta": 0,
+     "dica": "Massa unitária = massa ÷ volume.",
+     "explica": "Massa = volume × massa unitária. Usar o volume úmido direto dá 9.000 kg, distrator de quem ignora o inchamento."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Massa de areia seca entregue:",
+     "valor": 7500,
+     "unidade": "kg",
+     "dica": "5 × 1.500.",
+     "explica": "5,0 × 1.500 = 7.500 kg."
+    }
+   ],
+   "fecho": "Volume úmido ÷ (1 + inchamento) = 6,0 ÷ 1,2 = 5,0 m³ seco; × 1.500 = 7.500 kg. Erros típicos: ignorar o inchamento (9.000 kg) ou tirar 20% em vez de dividir por 1,2 (7.200 kg)."
+  },
+  {
+   "id": "ce07-g5",
+   "q": "ce07-q5",
+   "roteiro": "ce07-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual relação dá o consumo de cimento por m³?",
+     "opcoes": [
+      "C = 1.000 ÷ soma dos litros por kg de cimento",
+      "C = 1.000 ÷ soma das parcelas do traço em massa",
+      "C = 1.000 ÷ soma dos litros de areia e brita"
+     ],
+     "correta": 0,
+     "dica": "1 m³ = 1.000 L de grãos e água.",
+     "explica": "C = 1.000 ÷ (1/γc + a/γa + b/γb + x). Somar as parcelas em massa (5,4) dá 185 kg, um distrator."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Litros ocupados por 1 kg de cimento:",
+     "valor": 0.5,
+     "unidade": "L",
+     "dica": "1 ÷ 2,0.",
+     "explica": "1 ÷ 2,0 = 0,5 L (2,0 t/m³ = 2,0 kg/L)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Litros da areia que acompanha esse 1 kg:",
+     "valor": 0.6,
+     "unidade": "L",
+     "dica": "1,5 ÷ 2,5.",
+     "explica": "1,5 ÷ 2,5 = 0,6 L."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Litros da brita:",
+     "valor": 1,
+     "unidade": "L",
+     "dica": "2,5 ÷ 2,5.",
+     "explica": "2,5 ÷ 2,5 = 1,0 L."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "E a água do traço (0,4)?",
+     "opcoes": [
+      "Entra na soma com 0,4 L",
+      "Não entra: só os sólidos ocupam volume",
+      "Entra dividida por 2,0"
+     ],
+     "correta": 0,
+     "dica": "1 kg de água ocupa quanto?",
+     "explica": "A água ocupa volume: 0,4 kg = 0,4 L. Sem ela a soma dá 2,1 L e o consumo, 476 kg."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Soma dos litros por kg de cimento:",
+     "valor": 2.5,
+     "unidade": "L",
+     "dica": "0,5 + 0,6 + 1,0 + 0,4.",
+     "explica": "0,5 + 0,6 + 1,0 + 0,4 = 2,5 L."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Consumo de cimento por m³:",
+     "valor": 400,
+     "unidade": "kg",
+     "dica": "1.000 ÷ 2,5.",
+     "explica": "1.000 ÷ 2,5 = 400 kg. Checagem: 400 × 2,5 = 1.000 L."
+    }
+   ],
+   "fecho": "Para 1 kg de cimento: 0,5 + 0,6 + 1,0 + 0,4 = 2,5 L; C = 1.000 ÷ 2,5 = 400 kg. Esquecer a água dá 476 kg; esquecer o cimento, 500 kg."
+  },
+  {
+   "id": "ce07-g6",
+   "q": "ce07-q22",
+   "roteiro": "ce07-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "Sacos de 50 kg para 5 m³",
+      "Sacos de 50 kg para 1 m³",
+      "Consumo em kg por m³"
+     ],
+     "correta": 0,
+     "dica": "Releia a última frase do enunciado.",
+     "explica": "Pede sacos para os 5 m³. Parar em 1 m³ dá 6 sacos, que está nas alternativas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Litros de areia por kg de cimento:",
+     "valor": 0.8,
+     "unidade": "L",
+     "dica": "2 ÷ 2,5.",
+     "explica": "2 ÷ 2,5 = 0,8 L."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Litros de brita por kg de cimento:",
+     "valor": 1.6,
+     "unidade": "L",
+     "dica": "4 ÷ 2,5 = o dobro da areia.",
+     "explica": "4 ÷ 2,5 = 1,6 L."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Some cimento (1 ÷ 3,0), areia, brita e água (0,6 L):",
+     "valor": 3.333,
+     "tol": 0.01,
+     "unidade": "L",
+     "dica": "1 ÷ 3 = 0,333; areia + brita + água = 3,0.",
+     "explica": "0,333 + 0,8 + 1,6 + 0,6 = 3,333 L por kg de cimento (10/3)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Consumo de cimento por m³:",
+     "valor": 300,
+     "unidade": "kg/m³",
+     "dica": "1.000 ÷ 10/3 = 1.000 × 3/10.",
+     "explica": "1.000 ÷ 3,333 = 300 kg/m³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Cimento para os 5 m³:",
+     "valor": 1500,
+     "unidade": "kg",
+     "dica": "Consumo × volume.",
+     "explica": "300 × 5 = 1.500 kg."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Número de sacos de 50 kg:",
+     "valor": 30,
+     "unidade": "sacos",
+     "dica": "1.500 ÷ 50.",
+     "explica": "1.500 ÷ 50 = 30 sacos."
+    }
+   ],
+   "fecho": "Soma 0,333 + 0,8 + 1,6 + 0,6 = 3,333 L/kg; C = 300 kg/m³; 5 m³ = 1.500 kg = 30 sacos. Erros típicos: parar em 1 m³ (6 sacos) ou esquecer a água (37 sacos)."
+  },
+  {
+   "id": "ce07-g7",
+   "q": "ce07-q19",
+   "roteiro": "ce07-r2",
+   "passos": [
+    {
+     "tipo": "numero",
+     "pergunta": "Água total do traço para 1 m³:",
+     "valor": 150,
+     "unidade": "L",
+     "dica": "Consumo × relação água/cimento.",
+     "explica": "300 × 0,5 = 150 kg = 150 L."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Massa de areia seca em 1 m³:",
+     "valor": 600,
+     "unidade": "kg",
+     "dica": "Consumo × parcela da areia.",
+     "explica": "300 × 2 = 600 kg."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Os 6% de umidade incidem sobre qual massa?",
+     "opcoes": [
+      "Massa seca da areia (600 kg)",
+      "Massa úmida da areia (636 kg)",
+      "Massa de cimento (300 kg)"
+     ],
+     "correta": 0,
+     "dica": "O enunciado diz como a umidade foi medida.",
+     "explica": "Medida em relação à massa seca. Sobre a úmida daria 112 L; sobre o cimento, 132 L."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Água que já vem na areia:",
+     "valor": 36,
+     "unidade": "L",
+     "dica": "6% de 600.",
+     "explica": "0,06 × 600 = 36 kg = 36 L."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "O que fazer com esses 36 L?",
+     "opcoes": [
+      "Descontar da água do traço",
+      "Somar à água do traço",
+      "Ignorar: só a areia muda"
+     ],
+     "correta": 0,
+     "dica": "A água da areia entra na betoneira junto com ela.",
+     "explica": "Desconta-se, para a relação água/cimento não subir. Somar dá 186 L; ignorar dá 150 L."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Água a colocar na betoneira:",
+     "valor": 114,
+     "unidade": "L",
+     "dica": "150 − 36.",
+     "explica": "150 − 36 = 114 L."
+    }
+   ],
+   "fecho": "Água total 150 L; a areia (600 kg) traz 6% = 36 L; na betoneira vão 150 − 36 = 114 L. Erros típicos: somar a água da areia (186 L) ou aplicar os 6% sobre o cimento (132 L)."
+  },
+  {
+   "id": "ce07-g8",
+   "q": "ce07-q30",
+   "roteiro": "ce07-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Sem vibrador, qual a altura máxima de cada camada?",
+     "opcoes": [
+      "20 cm",
+      "30 cm",
+      "40 cm"
+     ],
+     "correta": 0,
+     "dica": "Adensamento manual, NBR 14931.",
+     "explica": "Manual: no máximo 20 cm. Os 30 cm vêm da regra do vibrador de imersão, que não se aplica aqui."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Altura do pilar em centímetros:",
+     "valor": 270,
+     "unidade": "cm",
+     "dica": "1 m = 100 cm.",
+     "explica": "2,7 m = 270 cm."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Divida a altura pela camada máxima:",
+     "valor": 13.5,
+     "dica": "270 ÷ 20 = 27 ÷ 2.",
+     "explica": "270 ÷ 20 = 13,5."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual o número mínimo de camadas?",
+     "opcoes": [
+      "14",
+      "13",
+      "18"
+     ],
+     "correta": 0,
+     "dica": "Nenhuma camada pode passar de 20 cm.",
+     "explica": "Arredonda-se para cima: 14 camadas de cerca de 19,3 cm. Com 13, cada uma teria quase 21 cm, acima do limite."
+    }
+   ],
+   "fecho": "Manual: camada de até 20 cm. 270 ÷ 20 = 13,5, arredondado para cima: 14 camadas. Erros típicos: arredondar para baixo (13) ou usar 30 cm da regra do vibrador (9)."
+  }
+ ],
+ "vf": [
+  {
+   "id": "ce07-v1",
+   "afirmacao": "Para converter traço em massa para volume, divide-se cada número pela massa unitária do seu material e depois normaliza-se pelo cimento.",
+   "certo": true,
+   "porque": "Volume aparente = massa ÷ massa unitária; em seguida tudo é dividido pelo resultado do cimento, para ele voltar a ser 1. A banca costuma chamar esses valores de massas específicas."
+  },
+  {
+   "id": "ce07-v2",
+   "afirmacao": "Para converter traço em massa para volume, multiplica-se cada número do traço pela massa unitária do seu material.",
+   "certo": false,
+   "porque": "Divide-se: volume = massa ÷ massa unitária. Multiplicar é um dos distratores previstos pela banca."
+  },
+  {
+   "id": "ce07-v3",
+   "afirmacao": "Na conversão do traço para volume, o material mais leve que o cimento tem seu número aumentado.",
+   "certo": true,
+   "porque": "Material leve ocupa muito espaço. Com cimento de 1.200 e cal de 800 kg/m³, a cal do traço 1:2:8 sobe de 2 para 3."
+  },
+  {
+   "id": "ce07-v4",
+   "afirmacao": "No atalho do traço, novo número = número do traço × (massa unitária do material ÷ massa unitária do cimento).",
+   "certo": false,
+   "porque": "O fator é o contrário: massa unitária do cimento ÷ massa unitária do material. Inverter o fator gera um distrator."
+  },
+  {
+   "id": "ce07-v5",
+   "afirmacao": "No traço de concreto 1:a:b:x, em massa, o x é a relação água/cimento.",
+   "certo": true,
+   "porque": "O traço é cimento : areia : brita : água, em massa; o último número é a massa de água por massa de cimento."
+  },
+  {
+   "id": "ce07-v6",
+   "afirmacao": "Com consumo de cimento C, a massa de areia em 1 m³ de concreto é C dividido pela parcela da areia no traço.",
+   "certo": false,
+   "porque": "Multiplica-se: massa = C × parcela. Com 300 kg/m³ e areia 2,5, são 300 × 2,5 = 750 kg."
+  },
+  {
+   "id": "ce07-v7",
+   "afirmacao": "O volume de areia úmida é o volume seco multiplicado por (1 + inchamento).",
+   "certo": true,
+   "porque": "A película de água afasta os grãos. Com 0,50 m³ de areia seca e inchamento de 20%, o volume úmido é 0,60 m³."
+  },
+  {
+   "id": "ce07-v8",
+   "afirmacao": "O inchamento reduz o volume aparente da areia úmida em relação ao da areia seca.",
+   "certo": false,
+   "porque": "Aumenta: a água afasta os grãos e a mesma massa ocupa mais volume. Esquecer o inchamento leva à alternativa vizinha."
+  },
+  {
+   "id": "ce07-v9",
+   "afirmacao": "O inchamento da areia cresce com a umidade até a umidade crítica e, a partir daí, quase se estabiliza.",
+   "certo": true,
+   "porque": "Por isso se adota um coeficiente de inchamento médio para corrigir as medidas da areia na obra."
+  },
+  {
+   "id": "ce07-v10",
+   "afirmacao": "No cálculo do consumo de cimento pelo volume absoluto dos componentes, a água entra na soma dos volumes.",
+   "certo": true,
+   "porque": "C = 1.000 ÷ (1/γc + a/γa + b/γb + x); cada kg de água ocupa 1 L."
+  },
+  {
+   "id": "ce07-v11",
+   "afirmacao": "Quem esquece a água no cálculo do consumo de cimento por m³ chega a um consumo menor que o correto.",
+   "certo": false,
+   "porque": "Chega a um consumo maior: a soma dos litros fica menor e o 1.000 é dividido por menos (476 kg em vez de 400 kg)."
+  },
+  {
+   "id": "ce07-v12",
+   "afirmacao": "A massa unitária usa o volume do recipiente, com os vazios entre os grãos, e é a indicada para medir areia em padiola.",
+   "certo": true,
+   "porque": "A padiola contém grãos e vazios. A massa específica, só dos grãos, serve para volumes absolutos, como no consumo de cimento."
+  },
+  {
+   "id": "ce07-v13",
+   "afirmacao": "Para converter a massa de areia em volume de padiola, usa-se a massa específica, que considera só o volume dos grãos.",
+   "certo": false,
+   "porque": "Usa-se a massa unitária, que inclui os vazios. A massa específica daria um volume menor que o real na padiola."
+  },
+  {
+   "id": "ce07-v14",
+   "afirmacao": "Com areia úmida, a água que ela carrega é descontada da água de amassamento do concreto.",
+   "certo": true,
+   "porque": "Assim a relação água/cimento não sobe. Ex.: 150 L de água no traço e 36 L vindos na areia: na betoneira vão 114 L."
+  },
+  {
+   "id": "ce07-v15",
+   "afirmacao": "Na correção de umidade, a água trazida pela areia é calculada sobre a massa úmida do agregado.",
+   "certo": false,
+   "porque": "É calculada sobre a massa seca: massa úmida = massa seca × (1 + umidade). Com 600 kg secos e 6%, são 36 kg de água."
+  },
+  {
+   "id": "ce07-v18",
+   "afirmacao": "A aderência mínima do gesso para revestimento, de 0,20 MPa, equivale a 200 kPa.",
+   "certo": true,
+   "porque": "1 MPa = 1.000 kPa, então 0,20 × 1.000 = 200 kPa. A banca já cobrou esse valor nas duas unidades."
+  },
+  {
+   "id": "ce07-v19",
+   "afirmacao": "A argamassa colante AC I exige aderência mínima de 1,0 MPa.",
+   "certo": false,
+   "porque": "AC I e AC II exigem 0,50 MPa; o 1,0 MPa é da AC III (NBR 14081-1:2012)."
+  },
+  {
+   "id": "ce07-v20",
+   "afirmacao": "Na argamassa colante AC I-E, o sufixo E indica que ela é própria para área externa.",
+   "certo": false,
+   "porque": "E é tempo em aberto estendido. A AC I continua de uso interno; para área externa, o tipo mínimo é a AC II."
+  },
+  {
+   "id": "ce07-v21",
+   "afirmacao": "Cal e gesso são aglomerantes aéreos, e o cimento Portland é aglomerante hidráulico.",
+   "certo": true,
+   "porque": "Aéreo não resiste à água depois de endurecido; hidráulico endurece pela reação com a água e resiste a ela."
+  },
+  {
+   "id": "ce07-v22",
+   "afirmacao": "A argamassa de cal hidratada endurece principalmente pela hidratação dos silicatos com a água.",
+   "certo": false,
+   "porque": "Endurece por carbonatação: o Ca(OH)₂ reage com o CO₂ do ar e volta a CaCO₃. Hidratação de silicatos é o mecanismo do cimento."
+  },
+  {
+   "id": "ce07-v23",
+   "afirmacao": "Na argamassa mista de cimento, cal e areia, a cal hidratada dá plasticidade e retenção de água.",
+   "certo": true,
+   "porque": "A resistência vem do cimento; a cal deixa a massa fácil de espalhar e evita a perda rápida de água para a base."
+  },
+  {
+   "id": "ce07-v24",
+   "afirmacao": "Pela Lei de Abrams, quanto maior a relação água/cimento, maior a resistência do concreto.",
+   "certo": false,
+   "porque": "É o contrário: mais água/cimento, menos resistência, porque a água que sobra evapora e deixa poros."
+  },
+  {
+   "id": "ce07-v25",
+   "afirmacao": "Exsudação é a separação dos materiais do concreto fresco, com a brita descendo e a pasta subindo.",
+   "certo": false,
+   "porque": "Isso é segregação. Exsudação é a subida da água de amassamento, que forma uma lâmina na superfície."
+  },
+  {
+   "id": "ce07-v26",
+   "afirmacao": "O agregado reciclado de concreto (ARCO) tem, na fração graúda, no mínimo 90% em massa de fragmentos à base de cimento Portland ou de rocha.",
+   "certo": true,
+   "porque": "Definição da NBR 15116:2021. Os percentuais 50, 75 e 80 são os distratores usuais."
+  },
+  {
+   "id": "ce07-v27",
+   "afirmacao": "Na sigla CP II-Z, a letra Z indica cimento composto com escória de alto-forno.",
+   "certo": false,
+   "porque": "Z é material pozolânico; E é escória e F é fíler. O composto com escória é o CP II-E."
+  },
+  {
+   "id": "ce07-v28",
+   "afirmacao": "Pela NBR 16697:2018, o CP III, de alto-forno, admite de 35% a 75% de escória granulada de alto-forno.",
+   "certo": true,
+   "porque": "A revisão de 2018 elevou o teto de 70% para 75%. Um teor de 60% de escória é compatível com o CP III."
+  },
+  {
+   "id": "ce07-v29",
+   "afirmacao": "No cimento Portland, o sufixo BC indica resistência a sulfatos.",
+   "certo": false,
+   "porque": "BC é baixo calor de hidratação, para concreto de grande volume; RS é resistente a sulfatos, para esgoto e solo com sulfatos."
+  },
+  {
+   "id": "ce07-v30",
+   "afirmacao": "A gipsita é adicionada ao clínquer na moagem para acelerar a pega do cimento.",
+   "certo": false,
+   "porque": "Ela regula a pega, retardando-a. Sem ela, o C₃A reage de imediato com a água e o cimento endurece em minutos."
+  }
+ ]
+}

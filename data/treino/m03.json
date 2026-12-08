@@ -1,0 +1,795 @@
+{
+ "id": "m03",
+ "roteiros": [
+  {
+   "id": "m03-r1",
+   "titulo": "Voltar ao valor original",
+   "reconhecer": "O número dado já tem o aumento ou o desconto: \"após\", \"passou a\", \"já com\", \"pagou com desconto\". Pede o valor de antes, o desconto ou o aumento.",
+   "passos": [
+    "Escreva quanto % do original é o número dado: +12% → 112%; −15% → 85%.",
+    "Ache um pedaço: divida o valor dado pelo número de pedaços (85% são 17 pedaços de 5%).",
+    "Monte o 100% com os pedaços (é o mesmo que final ÷ fator).",
+    "Releia a última linha: pede o original, o final ou a diferença?",
+    "Confira na ida: aplique o percentual na resposta e chegue ao número do enunciado."
+   ],
+   "armadilha": "Aplicar o percentual sobre o valor final: tirar 15% do valor pago para achar o desconto. O percentual incide sobre o original, que você ainda não conhece.",
+   "exemplo": "m03-q8"
+  },
+  {
+   "id": "m03-r2",
+   "titulo": "Aumentos e descontos sucessivos",
+   "reconhecer": "Duas variações seguidas (\"sobre o preço já aumentado\", \"mais 10% sobre o valor já descontado\"); pede o efeito total, o desconto único ou o valor de antes.",
+   "passos": [
+    "Converta cada variação em fator: +50% → 1,50; −40% → 0,60.",
+    "Multiplique os fatores. Sem valor no enunciado, parta de 100.",
+    "Leia o fator total: 0,90 é queda de 10%; 1,32 é alta de 32%.",
+    "Desfaça de trás para a frente, se pedir o valor de antes: divida por um fator de cada vez."
+   ],
+   "armadilha": "Somar os percentuais (+50 − 40 = +10%) ou multiplicar as taxas em vez dos fatores. A segunda variação incide sobre o valor já alterado.",
+   "exemplo": "m03-q9"
+  },
+  {
+   "id": "m03-r3",
+   "titulo": "Variação, pontos percentuais e troca de base",
+   "reconhecer": "\"De quantos por cento aumentou ou caiu\", duas taxas comparadas (de 16% para 20%) ou \"A é x% maior que B\" com pergunta sobre B em relação a A.",
+   "passos": [
+    "Marque o valor de partida: ele é a base, o 100%.",
+    "Suponha 100 para o valor de partida quando o enunciado não der valores.",
+    "Subtraia: novo − antigo. Entre duas taxas, essa diferença está em pontos percentuais.",
+    "Divida a diferença pela base e passe para %."
+   ],
+   "armadilha": "Dividir a diferença pelo valor novo, ou responder em pontos percentuais quando a pergunta é \"de quantos por cento\".",
+   "exemplo": "m03-q12"
+  },
+  {
+   "id": "m03-r4",
+   "titulo": "Partes, bases e dois grupos",
+   "reconhecer": "Vários percentuais no mesmo enunciado: \"do total\", \"destes\", \"dos quais\", ou dois grupos com taxas diferentes e um resultado somado.",
+   "passos": [
+    "Sublinhe a base de cada percentual: \"do total\" ou \"destes\".",
+    "Some ou subtraia direto os percentuais do mesmo total.",
+    "Multiplique os percentuais quando houver \"destes\" (20% de 30% = 6%).",
+    "Chame um grupo de x e o outro de total − x quando houver dois grupos; monte uma equação.",
+    "Releia a pergunta: ela costuma pedir o outro grupo ou o que falta."
+   ],
+   "armadilha": "Tirar a média dos percentuais ou somar percentuais de totais diferentes. Quando as bases mudam, volte às quantidades.",
+   "exemplo": "m03-q25"
+  },
+  {
+   "id": "m03-r5",
+   "titulo": "Compra parcelada com acréscimo",
+   "reconhecer": "Entrada mais parcelas, com acréscimo de p% ao mês sobre o saldo devedor. Pede o preço à vista (às vezes a soma dos algarismos dele).",
+   "passos": [
+    "Comece pelo último pagamento: ele é o saldo já com o acréscimo.",
+    "Divida pelo fator (÷ 1,1 para 10%) e ache o saldo antes do acréscimo.",
+    "Some a parcela paga naquele mês e divida de novo pelo fator.",
+    "Some a entrada ao saldo inicial: esse é o preço à vista."
+   ],
+   "armadilha": "Tirar o acréscimo de cada parcela uma vez só, aplicar o acréscimo sobre a entrada ou responder o total pago.",
+   "exemplo": "m03-q31"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "m03-g1",
+   "q": "m03-q8",
+   "roteiro": "m03-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "O valor do contrato antes do reajuste",
+      "O aumento, em reais",
+      "O valor depois do reajuste"
+     ],
+     "correta": 1,
+     "dica": "Releia a última frase: \"o aumento no valor mensal foi de\".",
+     "explica": "Pede o aumento em reais. O valor antigo é só uma etapa, e o valor novo já foi dado."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Sobre qual valor incidiu o reajuste de 12%?",
+     "opcoes": [
+      "Sobre os 8.960 reais",
+      "Sobre o valor antigo, que não foi dado"
+     ],
+     "correta": 1,
+     "dica": "Os 8.960 reais são o valor de antes ou de depois do reajuste?",
+     "explica": "O reajuste incidiu sobre o valor antigo. Calcular 12% de 8.960 (1.075,20) é a base errada."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Os 8.960 reais são quantos por cento do valor antigo?",
+     "valor": 112,
+     "unidade": "%",
+     "dica": "100% do valor antigo mais os 12% do reajuste.",
+     "explica": "100% + 12% = 112%. Então 112% vale 8.960."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Se 112% valem 8.960, quanto vale 1%?",
+     "valor": 80,
+     "unidade": "reais",
+     "dica": "Divida 8.960 por 112. Lembre que 112 × 8 = 896.",
+     "explica": "8.960 ÷ 112 = 80. O valor antigo é 100 × 80 = 8.000."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "O aumento é 12% do valor antigo. Quanto é, em reais?",
+     "valor": 960,
+     "unidade": "reais",
+     "dica": "Doze pedaços de 1%.",
+     "explica": "12 × 80 = 960 reais. Confira: 8.000 + 960 = 8.960."
+    }
+   ],
+   "fecho": "8.960 é 112% do valor antigo: 1% = 80, aumento = 12 × 80 = 960 reais. Erro típico: 12% de 8.960 (1.075,20), aplicando o percentual sobre o valor final."
+  },
+  {
+   "id": "m03-g2",
+   "q": "m03-q29",
+   "roteiro": "m03-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Os 20% de lucro e de prejuízo incidem sobre qual valor?",
+     "opcoes": [
+      "Sobre o preço de venda de 2.400",
+      "Sobre o custo de cada máquina"
+     ],
+     "correta": 1,
+     "dica": "Procure no enunciado \"em relação ao preço que havia pago\".",
+     "explica": "A base é o custo de cada máquina. Os 2.400 reais são o valor final, já com o lucro ou o prejuízo."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Custo da máquina vendida com lucro (custo × 1,20 = 2.400)?",
+     "valor": 2000,
+     "unidade": "reais",
+     "dica": "Valor final ÷ fator: 2.400 ÷ 1,2.",
+     "explica": "2.400 ÷ 1,2 = 2.000 reais. Lucro de 400."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Custo da máquina vendida com prejuízo (custo × 0,80 = 2.400)?",
+     "valor": 3000,
+     "unidade": "reais",
+     "dica": "2.400 é 80% do custo. Quanto vale 10%?",
+     "explica": "2.400 ÷ 0,8 = 3.000 reais. Prejuízo de 600."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Custo total das duas máquinas?",
+     "valor": 5000,
+     "unidade": "reais",
+     "dica": "Some os dois custos.",
+     "explica": "2.000 + 3.000 = 5.000 reais. A venda total foi 2 × 2.400 = 4.800."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Venda total de 4.800 contra custo total de 5.000. A locadora teve:",
+     "opcoes": [
+      "nem lucro nem prejuízo",
+      "prejuízo de R$ 96,00",
+      "prejuízo de R$ 200,00",
+      "lucro de R$ 200,00"
+     ],
+     "correta": 2,
+     "dica": "Venda − custo. O sinal diz se é lucro ou prejuízo.",
+     "explica": "4.800 − 5.000 = −200: prejuízo de 200 reais. Lucro de 400 numa e prejuízo de 600 na outra."
+    }
+   ],
+   "fecho": "A base é o custo: 2.400 ÷ 1,2 = 2.000 e 2.400 ÷ 0,8 = 3.000. Venda 4.800, custo 5.000: prejuízo de 200. Erro típico: aplicar os 20% sobre os 2.400 e achar que se anulam."
+  },
+  {
+   "id": "m03-g3",
+   "q": "m03-q16",
+   "roteiro": "m03-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O gerador foi vendido por 1.800 depois das duas variações. Por onde começar?",
+     "opcoes": [
+      "Some as variações: +25% − 10% = +15%, e tire 15% de 1.800",
+      "Pelo fim: desfaça primeiro o desconto de 10%",
+      "Tire 10% de 1.800 e pronto"
+     ],
+     "correta": 1,
+     "dica": "Os 1.800 são o último valor da sequência.",
+     "explica": "Volte do fim para o começo, um passo de cada vez, sempre dividindo pelo fator."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Os 1.800 são quantos por cento do preço já aumentado?",
+     "valor": 90,
+     "unidade": "%",
+     "dica": "Desconto de 10% sobre o preço já aumentado.",
+     "explica": "100% − 10% = 90%. Então 90% do preço aumentado vale 1.800."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual era o preço já aumentado, antes do desconto?",
+     "valor": 2000,
+     "unidade": "reais",
+     "dica": "Se 90% valem 1.800, quanto vale 10%?",
+     "explica": "10% = 200, então 100% = 2.000 reais."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "2.000 é 125% do preço de tabela. Qual era esse preço?",
+     "valor": 1600,
+     "unidade": "reais",
+     "dica": "Dividir por 1,25 é o mesmo que multiplicar por 0,8.",
+     "explica": "2.000 ÷ 1,25 = 2.000 × 0,8 = 1.600 reais. Ida: 1.600 + 25% = 2.000; 2.000 − 10% = 1.800."
+    }
+   ],
+   "fecho": "De trás para a frente: 1.800 ÷ 0,90 = 2.000; 2.000 ÷ 1,25 = 1.600 reais. Erros típicos: parar em 2.000 (intermediário) ou somar os percentuais e tirar 15% de 1.800."
+  },
+  {
+   "id": "m03-g4",
+   "q": "m03-q9",
+   "roteiro": "m03-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Aumento de 50% e depois desconto de 40% sobre o preço já aumentado. Como combinar?",
+     "opcoes": [
+      "Somar os percentuais: +50 − 40",
+      "Multiplicar os fatores",
+      "Multiplicar os percentuais: 0,50 × 0,40"
+     ],
+     "correta": 1,
+     "dica": "O desconto incide sobre o preço já aumentado, não sobre P.",
+     "explica": "Em variações seguidas, multiplique os fatores. Somar daria 1,10 P, e multiplicar as taxas daria 0,20 P."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quais são os dois fatores?",
+     "opcoes": [
+      "1,50 e 0,40",
+      "0,50 e 1,40",
+      "1,50 e 0,60"
+     ],
+     "correta": 2,
+     "dica": "Com desconto de 40%, quanto do preço ainda se paga?",
+     "explica": "Aumento de 50% → 1,50. Desconto de 40% → paga-se 60% → 0,60."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "1,50 × 0,60 = ? (o preço final é esse número vezes P)",
+     "valor": 0.9,
+     "dica": "Com P = 100: sobe para 150, e 40% de 150 são 60.",
+     "explica": "1,50 × 0,60 = 0,90. Preço final 0,90 P: queda de 10%."
+    }
+   ],
+   "fecho": "Fatores 1,50 e 0,60; 1,50 × 0,60 = 0,90 → 0,90 P (queda de 10%). Erro típico: somar +50 − 40 e marcar 1,10 P."
+  },
+  {
+   "id": "m03-g5",
+   "q": "m03-q12",
+   "roteiro": "m03-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O índice passou de 16% para 20%. O que a questão pede?",
+     "opcoes": [
+      "A diferença em pontos percentuais",
+      "A variação percentual do índice, em relação a 2025",
+      "Quanto o índice de 2026 representa do de 2025"
+     ],
+     "correta": 1,
+     "dica": "Releia: \"em relação ao índice de 2025, representa um aumento percentual de\".",
+     "explica": "Pede o aumento relativo: diferença ÷ índice antigo. A diferença simples seria em pontos percentuais."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Diferença entre os índices, em pontos percentuais?",
+     "valor": 4,
+     "unidade": "p.p.",
+     "dica": "Subtraia o índice antigo do novo.",
+     "explica": "20 − 16 = 4 pontos percentuais. Marcar 4% é confundir as duas unidades."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Divida os 4 pontos por qual índice?",
+     "opcoes": [
+      "20, o de 2026",
+      "16, o de 2025"
+     ],
+     "correta": 1,
+     "dica": "A base é o valor de partida.",
+     "explica": "Base = índice antigo, 16. Dividir por 20 daria 20%, a base errada."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "4 ÷ 16, em por cento?",
+     "valor": 25,
+     "unidade": "%",
+     "dica": "4/16 simplifica para uma fração bem conhecida.",
+     "explica": "4 ÷ 16 = 1/4 = 25%. Confira: 25% de 16 = 4; 16 + 4 = 20."
+    }
+   ],
+   "fecho": "Diferença 20 − 16 = 4 p.p.; variação 4 ÷ 16 = 25%. Erros típicos: responder 4% (pontos percentuais) ou dividir pelo índice novo (20%)."
+  },
+  {
+   "id": "m03-g6",
+   "q": "m03-q17",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O desconto de 15% vale para quem leva 50 sacos ou mais. Quem tem direito a ele?",
+     "opcoes": [
+      "Os dois",
+      "Só Bruno, que levou 50 sacos",
+      "Só Antônio"
+     ],
+     "correta": 1,
+     "dica": "Compare 48 e 50 com o mínimo exigido.",
+     "explica": "Antônio levou 48, menos de 50: paga sem desconto. Bruno levou 50: tem os 15%."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto Antônio pagou pelos 48 sacos?",
+     "valor": 1920,
+     "unidade": "reais",
+     "dica": "48 × 40, sem desconto.",
+     "explica": "48 × 40 = 1.920 reais."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto custariam os 50 sacos de Bruno sem desconto?",
+     "valor": 2000,
+     "unidade": "reais",
+     "dica": "50 × 40.",
+     "explica": "50 × 40 = 2.000 reais."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "De quanto foi o desconto de Bruno (15% de 2.000)?",
+     "valor": 300,
+     "unidade": "reais",
+     "dica": "10% de 2.000 mais a metade disso.",
+     "explica": "200 + 100 = 300 reais."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto Bruno pagou?",
+     "valor": 1700,
+     "unidade": "reais",
+     "dica": "Valor sem desconto menos o desconto.",
+     "explica": "2.000 − 300 = 1.700 reais."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto Bruno pagou a menos do que Antônio?",
+     "valor": 220,
+     "unidade": "reais",
+     "dica": "Compare o que cada um pagou de fato.",
+     "explica": "1.920 − 1.700 = 220 reais. Bruno levou 2 sacos a mais e pagou menos."
+    }
+   ],
+   "fecho": "Antônio, sem desconto: 1.920. Bruno: 2.000 − 300 = 1.700. Diferença: 220 reais. Erros típicos: responder 300 (só o desconto) ou dar desconto a Antônio (288)."
+  },
+  {
+   "id": "m03-g7",
+   "q": "m03-q35",
+   "roteiro": "m03-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "A variação do total gasto",
+      "A variação da quantidade comprada",
+      "A variação do preço por tonelada"
+     ],
+     "correta": 2,
+     "dica": "Releia: \"o preço pago por tonelada aumentou\".",
+     "explica": "Pede o preço unitário. A variação do total (de 80 mil para 120 mil) mistura preço e quantidade."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Preço por tonelada em 2025 (80.000 ÷ 200)?",
+     "valor": 400,
+     "unidade": "reais/t",
+     "dica": "Corte os zeros: 800 ÷ 2.",
+     "explica": "80.000 ÷ 200 = 400 reais por tonelada."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Preço por tonelada em 2026 (120.000 ÷ 240)?",
+     "valor": 500,
+     "unidade": "reais/t",
+     "dica": "12.000 ÷ 24.",
+     "explica": "120.000 ÷ 240 = 500 reais por tonelada."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "O preço subiu 100 reais por tonelada. Qual conta dá o aumento percentual?",
+     "opcoes": [
+      "100 ÷ 500",
+      "100 ÷ 400",
+      "80.000 → 120.000: 40.000 ÷ 80.000"
+     ],
+     "correta": 1,
+     "dica": "A base de uma variação é o valor de partida.",
+     "explica": "(500 − 400) ÷ 400 = 100 ÷ 400 = 1/4 = 25%. Dividir por 500 dá 20%; a variação do total dá 50%."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "100 ÷ 400, em por cento?",
+     "valor": 25,
+     "unidade": "%",
+     "dica": "100/400 simplifica para 1/4.",
+     "explica": "100 ÷ 400 = 1/4 = 25%."
+    }
+   ],
+   "fecho": "Preço unitário: 400 em 2025 e 500 em 2026; variação 100 ÷ 400 = 25%. Erros típicos: 50% (variação do total) e 20% (dividir pelo preço novo)."
+  },
+  {
+   "id": "m03-g8",
+   "q": "m03-q14",
+   "roteiro": "m03-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Os 55% e os 30% são percentuais de qual base?",
+     "opcoes": [
+      "Os dois são do total de 600 entrevistados",
+      "Os 30% são dos que usam ônibus"
+     ],
+     "correta": 0,
+     "dica": "Repare na expressão \"30% do total\".",
+     "explica": "Os dois são do mesmo total, então podem ser subtraídos direto. Não é porcentagem de porcentagem."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como achar o percentual dos que usam ônibus, mas não bicicleta?",
+     "opcoes": [
+      "55% + 30%",
+      "30% de 55%",
+      "55% − 30%"
+     ],
+     "correta": 2,
+     "dica": "Os que usam os dois estão dentro do grupo do ônibus.",
+     "explica": "Tire do grupo do ônibus os que também usam bicicleta: 55% − 30%."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "55% − 30% = ?",
+     "valor": 25,
+     "unidade": "%",
+     "dica": "Mesma base, subtração simples.",
+     "explica": "55% − 30% = 25% do total."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "25% de 600 entrevistados?",
+     "valor": 150,
+     "unidade": "pessoas",
+     "dica": "25% é 1/4.",
+     "explica": "600 ÷ 4 = 150 entrevistados."
+    }
+   ],
+   "fecho": "Mesma base: 55% − 30% = 25%; 25% de 600 = 150. Erros típicos: 180 (os que usam os dois), 330 (todos do ônibus) e 99 (30% de 55%)."
+  },
+  {
+   "id": "m03-g9",
+   "q": "m03-q19",
+   "roteiro": "m03-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "O total de servidores da prefeitura",
+      "Os servidores que não trabalham em Obras",
+      "Os servidores da Secretaria de Obras"
+     ],
+     "correta": 1,
+     "dica": "Leia o fim: \"o número de servidores que não trabalham na Secretaria de Obras\".",
+     "explica": "Pede os de fora de Obras. O total e o pessoal de Obras são valores intermediários."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "\"30% trabalham em Obras e, destes, 20% são engenheiros.\" Os engenheiros de Obras são que parte do total?",
+     "opcoes": [
+      "20% de 30% = 6%",
+      "20% + 30% = 50%",
+      "30% − 20% = 10%"
+     ],
+     "correta": 0,
+     "dica": "\"Destes\" muda a base: é parte da parte.",
+     "explica": "Parte da parte multiplica: 0,20 × 0,30 = 0,06 = 6% do total."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Se 6% do total são 27 engenheiros, quantos servidores tem a prefeitura?",
+     "valor": 450,
+     "unidade": "servidores",
+     "dica": "Ache 1% primeiro: 27 ÷ 6.",
+     "explica": "1% = 4,5; 100% = 450 servidores."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos não trabalham em Obras (70% de 450)?",
+     "valor": 315,
+     "unidade": "servidores",
+     "dica": "10% de 450 é 45.",
+     "explica": "100% − 30% = 70%; 7 × 45 = 315."
+    }
+   ],
+   "fecho": "20% de 30% = 6% do total = 27 → total 450; fora de Obras, 70% de 450 = 315. Erros típicos: parar em 450 ou em 135 (pessoal de Obras)."
+  },
+  {
+   "id": "m03-g10",
+   "q": "m03-q20",
+   "roteiro": "m03-r4",
+   "passos": [
+    {
+     "tipo": "numero",
+     "pergunta": "A perda de 8 m³ é 4% do volume comprado. Qual é o volume comprado?",
+     "valor": 200,
+     "unidade": "m³",
+     "dica": "Ache 1%: 8 ÷ 4.",
+     "explica": "4% = 8 → 1% = 2 → 100% = 200 m³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o volume efetivamente aproveitado?",
+     "valor": 192,
+     "unidade": "m³",
+     "dica": "Comprado menos a perda.",
+     "explica": "200 − 8 = 192 m³."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Os 25% das fundações incidem sobre qual volume?",
+     "opcoes": [
+      "200 m³, o comprado",
+      "192 m³, o aproveitado"
+     ],
+     "correta": 1,
+     "dica": "Releia: \"do volume efetivamente aproveitado\".",
+     "explica": "A base é o aproveitado, 192 m³. Usar 200 dá 50 m³, que está entre as alternativas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "25% de 192 m³?",
+     "valor": 48,
+     "unidade": "m³",
+     "dica": "25% é 1/4.",
+     "explica": "192 ÷ 4 = 48 m³."
+    }
+   ],
+   "fecho": "4% = 8 → comprado 200; aproveitado 192; fundações 192 ÷ 4 = 48 m³. Erro típico: 25% de 200 = 50 (base errada)."
+  },
+  {
+   "id": "m03-g11",
+   "q": "m03-q25",
+   "roteiro": "m03-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "O total de pedidos rurais",
+      "Os pedidos rurais atendidos",
+      "Os pedidos rurais não atendidos"
+     ],
+     "correta": 2,
+     "dica": "Leia a última linha com calma.",
+     "explica": "Pede os rurais NÃO atendidos. O total rural e os atendidos são etapas."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com x = pedidos urbanos, qual equação traduz o enunciado?",
+     "opcoes": [
+      "0,75x + 0,40x = 760",
+      "0,75x + 0,40 · (1.200 − x) = 760",
+      "(75% + 40%) ÷ 2 de 1.200 = 760"
+     ],
+     "correta": 1,
+     "dica": "Os rurais são o que sobra do total.",
+     "explica": "Urbanos = x, rurais = 1.200 − x. Atendidos: 0,75x + 0,40 · (1.200 − x) = 760. Média dos percentuais não vale."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Abra o parêntese: 0,40 × 1.200 = ?",
+     "valor": 480,
+     "dica": "40% de 1.200: 10% é 120.",
+     "explica": "0,40 × 1.200 = 480. Fica 0,75x + 480 − 0,40x = 760."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Juntando os x: 0,35x = 760 − 480. Quanto vale 0,35x?",
+     "valor": 280,
+     "dica": "Uma subtração.",
+     "explica": "760 − 480 = 280, então 0,35x = 280."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Se 35% de x valem 280, quanto vale x?",
+     "valor": 800,
+     "unidade": "pedidos",
+     "dica": "35% são 7 pedaços de 5%: 280 ÷ 7 = 40.",
+     "explica": "5% = 40, 100% = 800 pedidos urbanos."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos pedidos eram da zona rural?",
+     "valor": 400,
+     "unidade": "pedidos",
+     "dica": "Total menos urbanos.",
+     "explica": "1.200 − 800 = 400 pedidos rurais."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Foram atendidos 40% dos rurais. Quantos rurais NÃO foram atendidos?",
+     "valor": 240,
+     "unidade": "pedidos",
+     "dica": "Não atendidos são 60% dos rurais.",
+     "explica": "60% de 400 = 240. Confira: 600 + 160 = 760 atendidos."
+    }
+   ],
+   "fecho": "0,75x + 0,40 · (1.200 − x) = 760 → 0,35x = 280 → x = 800; rurais 400; não atendidos 60% de 400 = 240. Erro típico: parar em 400 sem reler a pergunta."
+  },
+  {
+   "id": "m03-g12",
+   "q": "m03-q31",
+   "roteiro": "m03-r5",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Entrada, duas parcelas com 10% sobre o saldo. Por onde começar?",
+     "opcoes": [
+      "Pela entrada, aplicando os 10% para a frente",
+      "Somando tudo o que foi pago",
+      "Pelo último pagamento, de trás para a frente"
+     ],
+     "correta": 2,
+     "dica": "Qual valor você sabe que já contém o acréscimo inteiro?",
+     "explica": "O último pagamento quitou a dívida: é o saldo já com 10%. Volte dele, dividindo por 1,1 a cada mês."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Saldo antes do último acréscimo (saldo × 1,1 = 605)?",
+     "valor": 550,
+     "unidade": "reais",
+     "dica": "110% valem 605; ache 10% (605 ÷ 11).",
+     "explica": "605 ÷ 1,1 = 550 reais."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Os 550 sobraram depois da parcela de 660. Quanto era a dívida antes dessa parcela?",
+     "valor": 1210,
+     "unidade": "reais",
+     "dica": "Some o que foi pago ao que sobrou.",
+     "explica": "550 + 660 = 1.210 reais, valor que já tinha o primeiro acréscimo."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Saldo devedor inicial (saldo × 1,1 = 1.210)?",
+     "valor": 1100,
+     "unidade": "reais",
+     "dica": "Divida 1.210 por 1,1.",
+     "explica": "1.210 ÷ 1,1 = 1.100 reais."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Preço à vista (entrada + saldo inicial)?",
+     "valor": 1500,
+     "unidade": "reais",
+     "dica": "O acréscimo nunca incide sobre a entrada.",
+     "explica": "400 + 1.100 = 1.500 reais."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Soma dos algarismos do preço à vista?",
+     "valor": 6,
+     "dica": "Some 1, 5, 0 e 0.",
+     "explica": "1 + 5 + 0 + 0 = 6."
+    }
+   ],
+   "fecho": "De trás para a frente: 605 ÷ 1,1 = 550; 550 + 660 = 1.210; 1.210 ÷ 1,1 = 1.100; mais a entrada, 1.500 → soma 6. Erro típico: tirar o acréscimo uma vez só de cada parcela (1.550)."
+  }
+ ],
+ "vf": [
+  {
+   "id": "m03-v1",
+   "afirmacao": "Um aumento de 8% corresponde a multiplicar o valor por 1,08.",
+   "certo": true,
+   "porque": "100% + 8% = 108% = 1,08. O fator 1,8 seria aumento de 80%."
+  },
+  {
+   "id": "m03-v2",
+   "afirmacao": "Se, com 20% de desconto, uma furadeira saiu por R$ 360,00, o preço sem desconto era R$ 432,00.",
+   "certo": false,
+   "porque": "Os 360 reais são 80% do preço original: 10% vale 45 e 100% vale 450. Somar 20% de 360 aplica o percentual sobre o valor final."
+  },
+  {
+   "id": "m03-v3",
+   "afirmacao": "Aumentos sucessivos de 10% e de 20% equivalem a um aumento único de 32%.",
+   "certo": true,
+   "porque": "Multiplique os fatores: 1,10 × 1,20 = 1,32. Somar os percentuais (30%) é o erro clássico."
+  },
+  {
+   "id": "m03-v4",
+   "afirmacao": "Um preço que sobe 20% e depois cai 20% volta ao valor inicial.",
+   "certo": false,
+   "porque": "1,20 × 0,80 = 0,96: fica 4% abaixo do inicial, porque a queda incide sobre o valor já aumentado."
+  },
+  {
+   "id": "m03-v5",
+   "afirmacao": "Descontos sucessivos de 25% e de 20% equivalem a um desconto único de 45%.",
+   "certo": false,
+   "porque": "0,75 × 0,80 = 0,60: paga-se 60% do preço original, desconto único de 40%. O segundo desconto incide sobre 75, não sobre 100."
+  },
+  {
+   "id": "m03-v6",
+   "afirmacao": "Uma taxa que passa de 8% para 10% teve aumento relativo (percentual) de 25%.",
+   "certo": true,
+   "porque": "Diferença de 2 pontos percentuais (10 − 8) dividida pela taxa antiga: 2 ÷ 8 = 25%. Em pontos percentuais, o aumento é de 2 p.p."
+  },
+  {
+   "id": "m03-v7",
+   "afirmacao": "Quando o consumo mensal cai de 1.250 litros para 1.000 litros, a redução percentual é de 25%.",
+   "certo": false,
+   "porque": "A base é o valor antigo: 250 ÷ 1.250 = 1/5 = 20%. Os 25% saem de dividir pelo valor novo, 1.000."
+  },
+  {
+   "id": "m03-v8",
+   "afirmacao": "Se A é 25% maior que B, então B é 20% menor que A.",
+   "certo": true,
+   "porque": "Com B = 100, A = 125. A diferença de 25 sobre a base 125 dá 20%."
+  },
+  {
+   "id": "m03-v9",
+   "afirmacao": "Se a largura da calçada corresponde a 25% da largura da pista, a largura da pista corresponde a 300% da largura da calçada.",
+   "certo": false,
+   "porque": "25% é 1/4: a pista tem 4 vezes a largura da calçada, ou seja, 400%. O 300% é quanto a pista é maior que a calçada."
+  },
+  {
+   "id": "m03-v10",
+   "afirmacao": "Calcular 20% de 30% de um total é o mesmo que calcular 6% desse total.",
+   "certo": true,
+   "porque": "\"De\" vira vezes, mesmo entre percentuais: 0,20 × 0,30 = 0,06 = 6%."
+  },
+  {
+   "id": "m03-v11",
+   "afirmacao": "Com 50% executados numa frente de 600 m e 25% numa frente de 400 m, o percentual executado no total das duas é 37,5%.",
+   "certo": false,
+   "porque": "Volte aos metros: 300 + 100 = 400 m de 1.000 m, ou 40%. A média simples (37,5%) só valeria com frentes de mesmo tamanho."
+  },
+  {
+   "id": "m03-v12",
+   "afirmacao": "Com custo de 80 e venda de 100, o lucro sobre o preço de venda é de 25%.",
+   "certo": false,
+   "porque": "Lucro de 20. Sobre a venda: 20 ÷ 100 = 20%. Os 25% são o lucro sobre o custo (20 ÷ 80)."
+  },
+  {
+   "id": "m03-v13",
+   "afirmacao": "Uma fatura de R$ 450,00 paga com 3 meses de atraso, a juros simples de 2% ao mês, acumula R$ 9,00 de juros.",
+   "certo": false,
+   "porque": "Cada mês rende 2% de 450 = 9 reais. Em 3 meses, J = 3 × 9 = 27 reais, e o total pago é 477 reais."
+  },
+  {
+   "id": "m03-v14",
+   "afirmacao": "Em compra com entrada e parcela com acréscimo mensal, o acréscimo incide sobre o saldo devedor, e não sobre a entrada já paga.",
+   "certo": true,
+   "porque": "O acréscimo incide só sobre o saldo devedor (preço à vista − entrada). Com várias parcelas, incide sobre o saldo daquele mês."
+  },
+  {
+   "id": "m03-v15",
+   "afirmacao": "Se 20% dos atendimentos de segunda e 30% dos de terça foram reclamações, então certamente houve mais reclamações na terça do que na segunda.",
+   "certo": false,
+   "porque": "Percentuais de totais diferentes não dizem qual quantidade é maior. Com 1.000 atendimentos na segunda e 100 na terça, seriam 200 contra 30."
+  },
+  {
+   "id": "m03-v16",
+   "afirmacao": "Um aumento de 100% é desfeito por uma queda de 50%.",
+   "certo": true,
+   "porque": "Troca de base: +100% volta com −50%, assim como +25% volta com −20%. A volta tem base maior que a ida."
+  }
+ ]
+}

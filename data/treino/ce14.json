@@ -1,0 +1,653 @@
+{
+ "id": "ce14",
+ "roteiros": [
+  {
+   "id": "ce14-r1",
+   "titulo": "Índices físicos pela caixa de três fases",
+   "reconhecer": "Dá massa úmida, massa seca, volume e massa específica dos sólidos (ou só w, e e G<sub>s</sub>) e pede porosidade, índice de vazios ou grau de saturação.",
+   "passos": [
+    "Desenhe a caixa: ar, água e sólidos; volumes à esquerda, massas à direita.",
+    "Calcule a massa de água: massa úmida − massa seca (com água a 1,0 g/cm³, 150 g ocupam 150 cm³).",
+    "Ache Vs dividindo a massa <b>seca</b> pela massa específica dos sólidos.",
+    "Ache Vv = V − Vs (tudo que não é sólido é vazio).",
+    "Só agora leia o índice pedido e divida: n = Vv ÷ V; e = Vv ÷ Vs; S = Vw ÷ Vv; w = Mw ÷ Ms.",
+    "Sem volumes, só w, e e G<sub>s</sub>? Use S · e = w · G<sub>s</sub>, com w e S em decimal."
+   ],
+   "armadilha": "Marcar o índice de vazios quando pede porosidade, ou a umidade quando pede saturação: os outros índices da mesma amostra estão nas alternativas.",
+   "exemplo": "ce14-q1"
+  },
+  {
+   "id": "ce14-r2",
+   "titulo": "Tensão total, neutra e efetiva num ponto",
+   "reconhecer": "Perfil com camadas, peso específico de cada uma, nível d'água e às vezes sobrecarga; pede a tensão vertical (total ou efetiva) numa profundidade.",
+   "passos": [
+    "Desenhe o perfil: espessuras, NA, sobrecarga e o ponto pedido.",
+    "Multiplique γ × espessura de cada camada até o ponto; abaixo do NA use γ<sub>sat</sub>.",
+    "Some essas parcelas e a sobrecarga inteira: essa é a tensão total σ.",
+    "Calcule u = 10 × altura de água acima do ponto, contada a partir do NA.",
+    "Faça σ' = σ − u e confira se a pergunta é a total, a neutra ou a efetiva."
+   ],
+   "armadilha": "Esquecer a sobrecarga, medir a coluna d'água desde a superfície, somar u em vez de subtrair ou entregar a tensão total como efetiva.",
+   "exemplo": "ce14-q17"
+  },
+  {
+   "id": "ce14-r3",
+   "titulo": "Limites de consistência: IP e IC",
+   "reconhecer": "Dá LL, LP, umidade natural ou índice de consistência e pede IP, IC, LP ou a umidade.",
+   "passos": [
+    "Escreva as duas fórmulas: IP = LL − LP e IC = (LL − w) ÷ IP.",
+    "Marque o que o enunciado deu e o que falta.",
+    "Isole a incógnita: IP = (LL − w) ÷ IC, ou LL − w = IC × IP.",
+    "Faça a conta e confira substituindo de volta na fórmula do IC.",
+    "Se pedir o estado: IC ≥ 1 duro; entre 0 e 1 plástico; IC ≤ 0 líquido."
+   ],
+   "armadilha": "Multiplicar pelo IC em vez de dividir, parar em LL − w, ou confundir o IC com o índice de liquidez, (w − LP) ÷ IP.",
+   "exemplo": "ce14-q8"
+  },
+  {
+   "id": "ce14-r4",
+   "titulo": "Número mínimo de sondagens (NBR 8036)",
+   "reconhecer": "Pede o número mínimo de sondagens (furos) de simples reconhecimento para um edifício com certa área de projeção em planta.",
+   "passos": [
+    "Use a área de projeção do edifício em planta, não a do terreno.",
+    "Até 400 m²? Aplique os mínimos: 2 furos até 200 m²; 3 furos de 200 a 400 m².",
+    "Até 1.200 m²: divida a área por 200.",
+    "De 1.200 a 2.400 m²: 6 furos + 1 a cada 400 m² que excederem 1.200.",
+    "Vários edifícios? Calcule cada um separado e some."
+   ],
+   "armadilha": "Dividir a área toda por 200 (2.000 m² daria 10, não 8) ou esquecer o mínimo de 2 ou 3 furos das áreas pequenas.",
+   "exemplo": "ce14-q19"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "ce14-g1",
+   "q": "ce14-q1",
+   "roteiro": "ce14-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual índice a questão pede, e por qual volume ele divide?",
+     "opcoes": [
+      "Porosidade: vazios ÷ volume total",
+      "Índice de vazios: vazios ÷ volume de sólidos",
+      "Umidade: massa de água ÷ massa seca"
+     ],
+     "correta": 0,
+     "dica": "Leia a última frase do enunciado.",
+     "explica": "Pede a porosidade: n = Vv ÷ V, sobre o volume total."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual massa você divide por 2,5 g/cm³ para achar o volume de sólidos?",
+     "opcoes": [
+      "A massa seca, 320 g",
+      "A massa úmida, 380 g",
+      "A massa de água, 60 g"
+     ],
+     "correta": 0,
+     "dica": "A massa específica dos sólidos só vale para a parte sólida.",
+     "explica": "Vs = Ms ÷ ρs usa a massa seca. A úmida inclui a água."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale o volume de sólidos?",
+     "valor": 128,
+     "unidade": "cm³",
+     "dica": "320 ÷ 2,5.",
+     "explica": "Vs = 320 ÷ 2,5 = 128 cm³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale o volume de vazios?",
+     "valor": 72,
+     "unidade": "cm³",
+     "dica": "Vazios = total − sólidos.",
+     "explica": "Vv = 200 − 128 = 72 cm³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a porosidade?",
+     "valor": 36,
+     "unidade": "%",
+     "dica": "Divida os vazios pelo volume total de 200 cm³.",
+     "explica": "n = 72 ÷ 200 = 0,36 = 36%. Dividir por 128 daria 56%, que é o índice de vazios."
+    }
+   ],
+   "fecho": "Vs = 320 ÷ 2,5 = 128; Vv = 200 − 128 = 72; n = 72 ÷ 200 = 36%. O erro clássico é dividir pelos sólidos (72 ÷ 128 ≈ 56%): isso é o índice de vazios."
+  },
+  {
+   "id": "ce14-g2",
+   "q": "ce14-q2",
+   "roteiro": "ce14-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O grau de saturação é qual razão?",
+     "opcoes": [
+      "Volume de água ÷ volume de vazios",
+      "Massa de água ÷ massa seca",
+      "Volume de vazios ÷ volume total"
+     ],
+     "correta": 0,
+     "dica": "Saturação olha só para os vazios.",
+     "explica": "S = Vw ÷ Vv. Massa de água ÷ massa seca é a umidade; vazios ÷ total é a porosidade."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale a massa de água?",
+     "valor": 150,
+     "unidade": "g",
+     "dica": "Massa úmida − massa seca.",
+     "explica": "Mw = 960 − 810 = 150 g; com água a 1,0 g/cm³, Vw = 150 cm³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale o volume de sólidos?",
+     "valor": 300,
+     "unidade": "cm³",
+     "dica": "Massa seca ÷ massa específica dos sólidos.",
+     "explica": "Vs = 810 ÷ 2,7 = 300 cm³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale o volume de vazios?",
+     "valor": 200,
+     "unidade": "cm³",
+     "dica": "Total − sólidos.",
+     "explica": "Vv = 500 − 300 = 200 cm³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o grau de saturação?",
+     "valor": 75,
+     "unidade": "%",
+     "dica": "Água (150 cm³) sobre vazios.",
+     "explica": "S = 150 ÷ 200 = 0,75 = 75%. 150 ÷ 810 ≈ 18,5% seria a umidade."
+    }
+   ],
+   "fecho": "Água 150 cm³, sólidos 300 cm³, vazios 200 cm³: S = 150 ÷ 200 = 75%. A banca põe 18,5%, que é a umidade (150 ÷ 810): massa no lugar de volume."
+  },
+  {
+   "id": "ce14-g3",
+   "q": "ce14-q3",
+   "roteiro": "ce14-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Não há volumes, só w, e e G<sub>s</sub>. Qual relação usar?",
+     "opcoes": [
+      "S · e = w · G<sub>s</sub>",
+      "S = w (saturação igual à umidade)",
+      "n = e ÷ (1 + e)"
+     ],
+     "correta": 0,
+     "dica": "Procure a fórmula que tem S e os três dados.",
+     "explica": "S · e = w · G<sub>s</sub> liga os quatro índices. n = e ÷ (1 + e) dá a porosidade, que não foi pedida."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como fica S isolado?",
+     "opcoes": [
+      "S = w · G<sub>s</sub> ÷ e",
+      "S = w · G<sub>s</sub>",
+      "S = e ÷ (w · G<sub>s</sub>)"
+     ],
+     "correta": 0,
+     "dica": "e multiplica S; passe-o dividindo.",
+     "explica": "S = w · G<sub>s</sub> ÷ e. Parar em w · G<sub>s</sub> dá 54%, um distrator."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale w · G<sub>s</sub> (w em decimal)?",
+     "valor": 0.54,
+     "tol": 0.001,
+     "dica": "20% = 0,20.",
+     "explica": "0,20 × 2,7 = 0,54."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o grau de saturação?",
+     "valor": 60,
+     "unidade": "%",
+     "dica": "Divida 0,54 pelo índice de vazios.",
+     "explica": "S = 0,54 ÷ 0,9 = 0,60 = 60%."
+    }
+   ],
+   "fecho": "S = w · G<sub>s</sub> ÷ e = 0,20 × 2,7 ÷ 0,9 = 0,60 = 60%. Erros típicos: parar em 0,54 (54%) ou repetir a umidade (20%)."
+  },
+  {
+   "id": "ce14-g4",
+   "q": "ce14-q5",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Como tirar a água do peso específico natural?",
+     "opcoes": [
+      "γ<sub>d</sub> = γ ÷ (1 + w)",
+      "γ<sub>d</sub> = γ × (1 − w)",
+      "γ<sub>d</sub> = γ − γ<sub>w</sub>"
+     ],
+     "correta": 0,
+     "dica": "A umidade é calculada sobre a massa seca, não sobre a total.",
+     "explica": "Peso total = peso seco × (1 + w), logo γ<sub>d</sub> = γ ÷ (1 + w). Descontar 20% dá 15,4; tirar γ<sub>w</sub> dá 9,2."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale o fator 1 + w?",
+     "valor": 1.2,
+     "tol": 0.001,
+     "dica": "w = 20% = 0,20.",
+     "explica": "1 + 0,20 = 1,20."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o peso específico seco?",
+     "valor": 16,
+     "unidade": "kN/m³",
+     "dica": "19,2 ÷ 1,2.",
+     "explica": "γ<sub>d</sub> = 19,2 ÷ 1,20 = 16,0 kN/m³. Conferência: 16,0 × 1,2 = 19,2."
+    }
+   ],
+   "fecho": "γ<sub>d</sub> = γ ÷ (1 + w) = 19,2 ÷ 1,20 = 16,0 kN/m³. O erro esperado é 19,2 × 0,8 = 15,4: tirar 20% do total em vez de dividir por 1,2."
+  },
+  {
+   "id": "ce14-g5",
+   "q": "ce14-q8",
+   "roteiro": "ce14-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "O índice de plasticidade (IP)",
+      "O índice de consistência (IC)",
+      "O limite de plasticidade (LP)"
+     ],
+     "correta": 0,
+     "dica": "O IC já foi dado.",
+     "explica": "Pede o IP; o IC = 0,5 é dado."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Partindo de IC = (LL − w) ÷ IP, como fica o IP?",
+     "opcoes": [
+      "IP = (LL − w) ÷ IC",
+      "IP = (LL − w) × IC",
+      "IP = LL ÷ IC"
+     ],
+     "correta": 0,
+     "dica": "IP está dividindo; troque-o de lugar com o IC.",
+     "explica": "IP = (LL − w) ÷ IC. Multiplicar dá 7,5%; dividir o LL inteiro dá 120%."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale LL − w?",
+     "valor": 15,
+     "unidade": "%",
+     "dica": "60 − 45.",
+     "explica": "60 − 45 = 15."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o índice de plasticidade?",
+     "valor": 30,
+     "unidade": "%",
+     "dica": "Divida 15 pelo IC.",
+     "explica": "IP = 15 ÷ 0,5 = 30%. Daí LP = 60 − 30 = 30%, e w = 45% fica entre LP e LL (plástico)."
+    }
+   ],
+   "fecho": "IP = (LL − w) ÷ IC = (60 − 45) ÷ 0,5 = 30%. Distratores: parar em 15%, multiplicar por 0,5 (7,5%) ou repetir a umidade (45%)."
+  },
+  {
+   "id": "ce14-g6",
+   "q": "ce14-q17",
+   "roteiro": "ce14-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual tensão a questão pede?",
+     "opcoes": [
+      "A efetiva: σ' = σ − u",
+      "A total σ",
+      "A pressão neutra u"
+     ],
+     "correta": 0,
+     "dica": "Procure o adjetivo depois de \"tensão vertical\".",
+     "explica": "Pede a tensão vertical efetiva, σ' = σ − u."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto a areia (2 m, γ = 18 kN/m³) soma à tensão total?",
+     "valor": 36,
+     "unidade": "kPa",
+     "dica": "γ × espessura.",
+     "explica": "18 × 2 = 36 kPa."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto a argila saturada soma até 5 m de profundidade?",
+     "valor": 60,
+     "unidade": "kPa",
+     "dica": "A argila começa a 2 m: quantos metros dela até o ponto?",
+     "explica": "5 − 2 = 3 m de argila: 20 × 3 = 60 kPa."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a tensão total a 5 m?",
+     "valor": 116,
+     "unidade": "kPa",
+     "dica": "Não esqueça a sobrecarga de 20 kPa.",
+     "explica": "σ = 20 + 36 + 60 = 116 kPa."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Que altura de água entra na pressão neutra?",
+     "opcoes": [
+      "3 m, do NA até o ponto",
+      "5 m, da superfície até o ponto",
+      "2 m, da superfície até o NA"
+     ],
+     "correta": 0,
+     "dica": "O NA está no fim da camada de areia.",
+     "explica": "u só existe abaixo do NA: há 3 m de água acima do ponto. Usar 5 m leva a 66 kPa."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale a pressão neutra?",
+     "valor": 30,
+     "unidade": "kPa",
+     "dica": "γ<sub>w</sub> × altura de água.",
+     "explica": "u = 10 × 3 = 30 kPa."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a tensão efetiva a 5 m?",
+     "valor": 86,
+     "unidade": "kPa",
+     "dica": "Total menos neutra.",
+     "explica": "σ' = 116 − 30 = 86 kPa. Atalho: 20 + 36 + (20 − 10) × 3 = 86."
+    }
+   ],
+   "fecho": "σ = 20 + 36 + 60 = 116; u = 10 × 3 = 30; σ' = 86 kPa. Distratores: 116 (a total), 66 (sem sobrecarga ou água desde a superfície) e 146 (somou u)."
+  },
+  {
+   "id": "ce14-g7",
+   "q": "ce14-q19",
+   "roteiro": "ce14-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Em que faixa da NBR 8036 cai a UBS de 1.600 m²?",
+     "opcoes": [
+      "1.200 a 2.400 m²: 6 furos + 1 a cada 400 m² excedentes",
+      "Até 1.200 m²: 1 furo a cada 200 m² na área toda",
+      "Acima de 2.400 m²: plano particular"
+     ],
+     "correta": 0,
+     "dica": "Compare 1.600 com 1.200 e com 2.400.",
+     "explica": "1.600 m² está entre 1.200 e 2.400 m²: a regra muda de passo depois de 1.200."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos furos cobrem os primeiros 1.200 m²?",
+     "valor": 6,
+     "unidade": "furos",
+     "dica": "1 furo a cada 200 m².",
+     "explica": "1.200 ÷ 200 = 6 furos."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a área que excede 1.200 m²?",
+     "valor": 400,
+     "unidade": "m²",
+     "dica": "Área total − 1.200.",
+     "explica": "1.600 − 1.200 = 400 m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos furos o excedente acrescenta?",
+     "valor": 1,
+     "unidade": "furos",
+     "dica": "No excedente, 1 furo a cada 400 m².",
+     "explica": "400 ÷ 400 = 1 furo."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o número mínimo de furos?",
+     "valor": 7,
+     "unidade": "furos",
+     "dica": "Some as duas parcelas.",
+     "explica": "6 + 1 = 7 furos. Dividir tudo por 200 daria 8."
+    }
+   ],
+   "fecho": "6 furos até 1.200 m² + 400 ÷ 400 = 1 furo no excedente: 7 furos. Erros típicos: 1.600 ÷ 200 = 8, ou parar em 6."
+  },
+  {
+   "id": "ce14-g8",
+   "q": "ce14-q20",
+   "roteiro": "ce14-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Quantos furos, no mínimo, a creche de 150 m² exige?",
+     "opcoes": [
+      "2 furos (mínimo até 200 m²)",
+      "1 furo (150 ÷ 200 arredondado)",
+      "3 furos (mínimo de 200 a 400 m²)"
+     ],
+     "correta": 0,
+     "dica": "Para área pequena o mínimo da norma vence a conta.",
+     "explica": "Até 200 m² de projeção o mínimo é 2 furos. 3 furos é o mínimo de 200 a 400 m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Ginásio de 2.000 m²: quantos furos cobrem os primeiros 1.200 m²?",
+     "valor": 6,
+     "unidade": "furos",
+     "dica": "1.200 ÷ 200.",
+     "explica": "1.200 ÷ 200 = 6 furos."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos furos o excedente do ginásio acrescenta?",
+     "valor": 2,
+     "unidade": "furos",
+     "dica": "Excedente = 2.000 − 1.200; depois divida por 400.",
+     "explica": "2.000 − 1.200 = 800 m²; 800 ÷ 400 = 2 furos. Ginásio: 6 + 2 = 8."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o total mínimo de sondagens dos dois edifícios?",
+     "valor": 10,
+     "unidade": "furos",
+     "dica": "Creche + ginásio.",
+     "explica": "2 + 8 = 10 furos."
+    }
+   ],
+   "fecho": "Cada edifício à parte: creche 2 furos (mínimo até 200 m²), ginásio 6 + 2 = 8; total 10. Dar 1 furo à creche leva a 9; dividir 2.000 por 200 leva a 12."
+  }
+ ],
+ "vf": [
+  {
+   "id": "ce14-v1",
+   "afirmacao": "Porosidade é o volume de vazios dividido pelo volume total da amostra.",
+   "certo": true,
+   "porque": "n = Vv ÷ V, sobre o total; por isso fica abaixo de 100%."
+  },
+  {
+   "id": "ce14-v2",
+   "afirmacao": "Índice de vazios é o volume de vazios dividido pelo volume total, por isso não passa de 1.",
+   "certo": false,
+   "porque": "e = Vv ÷ Vs, sobre os sólidos, e pode passar de 1. Quem divide pelo volume total é a porosidade."
+  },
+  {
+   "id": "ce14-v3",
+   "afirmacao": "Um solo com índice de vazios igual a 1,0 tem porosidade de 50%.",
+   "certo": true,
+   "porque": "n = e ÷ (1 + e) = 1,0 ÷ 2 = 0,5 = 50%."
+  },
+  {
+   "id": "ce14-v4",
+   "afirmacao": "O volume de sólidos de uma amostra é a massa úmida dividida pela massa específica dos sólidos.",
+   "certo": false,
+   "porque": "Vs = Ms ÷ ρs usa a massa seca. A massa úmida só serve para achar a massa de água (úmida − seca)."
+  },
+  {
+   "id": "ce14-v5",
+   "afirmacao": "Umidade é a massa de água dividida pela massa de sólidos (massa seca).",
+   "certo": true,
+   "porque": "w = Mw ÷ Ms. É o único dos quatro índices da caixa que usa massas."
+  },
+  {
+   "id": "ce14-v6",
+   "afirmacao": "Grau de saturação é a massa de água dividida pela massa seca do solo.",
+   "certo": false,
+   "porque": "S = Vw ÷ Vv, volume de água sobre volume de vazios. Massa de água sobre massa seca é a umidade."
+  },
+  {
+   "id": "ce14-v7",
+   "afirmacao": "Uma amostra com 30 cm³ de água em 40 cm³ de vazios tem grau de saturação de 75%.",
+   "certo": true,
+   "porque": "S = Vw ÷ Vv = 30 ÷ 40 = 75%. A parte de ar é que seria 25%."
+  },
+  {
+   "id": "ce14-v8",
+   "afirmacao": "Em solo saturado, o índice de vazios é igual à umidade vezes a densidade dos sólidos.",
+   "certo": true,
+   "porque": "Com S = 1, a relação S · e = w · Gs vira e = w · Gs."
+  },
+  {
+   "id": "ce14-v9",
+   "afirmacao": "Na relação S · e = w · Gs, uma umidade de 20% entra na conta como 20.",
+   "certo": false,
+   "porque": "w e S entram em decimal: 20% = 0,20."
+  },
+  {
+   "id": "ce14-v10",
+   "afirmacao": "Um solo com γ = 18 kN/m³ e umidade de 20% tem peso específico seco de 14,4 kN/m³.",
+   "certo": false,
+   "porque": "γd = γ ÷ (1 + w) = 18 ÷ 1,2 = 15 kN/m³. Fazer 18 × 0,8 = 14,4 é o erro comum."
+  },
+  {
+   "id": "ce14-v11",
+   "afirmacao": "Com Gs = 2,6, e = 1,0 e γw = 10 kN/m³, o peso específico saturado é 18 kN/m³.",
+   "certo": true,
+   "porque": "γsat = (Gs + e)·γw ÷ (1 + e) = 3,6 × 10 ÷ 2 = 18 kN/m³."
+  },
+  {
+   "id": "ce14-v12",
+   "afirmacao": "Um solo com γsat = 18 kN/m³ tem peso específico submerso de 8 kN/m³, adotando γw = 10 kN/m³.",
+   "certo": true,
+   "porque": "γsub = γsat − γw = 18 − 10 = 8 kN/m³."
+  },
+  {
+   "id": "ce14-v13",
+   "afirmacao": "O índice de plasticidade é a diferença entre o limite de liquidez e o limite de plasticidade.",
+   "certo": true,
+   "porque": "IP = LL − LP: a faixa de umidade em que o solo se comporta como plástico."
+  },
+  {
+   "id": "ce14-v14",
+   "afirmacao": "Índice de consistência maior ou igual a 1 indica solo no estado líquido.",
+   "certo": false,
+   "porque": "IC ≥ 1 indica umidade abaixo do LP, solo duro. É IC ≤ 0 que indica estado líquido; entre 0 e 1, plástico."
+  },
+  {
+   "id": "ce14-v15",
+   "afirmacao": "O índice de consistência é calculado por (w − LP) ÷ IP.",
+   "certo": false,
+   "porque": "IC = (LL − w) ÷ IP. A expressão (w − LP) ÷ IP é o índice de liquidez, distrator clássico."
+  },
+  {
+   "id": "ce14-v16",
+   "afirmacao": "A atividade de uma argila é o índice de plasticidade dividido pela porcentagem da fração argila.",
+   "certo": true,
+   "porque": "Ia = IP ÷ % de fração argila. Alta atividade indica argilominerais expansivos."
+  },
+  {
+   "id": "ce14-v17",
+   "afirmacao": "Pelo princípio de Terzaghi, a tensão efetiva é a tensão total menos a pressão neutra.",
+   "certo": true,
+   "porque": "σ' = σ − u; é a efetiva que gera recalque e resistência."
+  },
+  {
+   "id": "ce14-v18",
+   "afirmacao": "A pressão neutra hidrostática num ponto usa a profundidade contada desde a superfície do terreno, mesmo com o NA mais fundo.",
+   "certo": false,
+   "porque": "u = γw · hw, com hw contado a partir do NA: 3 m abaixo do NA dão u = 10 × 3 = 30 kPa."
+  },
+  {
+   "id": "ce14-v19",
+   "afirmacao": "Uma sobrecarga uniforme de grande extensão soma integralmente à tensão total em qualquer profundidade.",
+   "certo": true,
+   "porque": "A tensão total soma γ·h de cada camada mais a sobrecarga de grande extensão, inteira, em qualquer profundidade."
+  },
+  {
+   "id": "ce14-v20",
+   "afirmacao": "Rebaixar o lençol freático reduz a pressão neutra e, com isso, reduz a tensão efetiva numa argila mole.",
+   "certo": false,
+   "porque": "Com u menor e σ pouco alterada, σ' = σ − u aumenta; a argila mole adensa e vizinhos podem recalcar."
+  },
+  {
+   "id": "ce14-v21",
+   "afirmacao": "No SPT, o martelo de 65 kg cai de 75 cm de altura.",
+   "certo": true,
+   "porque": "NBR 6484:2020: martelo de 65 kg, queda de 75 cm; o amostrador crava 45 cm em 3 trechos de 15 cm."
+  },
+  {
+   "id": "ce14-v22",
+   "afirmacao": "O índice N do SPT é a soma dos golpes dos três trechos de 15 cm.",
+   "certo": false,
+   "porque": "N = golpes dos últimos 30 cm (2º + 3º trechos). O 1º trecho é de assentamento do amostrador."
+  },
+  {
+   "id": "ce14-v23",
+   "afirmacao": "Num SPT com 5, 8 e 9 golpes nos três trechos de 15 cm, o índice N é 17.",
+   "certo": true,
+   "porque": "N soma os dois últimos trechos: 8 + 9 = 17. Somar os três daria 22."
+  },
+  {
+   "id": "ce14-v24",
+   "afirmacao": "Pela NBR 8036, um edifício com 300 m² de projeção em planta exige no mínimo 2 sondagens.",
+   "certo": false,
+   "porque": "De 200 a 400 m² o mínimo é 3 furos; o mínimo de 2 furos vale até 200 m²."
+  },
+  {
+   "id": "ce14-v25",
+   "afirmacao": "A NBR 8036 calcula o número mínimo de sondagens pela área de projeção do edifício em planta.",
+   "certo": true,
+   "porque": "A regra conta a área de projeção do edifício em planta, não a área do terreno."
+  },
+  {
+   "id": "ce14-v26",
+   "afirmacao": "Pela NBR 8036, um edifício com 2.000 m² de projeção exige no mínimo 10 sondagens.",
+   "certo": false,
+   "porque": "1.200 ÷ 200 = 6 furos, mais 800 ÷ 400 = 2 no excedente: 8 furos. 10 vem de dividir 2.000 por 200."
+  },
+  {
+   "id": "ce14-v27",
+   "afirmacao": "Entre 1.200 e 2.400 m² de projeção, a NBR 8036 acrescenta 1 furo a cada 200 m² que excederem 1.200 m².",
+   "certo": false,
+   "porque": "Nessa faixa acrescenta-se 1 furo a cada 400 m² que excederem 1.200 m², somado aos 6 furos iniciais."
+  },
+  {
+   "id": "ce14-v28",
+   "afirmacao": "O ensaio de placa é uma prova de carga estática em fundação profunda.",
+   "certo": false,
+   "porque": "É prova de carga estática em fundação direta (NBR 6489:2019): placa rígida carregada em estágios, medindo recalques."
+  },
+  {
+   "id": "ce14-v29",
+   "afirmacao": "O CPT é cravado estaticamente e mede resistência de ponta e atrito lateral, sem retirar amostra.",
+   "certo": true,
+   "porque": "O cone é empurrado por pressão e registra ponta e atrito lateral; não fornece amostra."
+  },
+  {
+   "id": "ce14-v30",
+   "afirmacao": "No cálculo do RQD, os pedaços de testemunho com exatamente 10 cm ficam de fora.",
+   "certo": false,
+   "porque": "O RQD soma os pedaços com 10 cm ou mais e divide pelo comprimento da manobra, em %."
+  }
+ ]
+}

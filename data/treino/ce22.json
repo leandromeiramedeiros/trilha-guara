@@ -1,0 +1,640 @@
+{
+ "id": "ce22",
+ "roteiros": [
+  {
+   "id": "ce22-r1",
+   "titulo": "Números da água de chuva e não potável",
+   "reconhecer": "Cita água de chuva, água cinza, reúso, NBR 15527 ou NBR 16783 e pede pH, turbidez ou distância entre tubulações ou reservatórios.",
+   "passos": [
+    "Identifique a fonte: chuva de telhado (NBR 15527) ou outra não potável (NBR 16783). O pH é 6,0 a 9,0 nas duas.",
+    "Escreva no canto do papel: pH 6,0 a 9,0; turbidez 5,0 uT; <i>E. coli</i> 200 NMP/100 mL.",
+    "Veja o objeto: tubulação enterrada = 30 cm e 30 cm; reservatórios lado a lado = 60 cm.",
+    "Confira a posição: potável em cima, não potável no meio, esgoto embaixo.",
+    "Elimine a alternativa que erre qualquer número ou inverta a posição."
+   ],
+   "armadilha": "Trocar os 30 cm das tubulações pelos 60 cm dos reservatórios, pôr a não potável em cima com o número certo, ou chutar pH de 6,5 a 8,5.",
+   "exemplo": "ce22-q3"
+  },
+  {
+   "id": "ce22-r2",
+   "titulo": "Volume aproveitável de água de chuva",
+   "reconhecer": "Dá a chuva em mm, a área de captação em m², o coeficiente de escoamento C e a eficiência η, e pede o volume em L ou m³.",
+   "passos": [
+    "Anote P, A, C e η com as unidades, e a unidade das alternativas.",
+    "Calcule P × A: 1 mm sobre 1 m² dá 1 L (ou passe mm para m e obtenha m³).",
+    "Multiplique por C e depois por η: os dois reduzem o volume.",
+    "Converta se preciso: 1 m³ = 1.000 L.",
+    "Confira: o resultado tem de ser menor que P × A."
+   ],
+   "armadilha": "Parar antes de aplicar os dois redutores, ou errar por um fator 10 a conversão de mm para m ou de L para m³.",
+   "exemplo": "ce22-q23"
+  },
+  {
+   "id": "ce22-r3",
+   "titulo": "Classe e destino do RCC (CONAMA 307)",
+   "reconhecer": "Lista resíduos de obra (bloco, madeira, gesso, amianto, tinta) e pede a classe A, B, C ou D, ou pergunta para onde o entulho pode ir.",
+   "passos": [
+    "Pergunte primeiro: é perigoso? Tinta, solvente, óleo e amianto são D.",
+    "Vira agregado? Tijolo, bloco, telha cerâmica, argamassa, concreto e solo são A.",
+    "Recicla de outro jeito? Plástico, papel, metal, vidro, madeira, gesso e embalagem vazia de tinta são B.",
+    "Sobrou, sem reciclagem economicamente viável: é C.",
+    "No destino, risque aterro de resíduos urbanos, bota-fora, encosta, corpo d'água e lote vago."
+   ],
+   "armadilha": "Gesso em C (texto revogado), telha com amianto em A, embalagem vazia de tinta em D, ou a letra certa com a definição de outra classe.",
+   "exemplo": "ce22-q13"
+  },
+  {
+   "id": "ce22-r4",
+   "titulo": "Definição de perigo: qual é o termo",
+   "reconhecer": "Dá a definição de um efeito nocivo (no feto, no gene, câncer, no ambiente) e pede o termo: teratogênico, mutagênico, carcinogênico ou ecotóxico.",
+   "passos": [
+    "Sublinhe o alvo do efeito: embrião ou feto, material genético, câncer ou ambiente.",
+    "Associe: embrião ou feto = teratogênico (teras = monstro); material genético = mutagênico.",
+    "Associe: câncer = carcinogênico; risco ao ambiente = ecotóxico.",
+    "Risque o termo que aponta outro alvo, mesmo que soe parecido."
+   ],
+   "armadilha": "Trocar teratogênico por mutagênico: o mutagênico danifica o material genético; o teratogênico altera o embrião ou o feto."
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "ce22-g1",
+   "q": "ce22-q23",
+   "roteiro": "ce22-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "O volume disponível no mês, em m³",
+      "O volume bruto que cai na cobertura",
+      "O volume a descartar no início da chuva"
+     ],
+     "correta": 0,
+     "dica": "Leia a última frase e olhe a unidade das alternativas.",
+     "explica": "Pede o volume disponível no mês, já descontadas as perdas (C e η), e as alternativas estão em m³."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual montagem usar?",
+     "opcoes": [
+      "V = P × A × C × η",
+      "V = P × A × C, sem η",
+      "V = P × A ÷ (C × η)"
+     ],
+     "correta": 0,
+     "dica": "C e η são perdas: aumentam ou diminuem o volume?",
+     "explica": "O enunciado dá a expressão: os dois redutores multiplicam. Sem η sai 48,0 m³; dividir aumentaria o volume, o que não faz sentido para perdas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto dá P × A, em litros?",
+     "valor": 60000,
+     "unidade": "L",
+     "dica": "1 mm de chuva sobre 1 m² dá 1 L.",
+     "explica": "120 mm × 500 m² = 60.000 L."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Aplique o coeficiente de escoamento, 0,80. Quantos litros?",
+     "valor": 48000,
+     "unidade": "L",
+     "dica": "Multiplique o volume bruto por 0,80.",
+     "explica": "60.000 × 0,80 = 48.000 L. Parar aqui dá o distrator de 48,0 m³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Aplique a eficiência, 0,85. Quantos litros?",
+     "valor": 40800,
+     "unidade": "L",
+     "dica": "Multiplique o resultado anterior por 0,85.",
+     "explica": "48.000 × 0,85 = 40.800 L. Atalho: 0,80 × 0,85 = 0,68 e 60.000 × 0,68 = 40.800."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Converta para m³.",
+     "valor": 40.8,
+     "unidade": "m³",
+     "dica": "Quantos litros cabem em 1 m³?",
+     "explica": "1 m³ = 1.000 L: 40.800 ÷ 1.000 = 40,8 m³. Errar a conversão dá o distrator 4,08 m³."
+    }
+   ],
+   "fecho": "P × A = 60.000 L; × 0,80 = 48.000 L; × 0,85 = 40.800 L = 40,8 m³. Erro típico: esquecer um redutor (48,0 ou 51,0 m³) ou errar a conversão de L para m³ (4,08 m³)."
+  },
+  {
+   "id": "ce22-g2",
+   "q": "ce22-q6",
+   "roteiro": "ce22-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Antes de multiplicar, o que fazer com os 150 mm?",
+     "opcoes": [
+      "Passar para metro: 0,15 m",
+      "Passar para metro: 0,015 m",
+      "Usar 150 direto, porque a área está em m²"
+     ],
+     "correta": 0,
+     "dica": "1 m tem 1.000 mm.",
+     "explica": "150 ÷ 1.000 = 0,15 m. Usar 0,015 m leva ao distrator de 1,3 m³."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quais redutores entram na conta?",
+     "opcoes": [
+      "C e η, os dois multiplicando",
+      "Só o coeficiente de escoamento C",
+      "Só a eficiência η"
+     ],
+     "correta": 0,
+     "dica": "Releia a expressão dada no enunciado.",
+     "explica": "V = P × A × C × η. Só C dá 14,4 m³; só η dá 16,2 m³: os dois são distratores."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto dá o volume bruto P × A, em m³?",
+     "valor": 18,
+     "unidade": "m³",
+     "dica": "Multiplique 0,15 m por 120 m².",
+     "explica": "0,15 × 120 = 18 m³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Aplique C = 0,80. Quantos m³?",
+     "valor": 14.4,
+     "unidade": "m³",
+     "dica": "18 × 0,8.",
+     "explica": "18 × 0,80 = 14,4 m³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Aplique η = 0,90. Qual é o volume aproveitável?",
+     "valor": 12.96,
+     "tol": 0.05,
+     "unidade": "m³",
+     "dica": "14,4 × 0,9: tire 10% de 14,4.",
+     "explica": "14,4 × 0,90 = 12,96 m³ ≈ 13,0 m³."
+    }
+   ],
+   "fecho": "0,15 m × 120 m² = 18 m³; × 0,80 = 14,4 m³; × 0,90 = 12,96 ≈ 13,0 m³. Erros típicos: parar em 18,0 ou 14,4, aplicar só η (16,2) ou usar 0,015 m (1,3)."
+  },
+  {
+   "id": "ce22-g3",
+   "q": "ce22-q25",
+   "roteiro": "ce22-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual norma dá os limites para essa água cinza tratada?",
+     "opcoes": [
+      "NBR 16783:2019, fontes alternativas não potáveis",
+      "NBR 15527:2019, água de chuva de cobertura"
+     ],
+     "correta": 0,
+     "dica": "A água não veio do telhado.",
+     "explica": "Água cinza é fonte alternativa não potável: NBR 16783:2019. A faixa de pH é a mesma da NBR 15527:2019."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "O pH de 9,4 está dentro da faixa?",
+     "opcoes": [
+      "Não: a faixa é de 6,0 a 9,0",
+      "Sim: a faixa vai até 9,5",
+      "Sim: a faixa vai até 10,0"
+     ],
+     "correta": 0,
+     "dica": "É a mesma faixa da água de chuva.",
+     "explica": "pH de 6,0 a 9,0: 9,4 está fora."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "A turbidez de 3,0 uT atende?",
+     "opcoes": [
+      "Sim: o limite é 5 uT",
+      "Não: o limite é 2 uT"
+     ],
+     "correta": 0,
+     "dica": "Lembre o número que a banca cobra junto com o pH máximo.",
+     "explica": "Turbidez ≤ 5 uT: 3,0 atende. O limite de 2 uT é inventado."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "O cloro residual livre de 1,0 mg/L atende?",
+     "opcoes": [
+      "Sim: a faixa é de 0,5 a 5,0 mg/L",
+      "Não: o mínimo é 2,0 mg/L"
+     ],
+     "correta": 0,
+     "dica": "O cloro tem faixa, com mínimo e máximo.",
+     "explica": "Faixa de 0,5 a 5,0 mg/L: 1,0 atende. <i>E. coli</i> ausente e DBO de 8 (limite de 20 mg O₂/L) também atendem."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é a conclusão do laudo?",
+     "opcoes": [
+      "não conformidade só no pH, acima do máximo de 9,0",
+      "conformidade total, pois o pH admitido vai até 10,0",
+      "não conformidade na DBO, acima do máximo de 5 mg/L"
+     ],
+     "correta": 0,
+     "dica": "Quantos parâmetros reprovaram nos passos anteriores?",
+     "explica": "Só o pH sai da norma: 9,4 passa do máximo de 9,0."
+    }
+   ],
+   "fecho": "Compare parâmetro por parâmetro: só o pH, 9,4, sai da faixa de 6,0 a 9,0. Erro típico: acreditar nos limites inventados das alternativas para turbidez, DBO ou cloro."
+  },
+  {
+   "id": "ce22-g4",
+   "q": "ce22-q13",
+   "roteiro": "ce22-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "I. Madeira de fôrmas: qual classe?",
+     "opcoes": [
+      "B, reciclável para outras destinações",
+      "C, sem tecnologia viável de reciclagem",
+      "A, reciclável como agregado"
+     ],
+     "correta": 0,
+     "dica": "Madeira não vira agregado, mas tem reciclagem.",
+     "explica": "Madeira é classe B, como plástico, papel, metal e vidro."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "II. Telhas de fibrocimento com amianto: qual classe?",
+     "opcoes": [
+      "D, perigoso",
+      "A, por ser telha",
+      "C, sem tecnologia viável de reciclagem"
+     ],
+     "correta": 0,
+     "dica": "O que pesa mais: ser telha ou conter amianto?",
+     "explica": "Amianto é classe D (Res. 348/2004). A telha cerâmica é A; a que contém amianto é D."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "III. Blocos de concreto quebrados: qual classe?",
+     "opcoes": [
+      "A, reciclável como agregado",
+      "B, reciclável para outras destinações"
+     ],
+     "correta": 0,
+     "dica": "Moído, o bloco vira o quê?",
+     "explica": "Concreto vira agregado reciclado: classe A."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "IV. Embalagens vazias de tinta imobiliária, só com filme seco: qual classe?",
+     "opcoes": [
+      "B, reciclável para outras destinações",
+      "D, perigoso, por conter tinta"
+     ],
+     "correta": 0,
+     "dica": "A tinta líquida é perigosa; a lata vazia segue a mesma regra?",
+     "explica": "A Res. 469/2015 pôs na classe B a embalagem vazia de tinta imobiliária, só com filme seco. Tinta líquida é D."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual sequência fecha a classificação?",
+     "opcoes": [
+      "I-B; II-D; III-A; IV-B",
+      "I-B; II-D; III-A; IV-D",
+      "I-B; II-A; III-A; IV-D"
+     ],
+     "correta": 0,
+     "dica": "Junte as quatro respostas anteriores na ordem.",
+     "explica": "Madeira B, amianto D, concreto A, embalagem vazia B."
+    }
+   ],
+   "fecho": "Classifique item a item: madeira B, amianto D, concreto A, embalagem vazia de tinta B. Erros típicos: pôr o amianto em A por ser telha e a embalagem vazia em D por lembrar tinta."
+  },
+  {
+   "id": "ce22-g5",
+   "q": "ce22-q3",
+   "roteiro": "ce22-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O enunciado trata de quê?",
+     "opcoes": [
+      "Tubulações enterradas paralelas",
+      "Reservatórios lado a lado"
+     ],
+     "correta": 0,
+     "dica": "Releia o objeto da primeira frase.",
+     "explica": "São tubulações enterradas (NBR 16783:2019). Reservatórios lado a lado têm outra regra: 60 cm."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a distância mínima na horizontal?",
+     "valor": 30,
+     "unidade": "cm",
+     "dica": "Grave: tubo 30, caixa 60.",
+     "explica": "30 cm na horizontal."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "E a distância mínima na vertical?",
+     "valor": 30,
+     "unidade": "cm",
+     "dica": "É o mesmo número da horizontal.",
+     "explica": "30 cm na vertical: a regra é 30 e 30."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual tubulação vai por cima?",
+     "opcoes": [
+      "A de água potável",
+      "A de água não potável"
+     ],
+     "correta": 0,
+     "dica": "Um vazamento cai para baixo: qual água precisa de proteção?",
+     "explica": "A água mais nobre fica em cima: potável, depois não potável, depois esgoto."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual alternativa reúne as três decisões?",
+     "opcoes": [
+      "30 cm na horizontal e 30 cm na vertical, com a potável por cima",
+      "30 cm na horizontal e 30 cm na vertical, com a não potável por cima",
+      "60 cm na horizontal e 60 cm na vertical, com a potável por cima"
+     ],
+     "correta": 0,
+     "dica": "Número e posição têm de estar certos ao mesmo tempo.",
+     "explica": "30 cm e 30 cm, com a potável por cima."
+    }
+   ],
+   "fecho": "Tubulação enterrada: 30 cm e 30 cm, potável em cima. Erros típicos: usar os 60 cm dos reservatórios ou pôr a não potável por cima, a pegadinha que mantém o número certo."
+  },
+  {
+   "id": "ce22-g6",
+   "q": "ce22-q28",
+   "roteiro": "ce22-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Concreto, argamassa e blocos cerâmicos são RCC de que classe?",
+     "opcoes": [
+      "Classe A, reciclável como agregado",
+      "Classe B, reciclável para outras destinações",
+      "Classe D, perigoso"
+     ],
+     "correta": 0,
+     "dica": "Moídos, viram o quê?",
+     "explica": "Classe A (art. 3º, I): recicláveis como agregado."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "O aterro sanitário municipal pode receber esse entulho?",
+     "opcoes": [
+      "Não: o art. 4º, § 1º, proíbe aterro de resíduos sólidos urbanos",
+      "Sim, desde que triado e com cobertura diária"
+     ],
+     "correta": 0,
+     "dica": "Lembre a lista dos lugares proibidos para RCC.",
+     "explica": "RCC não pode ir para aterro de resíduos sólidos urbanos, bota-fora, encosta, corpo d'água, lote vago nem área protegida."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "O armazenamento temporário é destino previsto para qual classe?",
+     "opcoes": [
+      "Classe B",
+      "Classe A"
+     ],
+     "correta": 0,
+     "dica": "Veja o art. 10: cada classe tem seus destinos.",
+     "explica": "Art. 10: a B vai para reutilização, reciclagem ou armazenamento temporário. A A vai para reciclagem como agregado ou aterro classe A."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é a destinação adequada?",
+     "opcoes": [
+      "o aterro de resíduos classe A, para uso futuro",
+      "o aterro sanitário municipal, com cobertura diária",
+      "o bota-fora em uma encosta de área pública"
+     ],
+     "correta": 0,
+     "dica": "Classe A: reciclar como agregado ou guardar para usos futuros.",
+     "explica": "Art. 10, I: aterro de resíduos classe A de reservação de material para usos futuros."
+    }
+   ],
+   "fecho": "Concreto e blocos são classe A; destino: reciclar como agregado ou aterro classe A de reservação. Erro típico: mandar ao aterro sanitário, proibido para RCC, ou confundir com o armazenamento temporário da classe B."
+  },
+  {
+   "id": "ce22-g7",
+   "q": "ce22-q19",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que decide entre micro e minigeração?",
+     "opcoes": [
+      "A potência instalada em corrente alternada",
+      "O tipo de consumidor, público ou privado",
+      "A área de módulos na cobertura"
+     ],
+     "correta": 0,
+     "dica": "Veja que número o enunciado dá.",
+     "explica": "Lei 14.300/2022, art. 1º: a faixa é pela potência instalada em corrente alternada. Ser escola municipal não muda nada."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "A microgeração vai até quantos kW?",
+     "valor": 75,
+     "unidade": "kW",
+     "dica": "Não é 100 kW: esse limite é inventado pela banca.",
+     "explica": "Microgeração: até 75 kW. Acima disso, minigeração."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Compare os 90 kW com o limite. A classificação é:",
+     "opcoes": [
+      "minigeração distribuída, por superar 75 kW",
+      "microgeração distribuída, por não superar 100 kW",
+      "geração compartilhada, por atender órgão público"
+     ],
+     "correta": 0,
+     "dica": "90 é maior ou menor que o limite da micro?",
+     "explica": "90 kW passa de 75 kW e fica bem abaixo do teto da minigeração solar (3 MW): minigeração distribuída."
+    }
+   ],
+   "fecho": "A potência em CA decide: micro até 75 kW, mini acima. 90 kW é minigeração. Erros típicos: inventar o limite de 100 kW ou confundir faixa de potência com geração compartilhada."
+  }
+ ],
+ "vf": [
+  {
+   "id": "ce22-v1",
+   "afirmacao": "Pela NBR 15527:2019, a água de chuva para usos não potáveis deve ter pH entre 6,0 e 9,0.",
+   "certo": true,
+   "porque": "A faixa é de 6,0 a 9,0, a mesma da NBR 16783:2019 para as outras fontes não potáveis."
+  },
+  {
+   "id": "ce22-v2",
+   "afirmacao": "Pela NBR 16783:2019, a água não potável de fontes alternativas deve ter pH entre 6,5 e 8,5.",
+   "certo": false,
+   "porque": "A NBR 16783:2019 usa pH de 6,0 a 9,0, a mesma faixa da água de chuva (NBR 15527:2019)."
+  },
+  {
+   "id": "ce22-v3",
+   "afirmacao": "Pela NBR 15527:2019, a água de chuva para usos não potáveis deve ter turbidez inferior a 5,0 uT.",
+   "certo": true,
+   "porque": "Turbidez abaixo de 5,0 uT, valor que a banca cobra junto com o pH máximo de 9,0."
+  },
+  {
+   "id": "ce22-v4",
+   "afirmacao": "Pela NBR 15527:2019, a água de chuva para descarga de bacias sanitárias admite turbidez de até 10 uT.",
+   "certo": false,
+   "porque": "A NBR 15527:2019 fixa um limite único de turbidez para os usos não potáveis: inferior a 5,0 uT. Não há limite de 10 uT para descarga."
+  },
+  {
+   "id": "ce22-v5",
+   "afirmacao": "Pela NBR 15527:2019, a água de chuva para usos não potáveis deve ter <i>E. coli</i> abaixo de 200 NMP/100 mL.",
+   "certo": true,
+   "porque": "<i>E. coli</i> abaixo de 200 NMP/100 mL; se a amostra der ausência, a contagem é dispensada."
+  },
+  {
+   "id": "ce22-v6",
+   "afirmacao": "Tubulações enterradas de água potável e não potável devem guardar no mínimo 60 cm na horizontal e 30 cm na vertical.",
+   "certo": false,
+   "porque": "São 30 cm na horizontal e 30 cm na vertical (NBR 16783:2019). Os 60 cm são a distância entre reservatórios lado a lado."
+  },
+  {
+   "id": "ce22-v7",
+   "afirmacao": "Entre tubulações enterradas de água potável e não potável, a de água potável deve ficar por cima.",
+   "certo": true,
+   "porque": "A água mais nobre fica em cima: potável, depois não potável, depois esgoto (NBR 16783:2019)."
+  },
+  {
+   "id": "ce22-v8",
+   "afirmacao": "Um reservatório de água de chuva instalado ao lado do reservatório de água potável deve ficar a no mínimo 30 cm dele.",
+   "certo": false,
+   "porque": "Reservatórios lado a lado: no mínimo 60 cm (NBR 15527:2019). Os 30 cm são das tubulações enterradas."
+  },
+  {
+   "id": "ce22-v9",
+   "afirmacao": "Se o reservatório de água de chuva e o de água potável forem sobrepostos, o de água de chuva deve ficar em cima.",
+   "certo": false,
+   "porque": "Sobrepostos, o potável fica em cima e o de água de chuva embaixo (NBR 15527:2019)."
+  },
+  {
+   "id": "ce22-v10",
+   "afirmacao": "Pela NBR 16783:2019, o efluente da máquina de lavar roupa é classificado como água cinza clara.",
+   "certo": true,
+   "porque": "Cinza clara: chuveiro, banheira, lavatório, tanque e máquina de lavar roupa."
+  },
+  {
+   "id": "ce22-v11",
+   "afirmacao": "Pela NBR 16783:2019, o efluente da pia de cozinha é classificado como água cinza clara.",
+   "certo": false,
+   "porque": "Pia de cozinha e lava-louça geram água cinza escura, com gordura e restos de comida. Vaso e mictório geram água negra."
+  },
+  {
+   "id": "ce22-v12",
+   "afirmacao": "Pela NBR 16783:2019, água pluvial é a que escoa em superfície transitada, como um pátio; água de chuva é a de cobertura não transitada.",
+   "certo": true,
+   "porque": "A norma separa: chuva = cobertura não transitada (telhado); pluvial = superfície transitada (pátio). No uso comum os termos se confundem, mas a norma os distingue."
+  },
+  {
+   "id": "ce22-v13",
+   "afirmacao": "A reserva técnica de incêndio está entre os usos previstos para a água de chuva pela NBR 15527:2019.",
+   "certo": true,
+   "porque": "Usos previstos: descarga, irrigação paisagística, lavagem de veículos, uso ornamental, resfriamento e reserva técnica de incêndio."
+  },
+  {
+   "id": "ce22-v14",
+   "afirmacao": "Pela CONAMA 307/2002, tijolo, telha cerâmica, argamassa e concreto são resíduos da construção civil classe A.",
+   "certo": true,
+   "porque": "Classe A: reutilizáveis ou recicláveis como agregado, como componentes cerâmicos, argamassa, concreto e solo de terraplenagem."
+  },
+  {
+   "id": "ce22-v15",
+   "afirmacao": "Pela CONAMA 307/2002, com as alterações em vigor, placas de gesso são resíduos classe C.",
+   "certo": false,
+   "porque": "O gesso é classe B desde a Res. 431/2011. Gesso em C segue o texto revogado."
+  },
+  {
+   "id": "ce22-v16",
+   "afirmacao": "Telhas de fibrocimento com amianto são resíduos classe A, como as demais telhas.",
+   "certo": false,
+   "porque": "Materiais com amianto são classe D, perigosos (Res. 348/2004). A telha cerâmica é que é A."
+  },
+  {
+   "id": "ce22-v17",
+   "afirmacao": "Embalagem vazia de tinta imobiliária, só com filme seco, é resíduo da construção civil classe B.",
+   "certo": true,
+   "porque": "A Res. 469/2015 pôs essa embalagem na classe B. Tinta líquida continua classe D."
+  },
+  {
+   "id": "ce22-v18",
+   "afirmacao": "Pela CONAMA 307/2002, madeira, vidro, metal e plástico de obra são resíduos classe C.",
+   "certo": false,
+   "porque": "São classe B, recicláveis para outras destinações. Classe C é a sem tecnologia economicamente viável de reciclagem."
+  },
+  {
+   "id": "ce22-v19",
+   "afirmacao": "Classe C da CONAMA 307/2002 é a do resíduo sem tecnologia ou aplicação economicamente viável para reciclagem.",
+   "certo": true,
+   "porque": "É a definição do art. 3º. Classe A vira agregado; B tem outras destinações; D é perigoso."
+  },
+  {
+   "id": "ce22-v20",
+   "afirmacao": "Concreto de demolição já triado pode ser disposto em aterro de resíduos sólidos urbanos.",
+   "certo": false,
+   "porque": "O art. 4º, § 1º, da CONAMA 307/2002 proíbe dispor RCC em aterro de resíduos sólidos urbanos, bota-fora, encosta e lote vago."
+  },
+  {
+   "id": "ce22-v21",
+   "afirmacao": "O RCC classe A pode ser reciclado como agregado ou levado a aterro de resíduos classe A de reservação para usos futuros.",
+   "certo": true,
+   "porque": "É o destino do art. 10 da CONAMA 307/2002 para a classe A."
+  },
+  {
+   "id": "ce22-v22",
+   "afirmacao": "Pela CONAMA 307/2002, o Plano Municipal de Gestão de RCC é elaborado pelo grande gerador.",
+   "certo": false,
+   "porque": "O Plano Municipal de Gestão é do município (art. 5º). O grande gerador faz o Plano de Gerenciamento de RCC (art. 8º)."
+  },
+  {
+   "id": "ce22-v23",
+   "afirmacao": "Teratogênico é o agente que, durante a gestação, altera o embrião ou o feto.",
+   "certo": true,
+   "porque": "Teratogênico afeta embrião ou feto; mutagênico danifica o material genético; carcinogênico causa câncer."
+  },
+  {
+   "id": "ce22-v24",
+   "afirmacao": "Mutagênico é o agente que causa câncer ou aumenta a sua frequência.",
+   "certo": false,
+   "porque": "Quem causa câncer é o carcinogênico. O mutagênico danifica o material genético (DNA)."
+  },
+  {
+   "id": "ce22-v25",
+   "afirmacao": "Na ordem de prioridade da Lei 12.305/2010, a reciclagem vem antes da reutilização.",
+   "certo": false,
+   "porque": "Art. 9º: não geração, redução, reutilização, reciclagem, tratamento e disposição final dos rejeitos."
+  },
+  {
+   "id": "ce22-v26",
+   "afirmacao": "O aterro controlado se distingue do lixão por impermeabilizar a base e tratar o chorume.",
+   "certo": false,
+   "porque": "O aterro controlado só cobre com terra. Impermeabilização da base e tratamento de chorume e gases são do aterro sanitário."
+  },
+  {
+   "id": "ce22-v27",
+   "afirmacao": "O lixão, despejo de resíduos a céu aberto, é proibido pela Lei 12.305/2010.",
+   "certo": true,
+   "porque": "O art. 47 da Lei 12.305/2010 proíbe o lançamento de resíduos in natura a céu aberto, que é o lixão."
+  },
+  {
+   "id": "ce22-v28",
+   "afirmacao": "Pela Lei 14.300/2022, microgeração distribuída é a central com potência instalada de até 100 kW.",
+   "certo": false,
+   "porque": "Microgeração vai até 75 kW; acima disso é minigeração."
+  },
+  {
+   "id": "ce22-v29",
+   "afirmacao": "No aquecimento solar por termossifão, o reservatório térmico fica acima dos coletores e a circulação dispensa bomba.",
+   "certo": true,
+   "porque": "A água quente, menos densa, sobe sozinha ao reservatório. Com o reservatório abaixo, usa-se circulação forçada, com bomba."
+  }
+ ]
+}

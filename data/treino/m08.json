@@ -1,0 +1,965 @@
+{
+ "id": "m08",
+ "roteiros": [
+  {
+   "id": "m08-r1",
+   "titulo": "Dois tipos: unidades e valor",
+   "reconhecer": "Dois tipos de coisa (ingressos, cédulas, carros e motos, cafés, acertos e erros), um total de unidades e um total de valor (reais, rodas, pontos).",
+   "passos": [
+    "Sublinhe a última linha: pede um dos tipos, a diferença entre eles ou o valor de um grupo?",
+    "Escreva as duas linhas: x + y = total de unidades e p₁x + p₂y = total de valor.",
+    "Finja que é tudo do tipo mais barato e calcule esse total suposto.",
+    "Divida (total real − total suposto) pela diferença entre os valores unitários: é a quantidade do tipo mais caro.",
+    "Tire do total de unidades para achar o outro tipo e responda a pergunta da última linha.",
+    "Teste os dois valores nas duas linhas antes de marcar."
+   ],
+   "armadilha": "Marcar o número que o atalho entrega (o tipo mais caro) quando pedem o mais barato, ou parar em x e y quando pedem a diferença.",
+   "exemplo": "m08-q13"
+  },
+  {
+   "id": "m08-r2",
+   "titulo": "Soma e diferença",
+   "reconhecer": "\"Juntos\" (a soma) e \"tem tantos a mais que\" (a diferença). Depois pode vir um percentual de um sobre o outro ou quanto um cede para igualar.",
+   "passos": [
+    "Anote a soma S e a diferença D. Marque se pedem o maior, o menor ou outra conta.",
+    "Para o maior, faça (S + D) ÷ 2; para o menor, (S − D) ÷ 2.",
+    "Ache o outro pela soma: S menos o que já achou.",
+    "Faça a segunda pergunta: percentual (parte ÷ base) ou igualar (o maior cede D ÷ 2).",
+    "Confira: maior + menor = S e maior − menor = D."
+   ],
+   "armadilha": "Fazer S − D e esquecer o ÷ 2, ou responder o maior quando pedem o menor.",
+   "exemplo": "m08-q2"
+  },
+  {
+   "id": "m08-r3",
+   "titulo": "Dois produtos em duas compras",
+   "reconhecer": "Duas compras com os mesmos preços e quantidades diferentes dos mesmos dois itens, cada uma com o seu total em reais.",
+   "passos": [
+    "Escreva uma equação por compra: quantidade × preço de cada item = total da compra.",
+    "Leia a pergunta: se pedem a soma dos dois preços, some as equações e divida pelo número comum.",
+    "Se pedem um preço só, iguale o número da outra letra multiplicando as linhas, com todos os termos.",
+    "Subtraia as linhas (sinais iguais) ou some (sinais opostos) e isole a letra.",
+    "Volte numa das equações para achar o outro preço e confira na equação que sobrou."
+   ],
+   "armadilha": "Subtrair as compras sem igualar os números de uma incógnita, ou multiplicar só o lado das incógnitas, esquecendo o total depois do igual.",
+   "exemplo": "m08-q16"
+  },
+  {
+   "id": "m08-r4",
+   "titulo": "Dois tempos em minutos e segundos",
+   "reconhecer": "Duas tarefas com tempos diferentes (como 1 min 30 s e 40 s), uma quantidade total de tarefas e um tempo total em horas ou minutos.",
+   "passos": [
+    "Converta tudo para segundos antes de montar: 1 min 30 s = 90 s; 1 h = 3.600 s.",
+    "Escreva x + y = total de tarefas e t₁x + t₂y = tempo total em segundos.",
+    "Simplifique a linha do tempo dividindo pelo menor tempo unitário.",
+    "Subtraia a linha das tarefas e ache uma quantidade; tire do total a outra.",
+    "Responda a última linha; só volte para minutos no fim, se pedirem."
+   ],
+   "armadilha": "Ler 1 min 15 s como 1,15 min ou 40 s como 0,40 min. Segundos não são décimos de minuto.",
+   "exemplo": "m08-q11"
+  },
+  {
+   "id": "m08-r5",
+   "titulo": "Relações: dobro, triplo, tantos a mais",
+   "reconhecer": "Uma letra é dada pela outra (\"o triplo de\", \"5 a mais que\", \"daqui a 4 anos o dobro\"), às vezes com três incógnitas e um total.",
+   "passos": [
+    "Escolha a letra que aparece nas relações e escreva as outras em função dela.",
+    "Em idades, some ou tire os anos de cada pessoa antes de aplicar o dobro ou o triplo.",
+    "Troque tudo na equação do total (unidades ou valor) e resolva para essa letra.",
+    "Volte nas relações para achar as outras letras.",
+    "Responda a última linha (diferença, gasto de um grupo) e confira nas relações."
+   ],
+   "armadilha": "Somar os anos só a uma pessoa, ou contar \"o triplo de a, mais a\" como 3 partes em vez de 4.",
+   "exemplo": "m08-q39"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "m08-g1",
+   "q": "m08-q13",
+   "roteiro": "m08-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "Quantas luminárias de R$ 70,00",
+      "Quantas luminárias de R$ 45,00",
+      "A diferença entre as quantidades dos dois modelos"
+     ],
+     "correta": 2,
+     "dica": "Releia a última frase do enunciado.",
+     "explica": "Pede a diferença entre as quantidades. As quantidades de cada modelo serão só o meio do caminho."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com x = modelo de R$ 45,00 e y = modelo de R$ 70,00, qual é o sistema?",
+     "opcoes": [
+      "x + y = 64 e 45x + 70y = 3.630",
+      "x + y = 3.630 e 45x + 70y = 64",
+      "x + y = 64 e 70x + 45y = 3.630"
+     ],
+     "correta": 0,
+     "dica": "Uma linha conta luminárias; a outra conta reais, cada quantidade vezes o seu preço.",
+     "explica": "Unidades: x + y = 64. Valor: 45x + 70y = 3.630. Trocar 64 com 3.630 mistura peças com reais; 70x + 45y troca os preços."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Se as 64 fossem todas de R$ 45,00, quanto seria o total?",
+     "valor": 2880,
+     "unidade": "reais",
+     "dica": "Multiplique as 64 luminárias pelo preço mais barato.",
+     "explica": "64 × 45 = 2.880 reais."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto falta para chegar ao total pago?",
+     "valor": 750,
+     "unidade": "reais",
+     "dica": "Total real menos o total suposto.",
+     "explica": "3.630 − 2.880 = 750 reais."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Cada luminária de R$ 70,00 custa 25 a mais. Quantas de R$ 70,00 foram compradas?",
+     "valor": 30,
+     "unidade": "luminárias",
+     "dica": "Divida o que falta pela diferença de preço.",
+     "explica": "750 ÷ 25 = 30 luminárias de R$ 70,00. O atalho entrega o modelo mais caro."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "E quantas de R$ 45,00?",
+     "valor": 34,
+     "unidade": "luminárias",
+     "dica": "Tire do total de 64.",
+     "explica": "64 − 30 = 34. Conferência: 34 × 45 + 30 × 70 = 1.530 + 2.100 = 3.630."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a diferença entre as quantidades compradas?",
+     "valor": 4,
+     "unidade": "luminárias",
+     "dica": "Maior quantidade menos a menor.",
+     "explica": "34 − 30 = 4."
+    }
+   ],
+   "fecho": "Tudo de R$ 45,00 dá 2.880; faltam 750; 750 ÷ 25 = 30 do modelo caro e 34 do barato; diferença 4. O erro típico é marcar 30 ou 34, que a banca põe entre as alternativas."
+  },
+  {
+   "id": "m08-g2",
+   "q": "m08-q4",
+   "roteiro": "m08-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "O número de carros",
+      "O número de motos",
+      "O total de rodas dos carros"
+     ],
+     "correta": 1,
+     "dica": "Releia a última frase.",
+     "explica": "Pede o número de motos."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com c = carros e m = motos, qual é o sistema?",
+     "opcoes": [
+      "c + m = 30 e 4c + 2m = 96",
+      "c + m = 96 e 4c + 2m = 30",
+      "c + m = 30 e 2c + 4m = 96"
+     ],
+     "correta": 0,
+     "dica": "Uma linha conta veículos, a outra conta rodas. Carro tem 4 rodas.",
+     "explica": "Veículos: c + m = 30. Rodas: 4c + 2m = 96."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Se os 30 veículos fossem motos, quantas rodas haveria?",
+     "valor": 60,
+     "unidade": "rodas",
+     "dica": "Cada moto tem 2 rodas.",
+     "explica": "30 × 2 = 60 rodas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas rodas sobram em relação ao total real?",
+     "valor": 36,
+     "unidade": "rodas",
+     "dica": "Total real menos o suposto.",
+     "explica": "96 − 60 = 36 rodas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Cada carro tem 2 rodas a mais que uma moto. Quantos carros há?",
+     "valor": 18,
+     "unidade": "carros",
+     "dica": "Divida a sobra pela diferença de rodas entre carro e moto.",
+     "explica": "36 ÷ 2 = 18 carros. Dividir por 4 (rodas de um carro) seria erro."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "O atalho \"tudo moto\" entregou 18. Esse é o número pedido?",
+     "opcoes": [
+      "Não: 18 são os carros; as motos são o resto",
+      "Sim: 18 são as motos"
+     ],
+     "correta": 0,
+     "dica": "Supondo tudo do tipo de menos rodas, o atalho entrega o tipo de mais rodas.",
+     "explica": "O atalho entrega o tipo de maior valor: os carros. Falta um passo para as motos."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas motos há?",
+     "valor": 12,
+     "unidade": "motos",
+     "dica": "Tire os carros do total de veículos.",
+     "explica": "30 − 18 = 12 motos. Conferência: 18 × 4 + 12 × 2 = 72 + 24 = 96."
+    }
+   ],
+   "fecho": "Tudo moto: 60 rodas; sobram 36; 36 ÷ 2 = 18 carros; motos = 30 − 18 = 12. O erro típico é marcar 18, que são os carros."
+  },
+  {
+   "id": "m08-g3",
+   "q": "m08-q12",
+   "roteiro": "m08-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "Quilos do café de R$ 30,00",
+      "Quilos do café de R$ 45,00",
+      "O valor total da mistura"
+     ],
+     "correta": 0,
+     "dica": "Releia a última frase.",
+     "explica": "Pede os quilos do café mais barato, o de R$ 30,00."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com x = café de 30 e y = café de 45, qual é a equação do valor?",
+     "opcoes": [
+      "30x + 45y = 15 × 36",
+      "30x + 45y = 36",
+      "x + y = 36"
+     ],
+     "correta": 0,
+     "dica": "O valor total da mistura é a quantidade vezes o preço médio.",
+     "explica": "O total em reais é 15 kg × 36 reais. O 36 sozinho é o preço de 1 kg, não o total."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale, em reais, a mistura toda?",
+     "valor": 540,
+     "unidade": "reais",
+     "dica": "Multiplique os quilos pelo preço do quilo da mistura.",
+     "explica": "15 × 36 = 540 reais."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Se os 15 kg fossem todos do café de R$ 30,00, quanto valeriam?",
+     "valor": 450,
+     "unidade": "reais",
+     "dica": "Suponha tudo do mais barato.",
+     "explica": "15 × 30 = 450 reais."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto falta para chegar ao valor da mistura?",
+     "valor": 90,
+     "unidade": "reais",
+     "dica": "Valor real menos o suposto.",
+     "explica": "540 − 450 = 90 reais."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Cada quilo do café de 45 acrescenta 15 reais. Quantos quilos do café caro?",
+     "valor": 6,
+     "unidade": "kg",
+     "dica": "Divida o que falta pela diferença de preço.",
+     "explica": "90 ÷ 15 = 6 kg do café de R$ 45,00. O atalho entrega o caro."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos quilos do café de R$ 30,00?",
+     "valor": 9,
+     "unidade": "kg",
+     "dica": "Tire do total de 15 kg.",
+     "explica": "15 − 6 = 9 kg. Conferência: 9 × 30 + 6 × 45 = 270 + 270 = 540."
+    }
+   ],
+   "fecho": "Mistura vale 15 × 36 = 540; tudo do barato dá 450; faltam 90; 90 ÷ 15 = 6 kg do caro; barato = 9 kg. O erro típico é marcar 6 kg, que é o café caro."
+  },
+  {
+   "id": "m08-g4",
+   "q": "m08-q18",
+   "roteiro": "m08-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "O número de acertos",
+      "O número de erros",
+      "O número de questões respondidas"
+     ],
+     "correta": 0,
+     "dica": "Releia a última frase.",
+     "explica": "Pede quantas questões ele acertou."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas questões ele respondeu (acertos + erros)?",
+     "valor": 44,
+     "unidade": "questões",
+     "dica": "As questões em branco não são acerto nem erro.",
+     "explica": "50 − 6 = 44 questões respondidas."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é o sistema?",
+     "opcoes": [
+      "a + e = 44 e 2a − e = 61",
+      "a + e = 50 e 2a − e = 61",
+      "a + e = 44 e 2a + e = 61"
+     ],
+     "correta": 0,
+     "dica": "O erro desconta: que sinal ele leva? E as brancas entram na contagem?",
+     "explica": "Respondidas: a + e = 44. Pontos: 2a − e = 61, pois o erro tira 1 ponto. Usar 50 esquece as brancas; 2a + e soma o erro."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como eliminar o e de uma vez?",
+     "opcoes": [
+      "Somar as duas linhas",
+      "Subtrair uma linha da outra"
+     ],
+     "correta": 0,
+     "dica": "Olhe os sinais do e nas duas linhas.",
+     "explica": "+e e −e têm sinais opostos: somando as linhas, eles se cancelam."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Somando as linhas, 3a vale quanto?",
+     "valor": 105,
+     "unidade": "pontos",
+     "dica": "Some os números depois do igual.",
+     "explica": "44 + 61 = 105, então 3a = 105."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas questões ele acertou?",
+     "valor": 35,
+     "unidade": "acertos",
+     "dica": "Divida por 3.",
+     "explica": "105 ÷ 3 = 35 acertos (e 44 − 35 = 9 erros). Conferência: 35 × 2 − 9 = 70 − 9 = 61."
+    }
+   ],
+   "fecho": "Respondidas = 44; a + e = 44 e 2a − e = 61; somando, 3a = 105 e a = 35. Os erros típicos: usar 50 (esquecer as brancas) ou somar o erro em vez de descontar."
+  },
+  {
+   "id": "m08-g5",
+   "q": "m08-q23",
+   "roteiro": "m08-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "Os metros da equipe A, a maior",
+      "Os metros da equipe B, a menor",
+      "A diferença entre as equipes"
+     ],
+     "correta": 1,
+     "dica": "Qual equipe aparece na última frase? Ela fez mais ou menos?",
+     "explica": "Pede a equipe B, que pavimentou 200 m a menos: é o menor número."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Que conta dá o menor?",
+     "opcoes": [
+      "(soma − diferença) ÷ 2",
+      "soma − diferença",
+      "(soma + diferença) ÷ 2",
+      "soma ÷ 2"
+     ],
+     "correta": 0,
+     "dica": "Tire a diferença do total e reparta o que sobra entre os dois.",
+     "explica": "Menor = (S − D) ÷ 2. Sem o ÷ 2 dá a pegadinha; (S + D) ÷ 2 dá o maior; S ÷ 2 ignora a diferença."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto é soma − diferença?",
+     "valor": 1000,
+     "unidade": "m",
+     "dica": "Total menos os metros a mais de A.",
+     "explica": "1.200 − 200 = 1.000 m. Ainda não é a resposta: são duas partes iguais."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos metros a equipe B pavimentou?",
+     "valor": 500,
+     "unidade": "m",
+     "dica": "Divida por 2.",
+     "explica": "1.000 ÷ 2 = 500 m. A fez 700 m. Conferência: 700 + 500 = 1.200 e 700 − 500 = 200."
+    }
+   ],
+   "fecho": "Menor = (1.200 − 200) ÷ 2 = 500 m. Os erros típicos: parar em 1.000 (sem ÷ 2) ou marcar 700, que é a equipe A."
+  },
+  {
+   "id": "m08-g6",
+   "q": "m08-q19",
+   "roteiro": "m08-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "No percentual pedido, quem é a parte e quem é a base?",
+     "opcoes": [
+      "Parte: 2026; base: 2025",
+      "Parte: 2025; base: 2026",
+      "Parte: as 160 a mais; base: 2025"
+     ],
+     "correta": 0,
+     "dica": "A base vem depois de \"do número de\".",
+     "explica": "\"O número de 2026 corresponde, do número de 2025, a\": a parte é 2026 e a base é 2025."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas licenças em 2026 (o maior)?",
+     "valor": 800,
+     "unidade": "licenças",
+     "dica": "Maior = (soma + diferença) ÷ 2.",
+     "explica": "(1.440 + 160) ÷ 2 = 1.600 ÷ 2 = 800."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas licenças em 2025?",
+     "valor": 640,
+     "unidade": "licenças",
+     "dica": "Tire do total.",
+     "explica": "1.440 − 800 = 640."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual divisão responde a pergunta?",
+     "opcoes": [
+      "800 ÷ 640",
+      "640 ÷ 800",
+      "160 ÷ 640"
+     ],
+     "correta": 0,
+     "dica": "Parte dividida pela base.",
+     "explica": "Parte ÷ base = 800 ÷ 640. Inverter dá 80%; 160 ÷ 640 dá o aumento, 25%."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto é isso em porcentagem?",
+     "valor": 125,
+     "unidade": "%",
+     "dica": "Teste: 640 vezes quanto dá 800?",
+     "explica": "800 ÷ 640 = 1,25 = 125%. Conta de cabeça: 640 × 1,25 = 640 + 160 = 800."
+    }
+   ],
+   "fecho": "Soma e diferença dão 800 e 640; 2026 sobre 2025 = 800 ÷ 640 = 125%. O erro típico é inverter a base (80%) ou calcular só o aumento (25%)."
+  },
+  {
+   "id": "m08-g7",
+   "q": "m08-q36",
+   "roteiro": "m08-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "Quantos sacos A deve passar para B",
+      "Quantos sacos A tem hoje",
+      "Quantos sacos cada depósito terá no fim"
+     ],
+     "correta": 0,
+     "dica": "Releia a última frase.",
+     "explica": "Pede a quantidade transferida de A para B."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos sacos o depósito A tem hoje?",
+     "valor": 520,
+     "unidade": "sacos",
+     "dica": "A é o maior: (soma + diferença) ÷ 2.",
+     "explica": "(900 + 140) ÷ 2 = 1.040 ÷ 2 = 520. B tem 900 − 520 = 380."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Com quantos sacos cada depósito deve ficar?",
+     "valor": 450,
+     "unidade": "sacos",
+     "dica": "Reparta o total igualmente.",
+     "explica": "900 ÷ 2 = 450 em cada um."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quanto A deve ceder?",
+     "opcoes": [
+      "O que A tem hoje menos 450",
+      "A diferença inteira entre A e B",
+      "A metade do total"
+     ],
+     "correta": 0,
+     "dica": "Cada saco transferido tira 1 de A e põe 1 em B.",
+     "explica": "A cede o que tem acima de 450. Transferir a diferença inteira inverteria a situação: B ficaria com 140 a mais."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos sacos devem ser transferidos?",
+     "valor": 70,
+     "unidade": "sacos",
+     "dica": "520 menos a quantidade final.",
+     "explica": "520 − 450 = 70, que é a metade da diferença: 140 ÷ 2 = 70. Conferência: 380 + 70 = 450."
+    }
+   ],
+   "fecho": "A = 520, B = 380, cada um deve ter 450; A cede 70, que é a diferença ÷ 2. O erro típico é transferir os 140 inteiros."
+  },
+  {
+   "id": "m08-g8",
+   "q": "m08-q16",
+   "roteiro": "m08-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "O preço de um saco de cal",
+      "O preço de um saco de cimento",
+      "Cimento mais cal, juntos"
+     ],
+     "correta": 0,
+     "dica": "Releia a última frase.",
+     "explica": "Pede só o preço da cal (k)."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com 3c + 5k = 155 e 2c + 3k = 100, subtrair as compras como estão dá a cal?",
+     "opcoes": [
+      "Não: c e k têm números diferentes nas duas linhas",
+      "Sim: 155 − 100 é o preço da cal"
+     ],
+     "correta": 0,
+     "dica": "Para uma letra sumir, ela precisa ter o mesmo número nas duas linhas.",
+     "explica": "155 − 100 = 55 vale 1 cimento e 2 cales, não um saco de cal. É preciso igualar os números de uma letra."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como igualar o número do c nas duas linhas?",
+     "opcoes": [
+      "Multiplicar a 1ª por 2 e a 2ª por 3",
+      "Multiplicar a 1ª por 3 e a 2ª por 2",
+      "Multiplicar só a 1ª por 2"
+     ],
+     "correta": 0,
+     "dica": "Os números do c são 3 e 2. Que número os dois alcançam?",
+     "explica": "3c × 2 = 6c e 2c × 3 = 6c. Assim o c some na subtração."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "A 1ª compra vezes 2 fica:",
+     "opcoes": [
+      "6c + 10k = 310",
+      "6c + 10k = 155",
+      "6c + 5k = 310"
+     ],
+     "correta": 0,
+     "dica": "Multiplique todos os termos, inclusive o que vem depois do igual.",
+     "explica": "3c × 2 = 6c, 5k × 2 = 10k e 155 × 2 = 310."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "A 2ª compra vezes 3 fica 6c + 9k = ?",
+     "valor": 300,
+     "unidade": "reais",
+     "dica": "Multiplique o total da 2ª compra por 3.",
+     "explica": "100 × 3 = 300: 6c + 9k = 300."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Subtraia as duas linhas. Quanto custa um saco de cal?",
+     "valor": 10,
+     "unidade": "reais",
+     "dica": "10k − 9k e 310 − 300.",
+     "explica": "k = 310 − 300 = 10 reais. Na 2ª: 2c + 30 = 100, c = 35. Conferência: 3 × 35 + 5 × 10 = 155."
+    }
+   ],
+   "fecho": "Iguale o c (1ª × 2, 2ª × 3) e subtraia: k = 10. O erro típico é subtrair 155 − 100 = 55 sem igualar, ou marcar 35, que é o cimento."
+  },
+  {
+   "id": "m08-g9",
+   "q": "m08-q27",
+   "roteiro": "m08-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "O preço de 1 cimento mais 1 tinta, juntos",
+      "O preço do cimento",
+      "O preço da tinta"
+     ],
+     "correta": 0,
+     "dica": "Releia a última frase.",
+     "explica": "Pede c + t, a soma dos dois preços."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com 3c + 2t = 340 e 2c + 3t = 360, qual é o caminho mais curto?",
+     "opcoes": [
+      "Somar as duas equações",
+      "Subtrair as duas equações",
+      "Isolar c na primeira e substituir"
+     ],
+     "correta": 0,
+     "dica": "Quantos c e quantos t aparecem nas duas compras juntas?",
+     "explica": "Somando, cada produto aparece 5 vezes: 5c + 5t. Dá c + t direto, sem achar cada preço."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Somando, 5c + 5t = ?",
+     "valor": 700,
+     "unidade": "reais",
+     "dica": "Some os totais das duas compras.",
+     "explica": "340 + 360 = 700."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "E agora?",
+     "opcoes": [
+      "Dividir 700 por 5",
+      "Dividir 700 por 10, o total de itens",
+      "Parar: a resposta é 700"
+     ],
+     "correta": 0,
+     "dica": "5c + 5t é 5 vezes (c + t).",
+     "explica": "c + t = 700 ÷ 5. Dividir por 10 soma itens das duas compras; 700 é cinco vezes o pedido."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto custam 1 cimento e 1 tinta juntos?",
+     "valor": 140,
+     "unidade": "reais",
+     "dica": "Faça a divisão.",
+     "explica": "700 ÷ 5 = 140 reais. Conferência: c = 60 e t = 80; 3 × 60 + 2 × 80 = 340."
+    }
+   ],
+   "fecho": "Somando as compras, 5c + 5t = 700, logo c + t = 140. O erro típico é marcar 60 ou 80 (preços isolados) ou dividir por 10."
+  },
+  {
+   "id": "m08-g10",
+   "q": "m08-q17",
+   "roteiro": "m08-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "Quantas A3 a mais que A1",
+      "Quantas plantas A3",
+      "Quantas plantas A1"
+     ],
+     "correta": 0,
+     "dica": "\"Superou em\" pede uma diferença.",
+     "explica": "Pede quanto o número de A3 superou o de A1: uma diferença."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto é 1 min 15 s em segundos?",
+     "valor": 75,
+     "unidade": "s",
+     "dica": "1 min = 60 s.",
+     "explica": "60 + 15 = 75 s. Não é 1,15 min."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto é 2 h 30 min em segundos?",
+     "valor": 9000,
+     "unidade": "s",
+     "dica": "1 h = 3.600 s e 30 min = 1.800 s.",
+     "explica": "7.200 + 1.800 = 9.000 s."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com a = A1 e b = A3, qual é o sistema?",
+     "opcoes": [
+      "a + b = 240 e 75a + 25b = 9.000",
+      "a + b = 240 e 1,15a + 0,25b = 150",
+      "a + b = 9.000 e 75a + 25b = 240"
+     ],
+     "correta": 0,
+     "dica": "Tudo em segundos; uma linha conta plantas, a outra conta tempo.",
+     "explica": "Plantas: a + b = 240. Tempo: 75a + 25b = 9.000. Ler 1 min 15 s como 1,15 min é a pegadinha."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Divida a linha do tempo por 25: 3a + b = ?",
+     "valor": 360,
+     "dica": "9.000 ÷ 25.",
+     "explica": "9.000 ÷ 25 = 360: 3a + b = 360."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Subtraia a + b = 240. Quantas plantas A1?",
+     "valor": 60,
+     "unidade": "plantas",
+     "dica": "3a − a = 2a e 360 − 240.",
+     "explica": "2a = 120, logo a = 60."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas plantas A3?",
+     "valor": 180,
+     "unidade": "plantas",
+     "dica": "Tire do total de 240.",
+     "explica": "240 − 60 = 180. Conferência: 60 × 75 + 180 × 25 = 4.500 + 4.500 = 9.000 s."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Em quanto as A3 superaram as A1?",
+     "valor": 120,
+     "unidade": "plantas",
+     "dica": "Maior menos o menor.",
+     "explica": "180 − 60 = 120."
+    }
+   ],
+   "fecho": "Em segundos: a + b = 240 e 75a + 25b = 9.000; dá 60 A1 e 180 A3; diferença 120. Os erros típicos: ler 1 min 15 s como 1,15 min ou parar em 60 ou 180."
+  },
+  {
+   "id": "m08-g11",
+   "q": "m08-q30",
+   "roteiro": "m08-r5",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "O valor gasto só com o modelo B",
+      "A quantidade do modelo B",
+      "O gasto total"
+     ],
+     "correta": 0,
+     "dica": "Releia a última frase: quantidade ou dinheiro?",
+     "explica": "Pede o gasto em reais com as luminárias B."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com C = z e B = z + 10, como fica A?",
+     "opcoes": [
+      "A = 50 − 2z",
+      "A = 60 − z",
+      "A = 50 − z"
+     ],
+     "correta": 0,
+     "dica": "A é o total de 60 menos B menos C.",
+     "explica": "A = 60 − z − (z + 10) = 50 − 2z."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é a equação do gasto?",
+     "opcoes": [
+      "80(50 − 2z) + 150(z + 10) + 200z = 7.400",
+      "80(50 − 2z) + 150z + 200(z + 10) = 7.400",
+      "80 + 150 + 200 = 7.400"
+     ],
+     "correta": 0,
+     "dica": "Cada quantidade vezes o seu preço; B é quem tem 10 a mais.",
+     "explica": "A custa 80, B custa 150 e é z + 10, C custa 200 e é z. A segunda opção troca B com C."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Distribuindo, fica 5.500 + 190z = 7.400. Quanto vale 190z?",
+     "valor": 1900,
+     "unidade": "reais",
+     "dica": "Passe o 5.500 para o outro lado.",
+     "explica": "4.000 − 160z + 150z + 1.500 + 200z = 5.500 + 190z; 7.400 − 5.500 = 1.900."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas luminárias do modelo C (z)?",
+     "valor": 10,
+     "unidade": "luminárias",
+     "dica": "Divida por 190.",
+     "explica": "1.900 ÷ 190 = 10."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas do modelo B?",
+     "valor": 20,
+     "unidade": "luminárias",
+     "dica": "B tem 10 a mais que C.",
+     "explica": "10 + 10 = 20. A = 50 − 20 = 30."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto foi gasto só com o modelo B?",
+     "valor": 3000,
+     "unidade": "reais",
+     "dica": "Quantidade de B vezes o preço de B.",
+     "explica": "20 × 150 = 3.000 reais. Conferência: 2.400 + 3.000 + 2.000 = 7.400."
+    }
+   ],
+   "fecho": "Tudo em função de C = z: B = z + 10 e A = 50 − 2z; o gasto dá z = 10, B = 20 e 20 × 150 = 3.000. O erro típico é marcar o gasto de A ou de C."
+  },
+  {
+   "id": "m08-g12",
+   "q": "m08-q29",
+   "roteiro": "m08-r5",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "A diferença entre as idades",
+      "A idade do estagiário",
+      "A idade do engenheiro"
+     ],
+     "correta": 0,
+     "dica": "Releia a última frase.",
+     "explica": "Pede a diferença entre as idades dos dois."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como fica \"daqui a 4 anos, o engenheiro terá o dobro da idade do estagiário\"?",
+     "opcoes": [
+      "E + 4 = 2(S + 4)",
+      "E + 4 = 2S",
+      "E = 2S"
+     ],
+     "correta": 0,
+     "dica": "Daqui a 4 anos, quem envelhece?",
+     "explica": "Os dois envelhecem 4 anos: E + 4 = 2(S + 4), que simplifica para E = 2S + 4."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Troque E = 2S + 4 em E + S = 70. Qual é a idade do estagiário?",
+     "valor": 22,
+     "unidade": "anos",
+     "dica": "3S + 4 = 70.",
+     "explica": "3S = 66, logo S = 22."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a idade do engenheiro?",
+     "valor": 48,
+     "unidade": "anos",
+     "dica": "Tire da soma.",
+     "explica": "70 − 22 = 48. Conferência: daqui a 4 anos, 52 = 2 × 26."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a diferença entre as idades?",
+     "valor": 26,
+     "unidade": "anos",
+     "dica": "Maior menos o menor.",
+     "explica": "48 − 22 = 26. A diferença de idades não muda com o tempo."
+    }
+   ],
+   "fecho": "E + S = 70 e E + 4 = 2(S + 4) dão S = 22 e E = 48; diferença 26. Os erros típicos: somar os 4 anos só ao engenheiro ou marcar 22 ou 48."
+  }
+ ],
+ "vf": [
+  {
+   "id": "m08-v1",
+   "afirmacao": "Se dois números somam 100 e diferem de 20, o menor deles é 40.",
+   "certo": true,
+   "porque": "Menor = (soma − diferença) ÷ 2 = (100 − 20) ÷ 2 = 80 ÷ 2 = 40."
+  },
+  {
+   "id": "m08-v2",
+   "afirmacao": "Se dois setores somam 84 servidores e um tem 16 a mais que o outro, o maior tem 84 − 16 = 68 servidores.",
+   "certo": false,
+   "porque": "Maior = (84 + 16) ÷ 2 = 50. O 68 é soma − diferença sem dividir por 2."
+  },
+  {
+   "id": "m08-v3",
+   "afirmacao": "1 min 30 s corresponde a 90 s, ou 1,5 min.",
+   "certo": true,
+   "porque": "1 min 30 s = 60 + 30 = 90 s; 30 s é meio minuto, então 1,5 min."
+  },
+  {
+   "id": "m08-v4",
+   "afirmacao": "Uma tarefa de 2 min 15 s dura 215 segundos.",
+   "certo": false,
+   "porque": "2 min = 2 × 60 = 120 s; mais 15 s dá 135 s. O 215 só junta os algarismos."
+  },
+  {
+   "id": "m08-v5",
+   "afirmacao": "No atalho de supor tudo do tipo mais barato, a conta (total real − total suposto) ÷ diferença unitária dá a quantidade do tipo mais caro.",
+   "certo": true,
+   "porque": "Cada troca de um barato por um caro acrescenta a diferença unitária; o número de trocas é a quantidade do tipo mais caro."
+  },
+  {
+   "id": "m08-v6",
+   "afirmacao": "Em carros e motos, supondo tudo moto, a sobra de rodas dividida por 4 dá o número de carros.",
+   "certo": false,
+   "porque": "Divide-se por 2, a diferença de rodas entre carro e moto. Ex.: 20 veículos e 56 rodas: tudo moto dá 40; faltam 16; 16 ÷ 2 = 8 carros."
+  },
+  {
+   "id": "m08-v7",
+   "afirmacao": "Se o acerto vale 5 pontos e o erro tira 2, cada erro custa 7 pontos em relação a acertar tudo.",
+   "certo": true,
+   "porque": "O erro custa o que deixou de ganhar mais o que perdeu: 5 + 2 = 7 pontos."
+  },
+  {
+   "id": "m08-v8",
+   "afirmacao": "Se cada acerto vale 3 pontos e cada erro desconta 1, a equação dos pontos é 3a + e = total.",
+   "certo": false,
+   "porque": "O erro tira pontos, então entra com sinal de menos: 3a − e = total."
+  },
+  {
+   "id": "m08-v9",
+   "afirmacao": "No método da adição, se a mesma letra tem o mesmo número e sinais iguais nas duas linhas, subtrai-se uma linha da outra.",
+   "certo": true,
+   "porque": "Sinais iguais: subtraia. Sinais opostos (+y e −y): some as linhas."
+  },
+  {
+   "id": "m08-v10",
+   "afirmacao": "Multiplicando a equação 2c + k = 90 por 3, obtém-se 6c + 3k = 90.",
+   "certo": false,
+   "porque": "Multiplicam-se todos os termos, inclusive o que vem depois do igual: 6c + 3k = 270."
+  },
+  {
+   "id": "m08-v11",
+   "afirmacao": "Para igualar dois estoques que diferem de 40 caixas, o maior deve ceder 20 caixas ao menor.",
+   "certo": true,
+   "porque": "Cada caixa transferida reduz a diferença em 2, então o maior cede a metade da diferença: 40 ÷ 2 = 20."
+  },
+  {
+   "id": "m08-v12",
+   "afirmacao": "A diferença entre as idades de duas pessoas aumenta com o passar dos anos.",
+   "certo": false,
+   "porque": "Os dois envelhecem o mesmo tanto: a diferença de idades é a mesma hoje e no futuro."
+  },
+  {
+   "id": "m08-v13",
+   "afirmacao": "Se 2x + 3y = 31 e 3x + 2y = 29, então x + y = 60.",
+   "certo": false,
+   "porque": "Somando as equações: 5x + 5y = 60; dividindo por 5, x + y = 12."
+  },
+  {
+   "id": "m08-v14",
+   "afirmacao": "Um lote de 200 tubos corresponde, em relação a um lote de 250 tubos, a 125%.",
+   "certo": false,
+   "porque": "A base é o lote de 250: 200 ÷ 250 = 0,8 = 80%. O 125% é a razão invertida."
+  },
+  {
+   "id": "m08-v15",
+   "afirmacao": "Três setores somam 65 funcionários; B tem 5 a mais que A e C tem o dobro de A. Então A tem 15 funcionários.",
+   "certo": true,
+   "porque": "A + (A + 5) + 2A = 65 → 4A + 5 = 65 → 4A = 60 → A = 15."
+  },
+  {
+   "id": "m08-v16",
+   "afirmacao": "Se há 24 servidores e o número de engenheiros é o triplo do de arquitetos, há 6 arquitetos.",
+   "certo": true,
+   "porque": "e = 3a e e + a = 24: 3a + a = 4a = 24, então a = 6. O triplo de a mais o próprio a formam 4 partes."
+  }
+ ]
+}

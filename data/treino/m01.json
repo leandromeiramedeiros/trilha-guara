@@ -1,0 +1,826 @@
+{
+ "id": "m01",
+ "roteiros": [
+  {
+   "id": "m01-r1",
+   "titulo": "\"Do que restou\": multiplique o que fica",
+   "reconhecer": "Gastos ou vendas em etapas com \"do que restou\", \"do restante\" ou \"do novo resto\". Dá o que sobrou em reais e pede o total ou uma etapa.",
+   "passos": [
+    "Sublinhe a última linha: pede a fração que sobrou, o total ou o valor de uma etapa?",
+    "Escreva embaixo de cada fração gasta a fração que FICA (1/3 sai → fica 2/3).",
+    "Multiplique as frações que ficam e simplifique: é a fração do total que sobrou.",
+    "Divida o valor que sobrou pelo de cima e multiplique pelo de baixo: é o total.",
+    "Refaça os gastos na ordem a partir do total até chegar à etapa pedida e ao valor que sobrou."
+   ],
+   "armadilha": "Somar as frações gastas como se todas fossem do total, ou marcar o total quando a pergunta é o valor de uma etapa.",
+   "exemplo": "m01-q32"
+  },
+  {
+   "id": "m01-r2",
+   "titulo": "Marcador de tanque: a diferença das marcas",
+   "reconhecer": "Um marcador vai de uma fração para outra depois de entrar ou sair uma quantidade em litros. Pede a capacidade, o que falta ou o que colocar.",
+   "passos": [
+    "Sublinhe a pergunta: capacidade, quanto falta para encher ou quanto colocar até outra marca?",
+    "Subtraia as duas marcas igualando os denominadores pelo mmc: é a fração que os litros representam.",
+    "Divida os litros pelo de cima: é o valor de um pedaço.",
+    "Multiplique pelo de baixo: é a capacidade.",
+    "Se a pergunta é outra, ache a fração pedida (marca final − marca atual) e aplique à capacidade."
+   ],
+   "armadilha": "Subtrair as marcas sem igualar denominadores, ou parar na capacidade quando a pergunta é o que falta.",
+   "exemplo": "m01-q31"
+  },
+  {
+   "id": "m01-r3",
+   "titulo": "Parte conhecida: ache o total e responda o subgrupo",
+   "reconhecer": "Frações de um grupo (compareceram, vistoriadas, pintou) e um número para a parte que sobra. A pergunta final costuma ser outro subgrupo.",
+   "passos": [
+    "Sublinhe o grupo que a pergunta pede: o total, quem faltou, quem não foi vistoriado?",
+    "Escreva a fração do grupo que tem o número dado: complemento (1 − fração) ou fração de fração (vezes).",
+    "Some as frações com mmc se forem partes do mesmo total; multiplique se uma for \"dos que\".",
+    "Divida o número dado pelo de cima e multiplique pelo de baixo: é o total.",
+    "Aplique ao total a fração do grupo pedido."
+   ],
+   "armadilha": "Marcar o total ou um subgrupo intermediário: eles estão nas alternativas. Ou somar cima com cima e baixo com baixo.",
+   "exemplo": "m01-q33"
+  },
+  {
+   "id": "m01-r4",
+   "titulo": "Decimais, dízimas e hora quebrada",
+   "reconhecer": "Contas com vírgula, dízima periódica (0,1666…) ou tempo que dá hora decimal (4,1666… h; 3,6 h). Pede quantidade, fração ou horário.",
+   "passos": [
+    "Na divisão, ande a vírgula o mesmo número de casas nos dois números até sumir do divisor.",
+    "Na multiplicação, multiplique sem vírgula e some as casas decimais dos fatores.",
+    "Na dízima, separe o que se repete: um 9 por algarismo que se repete, um 0 por algarismo que não se repete.",
+    "Em tempo, separe as horas inteiras e multiplique só a parte decimal por 60.",
+    "Confira o tamanho: dividir por número menor que 1 aumenta o resultado."
+   ],
+   "armadilha": "Ler os decimais da hora como minutos (4,16 h vira 4 h 16 min) ou andar a vírgula em um só dos números.",
+   "exemplo": "m01-q14"
+  },
+  {
+   "id": "m01-r5",
+   "titulo": "Potências e raízes: regra antes de conta",
+   "reconhecer": "Expoentes de mesma base, potência de potência, raiz de uma soma ou algo que perde uma fração \"do que ainda tem\" a cada etapa.",
+   "passos": [
+    "Resolva primeiro o que está dentro dos parênteses e dentro da raiz.",
+    "Escreva a regra antes de calcular: vezes soma expoentes; dividido subtrai; potência de potência multiplica.",
+    "Tire as raízes usando os quadrados que você decorou (121, 144, 169, 196, 225, 256).",
+    "Em perda repetida, escreva a fração que fica e eleve ao número de etapas.",
+    "Compare frações em cruz para saber se já passou do limite pedido."
+   ],
+   "armadilha": "Distribuir a raiz na soma (√(25 + 144) virar 5 + 12) ou tratar perda repetida como linha reta.",
+   "exemplo": "m01-q35"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "m01-g1",
+   "q": "m01-q2",
+   "roteiro": "m01-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que fica depois de cada gasto?",
+     "opcoes": [
+      "5/6 e depois 2/5 do resto",
+      "5/6 e depois 3/5 do resto",
+      "1 − (1/6 + 3/5), tudo do total"
+     ],
+     "correta": 0,
+     "dica": "Gastar 3/5 do restante deixa quanto desse restante?",
+     "explica": "Sai 1/6, fica 5/6. Sai 3/5 do resto, fica 2/5 do resto. Somar 1/6 + 3/5 é o erro que leva a R$ 6.000,00."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Que fração da verba sobrou no fim?",
+     "opcoes": [
+      "1/3",
+      "7/30",
+      "5/6"
+     ],
+     "correta": 0,
+     "dica": "Fica vezes fica: 5/6 × 2/5.",
+     "explica": "5/6 × 2/5 = 10/30 = 1/3. 7/30 é o resto de quem somou as frações; 5/6 é parar no primeiro gasto."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "1/3 da verba vale R$ 1.400,00. Qual é a verba total?",
+     "valor": 4200,
+     "unidade": "reais",
+     "dica": "Divida pelo de cima (1) e multiplique pelo de baixo (3).",
+     "explica": "1.400 × 3 = 4.200. Conferência: 1/6 de 4.200 = 700, restam 3.500; 3/5 de 3.500 = 2.100, restam 1.400."
+    }
+   ],
+   "fecho": "Fica 5/6, depois 2/5 do resto: 5/6 × 2/5 = 1/3. Se 1/3 vale 1.400, a verba é R$ 4.200,00. Erro típico: somar 1/6 + 3/5 e achar R$ 6.000,00."
+  },
+  {
+   "id": "m01-g2",
+   "q": "m01-q32",
+   "roteiro": "m01-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "O valor das instalações",
+      "O total da verba",
+      "O valor do acabamento"
+     ],
+     "correta": 0,
+     "dica": "Releia a última frase do enunciado.",
+     "explica": "Pede as instalações. O total (R$ 720.000) é só uma etapa, e está nas alternativas."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual conta dá a fração do total que sobrou para o acabamento?",
+     "opcoes": [
+      "2/3 × 3/4 × 3/5",
+      "1 − (1/3 + 1/4 + 2/5)",
+      "1/3 × 1/4 × 2/5"
+     ],
+     "correta": 0,
+     "dica": "Escreva o que FICA em cada etapa e multiplique.",
+     "explica": "Fica 2/3, depois 3/4, depois 3/5: 2/3 × 3/4 × 3/5 = 18/60 = 3/10."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "3/10 da verba valem R$ 216.000. Quanto vale 1/10?",
+     "valor": 72000,
+     "unidade": "reais",
+     "dica": "Divida pelo de cima.",
+     "explica": "216.000 ÷ 3 = 72.000."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a verba total?",
+     "valor": 720000,
+     "unidade": "reais",
+     "dica": "Multiplique pelo de baixo.",
+     "explica": "72.000 × 10 = 720.000."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Antes das instalações ficava 2/3 × 3/4 = 1/2 da verba. Quanto é?",
+     "valor": 360000,
+     "unidade": "reais",
+     "dica": "Metade do total.",
+     "explica": "720.000 ÷ 2 = 360.000. Pelo caminho longo: fundação 240.000, resta 480.000; estrutura 120.000, resta 360.000."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Instalações: 2/5 desse resto. Quanto é?",
+     "valor": 144000,
+     "unidade": "reais",
+     "dica": "Divida pelo de baixo (5) e multiplique pelo de cima (2).",
+     "explica": "360.000 ÷ 5 = 72.000; × 2 = 144.000. Conferência: 360.000 − 144.000 = 216.000."
+    }
+   ],
+   "fecho": "Fica 2/3 × 3/4 × 3/5 = 3/10; 3/10 = 216.000 dá total 720.000. Antes das instalações havia 360.000; 2/5 disso é R$ 144.000,00. Erro típico: aplicar 2/5 ao total (288.000) ou marcar o total."
+  },
+  {
+   "id": "m01-g3",
+   "q": "m01-q31",
+   "roteiro": "m01-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "Quanto falta para encher",
+      "A capacidade do tanque",
+      "Quanto há no tanque agora"
+     ],
+     "correta": 0,
+     "dica": "Releia: \"ainda faltam\".",
+     "explica": "Pede o que falta. A capacidade (4.800 L) é etapa intermediária e está nas alternativas."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Os 2.200 litros correspondem a que fração do tanque?",
+     "opcoes": [
+      "5/6 − 3/8",
+      "5/6",
+      "1 − 5/6"
+     ],
+     "correta": 0,
+     "dica": "O que entrou é a diferença entre as duas marcas.",
+     "explica": "Entrou o que levou o marcador de 3/8 a 5/6: a diferença 5/6 − 3/8."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Com mmc 24: 5/6 − 3/8 = 20/24 − 9/24 = quantos 24 avos?",
+     "valor": 11,
+     "unidade": "/24",
+     "dica": "Subtraia só os de cima.",
+     "explica": "20 − 9 = 11, então 11/24 do tanque valem 2.200 L."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale 1/24 do tanque?",
+     "valor": 200,
+     "unidade": "L",
+     "dica": "Divida 2.200 pelo de cima.",
+     "explica": "2.200 ÷ 11 = 200 L."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a capacidade do tanque?",
+     "valor": 4800,
+     "unidade": "L",
+     "dica": "Multiplique pelo de baixo.",
+     "explica": "200 × 24 = 4.800 L."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Depois do abastecimento, que fração falta para encher?",
+     "opcoes": [
+      "1/6",
+      "5/8",
+      "11/24"
+     ],
+     "correta": 0,
+     "dica": "O marcador está em 5/6 agora.",
+     "explica": "Falta 1 − 5/6 = 1/6. 5/8 era o que faltava antes do abastecimento (dá 3.000 L)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos litros faltam?",
+     "valor": 800,
+     "unidade": "L",
+     "dica": "1/6 de 4.800.",
+     "explica": "4.800 ÷ 6 = 800 L."
+    }
+   ],
+   "fecho": "5/6 − 3/8 = 11/24 = 2.200 L; 1/24 = 200 L e o tanque tem 4.800 L. Falta 1/6: 800 litros. Erro típico: marcar a capacidade, 4.800 L."
+  },
+  {
+   "id": "m01-g4",
+   "q": "m01-q20",
+   "roteiro": "m01-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "Litros para subir de 1/6 a 2/3",
+      "Litros que ficam em 2/3 da caixa",
+      "Litros para encher a caixa"
+     ],
+     "correta": 0,
+     "dica": "A caixa está em 1/6 e precisa chegar a 2/3.",
+     "explica": "Pede o que falta colocar entre o nível atual (1/6) e o desejado (2/3)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Retirada: 3/4 − 1/6 com mmc 12 = 9/12 − 2/12 = quantos 12 avos?",
+     "valor": 7,
+     "unidade": "/12",
+     "dica": "Subtraia só os de cima.",
+     "explica": "9 − 2 = 7. Então 7/12 da capacidade valem 420 L."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale 1/12 da capacidade?",
+     "valor": 60,
+     "unidade": "L",
+     "dica": "Divida 420 pelo de cima.",
+     "explica": "420 ÷ 7 = 60 L."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a capacidade da caixa?",
+     "valor": 720,
+     "unidade": "L",
+     "dica": "Multiplique pelo de baixo.",
+     "explica": "60 × 12 = 720 L."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Que fração da capacidade deve ser colocada?",
+     "opcoes": [
+      "2/3 − 1/6 = 1/2",
+      "2/3",
+      "1 − 1/6 = 5/6"
+     ],
+     "correta": 0,
+     "dica": "Diferença entre a marca desejada e a atual.",
+     "explica": "2/3 − 1/6 = 4/6 − 1/6 = 3/6 = 1/2. Usar 2/3 dá 480 L, o nível final; usar 5/6 dá 600 L, o que falta para encher."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos litros devem ser colocados?",
+     "valor": 360,
+     "unidade": "L",
+     "dica": "Metade da capacidade.",
+     "explica": "720 ÷ 2 = 360 L."
+    }
+   ],
+   "fecho": "3/4 − 1/6 = 7/12 = 420 L, então a caixa tem 720 L. De 1/6 a 2/3 falta 1/2: 360 litros. Erro típico: marcar 480 L (o nível final) ou devolver os 420 L."
+  },
+  {
+   "id": "m01-g5",
+   "q": "m01-q33",
+   "roteiro": "m01-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "Obras não vistoriadas",
+      "Total de obras cadastradas",
+      "Obras vistoriadas"
+     ],
+     "correta": 0,
+     "dica": "Releia a última frase.",
+     "explica": "Pede as não vistoriadas. O total (360) e as vistoriadas (216) estão nas alternativas."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "As 18 advertências são que fração das obras irregulares?",
+     "opcoes": [
+      "1/3",
+      "2/3",
+      "1/4"
+     ],
+     "correta": 0,
+     "dica": "Das irregulares, 2/3 foram multadas. E o resto?",
+     "explica": "Advertidas são o que sobra das irregulares: 1 − 2/3 = 1/3."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "As advertidas são que fração do total cadastrado?",
+     "opcoes": [
+      "3/5 × 1/4 × 1/3",
+      "3/5 × 1/4 × 2/3",
+      "1/4 × 1/3"
+     ],
+     "correta": 0,
+     "dica": "\"Das vistoriadas\" e \"das irregulares\" são vezes, desde o total.",
+     "explica": "3/5 × 1/4 × 1/3 = 3/60 = 1/20 do total. Usar 2/3 conta as multadas; esquecer 3/5 parte das vistoriadas, não do total."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "1/20 do total = 18 obras. Quantas obras estão cadastradas?",
+     "valor": 360,
+     "unidade": "obras",
+     "dica": "Multiplique pelo de baixo.",
+     "explica": "18 × 20 = 360 obras cadastradas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Não vistoriadas são 2/5 do total. Quantas são?",
+     "valor": 144,
+     "unidade": "obras",
+     "dica": "360 ÷ 5, vezes 2.",
+     "explica": "360 ÷ 5 = 72; 72 × 2 = 144. Conferência: vistoriadas 216, irregulares 54, multadas 36, advertidas 18."
+    }
+   ],
+   "fecho": "Advertidas = 3/5 × 1/4 × 1/3 = 1/20 do total = 18, então há 360 obras. Não vistoriadas: 2/5 de 360 = 144. Erro típico: marcar 360 ou 216."
+  },
+  {
+   "id": "m01-g6",
+   "q": "m01-q8",
+   "roteiro": "m01-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Como juntar as partes das equipes Norte e Sul?",
+     "opcoes": [
+      "mmc 15: 5/15 + 6/15",
+      "Cima com cima e baixo com baixo: 3/8",
+      "Multiplicar: 1/3 × 2/5"
+     ],
+     "correta": 0,
+     "dica": "As duas são partes da mesma fachada; para somar, iguale os pedaços.",
+     "explica": "Partes do mesmo total se somam com denominador comum: 1/3 = 5/15 e 2/5 = 6/15. Somar cima com cima dá 3/8 e leva a 192 m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "1/3 + 2/5 = 5/15 + 6/15 = quantos 15 avos?",
+     "valor": 11,
+     "unidade": "/15",
+     "dica": "Some só os de cima.",
+     "explica": "5 + 6 = 11, então Norte e Sul pintam 11/15."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Que fração da fachada são os 120 m² da equipe Leste?",
+     "opcoes": [
+      "4/15",
+      "11/15",
+      "5/8"
+     ],
+     "correta": 0,
+     "dica": "Quanto falta para completar 15/15?",
+     "explica": "1 − 11/15 = 4/15."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale 1/15 da fachada?",
+     "valor": 30,
+     "unidade": "m²",
+     "dica": "Divida 120 pelo de cima.",
+     "explica": "120 ÷ 4 = 30 m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a área total da fachada?",
+     "valor": 450,
+     "unidade": "m²",
+     "dica": "Multiplique pelo de baixo.",
+     "explica": "30 × 15 = 450 m². Conferência: 150 + 180 + 120 = 450."
+    }
+   ],
+   "fecho": "1/3 + 2/5 = 11/15; a Leste pinta 4/15 = 120 m², então 1/15 = 30 m² e a fachada tem 450 m². Erro típico: somar 1/3 + 2/5 = 3/8 e achar 192 m²."
+  },
+  {
+   "id": "m01-g7",
+   "q": "m01-q14",
+   "roteiro": "m01-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Que conta dá o tempo, em horas?",
+     "opcoes": [
+      "25 ÷ 6",
+      "6 ÷ 25",
+      "25 × 6"
+     ],
+     "correta": 0,
+     "dica": "A equipe faz 6 km em cada hora. Quantas horas para 25 km?",
+     "explica": "Tempo = distância ÷ ritmo: 25 ÷ 6."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "25 ÷ 6: quantas horas inteiras?",
+     "valor": 4,
+     "unidade": "h",
+     "dica": "Em 4 horas, quantos km a equipe faz?",
+     "explica": "6 × 4 = 24 km em 4 h; sobra 1 km."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "O 1 km que sobra corresponde a quanto tempo?",
+     "opcoes": [
+      "1/6 de hora",
+      "0,16 h, ou seja, 16 minutos",
+      "1 minuto"
+     ],
+     "correta": 0,
+     "dica": "1 km é que parte dos 6 km de cada hora?",
+     "explica": "1 km é 1/6 dos 6 km de uma hora. Ler 0,166… como 16 minutos é a pegadinha."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "1/6 de hora são quantos minutos?",
+     "valor": 10,
+     "unidade": "min",
+     "dica": "A hora tem 60 minutos.",
+     "explica": "60 ÷ 6 = 10 min."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Tempo total da inspeção:",
+     "opcoes": [
+      "4 h e 10 min",
+      "4 h e 16 min",
+      "4 h e 01 min"
+     ],
+     "correta": 0,
+     "dica": "Junte as horas inteiras com os minutos.",
+     "explica": "4 h + 10 min. 4 h e 16 min lê o decimal como minuto; 4 h e 01 min usa o resto de 1 km como 1 minuto."
+    }
+   ],
+   "fecho": "25 ÷ 6 = 4 h e sobra 1 km, que é 1/6 de hora = 10 min: 4 h e 10 min. Erro típico: ler 4,1666… h como 4 h 16 min. Hora tem 60 minutos, não 100."
+  },
+  {
+   "id": "m01-g8",
+   "q": "m01-q38",
+   "roteiro": "m01-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Que conta dá o número de pedaços?",
+     "opcoes": [
+      "7,2 ÷ 0,45",
+      "7,2 × 0,45",
+      "0,45 ÷ 7,2"
+     ],
+     "correta": 0,
+     "dica": "Quantas vezes 0,45 m cabe em 7,2 m?",
+     "explica": "Quantos pedaços cabem na barra: comprimento da barra ÷ comprimento do pedaço."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como tirar a vírgula sem mudar o resultado?",
+     "opcoes": [
+      "Multiplicar os dois por 100: 720 ÷ 45",
+      "Andar a vírgula só no divisor: 7,2 ÷ 45",
+      "Andar a vírgula só no dividendo: 72 ÷ 0,45"
+     ],
+     "correta": 0,
+     "dica": "A vírgula anda o mesmo número de casas nos dois números.",
+     "explica": "O divisor tem 2 casas: multiplique os dois por 100. Andar a vírgula de um lado só leva a 1,6 ou 160."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto é 720 ÷ 45?",
+     "valor": 16,
+     "unidade": "pedaços",
+     "dica": "Teste 45 × 16.",
+     "explica": "45 × 16 = 450 + 270 = 720. Conferência: 16 × 0,45 = 7,20 m, sem sobra."
+    }
+   ],
+   "fecho": "7,2 ÷ 0,45: multiplique os dois por 100 e faça 720 ÷ 45 = 16 pedaços. Erro típico: andar a vírgula de um lado só (1,6 ou 160). Dividir por menos de 1 dá resultado maior que 7,2."
+  },
+  {
+   "id": "m01-g9",
+   "q": "m01-q12",
+   "roteiro": "m01-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Que tipo de dízima é a parte 0,1666…?",
+     "opcoes": [
+      "Composta: o 1 não se repete, o 6 se repete",
+      "Simples, de período 16",
+      "Decimal exato 0,166"
+     ],
+     "correta": 0,
+     "dica": "Só o 6 se repete. E o 1?",
+     "explica": "O 1 é o anteperíodo (não se repete) e o 6 é o período: dízima composta."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Numerador da geratriz de 0,1666…: (16) − (1) = ?",
+     "valor": 15,
+     "unidade": "",
+     "dica": "Anteperíodo seguido do período, menos o anteperíodo.",
+     "explica": "16 − 1 = 15. Esquecer de subtrair o 1 leva a 98/45."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Denominador da geratriz de 0,1666…:",
+     "opcoes": [
+      "90",
+      "99",
+      "100"
+     ],
+     "correta": 0,
+     "dica": "Um 9 para cada algarismo que se repete, um 0 para cada um que não se repete.",
+     "explica": "Um 9 (o 6) e um 0 (o 1): 90. Então 0,1666… = 15/90 = 1/6. Usar 99 leva a 71/33; usar 100 é tratar como decimal exato."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "2 + 1/6 como fração irredutível:",
+     "opcoes": [
+      "13/6",
+      "98/45",
+      "214/99"
+     ],
+     "correta": 0,
+     "dica": "2 inteiros são 12/6.",
+     "explica": "12/6 + 1/6 = 13/6. Conferência: 13 ÷ 6 = 2,1666…"
+    }
+   ],
+   "fecho": "Separe 2 + 0,1666…; a dízima composta dá (16 − 1)/90 = 15/90 = 1/6, e 2 + 1/6 = 13/6. Erro típico: usar 99 no denominador ou não subtrair o anteperíodo."
+  },
+  {
+   "id": "m01-g10",
+   "q": "m01-q34",
+   "roteiro": "m01-r5",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "A cada passagem, as impurezas que ficam são:",
+     "opcoes": [
+      "2/3 do que havia antes da passagem",
+      "1/3 a menos das impurezas iniciais",
+      "1/3 do que havia antes da passagem"
+     ],
+     "correta": 0,
+     "dica": "Perde 1/3 \"do que ainda contém\". O que fica?",
+     "explica": "Fica 2/3 do que havia: a fração restante é uma potência de 2/3, não uma subtração repetida."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Após 3 passagens resta (2/3)³ = 8/?",
+     "valor": 27,
+     "unidade": "",
+     "dica": "Eleve o de baixo ao cubo: 3 × 3 × 3.",
+     "explica": "(2/3)³ = 8/27."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "8/27 já é menor que 1/4?",
+     "opcoes": [
+      "Não: 8 × 4 = 32 é maior que 27",
+      "Sim: 8 é menor que 27"
+     ],
+     "correta": 0,
+     "dica": "Compare em cruz: 8 × 4 e 27 × 1.",
+     "explica": "32 > 27, então 8/27 ainda é maior que 1/4. Precisa de mais uma passagem."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Após 4 passagens resta (2/3)<sup>4</sup> = 16/?",
+     "valor": 81,
+     "unidade": "",
+     "dica": "27 × 3.",
+     "explica": "(2/3)<sup>4</sup> = 16/81. Em cruz: 16 × 4 = 64, menor que 81: agora ficou abaixo de 1/4."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Menor número de passagens para restar menos de 1/4?",
+     "valor": 4,
+     "unidade": "passagens",
+     "dica": "Com 3 ainda não bastou.",
+     "explica": "Com 3 passagens resta 8/27 (acima de 1/4); com 4 resta 16/81 (abaixo)."
+    }
+   ],
+   "fecho": "Fica 2/3 a cada passagem: (2/3)³ = 8/27 ainda passa de 1/4; (2/3)<sup>4</sup> = 16/81 fica abaixo. Resposta: 4. Erro típico: linha reta, achar que 3 passagens zeram a sujeira."
+  },
+  {
+   "id": "m01-g11",
+   "q": "m01-q26",
+   "roteiro": "m01-r5",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "2<sup>5</sup> × 2<sup>3</sup> é igual a:",
+     "opcoes": [
+      "2<sup>8</sup>: soma os expoentes",
+      "2<sup>15</sup>: multiplica os expoentes",
+      "4<sup>8</sup>: multiplica as bases"
+     ],
+     "correta": 0,
+     "dica": "Mesma base, vezes: o que acontece com os expoentes?",
+     "explica": "Produto de mesma base conserva a base e soma os expoentes: 2<sup>5+3</sup> = 2<sup>8</sup>."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "(2<sup>2</sup>)<sup>3</sup> é igual a:",
+     "opcoes": [
+      "2<sup>6</sup>: multiplica os expoentes",
+      "2<sup>5</sup>: soma os expoentes",
+      "2<sup>8</sup>: 2 elevado a 2<sup>3</sup>"
+     ],
+     "correta": 0,
+     "dica": "É potência de potência.",
+     "explica": "Potência de potência multiplica: 2<sup>2×3</sup> = 2<sup>6</sup>. Somar dá 8 no fim; ler 2 elevado a 2<sup>3</sup> dá 1."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale 2<sup>8</sup> ÷ 2<sup>6</sup>?",
+     "valor": 4,
+     "unidade": "",
+     "dica": "Dividido, mesma base: subtraia os expoentes.",
+     "explica": "2<sup>8−6</sup> = 2<sup>2</sup> = 4. Conferência: 256 ÷ 64 = 4."
+    }
+   ],
+   "fecho": "2<sup>5</sup> × 2<sup>3</sup> = 2<sup>8</sup>; (2<sup>2</sup>)<sup>3</sup> = 2<sup>6</sup>; 2<sup>8</sup> ÷ 2<sup>6</sup> = 2<sup>2</sup> = 4. Erro típico: somar expoentes na potência de potência e achar 8."
+  },
+  {
+   "id": "m01-g12",
+   "q": "m01-q35",
+   "roteiro": "m01-r5",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Com x = 25, como tratar √(x + 144)?",
+     "opcoes": [
+      "Somar dentro primeiro: √169",
+      "Separar: √25 + √144",
+      "Tirar só √144 e somar 25"
+     ],
+     "correta": 0,
+     "dica": "A raiz se distribui numa soma?",
+     "explica": "Raiz não se distribui em soma: resolva 25 + 144 = 169 antes de tirar a raiz. Separar dá 17 e leva a 12."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto é √169?",
+     "valor": 13,
+     "unidade": "",
+     "dica": "Quadrados de 11 a 16: 121, 144, 169…",
+     "explica": "13 × 13 = 169."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto é √x para x = 25?",
+     "valor": 5,
+     "unidade": "",
+     "dica": "Que número vezes ele mesmo dá 25?",
+     "explica": "5 × 5 = 25."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o valor de L?",
+     "valor": 8,
+     "unidade": "",
+     "dica": "L = √(x + 144) − √x.",
+     "explica": "13 − 5 = 8. Somar em vez de subtrair dá 18; esquecer o √x dá 13."
+    }
+   ],
+   "fecho": "Some dentro da raiz: √169 = 13; √25 = 5; L = 13 − 5 = 8. Erro típico: distribuir a raiz (5 + 12 − 5 = 12)."
+  }
+ ],
+ "vf": [
+  {
+   "id": "m01-v1",
+   "afirmacao": "Quem gasta 2/5 de uma verba e depois 1/3 do restante fica com 2/5 da verba.",
+   "certo": true,
+   "porque": "Fica 3/5 e depois 2/3 do resto: 3/5 × 2/3 = 6/15 = 2/5."
+  },
+  {
+   "id": "m01-v2",
+   "afirmacao": "Se metade de um lote é usada num dia e metade do que restava no dia seguinte, o lote acaba.",
+   "certo": false,
+   "porque": "A segunda metade é do resto: fica 1/2 × 1/2 = 1/4 do lote. Somar 1/2 + 1/2 é o erro."
+  },
+  {
+   "id": "m01-v3",
+   "afirmacao": "Se 3/10 de um total valem 360, o total é 1.200.",
+   "certo": true,
+   "porque": "Divida pelo de cima e multiplique pelo de baixo: 360 ÷ 3 = 120; 120 × 10 = 1.200."
+  },
+  {
+   "id": "m01-v4",
+   "afirmacao": "A soma 2/3 + 1/4 é igual a 3/7.",
+   "certo": false,
+   "porque": "Iguale os denominadores pelo mmc 12: 8/12 + 3/12 = 11/12. Somar cima com cima e baixo com baixo é erro."
+  },
+  {
+   "id": "m01-v5",
+   "afirmacao": "Para dividir 3/4 por 1/8, repete-se a primeira fração, inverte-se a segunda e multiplica-se: o resultado é 6.",
+   "certo": true,
+   "porque": "3/4 ÷ 1/8 = 3/4 × 8/1 = 6."
+  },
+  {
+   "id": "m01-v6",
+   "afirmacao": "Entre 3/5 e 5/8, a maior fração é 3/5.",
+   "certo": false,
+   "porque": "Em cruz: 3 × 8 = 24 e 5 × 5 = 25. O maior produto aponta 5/8 como a maior."
+  },
+  {
+   "id": "m01-v7",
+   "afirmacao": "O produto 0,2 × 0,3 é igual a 0,06.",
+   "certo": true,
+   "porque": "Multiplique sem vírgula (2 × 3 = 6) e some as casas decimais dos fatores: 1 + 1 = 2 casas."
+  },
+  {
+   "id": "m01-v8",
+   "afirmacao": "A divisão 1,2 ÷ 0,04 é igual a 3.",
+   "certo": false,
+   "porque": "Ande a vírgula duas casas nos dois números: 120 ÷ 4 = 30."
+  },
+  {
+   "id": "m01-v9",
+   "afirmacao": "A fração geratriz da dízima 0,2727… é 27/100.",
+   "certo": false,
+   "porque": "Período sobre um 9 por algarismo: 27/99 = 3/11. 27/100 é o decimal exato 0,27."
+  },
+  {
+   "id": "m01-v10",
+   "afirmacao": "Um tempo de 0,75 h corresponde a 45 minutos.",
+   "certo": true,
+   "porque": "Decimal de hora vira minuto multiplicando por 60: 0,75 × 60 = 45 min."
+  },
+  {
+   "id": "m01-v11",
+   "afirmacao": "Na expressão 2 + 3 × 4, resolve-se a soma primeiro, e o resultado é 20.",
+   "certo": false,
+   "porque": "A multiplicação vem antes da soma: 2 + 12 = 14."
+  },
+  {
+   "id": "m01-v12",
+   "afirmacao": "A potência 10<sup>−2</sup> é igual a 0,01.",
+   "certo": true,
+   "porque": "Expoente negativo inverte a base: 10<sup>−2</sup> = 1/100 = 0,01. Não deixa o resultado negativo."
+  },
+  {
+   "id": "m01-v13",
+   "afirmacao": "A potência de potência (10<sup>2</sup>)<sup>3</sup> é igual a 10<sup>5</sup>.",
+   "certo": false,
+   "porque": "Potência de potência multiplica os expoentes: (10<sup>2</sup>)<sup>3</sup> = 10<sup>6</sup>. Somar expoentes é para produto de mesma base."
+  },
+  {
+   "id": "m01-v14",
+   "afirmacao": "Algo que perde 1/4 do que ainda tem a cada etapa fica com 27/64 do inicial após 3 etapas.",
+   "certo": true,
+   "porque": "Fica 3/4 por etapa: (3/4)<sup>3</sup> = 27/64, menos da metade."
+  },
+  {
+   "id": "m01-v15",
+   "afirmacao": "A raiz quadrada de 324 é 18.",
+   "certo": true,
+   "porque": "Quebre em quadrados conhecidos: √324 = √(4 × 81) = 2 × 9 = 18."
+  },
+  {
+   "id": "m01-v16",
+   "afirmacao": "A raiz √(9 + 16) é igual a 7.",
+   "certo": false,
+   "porque": "Resolva dentro primeiro: √(9 + 16) = √25 = 5. Raiz não se distribui em soma: 3 + 4 = 7 é erro."
+  }
+ ]
+}

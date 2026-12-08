@@ -1,0 +1,826 @@
+{
+ "id": "m06",
+ "roteiros": [
+  {
+   "id": "m06-r1",
+   "titulo": "Valor fixo + variável",
+   "reconhecer": "Um valor que entra uma vez só (bandeirada, taxa, balde, troco, parte já conhecida) mais um preço por unidade. Dão o total e pedem a quantidade ou o preço.",
+   "passos": [
+    "Escreva o molde no papel: total = fixo + preço unitário × quantidade.",
+    "Chame de x o que falta (quantidade ou preço) e troque as palavras pelos números.",
+    "Tire o fixo do total primeiro (no troco, tire o troco do valor entregue).",
+    "Divida o que sobrou pelo preço unitário (ou pela quantidade).",
+    "Jogue o x na regra do enunciado e veja se volta ao total pago."
+   ],
+   "armadilha": "Dividir o total pelo preço sem tirar o fixo, ou parar em total − fixo, que ainda está em reais. No imposto, a parcela a deduzir se soma ao imposto pago.",
+   "exemplo": "m06-q7"
+  },
+  {
+   "id": "m06-r2",
+   "titulo": "Sobra e falta: iguale as duas descrições",
+   "reconhecer": "Duas arrumações do mesmo total: \"se der 6 a cada um, sobram 14; se der 8, faltam 10\". Vale para caixas, paletes, equipes e rateio de preço.",
+   "passos": [
+    "Ache o total que não muda (itens ou preço) e chame de n as caixas, pessoas ou equipes.",
+    "Escreva o total dos dois jeitos: com itens, sobra soma e falta subtrai.",
+    "No rateio de preço, inverta: faltou dinheiro, preço = arrecadado + falta; sobrou, arrecadado − sobra.",
+    "Iguale, tire o menor grupo de letras; depois ache n.",
+    "Volte à pergunta: calcule o total e confira nas duas descrições."
+   ],
+   "armadilha": "Responder o n (caixas, pessoas) no lugar do total, ou trocar o sinal da sobra ou da falta. Número negativo ou quebrado avisa sinal trocado.",
+   "exemplo": "m06-q8"
+  },
+  {
+   "id": "m06-r3",
+   "titulo": "Relações encadeadas e divisão com diferença",
+   "reconhecer": "Partes comparadas entre si (\"B tem 20 a mais que A\", \"C é o triplo de A\", \"recebeu 400 a mais\") ou idades daqui a k anos, com o total dado.",
+   "passos": [
+    "Chame de x aquele com quem os outros são comparados (em geral o menor).",
+    "Traduza cada parte em função de x: \"a mais\" soma, dobro é 2x, terça parte é x/3.",
+    "Em idades, some (ou tire) os mesmos anos em todas as pessoas.",
+    "Some as partes, iguale ao total e ache x.",
+    "Releia a última linha: pede o maior, a soma de dois, a diferença? Calcule isso."
+   ],
+   "armadilha": "Partir da metade e somar a diferença inteira (70 e 30 em vez de 60 e 40), ou marcar o x, que quase nunca é a resposta.",
+   "exemplo": "m06-q6"
+  },
+  {
+   "id": "m06-r4",
+   "titulo": "Dois tipos com total de unidades",
+   "reconhecer": "Duas espécies (cédulas de 10 e de 20, acertos e erros) com o total de unidades e o total em reais ou em pontos.",
+   "passos": [
+    "Chame de x uma das espécies; a outra é total − x.",
+    "Monte: valor de uma × x + valor da outra × (total − x) = total em reais ou pontos.",
+    "Se a outra desconta, ponha o menos antes do parêntese e troque todos os sinais de dentro.",
+    "Resolva e veja se a pergunta é o x ou o total − x."
+   ],
+   "armadilha": "Multiplicar o número de fora só pelo primeiro termo do parêntese, ou não trocar o sinal no desconto. Mais acertos que questões avisa erro de sinal.",
+   "exemplo": "m06-q14"
+  },
+  {
+   "id": "m06-r5",
+   "titulo": "Frações de um total desconhecido",
+   "reconhecer": "Partes dadas como fração do total (2/5, 1/4, metade, terça parte) e uma parte em número: \"os 63 restantes\", \"sobraram 2.000\", \"50 m a mais\".",
+   "passos": [
+    "Chame de x o total e escreva cada parte: 2/5 de x = 2x/5.",
+    "Monte: x menos as partes em fração = resto em número (ou a diferença dada).",
+    "Multiplique todos os termos pelo MMC, inclusive o número sem fração.",
+    "Ache x e calcule as partes que a pergunta usa.",
+    "Confira se as partes somam o total."
+   ],
+   "armadilha": "Somar denominadores (x/2 + x/3 não é x/5), esquecer de multiplicar o número sem fração pelo MMC ou responder o total quando pedem uma parte.",
+   "exemplo": "m06-q10"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "m06-g1",
+   "q": "m06-q7",
+   "roteiro": "m06-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Com x = km rodados, qual equação descreve a corrida?",
+     "opcoes": [
+      "6 + 3x = 60",
+      "3x = 60",
+      "6x + 3 = 60"
+     ],
+     "correta": 0,
+     "dica": "Qual valor se paga uma vez só e qual se paga por km?",
+     "explica": "Total = fixo + preço por km × km: 6 + 3x = 60. Esquecer a bandeirada (3x = 60) leva a 20 km."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Tire o fixo dos dois lados. Quanto vale 3x?",
+     "valor": 54,
+     "unidade": "reais",
+     "dica": "Desfaça primeiro a soma.",
+     "explica": "60 − 6 = 54, então 3x = 54."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "O que é esse 54?",
+     "opcoes": [
+      "Reais da parte variável: ainda falta dividir por 3",
+      "Os quilômetros rodados"
+     ],
+     "correta": 0,
+     "dica": "Veja a unidade: veio de reais menos reais.",
+     "explica": "54 ainda está em reais. A alternativa 54 km é de quem para em total − fixo."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos quilômetros foram rodados?",
+     "valor": 18,
+     "unidade": "km",
+     "dica": "Divida pelo preço de cada km.",
+     "explica": "54 ÷ 3 = 18 km. Checagem: 6 + 3 × 18 = 60."
+    }
+   ],
+   "fecho": "6 + 3x = 60; tire o fixo (3x = 54) e divida por 3: 18 km. Erros típicos: 60 ÷ 3 = 20, sem tirar a bandeirada, ou marcar 54, que ainda está em reais."
+  },
+  {
+   "id": "m06-g2",
+   "q": "m06-q13",
+   "roteiro": "m06-r1",
+   "passos": [
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto o mestre de obras entregou ao caixa?",
+     "valor": 150,
+     "unidade": "reais",
+     "dica": "Três cédulas de 50.",
+     "explica": "3 × 50 = 150 reais."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com p = preço do saco, qual equação liga tudo?",
+     "opcoes": [
+      "6p + 15 + 9 = 150",
+      "6p + 15 = 150 + 9",
+      "6p + 15 = 150"
+     ],
+     "correta": 0,
+     "dica": "Valor entregue = o que gastou + o troco.",
+     "explica": "Gasto (6p + 15) mais troco (9) dá o entregue (150). Somar o troco ao 150 ou esquecê-lo leva a alternativas erradas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto ele gastou de fato (entregue menos troco)?",
+     "valor": 141,
+     "unidade": "reais",
+     "dica": "O troco voltou para o bolso.",
+     "explica": "150 − 9 = 141 reais."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto custaram só os 6 sacos?",
+     "valor": 126,
+     "unidade": "reais",
+     "dica": "Tire o balde.",
+     "explica": "141 − 15 = 126 reais pelos 6 sacos."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o preço de cada saco?",
+     "valor": 21,
+     "unidade": "reais",
+     "dica": "Divida pela quantidade de sacos.",
+     "explica": "126 ÷ 6 = 21 reais. Checagem: 6 × 21 + 15 + 9 = 150."
+    }
+   ],
+   "fecho": "6p + 15 + 9 = 150 → 6p = 126 → p = 21. Erros típicos: esquecer o troco (22,50), esquecer o balde (23,50) ou somar um deles em vez de tirar."
+  },
+  {
+   "id": "m06-g3",
+   "q": "m06-q8",
+   "roteiro": "m06-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que é igual nas duas distribuições?",
+     "opcoes": [
+      "O total de camisetas",
+      "As camisetas por funcionário",
+      "O que sobra"
+     ],
+     "correta": 0,
+     "dica": "As camisetas no estoque mudam de uma hipótese para a outra?",
+     "explica": "O estoque é o mesmo; muda só quantas cada um recebe. Por isso dá para igualar as duas descrições."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com n funcionários, qual igualdade?",
+     "opcoes": [
+      "6n + 14 = 8n − 10",
+      "6n + 14 = 8n + 10",
+      "6n − 14 = 8n + 10"
+     ],
+     "correta": 0,
+     "dica": "Sobra: o estoque é maior que o distribuído. Falta: é menor.",
+     "explica": "Sobra soma (6n + 14), falta subtrai (8n − 10). Trocar o sinal da falta dá n = 2 e total 26, um distrator."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos funcionários são?",
+     "valor": 12,
+     "unidade": "funcionários",
+     "dica": "Tire 6n dos dois lados e passe o 10.",
+     "explica": "14 + 10 = 8n − 6n → 24 = 2n → n = 12."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas camisetas há?",
+     "valor": 86,
+     "unidade": "camisetas",
+     "dica": "A pergunta é o total, não o n. Use uma das descrições.",
+     "explica": "6 × 12 + 14 = 86; confere: 8 × 12 − 10 = 86."
+    }
+   ],
+   "fecho": "6n + 14 = 8n − 10 → n = 12 → total 86. Erros típicos: marcar 12 (funcionários) ou 72 e 96 (esquecer sobra e falta)."
+  },
+  {
+   "id": "m06-g4",
+   "q": "m06-q9",
+   "roteiro": "m06-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual valor não muda entre as duas hipóteses?",
+     "opcoes": [
+      "O preço do presente",
+      "O que cada um dá",
+      "O dinheiro arrecadado"
+     ],
+     "correta": 0,
+     "dica": "O que muda é quanto cada colega põe.",
+     "explica": "O total fixo aqui é o preço; o arrecadado varia (25n ou 30n)."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com 25 reais cada, faltam 40. Então o preço é:",
+     "opcoes": [
+      "25n + 40",
+      "25n − 40",
+      "25n"
+     ],
+     "correta": 0,
+     "dica": "Se falta dinheiro, o preço é maior ou menor que o arrecadado?",
+     "explica": "Faltou: o preço é maior que o arrecadado, preço = 25n + 40. Usar 25n − 40 leva a 335."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com 30 reais cada, sobram 35. Então o preço é:",
+     "opcoes": [
+      "30n − 35",
+      "30n + 35",
+      "30n"
+     ],
+     "correta": 0,
+     "dica": "Se sobra dinheiro, o preço é menor que o arrecadado.",
+     "explica": "Sobrou: preço = 30n − 35. Usar 30n + 35 leva a 485."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Iguale as duas. Quantos colegas são?",
+     "valor": 15,
+     "unidade": "colegas",
+     "dica": "Tire 25n dos dois lados e passe o 35.",
+     "explica": "40 + 35 = 30n − 25n → 75 = 5n → n = 15."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o preço do presente?",
+     "valor": 415,
+     "unidade": "reais",
+     "dica": "Volte a uma das descrições com n = 15.",
+     "explica": "25 × 15 + 40 = 415; confere: 30 × 15 − 35 = 415."
+    }
+   ],
+   "fecho": "No rateio, falta soma e sobra subtrai: 25n + 40 = 30n − 35 → n = 15 → preço 415. Erros típicos: marcar o arrecadado (375 ou 450) ou trocar um sinal (335 ou 485)."
+  },
+  {
+   "id": "m06-g5",
+   "q": "m06-q28",
+   "roteiro": "m06-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Com e equipes, qual igualdade descreve o estoque de capacetes?",
+     "opcoes": [
+      "8e + 14 = 10e − 6",
+      "8e − 14 = 10e + 6",
+      "8e + 14 = 10e + 6"
+     ],
+     "correta": 0,
+     "dica": "Sobra soma, falta subtrai.",
+     "explica": "Sobram 14 → 8e + 14; faltam 6 → 10e − 6. Com 10e + 6 sai e = 4 e chega-se ao distrator 2."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas equipes são?",
+     "valor": 10,
+     "unidade": "equipes",
+     "dica": "14 + 6 = 10e − 8e.",
+     "explica": "20 = 2e → e = 10 equipes."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos capacetes há hoje?",
+     "valor": 94,
+     "unidade": "capacetes",
+     "dica": "Use 8 por equipe mais a sobra.",
+     "explica": "8 × 10 + 14 = 94; confere: 10 × 10 − 6 = 94."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos capacetes são necessários para 12 por equipe?",
+     "valor": 120,
+     "unidade": "capacetes",
+     "dica": "12 vezes o número de equipes.",
+     "explica": "12 × 10 = 120."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos ainda precisam ser comprados?",
+     "valor": 26,
+     "unidade": "capacetes",
+     "dica": "Necessário menos o que já existe.",
+     "explica": "120 − 94 = 26 capacetes."
+    }
+   ],
+   "fecho": "8e + 14 = 10e − 6 → e = 10 → estoque 94; com 12 por equipe são 120, faltam 26. Erros típicos: marcar o 6 (falta antiga) ou subtrair sobra e falta (dá 2)."
+  },
+  {
+   "id": "m06-g6",
+   "q": "m06-q6",
+   "roteiro": "m06-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Quem deve ser o x?",
+     "opcoes": [
+      "A primeira equipe",
+      "A segunda equipe",
+      "A terceira equipe"
+     ],
+     "correta": 0,
+     "dica": "Com quem as outras duas são comparadas?",
+     "explica": "A segunda e a terceira são descritas a partir da primeira. Escolhendo ela como x, não aparece fração nem sinal negativo."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual equação?",
+     "opcoes": [
+      "x + (x + 20) + 2x = 380",
+      "x + (x − 20) + 2x = 380",
+      "x + (x + 20) + x/2 = 380"
+     ],
+     "correta": 0,
+     "dica": "\"Excede em 20\" é 20 a mais; o dobro é 2x.",
+     "explica": "Primeira x, segunda x + 20, terceira 2x; juntas, 380."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale x?",
+     "valor": 90,
+     "unidade": "m",
+     "dica": "Junte as letras (4x) e tire o 20 antes de dividir.",
+     "explica": "4x + 20 = 380 → 4x = 360 → x = 90 m. Equipes: 90, 110 e 180."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quais equipes a pergunta manda somar?",
+     "opcoes": [
+      "A terceira (180) e a primeira (90)",
+      "A terceira (180) e a segunda (110)",
+      "A primeira (90) e a segunda (110)"
+     ],
+     "correta": 0,
+     "dica": "Quem mais produziu e quem menos produziu?",
+     "explica": "A maior é a terceira (180) e a menor é a primeira (90)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto dá a soma?",
+     "valor": 270,
+     "unidade": "m",
+     "dica": "Some as duas.",
+     "explica": "180 + 90 = 270 m."
+    }
+   ],
+   "fecho": "x + (x + 20) + 2x = 380 → x = 90; equipes 90, 110 e 180; maior + menor = 270. Erros típicos: marcar o x (90), só a maior (180) ou somar a segunda (290)."
+  },
+  {
+   "id": "m06-g7",
+   "q": "m06-q23",
+   "roteiro": "m06-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Com x = parte da Escola Sul, qual montagem?",
+     "opcoes": [
+      "x + (x + 2.400) = 18.000",
+      "Metade de 18.000, mais 2.400",
+      "x + 2.400 = 18.000"
+     ],
+     "correta": 0,
+     "dica": "As duas partes juntas formam a verba.",
+     "explica": "Sul = x, Norte = x + 2.400, soma 18.000. Metade mais 2.400 (11.400) deixa a diferença entre as escolas em 4.800, o dobro da pedida."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Tire 2.400 dos dois lados. Quanto vale 2x?",
+     "valor": 15600,
+     "unidade": "reais",
+     "dica": "18.000 − 2.400.",
+     "explica": "2x = 15.600. Esse valor é intermediário e aparece entre as alternativas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto recebe a Escola Sul?",
+     "valor": 7800,
+     "unidade": "reais",
+     "dica": "Divida por 2.",
+     "explica": "15.600 ÷ 2 = 7.800."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto recebe a Escola Norte?",
+     "valor": 10200,
+     "unidade": "reais",
+     "dica": "A Norte recebe 2.400 a mais que a Sul.",
+     "explica": "7.800 + 2.400 = 10.200. Checagem: 10.200 + 7.800 = 18.000 e a diferença é 2.400."
+    }
+   ],
+   "fecho": "x + (x + 2.400) = 18.000 → x = 7.800 → Norte 10.200. Erro clássico: 9.000 + 2.400 = 11.400, que deixa diferença de 4.800 entre as escolas."
+  },
+  {
+   "id": "m06-g8",
+   "q": "m06-q4",
+   "roteiro": "m06-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Daqui a x anos, como ficam as idades?",
+     "opcoes": [
+      "Pai 40 + x; filho 10 + x",
+      "Pai 40 + x; filho 10",
+      "Pai 40; filho 10 + x"
+     ],
+     "correta": 0,
+     "dica": "O tempo passa para quem?",
+     "explica": "Os dois envelhecem os mesmos x anos."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "\"O pai terá o triplo do filho\" vira:",
+     "opcoes": [
+      "40 + x = 3(10 + x)",
+      "40 + x = 3 × 10 + x",
+      "3(40 + x) = 10 + x"
+     ],
+     "correta": 0,
+     "dica": "O triplo é da idade inteira do filho naquela época.",
+     "explica": "O 3 multiplica o parêntese todo: 40 + x = 30 + 3x."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Daqui a quantos anos?",
+     "valor": 5,
+     "unidade": "anos",
+     "dica": "Tire x dos dois lados e passe o 30.",
+     "explica": "40 − 30 = 3x − x → 10 = 2x → x = 5."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "A soma das idades naquela ocasião",
+      "Quantos anos se passaram",
+      "A idade do pai naquela ocasião"
+     ],
+     "correta": 0,
+     "dica": "Releia a última frase.",
+     "explica": "Pede a soma das idades daqui a 5 anos, não o x nem só o pai."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto é essa soma?",
+     "valor": 60,
+     "unidade": "anos",
+     "dica": "Pai e filho com 5 anos a mais cada.",
+     "explica": "Pai 45, filho 15 (45 = 3 × 15). Soma: 45 + 15 = 60 anos."
+    }
+   ],
+   "fecho": "40 + x = 3(10 + x) → x = 5; pai 45 e filho 15; soma 60. Erros típicos: somar os 5 anos uma vez só (55), marcar a soma de hoje (50) ou só o pai (45)."
+  },
+  {
+   "id": "m06-g9",
+   "q": "m06-q14",
+   "roteiro": "m06-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Como escrever as cédulas com uma só letra?",
+     "opcoes": [
+      "x de 20 e 14 − x de 10",
+      "x de 20 e x de 10",
+      "x de 20 e 230 − x de 10"
+     ],
+     "correta": 0,
+     "dica": "São 14 cédulas ao todo.",
+     "explica": "Se x são de 20, as de 10 são o que falta para 14: 14 − x."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual equação do valor?",
+     "opcoes": [
+      "20x + 10(14 − x) = 230",
+      "20x + 10 × 14 − x = 230",
+      "20x + (14 − x) = 230"
+     ],
+     "correta": 0,
+     "dica": "Cada cédula de 10 vale 10 reais: o 10 multiplica a quantidade inteira.",
+     "explica": "Valor das de 20 (20x) mais valor das de 10, 10(14 − x), dá 230."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Abrindo: 20x + 140 − 10x = 230. Quanto vale 10x?",
+     "valor": 90,
+     "unidade": "reais",
+     "dica": "Junte as letras; depois tire o 140.",
+     "explica": "10x = 230 − 140 = 90."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas cédulas de 20?",
+     "valor": 9,
+     "unidade": "cédulas",
+     "dica": "Divida por 10.",
+     "explica": "x = 9 de 20 e 5 de 10. Checagem: 180 + 50 = 230."
+    }
+   ],
+   "fecho": "20x + 10(14 − x) = 230 → 10x = 90 → 9 cédulas de 20. Erro típico: marcar 5, a quantidade de cédulas de 10."
+  },
+  {
+   "id": "m06-g10",
+   "q": "m06-q25",
+   "roteiro": "m06-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Com x = acertos, como escrever os erros?",
+     "opcoes": [
+      "40 − x",
+      "x − 40",
+      "80 − x"
+     ],
+     "correta": 0,
+     "dica": "Ele respondeu as 40 questões.",
+     "explica": "Acertos + erros = 40, então erros = 40 − x."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual equação dos pontos?",
+     "opcoes": [
+      "3x − (40 − x) = 80",
+      "3x + (40 − x) = 80",
+      "3x − 40 − x = 80"
+     ],
+     "correta": 0,
+     "dica": "Erro desconta: o menos vale para o parêntese todo.",
+     "explica": "Ganha 3 por acerto e perde 1 por erro: 3x − (40 − x) = 80. Somar os erros leva a 20; não trocar o sinal de dentro dá acertos acima de 40."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos acertos?",
+     "valor": 30,
+     "unidade": "acertos",
+     "dica": "−(40 − x) = −40 + x.",
+     "explica": "3x − 40 + x = 80 → 4x = 120 → x = 30."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas questões ele errou?",
+     "valor": 10,
+     "unidade": "questões",
+     "dica": "A pergunta são os erros.",
+     "explica": "40 − 30 = 10. Checagem: 90 − 10 = 80."
+    }
+   ],
+   "fecho": "3x − (40 − x) = 80 → x = 30 acertos → 10 erros. Erros típicos: marcar 30 (acertos) ou somar os erros em vez de descontar (20)."
+  },
+  {
+   "id": "m06-g11",
+   "q": "m06-q10",
+   "roteiro": "m06-r5",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Com x = total antes da contratação, qual equação?",
+     "opcoes": [
+      "x − 2x/5 − x/4 = 63",
+      "2x/5 + x/4 = 63",
+      "x − 3x/9 = 63"
+     ],
+     "correta": 0,
+     "dica": "Os 63 são o que resta depois de tirar pedreiros e serventes.",
+     "explica": "Total menos as duas frações dá o resto: x − 2x/5 − x/4 = 63. Somar 2/5 com 1/4 como 3/9 é somar denominadores."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Multiplicando tudo pelo MMC 20, fica:",
+     "opcoes": [
+      "20x − 8x − 5x = 1.260",
+      "20x − 8x − 5x = 63",
+      "x − 8x − 5x = 1.260"
+     ],
+     "correta": 0,
+     "dica": "Todos os termos, dos dois lados, vão vezes 20.",
+     "explica": "x × 20 = 20x; 2x/5 × 20 = 8x; x/4 × 20 = 5x; 63 × 20 = 1.260."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos funcionários havia?",
+     "valor": 180,
+     "unidade": "funcionários",
+     "dica": "Junte as letras: 7x.",
+     "explica": "7x = 1.260 → x = 180."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos são pedreiros?",
+     "valor": 72,
+     "unidade": "pedreiros",
+     "dica": "2/5 de 180.",
+     "explica": "180 ÷ 5 × 2 = 72."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos serventes havia antes?",
+     "valor": 45,
+     "unidade": "serventes",
+     "dica": "1/4 de 180.",
+     "explica": "180 ÷ 4 = 45. Confere: 72 + 45 + 63 = 180."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Os 9 contratados entram em qual conta?",
+     "opcoes": [
+      "Serventes: 45 + 9 = 54",
+      "Pedreiros: 72 + 9 = 81"
+     ],
+     "correta": 0,
+     "dica": "Releia quem foi contratado.",
+     "explica": "Foram contratados 9 serventes: 54. Somá-los aos pedreiros leva ao distrator 36."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto os pedreiros superam os serventes agora?",
+     "valor": 18,
+     "unidade": "funcionários",
+     "dica": "Pedreiros menos serventes novos.",
+     "explica": "72 − 54 = 18."
+    }
+   ],
+   "fecho": "x − 2x/5 − x/4 = 63 → ×20 → 7x = 1.260 → x = 180; pedreiros 72, serventes 45 + 9 = 54; diferença 18. Erro típico: a diferença antes da contratação (27)."
+  },
+  {
+   "id": "m06-g12",
+   "q": "m06-q34",
+   "roteiro": "m06-r5",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Com x = extensão total, qual equação?",
+     "opcoes": [
+      "x/3 − x/4 = 50",
+      "x/4 − x/3 = 50",
+      "x/3 + x/4 = 50"
+     ],
+     "correta": 0,
+     "dica": "Leste fez a terça parte e fez 50 m a mais que Oeste.",
+     "explica": "A terça parte é maior que a quarta: Leste − Oeste = x/3 − x/4 = 50."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Multiplicando tudo pelo MMC 12, fica:",
+     "opcoes": [
+      "4x − 3x = 600",
+      "4x − 3x = 50",
+      "3x − 4x = 600"
+     ],
+     "correta": 0,
+     "dica": "O 50 também vai vezes 12.",
+     "explica": "x/3 × 12 = 4x; x/4 × 12 = 3x; 50 × 12 = 600. Esquecer o 50 daria x = 50, absurdo."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual a extensão total?",
+     "valor": 600,
+     "unidade": "m",
+     "dica": "4x − 3x = x.",
+     "explica": "x = 600 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto a equipe Leste executou?",
+     "valor": 200,
+     "unidade": "m",
+     "dica": "Terça parte de 600.",
+     "explica": "600 ÷ 3 = 200 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto a equipe Oeste executou?",
+     "valor": 150,
+     "unidade": "m",
+     "dica": "Quarta parte de 600.",
+     "explica": "600 ÷ 4 = 150 m (diferença 50, confere)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto falta executar?",
+     "valor": 250,
+     "unidade": "m",
+     "dica": "Total menos o que as duas já fizeram.",
+     "explica": "200 + 150 = 350 executados; 600 − 350 = 250 m."
+    }
+   ],
+   "fecho": "x/3 − x/4 = 50 → ×12 → x = 600; executado 200 + 150 = 350; falta 250 m. Erros típicos: marcar o total (600) ou o executado (350)."
+  }
+ ],
+ "vf": [
+  {
+   "id": "m06-v1",
+   "afirmacao": "Em 3x + 5 = 41, o primeiro passo para isolar x é tirar 5 dos dois lados.",
+   "certo": true,
+   "porque": "Desfaz-se primeiro a soma (3x = 36) e só depois a multiplicação (x = 12)."
+  },
+  {
+   "id": "m06-v2",
+   "afirmacao": "Em (x + 4) ÷ 3 = 5, o primeiro passo para isolar x é tirar 4 dos dois lados.",
+   "certo": false,
+   "porque": "A última operação feita sobre o x foi a divisão: multiplique por 3 primeiro (x + 4 = 15); então x = 11."
+  },
+  {
+   "id": "m06-v3",
+   "afirmacao": "Um táxi cobra 5 reais fixos mais 3 reais por km. Uma corrida de 41 reais corresponde a 12 km.",
+   "certo": true,
+   "porque": "5 + 3x = 41 → 3x = 36 → x = 12 km."
+  },
+  {
+   "id": "m06-v4",
+   "afirmacao": "Um plano custa 40 reais fixos mais 2 reais por gigabyte extra. Com conta de 58 reais, foram usados 18 gigabytes extras.",
+   "certo": false,
+   "porque": "40 + 2x = 58 → 2x = 18 → x = 9 gigabytes. O 18 é a parte variável, ainda em reais."
+  },
+  {
+   "id": "m06-v5",
+   "afirmacao": "Com 4 peças por caixa sobram 6; com 5 por caixa faltam 2. Com c caixas, o total é 4c − 6 = 5c + 2.",
+   "certo": false,
+   "porque": "Com itens, sobra soma e falta subtrai: 4c + 6 = 5c − 2, que dá 8 caixas e 38 peças."
+  },
+  {
+   "id": "m06-v6",
+   "afirmacao": "No rateio de um preço entre n pessoas, se cada uma der 30 reais e faltarem 40, o preço é 30n + 40.",
+   "certo": true,
+   "porque": "Faltou dinheiro: o preço é maior que o arrecadado, então a falta se soma. Preço = 30n + 40."
+  },
+  {
+   "id": "m06-v7",
+   "afirmacao": "No problema de caixas, quando as duas arrumações deixam sobra, o atalho é (sobra + sobra) ÷ (diferença por caixa).",
+   "certo": false,
+   "porque": "Com duas sobras (ou duas faltas), subtraia. Ex.: com 4 por caixa sobram 10 e com 5 sobram 2: (10 − 2) ÷ (5 − 4) = 8 caixas. A soma vale quando uma sobra e a outra falta."
+  },
+  {
+   "id": "m06-v8",
+   "afirmacao": "Dividindo 100 reais de modo que Ana receba 20 a mais que Beto, Beto fica com 40 e Ana com 60.",
+   "certo": true,
+   "porque": "x + (x + 20) = 100 → 2x = 80 → x = 40. A divisão 70 e 30 teria diferença de 40, não de 20."
+  },
+  {
+   "id": "m06-v9",
+   "afirmacao": "\"O triplo de x, mais 5\" se escreve 3(x + 5).",
+   "certo": false,
+   "porque": "O triplo de x, mais 5 é 3x + 5. A expressão 3(x + 5) é o triplo da soma de x com 5."
+  },
+  {
+   "id": "m06-v10",
+   "afirmacao": "Em três números inteiros consecutivos, o do meio é a soma dos três dividida por 3.",
+   "certo": true,
+   "porque": "x + (x + 1) + (x + 2) = 3x + 3. Ex.: soma 72 → o do meio é 72 ÷ 3 = 24."
+  },
+  {
+   "id": "m06-v11",
+   "afirmacao": "A mãe tem 26 anos a mais que a filha, que tem x anos. Daqui a 4 anos, as idades serão x + 4 e x + 26.",
+   "certo": false,
+   "porque": "As duas ganham 4 anos: a filha terá x + 4 e a mãe, x + 26 + 4 = x + 30."
+  },
+  {
+   "id": "m06-v12",
+   "afirmacao": "A expressão −2(x − 3) é igual a −2x + 6.",
+   "certo": true,
+   "porque": "O número de fora multiplica todos os termos de dentro, com o sinal: −2 × x = −2x e −2 × (−3) = +6."
+  },
+  {
+   "id": "m06-v13",
+   "afirmacao": "Para eliminar as frações de x/2 + x/3 = 50, multiplica-se por 6 apenas os termos que têm fração.",
+   "certo": false,
+   "porque": "Todos os termos, dos dois lados, são multiplicados pelo MMC, inclusive o 50: 3x + 2x = 300 → x = 60."
+  },
+  {
+   "id": "m06-v14",
+   "afirmacao": "Dividindo os dois lados de −2x &gt; 6 por −2, obtém-se x &lt; −3.",
+   "certo": true,
+   "porque": "Ao multiplicar ou dividir por número negativo, o sentido da desigualdade se inverte."
+  },
+  {
+   "id": "m06-v16",
+   "afirmacao": "\"O volume deve ficar em, no mínimo, 4.500 litros\" se traduz por volume ≤ 4.500.",
+   "certo": false,
+   "porque": "\"No mínimo\" é ≥: volume ≥ 4.500. O ≤ traduz \"no máximo\"."
+  }
+ ]
+}

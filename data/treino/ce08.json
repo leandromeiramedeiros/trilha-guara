@@ -1,0 +1,637 @@
+{
+ "id": "ce08",
+ "roteiros": [
+  {
+   "id": "ce08-r1",
+   "titulo": "Nome ou função da camada de impermeabilização",
+   "reconhecer": "O enunciado descreve o que a camada faz ou como é executada (moldada no local, demão de primer, filme sobre a manta) e pede o nome, ou dá o nome e pede a função.",
+   "passos": [
+    "Sublinhe o verbo da função: favorecer aderência, evitar aderência, absorver esforços, escoar a água.",
+    "Situe a camada: sob a manta, sobre ela ou logo abaixo do piso.",
+    "Associe: favorece aderência = imprimação; evita = separadora; esforços = proteção mecânica; escoar = drenante.",
+    "Na camada que veda, decida: moldada no local é membrana; pré-fabricada é manta.",
+    "Descarte os nomes parecidos: véu e tela são estruturantes; mástique é selante de juntas."
+   ],
+   "armadilha": "Trocar imprimação (favorece a aderência) por separadora (evita a aderência), ou chamar de manta a camada moldada na obra.",
+   "exemplo": "ce08-q2"
+  },
+  {
+   "id": "ce08-r2",
+   "titulo": "Prazos e medidas da impermeabilização",
+   "reconhecer": "Aparece regularização, substrato seco, caimento para o ralo, argamassa com hidrófugo ou reservatório, e o enunciado dá datas, distâncias ou dimensões.",
+   "passos": [
+    "Escreva o número que o caso pede: 7 dias, 1% de caimento (0,5% só em calha e área interna) ou 30 mm finais.",
+    "Desenhe a peça e liste as superfícies que recebem a camada.",
+    "Converta tudo para a mesma unidade antes de multiplicar: mm para m, m para cm.",
+    "Faça a conta e confira com o atalho: 1% de caimento dá 1 cm por metro."
+   ],
+   "armadilha": "Usar 15 mm (uma camada) no lugar dos 30 mm finais, 28 dias no lugar de 7, ou 0,5% de caimento em área externa.",
+   "exemplo": "ce08-q7"
+  },
+  {
+   "id": "ce08-r3",
+   "titulo": "Perfil laminado: sigla e reparo por solda",
+   "reconhecer": "Descreve a forma do perfil (abas paralelas ou inclinadas, mono ou duplamente simétrico) ou fala de defeito que não sai no esmerilhamento.",
+   "passos": [
+    "Olhe as abas: paralelas apontam W ou HP; inclinadas, I ou U.",
+    "Veja a simetria: monossimétrico de abas inclinadas é U; T cortado de um W é WT; L é cantoneira.",
+    "Em reparo por solda, escreva o limite: soma das áreas soldadas até 15% da área sob inspeção.",
+    "Multiplique 0,15 pela área dada e confira a vírgula."
+   ],
+   "armadilha": "Confundir o I padrão (abas inclinadas) com o W (abas paralelas), ou usar 1,5% no lugar de 15%.",
+   "exemplo": "ce08-q11"
+  },
+  {
+   "id": "ce08-r4",
+   "titulo": "Vergalhão: categoria e força de escoamento",
+   "reconhecer": "Cita CA-25, CA-50 ou CA-60 e dá a área da barra, ou pergunta barra × fio e o processo de fabricação.",
+   "passos": [
+    "Leia o número da categoria como f<sub>yk</sub> em kN/cm²: CA-50 = 50 kN/cm² = 500 MPa.",
+    "Veja se o enunciado pede valor característico (f<sub>yk</sub>) ou de cálculo (dividido por 1,15).",
+    "Multiplique f<sub>yk</sub> em kN/cm² pela área em cm²: a força sai em kN.",
+    "Em questão teórica, lembre: CA-25 e CA-50 são barras laminadas a quente; CA-60 é fio trefilado a frio."
+   ],
+   "armadilha": "Ler CA-50 como 50 MPa, ou dividir por 1,15 quando o enunciado pede a resistência característica.",
+   "exemplo": "ce08-q13"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "ce08-g1",
+   "q": "ce08-q7",
+   "roteiro": "ce08-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual espessura entra na conta do volume?",
+     "opcoes": [
+      "30 mm, a espessura final",
+      "15 mm, a espessura de cada camada"
+     ],
+     "correta": 0,
+     "dica": "O enunciado manda aplicar camadas sucessivas até a espessura final.",
+     "explica": "A argamassa com hidrófugo vai em camadas de 15 mm até 30 mm finais. O volume usa os 30 mm."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quais superfícies recebem a argamassa?",
+     "opcoes": [
+      "Fundo e quatro paredes",
+      "Só as quatro paredes",
+      "Fundo, paredes e tampa"
+     ],
+     "correta": 0,
+     "dica": "Releia: \"fundo e paredes internas\".",
+     "explica": "Fundo e paredes internas. A tampa não foi pedida."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a área do fundo?",
+     "valor": 12,
+     "unidade": "m²",
+     "dica": "Planta de 4 m × 3 m.",
+     "explica": "4 × 3 = 12 m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a área das quatro paredes?",
+     "valor": 28,
+     "unidade": "m²",
+     "dica": "Perímetro da planta × altura.",
+     "explica": "2 × (4 + 3) × 2 = 14 × 2 = 28 m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a área total a impermeabilizar?",
+     "valor": 40,
+     "unidade": "m²",
+     "dica": "Some fundo e paredes.",
+     "explica": "12 + 28 = 40 m²."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quanto valem 30 mm em metros?",
+     "opcoes": [
+      "0,03 m",
+      "0,3 m",
+      "0,003 m"
+     ],
+     "correta": 0,
+     "dica": "1 m tem 1000 mm.",
+     "explica": "30 ÷ 1000 = 0,03 m. Quem usa 0,3 m chega a 12,0 m³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o volume de argamassa?",
+     "valor": 1.2,
+     "unidade": "m³",
+     "dica": "Área total × espessura em metros.",
+     "explica": "40 × 0,03 = 1,20 m³."
+    }
+   ],
+   "fecho": "Espessura final de 30 mm × área de fundo e paredes (12 + 28 = 40 m²) = 1,20 m³. Erros típicos: só 15 mm (0,60), esquecer o fundo (0,84) ou incluir a tampa (1,56)."
+  },
+  {
+   "id": "ce08-g2",
+   "q": "ce08-q6",
+   "roteiro": "ce08-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual caimento mínimo vale para um terraço?",
+     "opcoes": [
+      "1%",
+      "0,5%",
+      "2%"
+     ],
+     "correta": 0,
+     "dica": "Terraço é área externa. O valor menor só vale em calhas e áreas internas.",
+     "explica": "A NBR 9575:2010 exige no mínimo 1% em direção aos ralos; 0,5% só em calhas e áreas internas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto são 6,0 m em centímetros?",
+     "valor": 600,
+     "unidade": "cm",
+     "dica": "A resposta é pedida em cm.",
+     "explica": "6,0 × 100 = 600 cm."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a diferença mínima de cota?",
+     "valor": 6,
+     "unidade": "cm",
+     "dica": "1% é dividir por 100.",
+     "explica": "0,01 × 600 = 6 cm. Atalho: 1 cm por metro."
+    }
+   ],
+   "fecho": "Caimento mínimo de 1% em área externa: 1% de 600 cm = 6 cm. Quem usa 0,5% marca 3 cm; quem usa 2% marca 12 cm, que é admissível, mas não é o mínimo."
+  },
+  {
+   "id": "ce08-g3",
+   "q": "ce08-q5",
+   "roteiro": "ce08-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "O primeiro dia em que a impermeabilização pode começar",
+      "A idade de referência do concreto da laje",
+      "Quantos dias dura a impermeabilização"
+     ],
+     "correta": 0,
+     "dica": "Leia a última frase: \"pode começar, no mínimo, no dia\".",
+     "explica": "Pede uma data: o dia mais cedo para iniciar a impermeabilização."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual idade mínima da regularização vale para sistema que exige substrato seco?",
+     "opcoes": [
+      "7 dias",
+      "28 dias",
+      "14 dias",
+      "3 dias"
+     ],
+     "correta": 0,
+     "dica": "É o número que a VUNESP cobrou em 2 provas.",
+     "explica": "NBR 9574:2008: idade mínima de 7 dias. 28 dias é a referência do concreto, outro critério."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "A regularização foi feita no dia 3. Em que dia completa a idade mínima?",
+     "valor": 10,
+     "unidade": "dia",
+     "dica": "Some o prazo ao dia da execução.",
+     "explica": "3 + 7 = 10."
+    }
+   ],
+   "fecho": "Substrato seco pede regularização com no mínimo 7 dias: 3 + 7 = dia 10. Quem soma 28 dias (idade do concreto) marca o dia 31."
+  },
+  {
+   "id": "ce08-g4",
+   "q": "ce08-q11",
+   "roteiro": "ce08-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é o limite da soma das áreas soldadas no reparo de perfil laminado?",
+     "opcoes": [
+      "15% da área sob inspeção",
+      "1,5% da área sob inspeção",
+      "30% da área sob inspeção"
+     ],
+     "correta": 0,
+     "dica": "É o número cobrado em 2022 na NBR 15980.",
+     "explica": "Defeito que não sai no esmerilhamento pode ser soldado se a soma das áreas soldadas não passar de 15% da área sob inspeção."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como escrever 15% como fator?",
+     "opcoes": [
+      "0,15",
+      "1,5",
+      "0,015"
+     ],
+     "correta": 0,
+     "dica": "Porcentagem é dividir por 100.",
+     "explica": "15 ÷ 100 = 0,15."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a área soldada máxima?",
+     "valor": 0.3,
+     "unidade": "m²",
+     "dica": "Fator × 2,0 m².",
+     "explica": "0,15 × 2,0 = 0,30 m². Atalho: 10% é 0,20 e 5% é 0,10."
+    }
+   ],
+   "fecho": "Limite da NBR 15980: 15% da área sob inspeção. 0,15 × 2,0 = 0,30 m². A vírgula no lugar errado (1,5%) leva a 0,03 m²."
+  },
+  {
+   "id": "ce08-g5",
+   "q": "ce08-q13",
+   "roteiro": "ce08-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual resistência o enunciado pede?",
+     "opcoes": [
+      "A característica, f<sub>yk</sub>",
+      "A de cálculo, f<sub>yk</sub> ÷ 1,15"
+     ],
+     "correta": 0,
+     "dica": "Procure a palavra \"característica\" no enunciado.",
+     "explica": "Pede a resistência característica de escoamento: não se divide por 1,15."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quanto vale o f<sub>yk</sub> do CA-50 em kN/cm²?",
+     "opcoes": [
+      "50 kN/cm²",
+      "5 kN/cm²",
+      "500 kN/cm²"
+     ],
+     "correta": 0,
+     "dica": "O número da categoria já está em kN/cm².",
+     "explica": "CA-50: 500 MPa = 500 N/mm² = 50 kN/cm²."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual relação dá a força?",
+     "opcoes": [
+      "F = f<sub>yk</sub> × A",
+      "F = f<sub>yk</sub> ÷ A",
+      "F = A ÷ f<sub>yk</sub>"
+     ],
+     "correta": 0,
+     "dica": "Tensão é força por área.",
+     "explica": "Tensão = força ÷ área, logo força = tensão × área."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a força de escoamento?",
+     "valor": 62.5,
+     "unidade": "kN",
+     "dica": "50 kN/cm² × 1,25 cm².",
+     "explica": "50 × 1,25 = 62,5 kN."
+    }
+   ],
+   "fecho": "CA-50 = 50 kN/cm²; F = 50 × 1,25 = 62,5 kN. Dividir por 1,15 dá a força de cálculo (54,3 kN), que não foi pedida; usar o CA-60 dá 75,0 kN."
+  },
+  {
+   "id": "ce08-g6",
+   "q": "ce08-q4",
+   "roteiro": "ce08-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "I. A camada drenante facilita o escoamento dos fluidos sobre a camada impermeável.",
+     "opcoes": [
+      "Certa",
+      "Errada: escoamento é função da separadora"
+     ],
+     "correta": 0,
+     "dica": "Drenar é escoar.",
+     "explica": "Certa: a drenante existe para facilitar o escoamento dos fluidos."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "II. A proteção térmica favorece a aderência da camada impermeável ao substrato.",
+     "opcoes": [
+      "Errada: favorecer a aderência é da imprimação",
+      "Certa"
+     ],
+     "correta": 0,
+     "dica": "Qual camada é o primer?",
+     "explica": "Errada: aderência é a imprimação. A proteção térmica reduz o gradiente de temperatura."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "III. A camada separadora evita a aderência de outros materiais sobre a camada impermeável.",
+     "opcoes": [
+      "Certa",
+      "Errada: a separadora favorece a aderência"
+     ],
+     "correta": 0,
+     "dica": "O nome já diz: separa.",
+     "explica": "Certa: a separadora impede, por exemplo, que a proteção mecânica grude na manta."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "IV. A proteção mecânica absorve e dissipa esforços estáticos ou dinâmicos sobre a camada impermeável.",
+     "opcoes": [
+      "Certa",
+      "Errada: isso é função do berço"
+     ],
+     "correta": 0,
+     "dica": "Qual camada recebe o tráfego e o piso?",
+     "explica": "Certa: é a definição de proteção mecânica. O berço protege contra agressões do substrato."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quais afirmações estão corretas?",
+     "opcoes": [
+      "I, III e IV, apenas.",
+      "III e IV, apenas.",
+      "I, II e III, apenas."
+     ],
+     "correta": 0,
+     "dica": "Só a II troca a função.",
+     "explica": "I, III e IV corretas; a II trocou a função da proteção térmica pela da imprimação."
+    }
+   ],
+   "fecho": "Julgue cada item pela função de cada camada: drenante escoa, separadora evita aderência, proteção mecânica absorve esforços. A II é a troca clássica: aderência é da imprimação."
+  },
+  {
+   "id": "ce08-g7",
+   "q": "ce08-q10",
+   "roteiro": "ce08-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O perfil tem abas de faces paralelas. Quais siglas sobram?",
+     "opcoes": [
+      "W ou HP",
+      "I padrão ou U",
+      "L ou WT"
+     ],
+     "correta": 0,
+     "dica": "Abas inclinadas são de I e U.",
+     "explica": "Abas paralelas: W (vigas e pilares) ou HP (estacas). I padrão e U têm abas inclinadas."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual alternativa é duplamente simétrica, mas tem abas inclinadas?",
+     "opcoes": [
+      "I padrão",
+      "U",
+      "WT"
+     ],
+     "correta": 0,
+     "dica": "O U tem um só eixo de simetria.",
+     "explica": "O I padrão é duplamente simétrico com abas inclinadas: é o distrator do candidato desatento."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é a designação do perfil?",
+     "opcoes": [
+      "W",
+      "I padrão",
+      "WT",
+      "U"
+     ],
+     "correta": 0,
+     "dica": "Seção I ou H, abas paralelas, alma mais fina que as abas.",
+     "explica": "Perfil W: I ou H duplamente simétrico, abas paralelas. WT é o T cortado de um W."
+    }
+   ],
+   "fecho": "Primeiro as abas (paralelas: W ou HP), depois a simetria e a forma. I ou H duplamente simétrico de abas paralelas é o W. O I padrão engana porque também é duplamente simétrico, mas tem abas inclinadas."
+  },
+  {
+   "id": "ce08-g8",
+   "q": "ce08-q2",
+   "roteiro": "ce08-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "A função da camada descrita",
+      "O nome da camada descrita"
+     ],
+     "correta": 0,
+     "dica": "Leia o fim: \"a função dessa camada é\".",
+     "explica": "Pede a função. Primeiro identifique a camada, depois a função."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Que camada é a solução asfáltica diluída aplicada sobre a regularização, antes da manta?",
+     "opcoes": [
+      "Imprimação",
+      "Camada separadora",
+      "Camada-berço"
+     ],
+     "correta": 0,
+     "dica": "É o primer, aplicado em demão única.",
+     "explica": "É a camada de imprimação (primer), colada na regularização."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é a função dessa camada?",
+     "opcoes": [
+      "favorecer a aderência da manta ao substrato",
+      "evitar a aderência da manta à proteção mecânica",
+      "absorver e dissipar os esforços sobre a manta"
+     ],
+     "correta": 0,
+     "dica": "Primer serve para \"colar\".",
+     "explica": "Imprimação favorece a aderência. Evitar aderência é a separadora; absorver esforços é a proteção mecânica."
+    }
+   ],
+   "fecho": "Identifique a camada (solução diluída antes da manta = imprimação) e associe a função: favorecer a aderência. O distrator clássico é o oposto, evitar aderência, que é da camada separadora."
+  }
+ ],
+ "vf": [
+  {
+   "id": "ce08-v1",
+   "afirmacao": "Na impermeabilização, a camada de imprimação tem a função de favorecer a aderência da camada impermeável ao substrato.",
+   "certo": true,
+   "porque": "Imprimação (primer) favorece a aderência da camada impermeável, conforme a NBR 9575:2010."
+  },
+  {
+   "id": "ce08-v2",
+   "afirmacao": "A camada separadora tem a função de favorecer a aderência da proteção mecânica à camada impermeável.",
+   "certo": false,
+   "porque": "A separadora evita a aderência de outros materiais à camada impermeável. Favorecer a aderência é função da imprimação."
+  },
+  {
+   "id": "ce08-v3",
+   "afirmacao": "A proteção mecânica absorve e dissipa os esforços estáticos e dinâmicos que atuariam sobre a camada impermeável.",
+   "certo": true,
+   "porque": "É a definição de proteção mecânica na NBR 9575:2010."
+  },
+  {
+   "id": "ce08-v4",
+   "afirmacao": "A proteção térmica tem a função de facilitar o escoamento da água que chega à camada impermeável.",
+   "certo": false,
+   "porque": "A proteção térmica reduz o gradiente de temperatura. Facilitar o escoamento é função da camada drenante."
+  },
+  {
+   "id": "ce08-v5",
+   "afirmacao": "Membrana é a camada impermeável flexível moldada no local, com ou sem estruturante.",
+   "certo": true,
+   "porque": "Membrana é moldada no local, com ou sem véu ou tela estruturante; a manta é pré-fabricada."
+  },
+  {
+   "id": "ce08-v6",
+   "afirmacao": "Manta é a camada impermeável moldada no local, com véu ou tela estruturante incorporado.",
+   "certo": false,
+   "porque": "A manta é produto pré-fabricado. A camada moldada no local, com ou sem estruturante, é a membrana."
+  },
+  {
+   "id": "ce08-v7",
+   "afirmacao": "O mástique é o reforço incorporado à membrana moldada no local para lhe dar resistência.",
+   "certo": false,
+   "porque": "O mástique é selante de juntas. O reforço incorporado à membrana é o véu ou a tela estruturante."
+  },
+  {
+   "id": "ce08-v8",
+   "afirmacao": "Para sistema de impermeabilização que exige substrato seco, a argamassa de regularização deve ter idade mínima de 7 dias.",
+   "certo": true,
+   "porque": "A NBR 9574:2008 pede idade mínima de 7 dias para sistemas que requerem substrato seco."
+  },
+  {
+   "id": "ce08-v9",
+   "afirmacao": "Antes de aplicar manta asfáltica, que exige substrato seco, deve-se aguardar que a regularização complete 28 dias.",
+   "certo": false,
+   "porque": "O mínimo é de 7 dias (NBR 9574:2008). 28 dias é a idade de referência do concreto, outro critério."
+  },
+  {
+   "id": "ce08-v10",
+   "afirmacao": "Em área externa, a argamassa de regularização é de cimento e areia no traço 1:3, com caimento mínimo de 1% para os ralos.",
+   "certo": true,
+   "porque": "Regularização: cimento e areia 1:3, caimento mínimo de 1% para os ralos; 0,5% só em calhas e áreas internas."
+  },
+  {
+   "id": "ce08-v11",
+   "afirmacao": "Em terraço externo, admite-se caimento mínimo de 0,5% da regularização em direção aos ralos.",
+   "certo": false,
+   "porque": "O mínimo é 1%. O caimento de 0,5% só é admitido em calhas e áreas internas."
+  },
+  {
+   "id": "ce08-v12",
+   "afirmacao": "A argamassa impermeável rígida com aditivo hidrófugo é aplicada em camadas sucessivas de 15 mm até 30 mm de espessura final.",
+   "certo": true,
+   "porque": "Camadas de 15 mm, até a espessura final de 30 mm (NBR 9574:2008)."
+  },
+  {
+   "id": "ce08-v13",
+   "afirmacao": "O sistema rígido de argamassa impermeável é o mais indicado para laje de cobertura exposta, pois acompanha as trincas.",
+   "certo": false,
+   "porque": "O sistema rígido não acompanha trincas: serve a subsolo e reservatório enterrado. Laje exposta e terraço pedem sistema flexível."
+  },
+  {
+   "id": "ce08-v14",
+   "afirmacao": "Sob pressão negativa, a água empurra a impermeabilização contra o substrato.",
+   "certo": false,
+   "porque": "Na pressão negativa a água atua no sentido inverso e tenta descolar a impermeabilização. Quem empurra contra a base é a pressão positiva."
+  },
+  {
+   "id": "ce08-v15",
+   "afirmacao": "O ensaio de estanqueidade com lâmina d'água, feito antes da proteção mecânica, dura no mínimo 72 horas.",
+   "certo": true,
+   "porque": "A NBR 9574:2008 pede no mínimo 72 h de lâmina d'água com os ralos vedados."
+  },
+  {
+   "id": "ce08-v16",
+   "afirmacao": "O perfil laminado U é monossimétrico, com as faces internas das abas inclinadas.",
+   "certo": true,
+   "porque": "Perfil U: monossimétrico, abas inclinadas (cerca de 16,67%), pela NBR 15980."
+  },
+  {
+   "id": "ce08-v17",
+   "afirmacao": "O perfil laminado W tem seção I ou H duplamente simétrica, com as faces das abas inclinadas.",
+   "certo": false,
+   "porque": "O W tem abas paralelas. Abas inclinadas são do I padrão e do U."
+  },
+  {
+   "id": "ce08-v18",
+   "afirmacao": "O perfil WT é obtido cortando-se ao meio um perfil U.",
+   "certo": false,
+   "porque": "O WT é o perfil T obtido pelo corte de um W."
+  },
+  {
+   "id": "ce08-v19",
+   "afirmacao": "Defeito de perfil laminado que não sai por esmerilhamento pode ser soldado se as áreas soldadas somarem até 15% da área inspecionada.",
+   "certo": true,
+   "porque": "NBR 15980: reparo por solda admitido se a soma das áreas soldadas não passar de 15% da área sob inspeção."
+  },
+  {
+   "id": "ce08-v20",
+   "afirmacao": "No aço CA-50, a resistência característica de escoamento vale 50 kN/cm², ou seja, 500 MPa.",
+   "certo": true,
+   "porque": "O número da categoria é o fyk em kN/cm²: 50 kN/cm² = 500 MPa."
+  },
+  {
+   "id": "ce08-v21",
+   "afirmacao": "O aço CA-50 tem resistência característica de escoamento de 50 MPa.",
+   "certo": false,
+   "porque": "O fyk do CA-50 é 50 kN/cm², ou seja, 500 MPa."
+  },
+  {
+   "id": "ce08-v22",
+   "afirmacao": "O CA-60 é barra laminada a quente, enquanto o CA-50 é fio trefilado a frio.",
+   "certo": false,
+   "porque": "É o contrário: CA-25 e CA-50 são barras laminadas a quente; o CA-60 é fio (até 10 mm) trefilado a frio."
+  },
+  {
+   "id": "ce08-v23",
+   "afirmacao": "Uma barra de CA-50 com 2 cm² de área atinge o início do escoamento sob tração de 100 kN.",
+   "certo": true,
+   "porque": "CA-50: 50 kN/cm² × 2 cm² = 100 kN."
+  },
+  {
+   "id": "ce08-v24",
+   "afirmacao": "Na galvanização, o zinco corrói antes do aço e o protege por sacrifício.",
+   "certo": true,
+   "porque": "O zinco é menos nobre que o ferro: num risco, ele se oxida e protege o aço exposto."
+  },
+  {
+   "id": "ce08-v25",
+   "afirmacao": "Ao secar, a madeira retrai mais na direção radial que na tangencial.",
+   "certo": false,
+   "porque": "A ordem é tangencial maior que radial, e a longitudinal é quase nula."
+  },
+  {
+   "id": "ce08-v26",
+   "afirmacao": "A NBR 7190-1:2022 adota 12% como umidade de referência das propriedades da madeira.",
+   "certo": true,
+   "porque": "A umidade de referência é 12%; resultados a outras umidades são corrigidos para 12%."
+  },
+  {
+   "id": "ce08-v27",
+   "afirmacao": "O vidro temperado pode ser cortado e furado na obra para se ajustar ao vão.",
+   "certo": false,
+   "porque": "Depois da têmpera o vidro não pode ser cortado, furado nem desbastado; esses trabalhos são feitos antes."
+  },
+  {
+   "id": "ce08-v28",
+   "afirmacao": "No vidro laminado, a película entre as lâminas retém os cacos quando a placa quebra.",
+   "certo": true,
+   "porque": "A película (PVB) do laminado segura os cacos; o temperado se desfaz em pedaços pequenos."
+  },
+  {
+   "id": "ce08-v29",
+   "afirmacao": "Pela NBR 7199:2025, o vidro aramado é vidro de segurança, ao lado do temperado e do laminado.",
+   "certo": false,
+   "porque": "A NBR 7199:2025 retirou o aramado da classe (era de segurança até a edição de 2016); hoje são de segurança o temperado e o laminado."
+  },
+  {
+   "id": "ce08-v30",
+   "afirmacao": "A saponificação da pintura é causada pela alcalinidade do reboco ainda fresco.",
+   "certo": true,
+   "porque": "A alcalinidade do reboco fresco reage com a resina da tinta. Sais levados pela umidade causam eflorescência."
+  }
+ ]
+}

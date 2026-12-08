@@ -1,0 +1,621 @@
+{
+ "id": "ce18",
+ "roteiros": [
+  {
+   "id": "ce18-r1",
+   "titulo": "Pressão num ponto da rede de água",
+   "reconhecer": "Dá pressão num ponto (ou nível do reservatório), desnível, metros de tubo, conexões com comprimento equivalente e perda unitária J. Pede a pressão em outro ponto.",
+   "passos": [
+    "Passe tudo para mca: kPa ÷ 10 = mca.",
+    "Marque o sentido: a água desce até o ponto (soma o desnível) ou sobe (subtrai).",
+    "Some os comprimentos equivalentes, multiplicando cada um pela quantidade de peças.",
+    "Calcule a perda: J × (L real + L equivalente).",
+    "Faça P final = P inicial ± desnível − perda e converta para a unidade pedida."
+   ],
+   "armadilha": "Usar só o comprimento real e esquecer as conexões; ou somar a perda, que sempre subtrai.",
+   "exemplo": "ce18-q2"
+  },
+  {
+   "id": "ce18-r2",
+   "titulo": "Vazão de recalque e área do tubo",
+   "reconhecer": "Dá apartamentos, pessoas, consumo por pessoa, horas de funcionamento da bomba e, às vezes, a velocidade. Pede vazão em L/s ou área da seção.",
+   "passos": [
+    "Calcule o consumo de UM dia: apartamentos × pessoas × litros por pessoa.",
+    "Divida esse volume (em m³) pelas horas de funcionamento da bomba: sai m³/h.",
+    "Divida m³/h por 3,6 para ter L/s.",
+    "Se pedir área: passe L/s para m³/s (÷ 1.000) e divida pela velocidade em m/s.",
+    "Converta m² para cm² multiplicando por 10.000."
+   ],
+   "armadilha": "Recalcar os dois dias da reserva, esquecer o ÷ 3,6 ou converter m² em cm² com × 1.000.",
+   "exemplo": "ce18-q4"
+  },
+  {
+   "id": "ce18-r3",
+   "titulo": "Conta curta com uma regra da norma",
+   "reconhecer": "Abrigo de gás (1/10 da planta), chuva no telhado (I × A ÷ 60), detectores de fumaça (81 m²) ou circuitos com limites dados no enunciado.",
+   "passos": [
+    "Leia a última frase: é o total ou é por abertura, por condutor, por circuito?",
+    "Escreva a regra antes dos números: fração, fórmula ou limite.",
+    "Calcule a área ou a vazão total.",
+    "Divida pelo número de partes que o enunciado pede.",
+    "Arredonde para cima quando o resultado for quantidade de peças."
+   ],
+   "armadilha": "Responder o total quando a pergunta é por abertura ou por condutor; o total costuma estar entre as alternativas.",
+   "exemplo": "ce18-q24"
+  },
+  {
+   "id": "ce18-r4",
+   "titulo": "Valores de norma: qual afirmação está certa",
+   "reconhecer": "Alternativas com números de norma (kPa, m/s, horas, DN, UHC, periodicidade) e o pedido de marcar a correta ou a errada.",
+   "passos": [
+    "Identifique a norma: água fria, esgoto, pluvial, gás ou incêndio.",
+    "Leia se o valor é mínimo ou máximo, dinâmico ou estático.",
+    "Confira a unidade: 1 mca = 10 kPa.",
+    "Compare com o número decorado e descarte o vizinho trocado.",
+    "Confira se a pergunta pede a correta ou a errada antes de marcar."
+   ],
+   "armadilha": "A banca troca um número por outro da mesma norma: 72 h por 6 h, semestral por anual, DN 40 por DN 50.",
+   "exemplo": "ce18-q7"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "ce18-g1",
+   "q": "ce18-q2",
+   "roteiro": "ce18-r1",
+   "passos": [
+    {
+     "tipo": "numero",
+     "pergunta": "A pressão em A é 150 kPa. Quanto isso vale em mca?",
+     "valor": 15,
+     "unidade": "mca",
+     "dica": "1 mca = 10 kPa.",
+     "explica": "150 ÷ 10 = 15 mca. Trabalhe em mca e só converta no fim."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "B fica 5,0 m acima de A. O que fazer com esse desnível?",
+     "opcoes": [
+      "Subtrair 5 mca",
+      "Somar 5 mca",
+      "Ignorar, só conta a perda"
+     ],
+     "correta": 0,
+     "dica": "Para subir, a água gasta pressão.",
+     "explica": "Subir subtrai, descer soma. Quem soma os 5 m chega em 190 kPa."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto somam os comprimentos equivalentes (2 cotovelos de 1,2 m, registro de 0,2 m e tê de 2,4 m)?",
+     "valor": 5,
+     "unidade": "m",
+     "dica": "Multiplique o cotovelo pela quantidade.",
+     "explica": "2 × 1,2 + 0,2 + 2,4 = 2,4 + 0,2 + 2,4 = 5,0 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a perda de carga no trecho, com J = 0,04 m/m?",
+     "valor": 1,
+     "unidade": "m",
+     "dica": "Use o comprimento total: real + equivalente.",
+     "explica": "L total = 20 + 5 = 25 m. Perda = 0,04 × 25 = 1,0 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a pressão em B, em kPa?",
+     "valor": 90,
+     "unidade": "kPa",
+     "dica": "Pressão inicial, menos subida, menos perda; depois × 10.",
+     "explica": "15 − 5 − 1 = 9 mca = 90 kPa."
+    }
+   ],
+   "fecho": "Converta para mca, subtraia a subida e a perda sobre o comprimento total (25 m): 15 − 5 − 1 = 9 mca = 90 kPa. Quem esquece as conexões marca 92 kPa."
+  },
+  {
+   "id": "ce18-g2",
+   "q": "ce18-q33",
+   "roteiro": "ce18-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "B está 4 m abaixo de A. O que acontece com a pressão por causa do desnível?",
+     "opcoes": [
+      "Soma 4 mca",
+      "Subtrai 4 mca",
+      "Não muda"
+     ],
+     "correta": 0,
+     "dica": "A água está descendo.",
+     "explica": "Descer soma pressão. Quem subtrai os 4 m chega em 8,6 mca."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o comprimento total do trecho (26 m de tubo e 4 m de conexões)?",
+     "valor": 30,
+     "unidade": "m",
+     "dica": "Real + equivalente.",
+     "explica": "26 + 4 = 30 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a perda de carga, com J = 0,08 m/m?",
+     "valor": 2.4,
+     "unidade": "m",
+     "dica": "J × comprimento total.",
+     "explica": "0,08 × 30 = 2,4 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a pressão dinâmica em B?",
+     "valor": 16.6,
+     "unidade": "mca",
+     "dica": "Pressão em A, mais o desnível, menos a perda.",
+     "explica": "15 + 4 − 2,4 = 16,6 mca."
+    }
+   ],
+   "fecho": "Desnível para baixo soma, atrito subtrai: 15 + 4 − 0,08 × 30 = 16,6 mca. Quem usa só os 26 m de tubo chega a 16,9; quem subtrai o desnível, a 8,6."
+  },
+  {
+   "id": "ce18-g3",
+   "q": "ce18-q13",
+   "roteiro": "ce18-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é o limite de pressão estática no ponto de utilização (NBR 5626:2020)?",
+     "opcoes": [
+      "40 mca (400 kPa)",
+      "0,5 mca (5 kPa)",
+      "4 mca (40 kPa)"
+     ],
+     "correta": 0,
+     "dica": "É um máximo com a água parada, não um mínimo.",
+     "explica": "Máximo estático: 400 kPa = 40 mca. Os 5 kPa são o mínimo dinâmico."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Com a água parada, qual é a pressão no piso do último pavimento?",
+     "valor": 4,
+     "unidade": "mca",
+     "dica": "Parada, a pressão é a altura de água acima do ponto.",
+     "explica": "O nível fica 4 m acima: 4 mca. Cada pavimento abaixo soma 3 m: 4 + 3k."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos pavimentos ABAIXO do último cabem no limite (4 + 3k ≤ 40)?",
+     "valor": 12,
+     "unidade": "pavimentos",
+     "dica": "Tire os 4 m do topo e divida o resto por 3.",
+     "explica": "3k ≤ 36, então k ≤ 12. O 12.º abaixo recebe 4 + 36 = 40 mca, no limite."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos pavimentos, contando o último, são abastecidos sem válvula redutora?",
+     "valor": 13,
+     "unidade": "pavimentos",
+     "dica": "Não esqueça o próprio último pavimento.",
+     "explica": "12 abaixo + o último = 13."
+    }
+   ],
+   "fecho": "Pressão estática = altura acima do ponto: 4 + 3k ≤ 40 dá k = 12, mais o último = 13 pavimentos. Quem esquece de contar o último marca 12."
+  },
+  {
+   "id": "ce18-g4",
+   "q": "ce18-q4",
+   "roteiro": "ce18-r2",
+   "passos": [
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o consumo de um dia (24 apartamentos, 5 pessoas, 150 L por pessoa), em m³?",
+     "valor": 18,
+     "unidade": "m³",
+     "dica": "Multiplique tudo e divida os litros por 1.000.",
+     "explica": "24 × 5 = 120 pessoas; 120 × 150 = 18.000 L = 18 m³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a vazão de recalque em m³/h, com 5 h de funcionamento?",
+     "valor": 3.6,
+     "unidade": "m³/h",
+     "dica": "Volume ÷ horas de funcionamento.",
+     "explica": "18 ÷ 5 = 3,6 m³/h."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "E em L/s?",
+     "valor": 1,
+     "unidade": "L/s",
+     "dica": "m³/h ÷ 3,6.",
+     "explica": "3,6 ÷ 3,6 = 1,0 L/s = 0,001 m³/s."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Área = vazão ÷ velocidade dá 0,001 m². Como passar para cm²?",
+     "opcoes": [
+      "Multiplicar por 10.000",
+      "Multiplicar por 1.000",
+      "Multiplicar por 100"
+     ],
+     "correta": 0,
+     "dica": "1 m = 100 cm, e a área tem duas dimensões.",
+     "explica": "1 m² = 100 × 100 = 10.000 cm². Com × 1.000 sairia 1,0 cm², um dos distratores."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a área da seção, em cm²?",
+     "valor": 10,
+     "unidade": "cm²",
+     "dica": "0,001 × 10.000.",
+     "explica": "0,001 m² × 10.000 = 10 cm²."
+    }
+   ],
+   "fecho": "Consumo de um dia (18 m³) ÷ 5 h = 3,6 m³/h = 1,0 L/s = 0,001 m³/s; ÷ 1,0 m/s = 0,001 m² = 10 cm². Quem recalca dois dias marca 20 cm²."
+  },
+  {
+   "id": "ce18-g5",
+   "q": "ce18-q36",
+   "roteiro": "ce18-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Que volume a bomba repõe por dia?",
+     "opcoes": [
+      "O consumo de um dia",
+      "Os dois dias da reserva",
+      "Metade do consumo diário"
+     ],
+     "correta": 0,
+     "dica": "Releia: a bomba deve repor o consumo diário.",
+     "explica": "A bomba repõe um dia. Os dois dias são só a capacidade dos reservatórios; usá-los leva a 4,0 L/s."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o consumo diário (45 apartamentos, 4 moradores, 200 L por pessoa), em m³?",
+     "valor": 36,
+     "unidade": "m³",
+     "dica": "Pessoas × litros, depois ÷ 1.000.",
+     "explica": "45 × 4 = 180 pessoas; 180 × 200 = 36.000 L = 36 m³."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Por quantas horas dividir esse volume?",
+     "opcoes": [
+      "5 h de funcionamento da bomba",
+      "6 h de reposição da norma",
+      "24 h do dia"
+     ],
+     "correta": 0,
+     "dica": "Use o tempo que o enunciado dá para a bomba.",
+     "explica": "A bomba funciona 5 h. Com 6 h sairia 1,7 L/s, outro distrator."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a vazão em m³/h?",
+     "valor": 7.2,
+     "unidade": "m³/h",
+     "dica": "36 ÷ 5.",
+     "explica": "36 ÷ 5 = 7,2 m³/h."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a vazão de recalque em L/s?",
+     "valor": 2,
+     "unidade": "L/s",
+     "dica": "m³/h ÷ 3,6.",
+     "explica": "7,2 ÷ 3,6 = 2,0 L/s."
+    }
+   ],
+   "fecho": "Um dia de consumo (36 m³) ÷ 5 h = 7,2 m³/h; ÷ 3,6 = 2,0 L/s. Quem para em m³/h marca 7,2; quem recalca os dois dias marca 4,0."
+  },
+  {
+   "id": "ce18-g6",
+   "q": "ce18-q24",
+   "roteiro": "ce18-r3",
+   "passos": [
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a área da planta do abrigo (150 cm × 60 cm), em cm²?",
+     "valor": 9000,
+     "unidade": "cm²",
+     "dica": "Fique em cm² para não errar conversão.",
+     "explica": "150 × 60 = 9.000 cm² (0,9 m²)."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Que fração da planta dá a área total de ventilação?",
+     "opcoes": [
+      "1/10",
+      "1/100",
+      "1/5"
+     ],
+     "correta": 0,
+     "dica": "É a regra do um décimo.",
+     "explica": "Ventilação total = área da planta ÷ 10. Com 1/100 sairia 90 cm²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a área total de ventilação, em cm²?",
+     "valor": 900,
+     "unidade": "cm²",
+     "dica": "Um décimo de 9.000.",
+     "explica": "9.000 ÷ 10 = 900 cm²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "A ventilação é dividida em duas aberturas iguais. Quanto mede cada uma?",
+     "valor": 450,
+     "unidade": "cm²",
+     "dica": "A pergunta é por abertura.",
+     "explica": "900 ÷ 2 = 450 cm²."
+    }
+   ],
+   "fecho": "Planta 9.000 cm², um décimo = 900 cm² no total, metade para cada abertura = 450 cm². O distrator é o total de 900 cm², de quem não divide pelas duas aberturas."
+  },
+  {
+   "id": "ce18-g7",
+   "q": "ce18-q19",
+   "roteiro": "ce18-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "A vazão de cada condutor vertical",
+      "A vazão total da cobertura",
+      "A intensidade de chuva"
+     ],
+     "correta": 0,
+     "dica": "Leia o fim do enunciado.",
+     "explica": "Pede a vazão de cada um dos 3 condutores, que recebem parcelas iguais."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual fórmula dá a vazão em L/min (NBR 10844)?",
+     "opcoes": [
+      "Q = I × A ÷ 60",
+      "Q = I × A",
+      "Q = I × A ÷ 3.600"
+     ],
+     "correta": 0,
+     "dica": "1 mm sobre 1 m² é 1 L; passe de hora para minuto.",
+     "explica": "I em mm/h, A em m²: I × A dá L/h; ÷ 60 dá L/min."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a vazão total da cobertura (150 mm/h, 600 m²)?",
+     "valor": 1500,
+     "unidade": "L/min",
+     "dica": "150 × 600 ÷ 60.",
+     "explica": "150 × 600 = 90.000; ÷ 60 = 1.500 L/min."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a vazão de cada condutor?",
+     "valor": 500,
+     "unidade": "L/min",
+     "dica": "Três condutores iguais.",
+     "explica": "1.500 ÷ 3 = 500 L/min."
+    }
+   ],
+   "fecho": "Q = I × A ÷ 60 = 150 × 600 ÷ 60 = 1.500 L/min no telhado; por condutor, ÷ 3 = 500 L/min. Quem para no total marca 1.500; quem esquece o ÷ 60 marca 30.000."
+  },
+  {
+   "id": "ce18-g8",
+   "q": "ce18-q46",
+   "roteiro": "ce18-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Há dois limites por circuito (12 A e 25 luminárias). Como usá-los?",
+     "opcoes": [
+      "Vale o mais restritivo",
+      "Vale o menos restritivo",
+      "Usa só o de luminárias"
+     ],
+     "correta": 0,
+     "dica": "Os dois têm de ser atendidos ao mesmo tempo.",
+     "explica": "Os dois valem juntos, então manda o que deixa menos luminárias por circuito."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Pelo limite de corrente, quantas luminárias de 0,8 A cabem num circuito?",
+     "valor": 15,
+     "unidade": "luminárias",
+     "dica": "12 A ÷ corrente de cada luminária.",
+     "explica": "12 ÷ 0,8 = 15 luminárias. É menos que 25, então o limite de corrente manda."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos circuitos, no mínimo, para as 60 luminárias?",
+     "valor": 4,
+     "unidade": "circuitos",
+     "dica": "Total ÷ luminárias por circuito, arredondando para cima.",
+     "explica": "60 ÷ 15 = 4. Conferência: 60 × 0,8 = 48 A; 48 ÷ 12 = 4."
+    }
+   ],
+   "fecho": "Corrente limita a 15 luminárias por circuito (12 ÷ 0,8), mais restritivo que 25; 60 ÷ 15 = 4 circuitos. Quem olha só o limite de 25 luminárias marca 3."
+  }
+ ],
+ "vf": [
+  {
+   "id": "ce18-v1",
+   "afirmacao": "Duas bombas iguais associadas em série somam a altura manométrica e mantêm a vazão de uma bomba.",
+   "certo": true,
+   "porque": "Em série a mesma vazão passa pelas duas e cada uma acrescenta sua altura. Em paralelo é o contrário: somam a vazão."
+  },
+  {
+   "id": "ce18-v2",
+   "afirmacao": "Duas bombas iguais associadas em paralelo somam a altura manométrica e mantêm a vazão de uma bomba.",
+   "certo": false,
+   "porque": "Em paralelo somam-se as vazões e a altura é a de uma bomba. Quem soma a altura é a ligação em série."
+  },
+  {
+   "id": "ce18-v3",
+   "afirmacao": "No cálculo da perda de carga, o comprimento equivalente das conexões é somado ao comprimento real do tubo.",
+   "certo": true,
+   "porque": "Perda = J × (L real + L equivalente). Cada conexão vale um trecho de tubo reto."
+  },
+  {
+   "id": "ce18-v4",
+   "afirmacao": "Se o ponto B está abaixo do ponto A, o desnível é subtraído da pressão de A no cálculo da pressão em B.",
+   "certo": false,
+   "porque": "Descer soma o desnível; subir subtrai. Só o atrito sempre subtrai: P final = P inicial ± desnível − J × L total."
+  },
+  {
+   "id": "ce18-v5",
+   "afirmacao": "Para converter uma vazão de m³/h para L/s, divide-se o valor por 3,6.",
+   "certo": true,
+   "porque": "1 m³/h = 1.000 L ÷ 3.600 s. Ex.: 14,4 m³/h ÷ 3,6 = 4 L/s."
+  },
+  {
+   "id": "ce18-v6",
+   "afirmacao": "Uma área de 0,002 m² corresponde a 2 cm², pois 1 m² equivale a 1.000 cm².",
+   "certo": false,
+   "porque": "1 m² = 100 × 100 = 10.000 cm². Logo 0,002 m² = 20 cm²."
+  },
+  {
+   "id": "ce18-v7",
+   "afirmacao": "Pela NBR 5626:2020, a pressão dinâmica mínima em qualquer ponto da rede predial de água é de 5 kPa.",
+   "certo": true,
+   "porque": "5 kPa (0,5 mca) é a mínima dinâmica em qualquer ponto da rede."
+  },
+  {
+   "id": "ce18-v8",
+   "afirmacao": "Pela NBR 5626:2020, a pressão estática nos pontos de utilização não deve superar 40 kPa.",
+   "certo": false,
+   "porque": "O limite é 400 kPa, que equivale a 40 mca. A troca de kPa por mca é pegadinha frequente."
+  },
+  {
+   "id": "ce18-v9",
+   "afirmacao": "Pela NBR 5626:2020, a velocidade da água nas tubulações não deve passar de 3 m/s.",
+   "certo": true,
+   "porque": "Velocidade máxima de 3 m/s; limitar a velocidade limita o golpe de aríete."
+  },
+  {
+   "id": "ce18-v10",
+   "afirmacao": "O ensaio de estanqueidade da tubulação de água fria é feito com o dobro da pressão de trabalho do trecho.",
+   "certo": false,
+   "porque": "O ensaio usa 1,5 vez a pressão de trabalho. Ex.: 300 kPa de trabalho, ensaio a 450 kPa."
+  },
+  {
+   "id": "ce18-v11",
+   "afirmacao": "Para ser considerado estanque, o reservatório cheio até o nível máximo não pode vazar por, no mínimo, 24 h.",
+   "certo": false,
+   "porque": "O prazo é de 72 h (três dias). As 6 h são o prazo para repor o consumo diário."
+  },
+  {
+   "id": "ce18-v12",
+   "afirmacao": "O abastecimento deve repor o consumo diário do reservatório em até 6 h.",
+   "certo": true,
+   "porque": "A NBR 5626:2020 fixa reposição do consumo diário em até 6 h."
+  },
+  {
+   "id": "ce18-v13",
+   "afirmacao": "A verificação dos dispositivos de proteção contra refluxo tem periodicidade máxima semestral.",
+   "certo": false,
+   "porque": "O dispositivo contra refluxo é verificado anualmente. Limpeza e estanqueidade do reservatório e estanqueidade das peças é que são semestrais."
+  },
+  {
+   "id": "ce18-v14",
+   "afirmacao": "A limpeza do reservatório de água potável deve ser feita com periodicidade máxima semestral.",
+   "certo": true,
+   "porque": "Limpeza do reservatório: 6 meses. Só o dispositivo contra refluxo é anual."
+  },
+  {
+   "id": "ce18-v15",
+   "afirmacao": "Pela NBR 8160:1999, o ramal de descarga mínimo é DN 50 no lavatório e DN 40 na pia de cozinha.",
+   "certo": false,
+   "porque": "Está invertido: DN 40 no lavatório e DN 50 na pia de cozinha, que lança gordura e restos de comida."
+  },
+  {
+   "id": "ce18-v16",
+   "afirmacao": "Uma caixa sifonada DN 100 atende a uma contribuição de até 6 UHC.",
+   "certo": true,
+   "porque": "Pela NBR 8160:1999: DN 100 até 6 UHC e DN 150 até 15 UHC. O critério é a soma das contribuições."
+  },
+  {
+   "id": "ce18-v17",
+   "afirmacao": "Pela NBR 8160:1999, a declividade mínima de um subcoletor DN 100 é de 2%.",
+   "certo": false,
+   "porque": "Para DN 100 ou maior, o mínimo é 1%. Os 2% valem para tubos até DN 75."
+  },
+  {
+   "id": "ce18-v18",
+   "afirmacao": "Pela NBR 10844:1989, a vazão de projeto em L/min é a intensidade (mm/h) vezes a área (m²) dividida por 60.",
+   "certo": true,
+   "porque": "Q = I × A ÷ 60. Ex.: 150 mm/h sobre 120 m² dá 300 L/min."
+  },
+  {
+   "id": "ce18-v19",
+   "afirmacao": "O condutor horizontal de águas pluviais de seção circular é dimensionado com lâmina d'água de metade do diâmetro.",
+   "certo": false,
+   "porque": "A lâmina é de 2/3 do diâmetro interno. Ex.: tubo de 150 mm, lâmina de 100 mm."
+  },
+  {
+   "id": "ce18-v20",
+   "afirmacao": "Em área com material combustível, a tensão de alimentação da iluminação de emergência é limitada a 30 Vcc.",
+   "certo": true,
+   "porque": "O limite cobrado pela banca é 30 Vcc (NBR 10898): tensão baixa para não dar choque em quem combate o fogo com água."
+  },
+  {
+   "id": "ce18-v21",
+   "afirmacao": "O tanque séptico trata o esgoto por sedimentação, flotação e digestão.",
+   "certo": true,
+   "porque": "Sólidos sedimentam (lodo), gorduras flotam (escuma) e parte da matéria orgânica é digerida. É tratamento primário."
+  },
+  {
+   "id": "ce18-v22",
+   "afirmacao": "O GLP é mais leve que o ar e, se vazar, tende a se dispersar junto ao teto.",
+   "certo": false,
+   "porque": "O GLP é mais pesado que o ar e se acumula embaixo. Quem é mais leve e sobe é o gás natural."
+  },
+  {
+   "id": "ce18-v23",
+   "afirmacao": "Pela NBR 15526, a pressão da rede de gás dentro da unidade habitacional é limitada a 7,5 kPa.",
+   "certo": true,
+   "porque": "Dentro da unidade habitacional: até 7,5 kPa. A pressão máxima de operação da rede interna é 150 kPa."
+  },
+  {
+   "id": "ce18-v24",
+   "afirmacao": "Pela NBR 15526, a perda de carga no trecho que alimenta diretamente um aparelho a gás pode chegar a 30% da pressão de operação.",
+   "certo": false,
+   "porque": "No trecho que alimenta diretamente um aparelho, a perda é de até 10% da pressão de operação."
+  },
+  {
+   "id": "ce18-v25",
+   "afirmacao": "As aberturas de ventilação do abrigo de medidores de gás devem somar, no mínimo, 1/10 da área da planta do abrigo.",
+   "certo": true,
+   "porque": "Ventilação = área da planta ÷ 10. Ex.: abrigo de 25 m² pede 2,5 m² de aberturas."
+  },
+  {
+   "id": "ce18-v26",
+   "afirmacao": "O ensaio de estanqueidade de uma instalação de gás em uso dura, no mínimo, 30 min após estabilizada a pressão.",
+   "certo": false,
+   "porque": "O ensaio em instalação em uso dura no mínimo 5 min, depois de estabilizada a pressão."
+  },
+  {
+   "id": "ce18-v27",
+   "afirmacao": "O fogo em metais pirofóricos é classificado como classe C.",
+   "certo": false,
+   "porque": "Metais pirofóricos são classe D. Classe C é equipamento elétrico energizado."
+  },
+  {
+   "id": "ce18-v28",
+   "afirmacao": "A espuma mecânica é inadequada para combater fogo em painel elétrico energizado, pois conduz eletricidade.",
+   "certo": true,
+   "porque": "A espuma contém água e conduz eletricidade. Em classe C usam-se gás carbônico ou pó, que não conduzem."
+  },
+  {
+   "id": "ce18-v29",
+   "afirmacao": "No Estado de São Paulo, o AVCB é emitido após a apresentação de documentos comprobatórios, sem vistoria técnica.",
+   "certo": false,
+   "porque": "O AVCB sai após vistoria técnica (V de vistoria). O CLCB é que sai após a apresentação de documentos."
+  },
+  {
+   "id": "ce18-v30",
+   "afirmacao": "Em teto plano, cada detector pontual de fumaça cobre uma área máxima de 81 m².",
+   "certo": true,
+   "porque": "Cobertura máxima de 81 m², o equivalente a um quadrado de 9 m × 9 m (NBR 17240)."
+  }
+ ]
+}

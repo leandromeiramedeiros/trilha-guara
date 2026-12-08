@@ -1,0 +1,681 @@
+{
+ "id": "ce19",
+ "roteiros": [
+  {
+   "id": "ce19-r1",
+   "titulo": "Potência de bomba ou turbina",
+   "reconhecer": "Bomba, recalque, elevatória ou turbina; dá vazão, altura (ou desnível e perdas) e rendimento; pede a potência em CV ou kW, ou a vazão com a potência dada.",
+   "passos": [
+    "Monte a altura manométrica: desnível + perda distribuída (J × comprimento) + perdas localizadas.",
+    "Converta a vazão: L/s ÷ 1.000 = m³/s.",
+    "Escolha a fórmula pela unidade pedida: em CV, 1.000 × Q × H ÷ 75; em kW, 10 × Q × H.",
+    "Aplique o rendimento: bomba divide por η; turbina multiplica por η.",
+    "Isole Q se a potência for dada: Q = P × 75 × η ÷ (1.000 × H)."
+   ],
+   "armadilha": "Pôr o rendimento do lado errado (bomba multiplica, turbina divide) ou usar só o desnível como altura manométrica.",
+   "exemplo": "ce19-q3"
+  },
+  {
+   "id": "ce19-r2",
+   "titulo": "Adutora ou rede por gravidade",
+   "reconhecer": "Reservatório e ponto da rede com cotas, ou dois reservatórios ligados por adutora; pede a pressão no ponto, a perda de carga unitária ou se atende a norma.",
+   "passos": [
+    "Desenhe o nível d'água no alto, o ponto embaixo, e escreva as cotas.",
+    "Calcule o desnível: cota do nível d'água − cota do ponto.",
+    "Desconte a perda de carga para ter a pressão dinâmica; sem descontar, é a estática.",
+    "Divida o desnível pelo comprimento para achar J, se a adutora liga dois reservatórios.",
+    "Converta (1 mca = 10 kPa) e compare com 100 kPa (mínima dinâmica) e 400 kPa (máxima estática)."
+   ],
+   "armadilha": "Somar a perda em vez de subtrair, dar a pressão estática quando se pede a dinâmica, ou esquecer de multiplicar mca por 10 para ter kPa.",
+   "exemplo": "ce19-q5"
+  },
+  {
+   "id": "ce19-r3",
+   "titulo": "Raio hidráulico: tubo ou canal",
+   "reconhecer": "Tubo circular cheio ou a meia seção, ou canal retangular com largura e lâmina; pede o raio hidráulico, às vezes para usar em Manning.",
+   "passos": [
+    "Escreva a definição: RH = área molhada ÷ perímetro molhado.",
+    "Responda D ÷ 4 direto se for tubo circular cheio ou a meia seção.",
+    "Calcule a área do canal retangular: largura × lâmina.",
+    "Some no perímetro só o que a água toca: fundo + duas paredes, sem a superfície livre.",
+    "Divida a área pelo perímetro e confira a unidade pedida (mm ou m)."
+   ],
+   "armadilha": "Marcar D ÷ 2 (o raio do círculo) na meia seção, ou somar a superfície livre ao perímetro molhado do canal.",
+   "exemplo": "ce19-q6"
+  },
+  {
+   "id": "ce19-r4",
+   "titulo": "Vazão média: volume ÷ tempo",
+   "reconhecer": "População e consumo por habitante (água ou esgoto), ou bacia com área, chuva anual e coeficiente de escoamento; pede vazão média ou máxima.",
+   "passos": [
+    "Converta antes: mm ÷ 1.000 = m; km² × 1.000.000 = m².",
+    "Calcule o volume do período: população × consumo num dia, ou chuva × área num ano.",
+    "Aplique a fração que vale: coeficiente de escoamento C da bacia, ou retorno 0,8 do esgoto.",
+    "Divida pelos segundos do período: 86.400 num dia; 31.536.000 num ano.",
+    "Multiplique pelo pico, se pedido: K1 = 1,2 até o reservatório; K1 × K2 = 1,8 na rede."
+   ],
+   "armadilha": "Esquecer o coeficiente (de escoamento ou de retorno), usar a parcela que não escoa, ou aplicar só K1 ou só K2 na vazão máxima.",
+   "exemplo": "ce19-q16"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "ce19-g1",
+   "q": "ce19-q3",
+   "roteiro": "ce19-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que entra na altura manométrica desta bomba?",
+     "opcoes": [
+      "Só o desnível de 30 m",
+      "Desnível + perda distribuída",
+      "Desnível + perda distribuída + perdas localizadas"
+     ],
+     "correta": 2,
+     "dica": "Some tudo o que a bomba precisa vencer.",
+     "explica": "Hm = desnível geométrico + perda distribuída + perdas localizadas. O desnível sozinho nunca é a altura manométrica."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Perda distribuída na adutora de 500 m, com J = 0,02 m/m?",
+     "valor": 10,
+     "unidade": "m",
+     "dica": "J em m/m vezes o comprimento em metros.",
+     "explica": "0,02 × 500 = 10 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Altura manométrica?",
+     "valor": 42,
+     "unidade": "m",
+     "dica": "Desnível + perda distribuída + localizadas.",
+     "explica": "30 + 10 + 2 = 42 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Vazão de 15 L/s em m³/s?",
+     "valor": 0.015,
+     "unidade": "m³/s",
+     "dica": "Divida por 1.000.",
+     "explica": "15 ÷ 1.000 = 0,015 m³/s."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Onde entra o rendimento de 70%?",
+     "opcoes": [
+      "Divide: 75 × 0,7 no denominador",
+      "Multiplica o numerador por 0,7",
+      "Não entra na conta"
+     ],
+     "correta": 0,
+     "dica": "O motor precisa dar mais energia do que a água recebe.",
+     "explica": "Bomba: o rendimento divide. Denominador 75 × 0,7 = 52,5."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Numerador: 1.000 × Q × Hm?",
+     "valor": 630,
+     "dica": "Use Q em m³/s e Hm em metros.",
+     "explica": "1.000 × 0,015 × 42 = 630."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Potência: 630 ÷ 52,5?",
+     "valor": 12,
+     "unidade": "CV",
+     "dica": "52,5 × 12 = ?",
+     "explica": "630 ÷ 52,5 = 12,0 CV."
+    }
+   ],
+   "fecho": "Hm = 30 + 10 + 2 = 42 m; P = 1.000 × 0,015 × 42 ÷ (75 × 0,7) = 12,0 CV. Esquecer as perdas localizadas dá 11,4; multiplicar pelo rendimento dá 5,9."
+  },
+  {
+   "id": "ce19-g2",
+   "q": "ce19-q2",
+   "roteiro": "ce19-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual máquina é, e para onde vai a energia?",
+     "opcoes": [
+      "Turbina: a água entrega energia ao eixo",
+      "Bomba: o motor entrega energia à água"
+     ],
+     "correta": 0,
+     "dica": "A central hidrelétrica gera ou consome energia?",
+     "explica": "Central hidrelétrica: turbina. A água entrega energia e parte se perde no caminho até o eixo."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Potência hidráulica disponível, γ × Q × H, em kW?",
+     "valor": 1000,
+     "unidade": "kW",
+     "dica": "10 kN/m³ × 2 m³/s × 50 m.",
+     "explica": "10 × 2 × 50 = 1.000 kW (kN·m/s = kW)."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como entra o rendimento de 90%?",
+     "opcoes": [
+      "Multiplica: 1.000 × 0,9",
+      "Divide: 1.000 ÷ 0,9",
+      "Multiplica duas vezes: 1.000 × 0,9 × 0,9"
+     ],
+     "correta": 0,
+     "dica": "O eixo recebe mais ou menos do que a água entrega?",
+     "explica": "Na turbina o rendimento multiplica: o eixo recebe menos do que a água entrega. Dividir é a conta de bomba."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Potência gerada?",
+     "valor": 900,
+     "unidade": "kW",
+     "dica": "1.000 × 0,9.",
+     "explica": "1.000 × 0,9 = 900 kW."
+    }
+   ],
+   "fecho": "Potência da água 10 × 2 × 50 = 1.000 kW; turbina multiplica pelo rendimento: 900 kW. Dividir por 0,9 (conta de bomba) dá 1.111 kW, o distrator mais cobrado."
+  },
+  {
+   "id": "ce19-g3",
+   "q": "ce19-q35",
+   "roteiro": "ce19-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão dá e o que pede?",
+     "opcoes": [
+      "Dá a potência; pede a vazão",
+      "Dá a vazão; pede a potência",
+      "Dá a potência; pede a altura manométrica"
+     ],
+     "correta": 0,
+     "dica": "Releia a última frase do enunciado.",
+     "explica": "O motor de 20 CV é dado; pede-se a vazão máxima. A pergunta foi deslocada."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Isolando Q em P = 1.000 · Q · H ÷ (75 · η):",
+     "opcoes": [
+      "Q = P · 75 · η ÷ (1.000 · H)",
+      "Q = P · 75 ÷ (1.000 · H · η)",
+      "Q = 1.000 · H ÷ (P · 75 · η)"
+     ],
+     "correta": 0,
+     "dica": "O que divide de um lado passa multiplicando para o outro.",
+     "explica": "75 · η estava dividindo: passa multiplicando P. 1.000 · H estava multiplicando: passa dividindo."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Numerador: 20 × 75 × 0,75?",
+     "valor": 1125,
+     "dica": "20 × 75 = 1.500; depois × 0,75.",
+     "explica": "20 × 75 × 0,75 = 1.125."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Q = 1.125 ÷ (1.000 × 25), em m³/s?",
+     "valor": 0.045,
+     "unidade": "m³/s",
+     "dica": "O denominador é 25.000.",
+     "explica": "1.125 ÷ 25.000 = 0,045 m³/s."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Vazão em L/s?",
+     "valor": 45,
+     "unidade": "L/s",
+     "dica": "Multiplique por 1.000.",
+     "explica": "0,045 × 1.000 = 45 L/s."
+    }
+   ],
+   "fecho": "Isole Q: 20 × 75 × 0,75 ÷ (1.000 × 25) = 0,045 m³/s = 45 L/s. Dividir pelo rendimento em vez de multiplicar dá 80 L/s; ignorá-lo dá 60 L/s."
+  },
+  {
+   "id": "ce19-g4",
+   "q": "ce19-q5",
+   "roteiro": "ce19-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Pede a pressão dinâmica. Como montar?",
+     "opcoes": [
+      "Desnível menos a perda de carga",
+      "Só o desnível",
+      "Desnível mais a perda de carga"
+     ],
+     "correta": 0,
+     "dica": "Dinâmica: a rede está funcionando e a água perde energia no caminho.",
+     "explica": "Com escoamento, a perda é descontada da carga disponível. Só o desnível é a pressão estática."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Desnível entre o nível d'água e o ponto?",
+     "valor": 40,
+     "unidade": "m",
+     "dica": "752 − 712.",
+     "explica": "752 − 712 = 40 m, ou 40 mca (pressão estática = 400 kPa)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Pressão dinâmica em mca?",
+     "valor": 31,
+     "unidade": "mca",
+     "dica": "Desconte os 9 m de perda.",
+     "explica": "40 − 9 = 31 mca."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como passar mca para kPa?",
+     "opcoes": [
+      "Multiplicar por 10",
+      "Dividir por 10",
+      "Multiplicar por 100"
+     ],
+     "correta": 0,
+     "dica": "10 mca = 100 kPa.",
+     "explica": "Cada metro de coluna de água vale 10 kPa (γ = 10 kN/m³)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Pressão dinâmica em kPa?",
+     "valor": 310,
+     "unidade": "kPa",
+     "dica": "31 × 10.",
+     "explica": "31 × 10 = 310 kPa, acima do mínimo de 100 kPa."
+    }
+   ],
+   "fecho": "Desnível 752 − 712 = 40 m; menos a perda de 9 m: 31 mca = 310 kPa. Não descontar a perda dá 400 kPa (estática); somar dá 490 kPa."
+  },
+  {
+   "id": "ce19-g5",
+   "q": "ce19-q7",
+   "roteiro": "ce19-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual a definição de raio hidráulico?",
+     "opcoes": [
+      "Área molhada ÷ perímetro molhado",
+      "A profundidade da água",
+      "Metade da largura do canal"
+     ],
+     "correta": 0,
+     "dica": "Não é o raio de nenhum círculo.",
+     "explica": "RH = área molhada ÷ perímetro molhado."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Área molhada (3,0 m de largura e lâmina de 1,0 m)?",
+     "valor": 3,
+     "unidade": "m²",
+     "dica": "Largura × lâmina.",
+     "explica": "3,0 × 1,0 = 3,0 m²."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "O que entra no perímetro molhado?",
+     "opcoes": [
+      "Fundo + duas paredes: 3 + 1 + 1",
+      "Fundo + paredes + superfície: 3 + 1 + 1 + 3",
+      "Fundo + uma parede: 3 + 1"
+     ],
+     "correta": 0,
+     "dica": "Só o que a água toca.",
+     "explica": "Fundo e duas paredes. A superfície livre não entra."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Perímetro molhado?",
+     "valor": 5,
+     "unidade": "m",
+     "dica": "3 + 1 + 1.",
+     "explica": "3,0 + 2 × 1,0 = 5,0 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Raio hidráulico?",
+     "valor": 0.6,
+     "unidade": "m",
+     "dica": "Área ÷ perímetro.",
+     "explica": "3,0 ÷ 5,0 = 0,60 m."
+    }
+   ],
+   "fecho": "A = 3 × 1 = 3 m²; P = 3 + 1 + 1 = 5 m; RH = 0,60 m. Somar a superfície livre dá 0,375 m; contar uma parede só dá 0,75 m."
+  },
+  {
+   "id": "ce19-g6",
+   "q": "ce19-q16",
+   "roteiro": "ce19-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual a montagem da vazão média anual?",
+     "opcoes": [
+      "Q = C × chuva × área ÷ segundos do ano",
+      "Q = chuva × área ÷ segundos do ano",
+      "Q = (1 − C) × chuva × área ÷ segundos do ano"
+     ],
+     "correta": 0,
+     "dica": "Só 30% da chuva chega ao rio.",
+     "explica": "O coeficiente de escoamento C = 0,3 é a fração da chuva que vira vazão. Usar 0,7 é tomar a parcela que não escoa."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Chuva anual de 1.500 mm em metros?",
+     "valor": 1.5,
+     "unidade": "m",
+     "dica": "Divida por 1.000.",
+     "explica": "1.500 ÷ 1.000 = 1,5 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Volume de chuva no ano, em milhões de m³ (área = 210 × 10⁶ m²)?",
+     "valor": 315,
+     "unidade": "milhões de m³",
+     "dica": "210 × 1,5.",
+     "explica": "210 × 10⁶ × 1,5 = 315 × 10⁶ m³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Volume que escoa, em milhões de m³?",
+     "valor": 94.5,
+     "unidade": "milhões de m³",
+     "dica": "Aplique C = 0,3.",
+     "explica": "0,3 × 315 = 94,5 milhões de m³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Vazão média: 94,5 × 10⁶ ÷ 3,15 × 10⁷?",
+     "valor": 3,
+     "unidade": "m³/s",
+     "dica": "Escreva 3,15 × 10⁷ como 31,5 × 10⁶.",
+     "explica": "94,5 ÷ 31,5 = 3,0 m³/s."
+    }
+   ],
+   "fecho": "Volume escoado 0,3 × 210 × 10⁶ × 1,5 = 94,5 × 10⁶ m³; ÷ 3,15 × 10⁷ s = 3,0 m³/s. Sem o coeficiente dá 10 m³/s; com a parcela que não escoa, 7,0 m³/s."
+  },
+  {
+   "id": "ce19-g7",
+   "q": "ce19-q28",
+   "roteiro": "ce19-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Quais coeficientes entram na vazão máxima de esgoto?",
+     "opcoes": [
+      "Retorno 0,8 × K1 × K2",
+      "Retorno 0,8 × K1",
+      "K1 × K2, sem o retorno"
+     ],
+     "correta": 0,
+     "dica": "Esgoto vem da água; máxima pede o pico do dia e o da hora.",
+     "explica": "Só 80% da água vira esgoto; na rede, a máxima usa o produto K1 × K2 = 1,2 × 1,5 = 1,8."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Consumo de água por dia, em litros?",
+     "valor": 4320000,
+     "unidade": "L/dia",
+     "dica": "Habitantes × consumo por habitante.",
+     "explica": "21.600 × 200 = 4.320.000 L/dia."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Vazão média de água?",
+     "valor": 50,
+     "unidade": "L/s",
+     "dica": "Um dia tem 86.400 s.",
+     "explica": "4.320.000 ÷ 86.400 = 50 L/s."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Vazão média de esgoto?",
+     "valor": 40,
+     "unidade": "L/s",
+     "dica": "Aplique o coeficiente de retorno.",
+     "explica": "50 × 0,8 = 40 L/s."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Vazão máxima de esgoto?",
+     "valor": 72,
+     "unidade": "L/s",
+     "dica": "40 × 1,2 × 1,5.",
+     "explica": "40 × 1,8 = 72 L/s."
+    }
+   ],
+   "fecho": "Água média 21.600 × 200 ÷ 86.400 = 50 L/s; esgoto 50 × 0,8 = 40 L/s; máxima 40 × 1,2 × 1,5 = 72 L/s. Só K1 dá 48; só K2 dá 60; sem retorno, 90."
+  },
+  {
+   "id": "ce19-g8",
+   "q": "ce19-q13",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Como é o diagrama de pressão da água na parede vertical?",
+     "opcoes": [
+      "Triângulo: zero na superfície, γ · h no fundo",
+      "Retângulo: γ · h em toda a altura",
+      "Triângulo: máximo na superfície, zero no fundo"
+     ],
+     "correta": 0,
+     "dica": "Stevin: p = γ · h, e h é a profundidade.",
+     "explica": "A pressão cresce com a profundidade: zero na superfície, γ · h no fundo. O diagrama é um triângulo."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Pressão no fundo?",
+     "valor": 60,
+     "unidade": "kPa",
+     "dica": "10 kN/m³ × 6 m.",
+     "explica": "10 × 6 = 60 kPa."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Empuxo por metro: área do triângulo, γ · h² ÷ 2?",
+     "valor": 180,
+     "unidade": "kN/m",
+     "dica": "Base 60, altura 6, e não esqueça o ÷ 2.",
+     "explica": "60 × 6 ÷ 2 = 180 kN/m (ou 10 × 36 ÷ 2)."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Empuxo e posição:",
+     "opcoes": [
+      "180 kN/m, aplicado a 2,0 m do fundo",
+      "180 kN/m, aplicado a 4,0 m do fundo",
+      "180 kN/m, aplicado a 3,0 m do fundo"
+     ],
+     "correta": 0,
+     "dica": "Centroide do triângulo: um terço da altura, a partir da base mais larga.",
+     "explica": "A resultante passa a h/3 do fundo: 6 ÷ 3 = 2,0 m. 4,0 m é 2h/3 medido do fundo; 3,0 m supõe pressão uniforme."
+    }
+   ],
+   "fecho": "p no fundo = 60 kPa; E = 60 × 6 ÷ 2 = 180 kN/m, a 6 ÷ 3 = 2,0 m do fundo. Esquecer o ÷ 2 dá 360 kN/m; confundir a pressão com a força dá 60."
+  }
+ ],
+ "vf": [
+  {
+   "id": "ce19-v1",
+   "afirmacao": "Na rede coletora de esgoto, a lâmina d'água máxima para a vazão final é de 75% do diâmetro.",
+   "certo": true,
+   "porque": "NBR 9649:1986: lâmina máxima de 75% do diâmetro, para a vazão final. DN 200 → 150 mm."
+  },
+  {
+   "id": "ce19-v2",
+   "afirmacao": "Num coletor de esgoto DN 200, a lâmina máxima para a vazão final é de 133 mm, ou seja, 2/3 do diâmetro.",
+   "certo": false,
+   "porque": "São 75% de D: 0,75 × 200 = 150 mm. Os 2/3 são da água pluvial predial (NBR 10844)."
+  },
+  {
+   "id": "ce19-v3",
+   "afirmacao": "Quando a velocidade final supera a velocidade crítica, a lâmina máxima do coletor de esgoto pode passar de 75% do diâmetro.",
+   "certo": false,
+   "porque": "É o contrário: o ar arrastado precisa de espaço, e a lâmina máxima fica menor que 75% do diâmetro."
+  },
+  {
+   "id": "ce19-v4",
+   "afirmacao": "Na rede coletora de esgoto, a vazão mínima de cálculo é de 1,5 L/s e o diâmetro mínimo é DN 150.",
+   "certo": false,
+   "porque": "O diâmetro mínimo da NBR 9649:1986 é DN 100. DN 150 é exigência de algumas companhias de saneamento, não da norma."
+  },
+  {
+   "id": "ce19-v5",
+   "afirmacao": "A declividade máxima de um coletor de esgoto é a que produz velocidade final de 5 m/s.",
+   "certo": true,
+   "porque": "NBR 9649:1986: a velocidade final máxima de 5 m/s limita a declividade máxima."
+  },
+  {
+   "id": "ce19-v6",
+   "afirmacao": "Na rede de distribuição de água, a pressão estática máxima é de 400 kPa e a pressão dinâmica mínima é de 150 kPa.",
+   "certo": false,
+   "porque": "A dinâmica mínima é de 100 kPa; a estática máxima, de 400 kPa (NBR 12218:2017)."
+  },
+  {
+   "id": "ce19-v7",
+   "afirmacao": "Em topografia acidentada, a norma de redes de distribuição de água admite pressão estática de até 500 kPa.",
+   "certo": true,
+   "porque": "NBR 12218:2017: estática máxima de 400 kPa, admitindo-se até 500 kPa em topografia acidentada."
+  },
+  {
+   "id": "ce19-v8",
+   "afirmacao": "Na rede de distribuição de água, a velocidade máxima é a que corresponde a uma perda de carga de até 10 m/km.",
+   "certo": true,
+   "porque": "É o critério de velocidade máxima da NBR 12218:2017 pelo gabarito VUNESP: perda de carga de até 10 m/km."
+  },
+  {
+   "id": "ce19-v9",
+   "afirmacao": "Um ponto de rede 60 m abaixo do nível máximo do reservatório tem pressão estática de 60 kPa, abaixo do teto de 400 kPa.",
+   "certo": false,
+   "porque": "60 m de coluna de água valem 600 kPa (10 mca = 100 kPa): supera o teto de 400 kPa."
+  },
+  {
+   "id": "ce19-v10",
+   "afirmacao": "Na vazão de projeto da adutora, que leva água até o reservatório, aplica-se o coeficiente K1 = 1,2, sem o K2.",
+   "certo": true,
+   "porque": "O reservatório absorve a variação das horas. K2 = 1,5 entra na rede de distribuição, junto com K1."
+  },
+  {
+   "id": "ce19-v11",
+   "afirmacao": "A vazão média de esgoto de uma cidade é a vazão média de água multiplicada por K1 = 1,2.",
+   "certo": false,
+   "porque": "Esgoto médio = água média × coeficiente de retorno 0,8: só parte da água volta para a rede."
+  },
+  {
+   "id": "ce19-v12",
+   "afirmacao": "Na potência de bomba, o rendimento fica no denominador: P (CV) = 1.000 × Q × H ÷ (75 × η), com Q em m³/s.",
+   "certo": true,
+   "porque": "Na bomba o rendimento divide: o motor precisa dar mais energia do que a água recebe."
+  },
+  {
+   "id": "ce19-v13",
+   "afirmacao": "Uma turbina que recebe 200 CV de potência da água, com rendimento de 80%, entrega 250 CV no eixo.",
+   "certo": false,
+   "porque": "Na turbina o rendimento multiplica: 200 × 0,8 = 160 CV. Os 250 CV saem da conta de bomba (÷ 0,8)."
+  },
+  {
+   "id": "ce19-v14",
+   "afirmacao": "A altura manométrica de um recalque é igual ao desnível geométrico entre a sucção e o reservatório.",
+   "certo": false,
+   "porque": "Altura manométrica = desnível geométrico + perda de carga distribuída + perdas localizadas."
+  },
+  {
+   "id": "ce19-v15",
+   "afirmacao": "Bombas associadas em série recalcam a mesma vazão e somam as alturas manométricas.",
+   "certo": true,
+   "porque": "Série: a água passa por uma bomba e depois pela outra; somam as alturas. Paralelo: somam as vazões."
+  },
+  {
+   "id": "ce19-v16",
+   "afirmacao": "Ao dobrar a rotação de uma bomba, a vazão dobra e a altura manométrica também dobra.",
+   "certo": false,
+   "porque": "Altura ∝ n²: dobrar a rotação multiplica a altura por 4. Vazão × 2; potência × 8."
+  },
+  {
+   "id": "ce19-v17",
+   "afirmacao": "Uma adutora de 4 km que liga dois reservatórios com 20 m de desnível entre os níveis d'água tem perda de carga unitária de 5 m/km.",
+   "certo": true,
+   "porque": "Entre dois reservatórios, todo o desnível vira perda: J = 20 ÷ 4 = 5 m/km."
+  },
+  {
+   "id": "ce19-v18",
+   "afirmacao": "O raio hidráulico de um tubo circular escoando a meia seção é igual a D ÷ 2.",
+   "certo": false,
+   "porque": "Área e perímetro molhado caem pela metade: RH = D ÷ 4, como no tubo cheio. D ÷ 2 é o raio do círculo."
+  },
+  {
+   "id": "ce19-v19",
+   "afirmacao": "No perímetro molhado de um canal retangular entram o fundo, as duas paredes e a superfície livre.",
+   "certo": false,
+   "porque": "A superfície livre não entra: canal de 4 m por 2 m tem perímetro 4 + 2 + 2 = 8 m e RH = 8 ÷ 8 = 1 m."
+  },
+  {
+   "id": "ce19-v20",
+   "afirmacao": "No ressalto hidráulico, o escoamento passa do regime torrencial para o fluvial, com dissipação de energia.",
+   "certo": true,
+   "porque": "Ressalto: passagem brusca do torrencial (Froude maior que 1) para o fluvial (Froude menor que 1), com perda de energia."
+  },
+  {
+   "id": "ce19-v21",
+   "afirmacao": "Um manômetro instalado 25 m abaixo do nível d'água de um reservatório parado indica 250 kPa.",
+   "certo": true,
+   "porque": "p = γ · h = 10 × 25 = 250 kPa, ou 25 mca, ou 0,25 MPa."
+  },
+  {
+   "id": "ce19-v22",
+   "afirmacao": "O empuxo da água numa parede vertical com 6 m de lâmina vale 360 kN por metro de largura (γ = 10 kN/m³).",
+   "certo": false,
+   "porque": "E = γ · h² ÷ 2 = 10 × 36 ÷ 2 = 180 kN/m. Sem o ÷ 2, o resultado dobra."
+  },
+  {
+   "id": "ce19-v23",
+   "afirmacao": "O empuxo hidrostático numa parede vertical atua a um terço da altura, medido a partir da superfície da água.",
+   "certo": false,
+   "porque": "Atua a h/3 do fundo, no centroide do triângulo de pressões. Com h = 6 m, a 2 m do fundo."
+  },
+  {
+   "id": "ce19-v24",
+   "afirmacao": "No hidrograma de uma cheia, o tempo de base é a duração do escoamento superficial direto.",
+   "certo": true,
+   "porque": "Tempo de base: do início ao fim do escoamento superficial, a largura do hidrograma."
+  },
+  {
+   "id": "ce19-v25",
+   "afirmacao": "Tempo de concentração, tempo de pico e período de retorno são tempos característicos do hidrograma.",
+   "certo": false,
+   "porque": "Período de retorno (recorrência) é estatística de cheias, não tempo do hidrograma. Os tempos são concentração, pico, retardo e base."
+  },
+  {
+   "id": "ce19-v26",
+   "afirmacao": "A probabilidade de a cheia de período de retorno de 10 anos ocorrer em um ano qualquer é de 10%.",
+   "certo": true,
+   "porque": "Probabilidade anual = 1 ÷ período de retorno = 1 ÷ 10 = 0,1."
+  },
+  {
+   "id": "ce19-v27",
+   "afirmacao": "Zoneamento que restringe a ocupação de áreas inundáveis é medida não estrutural de drenagem urbana.",
+   "certo": true,
+   "porque": "Medida não estrutural não exige obra: atua sobre a ocupação do solo. Reservatórios e canalizações são estruturais."
+  },
+  {
+   "id": "ce19-v28",
+   "afirmacao": "No sistema separador absoluto, adotado no Brasil, esgoto sanitário e água de chuva correm em redes diferentes.",
+   "certo": true,
+   "porque": "Separador absoluto: uma rede para o esgoto e outra para a drenagem pluvial."
+  },
+  {
+   "id": "ce19-v29",
+   "afirmacao": "Pela Lei 6.766/1979, o lote mínimo tem 125 m² e frente mínima de 5 m.",
+   "certo": true,
+   "porque": "Lei 6.766/1979, art. 4º, II: lote mínimo de 125 m² com frente de 5 m."
+  },
+  {
+   "id": "ce19-v30",
+   "afirmacao": "Na vala com redes de água e de esgoto, a rede de esgoto deve ficar acima da rede de água.",
+   "certo": false,
+   "porque": "A água fica por cima. Gabarito VUNESP: 1,00 m na horizontal e 0,20 m na vertical."
+  }
+ ]
+}

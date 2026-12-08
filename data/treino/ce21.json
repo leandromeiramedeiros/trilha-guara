@@ -1,0 +1,684 @@
+{
+ "id": "ce21",
+ "roteiros": [
+  {
+   "id": "ce21-r1",
+   "titulo": "Rumo ↔ azimute",
+   "reconhecer": "Dá um rumo com quadrante (ex.: 27°35' SE) e pede o azimute, ou dá o azimute e pede o rumo. Às vezes o ângulo vem num croqui.",
+   "passos": [
+    "Desenhe a cruz N–S–E–W e marque o alinhamento no quadrante dado.",
+    "Confira de onde parte o ângulo: se parte do Leste ou do Oeste, o rumo é 90° menos ele.",
+    "Escolha a regra: NE Az = R; SE Az = 180° − R; SW Az = 180° + R; NW Az = 360° − R.",
+    "Com minutos, troque 1° por 60' antes de subtrair: 180° = 179°60'.",
+    "Elimine as alternativas fora da faixa: NE 0° a 90°; SE 90° a 180°; SW 180° a 270°; NW 270° a 360°."
+   ],
+   "armadilha": "Somar 180° no quadrante SE (essa é a regra do SW) ou usar como rumo o ângulo que o croqui mede a partir da linha Leste–Oeste.",
+   "exemplo": "ce21-q1"
+  },
+  {
+   "id": "ce21-r2",
+   "titulo": "Azimute na poligonal e contra-azimute",
+   "reconhecer": "Dá o azimute (ou rumo) de um lado e a deflexão ou o ângulo interno no vértice, ou pede o sentido de volta (BA). Pede azimute ou rumo do outro lado.",
+   "passos": [
+    "Converta o dado para azimute, se vier em rumo.",
+    "Se vier ângulo interno, ache a deflexão: 180° − ângulo interno.",
+    "Some a deflexão à direita; subtraia a deflexão à esquerda.",
+    "Para o sentido de volta, faça Az ± 180° e mantenha o resultado entre 0° e 360°.",
+    "Se a questão pedir rumo, ache o quadrante pela faixa do azimute e converta."
+   ],
+   "armadilha": "Somar a deflexão à esquerda, ou tratar a deflexão como ângulo interno (fazendo 180° − deflexão sem necessidade).",
+   "exemplo": "ce21-q5"
+  },
+  {
+   "id": "ce21-r3",
+   "titulo": "Área por coordenadas (Gauss)",
+   "reconhecer": "Dá só as coordenadas (x; y ou E; N) dos vértices de um lote, quase sempre 4, e pede a área. Nenhuma medida de lado.",
+   "passos": [
+    "Liste os vértices na ordem do contorno e repita o primeiro no fim.",
+    "Some os produtos ↘︎: x de cada linha × y da linha de baixo.",
+    "Some os produtos ↙︎: y de cada linha × x da linha de baixo.",
+    "Subtraia as duas somas e divida por 2; se der negativo, use o valor positivo.",
+    "Confira: a área tem de ser menor que a do retângulo que envolve o lote."
+   ],
+   "armadilha": "Esquecer o ÷ 2 (a alternativa com o dobro da área está lá esperando) ou não repetir o primeiro vértice no fim da lista.",
+   "exemplo": "ce21-q8"
+  },
+  {
+   "id": "ce21-r4",
+   "titulo": "Declividade e distância horizontal",
+   "reconhecer": "Dá cotas ou equidistância de curvas de nível, uma declividade em % ou uma distância, e às vezes a escala da planta. Pede distância horizontal ou declividade.",
+   "passos": [
+    "Ache o desnível: diferença das cotas (entre curvas vizinhas, é a equidistância).",
+    "Veja se alguma distância foi medida no papel; só nesse caso use a escala: real = papel × M.",
+    "Passe a porcentagem para decimal: 5% = 0,05.",
+    "Aplique declividade = desnível ÷ distância horizontal, ou distância = desnível ÷ declividade.",
+    "Confira: declividade × distância horizontal tem de dar o desnível."
+   ],
+   "armadilha": "Usar a escala quando ela é dado supérfluo, ou multiplicar o desnível pela declividade em vez de dividir.",
+   "exemplo": "ce21-q12"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "ce21-g1",
+   "q": "ce21-q1",
+   "roteiro": "ce21-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O rumo é 27°35' SE. Em que faixa fica o azimute de um alinhamento do quadrante SE?",
+     "opcoes": [
+      "Entre 90° e 180°",
+      "Entre 180° e 270°",
+      "Entre 0° e 90°",
+      "Entre 270° e 360°"
+     ],
+     "correta": 0,
+     "dica": "SE fica entre o Leste e o Sul. Quanto vale o azimute do Leste? E do Sul?",
+     "explica": "Leste = 90° e Sul = 180°. Qualquer alinhamento SE tem azimute entre 90° e 180°. Isso já elimina alternativas."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual regra transforma o rumo SE em azimute?",
+     "opcoes": [
+      "Az = 180° − R",
+      "Az = 180° + R",
+      "Az = R",
+      "Az = 360° − R"
+     ],
+     "correta": 0,
+     "dica": "O rumo SE sai do Sul (180°) e abre para o Leste, voltando no sentido anti-horário.",
+     "explica": "SE: Az = 180° − R. Somar 180° é a regra do SW; Az = R vale só no NE; 360° − R é a do NW."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Para tirar 27°35' de 180°, como você escreve o 180°?",
+     "opcoes": [
+      "179°60'",
+      "179°100'",
+      "180°60'"
+     ],
+     "correta": 0,
+     "dica": "1 grau tem quantos minutos?",
+     "explica": "1° = 60'. Pegue 1° emprestado: 180° = 179°60'."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto dá a parte dos minutos: 60' − 35'?",
+     "valor": 25,
+     "unidade": "'",
+     "dica": "Só os minutos agora.",
+     "explica": "60' − 35' = 25'."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto dá a parte dos graus: 179° − 27°?",
+     "valor": 152,
+     "unidade": "°",
+     "dica": "Use o 179°, não o 180°: um grau já virou minutos.",
+     "explica": "179° − 27° = 152°."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é o azimute do alinhamento?",
+     "opcoes": [
+      "152°25'",
+      "207°35'",
+      "117°35'",
+      "332°25'"
+     ],
+     "correta": 0,
+     "dica": "Junte graus e minutos e confira a faixa do SE.",
+     "explica": "152°25', entre 90° e 180°. 207°35' somou 180°; 117°35' somou 90°; 332°25' fez 360° − R."
+    }
+   ],
+   "fecho": "SE: Az = 180° − R = 179°60' − 27°35' = 152°25'. O erro clássico é somar 180° (regra do SW) e marcar 207°35'."
+  },
+  {
+   "id": "ce21-g2",
+   "q": "ce21-q3",
+   "roteiro": "ce21-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O croqui dá 25° entre AB e a direção Oeste. Esse ângulo já é o rumo?",
+     "opcoes": [
+      "Não: rumo parte da linha Norte–Sul",
+      "Sim: rumo SW parte do Oeste"
+     ],
+     "correta": 0,
+     "dica": "Rumo é o menor ângulo até qual linha?",
+     "explica": "Rumo se mede a partir do Norte ou do Sul. Os 25° foram medidos do Oeste, então é preciso converter."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o rumo de AB, em graus, medido a partir do Sul?",
+     "valor": 65,
+     "unidade": "°",
+     "dica": "Entre o Sul e o Oeste há 90°.",
+     "explica": "90° − 25° = 65°. Rumo: 65° SW."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Rumo 65° SW: qual regra dá o azimute?",
+     "opcoes": [
+      "Az = 180° + R",
+      "Az = 180° − R",
+      "Az = 360° − R",
+      "Az = R"
+     ],
+     "correta": 0,
+     "dica": "SW sai do Sul (180°) e abre para o Oeste, no sentido horário.",
+     "explica": "SW: Az = 180° + R. Subtrair é a regra do SE; 360° − R é a do NW."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o azimute de AB?",
+     "valor": 245,
+     "unidade": "°",
+     "dica": "Some e confira se caiu entre 180° e 270°.",
+     "explica": "180° + 65° = 245°, dentro da faixa do SW."
+    }
+   ],
+   "fecho": "Converta o ângulo do croqui em rumo (90° − 25° = 65° SW) e aplique Az = 180° + R = 245°. Quem usa os 25° direto marca 205°."
+  },
+  {
+   "id": "ce21-g3",
+   "q": "ce21-q4",
+   "roteiro": "ce21-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O azimute dado é o de AB (312°15'). O que a questão pede?",
+     "opcoes": [
+      "O rumo de BA, de B para A",
+      "O rumo de AB",
+      "O azimute de BA"
+     ],
+     "correta": 0,
+     "dica": "Releia a última frase do enunciado.",
+     "explica": "Pede o rumo do sentido de volta, BA. Primeiro ache o azimute de BA e depois converta para rumo."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como achar o azimute de BA?",
+     "opcoes": [
+      "Az AB − 180°",
+      "360° − Az AB",
+      "Az AB + 180°"
+     ],
+     "correta": 0,
+     "dica": "Contra-azimute = Az ± 180°. O resultado tem de ficar entre 0° e 360°.",
+     "explica": "312°15' − 180° = 132°15'. Somar daria mais de 360°; 360° − Az dá 47°45', que é o ângulo do rumo de AB."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "O azimute de BA é 132°15'. Em que quadrante está?",
+     "opcoes": [
+      "SE",
+      "NE",
+      "SW",
+      "NW"
+     ],
+     "correta": 0,
+     "dica": "Que faixa de azimute vai de 90° a 180°?",
+     "explica": "132°15' está entre 90° e 180°: quadrante SE."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "No quadrante SE, como sai o rumo a partir do azimute?",
+     "opcoes": [
+      "R = 180° − Az",
+      "R = Az − 90°",
+      "R = Az − 180°"
+     ],
+     "correta": 0,
+     "dica": "É a mesma regra do SE, só que isolando o R.",
+     "explica": "SE: R = 180° − Az = 179°60' − 132°15' = 47°45'. Fazer Az − 90° dá 42°15', um distrator."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é o rumo de BA?",
+     "opcoes": [
+      "47°45' SE",
+      "47°45' NW",
+      "42°15' SE",
+      "132°15' SE"
+     ],
+     "correta": 0,
+     "dica": "Rumo nunca passa de 90° e leva o quadrante.",
+     "explica": "47°45' SE. O rumo de volta tem o mesmo ângulo e o quadrante oposto: AB é 47°45' NW."
+    }
+   ],
+   "fecho": "Contra-azimute: 312°15' − 180° = 132°15', quadrante SE; R = 180° − 132°15' = 47°45' SE. Quem não inverte o sentido marca 47°45' NW, o rumo de AB."
+  },
+  {
+   "id": "ce21-g4",
+   "q": "ce21-q5",
+   "roteiro": "ce21-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Os 75° no vértice B são o quê?",
+     "opcoes": [
+      "Deflexão: use direto",
+      "Ângulo interno: converta para 180° − 75°"
+     ],
+     "correta": 0,
+     "dica": "Releia: o enunciado diz \"deflexão de 75° à esquerda\".",
+     "explica": "É deflexão, o desvio em relação à linha reta. Não converta: tratar como ângulo interno leva a 25°, um distrator."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Deflexão à esquerda: o que fazer com o azimute de AB?",
+     "opcoes": [
+      "Subtrair 75°",
+      "Somar 75°",
+      "Somar 180°"
+     ],
+     "correta": 0,
+     "dica": "Virar à esquerda é girar no sentido anti-horário.",
+     "explica": "Esquerda subtrai, direita soma. Somar daria 205°."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o azimute de BC?",
+     "valor": 55,
+     "unidade": "°",
+     "dica": "Parta de 130°.",
+     "explica": "130° − 75° = 55° (quadrante NE). Somar 180° a isso daria 235°, o contra-azimute de BC."
+    }
+   ],
+   "fecho": "Deflexão à esquerda subtrai: Az BC = 130° − 75° = 55°. Quem soma marca 205°; quem trata os 75° como ângulo interno marca 25°."
+  },
+  {
+   "id": "ce21-g5",
+   "q": "ce21-q8",
+   "roteiro": "ce21-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Como você monta a lista dos vértices?",
+     "opcoes": [
+      "A, B, C, D e repete A no fim",
+      "A, B, C, D, sem repetir",
+      "Em ordem crescente de x"
+     ],
+     "correta": 0,
+     "dica": "Gauss fecha o contorno.",
+     "explica": "Na ordem do contorno, repetindo o primeiro: A (10; 10), B (50; 10), C (60; 40), D (20; 50), A (10; 10)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto dá a soma ↘︎ (x de cada linha × y da linha de baixo)?",
+     "valor": 5300,
+     "dica": "São 4 produtos: 10 × 10, 50 × 40, 60 × 50, 20 × 10.",
+     "explica": "100 + 2.000 + 3.000 + 200 = 5.300."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto dá a soma ↙︎ (y de cada linha × x da linha de baixo)?",
+     "valor": 2400,
+     "dica": "São 4 produtos: 10 × 50, 10 × 60, 40 × 20, 50 × 10.",
+     "explica": "500 + 600 + 800 + 500 = 2.400."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "O que fazer com 5.300 e 2.400?",
+     "opcoes": [
+      "Subtrair e dividir por 2",
+      "Subtrair e parar aí",
+      "Somar e dividir por 2"
+     ],
+     "correta": 0,
+     "dica": "Área = |↘︎ − ↙︎| ÷ ...",
+     "explica": "Área = |5.300 − 2.400| ÷ 2. Parar na diferença dá 2.900; somar e dividir dá 3.850. Os dois estão nas alternativas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a área do lote?",
+     "valor": 1450,
+     "unidade": "m²",
+     "dica": "Primeiro a diferença, depois a metade.",
+     "explica": "5.300 − 2.400 = 2.900; 2.900 ÷ 2 = 1.450 m². Confere: menor que o retângulo envolvente, 50 × 40 = 2.000."
+    }
+   ],
+   "fecho": "Repita A no fim, some ↘︎ (5.300) e ↙︎ (2.400), subtraia (2.900) e divida por 2: 1.450 m². Quem esquece o ÷ 2 marca 2.900."
+  },
+  {
+   "id": "ce21-g6",
+   "q": "ce21-q12",
+   "roteiro": "ce21-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "A escala 1:250 entra na conta da distância no terreno?",
+     "opcoes": [
+      "Não: é dado supérfluo",
+      "Sim: multiplica a distância por 250",
+      "Sim: divide o desnível por 250"
+     ],
+     "correta": 0,
+     "dica": "Alguma distância foi medida no papel?",
+     "explica": "Nada foi medido no papel. A escala só serviria para achar a medida no desenho, o que não é pedido."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o desnível entre duas curvas consecutivas?",
+     "valor": 1,
+     "unidade": "m",
+     "dica": "As curvas são de quantos em quantos metros?",
+     "explica": "Desnível entre curvas vizinhas = equidistância = 1 m."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual relação dá a distância horizontal?",
+     "opcoes": [
+      "Desnível ÷ declividade",
+      "Desnível × declividade",
+      "Declividade ÷ desnível"
+     ],
+     "correta": 0,
+     "dica": "Parta de declividade = desnível ÷ distância horizontal e isole a distância.",
+     "explica": "DH = desnível ÷ declividade. Multiplicar dá 0,05 m, um distrator."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale 5% em decimal?",
+     "valor": 0.05,
+     "dica": "Divida por 100.",
+     "explica": "5 ÷ 100 = 0,05."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a distância horizontal entre as curvas?",
+     "valor": 20,
+     "unidade": "m",
+     "dica": "Dividir por 0,05 é o mesmo que multiplicar por 100 e dividir por 5.",
+     "explica": "1 ÷ 0,05 = 20 m. Confere: 5% de 20 m = 1 m."
+    }
+   ],
+   "fecho": "Desnível = equidistância = 1 m; DH = 1 ÷ 0,05 = 20 m. A escala é dado supérfluo; quem multiplica 1 × 0,05 marca 0,05 m."
+  },
+  {
+   "id": "ce21-g7",
+   "q": "ce21-q13",
+   "roteiro": "ce21-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Os 6 cm entre P e Q são medida de onde?",
+     "opcoes": [
+      "Do papel: passe pela escala",
+      "Do terreno: use direto"
+     ],
+     "correta": 0,
+     "dica": "Releia: \"6 cm de distância no papel\".",
+     "explica": "Foi medido no papel. Aqui a escala é necessária: real = papel × 1.000."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a distância horizontal real entre P e Q, em metros?",
+     "valor": 60,
+     "unidade": "m",
+     "dica": "6 cm × 1.000 dá quantos cm? Depois passe para metros.",
+     "explica": "6 × 1.000 = 6.000 cm = 60 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o desnível entre P e Q?",
+     "valor": 3.6,
+     "unidade": "m",
+     "dica": "Cota maior menos cota menor.",
+     "explica": "745,6 − 742,0 = 3,6 m."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual razão dá a declividade?",
+     "opcoes": [
+      "Desnível ÷ distância horizontal",
+      "Distância horizontal ÷ desnível",
+      "Desnível ÷ distância no papel"
+     ],
+     "correta": 0,
+     "dica": "Quanto sobe por metro andado na horizontal.",
+     "explica": "Declividade = 3,6 ÷ 60. Inverter dá 16,7%; usar os 6 cm do papel erra por fator 10."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a declividade, em %?",
+     "valor": 6,
+     "unidade": "%",
+     "dica": "Calcule a razão e multiplique por 100.",
+     "explica": "3,6 ÷ 60 = 0,06 = 6%. Escrever 0,06% é esquecer o × 100."
+    }
+   ],
+   "fecho": "Distância no papel vai pela escala: 6 cm × 1.000 = 60 m. Desnível 3,6 m. Declividade = 3,6 ÷ 60 = 0,06 = 6%. Quem inverte a razão marca 16,7%."
+  },
+  {
+   "id": "ce21-g8",
+   "q": "ce21-q10",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Na escala 1:M, a área no papel se multiplica por quanto?",
+     "opcoes": [
+      "M²",
+      "M",
+      "M ÷ 2"
+     ],
+     "correta": 0,
+     "dica": "A área tem duas dimensões, e cada uma cresce M vezes.",
+     "explica": "Distância × M; área × M². Multiplicar só por M é o erro que gera 3 m² e 30.000 m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Na escala 1:2.000, 1 cm do papel vale quantos metros no terreno?",
+     "valor": 20,
+     "unidade": "m",
+     "dica": "2.000 cm em metros.",
+     "explica": "1 cm × 2.000 = 2.000 cm = 20 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Então 1 cm² do papel representa quantos m² no terreno?",
+     "valor": 400,
+     "unidade": "m²",
+     "dica": "Um quadrado de 1 cm × 1 cm vira um quadrado de 20 m × 20 m.",
+     "explica": "20 m × 20 m = 400 m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a área real da praça?",
+     "valor": 6000,
+     "unidade": "m²",
+     "dica": "São 15 cm² no papel.",
+     "explica": "15 × 400 = 6.000 m²."
+    }
+   ],
+   "fecho": "Área vai por M²: 1 cm vale 20 m, então 1 cm² vale 400 m² e 15 cm² valem 6.000 m². Quem multiplica só por 2.000 chega a 3 m² ou 30.000 m²."
+  }
+ ],
+ "vf": [
+  {
+   "id": "ce21-v1",
+   "afirmacao": "No quadrante SE, o azimute é igual a 180° menos o rumo.",
+   "certo": true,
+   "porque": "SE: Az = 180° − R. Ex.: rumo 35° SE dá azimute 145°."
+  },
+  {
+   "id": "ce21-v2",
+   "afirmacao": "Um alinhamento de rumo 35° SE tem azimute de 215°.",
+   "certo": false,
+   "porque": "215° vem de somar 180°, regra do SW. No SE, Az = 180° − 35° = 145°."
+  },
+  {
+   "id": "ce21-v3",
+   "afirmacao": "No quadrante NW, o azimute é igual a 360° menos o rumo.",
+   "certo": true,
+   "porque": "NW: Az = 360° − R. Ex.: 40° NW dá azimute 320°."
+  },
+  {
+   "id": "ce21-v4",
+   "afirmacao": "No quadrante SW, o azimute é igual a 180° menos o rumo.",
+   "certo": false,
+   "porque": "SW: Az = 180° + R (25° SW dá 205°). A regra 180° − R é a do quadrante SE."
+  },
+  {
+   "id": "ce21-v5",
+   "afirmacao": "O azimute é contado a partir do Norte, no sentido horário, e vai de 0° a 360°.",
+   "certo": true,
+   "porque": "Azimute sai do Norte, gira no sentido horário e vai de 0° a 360°."
+  },
+  {
+   "id": "ce21-v6",
+   "afirmacao": "O rumo vai de 0° a 180° e é contado a partir do Norte.",
+   "certo": false,
+   "porque": "O rumo vai de 0° a 90°, contado do Norte ou do Sul (o mais próximo), e sempre leva o quadrante."
+  },
+  {
+   "id": "ce21-v7",
+   "afirmacao": "A leitura 120° SE é um rumo válido.",
+   "certo": false,
+   "porque": "Rumo nunca passa de 90°. Um valor de 120° só pode ser azimute."
+  },
+  {
+   "id": "ce21-v8",
+   "afirmacao": "O alinhamento de azimute 250° tem rumo 70° SW.",
+   "certo": true,
+   "porque": "250° está entre 180° e 270°: quadrante SW. Rumo = 250° − 180° = 70° SW."
+  },
+  {
+   "id": "ce21-v9",
+   "afirmacao": "Para calcular 180° − 32°40', escreve-se 180° como 179°100'.",
+   "certo": false,
+   "porque": "1° = 60', então 180° = 179°60'. E 179°60' − 32°40' = 147°20'."
+  },
+  {
+   "id": "ce21-v10",
+   "afirmacao": "Um alinhamento do quadrante SE que forma 20° com a direção Leste tem rumo 70° SE.",
+   "certo": true,
+   "porque": "O rumo parte da linha Norte–Sul: 90° − 20° = 70° SE. O azimute é 180° − 70° = 110°."
+  },
+  {
+   "id": "ce21-v11",
+   "afirmacao": "Na poligonal, a deflexão à direita soma ao azimute anterior, e a deflexão à esquerda subtrai.",
+   "certo": true,
+   "porque": "Az novo = Az anterior + deflexão à direita, ou − deflexão à esquerda."
+  },
+  {
+   "id": "ce21-v12",
+   "afirmacao": "Quando a questão dá o ângulo interno do vértice, a deflexão é 90° menos esse ângulo.",
+   "certo": false,
+   "porque": "Deflexão = 180° − ângulo interno. Ex.: ângulo interno de 100° dá deflexão de 80°."
+  },
+  {
+   "id": "ce21-v13",
+   "afirmacao": "O contra-azimute de um alinhamento de azimute 70° é 250°.",
+   "certo": true,
+   "porque": "Contra-azimute = Az ± 180°: 70° + 180° = 250°."
+  },
+  {
+   "id": "ce21-v14",
+   "afirmacao": "A soma dos ângulos internos de uma poligonal fechada de 7 vértices é 900°.",
+   "certo": true,
+   "porque": "(n − 2) × 180° = 5 × 180° = 900°."
+  },
+  {
+   "id": "ce21-v15",
+   "afirmacao": "A soma dos ângulos internos de uma poligonal fechada de n lados é n × 180°.",
+   "certo": false,
+   "porque": "A soma é (n − 2) × 180°. Com 4 lados, 360°."
+  },
+  {
+   "id": "ce21-v16",
+   "afirmacao": "Na fórmula de Gauss, o primeiro vértice é repetido no fim da lista.",
+   "certo": true,
+   "porque": "Liste os vértices na ordem do contorno, repita o primeiro, some ↘︎ e ↙︎, subtraia e divida por 2."
+  },
+  {
+   "id": "ce21-v17",
+   "afirmacao": "Pela fórmula de Gauss, a área do polígono é a diferença entre a soma dos produtos ↘︎ e a soma dos produtos ↙︎.",
+   "certo": false,
+   "porque": "Falta dividir por 2: Área = |↘︎ − ↙︎| ÷ 2. Esquecer a divisão dá o dobro da área."
+  },
+  {
+   "id": "ce21-v18",
+   "afirmacao": "Declividade é o desnível dividido pela distância horizontal.",
+   "certo": true,
+   "porque": "Declividade = desnível ÷ distância horizontal (× 100 para ter %)."
+  },
+  {
+   "id": "ce21-v19",
+   "afirmacao": "Duas curvas de nível de cotas 100 m e 104 m, ligadas por rampa de 8%, estão a 32 m de distância horizontal.",
+   "certo": false,
+   "porque": "Distância horizontal = desnível ÷ declividade = 4 ÷ 0,08 = 50 m."
+  },
+  {
+   "id": "ce21-v20",
+   "afirmacao": "Quando a questão dá o desnível e a declividade e pede a distância horizontal no terreno, a escala da planta não entra no cálculo.",
+   "certo": true,
+   "porque": "Nesse molde a escala é dado supérfluo: distância horizontal = desnível ÷ declividade. Ela só entraria se alguma medida viesse do papel."
+  },
+  {
+   "id": "ce21-v21",
+   "afirmacao": "A declividade de uma rampa é o desnível dividido pela distância inclinada ao longo da rampa.",
+   "certo": false,
+   "porque": "Usa-se a distância horizontal: 3,0 ÷ 4,0 = 75%. Dividir pela inclinada (3 ÷ 5 = 60%) dá o seno do ângulo."
+  },
+  {
+   "id": "ce21-v22",
+   "afirmacao": "Curvas de nível muito próximas entre si indicam terreno íngreme.",
+   "certo": true,
+   "porque": "A equidistância é constante: o mesmo desnível em menos distância horizontal significa declividade maior."
+  },
+  {
+   "id": "ce21-v23",
+   "afirmacao": "A curva mestra é desenhada a cada dez curvas de nível.",
+   "certo": false,
+   "porque": "Pelo material, a curva mestra é cada 5ª curva, não cada 10ª."
+  },
+  {
+   "id": "ce21-v24",
+   "afirmacao": "No talvegue, o V formado pelas curvas de nível aponta para a parte baixa do terreno.",
+   "certo": false,
+   "porque": "No talvegue, o V aponta para a parte alta. É no divisor de águas que ele aponta para a parte baixa."
+  },
+  {
+   "id": "ce21-v25",
+   "afirmacao": "Cota é a altura em relação a um plano horizontal de referência qualquer; altitude é a altura em relação ao nível médio do mar.",
+   "certo": true,
+   "porque": "Cota: plano de referência qualquer (NBR 13133:2021, item 3.18). Altitude: nível médio do mar."
+  },
+  {
+   "id": "ce21-v26",
+   "afirmacao": "O sistema UTM divide a Terra em 60 fusos de 6° de longitude.",
+   "certo": true,
+   "porque": "60 × 6 = 360°. Os fusos são numerados de oeste para leste a partir do antimeridiano de Greenwich."
+  },
+  {
+   "id": "ce21-v27",
+   "afirmacao": "No sistema UTM, o Equador recebe N = 0 m para os pontos do hemisfério sul.",
+   "certo": false,
+   "porque": "No hemisfério sul, o Equador recebe N = 10.000.000 m. N = 0 vale para o hemisfério norte."
+  },
+  {
+   "id": "ce21-v28",
+   "afirmacao": "No sistema UTM, o meridiano central de cada fuso recebe E = 0 m.",
+   "certo": false,
+   "porque": "O meridiano central recebe E = 500.000 m, o que evita coordenadas negativas a oeste dele."
+  },
+  {
+   "id": "ce21-v29",
+   "afirmacao": "Na escala 1:M, a área real é a área medida no papel multiplicada por M².",
+   "certo": true,
+   "porque": "Distância real = papel × M; área real = papel × M². Ex.: 15 cm² em 1:2.000 valem 6.000 m²."
+  },
+  {
+   "id": "ce21-v30",
+   "afirmacao": "Com erro de graficismo de 0,2 mm, a menor dimensão representável numa planta 1:5.000 é 0,2 m.",
+   "certo": false,
+   "porque": "Precisão gráfica = 0,2 mm × 5.000 = 1.000 mm = 1 m."
+  }
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "id": "ce13",
+ "roteiros": [
+  {
+   "id": "ce13-r1",
+   "titulo": "Mecanismo descrito, nome pedido",
+   "reconhecer": "O enunciado conta o que houve com o concreto (esfarela, lasca, ninhos, incêndio, sais brancos, gel) e as alternativas são nomes de patologias.",
+   "passos": [
+    "Sublinhe a palavra-chave: poder aglomerante, lascas, lançamento, incêndio, dissolver, depósito de sais, gel.",
+    "Marque se o concreto estava fresco ou endurecido: no concreto fresco, a resposta é segregação.",
+    "Pergunte se a pasta perdeu a cola: sim é desagregação; quebrou por esforço, com pasta íntegra, é disgregação.",
+    "Separe processo de resultado: água que dissolve e leva é lixiviação; sal depositado na face é eflorescência.",
+    "Lembre: fogo é calcinação; gel expansivo com fissuras mapeadas é reação álcali-agregado."
+   ],
+   "armadilha": "Trocar desagregação (perde a cola) por disgregação (lasca), ou marcar lixiviação quando o enunciado descreve a mancha branca, que é eflorescência.",
+   "exemplo": "ce13-q1"
+  },
+  {
+   "id": "ce13-r2",
+   "titulo": "Desenho da fissura, causa pedida",
+   "reconhecer": "Figura ou descrição de fissuras em laje, viga ou parede (face, posição, direção, andar) e a pergunta pede a causa provável.",
+   "passos": [
+    "Identifique a peça e a face: laje por baixo, viga no meio ou no apoio, parede no topo ou nos cantos.",
+    "Ache o lado tracionado: a fissura abre onde há tração e corta a direção dessa tração.",
+    "Classifique a direção na viga: vertical no meio = flexão; inclinada no apoio = cisalhamento; espiral = torção.",
+    "Ligue, na parede: topo do último andar = laje de cobertura; cantos da janela = verga; abertura variável = recalque.",
+    "Confira o tempo: primeiras horas = retração ou assentamento plástico; primeiros dias em peça maciça = térmica."
+   ],
+   "armadilha": "Na laje, trocar armadura positiva por negativa (a face inferior é a positiva); na viga, culpar a armadura longitudinal por fissura inclinada no apoio.",
+   "exemplo": "ce13-q10"
+  },
+  {
+   "id": "ce13-r3",
+   "titulo": "Julgar afirmações I, II, III e IV",
+   "reconhecer": "Lista de afirmações numeradas sobre fissuras ou patologias e alternativas que combinam os números (I e IV, apenas; I, II e III, apenas...).",
+   "passos": [
+    "Julgue cada afirmação sozinha e anote C ou E ao lado dela, no papel.",
+    "Verifique, em cada uma, se a causa combina com o desenho: direção, posição e andar da fissura.",
+    "Desconfie da afirmação que dá a um desenho a causa de outro (horizontal no topo atribuída a recalque).",
+    "Risque as alternativas que incluem uma afirmação errada ou deixam de fora uma certa."
+   ],
+   "armadilha": "Aceitar uma afirmação de tom técnico que troca a causa: fissura horizontal no topo do último andar é laje de cobertura, não recalque.",
+   "exemplo": "ce13-q17"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "ce13-g1",
+   "q": "ce13-q2",
+   "roteiro": "ce13-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é a pista principal do enunciado do pilar da garagem?",
+     "opcoes": [
+      "Impacto na quina, com a pasta íntegra",
+      "Perda do poder aglomerante da pasta",
+      "Concreto fresco mal lançado",
+      "Altas temperaturas"
+     ],
+     "correta": 0,
+     "dica": "Releia o que bateu no pilar e o que o enunciado diz sobre a pasta.",
+     "explica": "Um veículo atingiu a quina (esforço mecânico) e a pasta continua íntegra, sem perda do poder aglomerante."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Em que estado estava o concreto quando o dano ocorreu?",
+     "opcoes": [
+      "Fresco, no lançamento",
+      "Endurecido, em serviço"
+     ],
+     "correta": 1,
+     "dica": "O pilar já estava pronto, numa garagem em uso.",
+     "explica": "Concreto endurecido: isso descarta a segregação, que ocorre no concreto fresco."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "A pasta perdeu o poder aglomerante?",
+     "opcoes": [
+      "Sim: a brita se solta e a argamassa esfarela",
+      "Não: o concreto quebra em lascas, mas não esfarela"
+     ],
+     "correta": 1,
+     "dica": "O enunciado diz se o concreto esfarela ou não.",
+     "explica": "O concreto não esfarela e a pasta está íntegra: isso descarta a desagregação, que exige perda do poder aglomerante."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Lascas destacadas na quina, por esforço anormal, com pasta íntegra. Qual é o nome?",
+     "opcoes": [
+      "desagregação",
+      "disgregação",
+      "calcinação",
+      "lixiviação"
+     ],
+     "correta": 1,
+     "dica": "Sinônimos: desplacamento e esfoliação.",
+     "explica": "Disgregação: ruptura e destacamento de lascas, sobretudo nas partes salientes, por esforço anormal. Calcinação exige fogo; lixiviação é a água dissolvendo a pasta."
+    }
+   ],
+   "fecho": "Esforço mecânico na quina + pasta íntegra + concreto endurecido = disgregação. O erro típico é marcar desagregação, que exige a pasta perdendo a cola e o concreto esfarelando."
+  },
+  {
+   "id": "ce13-g2",
+   "q": "ce13-q10",
+   "roteiro": "ce13-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Na laje maciça apoiada nas quatro bordas, qual face é tracionada no centro do vão?",
+     "opcoes": [
+      "Face inferior",
+      "Face superior"
+     ],
+     "correta": 0,
+     "dica": "Pense na laje se curvando para baixo entre os apoios.",
+     "explica": "No vão, a laje apoiada nas bordas tem a face de baixo tracionada."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Que momento traciona a face inferior, com máximo no centro do painel?",
+     "opcoes": [
+      "Momento positivo, no vão",
+      "Momento negativo, sobre as vigas de apoio"
+     ],
+     "correta": 0,
+     "dica": "O negativo fica junto aos apoios e traciona a face de cima.",
+     "explica": "O momento positivo máximo ocorre no centro e traciona a face inferior. O negativo traciona a face superior, junto às bordas apoiadas."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Fissuras na face inferior, do centro para os cantos, num desenho simétrico. Que tipo de causa isso indica?",
+     "opcoes": [
+      "Flexão no vão além do que a armadura resiste",
+      "Retração plástica nas primeiras horas",
+      "Recalque de um dos pilares",
+      "Corrosão da armadura"
+     ],
+     "correta": 0,
+     "dica": "Retração é curta e sem direção; recalque é assimétrico; corrosão acompanha as barras.",
+     "explica": "O desenho centro-cantos na face tracionada é a assinatura da flexão. Retração plástica é superficial e sem orientação; recalque não dá padrão simétrico; corrosão segue as barras, com manchas marrons."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é a causa mais provável?",
+     "opcoes": [
+      "falta de armadura negativa sobre as vigas de apoio",
+      "insuficiência de armadura longitudinal positiva no vão",
+      "retração plástica por falta de cura nas primeiras horas"
+     ],
+     "correta": 1,
+     "dica": "A armadura que resiste à tração da face inferior, no vão.",
+     "explica": "Armadura positiva (longitudinal de tração) insuficiente. A falta de negativa daria fissuras na face superior, perto das bordas."
+    }
+   ],
+   "fecho": "Face inferior tracionada → momento positivo → armadura positiva insuficiente. O erro típico é marcar armadura negativa, que fissuraria a face de cima junto às bordas."
+  },
+  {
+   "id": "ce13-g3",
+   "q": "ce13-q17",
+   "roteiro": "ce13-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "I. Fissuras mapeadas, em malha, no reboco indicam retração da argamassa de revestimento. A afirmação está:",
+     "opcoes": [
+      "Correta",
+      "Incorreta"
+     ],
+     "correta": 0,
+     "dica": "Malha sem direção preferencial: o revestimento encolheu.",
+     "explica": "Correta: a retração da argamassa de revestimento produz fissuras mapeadas."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "II. Fissuras horizontais nas juntas de assentamento podem vir da expansão da argamassa por hidratação retardada de óxidos da cal. A afirmação está:",
+     "opcoes": [
+      "Correta",
+      "Incorreta"
+     ],
+     "correta": 0,
+     "dica": "Cal mal hidratada incha depois de assentada.",
+     "explica": "Correta: os óxidos livres hidratam depois, a argamassa das juntas expande e surgem fissuras horizontais acompanhando as fiadas."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "III. Fissuras inclinadas a partir dos cantos das aberturas são típicas da ausência de verga e contraverga. A afirmação está:",
+     "opcoes": [
+      "Correta",
+      "Incorreta"
+     ],
+     "correta": 0,
+     "dica": "Os cantos das aberturas concentram tensões.",
+     "explica": "Correta: sem verga e contraverga, as tensões nos cantos geram fissuras inclinadas a partir deles."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "IV. Fissuras horizontais no topo das paredes do último pavimento, logo abaixo da laje, indicam recalque diferencial. A afirmação está:",
+     "opcoes": [
+      "Correta",
+      "Incorreta"
+     ],
+     "correta": 1,
+     "dica": "Só o último pavimento fissurou, logo abaixo da laje que recebe sol.",
+     "explica": "Incorreta: horizontal no topo do último pavimento é movimentação térmica da laje de cobertura. Recalque dá fissuras inclinadas, deitando-se para o ponto que mais recalcou."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com I, II e III certas e IV errada, qual é a resposta?",
+     "opcoes": [
+      "I, II e III, apenas",
+      "I, II, III e IV",
+      "II e III, apenas",
+      "I, III e IV, apenas"
+     ],
+     "correta": 0,
+     "dica": "Inclua todas as certas e nenhuma errada.",
+     "explica": "Só I, II e III estão corretas."
+    }
+   ],
+   "fecho": "Julgue uma a uma: I, II e III ligam o desenho à causa certa; IV dá ao topo do último andar a causa errada (recalque em vez de laje de cobertura). Quem não conhece a fissura mapeada marca só II e III."
+  }
+ ],
+ "vf": [
+  {
+   "id": "ce13-v1",
+   "afirmacao": "Na desagregação, o cimento perde o poder aglomerante: os agregados se soltam e a argamassa se desfaz.",
+   "certo": true,
+   "porque": "É a definição de desagregação, típica de ataque químico (ácidos, sulfatos)."
+  },
+  {
+   "id": "ce13-v2",
+   "afirmacao": "Disgregação é a perda do poder aglomerante da pasta, com a brita se soltando e a argamassa esfarelando.",
+   "certo": false,
+   "porque": "Isso é desagregação. Na disgregação, lascas se rompem e se destacam por esforço anormal, e a pasta não perde o poder aglomerante."
+  },
+  {
+   "id": "ce13-v3",
+   "afirmacao": "A disgregação do concreto também é chamada de desplacamento ou esfoliação.",
+   "certo": true,
+   "porque": "Disgregação, desplacamento e esfoliação são sinônimos: ruptura e destacamento de lascas, sobretudo nas partes salientes."
+  },
+  {
+   "id": "ce13-v4",
+   "afirmacao": "Segregação é a separação entre a brita e a argamassa que ocorre no concreto endurecido, por ataque químico.",
+   "certo": false,
+   "porque": "A segregação ocorre no concreto fresco, no lançamento e no adensamento, e deixa ninhos de concretagem."
+  },
+  {
+   "id": "ce13-v5",
+   "afirmacao": "Lançar o concreto em queda livre de grande altura, sem tubo ou funil, pode causar segregação e ninhos de concretagem.",
+   "certo": true,
+   "porque": "Lançamento de grande altura é causa clássica de segregação; na desforma aparece brita sem argamassa (ninhos)."
+  },
+  {
+   "id": "ce13-v6",
+   "afirmacao": "Calcinação é o dano causado por águas ácidas que dissolvem os compostos da pasta de cimento.",
+   "certo": false,
+   "porque": "Calcinação é dano por altas temperaturas (incêndio). Água dissolvendo a pasta é lixiviação."
+  },
+  {
+   "id": "ce13-v7",
+   "afirmacao": "Na lixiviação, águas puras, ácidas ou carbônicas dissolvem e carregam os compostos hidratados da pasta de cimento.",
+   "certo": true,
+   "porque": "É a definição de lixiviação da NBR 6118:2023: a água lava a pasta e leva embora a cal."
+  },
+  {
+   "id": "ce13-v8",
+   "afirmacao": "Eflorescência é o processo de dissolução e carreamento dos compostos hidratados da pasta pela água.",
+   "certo": false,
+   "porque": "Esse processo é a lixiviação. A eflorescência é o resultado: o depósito de sais na superfície quando a água evapora."
+  },
+  {
+   "id": "ce13-v9",
+   "afirmacao": "Estalactites brancas sob uma laje e manchas esbranquiçadas nas faces verticais são sinais de eflorescência.",
+   "certo": true,
+   "porque": "Eflorescência: depósito de sais que aparece como manchas brancas nas faces verticais e estalactites nas horizontais."
+  },
+  {
+   "id": "ce13-v10",
+   "afirmacao": "A reação álcali-agregado ocorre entre os sulfatos da água do solo e a sílica reativa do agregado.",
+   "certo": false,
+   "porque": "Na RAA reagem os álcalis do cimento e o agregado reativo, com umidade. Sulfatos do solo reagem com a pasta (ataque por sulfatos)."
+  },
+  {
+   "id": "ce13-v11",
+   "afirmacao": "A reação álcali-agregado forma um gel expansivo e fissuras mapeadas, comuns em blocos de fundação e barragens.",
+   "certo": true,
+   "porque": "Álcalis + agregado reativo + umidade formam gel que incha e fissura o concreto em mapa, em peças maciças e úmidas."
+  },
+  {
+   "id": "ce13-v12",
+   "afirmacao": "Para prevenir o ataque por sulfatos, recomenda-se cimento com alto teor de aluminato tricálcico (C₃A).",
+   "certo": false,
+   "porque": "O C₃A é o que reage com os sulfatos; o cimento resistente a sulfatos tem teor baixo dele."
+  },
+  {
+   "id": "ce13-v13",
+   "afirmacao": "Na carbonatação, o CO₂ do ar reage com o hidróxido de cálcio e eleva o pH do concreto.",
+   "certo": false,
+   "porque": "A carbonatação baixa o pH: de 12 a 13 para abaixo de 9. Quando a frente chega à armadura, o aço perde a película passivadora."
+  },
+  {
+   "id": "ce13-v14",
+   "afirmacao": "No ensaio de fenolftaleína em fratura recente, a região que fica incolor é a de concreto já carbonatado.",
+   "certo": true,
+   "porque": "Incolor = carbonatado; vermelho-carmim = ainda alcalino. Compara-se a profundidade incolor com o cobrimento."
+  },
+  {
+   "id": "ce13-v15",
+   "afirmacao": "Os cloretos só despassivam a armadura depois que a carbonatação reduz o pH do concreto.",
+   "certo": false,
+   "porque": "Os cloretos rompem a película passivadora localmente mesmo com pH alto, gerando corrosão por pites."
+  },
+  {
+   "id": "ce13-v16",
+   "afirmacao": "Os produtos da corrosão ocupam volume maior que o aço original, por isso fissuram e destacam o cobrimento.",
+   "certo": true,
+   "porque": "A ferrugem expande e empurra o cobrimento; as fissuras ficam paralelas às barras."
+  },
+  {
+   "id": "ce13-v17",
+   "afirmacao": "Fissuras inclinadas perto dos apoios de uma viga biapoiada indicam armadura longitudinal de tração insuficiente.",
+   "certo": false,
+   "porque": "Inclinadas no apoio indicam cisalhamento: estribos insuficientes. Falta de armadura longitudinal dá fissuras verticais no meio do vão."
+  },
+  {
+   "id": "ce13-v18",
+   "afirmacao": "Fissuras verticais no meio do vão de uma viga, abrindo do lado tracionado, são típicas de flexão.",
+   "certo": true,
+   "porque": "Flexão: fissuras verticais no meio do vão, do lado tracionado; indicam falta de armadura longitudinal."
+  },
+  {
+   "id": "ce13-v19",
+   "afirmacao": "Fissuras em espiral em todas as faces de uma viga de borda que recebe uma marquise indicam cisalhamento.",
+   "certo": false,
+   "porque": "Fissuras helicoidais em todas as faces são de torção, típica de viga de borda que recebe o engaste de marquise."
+  },
+  {
+   "id": "ce13-v20",
+   "afirmacao": "Laje apoiada nas quatro bordas com fissuras na face inferior, do centro aos cantos, indica falta de armadura negativa.",
+   "certo": false,
+   "porque": "Face inferior tracionada no vão indica armadura positiva insuficiente. Falta de negativa fissura a face superior, perto das bordas."
+  },
+  {
+   "id": "ce13-v21",
+   "afirmacao": "Fissuras sobre as barras superiores, acompanhando o traçado delas, poucas horas após a concretagem, indicam assentamento plástico.",
+   "certo": true,
+   "porque": "No assentamento plástico o concreto fresco desce e as barras superiores o seguram: a fissura segue as barras."
+  },
+  {
+   "id": "ce13-v22",
+   "afirmacao": "A fissura térmica causada pelo calor de hidratação é típica de lajes finas e pisos, nos primeiros dias.",
+   "certo": false,
+   "porque": "A fissura térmica é típica de peças maciças (blocos, barragens): o núcleo aquece e a superfície, mais fria, é tracionada."
+  },
+  {
+   "id": "ce13-v23",
+   "afirmacao": "Fissura horizontal no topo das paredes do último pavimento, logo abaixo da laje, indica movimentação térmica da laje de cobertura.",
+   "certo": true,
+   "porque": "O sol dilata a laje de cobertura, que arrasta o topo das paredes; os pavimentos de baixo não fissuram."
+  },
+  {
+   "id": "ce13-v24",
+   "afirmacao": "Fissuras por recalque diferencial se deitam em direção ao ponto da fundação que menos recalcou.",
+   "certo": false,
+   "porque": "Elas são inclinadas, com abertura variável, e se deitam em direção ao ponto que mais recalcou."
+  },
+  {
+   "id": "ce13-v25",
+   "afirmacao": "Fissuras a cerca de 45° saindo dos cantos de uma janela indicam ausência de verga e contraverga.",
+   "certo": true,
+   "porque": "Sem verga (em cima) e contraverga (embaixo), as tensões nos cantos das aberturas geram fissuras inclinadas a 45°."
+  },
+  {
+   "id": "ce13-v26",
+   "afirmacao": "Manchas e bolor apenas na base de todas as paredes, até cerca de 80 cm, mesmo sem chuva, indicam condensação.",
+   "certo": false,
+   "porque": "Base de todas as paredes, mesmo sem chuva, é umidade ascensional: a água sobe do solo por capilaridade (falha no baldrame)."
+  },
+  {
+   "id": "ce13-v27",
+   "afirmacao": "Vesículas no reboco com núcleo branco indicam cal mal hidratada, cujos óxidos hidratam depois e expandem.",
+   "certo": true,
+   "porque": "Núcleo branco: cal mal hidratada. Núcleo preto: pirita ou matéria orgânica. Marrom-avermelhado: concreções ferruginosas."
+  },
+  {
+   "id": "ce13-v28",
+   "afirmacao": "Fissura ativa, que rompe o selo de gesso, deve ser tratada com injeção de epóxi para devolver o monolitismo.",
+   "certo": false,
+   "porque": "Epóxi é para fissura passiva. Na ativa, trata-se a causa e veda-se com selante flexível ou junta."
+  },
+  {
+   "id": "ce13-v29",
+   "afirmacao": "No laudo de patologia, o prognóstico estima a evolução do problema caso nada seja feito.",
+   "certo": true,
+   "porque": "Diagnóstico explica o que é e por que aconteceu; prognóstico prevê o que vai acontecer."
+  },
+  {
+   "id": "ce13-v30",
+   "afirmacao": "A esclerometria é o ensaio mais confiável para determinar a resistência à compressão do concreto existente.",
+   "certo": false,
+   "porque": "O mais confiável é a extração de testemunhos (NBR 7680-1:2015). O esclerômetro avalia a dureza superficial (NBR 7584:2026)."
+  }
+ ]
+}

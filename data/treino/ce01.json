@@ -1,0 +1,620 @@
+{
+ "id": "ce01",
+ "roteiros": [
+  {
+   "id": "ce01-r1",
+   "titulo": "Aparelhos por grupo \"ou fração\"",
+   "reconhecer": "Número de trabalhadores e pedido do mínimo de bebedouros, chuveiros, conjuntos sanitários ou instalações da frente de trabalho.",
+   "passos": [
+    "Identifique o aparelho e o local: canteiro fixo ou frente de trabalho (móvel).",
+    "Escreva a proporção: chuveiro 1/10, sanitário 1/20, bebedouro 1/25; na frente, bacia + lavatório 1/20.",
+    "Divida o efetivo pelo grupo e anote os grupos completos e a sobra.",
+    "Some mais 1 unidade se sobrou alguém: \"ou fração\" arredonda para cima.",
+    "Confira: unidades × grupo tem de cobrir todo o efetivo."
+   ],
+   "armadilha": "Arredondar para baixo ou usar o grupo do aparelho vizinho: o 20 do sanitário ou o 10 do chuveiro no lugar do 25 do bebedouro.",
+   "exemplo": "ce01-q2"
+  },
+  {
+   "id": "ce01-r2",
+   "titulo": "Área e custo de tapume",
+   "reconhecer": "Frente ou testadas do terreno, tapume na altura mínima da NR-18 e pedido de área em m² ou de custo por m².",
+   "passos": [
+    "Separe o que recebe tapume: some só as testadas indicadas; divisa já murada fica fora.",
+    "Use a altura mínima da NR-18 vigente: 2 m.",
+    "Calcule a área: comprimento × 2.",
+    "Multiplique a área pelo preço por m², se a questão pedir custo."
+   ],
+   "armadilha": "Usar os 2,20 m da redação antiga, fechar o perímetro inteiro do lote ou multiplicar o comprimento direto pelo preço por m².",
+   "exemplo": "ce01-q9"
+  },
+  {
+   "id": "ce01-r3",
+   "titulo": "Alojamento e vestiário pela NR-24",
+   "reconhecer": "Trabalhadores alojados em quartos, camas ou beliches, ou efetivo que usa o vestiário, com pedido de número de quartos ou de área mínima.",
+   "passos": [
+    "Divida os alojados por 8 para achar o menor número de quartos.",
+    "Conte as camas do quarto: beliche tem 2 camas, então 8 pessoas ocupam 4 beliches.",
+    "Aplique a área: 3,00 m² por cama simples ou 4,50 m² por beliche.",
+    "No vestiário, calcule 1,5 − (n ÷ 1.000) m² por trabalhador e multiplique por n."
+   ],
+   "armadilha": "Aplicar 4,50 m² a cada pessoa em vez de a cada beliche, ou parar na área por trabalhador sem multiplicar pelo efetivo.",
+   "exemplo": "ce01-q12"
+  },
+  {
+   "id": "ce01-r4",
+   "titulo": "Esquadro da locação: 3-4-5 e diagonais",
+   "reconhecer": "Gabarito ou edificação retangular com lados dados, diagonais medidas ou marcas de 3 m e 4 m no canto.",
+   "passos": [
+    "Procure o múltiplo de 3-4-5 nos lados: 6-8-10, 12-16-20.",
+    "Calcule a diagonal teórica: √(a² + b²).",
+    "Compare as duas diagonais medidas entre si e com a teórica.",
+    "Conclua: lados certos e diagonais diferentes formam um paralelogramo; corrija os ângulos."
+   ],
+   "armadilha": "Tirar a média das diagonais ou somar os lados: com catetos de 3 m e 4 m, a hipotenusa mede 5 m, não 7 m.",
+   "exemplo": "ce01-q22"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "ce01-g1",
+   "q": "ce01-q2",
+   "roteiro": "ce01-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual proporção a NR-18 usa para bebedouro?",
+     "opcoes": [
+      "1 para cada 25 ou fração",
+      "1 para cada 20 ou fração",
+      "1 para cada 10 ou fração",
+      "1 para cada 15 ou fração"
+     ],
+     "correta": 0,
+     "dica": "Lembre os três B em ordem crescente: Banho, Banheiro, Bebedouro.",
+     "explica": "Bebedouro: 1 para cada 25 ou fração (item 18.5.6). 20 é do conjunto sanitário, 10 do chuveiro e 15 m é o limite vertical até a água."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos grupos completos de 25 cabem em 130 trabalhadores?",
+     "valor": 5,
+     "unidade": "grupos",
+     "dica": "Quantas vezes 25 cabe em 130 sem passar?",
+     "explica": "5 × 25 = 125. Cabem 5 grupos completos e sobram 5 trabalhadores."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "E os 5 trabalhadores que sobram?",
+     "opcoes": [
+      "Pedem mais um bebedouro",
+      "Ficam sem, pois são menos de 25",
+      "Dividem com o grupo vizinho"
+     ],
+     "correta": 0,
+     "dica": "O que quer dizer \"ou fração\"?",
+     "explica": "\"Ou fração\" é arredondar para cima: a sobra, mesmo pequena, exige mais uma unidade."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o número mínimo de bebedouros?",
+     "valor": 6,
+     "unidade": "bebedouros",
+     "dica": "Grupos completos mais um pela fração.",
+     "explica": "5 + 1 = 6 bebedouros. Checagem: 6 × 25 = 150, cobre os 130."
+    }
+   ],
+   "fecho": "130 ÷ 25 = 5,2; a fração pede mais um: 6 bebedouros. Quem marca 5 arredondou para baixo; 7 e 13 usaram os grupos de 20 e de 10."
+  },
+  {
+   "id": "ce01-g2",
+   "q": "ce01-q3",
+   "roteiro": "ce01-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Quais proporções valem no canteiro para conjunto sanitário e chuveiro?",
+     "opcoes": [
+      "Conjunto 1/20 e chuveiro 1/10",
+      "Conjunto 1/10 e chuveiro 1/20",
+      "Conjunto 1/25 e chuveiro 1/10"
+     ],
+     "correta": 0,
+     "dica": "Banho 10, Banheiro 20.",
+     "explica": "Item 18.5.3: 1 conjunto (lavatório + bacia + mictório) para cada 20 e 1 chuveiro para cada 10, sempre ou fração."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos grupos completos de 20 cabem em 62?",
+     "valor": 3,
+     "unidade": "grupos",
+     "dica": "Quantas vezes 20 cabe em 62?",
+     "explica": "3 × 20 = 60. Sobram 2 trabalhadores."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos conjuntos sanitários, no mínimo?",
+     "valor": 4,
+     "unidade": "conjuntos",
+     "dica": "Sobrou alguém fora dos grupos completos?",
+     "explica": "Sobram 2, que são fração: 3 + 1 = 4 conjuntos."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos chuveiros, no mínimo?",
+     "valor": 7,
+     "unidade": "chuveiros",
+     "dica": "Agora o grupo é de 10. Cuidado com a sobra.",
+     "explica": "62 ÷ 10 = 6,2: 6 grupos e sobram 2, então 7 chuveiros."
+    }
+   ],
+   "fecho": "Conjuntos: 62 ÷ 20 = 3,1, sobe para 4. Chuveiros: 62 ÷ 10 = 6,2, sobe para 7. Erro típico: truncar (3 e 6) ou inverter as proporções (7 e 4)."
+  },
+  {
+   "id": "ce01-g3",
+   "q": "ce01-q4",
+   "roteiro": "ce01-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "A equipe de recapeamento que avança pela via ocupa que tipo de área?",
+     "opcoes": [
+      "Frente de trabalho: móvel e temporária",
+      "Canteiro: fixo e temporário",
+      "Canteiro: fixo e permanente"
+     ],
+     "correta": 0,
+     "dica": "Ela se desloca ao longo da via.",
+     "explica": "Frente de trabalho é área móvel e temporária; o canteiro é fixo e temporário. A frente tem regra própria (item 18.5.7)."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Que instalação sanitária a frente de trabalho exige?",
+     "opcoes": [
+      "Bacia + lavatório, 1 para cada 20",
+      "Bacia + lavatório + mictório 1/20 e chuveiro 1/10",
+      "Bacia + lavatório + chuveiro, 1 para cada 10"
+     ],
+     "correta": 0,
+     "dica": "Na frente não há a composição completa do canteiro fixo.",
+     "explica": "Item 18.5.7: bacia sanitária sifonada e lavatório, 1 para cada 20 trabalhadores ou fração. Mictório e chuveiro são do canteiro (18.5.3)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas instalações para 70 trabalhadores?",
+     "valor": 4,
+     "unidade": "instalações",
+     "dica": "Grupos completos de 20 e a sobra.",
+     "explica": "3 × 20 = 60 e sobram 10: fração, mais uma. 70 ÷ 20 = 3,5, sobe para 4."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual alternativa fecha a questão?",
+     "opcoes": [
+      "4 instalações com bacia sifonada e lavatório, admitido banheiro químico.",
+      "4 instalações com bacia sifonada e lavatório, vedado banheiro químico."
+     ],
+     "correta": 0,
+     "dica": "A frente se desloca; o que a norma permite para isso?",
+     "explica": "O item 18.5.7 admite expressamente o banheiro químico na frente de trabalho."
+    }
+   ],
+   "fecho": "Frente de trabalho: bacia + lavatório 1/20, banheiro químico admitido. 70 ÷ 20 = 3,5, sobe para 4. Erros típicos: truncar em 3, vedar o banheiro químico ou levar mictório e chuveiro do canteiro."
+  },
+  {
+   "id": "ce01-g4",
+   "q": "ce01-q9",
+   "roteiro": "ce01-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Que comprimento recebe tapume?",
+     "opcoes": [
+      "Só as testadas: 18 + 27",
+      "O perímetro todo: 2 × (18 + 27)",
+      "Só a maior testada: 27"
+     ],
+     "correta": 0,
+     "dica": "As divisas com vizinhos já são muradas.",
+     "explica": "Só as duas testadas recebem tapume; as divisas já têm muro."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o comprimento a fechar?",
+     "valor": 45,
+     "unidade": "m",
+     "dica": "Some as duas testadas.",
+     "explica": "18 + 27 = 45 m."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Que altura usar?",
+     "opcoes": [
+      "2 m, da NR-18 vigente",
+      "2,20 m, da redação antiga",
+      "2,50 m"
+     ],
+     "correta": 0,
+     "dica": "O enunciado pede a NR-18 vigente.",
+     "explica": "Item 18.16.18: altura mínima de 2 m. Os 2,20 m são da redação antiga e viram distrator."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual a área de tapume?",
+     "valor": 90,
+     "unidade": "m²",
+     "dica": "Comprimento × altura.",
+     "explica": "45 × 2 = 90 m²."
+    }
+   ],
+   "fecho": "Some as testadas (45 m) e multiplique pela altura mínima de 2 m: 90 m². Com 2,20 m daria 99 m²; fechando o perímetro todo, 180 m²."
+  },
+  {
+   "id": "ce01-g5",
+   "q": "ce01-q10",
+   "roteiro": "ce01-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O preço é por m². O que calcular antes de aplicar o preço?",
+     "opcoes": [
+      "A área: testada × altura mínima",
+      "Nada: testada × preço",
+      "O perímetro do lote"
+     ],
+     "correta": 0,
+     "dica": "Preço por m² multiplica área, não comprimento.",
+     "explica": "Preço por metro quadrado exige a área: 36 m × 2 m. Testada × preço trataria o preço como por metro linear."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual a área de tapume?",
+     "valor": 72,
+     "unidade": "m²",
+     "dica": "Use a altura mínima da NR-18 vigente.",
+     "explica": "36 × 2 = 72 m² (altura mínima de 2 m, item 18.16.18)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o custo do fechamento?",
+     "valor": 3600,
+     "unidade": "R$",
+     "dica": "Área × R$ 50,00.",
+     "explica": "72 × 50 = 3.600. Atalho: 36 × 2 × 50 = 36 × 100 = R$ 3.600,00."
+    }
+   ],
+   "fecho": "Área = 36 × 2 = 72 m²; custo = 72 × 50 = R$ 3.600,00. Erros típicos: 36 × 50 = R$ 1.800,00 (sem altura) e a altura antiga de 2,20 m (R$ 3.960,00)."
+  },
+  {
+   "id": "ce01-g6",
+   "q": "ce01-q12",
+   "roteiro": "ce01-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Que limite da NR-24 define o número de quartos?",
+     "opcoes": [
+      "Máximo de 8 trabalhadores por quarto",
+      "Máximo de 10 trabalhadores por quarto",
+      "Máximo de 12 trabalhadores por quarto"
+     ],
+     "correta": 0,
+     "dica": "É o mesmo número das camas de 4 beliches.",
+     "explica": "Item 24.7.3: no máximo 8 trabalhadores por quarto."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o menor número de quartos para 24 alojados?",
+     "valor": 3,
+     "unidade": "quartos",
+     "dica": "Divida pelo limite por quarto.",
+     "explica": "24 ÷ 8 = 3 quartos."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos beliches há em cada quarto?",
+     "valor": 4,
+     "unidade": "beliches",
+     "dica": "Cada beliche tem 2 camas.",
+     "explica": "8 trabalhadores ÷ 2 camas = 4 beliches por quarto."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual área mínima se aplica?",
+     "opcoes": [
+      "4,50 m² por beliche",
+      "3,00 m² por beliche",
+      "4,50 m² por trabalhador"
+     ],
+     "correta": 0,
+     "dica": "Beliche tem valor próprio; a área é por móvel, não por pessoa.",
+     "explica": "Item 24.7.3: 4,50 m² por beliche ou 3,00 m² por cama simples, já incluídos circulação e armário."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual a área mínima de cada quarto?",
+     "valor": 18,
+     "unidade": "m²",
+     "dica": "Beliches × área por beliche.",
+     "explica": "4 × 4,50 = 18 m²."
+    }
+   ],
+   "fecho": "24 ÷ 8 = 3 quartos; cada um com 4 beliches × 4,50 m² = 18 m². Erros típicos: 4,50 m² por pessoa (36 m²) ou 3,00 m² por pessoa (24 m²)."
+  },
+  {
+   "id": "ce01-g7",
+   "q": "ce01-q14",
+   "roteiro": "ce01-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Que regra vale para 200 trabalhadores?",
+     "opcoes": [
+      "1,5 − (200 ÷ 1.000) m² por trabalhador",
+      "0,75 m² por trabalhador",
+      "1,5 m² por trabalhador, fixo"
+     ],
+     "correta": 0,
+     "dica": "O mínimo fixo só vale acima de 750 trabalhadores.",
+     "explica": "Até 750 trabalhadores, a área por trabalhador é 1,5 − (n ÷ 1.000) m² (item 24.4.2). Os 0,75 m² valem acima de 750."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale 200 ÷ 1.000?",
+     "valor": 0.2,
+     "dica": "Ande três casas com a vírgula.",
+     "explica": "200 ÷ 1.000 = 0,2."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual a área mínima por trabalhador?",
+     "valor": 1.3,
+     "unidade": "m²",
+     "dica": "Desconte do 1,5.",
+     "explica": "1,5 − 0,2 = 1,3 m² por trabalhador."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual a área mínima total do vestiário?",
+     "valor": 260,
+     "unidade": "m²",
+     "dica": "A questão pede o total, não a área por pessoa.",
+     "explica": "1,3 × 200 = 260 m²."
+    }
+   ],
+   "fecho": "1,5 − 0,2 = 1,3 m² por trabalhador; × 200 = 260 m². Erros típicos: 1,5 fixo (300 m²), 0,75 (150 m²) ou parar em 1,3 m²."
+  },
+  {
+   "id": "ce01-g8",
+   "q": "ce01-q22",
+   "roteiro": "ce01-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Como achar a diagonal teórica de 12 m × 16 m?",
+     "opcoes": [
+      "√(12² + 16²), por Pitágoras",
+      "12 + 16",
+      "(12 + 16) ÷ 2"
+     ],
+     "correta": 0,
+     "dica": "A diagonal é a hipotenusa do triângulo formado por dois lados.",
+     "explica": "Diagonal = √(12² + 16²). Somar os lados dá 28 e a média dá 14: os dois são distratores."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto mede a diagonal teórica?",
+     "valor": 20,
+     "unidade": "m",
+     "dica": "12 e 16 são 3 e 4 multiplicados por 4.",
+     "explica": "√(144 + 256) = √400 = 20 m. É o 3-4-5 multiplicado por 4."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Num retângulo, como são as duas diagonais?",
+     "opcoes": [
+      "Iguais entre si",
+      "Diferentes, e a média dá a certa"
+     ],
+     "correta": 0,
+     "dica": "É assim que se confere o esquadro do gabarito.",
+     "explica": "Retângulo em esquadro tem diagonais iguais. Diagonais de 19,8 m e 20,2 m mostram cantos fora de 90°."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Lados certos e diagonais diferentes. O que se conclui?",
+     "opcoes": [
+      "os ângulos não são retos, e a figura é um paralelogramo a corrigir",
+      "a locação está correta, pois a média das duas diagonais resulta em 20 m",
+      "basta encurtar um dos lados medidos para que as duas diagonais se igualem"
+     ],
+     "correta": 0,
+     "dica": "O erro é de forma ou de tamanho?",
+     "explica": "Com lados certos, o erro é de forma: a figura virou paralelogramo. Gire os lados até as duas diagonais medirem 20 m."
+    }
+   ],
+   "fecho": "Diagonal teórica: √(12² + 16²) = 20 m. Diagonais de 19,8 m e 20,2 m são diferentes: os cantos não estão a 90°. Tirar a média esconde o erro de forma."
+  }
+ ],
+ "vf": [
+  {
+   "id": "ce01-v1",
+   "afirmacao": "Pela NR-18, o canteiro deve ter 1 chuveiro para cada grupo de 10 trabalhadores ou fração.",
+   "certo": true,
+   "porque": "Item 18.5.3: 1 chuveiro para cada 10 trabalhadores ou fração."
+  },
+  {
+   "id": "ce01-v2",
+   "afirmacao": "Pela NR-18, o canteiro deve ter 1 conjunto de lavatório, bacia sifonada e mictório para cada 25 trabalhadores ou fração.",
+   "certo": false,
+   "porque": "O conjunto sanitário é 1 para cada 20 trabalhadores ou fração (item 18.5.3). O 25 é do bebedouro."
+  },
+  {
+   "id": "ce01-v3",
+   "afirmacao": "Pela NR-18, deve haver 1 bebedouro para cada grupo de 25 trabalhadores ou fração.",
+   "certo": true,
+   "porque": "Item 18.5.6: 1 bebedouro, ou dispositivo equivalente, para cada 25 trabalhadores ou fração."
+  },
+  {
+   "id": "ce01-v4",
+   "afirmacao": "Um canteiro com 110 trabalhadores atende a NR-18 com 4 bebedouros.",
+   "certo": false,
+   "porque": "4 × 25 = 100 e sobram 10 trabalhadores, que são fração: o mínimo é 5 bebedouros."
+  },
+  {
+   "id": "ce01-v5",
+   "afirmacao": "Um canteiro com 45 trabalhadores precisa de, no mínimo, 3 conjuntos sanitários pela NR-18.",
+   "certo": true,
+   "porque": "1 conjunto para cada 20 ou fração: 45 ÷ 20 dá 2 grupos e sobram 5, então são 3 conjuntos."
+  },
+  {
+   "id": "ce01-v6",
+   "afirmacao": "Pela NR-18, o deslocamento do posto de trabalho até a instalação sanitária mais próxima é de, no máximo, 100 m.",
+   "certo": false,
+   "porque": "O limite até a instalação sanitária é 150 m (item 18.5.5). 100 m é o limite horizontal até o bebedouro."
+  },
+  {
+   "id": "ce01-v7",
+   "afirmacao": "Pela NR-18, o deslocamento do posto de trabalho até o bebedouro é de, no máximo, 100 m na horizontal e 15 m na vertical.",
+   "certo": true,
+   "porque": "Item 18.5.6.1: até 100 m no plano horizontal e 15 m no plano vertical."
+  },
+  {
+   "id": "ce01-v8",
+   "afirmacao": "A NR-18 admite copo coletivo no canteiro, desde que higienizado diariamente.",
+   "certo": false,
+   "porque": "O copo coletivo é vedado (item 18.5.6), sem exceção por higienização."
+  },
+  {
+   "id": "ce01-v9",
+   "afirmacao": "Se não for possível instalar bebedouro dentro dos limites de deslocamento, a água pode ser levada ao posto em recipiente portátil hermeticamente fechado.",
+   "certo": true,
+   "porque": "Item 18.5.6.2: recipientes portáteis hermeticamente fechados, no posto de trabalho."
+  },
+  {
+   "id": "ce01-v10",
+   "afirmacao": "Na frente de trabalho, a NR-18 veda o uso de banheiro químico.",
+   "certo": false,
+   "porque": "O item 18.5.7 admite banheiro químico na frente de trabalho, com bacia e lavatório para cada 20 trabalhadores ou fração."
+  },
+  {
+   "id": "ce01-v11",
+   "afirmacao": "Na frente de trabalho, a NR-18 exige bacia sanitária e lavatório para cada grupo de 20 trabalhadores ou fração.",
+   "certo": true,
+   "porque": "Item 18.5.7: bacia sanitária sifonada e lavatório, 1 para cada 20 trabalhadores ou fração."
+  },
+  {
+   "id": "ce01-v12",
+   "afirmacao": "Pelo glossário da NR-18, canteiro de obra é área de trabalho fixa e permanente.",
+   "certo": false,
+   "porque": "Canteiro é área de trabalho fixa e temporária; frente de trabalho é móvel e temporária."
+  },
+  {
+   "id": "ce01-v13",
+   "afirmacao": "Na frente de trabalho, a NR-18 exige local para refeição protegido das intempéries.",
+   "certo": true,
+   "porque": "Item 18.5.7: além da instalação sanitária, local para refeição protegido das intempéries."
+  },
+  {
+   "id": "ce01-v14",
+   "afirmacao": "Pela NR-18 vigente, o tapume deve ter altura mínima de 2,20 m.",
+   "certo": false,
+   "porque": "Na redação vigente (item 18.16.18), a altura mínima é 2 m. Os 2,20 m são da redação antiga."
+  },
+  {
+   "id": "ce01-v15",
+   "afirmacao": "Uma frente de terreno de 35 m, fechada com tapume na altura mínima da NR-18 vigente, pede 70 m² de tapume.",
+   "certo": true,
+   "porque": "Área = comprimento × altura mínima = 35 × 2 = 70 m²."
+  },
+  {
+   "id": "ce01-v16",
+   "afirmacao": "Pela NR-18, a galeria sobre o passeio é exigida em obra no alinhamento do logradouro com mais de 4 pavimentos a partir do meio-fio.",
+   "certo": false,
+   "porque": "O gatilho é ter mais de 2 pavimentos a partir do nível do meio-fio (item 18.16.19)."
+  },
+  {
+   "id": "ce01-v17",
+   "afirmacao": "A NR-18 vigente fixa altura interna livre de 3,00 m para a galeria sobre o passeio.",
+   "certo": false,
+   "porque": "Os 3,00 m eram da redação antiga; o texto vigente (item 18.16.19) não traz esse número."
+  },
+  {
+   "id": "ce01-v18",
+   "afirmacao": "Pela NR-18, a área de vivência inclui alojamento quando houver trabalhador alojado.",
+   "certo": true,
+   "porque": "Item 18.5.1: instalação sanitária, vestiário, local para refeição e alojamento, este se houver trabalhador alojado."
+  },
+  {
+   "id": "ce01-v19",
+   "afirmacao": "Pela NR-18, a área de vivência é composta apenas por instalação sanitária e local para refeição.",
+   "certo": false,
+   "porque": "O item 18.5.1 inclui também o vestiário e, se houver trabalhador alojado, o alojamento."
+  },
+  {
+   "id": "ce01-v20",
+   "afirmacao": "Pela NR-24, o quarto de alojamento deve ter, no mínimo, 4,50 m² por beliche, incluídos circulação e armário.",
+   "certo": true,
+   "porque": "Item 24.7.3: 4,50 m² por beliche ou 3,00 m² por cama simples, incluídos circulação e armário."
+  },
+  {
+   "id": "ce01-v21",
+   "afirmacao": "Pela NR-24, o quarto de alojamento deve ter, no mínimo, 4,50 m² por cama simples.",
+   "certo": false,
+   "porque": "Cama simples pede 3,00 m²; os 4,50 m² são por beliche (item 24.7.3)."
+  },
+  {
+   "id": "ce01-v22",
+   "afirmacao": "A NR-24 admite até 3 camas na mesma vertical no alojamento.",
+   "certo": false,
+   "porque": "No máximo 2 camas na mesma vertical; 3 ou mais é vedado (item 24.7.3)."
+  },
+  {
+   "id": "ce01-v23",
+   "afirmacao": "Pela NR-24, com 200 trabalhadores, a área mínima de vestiário por trabalhador é de 1,3 m².",
+   "certo": true,
+   "porque": "1,5 − (200 ÷ 1.000) = 1,5 − 0,2 = 1,3 m² por trabalhador (item 24.4.2)."
+  },
+  {
+   "id": "ce01-v24",
+   "afirmacao": "Cimento em sacos pode ser armazenado em pilhas de até 20 sacos, desde que sobre estrado.",
+   "certo": false,
+   "porque": "Pilhas de no máximo 10 sacos, sobre estrado, em local seco (DNIT 050/2004-EM, item 4.3)."
+  },
+  {
+   "id": "ce01-v25",
+   "afirmacao": "Cimento em sacos deve ficar a pelo menos 30 cm do chão e das paredes e ser consumido na ordem de chegada.",
+   "certo": true,
+   "porque": "DNIT 050/2004-EM, item 4.3: afastamento de 30 cm do chão e das paredes e consumo na ordem de chegada."
+  },
+  {
+   "id": "ce01-v26",
+   "afirmacao": "Canteiro longo e estreito é aquele em que a obra ocupa todo ou quase todo o terreno, como no centro urbano.",
+   "certo": false,
+   "porque": "Esse é o canteiro restrito. O longo e estreito é limitado em uma dimensão, com poucos acessos, como rodovias e redes."
+  },
+  {
+   "id": "ce01-v27",
+   "afirmacao": "A locação por cavaletes isolados é indicada para obra pequena, com poucos elementos.",
+   "certo": true,
+   "porque": "Cavaletes servem a obra pequena; a tabeira, gabarito contínuo, serve a obra com muitos elementos."
+  },
+  {
+   "id": "ce01-v28",
+   "afirmacao": "Num gabarito retangular de 6 m por 8 m em esquadro, cada diagonal mede 10 m.",
+   "certo": true,
+   "porque": "6-8-10 é o triângulo 3-4-5 dobrado: 36 + 64 = 100 = 10²."
+  },
+  {
+   "id": "ce01-v29",
+   "afirmacao": "Marcados 3 m e 4 m nos lados de um canto do gabarito, a distância entre as marcas deve ser 7 m para o canto estar no esquadro.",
+   "certo": false,
+   "porque": "Com catetos de 3 m e 4 m, a hipotenusa mede 5 m (9 + 16 = 25). O 7 é a soma dos lados."
+  },
+  {
+   "id": "ce01-v30",
+   "afirmacao": "Na locação, as cotas de nível da obra partem do alinhamento predial.",
+   "certo": false,
+   "porque": "Os níveis partem do RN (referência de nível); alinhamento e divisas dão a posição."
+  }
+ ]
+}

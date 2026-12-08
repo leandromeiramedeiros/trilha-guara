@@ -1,0 +1,619 @@
+{
+ "id": "ce09",
+ "roteiros": [
+  {
+   "id": "ce09-r1",
+   "titulo": "Conta com limite da NBR 13749",
+   "reconhecer": "Revestimento de argamassa com altura de parede ou área em m²; pede desvio de prumo, volume de argamassa ou área a percutir.",
+   "passos": [
+    "Identifique o critério: prumo (H/900), espessura de parede interna (até 20 mm) ou percussão (1 m² a cada 100 m²).",
+    "Escreva a relação com as unidades ao lado: H em metros, espessura em metros, área em m².",
+    "Converta milímetro em metro antes de multiplicar: 20 mm = 0,020 m.",
+    "Faça uma conta só e converta o resultado: no prumo, metro vira milímetro (atalho: H ÷ 0,9).",
+    "Confira a ordem de grandeza: prumo de poucos mm; volume de poucas dezenas de m³."
+   ],
+   "armadilha": "Usar H/300 ou H/1.000 no prumo, errar a vírgula de 20 mm (0,002 ou 0,2 m) ou percutir 10% da área em vez de 1%.",
+   "exemplo": "ce09-q1"
+  },
+  {
+   "id": "ce09-r2",
+   "titulo": "Prazos e idades da NBR 7200",
+   "reconhecer": "Horário de preparo da argamassa, ou sequência alvenaria, chapisco, reboco e pintura; pede o horário limite ou os dias mínimos.",
+   "passos": [
+    "Separe o relógio da mistura (minutos e horas) das idades das camadas (dias).",
+    "Leia o clima: acima de 30 °C, sol forte no estoque ou UR abaixo de 50% encurtam os prazos.",
+    "Liste as camadas na ordem e escreva ao lado a idade mínima de cada base.",
+    "Some o prazo ao horário, ou some as idades em dias.",
+    "Confira se não trocou 14 dias da alvenaria de vedação por 28 dias do concreto."
+   ],
+   "armadilha": "Trocar o tempo de mistura (5 min) pelo prazo de uso (2 h 30 min), ou usar os 28 dias do concreto na alvenaria de vedação.",
+   "exemplo": "ce09-q8"
+  },
+  {
+   "id": "ce09-r3",
+   "titulo": "Junta de movimentação na cerâmica interna",
+   "reconhecer": "Paredes internas com cerâmica e dimensões dadas; pergunta qual exige junta de movimentação pela NBR 13754.",
+   "passos": [
+    "Olhe primeiro os lados: algum tem 8 m ou mais? Essa parede já exige junta.",
+    "Multiplique os lados das demais e compare cada área com 32 m².",
+    "Marque a parede que cumpre ao menos um dos dois critérios."
+   ],
+   "armadilha": "Olhar só a área e marcar a maior delas, ainda abaixo de 32 m², esquecendo a parede comprida com lado de 8 m ou mais.",
+   "exemplo": "ce09-q10"
+  },
+  {
+   "id": "ce09-r4",
+   "titulo": "Altura da tesoura pela inclinação",
+   "reconhecer": "Telhado de duas águas com vão e inclinação em porcentagem; pede a altura da tesoura (ou a inclinação, dada a altura).",
+   "passos": [
+    "Desenhe meia tesoura: triângulo retângulo com base igual ao meio vão.",
+    "Divida o vão por 2.",
+    "Escreva a inclinação em decimal: 35% vira 0,35.",
+    "Multiplique: h = inclinação × meio vão.",
+    "Confira: h ÷ meio vão tem de devolver a inclinação."
+   ],
+   "armadilha": "Aplicar a inclinação sobre o vão inteiro, o que dobra a altura.",
+   "exemplo": "ce09-q16"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "ce09-g1",
+   "q": "ce09-q1",
+   "roteiro": "ce09-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "Desvio de prumo máximo de parede interna",
+      "Espessura máxima do revestimento",
+      "Desnível máximo de teto"
+     ],
+     "correta": 0,
+     "dica": "Releia o que o engenheiro mede.",
+     "explica": "Ele mede o desvio de prumo de uma parede interna de 3,60 m de altura."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual relação usar?",
+     "opcoes": [
+      "H/900, com H em metros",
+      "H/300, com H em metros",
+      "H/1.000, só convertendo m em mm"
+     ],
+     "correta": 0,
+     "dica": "É o critério de prumo da NBR 13749, não o de flecha.",
+     "explica": "Prumo do revestimento: desvio ≤ H/900. H/300 é típico de flecha; H/1.000 é só converter metro em milímetro."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto dá 3,60 ÷ 900, em metros?",
+     "valor": 0.004,
+     "unidade": "m",
+     "dica": "36 ÷ 9 = 4; acerte a vírgula.",
+     "explica": "3,60 ÷ 900 = 0,004 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Esse desvio em milímetros é:",
+     "valor": 4,
+     "unidade": "mm",
+     "dica": "Multiplique por 1.000. Atalho: H ÷ 0,9.",
+     "explica": "0,004 m × 1.000 = 4,0 mm. Atalho: 3,6 ÷ 0,9 = 4."
+    }
+   ],
+   "fecho": "Desvio máximo = H/900 = 3,60 ÷ 900 = 0,004 m = 4,0 mm (atalho: H ÷ 0,9). Erro típico: dividir por 1.000 (3,6 mm) ou por 300 (12 mm)."
+  },
+  {
+   "id": "ce09-g2",
+   "q": "ce09-q2",
+   "roteiro": "ce09-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual espessura adotar?",
+     "opcoes": [
+      "20 mm, o máximo de parede interna",
+      "30 mm",
+      "10 mm"
+     ],
+     "correta": 0,
+     "dica": "O enunciado pede a espessura máxima de parede interna.",
+     "explica": "A NBR 13749 admite no máximo 20 mm em parede interna."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "20 mm em metros é:",
+     "opcoes": [
+      "0,020 m",
+      "0,002 m",
+      "0,20 m"
+     ],
+     "correta": 0,
+     "dica": "1 m = 1.000 mm.",
+     "explica": "20 ÷ 1.000 = 0,020 m. Com 0,002 m sai 0,9 m³; com 0,20 m sai 90 m³."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como montar o volume?",
+     "opcoes": [
+      "Área × espessura em metros",
+      "Área ÷ espessura",
+      "Área × espessura em milímetros"
+     ],
+     "correta": 0,
+     "dica": "m² × m dá m³.",
+     "explica": "Volume = área × espessura, tudo em metros: m² × m = m³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Volume de argamassa (450 m² × 0,020 m):",
+     "valor": 9,
+     "unidade": "m³",
+     "dica": "450 × 2 = 900; acerte a vírgula.",
+     "explica": "450 × 0,020 = 9,0 m³."
+    }
+   ],
+   "fecho": "Espessura máxima de parede interna: 20 mm = 0,020 m. Volume = 450 × 0,020 = 9,0 m³. Erro típico: errar a vírgula (0,9 ou 90 m³) ou usar 30 mm (13,5 m³)."
+  },
+  {
+   "id": "ce09-g3",
+   "q": "ce09-q4",
+   "roteiro": "ce09-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é a amostragem da percussão na NBR 13749?",
+     "opcoes": [
+      "Cerca de 1 m² a cada 100 m²",
+      "Cerca de 10 m² a cada 100 m²",
+      "Toda a área, desde o início"
+     ],
+     "correta": 0,
+     "dica": "É 1%, não 10%.",
+     "explica": "Percute-se cerca de 1 m² a cada 100 m² de revestimento."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos m² percutir em 1.200 m²?",
+     "valor": 12,
+     "unidade": "m²",
+     "dica": "Divida a área por 100.",
+     "explica": "1.200 ÷ 100 = 12 m²."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com que se percute?",
+     "opcoes": [
+      "Impactos leves, com martelo de madeira",
+      "Marreta de aço, por ser ensaio destrutivo"
+     ],
+     "correta": 0,
+     "dica": "O ensaio não pode danificar o revestimento.",
+     "explica": "Impactos leves com martelo de madeira; o ensaio não é destrutivo."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Juntando área percutida e som cavo, o que vale para os 1.200 m²?",
+     "opcoes": [
+      "percute-se cerca de 12 m²; havendo som cavo, percute-se toda a área",
+      "percute-se cerca de 12 m²; som cavo é tolerado em até 10% da área",
+      "percute-se cerca de 120 m²; havendo som cavo, repara-se só o ponto"
+     ],
+     "correta": 0,
+     "dica": "Som cavo é indício de descolamento: não há tolerância.",
+     "explica": "Havendo som cavo, a percussão se estende a toda a área e as partes ocas são reparadas."
+    }
+   ],
+   "fecho": "Amostragem de 1 m² a cada 100 m²: 1.200 ÷ 100 = 12 m². Som cavo obriga a percutir tudo. Erro típico: aplicar 10% (120 m²) ou tolerar o som cavo."
+  },
+  {
+   "id": "ce09-g4",
+   "q": "ce09-q6",
+   "roteiro": "ce09-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Que prazo a questão pede?",
+     "opcoes": [
+      "Prazo de uso após a mistura",
+      "Tempo de mistura mecanizada"
+     ],
+     "correta": 0,
+     "dica": "Ela pergunta até quando aplicar, não quanto tempo misturar.",
+     "explica": "Pede o prazo máximo de aplicação depois de preparada. Mistura mecanizada (3 a 5 min) é outro relógio."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual prazo vale neste clima?",
+     "opcoes": [
+      "2 h 30 min: dia ameno e protegida do sol",
+      "1 h 30 min: prazo de clima quente e seco"
+     ],
+     "correta": 0,
+     "dica": "Confira temperatura, sol no estoque e umidade.",
+     "explica": "1 h 30 min só vale acima de 30 °C, com sol forte no estoque ou UR abaixo de 50%. Aqui vale 2 h 30 min."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Até que horas pode aplicar?",
+     "opcoes": [
+      "15h30",
+      "14h30",
+      "13h05"
+     ],
+     "correta": 0,
+     "dica": "Some o prazo ao horário de preparo.",
+     "explica": "13h00 + 2h30 = 15h30. 14h30 usaria 1 h 30 min; 13h05 confunde com a mistura de 5 min."
+    }
+   ],
+   "fecho": "Prazo de uso da argamassa mista: 2 h 30 min após a mistura. 13h00 + 2h30 = 15h30. Erro típico: usar 1 h 30 min sem calor (14h30) ou o tempo de mistura (13h05)."
+  },
+  {
+   "id": "ce09-g5",
+   "q": "ce09-q8",
+   "roteiro": "ce09-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que se soma?",
+     "opcoes": [
+      "As idades mínimas de cada base antes da camada seguinte",
+      "Só a idade do reboco antes da pintura"
+     ],
+     "correta": 0,
+     "dica": "Conte desde a conclusão da alvenaria.",
+     "explica": "Soma-se: alvenaria antes do chapisco, chapisco antes da massa única, massa única antes da pintura."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Idade da alvenaria de vedação antes de revestir:",
+     "opcoes": [
+      "14 dias",
+      "28 dias",
+      "7 dias"
+     ],
+     "correta": 0,
+     "dica": "28 dias é de estrutura de concreto.",
+     "explica": "Alvenaria sem função estrutural: 14 dias. Usar 28 dias dá 52 dias."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Idade mínima do chapisco antes da massa única, sem clima quente:",
+     "valor": 3,
+     "unidade": "dias",
+     "dica": "Em clima quente e seco seriam 2 dias.",
+     "explica": "Chapisco: 3 dias antes do emboço ou da massa única."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Idade mínima da massa única antes da pintura:",
+     "valor": 21,
+     "unidade": "dias",
+     "dica": "É o prazo antes do acabamento decorativo.",
+     "explica": "Reboco ou massa única: 21 dias antes da pintura."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Total de dias entre a conclusão da alvenaria e a pintura:",
+     "valor": 38,
+     "unidade": "dias",
+     "dica": "Some as três idades.",
+     "explica": "14 + 3 + 21 = 38 dias."
+    }
+   ],
+   "fecho": "Some as idades: alvenaria 14 + chapisco 3 + massa única 21 = 38 dias. Erro típico: usar 28 dias do concreto (52) ou esquecer uma camada (24 ou 35)."
+  },
+  {
+   "id": "ce09-g6",
+   "q": "ce09-q10",
+   "roteiro": "ce09-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual o critério da NBR 13754 para parede interna?",
+     "opcoes": [
+      "Área ≥ 32 m² OU lado ≥ 8 m",
+      "Área ≥ 32 m² E lado ≥ 8 m",
+      "Só área ≥ 32 m²"
+     ],
+     "correta": 0,
+     "dica": "Basta uma das condições.",
+     "explica": "Exige junta quando a área for ≥ 32 m² ou quando um dos lados for ≥ 8 m."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Alguma parede tem lado de 8 m ou mais?",
+     "opcoes": [
+      "Sim, a de 9,0 m × 2,6 m",
+      "Não, nenhuma"
+     ],
+     "correta": 0,
+     "dica": "Olhe o maior número de cada par.",
+     "explica": "9,0 m passa de 8 m: essa parede já exige junta, mesmo com 23,4 m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Área da parede de 7,0 m × 4,5 m, a maior entre as outras:",
+     "valor": 31.5,
+     "unidade": "m²",
+     "dica": "7 × 4,5 = 7 × 4 + 7 × 0,5.",
+     "explica": "7,0 × 4,5 = 31,5 m², abaixo de 32 m². Nenhuma das outras chega a 32 m²."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual parede exige junta de movimentação?",
+     "opcoes": [
+      "9,0 m × 2,6 m",
+      "7,0 m × 4,5 m",
+      "7,5 m × 4,0 m"
+     ],
+     "correta": 0,
+     "dica": "Só uma cumpre algum dos critérios.",
+     "explica": "A de 9,0 m × 2,6 m, pelo lado ≥ 8 m. As demais têm área abaixo de 32 m² e lados menores que 8 m."
+    }
+   ],
+   "fecho": "Teste o lado primeiro: 9,0 m ≥ 8 m já exige junta. As demais ficam abaixo de 32 m² (a maior tem 31,5 m²). Erro típico: olhar só a área e marcar a de 31,5 m²."
+  },
+  {
+   "id": "ce09-g7",
+   "q": "ce09-q16",
+   "roteiro": "ce09-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual relação dá a altura da tesoura?",
+     "opcoes": [
+      "h = inclinação × meio vão",
+      "h = inclinação × vão inteiro",
+      "h = meio vão ÷ inclinação"
+     ],
+     "correta": 0,
+     "dica": "Inclinação = altura ÷ distância horizontal de uma água.",
+     "explica": "Cada água cobre metade do vão; inclinação = h ÷ meio vão, logo h = inclinação × meio vão."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Meio vão:",
+     "valor": 4,
+     "unidade": "m",
+     "dica": "Divida o vão entre apoios por 2.",
+     "explica": "8,0 ÷ 2 = 4,0 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Altura da tesoura (0,35 × 4,0):",
+     "valor": 1.4,
+     "unidade": "m",
+     "dica": "35 × 4 = 140; acerte a vírgula.",
+     "explica": "0,35 × 4,0 = 1,40 m. Confira: 1,40 ÷ 4,0 = 0,35."
+    }
+   ],
+   "fecho": "h = inclinação × meio vão = 0,35 × 4,0 = 1,40 m. Erro típico: usar o vão inteiro (0,35 × 8 = 2,80 m)."
+  },
+  {
+   "id": "ce09-g8",
+   "q": "ce09-q11",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Onde a cerâmica será assentada?",
+     "opcoes": [
+      "Fachada",
+      "Parede interna"
+     ],
+     "correta": 0,
+     "dica": "Releia o enunciado: que face do edifício?",
+     "explica": "Fachada: vale a NBR 13755:2017, não a NBR 13754 de parede interna."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "A NBR 13755 admite AC II em fachada só por exceção. Ela vale para este prédio de 38 m?",
+     "opcoes": [
+      "Não: a exceção exige projeto e edifício de até 15 m",
+      "Sim: basta estar indicada em projeto"
+     ],
+     "correta": 0,
+     "dica": "A exceção tem duas condições: projeto e altura.",
+     "explica": "AC II só como exceção em projeto e em edifício de até 15 m de altura total. Com 38 m, não se aplica."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual argamassa colante especificar?",
+     "opcoes": [
+      "AC III",
+      "AC II",
+      "AC I"
+     ],
+     "correta": 0,
+     "dica": "Em fachada, a norma pede a de aderência mais alta.",
+     "explica": "No mínimo AC III, a de aderência mais alta. AC I é para ambiente interno."
+    }
+   ],
+   "fecho": "Fachada pede no mínimo AC III (NBR 13755:2017). A AC II só cabe por exceção em projeto, até 15 m de altura; o prédio tem 38 m. Erro típico: marcar AC II por ser também externa."
+  }
+ ],
+ "vf": [
+  {
+   "id": "ce09-v1",
+   "afirmacao": "Pela NBR 13749, o desvio de prumo do revestimento de argamassa em parede interna é limitado a H/900, com H em metros.",
+   "certo": true,
+   "porque": "Desvio de prumo ≤ H/900, H em metros. Atalho: H ÷ 0,9 dá o desvio em milímetros."
+  },
+  {
+   "id": "ce09-v2",
+   "afirmacao": "Em uma parede interna de 2,70 m, o desvio de prumo máximo do revestimento de argamassa é de 9 mm.",
+   "certo": false,
+   "porque": "H/900: 2,70 ÷ 900 = 0,003 m = 3 mm."
+  },
+  {
+   "id": "ce09-v3",
+   "afirmacao": "A espessura máxima do revestimento de argamassa em parede interna admitida pela NBR 13749 é de 30 mm.",
+   "certo": false,
+   "porque": "Em parede interna, o máximo é 20 mm; 30 mm passa do limite."
+  },
+  {
+   "id": "ce09-v4",
+   "afirmacao": "Para 760 m² de massa única com 20 mm de espessura, o volume de argamassa, sem perdas, é de 15,2 m³.",
+   "certo": true,
+   "porque": "Volume = área × espessura em metros: 760 × 0,020 = 15,2 m³."
+  },
+  {
+   "id": "ce09-v5",
+   "afirmacao": "O volume de argamassa para 600 m² de parede com 20 mm de espessura é de 120 m³.",
+   "certo": false,
+   "porque": "600 × 0,02 = 12 m³. Os 120 m³ vêm de converter 20 mm como 0,2 m."
+  },
+  {
+   "id": "ce09-v6",
+   "afirmacao": "Pela NBR 7200, a mistura mecanizada da argamassa de revestimento dura de 3 a 5 minutos.",
+   "certo": true,
+   "porque": "Mistura mecanizada: no mínimo 3 e no máximo 5 minutos."
+  },
+  {
+   "id": "ce09-v7",
+   "afirmacao": "Pela NBR 7200, em condições normais, a argamassa de cimento ou mista deve ser usada em até 2 h 30 min após a mistura.",
+   "certo": true,
+   "porque": "Prazo de uso: 2 h 30 min após a mistura; 1 h 30 min acima de 30 °C, com sol forte no estoque ou UR abaixo de 50%."
+  },
+  {
+   "id": "ce09-v8",
+   "afirmacao": "Acima de 30 °C, o prazo de uso da argamassa mista após a mistura cai para 2 h.",
+   "certo": false,
+   "porque": "Acima de 30 °C, com sol forte no estoque ou UR abaixo de 50%, o prazo cai para 1 h 30 min."
+  },
+  {
+   "id": "ce09-v9",
+   "afirmacao": "Argamassa mista que começou a endurecer pode ser reamassada com acréscimo de água.",
+   "certo": false,
+   "porque": "A NBR 7200 proíbe reamassar ou pôr água depois do início da pega, qualquer que seja o traço."
+  },
+  {
+   "id": "ce09-v10",
+   "afirmacao": "Fora de clima quente e seco, o chapisco deve ter no mínimo 3 dias de idade antes da aplicação do emboço.",
+   "certo": true,
+   "porque": "Chapisco: 3 dias antes do emboço; 2 dias em clima quente e seco acima de 30 °C."
+  },
+  {
+   "id": "ce09-v11",
+   "afirmacao": "A alvenaria de vedação precisa de 28 dias de idade antes de receber o revestimento de argamassa.",
+   "certo": false,
+   "porque": "Alvenaria de vedação: 14 dias. Os 28 dias valem para estrutura de concreto."
+  },
+  {
+   "id": "ce09-v12",
+   "afirmacao": "Pela NBR 7200, o reboco ou a massa única deve ter no mínimo 21 dias de idade antes da pintura.",
+   "certo": true,
+   "porque": "Reboco ou massa única: 21 dias antes do acabamento decorativo."
+  },
+  {
+   "id": "ce09-v13",
+   "afirmacao": "O emboço misto precisa de 14 dias de idade antes de receber o reboco.",
+   "certo": false,
+   "porque": "Emboço misto: 7 dias antes do reboco. Os 14 dias são da alvenaria de vedação antes de revestir."
+  },
+  {
+   "id": "ce09-v14",
+   "afirmacao": "No recebimento do revestimento de argamassa, a percussão é feita em cerca de 1 m² a cada 100 m².",
+   "certo": true,
+   "porque": "NBR 13749: percussão com martelo de madeira em cerca de 1 m² a cada 100 m²."
+  },
+  {
+   "id": "ce09-v15",
+   "afirmacao": "No ensaio de percussão, havendo som cavo, repara-se só o ponto oco e o restante é aceito sem nova percussão.",
+   "certo": false,
+   "porque": "Com som cavo, a percussão se estende a toda a área, e as partes ocas são reparadas."
+  },
+  {
+   "id": "ce09-v16",
+   "afirmacao": "Na aderência à tração do revestimento, o grupo de 12 ensaios é aceito quando ao menos 8 atingem o limite.",
+   "certo": true,
+   "porque": "NBR 13749: em cada grupo de 12 ensaios, pelo menos 8 devem atingir o limite."
+  },
+  {
+   "id": "ce09-v17",
+   "afirmacao": "Em parede interna que receberá pintura, a aderência à tração mínima do revestimento é de 0,30 MPa.",
+   "certo": false,
+   "porque": "Interna para pintura: ≥ 0,20 MPa. O limite de 0,30 MPa vale para parede externa e interna com cerâmica."
+  },
+  {
+   "id": "ce09-v18",
+   "afirmacao": "Cerâmica de parede interna exige junta de movimentação quando a área for ≥ 32 m² ou um dos lados for ≥ 8 m.",
+   "certo": true,
+   "porque": "NBR 13754: área ≥ 32 m² ou lado ≥ 8 m. Basta uma das condições."
+  },
+  {
+   "id": "ce09-v19",
+   "afirmacao": "Parede interna de 8,5 m × 2,6 m com cerâmica dispensa junta de movimentação, pois tem menos de 32 m².",
+   "certo": false,
+   "porque": "Basta um critério: o lado de 8,5 m passa de 8 m, mesmo com área de 22,1 m²."
+  },
+  {
+   "id": "ce09-v20",
+   "afirmacao": "Em fachada, a NBR 13755:2017 admite argamassa colante AC II como regra geral, em edifício de qualquer altura.",
+   "certo": false,
+   "porque": "Fachada: no mínimo AC III. AC II só como exceção indicada em projeto, em edifício de até 15 m de altura total."
+  },
+  {
+   "id": "ce09-v21",
+   "afirmacao": "Tempo em aberto é o período em que a argamassa colante já estendida na base ainda cola a placa.",
+   "certo": true,
+   "porque": "Passado o tempo em aberto, forma-se película: a argamassa é raspada e estendida de novo."
+  },
+  {
+   "id": "ce09-v22",
+   "afirmacao": "Junta de dessolidarização é a que divide o pano grande de cerâmica em panos menores, no meio da parede.",
+   "certo": false,
+   "porque": "Essa é a de movimentação. A de dessolidarização separa o revestimento de outro plano: encontro parede–piso, pilar."
+  },
+  {
+   "id": "ce09-v23",
+   "afirmacao": "No telhado, a telha apoia na ripa, a ripa no caibro e o caibro na terça.",
+   "certo": true,
+   "porque": "Caminho da carga: telha, ripa, caibro, terça, tesoura."
+  },
+  {
+   "id": "ce09-v24",
+   "afirmacao": "Na tesoura, a linha é a peça horizontal inferior e trabalha predominantemente à compressão.",
+   "certo": false,
+   "porque": "A linha trabalha à tração: segura a abertura das pernas, que ficam comprimidas."
+  },
+  {
+   "id": "ce09-v25",
+   "afirmacao": "Uma tesoura com vão de 8 m e inclinação de 30% tem altura de 1,2 m no pendural.",
+   "certo": true,
+   "porque": "h = inclinação × meio vão = 0,30 × 4 = 1,2 m."
+  },
+  {
+   "id": "ce09-v26",
+   "afirmacao": "Rincão, ou água-furtada, é a aresta inclinada saliente entre duas águas.",
+   "certo": false,
+   "porque": "Rincão é reentrante e leva calha; a aresta saliente é o espigão."
+  },
+  {
+   "id": "ce09-v27",
+   "afirmacao": "Grapa é a peça presa ao marco ou contramarco que fixa a esquadria na alvenaria do vão.",
+   "certo": true,
+   "porque": "A grapa é chumbada na alvenaria e prende o marco ou o contramarco no vão."
+  },
+  {
+   "id": "ce09-v28",
+   "afirmacao": "Gaxeta é a peça chumbada na alvenaria que fixa o contramarco da janela no vão.",
+   "certo": false,
+   "porque": "Gaxeta é o perfil de borracha de vedação; quem fixa o marco ou contramarco no vão é a grapa."
+  },
+  {
+   "id": "ce09-v29",
+   "afirmacao": "O encunhamento da alvenaria de vedação é feito no mesmo dia da elevação da parede, para travá-la no topo.",
+   "certo": false,
+   "porque": "O encunhamento vem por último: depois das alvenarias de pelo menos 3 andares acima; em obra térrea, após 7 dias."
+  },
+  {
+   "id": "ce09-v30",
+   "afirmacao": "O PEI classifica a cerâmica esmaltada pela resistência ao desgaste, e não pela absorção de água.",
+   "certo": true,
+   "porque": "PEI mede a resistência da cerâmica esmaltada à abrasão (desgaste) superficial."
+  }
+ ]
+}

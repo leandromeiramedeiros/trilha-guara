@@ -1,0 +1,656 @@
+{
+ "id": "ce24",
+ "roteiros": [
+  {
+   "id": "ce24-r1",
+   "titulo": "O comando do AutoCAD que faz X",
+   "reconhecer": "O enunciado descreve uma ação no desenho (copiar em série, arredondar, chanfrar, esticar, fragmentar) e pede o comando do AutoCAD.",
+   "passos": [
+    "Sublinhe o verbo da ação e o detalhe dela: em série, com arco, com reta, paralela, espelhada.",
+    "Traduza pela palavra-chave: série → ARRAY; arco → FILLET; reta no canto → CHAMFER; esticar → STRETCH.",
+    "Separe os vizinhos pelo detalhe: arco ou reta, prolonga ou apara, fragmenta ou une.",
+    "Risque os distratores de sempre: OFFSET, COPY, MIRROR, PLINE, SPLINE, BLOCK, OSNAP.",
+    "Confira se a alternativa traz o modo certo junto: STRETCH com crossing, ARRAY polar em volta de centro."
+   ],
+   "armadilha": "Marcar o comando vizinho: FILLET no lugar de CHAMFER, EXTEND no lugar de STRETCH, JOIN no lugar de EXPLODE.",
+   "exemplo": "ce24-q1"
+  },
+  {
+   "id": "ce24-r2",
+   "titulo": "Coordenadas encadeadas no LINE",
+   "reconhecer": "Uma sequência de pontos digitados (x,y, @dx,dy, @d&lt;ângulo) e a pergunta pela coordenada absoluta do último ponto.",
+   "passos": [
+    "Escreva o primeiro ponto: sem @ ele é absoluto, medido da origem.",
+    "Monte duas colunas, x e y, e anote o ponto depois de cada entrada.",
+    "Em @dx,dy, some dx ao x e dy ao y do ponto anterior, com o sinal (negativo volta).",
+    "Em @d&lt;ângulo, ache a direção: 0° direita, 90° cima, 180° esquerda, 270° baixo.",
+    "Leia a resposta com x antes de y."
+   ],
+   "armadilha": "Ler @20&lt;90 como @20,90, medir o ângulo no sentido horário ou ignorar o sinal negativo de @-15,5.",
+   "exemplo": "ce24-q20"
+  },
+  {
+   "id": "ce24-r3",
+   "titulo": "Escala: achar escala, medida ou área",
+   "reconhecer": "Medida no papel e medida real, com escala 1:n; pede a escala, a medida real, a do papel ou uma área.",
+   "passos": [
+    "Ponha as duas medidas na mesma unidade: metro para centímetro, × 100.",
+    "Escala desconhecida: divida a medida real pela do desenho e escreva 1:resultado.",
+    "Medida real: multiplique a do papel por n. Medida no papel: divida a real por n.",
+    "Área: converta cada lado para metro antes de multiplicar; o fator atua nas duas dimensões.",
+    "Confira de volta: na escala 1:n, 1 cm no papel vale n cm reais."
+   ],
+   "armadilha": "Converter metro em milímetro ou decímetro por engano, ou aplicar o fator da escala uma vez só na área.",
+   "exemplo": "ce24-q13"
+  },
+  {
+   "id": "ce24-r4",
+   "titulo": "Julgar afirmações I, II, III, IV sobre comandos",
+   "reconhecer": "Lista de itens com comando + descrição e a pergunta \"está correto o que se afirma em\".",
+   "passos": [
+    "Julgue cada item sozinho e escreva C ou E ao lado, antes de olhar as alternativas.",
+    "Teste a troca de pares: MIRROR × ROTATE, TRIM × EXTEND, FILLET × CHAMFER, congelar × bloquear.",
+    "Em cada item E, escreva o comando que faria aquilo.",
+    "Elimine toda alternativa que contém um item E; sobra a resposta."
+   ],
+   "armadilha": "Aceitar a descrição do comando vizinho como certa, por exemplo TRIM \"prolonga\" ou MIRROR \"gira\".",
+   "exemplo": "ce24-q18"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "ce24-g1",
+   "q": "ce24-q7",
+   "roteiro": "ce24-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que o símbolo @ diz sobre @30,0?",
+     "opcoes": [
+      "Deslocamento a partir do último ponto",
+      "Ponto medido a partir da origem",
+      "Distância 30 com ângulo 0°"
+     ],
+     "correta": 0,
+     "dica": "Com @ você conta a partir de onde está.",
+     "explica": "@ indica coordenada relativa: 30 e 0 são Δx e Δy somados ao último ponto, (10,20)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Depois de @30,0, qual é o x do ponto?",
+     "valor": 40,
+     "dica": "Some 30 ao x do primeiro ponto.",
+     "explica": "10 + 30 = 40; y continua 20. Ponto (40,20)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Depois de @0,15, qual é o y do ponto?",
+     "valor": 35,
+     "dica": "Some 15 ao y de (40,20).",
+     "explica": "20 + 15 = 35; x continua 40."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quais as coordenadas absolutas do último ponto?",
+     "opcoes": [
+      "40,35",
+      "30,15",
+      "40,20",
+      "10,35"
+     ],
+     "correta": 0,
+     "dica": "Junte o x e o y que você achou.",
+     "explica": "O último ponto é (40,35). 30,15 ignora o @; 40,20 para no segundo ponto; 10,35 aplica só o último deslocamento."
+    }
+   ],
+   "fecho": "Primeiro ponto (10,20); @30,0 leva a (40,20); @0,15 leva a (40,35). O erro típico é somar só os deslocamentos a partir da origem (30,15), esquecendo que o @ conta do último ponto."
+  },
+  {
+   "id": "ce24-g2",
+   "q": "ce24-q8",
+   "roteiro": "ce24-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Na convenção padrão, para onde aponta o ângulo 90° em @20&lt;90?",
+     "opcoes": [
+      "Para cima",
+      "Para a direita",
+      "Para baixo"
+     ],
+     "correta": 0,
+     "dica": "0° é à direita e o ângulo cresce no sentido anti-horário.",
+     "explica": "Girando 90° no sentido anti-horário a partir da direita, chega-se para cima."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Partindo de (50,50), qual é o y depois de @20&lt;90?",
+     "valor": 70,
+     "dica": "Subir 20 só muda o y.",
+     "explica": "50 + 20 = 70. Ponto (50,70)."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Para onde aponta o ângulo 180° em @20&lt;180?",
+     "opcoes": [
+      "Para a esquerda",
+      "Para a direita",
+      "Para baixo"
+     ],
+     "correta": 0,
+     "dica": "Meia volta a partir da direita.",
+     "explica": "180° é o oposto de 0°: aponta para a esquerda, e o x diminui."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o x final?",
+     "valor": 30,
+     "dica": "Tire 20 do x de (50,70).",
+     "explica": "50 − 20 = 30; o y continua 70."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quais as coordenadas absolutas do ponto final?",
+     "opcoes": [
+      "30,70",
+      "70,30",
+      "30,30",
+      "70,70"
+     ],
+     "correta": 0,
+     "dica": "x antes de y.",
+     "explica": "Ponto final (30,70). 70,30 mede o ângulo como bússola; 30,30 usa o sentido horário; 70,70 anda para a direita em 180°."
+    }
+   ],
+   "fecho": "@20&lt;90 sobe de (50,50) a (50,70); @20&lt;180 anda para a esquerda até (30,70). O erro típico é medir o ângulo no sentido horário ou a partir do norte."
+  },
+  {
+   "id": "ce24-g3",
+   "q": "ce24-q20",
+   "roteiro": "ce24-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Como se lê a primeira entrada, 10,10?",
+     "opcoes": [
+      "Absoluta: o ponto (10,10) medido da origem",
+      "Relativa: anda 10 e 10 do último ponto",
+      "Polar: distância 10 com ângulo 10°"
+     ],
+     "correta": 0,
+     "dica": "Não há @ nem sinal &lt;.",
+     "explica": "Sem @ a coordenada é absoluta: o ponto inicial é (10,10)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Depois de @30,0, qual é o x?",
+     "valor": 40,
+     "dica": "Some 30 ao x anterior.",
+     "explica": "10 + 30 = 40. Ponto (40,10)."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "O que faz @20&lt;90?",
+     "opcoes": [
+      "Anda 20 para cima",
+      "Anda 20 em x e 90 em y",
+      "Anda 20 para a direita"
+     ],
+     "correta": 0,
+     "dica": "O sinal &lt; separa distância de ângulo.",
+     "explica": "É polar relativa: 20 unidades a 90°, isto é, para cima. Ler como @20,90 é o erro que dá 45,105."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Depois de @20&lt;90, qual é o y?",
+     "valor": 30,
+     "dica": "Some 20 ao y de (40,10).",
+     "explica": "10 + 20 = 30. Ponto (40,30)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Depois de @-15,5, qual é o x?",
+     "valor": 25,
+     "dica": "O sinal negativo faz voltar em x.",
+     "explica": "40 − 15 = 25; e o y vai a 30 + 5 = 35."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é a coordenada absoluta do último ponto?",
+     "opcoes": [
+      "25,35",
+      "55,35",
+      "35,25",
+      "45,15"
+     ],
+     "correta": 0,
+     "dica": "x antes de y.",
+     "explica": "Último ponto (25,35). 55,35 ignora o sinal negativo; 35,25 troca x e y; 45,15 manda o trecho de 90° para a direita."
+    }
+   ],
+   "fecho": "(10,10) → @30,0 dá (40,10) → @20&lt;90 dá (40,30) → @-15,5 dá (25,35). Os erros típicos são ler a polar como cartesiana e ignorar o sinal negativo."
+  },
+  {
+   "id": "ce24-g4",
+   "q": "ce24-q13",
+   "roteiro": "ce24-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é a primeira coisa a fazer com 15 m e 6 cm?",
+     "opcoes": [
+      "Pôr as duas medidas na mesma unidade",
+      "Dividir 15 por 6 direto",
+      "Multiplicar 15 por 6"
+     ],
+     "correta": 0,
+     "dica": "Escala compara medidas na mesma unidade.",
+     "explica": "Escala é a relação entre desenho e real, sempre na mesma unidade. Converta os 15 m para centímetros."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto valem 15 m em centímetros?",
+     "valor": 1500,
+     "unidade": "cm",
+     "dica": "1 m = 100 cm.",
+     "explica": "15 × 100 = 1.500 cm."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Que conta dá o denominador da escala?",
+     "opcoes": [
+      "Real ÷ desenho: 1.500 ÷ 6",
+      "Desenho ÷ real: 6 ÷ 1.500",
+      "15.000 ÷ 6, com o real em mm"
+     ],
+     "correta": 0,
+     "dica": "Na escala 1:n, n é quantas vezes o real é maior.",
+     "explica": "n = 1.500 ÷ 6. Usar o real em mm e o desenho em cm dá 1:2.500, um distrator."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o denominador n da escala 1:n?",
+     "valor": 250,
+     "dica": "1.500 ÷ 6: pense em 1.200 ÷ 6 + 300 ÷ 6.",
+     "explica": "1.500 ÷ 6 = 250. Escala 1:250. Conferência: 1 cm vale 2,5 m; 6 cm valem 15 m."
+    }
+   ],
+   "fecho": "Converta 15 m em 1.500 cm e divida pelo desenho: 1.500 ÷ 6 = 250, escala 1:250. Os erros típicos são converter para dm (1:25) ou para mm sem converter o desenho (1:2.500)."
+  },
+  {
+   "id": "ce24-g5",
+   "q": "ce24-q31",
+   "roteiro": "ce24-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Na escala 1:50, quanto vale 1 cm do papel na realidade?",
+     "opcoes": [
+      "0,5 m",
+      "5 m",
+      "50 m"
+     ],
+     "correta": 0,
+     "dica": "1 cm vale 50 cm; passe para metro.",
+     "explica": "1 cm no papel = 50 cm = 0,5 m reais."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como achar a área real de cada ambiente?",
+     "opcoes": [
+      "Converter cada lado para metro e depois multiplicar",
+      "Multiplicar a área do papel por 0,5",
+      "Multiplicar a área do papel por 50"
+     ],
+     "correta": 0,
+     "dica": "A escala age no comprimento e na largura.",
+     "explica": "Converta cada lado antes de multiplicar. Aplicar 0,5 uma vez só na área dá 47 m², um distrator."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Área real do consultório (8 cm × 6 cm)?",
+     "valor": 12,
+     "unidade": "m²",
+     "dica": "8 × 0,5 e 6 × 0,5.",
+     "explica": "4 m × 3 m = 12 m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Área real da sala de curativos (6 cm × 5 cm)?",
+     "valor": 7.5,
+     "unidade": "m²",
+     "dica": "6 × 0,5 e 5 × 0,5.",
+     "explica": "3 m × 2,5 m = 7,5 m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Área real da copa (4 cm × 4 cm)?",
+     "valor": 4,
+     "unidade": "m²",
+     "dica": "4 × 0,5 nos dois lados.",
+     "explica": "2 m × 2 m = 4 m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Soma das três áreas reais?",
+     "valor": 23.5,
+     "unidade": "m²",
+     "dica": "Some as três áreas que você achou.",
+     "explica": "12 + 7,5 + 4 = 23,5 m². Atalho: 94 cm² no papel × 0,25 = 23,5 m²."
+    }
+   ],
+   "fecho": "Em 1:50, 1 cm vale 0,5 m: as áreas são 12, 7,5 e 4 m², somando 23,5 m². O erro típico é aplicar o fator uma vez só (47 m²) ou ler como 1:100 (94 m²)."
+  },
+  {
+   "id": "ce24-g6",
+   "q": "ce24-q25",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Com a cota na horizontal, o que o DIMLINEAR mede entre 0,0 e 4,3?",
+     "opcoes": [
+      "Só a projeção horizontal (ΔX)",
+      "O comprimento verdadeiro da face",
+      "A projeção vertical (ΔY)"
+     ],
+     "correta": 0,
+     "dica": "Linear mede na horizontal ou na vertical, não inclinado.",
+     "explica": "DIMLINEAR mede só a projeção; posicionada na horizontal, mede ΔX."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale ΔX?",
+     "valor": 4,
+     "unidade": "m",
+     "dica": "x final menos x inicial.",
+     "explica": "4 − 0 = 4 m."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "O que o DIMALIGNED mede?",
+     "opcoes": [
+      "O comprimento verdadeiro, paralelo ao objeto",
+      "A projeção horizontal",
+      "A projeção vertical"
+     ],
+     "correta": 0,
+     "dica": "Aligned = alinhada com a peça.",
+     "explica": "DIMALIGNED mede paralelamente ao objeto: o comprimento real, pela hipotenusa √(ΔX² + ΔY²)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale √(4² + 3²)?",
+     "valor": 5,
+     "unidade": "m",
+     "dica": "16 + 9; lembre do triângulo 3-4-5.",
+     "explica": "√(16 + 9) = √25 = 5 m."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quais os valores, na ordem DIMLINEAR e DIMALIGNED?",
+     "opcoes": [
+      "4 m e 5 m.",
+      "5 m e 4 m.",
+      "3 m e 5 m.",
+      "5 m e 5 m."
+     ],
+     "correta": 0,
+     "dica": "Respeite a ordem pedida.",
+     "explica": "DIMLINEAR horizontal = 4 m; DIMALIGNED = 5 m. 5 m e 4 m inverte os comandos; 3 m e 5 m usa a cota vertical."
+    }
+   ],
+   "fecho": "DIMLINEAR horizontal mede ΔX = 4 m; DIMALIGNED mede o comprimento real, √(4² + 3²) = 5 m. O erro típico é inverter os papéis dos dois comandos."
+  },
+  {
+   "id": "ce24-g7",
+   "q": "ce24-q18",
+   "roteiro": "ce24-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "I. OFFSET cria uma cópia paralela a uma distância especificada.",
+     "opcoes": [
+      "Correta",
+      "Errada: isso é o COPY",
+      "Errada: isso é o MIRROR"
+     ],
+     "correta": 0,
+     "dica": "Qual comando dá espessura às paredes?",
+     "explica": "Correta: OFFSET gera cópia paralela à distância informada."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "II. MIRROR gira objetos em torno de um ponto-base, segundo um ângulo.",
+     "opcoes": [
+      "Correta",
+      "Errada: girar é ROTATE; MIRROR espelha",
+      "Errada: girar é ARRAY polar"
+     ],
+     "correta": 1,
+     "dica": "MIRROR = espelho.",
+     "explica": "Errada: girar em torno de ponto-base é ROTATE; MIRROR cria a imagem espelhada em relação a um eixo."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "III. POLYGON desenha polígonos regulares, inscritos ou circunscritos a um círculo.",
+     "opcoes": [
+      "Correta",
+      "Errada: POLYGON faz qualquer polígono",
+      "Errada: isso é o RECTANG"
+     ],
+     "correta": 0,
+     "dica": "Lembre das duas opções do comando.",
+     "explica": "Correta: POLYGON só faz regulares, inscritos (vértices no círculo) ou circunscritos (lados tangentes)."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "IV. TRIM prolonga objetos até uma aresta-limite.",
+     "opcoes": [
+      "Correta",
+      "Errada: prolongar é EXTEND; TRIM apara",
+      "Errada: prolongar é STRETCH"
+     ],
+     "correta": 1,
+     "dica": "TRIM × EXTEND são opostos.",
+     "explica": "Errada: prolongar até uma aresta-limite é EXTEND; TRIM apara o que passa de uma aresta de corte."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Está correto o que se afirma em",
+     "opcoes": [
+      "I e III, apenas.",
+      "I, II e III, apenas.",
+      "I, III e IV, apenas.",
+      "III e IV, apenas."
+     ],
+     "correta": 0,
+     "dica": "Elimine toda alternativa que tem II ou IV.",
+     "explica": "Só I e III estão corretas."
+    }
+   ],
+   "fecho": "I e III certas; II troca MIRROR por ROTATE e IV troca TRIM por EXTEND. A banca monta o item errado com a descrição do comando vizinho."
+  }
+ ],
+ "vf": [
+  {
+   "id": "ce24-v1",
+   "afirmacao": "Para obter 12 furos iguais, igualmente espaçados numa circunferência, usa-se o ARRAY no arranjo polar.",
+   "certo": true,
+   "porque": "ARRAY polar: informa-se o centro, o número de itens (12) e o ângulo a preencher (360°)."
+  },
+  {
+   "id": "ce24-v2",
+   "afirmacao": "OFFSET gera cópias ordenadas em linhas e colunas, como uma malha de pilares.",
+   "certo": false,
+   "porque": "Cópias em linhas e colunas são do ARRAY retangular. OFFSET faz uma cópia paralela a uma distância."
+  },
+  {
+   "id": "ce24-v3",
+   "afirmacao": "FILLET com raio 0 prolonga as duas linhas e fecha um canto vivo.",
+   "certo": true,
+   "porque": "FILLET concorda com arco de raio dado; com raio 0, fecha o canto vivo."
+  },
+  {
+   "id": "ce24-v4",
+   "afirmacao": "CHAMFER concorda duas linhas com um arco de raio definido, tangente a ambas.",
+   "certo": false,
+   "porque": "Arco de raio definido é o FILLET. CHAMFER corta o canto com um segmento reto (chanfro)."
+  },
+  {
+   "id": "ce24-v5",
+   "afirmacao": "O CHAMFER pode ser definido por duas distâncias ou por uma distância e um ângulo.",
+   "certo": true,
+   "porque": "CHAMFER corta o canto com reta definida por duas distâncias ou por distância e ângulo."
+  },
+  {
+   "id": "ce24-v6",
+   "afirmacao": "STRETCH estica parte do desenho com seleção por janela comum (window), da esquerda para a direita.",
+   "certo": false,
+   "porque": "STRETCH exige janela crossing (da direita para a esquerda). Com window só entram objetos inteiros, que apenas se movem."
+  },
+  {
+   "id": "ce24-v7",
+   "afirmacao": "No STRETCH, o objeto todo dentro da janela crossing se desloca, e o que é cortado por ela estica.",
+   "certo": true,
+   "porque": "É assim que o STRETCH aumenta um cômodo sem redesenhar: a parede dentro anda, as ligadas a ela esticam."
+  },
+  {
+   "id": "ce24-v8",
+   "afirmacao": "EXPLODE une segmentos separados num único objeto, como uma polilinha.",
+   "certo": false,
+   "porque": "Unir segmentos é o JOIN. EXPLODE faz o contrário: fragmenta bloco, polilinha, hachura ou cota em objetos simples."
+  },
+  {
+   "id": "ce24-v9",
+   "afirmacao": "EXTEND prolonga uma linha até uma borda; TRIM apara a linha até uma borda.",
+   "certo": true,
+   "porque": "TRIM e EXTEND são opostos: um apara, o outro prolonga, ambos até uma aresta-limite."
+  },
+  {
+   "id": "ce24-v10",
+   "afirmacao": "MIRROR gira objetos em torno de um ponto-base, segundo um ângulo informado.",
+   "certo": false,
+   "porque": "Girar em torno de ponto-base é ROTATE. MIRROR cria cópia espelhada em relação a um eixo."
+  },
+  {
+   "id": "ce24-v11",
+   "afirmacao": "LTSCALE altera a espessura com que as linhas são impressas.",
+   "certo": false,
+   "porque": "Espessura é o LWEIGHT. LTSCALE é o fator global de escala dos tipos de linha: tamanho de traços e espaços."
+  },
+  {
+   "id": "ce24-v12",
+   "afirmacao": "No POLYGON com a opção inscrito, os vértices do polígono ficam sobre o círculo.",
+   "certo": true,
+   "porque": "Inscrito: vértices sobre o círculo. Circunscrito: lados tangentes ao círculo."
+  },
+  {
+   "id": "ce24-v13",
+   "afirmacao": "VPORTS divide a área de desenho em várias janelas, cada uma com sua própria vista e zoom.",
+   "certo": true,
+   "porque": "VPORTS cria várias janelas de visualização (viewports); ZOOM e PAN só mexem na vista da janela atual."
+  },
+  {
+   "id": "ce24-v14",
+   "afirmacao": "A seleção crossing, arrastada da direita para a esquerda, pega só os objetos que estão inteiros dentro da janela.",
+   "certo": false,
+   "porque": "Crossing pega o que está dentro ou toca a janela. Só o inteiro é a window, arrastada da esquerda para a direita."
+  },
+  {
+   "id": "ce24-v15",
+   "afirmacao": "A opção Fence seleciona os objetos que a linha traçada pelo usuário cruza.",
+   "certo": true,
+   "porque": "Fence (cerca): traça-se uma linha e são selecionados os objetos que ela cruza, sem janela retangular."
+  },
+  {
+   "id": "ce24-v16",
+   "afirmacao": "A entrada @5,30 traça, a partir do ponto atual, uma linha de 5 unidades inclinada a 30°.",
+   "certo": false,
+   "porque": "@5,30 é cartesiana: anda 5 em x e 30 em y. A polar relativa é @5&lt;30 (distância&lt;ângulo)."
+  },
+  {
+   "id": "ce24-v17",
+   "afirmacao": "Partindo de 10,20 no LINE, as entradas @30,0 e @0,15 levam ao ponto absoluto 40,35.",
+   "certo": true,
+   "porque": "10 + 30 = 40 em x; 20 + 15 = 35 em y: o @ soma ao último ponto."
+  },
+  {
+   "id": "ce24-v18",
+   "afirmacao": "Na coordenada polar do AutoCAD, o ângulo 0° aponta para cima e cresce no sentido horário.",
+   "certo": false,
+   "porque": "0° aponta para a direita e o ângulo cresce no sentido anti-horário: 90° para cima, 180° para a esquerda."
+  },
+  {
+   "id": "ce24-v19",
+   "afirmacao": "No AutoCAD, a tecla F3 liga e desliga o ORTHO.",
+   "certo": false,
+   "porque": "F3 é o OSNAP (captura de pontos). O ORTHO, só horizontal e vertical, é o F8."
+  },
+  {
+   "id": "ce24-v20",
+   "afirmacao": "Com o ORTHO (F8) ativo, ligar o POLAR (F10) desliga o ORTHO automaticamente.",
+   "certo": true,
+   "porque": "ORTHO e POLAR são mutuamente exclusivos: ligar um desliga o outro."
+  },
+  {
+   "id": "ce24-v21",
+   "afirmacao": "Uma layer congelada continua visível na tela, mas não pode ser editada.",
+   "certo": false,
+   "porque": "Visível e não editável é a layer bloqueada (lock). A congelada some e nem é processada."
+  },
+  {
+   "id": "ce24-v22",
+   "afirmacao": "A layer corrente não pode ser congelada; é preciso tornar outra layer corrente antes.",
+   "certo": true,
+   "porque": "A layer corrente pode ser desligada, com aviso, mas não congelada."
+  },
+  {
+   "id": "ce24-v23",
+   "afirmacao": "Para que o desenho da elétrica mostre sempre a versão mais recente da planta, insere-se a planta como bloco com INSERT.",
+   "certo": false,
+   "porque": "O vínculo que atualiza é a XREF. Bloco inserido fica gravado dentro do desenho e não acompanha a mudança do original."
+  },
+  {
+   "id": "ce24-v24",
+   "afirmacao": "O que distingue o BIM do CAD é trabalhar com objetos paramétricos com informações, cuja mudança atualiza plantas, cortes e quantitativos.",
+   "certo": true,
+   "porque": "O CAD também desenha em 3D, grava DWG e imprime em escala; o modelo de objetos com informação é o que define o BIM."
+  },
+  {
+   "id": "ce24-v25",
+   "afirmacao": "IFC é o formato aberto de troca de modelos entre programas BIM.",
+   "certo": true,
+   "porque": "IFC é o formato aberto do BIM; DWG é o arquivo nativo do AutoCAD e DXF o de intercâmbio do CAD."
+  },
+  {
+   "id": "ce24-v26",
+   "afirmacao": "Pela sequência da NBR 6492:2021, o anteprojeto vem antes do estudo preliminar.",
+   "certo": false,
+   "porque": "A ordem é estudo preliminar → anteprojeto → projeto legal → projeto executivo (NBR 6492:2021, itens 5.1 a 5.7)."
+  },
+  {
+   "id": "ce24-v27",
+   "afirmacao": "O anteprojeto é a etapa em que o partido arquitetônico é definido e desenvolvido, com pré-dimensionamento dos elementos.",
+   "certo": true,
+   "porque": "Anteprojeto: partido definido e pré-dimensionado, base para a aprovação do cliente. O estudo preliminar é a concepção inicial."
+  },
+  {
+   "id": "ce24-v28",
+   "afirmacao": "Na Lei 14.133/2021, o projeto básico é a peça técnica com todos os subsídios necessários à elaboração do anteprojeto.",
+   "certo": false,
+   "porque": "É o contrário: o anteprojeto subsidia o projeto básico (art. 6º). Ordem da lei: anteprojeto → projeto básico → projeto executivo."
+  },
+  {
+   "id": "ce24-v29",
+   "afirmacao": "Na escala 1:50, uma parede de 6 m mede 12 cm no papel.",
+   "certo": true,
+   "porque": "6 m = 600 cm; 600 ÷ 50 = 12 cm."
+  },
+  {
+   "id": "ce24-v30",
+   "afirmacao": "Pela NBR 6492:2021, na planta baixa, beirais e marquises acima do plano de corte são representados com linha tracejada estreita.",
+   "certo": false,
+   "porque": "A Tabela A.1 da NBR 6492:2021 usa traço e dois pontos estreita para balanço, marquise e beiral; a tracejada estreita é de arestas não visíveis (muitos escritórios ainda usam tracejada, mas a norma não)."
+  }
+ ]
+}

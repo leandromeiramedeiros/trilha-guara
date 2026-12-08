@@ -1,0 +1,682 @@
+{
+ "id": "ce23",
+ "roteiros": [
+  {
+   "id": "ce23-r1",
+   "titulo": "Largura mínima: corredor, passagem, rampa",
+   "reconhecer": "Situação de projeto que pede a largura mínima de corredor, passagem junto a obstáculo ou rampa, com 0,80, 0,90, 1,20 e 1,50 m nas alternativas.",
+   "passos": [
+    "Sublinhe o elemento: corredor, obstáculo, porta ou rampa.",
+    "Em corredor, marque o uso antes da extensão: uso público pede 1,50 m em qualquer extensão.",
+    "Se o uso for comum, compare a extensão: até 4 m, 0,90 m; até 10 m, 1,20 m; acima de 10 m, 1,50 m.",
+    "Procure \"existente\" ou \"reforma\": corredor de 0,90 m com bolsão a cada 15 m; rampa de 0,90 m.",
+    "Em obstáculo, meça a extensão: até 0,40 m, passagem de 0,80 m; mais longo, 0,90 m."
+   ],
+   "armadilha": "Aplicar a escala por extensão a um corredor de uso público, ou marcar 0,80 m para um obstáculo mais longo que 0,40 m.",
+   "exemplo": "ce23-q3"
+  },
+  {
+   "id": "ce23-r2",
+   "titulo": "Rampa: comprimento, segmentos e patamares",
+   "reconhecer": "Dá o desnível e a inclinação (8,33 % ou 1:12) e pede o comprimento horizontal, o número de segmentos ou a extensão total da rampa.",
+   "passos": [
+    "Escreva i = h × 100 ÷ c e troque 8,33 % por 1:12: c = 12 × h.",
+    "Ache o limite por segmento: 0,80 m até 8,33 %; 1,00 m até 6,25 %; 1,50 m até 5 %.",
+    "Divida o desnível total pelo limite: o resultado é o número de segmentos.",
+    "Conte os patamares intermediários: número de segmentos menos 1.",
+    "Some os segmentos e os patamares de 1,20 m (o mínimo; 1,50 m é só o recomendado)."
+   ],
+   "armadilha": "Contar um patamar por segmento, usar 1,50 m no patamar ou fazer h ÷ 0,12, confundindo 1:12 com 12 %.",
+   "exemplo": "ce23-q11"
+  },
+  {
+   "id": "ce23-r3",
+   "titulo": "Escada: piso pela fórmula de Blondel",
+   "reconhecer": "Dá a altura a vencer e o número de degraus ou espelhos iguais e pede o piso: o menor, o maior ou o único que atende à norma.",
+   "passos": [
+    "Calcule o espelho: e = altura ÷ número de espelhos.",
+    "Confira se o espelho está entre 0,16 m e 0,18 m.",
+    "Dobre o espelho e escreva 0,63 ≤ p + 2e ≤ 0,65.",
+    "Subtraia 2e dos dois lados para achar a faixa do piso.",
+    "Cruze essa faixa com o limite do piso, 0,28 m a 0,32 m, e escolha o que foi pedido."
+   ],
+   "armadilha": "Parar na fórmula: 0,27 m pode caber na soma, mas fica abaixo do piso mínimo de 0,28 m. Ou esquecer o 2 de 2e.",
+   "exemplo": "ce23-q34"
+  },
+  {
+   "id": "ce23-r4",
+   "titulo": "Percentuais: vagas e sanitários",
+   "reconhecer": "Dá o total de vagas ou de apartamentos e pede quantos devem ser reservados, quase sempre com a palavra \"respectivamente\".",
+   "passos": [
+    "Identifique o grupo: pessoa com deficiência, idoso, sanitário comum ou serviço de saúde.",
+    "Escolha o percentual: 2 % PcD (mín. 1), 5 % idosos; saúde com internação 10 % + 10 % adaptáveis.",
+    "Calcule cada percentual sobre o total dado.",
+    "Confira a ordem pedida em \"respectivamente\" antes de marcar."
+   ],
+   "armadilha": "Inverter a ordem (10 e 4 em vez de 4 e 10) ou usar a regra geral de 5 % num hospital com internação.",
+   "exemplo": "ce23-q19"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "ce23-g1",
+   "q": "ce23-q3",
+   "roteiro": "ce23-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Corredor de uso público, 6,00 m de extensão. Qual dado você lê primeiro?",
+     "opcoes": [
+      "O uso: comum ou público",
+      "A extensão: 6,00 m"
+     ],
+     "correta": 0,
+     "dica": "A escala por extensão não vale para todo corredor.",
+     "explica": "O uso decide qual regra vale. A escala 0,90 / 1,20 / 1,50 m por extensão é do corredor de uso comum (item 6.11.1)."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "No corredor de uso público, a extensão de 6,00 m muda a largura mínima?",
+     "opcoes": [
+      "Não: 1,50 m em qualquer extensão",
+      "Sim: até 10 m vale 1,20 m"
+     ],
+     "correta": 0,
+     "dica": "Pense no fluxo de um prédio público.",
+     "explica": "Uso público: 1,50 m qualquer que seja a extensão. O 1,20 m até 10 m é do uso comum; aplicá-lo aqui é a pegadinha."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Então a largura mínima do corredor é:",
+     "opcoes": [
+      "1,50 m",
+      "1,20 m",
+      "0,90 m"
+     ],
+     "correta": 0,
+     "dica": "Use a regra do uso público.",
+     "explica": "1,50 m. O 1,20 m seria de um corredor comum entre 4 m e 10 m; o 0,90 m, de corredor comum de até 4 m."
+    }
+   ],
+   "fecho": "Leia o uso antes da extensão: público dá 1,50 m em qualquer extensão. Quem aplica a escala do uso comum aos 6,00 m marca 1,20 m."
+  },
+  {
+   "id": "ce23-g2",
+   "q": "ce23-q10",
+   "roteiro": "ce23-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Desnível de 0,60 m a 8,33 % (1:12). O que a questão pede?",
+     "opcoes": [
+      "O comprimento da projeção horizontal",
+      "O número de segmentos",
+      "A inclinação da rampa"
+     ],
+     "correta": 0,
+     "dica": "Releia o fim do enunciado.",
+     "explica": "Pede o comprimento mínimo da projeção horizontal: o c da fórmula i = h × 100 ÷ c."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual montagem dá o comprimento de cabeça?",
+     "opcoes": [
+      "c = 12 × h (1:12)",
+      "c = h ÷ 0,12 (12 %)",
+      "c = 8 × h (1:8)"
+     ],
+     "correta": 0,
+     "dica": "1:12 quer dizer 1 de altura para 12 de comprimento.",
+     "explica": "8,33 % = 1:12, então c = 12 × h. Dividir por 0,12 confunde 1:12 com 12 % e dá 5,00 m; 1:8 é 12,5 %, só de reforma, e dá 4,80 m."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "A 8,33 %, os 0,60 m cabem em um segmento só?",
+     "opcoes": [
+      "Sim: o limite por segmento é 0,80 m",
+      "Não: precisa de dois segmentos e um patamar"
+     ],
+     "correta": 0,
+     "dica": "Qual o desnível máximo por segmento na faixa até 8,33 %?",
+     "explica": "Entre 6,25 % e 8,33 %, cada segmento vence até 0,80 m (Tabela 4). Como 0,60 m é menor, um segmento basta e não entra patamar na conta."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto mede a projeção horizontal?",
+     "valor": 7.2,
+     "unidade": "m",
+     "dica": "Multiplique o desnível por 12.",
+     "explica": "c = 12 × 0,60 = 7,20 m. Conferência: 0,60 × 100 ÷ 7,20 ≈ 8,33 %."
+    }
+   ],
+   "fecho": "8,33 % é 1:12: c = 12 × 0,60 = 7,20 m, em um segmento só. Os erros típicos são dividir por 0,12 (5,00 m) ou usar 1:8 (4,80 m)."
+  },
+  {
+   "id": "ce23-g3",
+   "q": "ce23-q11",
+   "roteiro": "ce23-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Rampa a 8,33 % vence 1,60 m. Qual o desnível máximo de cada segmento?",
+     "opcoes": [
+      "0,80 m",
+      "1,00 m",
+      "1,50 m"
+     ],
+     "correta": 0,
+     "dica": "Quanto mais íngreme, menor o desnível por segmento.",
+     "explica": "Tabela 4: até 8,33 %, 0,80 m por segmento. 1,00 m vale até 6,25 %; 1,50 m, até 5 %."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos segmentos de rampa?",
+     "valor": 2,
+     "unidade": "segmentos",
+     "dica": "Divida o desnível total pelo limite por segmento.",
+     "explica": "1,60 ÷ 0,80 = 2 segmentos."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quantos patamares intermediários entram na conta?",
+     "opcoes": [
+      "1, entre os dois segmentos",
+      "2, um por segmento",
+      "Nenhum"
+     ],
+     "correta": 0,
+     "dica": "Desenhe dois segmentos em linha: quantos patamares ficam entre eles?",
+     "explica": "Dois segmentos têm 1 patamar entre eles; os de início e fim foram excluídos pelo enunciado. Contar 2 leva a 21,60 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Projeção horizontal de cada segmento?",
+     "valor": 9.6,
+     "unidade": "m",
+     "dica": "Em 1:12, comprimento = 12 × desnível do segmento.",
+     "explica": "0,80 × 12 = 9,60 m por segmento; os dois somam 19,20 m."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual comprimento usar no patamar?",
+     "opcoes": [
+      "1,20 m, o mínimo",
+      "1,50 m, o recomendado"
+     ],
+     "correta": 0,
+     "dica": "O enunciado fala em comprimento mínimo normativo.",
+     "explica": "Patamar mínimo de 1,20 m (item 6.6.4). Com 1,50 m, o recomendado, o total vira 20,70 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Extensão horizontal total mínima?",
+     "valor": 20.4,
+     "unidade": "m",
+     "dica": "Some os dois segmentos e o patamar.",
+     "explica": "19,20 + 1,20 = 20,40 m."
+    }
+   ],
+   "fecho": "1,60 ÷ 0,80 = 2 segmentos de 9,60 m e 1 patamar de 1,20 m: 20,40 m. Esquecer o patamar dá 19,20 m; usar 1,50 m dá 20,70 m."
+  },
+  {
+   "id": "ce23-g4",
+   "q": "ce23-q35",
+   "roteiro": "ce23-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Rampa de 2,40 m a 1:12. O que entra na soma do comprimento?",
+     "opcoes": [
+      "Segmentos + patamares intermediários",
+      "Segmentos + todos os patamares, com início e fim",
+      "Só os segmentos"
+     ],
+     "correta": 0,
+     "dica": "Releia o que o enunciado manda considerar.",
+     "explica": "O enunciado pede os segmentos e apenas os patamares intermediários, com a dimensão mínima."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos segmentos, com 0,80 m de desnível cada?",
+     "valor": 3,
+     "unidade": "segmentos",
+     "dica": "Desnível total ÷ desnível por segmento.",
+     "explica": "2,40 ÷ 0,80 = 3 segmentos."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quantos patamares intermediários?",
+     "opcoes": [
+      "2",
+      "3",
+      "1"
+     ],
+     "correta": 0,
+     "dica": "Entre 3 trechos em linha, quantas pausas cabem?",
+     "explica": "Segmentos menos 1: 3 − 1 = 2 patamares. Contar 3 dá 32,40 m; contar 1 dá 30,00 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Comprimento dos 3 segmentos juntos?",
+     "valor": 28.8,
+     "unidade": "m",
+     "dica": "Cada segmento mede 12 × 0,80.",
+     "explica": "Cada segmento: 0,80 × 12 = 9,60 m. Três: 3 × 9,60 = 28,80 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Comprimento total em projeção horizontal?",
+     "valor": 31.2,
+     "unidade": "m",
+     "dica": "Some os segmentos e os patamares de 1,20 m.",
+     "explica": "2 × 1,20 = 2,40 m de patamares; 28,80 + 2,40 = 31,20 m."
+    }
+   ],
+   "fecho": "3 segmentos de 9,60 m (28,80 m) e 2 patamares de 1,20 m (2,40 m): 31,20 m. O erro típico é contar um patamar por segmento (32,40 m)."
+  },
+  {
+   "id": "ce23-g5",
+   "q": "ce23-q14",
+   "roteiro": "ce23-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Escada de 2,72 m com 16 espelhos. O que a questão pede?",
+     "opcoes": [
+      "O menor piso admissível",
+      "O maior piso admissível",
+      "O espelho"
+     ],
+     "correta": 0,
+     "dica": "Procure a palavra que define o extremo.",
+     "explica": "Pede o MENOR piso p. O espelho é só o caminho para chegar nele."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual a primeira conta?",
+     "opcoes": [
+      "e = altura ÷ número de espelhos",
+      "p = altura ÷ número de espelhos"
+     ],
+     "correta": 0,
+     "dica": "A altura é vencida pelos espelhos, não pelos pisos.",
+     "explica": "O desnível é a soma dos espelhos: e = 2,72 ÷ 16."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto mede o espelho?",
+     "valor": 0.17,
+     "unidade": "m",
+     "dica": "Confira multiplicando o resultado por 16.",
+     "explica": "e = 2,72 ÷ 16 = 0,17 m, dentro da faixa de 0,16 m a 0,18 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale 2e?",
+     "valor": 0.34,
+     "unidade": "m",
+     "dica": "Dobre o espelho.",
+     "explica": "2 × 0,17 = 0,34 m. Esquecer o 2 leva ao distrator 0,46 m (0,63 − 0,17)."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual condição dá o MENOR piso?",
+     "opcoes": [
+      "p + 2e ≥ 0,63",
+      "p + 2e ≤ 0,65",
+      "p + e ≥ 0,63"
+     ],
+     "correta": 0,
+     "dica": "O menor valor vem do limite de baixo.",
+     "explica": "O limite inferior da soma fixa o piso mínimo: p ≥ 0,63 − 2e. O limite de 0,65 dá o maior piso (0,31 m)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual o menor piso admissível?",
+     "valor": 0.29,
+     "unidade": "m",
+     "dica": "Subtraia 2e de 0,63 e confira a faixa de 0,28 m a 0,32 m.",
+     "explica": "p = 0,63 − 0,34 = 0,29 m, que respeita a faixa de 0,28 m a 0,32 m. O 0,28 m daria soma de 0,62 m, abaixo de 0,63 m."
+    }
+   ],
+   "fecho": "e = 2,72 ÷ 16 = 0,17 m; 2e = 0,34 m; p ≥ 0,63 − 0,34 = 0,29 m. Marcar 0,28 m (o mínimo da norma) ignora a fórmula; 0,31 m é o maior piso."
+  },
+  {
+   "id": "ce23-g6",
+   "q": "ce23-q34",
+   "roteiro": "ce23-r3",
+   "passos": [
+    {
+     "tipo": "numero",
+     "pergunta": "Desnível de 2,88 m com 16 espelhos iguais. Quanto mede o espelho?",
+     "valor": 0.18,
+     "unidade": "m",
+     "dica": "Altura ÷ número de espelhos.",
+     "explica": "e = 2,88 ÷ 16 = 0,18 m, no limite de cima da faixa de 0,16 m a 0,18 m."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale 2e?",
+     "valor": 0.36,
+     "unidade": "m",
+     "dica": "Dobre o espelho.",
+     "explica": "2 × 0,18 = 0,36 m."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Que faixa de piso a fórmula 0,63 ≤ p + 2e ≤ 0,65 permite?",
+     "opcoes": [
+      "0,27 ≤ p ≤ 0,29",
+      "0,29 ≤ p ≤ 0,31",
+      "0,45 ≤ p ≤ 0,47"
+     ],
+     "correta": 0,
+     "dica": "Tire 0,36 dos dois lados.",
+     "explica": "0,63 − 0,36 = 0,27 e 0,65 − 0,36 = 0,29. A faixa 0,45 a 0,47 vem de tirar só e (esquecer o 2); 0,29 a 0,31 é a faixa de quem usa e = 0,17."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Cruzando com o limite de piso (0,28 m a 0,32 m), qual piso atende a tudo?",
+     "opcoes": [
+      "0,28 m",
+      "0,27 m",
+      "0,30 m"
+     ],
+     "correta": 0,
+     "dica": "Um valor da faixa da fórmula fica abaixo do piso mínimo.",
+     "explica": "A interseção é 0,28 m a 0,29 m: só 0,28 m (0,28 + 0,36 = 0,64). O 0,27 m cumpre a fórmula, mas é menor que 0,28 m; o 0,30 m dá soma de 0,66 m."
+    }
+   ],
+   "fecho": "e = 0,18 m, 2e = 0,36 m, fórmula dá 0,27 a 0,29 m e o limite do piso corta para 0,28 a 0,29 m: 0,28 m. Quem para na fórmula marca 0,27 m."
+  },
+  {
+   "id": "ce23-g7",
+   "q": "ce23-q19",
+   "roteiro": "ce23-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual percentual de vagas é reservado a pessoas com deficiência (LBI)?",
+     "opcoes": [
+      "2 %",
+      "5 %",
+      "10 %"
+     ],
+     "correta": 0,
+     "dica": "É o menor dos dois percentuais de vagas.",
+     "explica": "Lei 13.146/2015, art. 47: 2 % das vagas, no mínimo 1."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "E a pessoas idosas (Estatuto da Pessoa Idosa)?",
+     "opcoes": [
+      "5 %",
+      "2 %",
+      "10 %"
+     ],
+     "correta": 0,
+     "dica": "Macete: Deficiência 2, Idoso 5.",
+     "explica": "Lei 10.741/2003, art. 41: 5 % das vagas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas vagas para pessoas com deficiência, de 200?",
+     "valor": 4,
+     "unidade": "vagas",
+     "dica": "2 % de 200.",
+     "explica": "2 % de 200 = 4 vagas."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas vagas para idosos, de 200?",
+     "valor": 10,
+     "unidade": "vagas",
+     "dica": "5 % de 200.",
+     "explica": "5 % de 200 = 10 vagas."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "O enunciado pede deficiência e idosos, \"respectivamente\". Qual resposta?",
+     "opcoes": [
+      "4 e 10",
+      "10 e 4"
+     ],
+     "correta": 0,
+     "dica": "Siga a ordem em que os grupos aparecem no enunciado.",
+     "explica": "Primeiro deficiência (4), depois idosos (10). O 10 e 4 tem os números certos na ordem invertida."
+    }
+   ],
+   "fecho": "2 % de 200 = 4 (deficiência) e 5 % de 200 = 10 (idosos): 4 e 10. A armadilha é a ordem invertida, 10 e 4."
+  },
+  {
+   "id": "ce23-g8",
+   "q": "ce23-q29",
+   "roteiro": "ce23-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Hospital com 20 apartamentos de internação. Qual regra vale?",
+     "opcoes": [
+      "Saúde com internação: 10 % acessíveis + 10 % adaptáveis",
+      "Regra geral: 5 % de cada peça",
+      "Ambulatório: 10 % acessíveis, sem adaptáveis"
+     ],
+     "correta": 0,
+     "dica": "Repare na palavra \"internação\".",
+     "explica": "Item 10.10.1: com internação, no mínimo 10 % dos banheiros dos apartamentos acessíveis (mínimo 1) e recomenda-se outros 10 % adaptáveis."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos banheiros acessíveis, no mínimo?",
+     "valor": 2,
+     "unidade": "banheiros",
+     "dica": "10 % de 20.",
+     "explica": "10 % de 20 = 2 banheiros acessíveis."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos adaptáveis a norma recomenda além deles?",
+     "valor": 2,
+     "unidade": "banheiros",
+     "dica": "Outros 10 % do total.",
+     "explica": "Outros 10 % de 20 = 2 adaptáveis."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "A resposta, acessíveis e adaptáveis, respectivamente:",
+     "opcoes": [
+      "2 e 2",
+      "4 e nenhum",
+      "1 e 1"
+     ],
+     "correta": 0,
+     "dica": "Não some as parcelas.",
+     "explica": "2 e 2. O 4 e nenhum soma as duas parcelas como se todas fossem acessíveis; o 1 e 1 usa os 5 % da regra geral."
+    }
+   ],
+   "fecho": "Serviço de saúde com internação: 10 % de 20 = 2 acessíveis e outros 10 % = 2 adaptáveis recomendados. O erro clássico é aplicar os 5 % da regra geral."
+  }
+ ],
+ "vf": [
+  {
+   "id": "ce23-v1",
+   "afirmacao": "Em corredor de uso comum com até 4 m de extensão, a largura mínima é de 0,90 m.",
+   "certo": true,
+   "porque": "Item 6.11.1: uso comum, até 4 m, 0,90 m; até 10 m, 1,20 m; acima de 10 m, 1,50 m."
+  },
+  {
+   "id": "ce23-v2",
+   "afirmacao": "Corredor de uso comum com 8 m de extensão pode ter largura mínima de 0,90 m.",
+   "certo": false,
+   "porque": "0,90 m vale só até 4 m de extensão. Entre 4 m e 10 m, a largura mínima é 1,20 m."
+  },
+  {
+   "id": "ce23-v3",
+   "afirmacao": "Corredor de uso público com 6 m de extensão exige largura mínima de 1,20 m.",
+   "certo": false,
+   "porque": "Uso público: 1,50 m em qualquer extensão. A escala por extensão vale para o corredor de uso comum."
+  },
+  {
+   "id": "ce23-v4",
+   "afirmacao": "Junto a obstáculo isolado de até 0,40 m de extensão, a passagem livre mínima para cadeira de rodas é de 0,80 m.",
+   "certo": true,
+   "porque": "Item 4.3.2: 0,80 m para obstáculo de até 0,40 m de extensão; se for mais longo, 0,90 m."
+  },
+  {
+   "id": "ce23-v5",
+   "afirmacao": "Em edificação existente, admite-se corredor de 0,90 m com bolsões de retorno a cada 50 m, no máximo.",
+   "certo": false,
+   "porque": "Bolsão para giro de 180°, no mínimo um a cada 15 m (item 6.11.1.1). 50 m é a distância das vagas ao acesso."
+  },
+  {
+   "id": "ce23-v6",
+   "afirmacao": "O módulo de referência da NBR 9050 mede 0,80 m × 1,20 m, a projeção de uma pessoa em cadeira de rodas.",
+   "certo": true,
+   "porque": "M.R. = 0,80 m × 1,20 m. Dele vem, por exemplo, o vão livre de porta de 0,80 m."
+  },
+  {
+   "id": "ce23-v7",
+   "afirmacao": "Para girar 180° sem deslocamento, a cadeira de rodas precisa de área de 1,20 m × 1,20 m.",
+   "certo": false,
+   "porque": "1,20 × 1,20 m é o giro de 90°. Para 180°: 1,50 m × 1,20 m; para 360°: círculo de 1,50 m."
+  },
+  {
+   "id": "ce23-v8",
+   "afirmacao": "Desnível de até 5 mm em rota acessível dispensa tratamento.",
+   "certo": true,
+   "porque": "Item 6.3.4: até 5 mm, nada; de 5 mm a 20 mm, inclinação de até 1:2 (50 %); acima de 20 mm, degrau."
+  },
+  {
+   "id": "ce23-v9",
+   "afirmacao": "Em piso novo, um desnível de 15 mm deve ser tratado como degrau.",
+   "certo": false,
+   "porque": "Entre 5 mm e 20 mm basta inclinação de até 1:2 (50 %). É degrau só acima de 20 mm."
+  },
+  {
+   "id": "ce23-v10",
+   "afirmacao": "Em reforma, desnível de até 75 mm pode ser vencido com inclinação de até 12,5 %.",
+   "certo": true,
+   "porque": "Item 6.3.4.2: em reforma, até 75 mm com inclinação máxima de 12,5 %."
+  },
+  {
+   "id": "ce23-v11",
+   "afirmacao": "A inclinação transversal máxima do piso da rota acessível é de 3 % em áreas internas e 2 % em externas.",
+   "certo": false,
+   "porque": "É o contrário: 2 % interno e 3 % externo. O ambiente externo precisa de mais caimento para a chuva."
+  },
+  {
+   "id": "ce23-v12",
+   "afirmacao": "Rampa a 8,33 % que vence desnível de 0,50 m tem 6,00 m de projeção horizontal.",
+   "certo": true,
+   "porque": "8,33 % = 1:12: c = 12 × 0,50 = 6,00 m. Conferência: 0,50 × 100 ÷ 6,00 = 8,33 %."
+  },
+  {
+   "id": "ce23-v13",
+   "afirmacao": "Rampa com 5,00 m de projeção horizontal que vence 0,25 m tem inclinação de 20 %.",
+   "certo": false,
+   "porque": "i = h × 100 ÷ c = 0,25 × 100 ÷ 5,00 = 5 %. O 20 % vem de inverter a divisão."
+  },
+  {
+   "id": "ce23-v14",
+   "afirmacao": "Em rampa com inclinação entre 6,25 % e 8,33 %, cada segmento pode vencer até 1,00 m de desnível.",
+   "certo": false,
+   "porque": "Até 8,33 %: 0,80 m por segmento. O 1,00 m vale até 6,25 %; o 1,50 m, até 5 %."
+  },
+  {
+   "id": "ce23-v15",
+   "afirmacao": "Em rampa com inclinação entre 6,25 % e 8,33 %, admitem-se no máximo 15 segmentos.",
+   "certo": true,
+   "porque": "Tabela 4: 15 segmentos de até 0,80 m cada. Até 6,25 %, não há limite de segmentos."
+  },
+  {
+   "id": "ce23-v16",
+   "afirmacao": "O patamar de rampa deve ter comprimento mínimo de 1,50 m.",
+   "certo": false,
+   "porque": "Mínimo de 1,20 m; 1,50 m é o recomendado (item 6.6.4)."
+  },
+  {
+   "id": "ce23-v17",
+   "afirmacao": "Em edificação existente com largura impraticável, admite-se rampa de 0,80 m de largura com segmentos de até 4,00 m.",
+   "certo": false,
+   "porque": "A largura admitida é 0,90 m, com segmentos de no máximo 4,00 m em projeção horizontal (item 6.6.2.7)."
+  },
+  {
+   "id": "ce23-v18",
+   "afirmacao": "Pela fórmula de Blondel da NBR 9050, a soma do piso com o dobro do espelho fica entre 0,63 m e 0,65 m.",
+   "certo": true,
+   "porque": "Item 6.8.2: 0,63 m ≤ p + 2e ≤ 0,65 m."
+  },
+  {
+   "id": "ce23-v19",
+   "afirmacao": "Espelho de 0,19 m atende à norma desde que p + 2e fique entre 0,63 m e 0,65 m.",
+   "certo": false,
+   "porque": "O espelho tem de ficar entre 0,16 m e 0,18 m, além da fórmula. A fórmula sozinha não basta."
+  },
+  {
+   "id": "ce23-v20",
+   "afirmacao": "Escada que vence 2,72 m com 16 espelhos iguais tem espelho de 0,17 m.",
+   "certo": true,
+   "porque": "e = 2,72 ÷ 16 = 0,17 m, dentro da faixa de 0,16 m a 0,18 m."
+  },
+  {
+   "id": "ce23-v21",
+   "afirmacao": "Corrimãos de seção circular devem ter diâmetro entre 30 mm e 45 mm.",
+   "certo": true,
+   "porque": "Itens 4.6.5 e 6.9.3: de 30 mm a 45 mm, afastados no mínimo 40 mm da parede. 25 mm a 35 mm é o puxador de porta."
+  },
+  {
+   "id": "ce23-v22",
+   "afirmacao": "Os corrimãos de rampas e escadas ficam nos dois lados, a 0,92 m e a 0,75 m do piso.",
+   "certo": false,
+   "porque": "Alturas de 0,92 m e 0,70 m. O 0,75 m é a altura das barras de apoio do sanitário."
+  },
+  {
+   "id": "ce23-v23",
+   "afirmacao": "Em porta de duas folhas, pelo menos uma delas deve ter vão livre de 0,80 m.",
+   "certo": true,
+   "porque": "Item 6.11.2.4: pelo menos uma folha com 0,80 m. Somar as folhas é o erro clássico."
+  },
+  {
+   "id": "ce23-v24",
+   "afirmacao": "Estacionamento com 200 vagas deve reservar 10 vagas a pessoas com deficiência e 4 a idosos.",
+   "certo": false,
+   "porque": "Ordem invertida: 2 % de 200 = 4 para pessoas com deficiência; 5 % de 200 = 10 para idosos."
+  },
+  {
+   "id": "ce23-v25",
+   "afirmacao": "Se a rota acessível até o acesso for impraticável, as vagas reservadas devem ficar a no máximo 50 m de um acesso acessível.",
+   "certo": true,
+   "porque": "NBR 9050, item 6.2.4: no máximo 50 m de um acesso acessível."
+  },
+  {
+   "id": "ce23-v26",
+   "afirmacao": "Em serviço de saúde com internação, no mínimo 5 % dos banheiros dos apartamentos devem ser acessíveis.",
+   "certo": false,
+   "porque": "Com internação: 10 % acessíveis (mínimo 1), recomendando-se outros 10 % adaptáveis (item 10.10). 5 % é a regra geral."
+  },
+  {
+   "id": "ce23-v27",
+   "afirmacao": "A Lei 10.048/2000 trata da prioridade de atendimento, e a Lei 10.098/2000, das normas gerais de acessibilidade.",
+   "certo": true,
+   "porque": "10.048/2000: prioridade; 10.098/2000: normas gerais. O Decreto 5.296/2004 regulamenta as duas."
+  },
+  {
+   "id": "ce23-v28",
+   "afirmacao": "Adaptável é o espaço cujas características originais já foram alteradas para se tornar acessível.",
+   "certo": false,
+   "porque": "Esse é o adaptado (já foi). Adaptável é o espaço cujas características podem ser alteradas para se tornar acessível."
+  },
+  {
+   "id": "ce23-v29",
+   "afirmacao": "A faixa livre da calçada deve ter no mínimo 1,20 m de largura e 2,10 m de altura livre.",
+   "certo": true,
+   "porque": "Faixa livre: mínimo 1,20 m de largura, 2,10 m de altura livre e inclinação transversal até 3 %."
+  },
+  {
+   "id": "ce23-v30",
+   "afirmacao": "Entre os princípios do desenho universal, a tolerância ao erro busca reduzir riscos e consequências de ações acidentais.",
+   "certo": true,
+   "porque": "Tolerância ao erro é um dos 7 princípios e minimiza riscos de ações acidentais ou não intencionais."
+  }
+ ]
+}

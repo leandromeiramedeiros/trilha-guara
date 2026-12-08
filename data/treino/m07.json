@@ -1,0 +1,802 @@
+{
+ "id": "m07",
+ "roteiros": [
+  {
+   "id": "m07-r1",
+   "titulo": "x · (x + k) = N: fatore de cabeça",
+   "reconhecer": "Total = fileiras × itens por fileira, ou área = largura × comprimento, com um lado k maior que o outro. Ou páginas e números consecutivos.",
+   "passos": [
+    "Chame o menor de x e escreva o outro como x + k. Monte x · (x + k) = N.",
+    "Veja entre quais quadrados N está: os dois números ficam em volta da raiz de N.",
+    "Teste o par vizinho com diferença k e confirme multiplicando.",
+    "Releia a última linha: o x quase nunca é a resposta (perímetro, x + k, massa total).",
+    "Faça a segunda conta: perímetro = 2 × (soma dos lados); g ÷ 1.000 = kg."
+   ],
+   "armadilha": "Usar um par com o produto certo e a diferença errada, ou marcar o x (ou a meia volta) quando a pergunta é o outro número ou o perímetro.",
+   "exemplo": "m07-q12"
+  },
+  {
+   "id": "m07-r2",
+   "titulo": "Cada um com cada outro: n · (n − 1)",
+   "reconhecer": "\"Cada um enviou a cada um dos outros\" (mensagens, ofícios, relatórios) ou \"aperto de mão\"; o enunciado dá o total e pede n ou uma segunda conta.",
+   "passos": [
+    "Decida: envio com sentido conta o par duas vezes, n · (n − 1). Aperto de mão conta uma vez: n · (n − 1) ÷ 2.",
+    "Se for aperto de mão, dobre o total para chegar a n · (n − 1).",
+    "Procure dois consecutivos com aquele produto, em volta da raiz. O n é o maior do par.",
+    "Para \"e se fossem 2 a mais\": some 2 ao n e refaça (n + 2) × (n + 1).",
+    "Releia: a pergunta é o novo total, o acréscimo ou o próprio n?"
+   ],
+   "armadilha": "Somar só 1 em vez de 2, usar n × n (ninguém envia para si mesmo), dividir por 2 quando o envio tem sentido, ou marcar o n − 1.",
+   "exemplo": "m07-q13"
+  },
+  {
+   "id": "m07-r3",
+   "titulo": "Arrume e leia soma e produto",
+   "reconhecer": "Equação com termos dos dois lados (x² + 10 = 7x), ou dois grupos com total e número de encontros dados (cada A com cada B).",
+   "passos": [
+    "Arrume: tudo de um lado, zero do outro, na ordem x², x, número. Leve o sinal junto.",
+    "Se a ≠ 1, divida a equação toda por a.",
+    "Leia: soma = b com sinal trocado; produto = c.",
+    "Pelo sinal do produto: negativo, sinais contrários; positivo, o sinal da soma.",
+    "Liste os pares que multiplicam c e pegue o que dá a soma.",
+    "Descarte a raiz que não serve e responda o que foi pedido (a diferença, o total)."
+   ],
+   "armadilha": "Ler o b antes de arrumar (b = 7 em vez de −7), não trocar o sinal do b na soma, ou ler soma e produto sem dividir por a.",
+   "exemplo": "m07-q14"
+  },
+  {
+   "id": "m07-r4",
+   "titulo": "Duas arrumações e a raiz que não serve",
+   "reconhecer": "As mesmas peças em dois arranjos (x fileiras de x + 6 ou x − 2 fileiras de 20), ou condição \"mais de 100\", \"negativo\", \"par\" no enunciado.",
+   "passos": [
+    "Escreva o total de cada arrumação e iguale os dois.",
+    "Abra os parênteses e arrume em x² + bx + c = 0.",
+    "Ache as duas raízes por soma e produto.",
+    "Raiz negativa em quantidade ou medida: descarte.",
+    "Duas positivas: calcule o total com cada uma e deixe a frase do enunciado decidir."
+   ],
+   "armadilha": "Marcar o total da raiz descartada, que está entre as alternativas, ou esquecer o \"− 3 fileiras\" na segunda arrumação.",
+   "exemplo": "m07-q15"
+  },
+  {
+   "id": "m07-r5",
+   "titulo": "Incompletas, Δ e Bhaskara",
+   "reconhecer": "Falta o termo em x ou o número sozinho; a questão fala em raízes iguais ou sem raiz real; ou o a ≠ 1 com raiz fracionária.",
+   "passos": [
+    "Sem número sozinho (ax² + bx = 0): ponha x em evidência. Raízes 0 e −b/a.",
+    "Sem termo em x (ax² + c = 0): isole x² e tire a raiz (± ou nenhuma real).",
+    "Para contar raízes, calcule Δ = b² − 4ac: Δ = 0 iguais, Δ < 0 nenhuma real.",
+    "Sem par de cabeça, use x = (−b ± √Δ) ÷ (2a), com o b com sinal.",
+    "Confira por soma (−b/a) e produto (c/a)."
+   ],
+   "armadilha": "Cortar o x e perder a raiz 0, dividir por 2 em vez de 2a, ou usar −b = −9 quando b já é −9.",
+   "exemplo": "m07-q6"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "m07-g1",
+   "q": "m07-q12",
+   "roteiro": "m07-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "O perímetro do canteiro",
+      "A largura do canteiro",
+      "Largura + comprimento"
+     ],
+     "correta": 0,
+     "dica": "Releia a última frase do enunciado.",
+     "explica": "Pede o perímetro: a volta inteira. A largura e a meia volta são etapas do caminho."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com largura x, qual equação descreve o canteiro?",
+     "opcoes": [
+      "x · (x + 9) = 360",
+      "2x + 2 · (x + 9) = 360",
+      "x² + 9 = 360"
+     ],
+     "correta": 0,
+     "dica": "360 m² é área, e área de retângulo é largura × comprimento.",
+     "explica": "Comprimento x + 9; área = x · (x + 9) = 360. A segunda opção trata a área como se fosse perímetro."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual par de lados serve?",
+     "opcoes": [
+      "15 e 24",
+      "18 e 20",
+      "12 e 30"
+     ],
+     "correta": 0,
+     "dica": "Os três multiplicam 360. Qual tem diferença 9?",
+     "explica": "15 × 24 = 360 e 24 − 15 = 9. Já 18 × 20 tem diferença 2 e 12 × 30, diferença 18."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto dá largura + comprimento?",
+     "valor": 39,
+     "unidade": "m",
+     "dica": "Some os dois lados do par.",
+     "explica": "15 + 24 = 39 m. Isso é só meia volta."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o perímetro?",
+     "valor": 78,
+     "unidade": "m",
+     "dica": "O perímetro passa por cada lado duas vezes.",
+     "explica": "2 × 39 = 78 m."
+    }
+   ],
+   "fecho": "x · (x + 9) = 360 → par com diferença 9: 15 × 24. Perímetro 2 × (15 + 24) = 78 m. Erro típico: marcar 39 m (meia volta) ou usar um par de produto 360 com a diferença errada."
+  },
+  {
+   "id": "m07-g2",
+   "q": "m07-q11",
+   "roteiro": "m07-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "A massa das pastas de uma prateleira",
+      "A massa de todas as pastas",
+      "O número de prateleiras"
+     ],
+     "correta": 0,
+     "dica": "Leia o trecho depois de \"a massa\".",
+     "explica": "Pede a massa de UMA prateleira, não das 280 pastas."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "n · (n + 6) = 280. Qual é o par?",
+     "opcoes": [
+      "14 e 20",
+      "10 e 28",
+      "8 e 35"
+     ],
+     "correta": 0,
+     "dica": "A raiz de 280 fica entre 16 e 17. Procure diferença 6.",
+     "explica": "14 × 20 = 280 e 20 − 14 = 6. Os outros pares multiplicam 280, mas têm diferença 18 e 27."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quantas pastas há em cada prateleira?",
+     "opcoes": [
+      "20",
+      "14"
+     ],
+     "correta": 0,
+     "dica": "O n é o número de prateleiras; cada uma tem n + 6 pastas.",
+     "explica": "n = 14 prateleiras, com n + 6 = 20 pastas cada."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Massa de uma prateleira, em gramas?",
+     "valor": 7000,
+     "unidade": "g",
+     "dica": "Pastas da prateleira × 350 g.",
+     "explica": "20 × 350 = 7.000 g."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "E em quilogramas?",
+     "valor": 7,
+     "unidade": "kg",
+     "dica": "1 kg = 1.000 g.",
+     "explica": "7.000 ÷ 1.000 = 7 kg."
+    }
+   ],
+   "fecho": "n · (n + 6) = 280 → 14 × 20: 14 prateleiras de 20 pastas. 20 × 350 g = 7.000 g = 7 kg. Erros típicos: usar 14 pastas (dá 4,9 kg) ou dividir por 100 (dá 70 kg)."
+  },
+  {
+   "id": "m07-g3",
+   "q": "m07-q13",
+   "roteiro": "m07-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual equação descreve os 156 ofícios?",
+     "opcoes": [
+      "n · (n − 1) = 156",
+      "n · (n − 1) ÷ 2 = 156",
+      "n · n = 156"
+     ],
+     "correta": 0,
+     "dica": "Cada uma envia para as outras; de A para B e de B para A são dois ofícios.",
+     "explica": "Cada uma das n envia n − 1 ofícios: n · (n − 1) = 156. Dividir por 2 só vale para aperto de mão."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas secretarias há (n)?",
+     "valor": 13,
+     "dica": "Dois consecutivos com produto 156. O n é o maior.",
+     "explica": "13 × 12 = 156, então n = 13."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com 2 secretarias a mais, qual conta dá o total?",
+     "opcoes": [
+      "15 × 14",
+      "14 × 13",
+      "15 × 15"
+     ],
+     "correta": 0,
+     "dica": "Agora são n + 2 secretarias, e cada uma envia para as outras.",
+     "explica": "15 secretarias, cada uma enviando 14 ofícios: 15 × 14. A conta 14 × 13 soma só 1; 15 × 15 inclui enviar para si mesma."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Total de ofícios com 2 secretarias a mais?",
+     "valor": 210,
+     "unidade": "ofícios",
+     "dica": "15 × 14 = 15 × 10 + 15 × 4.",
+     "explica": "150 + 60 = 210 ofícios."
+    }
+   ],
+   "fecho": "n · (n − 1) = 156 → 13 × 12, n = 13. Com 2 a mais: 15 × 14 = 210. Erros típicos: 14 × 13 = 182 (somou só 1) ou 105 (dividiu por 2, como aperto de mão)."
+  },
+  {
+   "id": "m07-g4",
+   "q": "m07-q35",
+   "roteiro": "m07-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Como contar apertos de mão entre n engenheiros?",
+     "opcoes": [
+      "n · (n − 1) ÷ 2, cada par uma vez",
+      "n · (n − 1), cada par duas vezes",
+      "n · n"
+     ],
+     "correta": 0,
+     "dica": "A cumprimentar B é o mesmo aperto que B cumprimentar A?",
+     "explica": "Aperto de mão conta cada par uma vez só: n · (n − 1) ÷ 2 = 78."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale n · (n − 1)?",
+     "valor": 156,
+     "dica": "Desfaça a divisão por 2.",
+     "explica": "78 × 2 = 156."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Dois consecutivos com produto 156:",
+     "opcoes": [
+      "12 e 13",
+      "11 e 12",
+      "13 e 14"
+     ],
+     "correta": 0,
+     "dica": "12 × 12 = 144 e 13 × 13 = 169: o par fica em volta.",
+     "explica": "12 × 13 = 156. Os vizinhos dão 132 e 182."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos engenheiros participaram?",
+     "valor": 13,
+     "unidade": "engenheiros",
+     "dica": "O n é o maior do par; cada um cumprimentou n − 1.",
+     "explica": "n = 13. Conferência: 13 × 12 ÷ 2 = 78."
+    }
+   ],
+   "fecho": "Aperto de mão: n · (n − 1) ÷ 2 = 78 → n · (n − 1) = 156 → 13 × 12, n = 13. Erros típicos: esquecer o ÷ 2 e procurar o par de 78, ou marcar 12 (quantos cada um cumprimentou)."
+  },
+  {
+   "id": "m07-g5",
+   "q": "m07-q14",
+   "roteiro": "m07-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "A diferença entre técnicos e engenheiros",
+      "O número de técnicos",
+      "O número de engenheiros"
+     ],
+     "correta": 0,
+     "dica": "Releia a última linha.",
+     "explica": "Pede a diferença. Os dois grupos são etapas do caminho e aparecem entre as alternativas."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com E engenheiros e T técnicos, o que vale?",
+     "opcoes": [
+      "E + T = 40 e E · T = 256",
+      "E = T, pois 16 × 16 = 256",
+      "E + T = 40 e E = T = 20"
+     ],
+     "correta": 0,
+     "dica": "Cada engenheiro reuniu-se com cada técnico: reuniões = E × T.",
+     "explica": "Soma 40 (pessoas) e produto 256 (reuniões). Grupos iguais contrariam \"mais técnicos que engenheiros\"."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual par tem soma 40 e produto 256?",
+     "opcoes": [
+      "8 e 32",
+      "10 e 30",
+      "16 e 16"
+     ],
+     "correta": 0,
+     "dica": "Com a soma fixa, quanto mais afastados os números, menor o produto.",
+     "explica": "8 × 32 = 256 e 8 + 32 = 40. O par 10 e 30 dá 300; 16 e 16 somam 32."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a diferença pedida?",
+     "valor": 24,
+     "dica": "Maior grupo menos menor grupo.",
+     "explica": "32 − 8 = 24."
+    }
+   ],
+   "fecho": "E + T = 40 e E · T = 256 → 8 e 32 (mais técnicos: T = 32). Diferença 32 − 8 = 24. Erros típicos: marcar 8 ou 32 (um dos grupos) ou 16 (tratar 256 como quadrado)."
+  },
+  {
+   "id": "m07-g6",
+   "q": "m07-q26",
+   "roteiro": "m07-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "3x² − 27x + 60 = 0. Antes de soma e produto, o que fazer?",
+     "opcoes": [
+      "Dividir a equação toda por 3",
+      "Ler direto: soma 27 e produto 60"
+     ],
+     "correta": 0,
+     "dica": "O atalho \"soma = b com sinal trocado\" só vale com a = 1.",
+     "explica": "Dividindo por 3: x² − 9x + 20 = 0. Ler 60 como produto leva ao distrator 60."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Raízes de x² − 9x + 20 = 0:",
+     "opcoes": [
+      "4 e 5",
+      "−4 e −5",
+      "2 e 10"
+     ],
+     "correta": 0,
+     "dica": "Soma 9 e produto 20.",
+     "explica": "4 + 5 = 9 e 4 × 5 = 20. O par 2 e 10 tem produto 20 mas soma 12."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual raiz é o número de equipes?",
+     "opcoes": [
+      "4, porque é par",
+      "5, a maior raiz"
+     ],
+     "correta": 0,
+     "dica": "O enunciado dá uma condição sobre o número de equipes.",
+     "explica": "O número de equipes é par: x = 4. As duas são positivas, então a frase decide."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos trabalhadores tem cada equipe?",
+     "valor": 7,
+     "unidade": "trabalhadores",
+     "dica": "Cada equipe tem 3 a mais que o número de equipes.",
+     "explica": "x + 3 = 4 + 3 = 7."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Total de trabalhadores?",
+     "valor": 28,
+     "unidade": "trabalhadores",
+     "dica": "Equipes × trabalhadores por equipe.",
+     "explica": "4 × 7 = 28."
+    }
+   ],
+   "fecho": "Divida por 3: x² − 9x + 20 = 0 → 4 e 5. Par: x = 4. Cada equipe tem 7, total 4 × 7 = 28. Erros típicos: usar o 5 (dá 40) ou marcar 20, o produto das raízes."
+  },
+  {
+   "id": "m07-g7",
+   "q": "m07-q15",
+   "roteiro": "m07-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual equação iguala as duas arrumações?",
+     "opcoes": [
+      "x · (x + 6) = 24 · (x − 3)",
+      "x · (x + 6) = 24 · x",
+      "x · (x + 6) = 24 · (x + 3)"
+     ],
+     "correta": 0,
+     "dica": "Na segunda arrumação são 3 fileiras a menos, com 24 cadeiras cada.",
+     "explica": "Mesmo total nas duas: x · (x + 6) = 24 · (x − 3). Esquecer o − 3 leva ao distrator 288."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Arrumada, a equação fica:",
+     "opcoes": [
+      "x² − 18x + 72 = 0",
+      "x² − 18x − 72 = 0",
+      "x² + 30x − 72 = 0"
+     ],
+     "correta": 0,
+     "dica": "Abra: x² + 6x = 24x − 72. Passe tudo para a esquerda trocando os sinais.",
+     "explica": "x² + 6x − 24x + 72 = 0 → x² − 18x + 72 = 0."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Raízes de x² − 18x + 72 = 0:",
+     "opcoes": [
+      "6 e 12",
+      "−6 e −12",
+      "8 e 9"
+     ],
+     "correta": 0,
+     "dica": "Soma 18 e produto 72.",
+     "explica": "6 + 12 = 18 e 6 × 12 = 72. O par 8 e 9 multiplica 72, mas soma 17."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Com x = 6, quantas cadeiras há?",
+     "valor": 72,
+     "unidade": "cadeiras",
+     "dica": "x fileiras de x + 6 cadeiras.",
+     "explica": "6 × 12 = 72 (e 3 × 24 = 72). Menos de 100: o enunciado elimina."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Com x = 12, quantas cadeiras há?",
+     "valor": 216,
+     "unidade": "cadeiras",
+     "dica": "12 fileiras de 18 cadeiras.",
+     "explica": "12 × 18 = 216 (e 9 × 24 = 216). Mais de 100: é a resposta."
+    }
+   ],
+   "fecho": "x · (x + 6) = 24 · (x − 3) → x² − 18x + 72 = 0 → 6 e 12. Totais 72 e 216; \"mais de 100\" deixa 216. Erro típico: marcar 72, o total da raiz descartada."
+  },
+  {
+   "id": "m07-g8",
+   "q": "m07-q32",
+   "roteiro": "m07-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Como fica a frase arrumada?",
+     "opcoes": [
+      "x² − 5x − 150 = 0",
+      "x² − 5x + 150 = 0",
+      "5x = 150"
+     ],
+     "correta": 0,
+     "dica": "Quadrado menos o quíntuplo é igual a 150. Passe o 150 para a esquerda.",
+     "explica": "x² − 5x = 150 → x² − 5x − 150 = 0. O 150 troca de sinal ao mudar de lado."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Produto −150 e soma 5. O que isso diz das raízes?",
+     "opcoes": [
+      "Têm sinais contrários",
+      "As duas são negativas",
+      "Não há raiz real"
+     ],
+     "correta": 0,
+     "dica": "Produto negativo: o que acontece com os sinais?",
+     "explica": "Produto negativo: uma positiva e uma negativa. Soma +5: a positiva é a maior em módulo."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quais são as raízes?",
+     "opcoes": [
+      "15 e −10",
+      "−15 e 10",
+      "25 e −6"
+     ],
+     "correta": 0,
+     "dica": "Produto 150, diferença 5; o sinal de menos vai no menor.",
+     "explica": "15 × (−10) = −150 e 15 + (−10) = 5. O par −15 e 10 dá soma −5."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a idade da ponte?",
+     "valor": 15,
+     "unidade": "anos",
+     "dica": "Idade não é negativa.",
+     "explica": "x = 15. Conferência: 225 − 75 = 150."
+    }
+   ],
+   "fecho": "x² − 5x − 150 = 0: soma 5, produto −150 → 15 e −10. Descarte a negativa: 15 anos. Erro típico: trocar os sinais e marcar 10 anos."
+  },
+  {
+   "id": "m07-g9",
+   "q": "m07-q21",
+   "roteiro": "m07-r5",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "4x² = 48x. Qual é o primeiro movimento?",
+     "opcoes": [
+      "Passar tudo para um lado: 4x² − 48x = 0",
+      "Cortar o x dos dois lados",
+      "Ler como 4x² = 48 e isolar x²"
+     ],
+     "correta": 0,
+     "dica": "Dividir por x apaga uma raiz.",
+     "explica": "Iguale a zero: 4x² − 48x = 0. É incompleta, sem número sozinho."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com x em evidência, fica:",
+     "opcoes": [
+      "x · (4x − 48) = 0",
+      "x · (4x + 48) = 0",
+      "4x · (x − 48) = 0"
+     ],
+     "correta": 0,
+     "dica": "Tire um x de cada termo, sem mexer nos coeficientes.",
+     "explica": "4x² − 48x = x · (4x − 48). A última opção dá 4x² − 192x."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quais são as raízes?",
+     "opcoes": [
+      "0 e 12",
+      "0 e −12",
+      "Só 12"
+     ],
+     "correta": 0,
+     "dica": "Um produto é zero quando um dos fatores é zero.",
+     "explica": "x = 0 ou 4x − 48 = 0, que dá x = 12. \"Só 12\" é de quem cortou o x."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Há pelo menos um lote irregular. Quanto vale x?",
+     "valor": 12,
+     "unidade": "lotes",
+     "dica": "Qual raiz o enunciado exclui?",
+     "explica": "O enunciado descarta x = 0. Fica x = 12."
+    }
+   ],
+   "fecho": "4x² − 48x = 0 → x · (4x − 48) = 0 → 0 ou 12. \"Pelo menos um lote\" descarta o 0: x = 12. Erros típicos: 48 (ignorar o 4) ou 6 (calcular −b/2a)."
+  },
+  {
+   "id": "m07-g10",
+   "q": "m07-q4",
+   "roteiro": "m07-r5",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Duas raízes reais iguais acontecem quando:",
+     "opcoes": [
+      "Δ = 0",
+      "Δ > 0",
+      "Δ < 0"
+     ],
+     "correta": 0,
+     "dica": "Δ positivo dá duas diferentes; negativo, nenhuma real.",
+     "explica": "Δ = 0: duas raízes iguais (um valor só)."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com a = 1, b = −8 e c = k, o Δ é:",
+     "opcoes": [
+      "64 − 4k",
+      "−64 − 4k",
+      "64 − k"
+     ],
+     "correta": 0,
+     "dica": "Δ = b² − 4ac, e (−8)² é positivo.",
+     "explica": "Δ = (−8)² − 4 · 1 · k = 64 − 4k."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale k?",
+     "valor": 16,
+     "dica": "Resolva 64 − 4k = 0.",
+     "explica": "4k = 64 → k = 16. Conferência: x² − 8x + 16 = (x − 4)²."
+    }
+   ],
+   "fecho": "Raízes iguais ↔ Δ = 0: 64 − 4k = 0 → k = 16. Erros típicos: 64 (esquecer de dividir por 4), 32 (dividir por 2) ou 4 (a raiz dupla, não o k)."
+  },
+  {
+   "id": "m07-g11",
+   "q": "m07-q6",
+   "roteiro": "m07-r5",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "2x² − 9x + 4 = 0. Quais são os coeficientes?",
+     "opcoes": [
+      "a = 2, b = −9, c = 4",
+      "a = 2, b = 9, c = 4",
+      "a = 1, b = −9, c = 4"
+     ],
+     "correta": 0,
+     "dica": "O sinal faz parte do coeficiente.",
+     "explica": "a = 2 (acompanha x²), b = −9 (acompanha x), c = 4."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale Δ = b² − 4ac?",
+     "valor": 49,
+     "dica": "(−9)² = 81 e 4 · 2 · 4 = 32.",
+     "explica": "Δ = 81 − 32 = 49, e √Δ = 7."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Bhaskara fica:",
+     "opcoes": [
+      "x = (9 ± 7) ÷ 4",
+      "x = (9 ± 7) ÷ 2",
+      "x = (−9 ± 7) ÷ 4"
+     ],
+     "correta": 0,
+     "dica": "−b com b = −9 vale +9; o divisor é 2a.",
+     "explica": "−b = 9 e 2a = 4: x = (9 ± 7) ÷ 4. Dividir por 2 dá 8 e 1; usar −9 dá as raízes negativas."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quais são as raízes?",
+     "opcoes": [
+      "4 e 1/2",
+      "8 e 1",
+      "−4 e −1/2"
+     ],
+     "correta": 0,
+     "dica": "Faça (9 + 7) ÷ 4 e (9 − 7) ÷ 4.",
+     "explica": "16 ÷ 4 = 4 e 2 ÷ 4 = 1/2. Conferência: soma 9/2 = −b/a e produto 2 = c/a."
+    }
+   ],
+   "fecho": "a = 2, b = −9, c = 4: Δ = 81 − 32 = 49, √Δ = 7; x = (9 ± 7) ÷ 4 → 4 e 1/2. Erros típicos: dividir por 2 (8 e 1) ou usar −b = −9 (raízes negativas)."
+  },
+  {
+   "id": "m07-g12",
+   "q": "m07-q28",
+   "roteiro": "m07-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Com a calçada, quais são as medidas externas?",
+     "opcoes": [
+      "(20 + 2x) e (12 + 2x)",
+      "(20 + x) e (12 + x)"
+     ],
+     "correta": 0,
+     "dica": "A calçada contorna a praça: aparece dos dois lados de cada dimensão.",
+     "explica": "Cada dimensão ganha x de cada lado: + 2x. Somar x uma vez só leva ao distrator 2,0 m."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Os 68 m² são só a calçada. Qual equação?",
+     "opcoes": [
+      "(20 + 2x) · (12 + 2x) − 240 = 68",
+      "(20 + 2x) · (12 + 2x) = 68"
+     ],
+     "correta": 0,
+     "dica": "Área da calçada = área externa − área da praça.",
+     "explica": "A praça tem 20 × 12 = 240 m²; tire-a da área externa."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Desenvolvida e dividida por 4, a equação fica:",
+     "opcoes": [
+      "x² + 16x − 17 = 0",
+      "x² + 16x − 68 = 0",
+      "x² + 64x − 17 = 0"
+     ],
+     "correta": 0,
+     "dica": "Abra: 240 + 64x + 4x² − 240 = 68. Depois divida tudo por 4.",
+     "explica": "4x² + 64x − 68 = 0 → x² + 16x − 17 = 0."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a largura x da calçada?",
+     "valor": 1,
+     "unidade": "m",
+     "dica": "Soma −16 e produto −17; largura não é negativa.",
+     "explica": "Raízes 1 e −17: x = 1 m. Conferência: 22 × 14 = 308 e 308 − 240 = 68."
+    }
+   ],
+   "fecho": "Medidas externas (20 + 2x) e (12 + 2x); tire os 240 m² da praça: x² + 16x − 17 = 0 → x = 1 m. Erro típico: somar x uma vez só e marcar 2,0 m."
+  }
+ ],
+ "vf": [
+  {
+   "id": "m07-v1",
+   "afirmacao": "Em x² + 10 = 7x, depois de arrumar a equação, o coeficiente b vale −7.",
+   "certo": true,
+   "porque": "Passando 7x para a esquerda: x² − 7x + 10 = 0. O sinal faz parte do valor: b = −7."
+  },
+  {
+   "id": "m07-v2",
+   "afirmacao": "Em x² − 7x + 10 = 0, a soma das raízes é −7.",
+   "certo": false,
+   "porque": "Soma = −b/a = 7 (o b com sinal trocado). O produto é 10, e as raízes são 2 e 5."
+  },
+  {
+   "id": "m07-v3",
+   "afirmacao": "A soma das raízes de 3x² − 21x + 30 = 0 é 7.",
+   "certo": true,
+   "porque": "Soma = −b/a = 21/3 = 7. Ler 21 direto do b só valeria com a = 1."
+  },
+  {
+   "id": "m07-v4",
+   "afirmacao": "Se o produto das raízes de uma equação do 2º grau é negativo, as duas raízes são negativas.",
+   "certo": false,
+   "porque": "Produto negativo indica raízes de sinais contrários: uma positiva e uma negativa."
+  },
+  {
+   "id": "m07-v5",
+   "afirmacao": "A equação x² + 9 = 0 não tem raiz real.",
+   "certo": true,
+   "porque": "Isolando, x² = −9: nenhum número real ao quadrado dá negativo."
+  },
+  {
+   "id": "m07-v6",
+   "afirmacao": "A única raiz da equação x² = 5x é x = 5.",
+   "certo": false,
+   "porque": "x² − 5x = 0 → x · (x − 5) = 0: raízes 0 e 5. Cortar o x perde a raiz zero."
+  },
+  {
+   "id": "m07-v7",
+   "afirmacao": "Quando Δ = 0, a equação do 2º grau tem duas raízes reais iguais.",
+   "certo": true,
+   "porque": "Δ = 0: duas raízes iguais (um valor só). Ex.: x² − 6x + 9 = 0 tem Δ = 36 − 36 = 0 e raiz 3."
+  },
+  {
+   "id": "m07-v8",
+   "afirmacao": "Quando Δ < 0, a equação do 2º grau tem duas raízes reais diferentes.",
+   "certo": false,
+   "porque": "Delta negativo: nenhuma raiz real. Duas raízes reais diferentes exigem delta positivo."
+  },
+  {
+   "id": "m07-v9",
+   "afirmacao": "Se cada um de 12 fiscais envia uma mensagem a cada um dos outros, o total é de 132 mensagens.",
+   "certo": true,
+   "porque": "Cada um envia para os outros 11: total n · (n − 1) = 12 × 11 = 132."
+  },
+  {
+   "id": "m07-v10",
+   "afirmacao": "Em uma reunião de 13 engenheiros, cada um apertou a mão de cada outro uma única vez: foram 156 apertos de mão.",
+   "certo": false,
+   "porque": "Aperto de mão conta cada par uma vez: 13 × 12 ÷ 2 = 78. O total 156 seria n · (n − 1), de envio com sentido."
+  },
+  {
+   "id": "m07-v11",
+   "afirmacao": "Um piso de 6 m por 4 m com calçada de largura x em volta passa a medir (6 + 2x) por (4 + 2x).",
+   "certo": true,
+   "porque": "A calçada aparece dos dois lados de cada dimensão: cada medida ganha 2x."
+  },
+  {
+   "id": "m07-v12",
+   "afirmacao": "Uma faixa de largura x que contorna todo um retângulo aumenta cada dimensão dele em x.",
+   "certo": false,
+   "porque": "Cada dimensão cresce 2x, porque a faixa entra dos dois lados. Só se a faixa ocupa um lado de cada dimensão é + x."
+  },
+  {
+   "id": "m07-v13",
+   "afirmacao": "Em 2x² − 9x + 4 = 0, a fórmula de Bhaskara leva a x = (9 ± 7) ÷ 4.",
+   "certo": true,
+   "porque": "a = 2, b = −9, c = 4: Δ = 81 − 32 = 49, √Δ = 7, −b = 9 e 2a = 4. Raízes 4 e 1/2."
+  },
+  {
+   "id": "m07-v14",
+   "afirmacao": "Em x · (x + 3) = 180, os dois números procurados são 10 e 18.",
+   "certo": false,
+   "porque": "Precisa de diferença 3 e produto 180: 12 × 15. O par 10 e 18 multiplica 180, mas a diferença é 8."
+  },
+  {
+   "id": "m07-v15",
+   "afirmacao": "Para ler soma e produto direto dos coeficientes (soma = b com sinal trocado, produto = c) em 2x² − 14x + 20 = 0, divide-se antes a equação toda por 2.",
+   "certo": true,
+   "porque": "Dividindo por a = 2: x² − 7x + 10 = 0. Aí soma 7 e produto 10 dão as raízes 2 e 5. Sem dividir, use −b/a = 14/2 e c/a = 20/2."
+  },
+  {
+   "id": "m07-v16",
+   "afirmacao": "As raízes de x² + 3x − 40 = 0 são 8 e −5.",
+   "certo": false,
+   "porque": "Soma −3 e produto −40: raízes 5 e −8. Para a soma dar −3, o maior em módulo fica negativo."
+  }
+ ]
+}
