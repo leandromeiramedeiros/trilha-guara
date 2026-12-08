@@ -1,0 +1,1054 @@
+{
+ "id": "m09",
+ "materia": "mat",
+ "titulo": "Grandezas e medidas",
+ "resumo": [
+  "<b>Tempo é base 60</b>: 1 h = 60 min = 3.600 s; 1 min = 60 s; 1 dia = 24 h. Converta tudo para minutos (ou segundos), faça a conta e só no fim volte para horas.",
+  "<b>Somar a um horário</b>: use a ponte pela hora cheia (13h52 + 37 min → 8 min até 14h00, sobram 29 → 14h29). Entre n etapas seguidas há <b>n − 1</b> intervalos.",
+  "<b>Duração = fim − início</b>, em três saltos: até a hora cheia, entre horas cheias, a sobra. Se passa da meia-noite, vá até as 24h e some o que vem depois.",
+  "<b>Hora decimal não é hora:minuto</b>: multiplique a parte decimal por 60. 7,5 h = 7 h 30 min; 0,25 h = 15 min; 0,75 h = 45 min; 0,1 h = 6 min; 0,333… h = 20 min; 0,666… h = 40 min.",
+  "<b>Dividir uma duração</b>: tudo na menor unidade, divida e, se sobrar resto, multiplique o resto por 60. 1 h 50 min ÷ 4 = 110 min ÷ 4 = 27 min 30 s.",
+  "<b>Capacidade</b>: 1 m³ = 1.000 L; 1 dm³ = 1 L; 1 cm³ = 1 mL; 1 L = 1.000 mL. De m³ para litro, a vírgula anda três casas para a direita.",
+  "<b>Vazão</b>: tempo = volume ÷ vazão, com as unidades combinando. De m³/h para L/min: × 1.000 e ÷ 60 (6 m³/h = 100 L/min).",
+  "<b>Massa</b>: 1 t = 1.000 kg; 1 kg = 1.000 g; 1 g = 1.000 mg. Unidade menor, número maior. Massa (kg, hg, dag, g, dg, cg, mg) e capacidade (kL, hL, daL, L, dL, cL, mL) seguem a escada do comprimento, de 10 em 10; de kg para g são 3 degraus de uma vez (× 1.000).",
+  "<b>Escada das unidades</b>: cada degrau vale 10 em comprimento, 100 em área e 1.000 em volume. 1 m² = 10.000 cm²; 1 m³ = 1.000.000 cm³. Descer multiplica, subir divide.",
+  "<b>Hectare</b>: 1 ha = 10.000 m² (quadrado de 100 m de lado); 1 are = 100 m²; 1 km² = 100 ha. Unidade fora do sistema métrico (polegada, PSI): o fator vem no enunciado. 1 dúzia = 12."
+ ],
+ "normas": [],
+ "licoes": [
+  {
+   "id": "m09-l1",
+   "titulo": "Horários: somar e subtrair sem errar",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "13h52 + 37 min não é 13h89",
+     "html": "<p>Um serviço começa às <b>13h52</b> e dura <b>37 min</b>. Quem soma como número decimal chega a \"13h89\", horário que não existe.</p><p>A hora tem <b>60 minutos</b>, não 100. Use a <b>ponte pela hora cheia</b>: faltam 8 min para as 14h00; dos 37, sobram 29.</p><svg viewBox=\"0 0 320 92\"><line x1=\"16\" y1=\"56\" x2=\"304\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"40\" y1=\"50\" x2=\"40\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"120\" y1=\"50\" x2=\"120\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"280\" y1=\"50\" x2=\"280\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M40 56 Q80 22 120 56\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><path d=\"M120 56 Q200 4 280 56\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"80\" y=\"26\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">+ 8 min</text><text x=\"200\" y=\"18\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">+ 29 min</text><text x=\"40\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">13h52</text><text x=\"120\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">14h00</text><text x=\"280\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">14h29</text></svg><div class=\"formula\">13h52 + 37 min = 14h29</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Etapas com intervalos",
+     "enunciado": "Uma vistoria começa às 8h45. Ela tem 3 etapas, de 40 min, 35 min e 25 min, com um intervalo de 10 min entre uma etapa e a seguinte. A que horas a vistoria termina?",
+     "passos": [
+      "Some as etapas, tudo em minutos: 40 + 35 + 25 = <b>100 min</b>.",
+      "Conte os intervalos: entre 3 etapas há só <b>2</b> intervalos, porque não há pausa depois da última. 2 × 10 = <b>20 min</b>.",
+      "Some tudo: 100 + 20 = <b>120 min</b>.",
+      "Converta para horas: 120 ÷ 60 = <b>2 h</b> exatas.",
+      "Ande no relógio: 8h45 + 2 h = <b>10h45</b>."
+     ],
+     "resposta": "<b>10h45</b>. Quem conta 3 intervalos acha 130 min e marca 10h55, o tipo de valor que a banca deixa pronto entre as alternativas."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma concretagem começa às 14h50 e dura 1 h 25 min. A que horas termina?",
+     "alternativas": [
+      "15h75",
+      "16h05",
+      "16h15",
+      "16h25"
+     ],
+     "correta": 2,
+     "explicacao": "Some primeiro a hora: 14h50 + 1 h = 15h50. Agora a ponte: 10 min levam às 16h00 e sobram 15 dos 25 min → 16h15. O horário 15h75 não existe: 75 min são 1 h 15 min. 16h05 e 16h25 vêm de errar a sobra depois da hora cheia."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Duração = fim − início, em três saltos",
+     "html": "<p>Para saber quanto tempo passou das 7h40 às 11h15, ande do início ao fim em <b>três saltos</b>: até a hora cheia, entre horas cheias e a sobra.</p><svg viewBox=\"0 0 320 92\"><line x1=\"12\" y1=\"56\" x2=\"308\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"32\" y1=\"50\" x2=\"32\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"96\" y1=\"50\" x2=\"96\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"228\" y1=\"50\" x2=\"228\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"288\" y1=\"50\" x2=\"288\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M32 56 Q64 26 96 56\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><path d=\"M96 56 Q162 6 228 56\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><path d=\"M228 56 Q258 26 288 56\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"64\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">20 min</text><text x=\"162\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3 h</text><text x=\"258\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">15 min</text><text x=\"32\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">7h40</text><text x=\"96\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">8h00</text><text x=\"228\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">11h00</text><text x=\"288\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">11h15</text></svg><div class=\"formula\">20 min + 3 h + 15 min = 3 h 35 min</div><table><thead><tr><th>unidade</th><th>vale</th></tr></thead><tbody><tr><td>1 h</td><td>60 min</td></tr><tr><td>1 min</td><td>60 s</td></tr><tr><td>1 dia</td><td>24 h</td></tr></tbody></table><div class=\"callout\">Passou da meia-noite? Vá até as 24h e some o que vem depois.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Quanto durou o trajeto",
+     "enunciado": "Um caminhão-betoneira saiu da usina às 9h48 e chegou à obra às 11h13. Quanto tempo durou o trajeto?",
+     "passos": [
+      "Primeiro salto, até a hora cheia: de 9h48 até 10h00 são <b>12 min</b> (60 − 48).",
+      "Segundo salto, entre horas cheias: de 10h00 até 11h00 é <b>1 h</b>.",
+      "Terceiro salto, a sobra: de 11h00 até 11h13 são <b>13 min</b>.",
+      "Some os saltos: 12 min + 1 h + 13 min = <b>1 h 25 min</b>."
+     ],
+     "resposta": "<b>1 h 25 min</b>. Checagem de ida: 9h48 + 1 h = 10h48; mais 12 min dá 11h00; mais 13 min dá 11h13. Subtrair como decimal (11,13 − 9,48 = 1,65) leva ao erro."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um vigia entra às 22h30 e sai às 6h15 do dia seguinte. Quanto tempo dura o turno?",
+     "alternativas": [
+      "7 h 15 min",
+      "7 h 45 min",
+      "8 h 15 min",
+      "8 h 45 min",
+      "16 h 15 min"
+     ],
+     "correta": 1,
+     "explicacao": "Das 22h30 até as 24h são 1 h 30 min. Da meia-noite até as 6h15 são 6 h 15 min. Soma: 7 h 45 min. Quem subtrai direto (22h30 − 6h15) acha 16 h 15 min, que é o tempo fora do turno. 8 h 15 min vem de contar 2 h até a meia-noite."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um voo decola às 9h40, no horário local, e dura 3 h 30 min. No destino, os relógios marcam 1 hora a menos que na origem. A que horas ele pousa, no horário do destino?",
+     "alternativas": [
+      "11h10",
+      "12h10",
+      "13h10",
+      "14h10"
+     ],
+     "correta": 1,
+     "explicacao": "Faça em dois tempos. Primeiro some a duração no relógio da origem: 9h40 + 3 h = 12h40; mais 30 min = 13h10. Depois ajuste o fuso: 1 hora a menos → 12h10. O valor 13h10 é o horário da origem (esqueceu o fuso); 14h10 somou a hora do fuso em vez de tirar."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra: horários",
+     "html": "<ul><li><b>Intervalos</b>: n etapas seguidas têm n − 1 intervalos. É o erro do \"poste e cerca\": nas provas analisadas, há alternativa pronta para quem conta um a mais ou um a menos.</li><li><b>Remédio e alarme</b>: a dose da hora zero conta. De 8 em 8 h, das 6h às 22h, são 3 doses (6h, 14h e 22h), não 2.</li><li><b>Última linha</b>: pede o horário de término ou a duração? As alternativas vêm por extenso, como \"8 horas e 45 minutos\".</li><li><b>Método</b>: tudo em minutos, conta, e só no fim volte para horas.</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "m09-l2",
+   "titulo": "Hora decimal, divisão de tempo e ritmo",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "7,5 h não é 7 h 05 nem 7 h 50",
+     "html": "<p>Sua regra de três deu <b>7,5 h</b>. Nas alternativas: 7 h 05 min, 7 h 30 min e 7 h 50 min. Qual marcar?</p><p>A vírgula conta <b>pedaços de hora</b>, e a hora tem 60 min. Regra: <b>parte decimal × 60</b>.</p><div class=\"formula\">0,5 h × 60 = 30 min → 7 h 30 min</div><svg viewBox=\"0 0 320 84\"><rect x=\"20\" y=\"30\" width=\"280\" height=\"22\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><line x1=\"90\" y1=\"30\" x2=\"90\" y2=\"52\" stroke=\"currentColor\"/><line x1=\"160\" y1=\"30\" x2=\"160\" y2=\"52\" stroke=\"currentColor\"/><line x1=\"230\" y1=\"30\" x2=\"230\" y2=\"52\" stroke=\"currentColor\"/><text x=\"90\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">0,25 h</text><text x=\"160\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">0,5 h</text><text x=\"230\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">0,75 h</text><text x=\"292\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 h</text><text x=\"90\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">15 min</text><text x=\"160\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">30 min</text><text x=\"230\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">45 min</text><text x=\"286\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">60 min</text></svg><table><thead><tr><th>decimal</th><th>minutos</th></tr></thead><tbody><tr><td>0,1 h</td><td>6 min</td></tr><tr><td>0,2 h</td><td>12 min</td></tr><tr><td>0,333… h</td><td>20 min</td></tr><tr><td>0,666… h</td><td>40 min</td></tr></tbody></table>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "A divisão não fechou: pare no resto",
+     "enunciado": "Uma equipe assenta 8 m² de piso por hora. Mantido esse ritmo, quanto tempo ela leva para assentar 54 m²?",
+     "passos": [
+      "Tempo = serviço ÷ ritmo: 54 ÷ 8. Como 8 × 6 = 48, são <b>6 h inteiras</b> e sobram 6 m².",
+      "Não continue a divisão com vírgula. Os 6 m² que sobraram são 6/8 de uma hora de trabalho, ou seja, <b>3/4 h</b>.",
+      "Transforme a fração de hora em minutos: 3/4 × 60 = <b>45 min</b>.",
+      "Junte as duas partes: <b>6 h 45 min</b>."
+     ],
+     "resposta": "<b>6 h 45 min</b>. Checagem: 54 ÷ 8 = 6,75 h, e 0,75 × 60 = 45 min. Quem lê 6,75 como \"6 h 75 min\" erra."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um resultado de 4,2 h corresponde a",
+     "alternativas": [
+      "4 h 02 min",
+      "4 h 12 min",
+      "4 h 20 min",
+      "4 h 42 min"
+     ],
+     "correta": 1,
+     "explicacao": "Parte decimal × 60: 0,2 × 60 = 12 min. Logo 4,2 h = 4 h 12 min. Quem lê o decimal como minutos marca 4 h 20 min ou 4 h 02 min. O caminho inverso confirma: 12 ÷ 60 = 0,2."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Conta com tempo: tudo na menor unidade",
+     "html": "<p>Dividir 3 h 20 min por 4 \"em pedaços\" confunde. O caminho seguro tem três passos:</p><ol><li><b>Converta</b> tudo para minutos (ou segundos).</li><li><b>Faça a conta</b> com um número só.</li><li><b>Reconverta</b>: divida por 60; o quociente é a unidade maior e o resto é a menor.</li></ol><svg viewBox=\"0 0 320 70\"><rect x=\"6\" y=\"14\" width=\"78\" height=\"30\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"45\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3 h 20 min</text><line x1=\"86\" y1=\"29\" x2=\"98\" y2=\"29\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"97,25 104,29 97,33\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"106\" y=\"14\" width=\"62\" height=\"30\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"137\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">200 min</text><line x1=\"170\" y1=\"29\" x2=\"182\" y2=\"29\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"181,25 188,29 181,33\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"190\" y=\"14\" width=\"40\" height=\"30\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"210\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">÷ 4</text><line x1=\"232\" y1=\"29\" x2=\"244\" y2=\"29\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"243,25 250,29 243,33\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"252\" y=\"14\" width=\"62\" height=\"30\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"283\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">50 min</text><text x=\"45\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">dado</text><text x=\"137\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">em minutos</text><text x=\"210\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">conta</text><text x=\"283\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">resposta</text></svg><div class=\"callout\">Sobrou resto em minutos? Multiplique o resto por 60 e continue a divisão em segundos.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Dividir uma duração em partes iguais",
+     "enunciado": "Uma bomba levou 1 h 50 min para encher, uma de cada vez, 4 caixas-d'água iguais. Quanto tempo ela gastou em cada caixa?",
+     "passos": [
+      "Tudo em minutos: 1 h 50 min = 60 + 50 = <b>110 min</b>.",
+      "Divida: 110 ÷ 4. Como 4 × 27 = 108, dá <b>27 min</b> e sobram <b>2 min</b>.",
+      "Transforme o resto em segundos: 2 × 60 = <b>120 s</b>.",
+      "Divida o resto: 120 ÷ 4 = <b>30 s</b>.",
+      "Junte as duas partes: <b>27 min 30 s</b>."
+     ],
+     "resposta": "<b>27 min 30 s</b>. Checagem: 4 × 27 min = 108 min e 4 × 30 s = 2 min; total 110 min. Na conta com vírgula daria 27,5 min, que é 27 min e meio, não 27 min 50 s."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma serra corta 150 barras de aço em 4 h, em ritmo constante. O tempo médio por barra é de",
+     "alternativas": [
+      "66 s",
+      "96 s",
+      "100 s",
+      "160 s"
+     ],
+     "correta": 1,
+     "explicacao": "4 h = 240 min. 240 ÷ 150 = 1,6 min por barra. Parte decimal × 60: 0,6 × 60 = 36 s. Então 1 min 36 s = 96 s. Quem lê 1,6 min como 1 min 6 s marca 66 s; quem trata o minuto como se tivesse 100 s marca 160 s."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um caminhão mantém 60 km/h. Em 2 h 20 min, ele percorre",
+     "alternativas": [
+      "120 km",
+      "132 km",
+      "140 km",
+      "150 km"
+     ],
+     "correta": 2,
+     "explicacao": "Distância = velocidade × tempo, com o tempo em uma unidade só. 60 km/h é 1 km por minuto. 2 h 20 min = 140 min → 140 km. Quem escreve 2 h 20 min como 2,2 h faz 60 × 2,2 = 132 km: é o erro da hora decimal no sentido contrário (20 min são 1/3 de hora, não 0,2)."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra: o decimal de tempo",
+     "html": "<p>Nas provas analisadas, ler o <b>decimal como minutos ou segundos</b> tem alternativa pronta: em uma delas, 1,33 min lido como \"1 min 33 s\" levava a 93 s, e o certo eram 80 s.</p><ul><li>As divisões costumam dar dízima em hora: 4,666… h é 4 h 40 min; 8,75 h é 8 h 45 min.</li><li>Atalho: <b>pare no resto</b> e multiplique o resto por 60. Você nem chega a ver a dízima.</li><li>Leia a última linha: a banca às vezes pede <b>quanto tempo a mais</b>, não o novo tempo.</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "m09-l3",
+   "titulo": "Litro, metro cúbico, vazão e massa",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "2 m³ são 200 litros? Não: 2.000",
+     "html": "<p>Uma caixa-d'água de <b>2 m³</b> guarda quantos litros? Quem responde 200 perde a questão: são <b>2.000 L</b>.</p><p>Um cubo de 1 m de aresta é a caixa de <b>mil litros</b>. O litro é um cubo de 10 cm de aresta.</p><svg viewBox=\"0 0 320 150\"><rect x=\"18\" y=\"30\" width=\"60\" height=\"60\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><polygon points=\"18,30 32,16 92,16 78,30\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><polygon points=\"78,30 92,16 92,76 78,90\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><rect x=\"138\" y=\"50\" width=\"40\" height=\"40\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><polygon points=\"138,50 148,40 188,40 178,50\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><polygon points=\"178,50 188,40 188,80 178,90\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><rect x=\"252\" y=\"68\" width=\"22\" height=\"22\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><polygon points=\"252,68 258,62 280,62 274,68\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><polygon points=\"274,68 280,62 280,84 274,90\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"55\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 m³</text><text x=\"55\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">= 1.000 L</text><text x=\"55\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">aresta 1 m</text><text x=\"162\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 dm³</text><text x=\"162\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">= 1 L</text><text x=\"162\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">aresta 10 cm</text><text x=\"266\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 cm³</text><text x=\"266\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">= 1 mL</text><text x=\"266\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">aresta 1 cm</text></svg><div class=\"callout\">De m³ para litro: × 1.000. De litro para m³: ÷ 1.000. E 1 L = 1.000 mL.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Do volume em metros aos litros",
+     "enunciado": "Uma cisterna em forma de bloco retangular mede, por dentro, 2 m de comprimento, 1,5 m de largura e 1 m de altura. Ela está com 2/3 da capacidade. Quantos litros de água há na cisterna?",
+     "passos": [
+      "Volume do bloco = comprimento × largura × altura, tudo em metros: 2 × 1,5 × 1 = <b>3 m³</b>.",
+      "Passe para litros: 1 m³ = 1.000 L, então 3 m³ = <b>3.000 L</b>. Essa é a capacidade total.",
+      "A pergunta é a água que há lá dentro: 2/3 de 3.000. Divida por 3 (dá 1.000) e multiplique por 2: <b>2.000 L</b>."
+     ],
+     "resposta": "<b>2.000 L</b>. A capacidade total (3.000 L) é valor intermediário e costuma aparecer entre as alternativas: releia o que a última linha pede."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Quantos litros cabem em um recipiente de 0,25 m³?",
+     "alternativas": [
+      "2,5 L",
+      "25 L",
+      "250 L",
+      "2.500 L"
+     ],
+     "correta": 2,
+     "explicacao": "1 m³ = 1.000 L. Então 0,25 × 1.000 = 250 L: a vírgula anda três casas para a direita. 25 L e 2,5 L vêm de andar menos casas, como se 1 m³ fosse 100 L ou 10 L; 2.500 L, de andar uma casa a mais."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Vazão: quanto entra por minuto",
+     "html": "<p><b>Vazão</b> é volume por tempo: L/min, m³/h. Para saber em quanto tempo um reservatório enche ou esvazia:</p><div class=\"formula\">tempo = volume ÷ vazão</div><svg viewBox=\"0 0 320 132\"><text x=\"160\" y=\"12\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">entra: vazão (L/min)</text><line x1=\"160\" y1=\"18\" x2=\"160\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"154,38 166,38 160,48\" fill=\"currentColor\" stroke=\"currentColor\"/><polyline points=\"105,34 105,104 215,104 215,34\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><line x1=\"105\" y1=\"62\" x2=\"215\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"160\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">volume (L)</text><text x=\"160\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">tempo (min) = volume ÷ vazão</text></svg><p>As unidades precisam <b>combinar</b>. Para trocar m³/h por L/min, mude uma unidade de cada vez:</p><div class=\"formula\">6 m³/h = 6.000 L em 60 min = 100 L/min</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Tempo para encher um reservatório",
+     "enunciado": "Um reservatório vazio, com capacidade de 4,5 m³, é abastecido por uma bomba com vazão constante de 50 L/min. Em quanto tempo ele fica cheio?",
+     "passos": [
+      "Deixe o volume na unidade da vazão: 4,5 m³ × 1.000 = <b>4.500 L</b>.",
+      "Tempo = volume ÷ vazão = 4.500 ÷ 50. Corte um zero de cada: 450 ÷ 5 = <b>90 min</b>.",
+      "Converta para horas e minutos: 90 = 60 + 30, isto é, <b>1 h 30 min</b>."
+     ],
+     "resposta": "<b>1 h 30 min</b>. Checagem: 50 L/min × 90 min = 4.500 L. Em hora decimal, 90 min são 1,5 h, e não 1,30 h."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um galão com 18 L de aditivo será dividido em frascos de 250 mL, embalados em caixas com 1 dúzia de frascos. Quantas caixas ficam completas?",
+     "alternativas": [
+      "6",
+      "12",
+      "60",
+      "72"
+     ],
+     "correta": 0,
+     "explicacao": "Iguale as unidades: 18 L = 18.000 mL. Em cada litro cabem 4 frascos de 250 mL; em 18 L, 18 × 4 = 72 frascos. Uma dúzia são 12: 72 ÷ 12 = 6 caixas. O 72 é valor intermediário (frascos, não caixas)."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Massa: de mil em mil",
+     "html": "<p>Nas unidades de massa que aparecem em prova, cada salto vale <b>1.000</b>:</p><table><thead><tr><th>de</th><th>para</th><th>conta</th></tr></thead><tbody><tr><td>tonelada (t)</td><td>kg</td><td>× 1.000</td></tr><tr><td>kg</td><td>g</td><td>× 1.000</td></tr><tr><td>g</td><td>mg</td><td>× 1.000</td></tr></tbody></table><p>Voltando, divida por 1.000. Exemplos: 2,4 t = 2.400 kg; 750 g = 0,75 kg; um comprimido de 500 mg tem 0,5 g.</p><p>Por dentro, a massa usa a mesma escada do comprimento, de 10 em 10: kg, hg, dag, g, dg, cg, mg (1 dag = 10 g). A capacidade também: kL, hL, daL, L, dL, cL, mL (1 dL = 100 mL). De kg para g são 3 degraus de uma vez, por isso × 1.000.</p><div class=\"callout\">Regra de bolso: unidade <b>menor</b>, número <b>maior</b>. Passou de kg para g e o número diminuiu? A conta está invertida.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um caminhão entrega 2,4 t de cimento em sacos de 50 kg. Quantos sacos são?",
+     "alternativas": [
+      "48",
+      "120",
+      "480",
+      "4.800"
+     ],
+     "correta": 0,
+     "explicacao": "2,4 t = 2.400 kg (× 1.000). 2.400 ÷ 50 = 240 ÷ 5 = 48 sacos. Quem multiplica 2,4 por 50 sem converter acha 120; 480 e 4.800 vêm de errar as casas na passagem de tonelada para quilograma."
+    }
+   ]
+  },
+  {
+   "id": "m09-l4",
+   "titulo": "Escada das unidades, hectare e fator dado",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "1 m² não tem 100 cm²",
+     "html": "<p>Quantos cm² cabem em 1 m²? A resposta que derruba candidatos é 100. O certo é <b>10.000</b>.</p><svg viewBox=\"0 0 320 132\"><rect x=\"110\" y=\"24\" width=\"100\" height=\"100\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"160\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 m = 100 cm</text><text x=\"216\" y=\"78\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">100 cm</text><text x=\"160\" y=\"68\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">100 × 100</text><text x=\"160\" y=\"86\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">= 10.000 cm²</text></svg><p>O fator do comprimento (100) entra <b>uma vez para cada dimensão</b>:</p><table><thead><tr><th>grandeza</th><th>1 m vira</th></tr></thead><tbody><tr><td>comprimento</td><td>100 cm</td></tr><tr><td>área</td><td>100 × 100 = 10.000 cm²</td></tr><tr><td>volume</td><td>100 × 100 × 100 = 1.000.000 cm³</td></tr></tbody></table>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "A escada das unidades",
+     "html": "<svg viewBox=\"0 0 320 124\"><polyline points=\"20,24 60,24 60,38 100,38 100,52 140,52 140,66 180,66 180,80 220,80 220,94 260,94 260,108 300,108\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"40\" y=\"19\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">km</text><text x=\"80\" y=\"33\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">hm</text><text x=\"120\" y=\"47\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">dam</text><text x=\"160\" y=\"61\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">m</text><text x=\"200\" y=\"75\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">dm</text><text x=\"240\" y=\"89\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">cm</text><text x=\"280\" y=\"103\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">mm</text><text x=\"304\" y=\"24\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">desce: multiplica</text><text x=\"304\" y=\"42\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">sobe: divide</text></svg><p>Cada degrau vale:</p><ul><li><b>10</b> em comprimento (m, cm, mm);</li><li><b>100</b> em área (m², cm²);</li><li><b>1.000</b> em volume (m³, cm³).</li></ul><p><b>Desceu</b> para unidade menor: multiplique. <b>Subiu</b>: divida. De m para mm são 3 degraus de 10: 2,35 m = 2.350 mm.</p><div class=\"callout\">Prefixos em ordem: quilo, hecto, deca, <b>metro</b>, deci, centi, mili.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Convertendo área antes de dividir",
+     "enunciado": "Um painel de 2,5 m² será revestido com pastilhas de 25 cm² cada uma, sem perdas e sem espaço entre elas. Quantas pastilhas são necessárias?",
+     "passos": [
+      "Iguale as unidades. De m² para cm² são 2 degraus (m → dm → cm), e em área cada degrau vale 100: 100 × 100 = <b>10.000</b>.",
+      "Converta o painel: 2,5 × 10.000 = <b>25.000 cm²</b> (a vírgula anda 4 casas para a direita).",
+      "Divida pela área de uma pastilha: 25.000 ÷ 25 = <b>1.000</b>."
+     ],
+     "resposta": "<b>1.000 pastilhas</b>. Checagem: 1.000 × 25 cm² = 25.000 cm² = 2,5 m². Quem usa 1 m² = 100 cm² acha 250 cm² e apenas 10 pastilhas, resultado absurdo para um painel desse tamanho."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um terreno tem 0,06 km². Em metros quadrados, isso equivale a",
+     "alternativas": [
+      "60 m²",
+      "600 m²",
+      "6.000 m²",
+      "60.000 m²"
+     ],
+     "correta": 3,
+     "explicacao": "De km para m são 3 degraus. Em área, cada degrau vale 100: 100 × 100 × 100 = 1.000.000. Então 0,06 × 1.000.000 = 60.000 m² (a vírgula anda 6 casas). Quem usa o fator de comprimento (1.000) marca 60 m². Outro jeito de ver: 1 km² é um quadrado de 1.000 m por 1.000 m."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Hectare e are",
+     "html": "<p>Área de terreno grande vem em <b>hectare (ha)</b>. Um hectare é um quadrado de 100 m de lado:</p><svg viewBox=\"0 0 320 132\"><rect x=\"110\" y=\"24\" width=\"100\" height=\"100\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><rect x=\"110\" y=\"114\" width=\"10\" height=\"10\" stroke=\"currentColor\" fill=\"currentColor\"/><text x=\"160\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">100 m</text><text x=\"216\" y=\"78\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">100 m</text><text x=\"160\" y=\"68\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 ha</text><text x=\"160\" y=\"86\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">= 10.000 m²</text><text x=\"104\" y=\"123\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">1 a = 10 m × 10 m</text></svg><table><thead><tr><th>unidade</th><th>vale</th></tr></thead><tbody><tr><td>1 are (a)</td><td>100 m²</td></tr><tr><td>1 hectare (ha)</td><td>10.000 m² = 100 a</td></tr><tr><td>1 km²</td><td>100 ha</td></tr></tbody></table><div class=\"callout\">De ha para m²: × 10.000 (vírgula 4 casas para a direita). De m² para ha: ÷ 10.000.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma gleba de 3,5 ha será dividida em lotes de 500 m², sem considerar ruas. Quantos lotes resultam?",
+     "alternativas": [
+      "7",
+      "70",
+      "700",
+      "7.000"
+     ],
+     "correta": 1,
+     "explicacao": "3,5 ha × 10.000 = 35.000 m². 35.000 ÷ 500 = 350 ÷ 5 = 70 lotes. Quem usa 1 ha = 1.000 m² acha 7; quem usa 100.000 m² acha 700."
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Unidade estranha: o fator vem no enunciado",
+     "enunciado": "Considere que 1 polegada equivale a 2,54 cm. A diagonal de uma tela de 50 polegadas mede quantos centímetros?",
+     "passos": [
+      "Decida a operação: o centímetro é <b>menor</b> que a polegada, então o número tem de <b>crescer</b>. Multiplique pelo fator.",
+      "Monte a conta: 50 × 2,54. Atalho: 100 × 2,54 = <b>254</b> (a vírgula anda duas casas).",
+      "Como 50 é metade de 100, tire a metade: 254 ÷ 2 = <b>127</b>."
+     ],
+     "resposta": "<b>127 cm</b>. Checagem: 127 ÷ 2,54 = 50. A banca faz o mesmo com unidades de pressão (bar e PSI): dá o fator e você só multiplica ou divide. O erro típico é dividir quando devia multiplicar (50 ÷ 2,54 ≈ 20)."
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar",
+     "html": "<table><thead><tr><th>grandeza</th><th>guarde</th></tr></thead><tbody><tr><td>tempo</td><td>1 h = 60 min = 3.600 s; decimal × 60</td></tr><tr><td>capacidade</td><td>1 m³ = 1.000 L; 1 L = 1 dm³; 1 mL = 1 cm³</td></tr><tr><td>massa</td><td>1 t = 1.000 kg; 1 kg = 1.000 g</td></tr><tr><td>área</td><td>1 m² = 10.000 cm²; 1 ha = 10.000 m²</td></tr><tr><td>degrau</td><td>10 (comprimento), 100 (área), 1.000 (volume)</td></tr><tr><td>quantidade</td><td>1 dúzia = 12</td></tr></tbody></table><p><b>Hábitos que valem ponto:</b></p><ul><li>Iguale as unidades antes de qualquer conta.</li><li>Unidade menor, número maior.</li><li>Embalagem incompleta conta inteira: se a pergunta é quantas comprar, arredonde para cima.</li><li>Releia a última linha antes de marcar.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "m09-f1",
+   "frente": "Como somar 37 min a 13h52 sem errar?",
+   "verso": "Ponte pela hora cheia: 8 min levam às 14h00; dos 37, sobram 29. Resultado: 14h29. Nunca some como decimal (13h89 não existe)."
+  },
+  {
+   "id": "m09-f2",
+   "frente": "Entre 3 etapas seguidas, quantos intervalos existem?",
+   "verso": "2. Entre n etapas há n − 1 intervalos, porque não há pausa depois da última."
+  },
+  {
+   "id": "m09-f3",
+   "frente": "Como transformar hora decimal em horas e minutos?",
+   "verso": "Multiplique só a parte decimal por 60. Ex.: 7,5 h → 0,5 × 60 = 30 min → 7 h 30 min."
+  },
+  {
+   "id": "m09-f4",
+   "frente": "Quantos minutos são 0,25 h, 0,5 h e 0,75 h?",
+   "verso": "15 min, 30 min e 45 min. E 0,1 h = 6 min."
+  },
+  {
+   "id": "m09-f5",
+   "frente": "A conta deu 4,666… h. Quanto é em horas e minutos?",
+   "verso": "4 h 40 min. A dízima 0,666… é 2/3 de hora = 40 min; 0,333… é 1/3 de hora = 20 min."
+  },
+  {
+   "id": "m09-f6",
+   "frente": "Como dividir 1 h 50 min por 4?",
+   "verso": "Tudo em minutos: 110 ÷ 4 = 27, resto 2. O resto vira segundos: 120 s ÷ 4 = 30 s. Resposta: 27 min 30 s."
+  },
+  {
+   "id": "m09-f7",
+   "frente": "Quantos segundos tem 1 hora?",
+   "verso": "3.600 s (60 min × 60 s)."
+  },
+  {
+   "id": "m09-f8",
+   "frente": "1 m³ equivale a quantos litros?",
+   "verso": "1.000 L. Ex.: uma caixa de 2 m³ guarda 2.000 L."
+  },
+  {
+   "id": "m09-f9",
+   "frente": "Qual é a relação entre litro e dm³, e entre mL e cm³?",
+   "verso": "1 L = 1 dm³ e 1 mL = 1 cm³."
+  },
+  {
+   "id": "m09-f10",
+   "frente": "Como passar 6 m³/h para L/min?",
+   "verso": "× 1.000 (m³ → L) e ÷ 60 (h → min): 6.000 L em 60 min = 100 L/min."
+  },
+  {
+   "id": "m09-f11",
+   "frente": "Quantos kg tem 1 tonelada? E quantos g tem 1 kg?",
+   "verso": "1 t = 1.000 kg; 1 kg = 1.000 g; 1 g = 1.000 mg. Entre eles há degraus de 10 (kg, hg, dag, g, dg, cg, mg): 1 dag = 10 g; 1 dg = 0,1 g."
+  },
+  {
+   "id": "m09-f12",
+   "frente": "Quanto vale cada degrau da escada em comprimento, área e volume?",
+   "verso": "10 em comprimento, 100 em área e 1.000 em volume. Descer para unidade menor multiplica; subir divide."
+  },
+  {
+   "id": "m09-f13",
+   "frente": "1 m² equivale a quantos cm²?",
+   "verso": "10.000 cm² (100 × 100). Não são 100."
+  },
+  {
+   "id": "m09-f14",
+   "frente": "Quanto vale 1 hectare em m²?",
+   "verso": "10.000 m²: um quadrado de 100 m de lado. E 1 are = 100 m²."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "m09-q1",
+   "sub": "comprimento: km em m",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "A prefeitura vai refazer o asfalto de uma avenida de 1,2 km de extensão, dividindo o serviço em trechos de 40 m cada. O número de trechos será igual a",
+   "alternativas": [
+    "30",
+    "3",
+    "300",
+    "48",
+    "3.000"
+   ],
+   "correta": 0,
+   "explicacao": "1) Coloque tudo na mesma unidade: 1 km = 1.000 m, então 1,2 km = 1.200 m (a vírgula anda 3 casas para a direita).<br>2) Divida: 1.200 ÷ 40 = 30 trechos.<br>Checagem: 30 × 40 m = 1.200 m. Erros que levam aos distratores: andar a vírgula só 2 casas (1,2 km = 120 m) dá 120 ÷ 40 = 3; andar 4 casas (12.000 m) dá 300; converter para centímetros (120.000 cm) e dividir por 40 sem converter o trecho dá 3.000; multiplicar em vez de dividir (1,2 × 40) dá 48. Regra: unidades diferentes não se dividem; converta antes."
+  },
+  {
+   "id": "m09-q2",
+   "sub": "quantidade (dúzia) e massa g→kg",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Para a merenda de uma escola municipal foram compradas 4 dúzias de pães, cada um com 50 g. A massa total desses pães é de",
+   "alternativas": [
+    "0,2 kg",
+    "0,24 kg",
+    "2,4 kg",
+    "24 kg",
+    "240 kg"
+   ],
+   "correta": 2,
+   "explicacao": "1) Quantidade: 1 dúzia = 12 unidades, então 4 dúzias = 4 × 12 = 48 pães.<br>2) Massa em gramas: 48 × 50 g = 2.400 g.<br>3) Converta: 1 kg = 1.000 g, então 2.400 g = 2,4 kg (a vírgula anda 3 casas para a esquerda).<br>Erros que geram os distratores: esquecer a dúzia e fazer 4 × 50 g = 200 g = 0,2 kg; dividir 2.400 por 10.000 em vez de 1.000 dá 0,24 kg; dividir por 100 dá 24 kg; dividir por 10 dá 240 kg. Checagem de sentido: 48 pãezinhos de 50 g cabem numa sacola; 24 kg ou 240 kg não fazem sentido."
+  },
+  {
+   "id": "m09-q3",
+   "sub": "capacidade: L, cm³ e mL",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um posto de saúde vai distribuir 5 L de álcool em gel em frascos de 250 cm³ cada. Quantos frascos ficarão completamente cheios?",
+   "alternativas": [
+    "2",
+    "20",
+    "200",
+    "1.250",
+    "20.000"
+   ],
+   "correta": 1,
+   "explicacao": "1) Lembre: 1 cm³ = 1 mL e 1 L = 1.000 mL. O frasco tem 250 cm³ = 250 mL.<br>2) Total em mL: 5 L = 5.000 mL.<br>3) Divida: 5.000 ÷ 250 = 20 frascos.<br>Checagem: 4 frascos de 250 mL formam 1 L; em 5 L cabem 5 × 4 = 20.<br>Erros comuns: usar 1 L = 100 mL leva a 500 ÷ 250 = 2; usar o fator de área (1 L = 10.000) leva a 200; multiplicar em vez de dividir (5 × 250) dá 1.250; tratar os 5 L como 5 m³ (5.000.000 cm³) dá 20.000."
+  },
+  {
+   "id": "m09-q4",
+   "sub": "superfície: m² e cm²",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma parede de 3 m de comprimento por 2,4 m de altura será revestida com azulejos quadrados de 20 cm de lado. Desconsiderando perdas e rejunte, o número de azulejos necessários é",
+   "alternativas": [
+    "18",
+    "27",
+    "36",
+    "180",
+    "1.800"
+   ],
+   "correta": 3,
+   "explicacao": "Caminho 1 (por fileiras): 3 m = 300 cm e 2,4 m = 240 cm. Cabem 300 ÷ 20 = 15 azulejos por fileira e 240 ÷ 20 = 12 fileiras. Total: 15 × 12 = 180.<br>Caminho 2 (por área): parede = 3 × 2,4 = 7,2 m² = 72.000 cm² (1 m² = 10.000 cm²); azulejo = 20 × 20 = 400 cm²; 72.000 ÷ 400 = 180.<br>Erros que levam aos distratores: usar 1 m² = 1.000 cm² (fator de volume) dá 7.200 ÷ 400 = 18; usar 1 m² = 100.000 cm² dá 1.800; somar 15 + 12 em vez de multiplicar dá 27; tratar 7,2 m² como se fosse comprimento (720 cm ÷ 20) dá 36. Em área, cada degrau da escada vale 100."
+  },
+  {
+   "id": "m09-q5",
+   "sub": "superfície: hectare",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um terreno retangular de 250 m por 80 m será doado ao município para a construção de um parque. A área desse terreno, em hectares, é",
+   "alternativas": [
+    "200 ha",
+    "20 ha",
+    "2 ha",
+    "0,2 ha",
+    "0,02 ha"
+   ],
+   "correta": 2,
+   "explicacao": "1) Área em m²: 250 × 80 = 20.000 m².<br>2) 1 hectare = 10.000 m² (um quadrado de 100 m de lado). Então 20.000 ÷ 10.000 = 2 ha.<br>Erros que levam aos distratores: confundir hectare com are (1 a = 100 m²) dá 200; usar 1 ha = 1.000 m² dá 20; usar 1 ha = 100.000 m² dá 0,2; confundir hectare com km² (1.000.000 m²) dá 0,02. Para gravar: are = 10 m × 10 m = 100 m²; hectare = 100 m × 100 m = 10.000 m²; 1 km² = 100 ha."
+  },
+  {
+   "id": "m09-q6",
+   "sub": "hora decimal em h e min",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um operador de máquinas da prefeitura trabalhou 2,75 h no período da manhã e 3,4 h no período da tarde. O tempo total trabalhado nesse dia foi de",
+   "alternativas": [
+    "6 h 9 min",
+    "6 h 15 min",
+    "6 h 25 min",
+    "6 h 39 min",
+    "6 h 55 min"
+   ],
+   "correta": 0,
+   "explicacao": "Hora decimal não é hora:minuto; multiplique a parte decimal por 60.<br>1) 2,75 h = 2 h + 0,75 × 60 min = 2 h 45 min.<br>2) 3,4 h = 3 h + 0,4 × 60 min = 3 h 24 min.<br>3) Some: 5 h 69 min = 6 h 9 min (troque 60 min por 1 h).<br>Atalho: 2,75 + 3,4 = 6,15 h; 0,15 × 60 = 9 min.<br>Erros que levam aos distratores: ler 6,15 h como 6 h 15 min; converter só a manhã e ler 3,4 h como 3 h 40 min dá 6 h 25 min; ler 2,75 h como 2 h 75 min dá 6 h 39 min; ler as duas parcelas como minutos (2 h 75 min + 3 h 40 min) dá 6 h 55 min."
+  },
+  {
+   "id": "m09-q7",
+   "sub": "duração entre horários",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um ônibus saiu da rodoviária de Guaratinguetá às 7h45 e chegou ao destino às 10h20 do mesmo dia. A duração da viagem foi de",
+   "alternativas": [
+    "2 h 25 min",
+    "2 h 35 min",
+    "2 h 45 min",
+    "3 h 15 min",
+    "3 h 25 min"
+   ],
+   "correta": 1,
+   "explicacao": "Use a ponte pela hora cheia, em três saltos:<br>1) De 7h45 até 8h00: 15 min.<br>2) De 8h00 até 10h00: 2 h.<br>3) De 10h00 até 10h20: 20 min.<br>Total: 2 h + 15 min + 20 min = 2 h 35 min.<br>Erros que levam aos distratores: fazer 10 − 7 = 3 h e 45 − 20 = 25 min (subtraindo os minutos ao contrário) dá 3 h 25 min; subtrair como número decimal (10,20 − 7,45 = 2,75) e ler 2 h 75 min = 3 h 15 min; esquecer um dos trechos de minutos ou repetir o 45 leva aos vizinhos 2 h 25 min e 2 h 45 min. No tempo, o \"empréstimo\" é de 60 min, não de 100."
+  },
+  {
+   "id": "m09-q8",
+   "sub": "somar durações a um horário",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma reunião na prefeitura começou às 8h50 com três apresentações seguidas, de 25 min, 40 min e 35 min. Entre o fim de uma apresentação e o início da seguinte houve um intervalo de 10 min. A reunião terminou às",
+   "alternativas": [
+    "10h30",
+    "10h40",
+    "10h50",
+    "11h00",
+    "11h10"
+   ],
+   "correta": 2,
+   "explicacao": "1) Some as apresentações: 25 + 40 + 35 = 100 min.<br>2) Conte os intervalos: entre 3 apresentações seguidas há 3 − 1 = 2 intervalos, ou seja, 2 × 10 = 20 min.<br>3) Total: 100 + 20 = 120 min = 2 h.<br>4) 8h50 + 2 h = 10h50.<br>Erros que levam aos distratores: esquecer os intervalos dá 10h30; contar só 1 intervalo dá 10h40; contar 3 intervalos (um para cada apresentação) dá 11h00; contar intervalo também antes da primeira e depois da última (4 intervalos) dá 11h10. É o erro de \"poste e cerca\": entre n etapas há n − 1 intervalos."
+  },
+  {
+   "id": "m09-q9",
+   "sub": "dividir duração em partes iguais",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um fiscal realizou 4 vistorias seguidas, todas com a mesma duração, sem pausas entre elas. Ao todo, as vistorias levaram 2 h 50 min. Cada vistoria durou",
+   "alternativas": [
+    "42 min 50 s",
+    "37 min 30 s",
+    "44 min",
+    "42 min 5 s",
+    "42 min 30 s"
+   ],
+   "correta": 4,
+   "explicacao": "1) Passe tudo para minutos: 2 h 50 min = 120 + 50 = 170 min.<br>2) Divida: 170 ÷ 4 = 42, resto 2 min.<br>3) O resto vira segundos: 2 min = 120 s; 120 ÷ 4 = 30 s.<br>Resposta: 42 min 30 s (ou 42,5 min, e 0,5 min = 30 s).<br>Erros que levam aos distratores: ler 42,5 min como 42 min 50 s (decimal tratado como segundos); ler 2 h 50 min como 2,50 h = 150 min dá 37 min 30 s; ler 0,5 como 5 s dá 42 min 5 s; somar os 120 s do resto sem dividir por 4 dá 42 min + 2 min = 44 min. Checagem: 4 × 42 min 30 s = 168 min + 120 s = 170 min."
+  },
+  {
+   "id": "m09-q10",
+   "sub": "tempo médio por tarefa em segundos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um servidor digitalizou 270 fichas cadastrais em 3 horas, em ritmo constante. O tempo médio gasto na digitalização de cada ficha foi de",
+   "alternativas": [
+    "4 s",
+    "40 s",
+    "66 s",
+    "90 s",
+    "400 s"
+   ],
+   "correta": 1,
+   "explicacao": "1) Passe o tempo total para segundos: 3 h = 3 × 3.600 s = 10.800 s.<br>2) Divida pelo número de fichas: 10.800 ÷ 270 = 40 s.<br>Checagem por minutos: 180 min ÷ 270 = 2/3 min, e 2/3 de 60 s = 40 s.<br>Erros que levam aos distratores: fazer 180 ÷ 270 = 0,666… min e ler como 66 s (decimal de minuto lido como segundos); inverter a razão (270 ÷ 180 = 1,5) e responder 1 min 30 s = 90 s; usar 1 h = 360 s dá 4 s; usar 1 h = 36.000 s dá 400 s. Regra: converta o total para a unidade pedida antes de dividir."
+  },
+  {
+   "id": "m09-q11",
+   "sub": "velocidade × tempo",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um caminhão de coleta de entulho percorreu um trecho de rodovia a uma velocidade constante de 80 km/h durante 1 h 45 min. A distância percorrida foi de",
+   "alternativas": [
+    "116 km",
+    "125 km",
+    "136 km",
+    "140 km",
+    "160 km"
+   ],
+   "correta": 3,
+   "explicacao": "1) Tempo em uma só unidade: 1 h 45 min = 1 h + 45/60 h = 1,75 h.<br>2) Distância = velocidade × tempo = 80 × 1,75 = 140 km.<br>Outro caminho: em 1 h, 80 km; em 45 min (3/4 de hora), 3/4 de 80 = 60 km; total 140 km.<br>Erros que levam aos distratores: escrever 1 h 45 min como 1,45 h dá 80 × 1,45 = 116 km; somar 80 + 45 dá 125 km; escrever 1 h 45 min como 1,7 h dá 136 km; arredondar o tempo para 2 h dá 160 km. Minutos só viram decimal de hora quando divididos por 60."
+  },
+  {
+   "id": "m09-q12",
+   "sub": "fuso horário e virada do dia",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Um voo parte de São Paulo às 22h10, horário de Brasília, e dura 9 h 40 min. Na cidade de destino, os relógios marcam 4 horas a mais que em Brasília. No horário local do destino, o avião pousa às",
+   "alternativas": [
+    "3h50",
+    "7h50",
+    "11h10",
+    "11h34",
+    "11h50"
+   ],
+   "correta": 4,
+   "explicacao": "1) Primeiro some a duração no relógio de origem: 22h10 + 9 h 40 min = 31h50.<br>2) Passou da meia-noite: 31h50 − 24 h = 7h50 do dia seguinte, horário de Brasília.<br>3) Ajuste o fuso: o destino está 4 h adiantado, então 7h50 + 4 h = 11h50.<br>Erros que levam aos distratores: esquecer o fuso dá 7h50; subtrair o fuso em vez de somar dá 3h50; somar só as 9 h e esquecer os 40 min dá 11h10; ler 9 h 40 min como 9,4 h e converter 0,4 h em 24 min dá 11h34. Ordem segura: duração no relógio da origem, depois a diferença de fuso."
+  },
+  {
+   "id": "m09-q13",
+   "sub": "volume em m³ e capacidade em L",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma cisterna em forma de bloco retangular tem medidas internas de 3,0 m por 2,0 m por 1,5 m e está com 2/3 de sua capacidade ocupados por água. Quantos litros faltam para enchê-la completamente?",
+   "alternativas": [
+    "3.000 L",
+    "9.000 L",
+    "300 L",
+    "30.000 L",
+    "6.000 L"
+   ],
+   "correta": 0,
+   "explicacao": "1) Volume do bloco: 3,0 × 2,0 × 1,5 = 9 m³.<br>2) Converta: 1 m³ = 1.000 L, então 9 m³ = 9.000 L.<br>3) Se 2/3 estão ocupados, falta 1/3: 9.000 ÷ 3 = 3.000 L.<br>Erros que levam aos distratores: responder a capacidade total (9.000 L), que é um valor intermediário; responder o que já tem de água (2/3 de 9.000 = 6.000 L) em vez do que falta; usar 1 m³ = 100 L dá 300 L; usar 1 m³ = 10.000 L dá 30.000 L. Releia a última linha: a pergunta é o que falta."
+  },
+  {
+   "id": "m09-q14",
+   "sub": "massa: t e kg",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um caminhão da prefeitura pode transportar no máximo 6 t de carga e já está carregado com 3,5 t de areia. Quantos sacos de cimento de 25 kg ainda podem ser colocados nele, no máximo?",
+   "alternativas": [
+    "10",
+    "100",
+    "140",
+    "240",
+    "1.000"
+   ],
+   "correta": 1,
+   "explicacao": "1) Capacidade livre: 6 t − 3,5 t = 2,5 t.<br>2) Converta: 1 t = 1.000 kg, então 2,5 t = 2.500 kg.<br>3) Divida: 2.500 ÷ 25 = 100 sacos.<br>Erros que levam aos distratores: dividir a carga já colocada (3.500 ÷ 25) dá 140; dividir a capacidade total (6.000 ÷ 25) dá 240, esquecendo a areia; usar 1 t = 100 kg dá 250 ÷ 25 = 10; usar 1 t = 10.000 kg dá 25.000 ÷ 25 = 1.000. Checagem: 100 sacos × 25 kg = 2.500 kg = 2,5 t; somados às 3,5 t, completam as 6 t."
+  },
+  {
+   "id": "m09-q15",
+   "sub": "ritmo de trabalho e horário de término",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma equipe assenta 12 m² de piso por hora, em ritmo constante. Ela começou a assentar 98 m² de piso em uma escola às 7h30 e fez uma única pausa de 1 hora para o almoço. Sem outras interrupções, a equipe terminou o serviço às",
+   "alternativas": [
+    "16h46",
+    "15h40",
+    "17h30",
+    "16h30",
+    "16h40"
+   ],
+   "correta": 4,
+   "explicacao": "1) Tempo de trabalho: 98 ÷ 12 = 8 h e sobram 2 m².<br>2) Os 2 m² restantes levam 2/12 = 1/6 de hora = 60 ÷ 6 = 10 min. Tempo de trabalho: 8 h 10 min (em decimal, 8,1666… h).<br>3) Some a pausa: 8 h 10 min + 1 h = 9 h 10 min.<br>4) Horário final: 7h30 + 9 h 10 min = 16h40.<br>Erros que levam aos distratores: ler 8,16 h como 8 h 16 min dá 16h46; esquecer a pausa do almoço dá 15h40; desprezar os 2 m² que sobram (8 h + 1 h) dá 16h30; arredondar o trabalho para 9 h dá 17h30. Em divisão de tempo que não fecha, pare no resto e transforme o resto em minutos."
+  },
+  {
+   "id": "m09-q16",
+   "sub": "escada de volume: cm³ e m³",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma oficina municipal vai moldar 50 blocos maciços de concreto, cada um com 20 cm × 10 cm × 40 cm. O volume total de concreto necessário é de",
+   "alternativas": [
+    "4 m³",
+    "0,04 m³",
+    "40 m³",
+    "0,008 m³",
+    "0,4 m³"
+   ],
+   "correta": 4,
+   "explicacao": "1) Volume de um bloco: 20 × 10 × 40 = 8.000 cm³.<br>2) Total: 50 × 8.000 = 400.000 cm³.<br>3) Converta: 1 m³ = 1.000.000 cm³ (em volume, cada degrau da escada vale 1.000; de cm³ para m³ são 2 degraus). 400.000 ÷ 1.000.000 = 0,4 m³.<br>Outro caminho: um bloco tem 0,2 m × 0,1 m × 0,4 m = 0,008 m³; 50 × 0,008 = 0,4 m³.<br>Erros que levam aos distratores: responder o volume de um só bloco (0,008 m³); usar o fator de área (÷ 10.000) dá 40 m³; dividir por 100.000 dá 4 m³; dividir por 10.000.000 dá 0,04 m³."
+  },
+  {
+   "id": "m09-q17",
+   "sub": "km², m² e lotes de área",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma área de preservação ambiental de 1,8 km² terá 15% de sua superfície reflorestada. O plantio será organizado em lotes de 2.500 m² cada. O número de lotes necessários para cobrir toda a parte a ser reflorestada é",
+   "alternativas": [
+    "1.080",
+    "720",
+    "612",
+    "108",
+    "10,8"
+   ],
+   "correta": 3,
+   "explicacao": "1) Converta: 1 km² = 1.000.000 m² (em área, cada degrau da escada vale 100; de km² para m² são 3 degraus). Logo 1,8 km² = 1.800.000 m².<br>2) Parte reflorestada: 15% de 1.800.000 = 270.000 m².<br>3) Lotes: 270.000 ÷ 2.500 = 108.<br>Checagem em hectares: 1,8 km² = 180 ha; 15% = 27 ha; cada lote tem 0,25 ha; 27 ÷ 0,25 = 108.<br>Erros que levam aos distratores: esquecer os 15% dá 1.800.000 ÷ 2.500 = 720 lotes; calcular os 85% que não serão reflorestados dá 612; usar 1 km² = 100.000 m² dá 10,8; usar 1 km² = 10.000.000 m² dá 1.080."
+  },
+  {
+   "id": "m09-q18",
+   "sub": "durações com virada do dia",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "O plantão noturno de vigilância de um almoxarifado municipal começa às 19h45 e termina às 7h15 do dia seguinte. Esse plantão é dividido em 3 turnos consecutivos de mesma duração, um para cada vigia. O segundo vigia encerra seu turno às",
+   "alternativas": [
+    "7h40",
+    "4h05",
+    "3h50",
+    "3h25",
+    "23h35"
+   ],
+   "correta": 3,
+   "explicacao": "1) Duração do plantão, passando pela meia-noite: de 19h45 até 24h00 são 4 h 15 min; de 0h00 até 7h15 são 7 h 15 min; total 11 h 30 min = 690 min.<br>2) Cada turno: 690 ÷ 3 = 230 min = 3 h 50 min.<br>3) Dois turnos: 2 × 230 = 460 min = 7 h 40 min.<br>4) Fim do 2º turno: 19h45 + 7 h 40 min = 27h25, ou seja, 3h25 do dia seguinte.<br>Erros que levam aos distratores: parar no fim do 1º turno (23h35); responder a duração de um turno (3h50) ou de dois turnos (7h40) em vez do horário; fazer 19h45 − 7h15 = 12 h 30 min como duração dá turnos de 4 h 10 min e término às 4h05."
+  },
+  {
+   "id": "m09-q19",
+   "sub": "conversão com fator dado (polegada)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em uma planta hidráulica, um tubo tem diâmetro de 1,5 polegada. Considerando que 1 polegada equivale a 2,54 cm, o diâmetro desse tubo, em milímetros, é",
+   "alternativas": [
+    "25,4 mm",
+    "381 mm",
+    "38,1 mm",
+    "3,81 mm",
+    "5,9 mm"
+   ],
+   "correta": 2,
+   "explicacao": "1) Aplique o fator dado: 1,5 × 2,54 cm = 2,54 + 1,27 = 3,81 cm.<br>2) Converta: 1 cm = 10 mm, então 3,81 cm = 38,1 mm.<br>Atalho: 1 polegada = 25,4 mm; 1,5 × 25,4 = 25,4 + 12,7 = 38,1 mm.<br>Erros que levam aos distratores: parar em 3,81 e trocar só a unidade (esquecendo de converter cm em mm) dá 3,81 mm; usar 1 cm = 100 mm dá 381 mm; esquecer o 1,5 e responder 1 polegada (25,4 mm); dividir em vez de multiplicar (1,5 ÷ 2,54 ≈ 0,59 cm) dá cerca de 5,9 mm. Quando a unidade é fora do sistema métrico, a banca dá o fator: é só multiplicar com atenção à vírgula."
+  },
+  {
+   "id": "m09-q20",
+   "sub": "tempo disponível ÷ tempo por tarefa (min e s)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Em uma unidade de saúde, cada atendimento de triagem dura 6 min 40 s. Uma enfermeira faz triagens das 7h30 às 11h30, com uma única pausa de 20 min, e os atendimentos são feitos um após o outro, sem intervalo. O número máximo de triagens completas que ela consegue fazer nesse período é",
+   "alternativas": [
+    "33",
+    "36",
+    "31",
+    "37",
+    "34"
+   ],
+   "correta": 0,
+   "explicacao": "1) Tempo disponível: das 7h30 às 11h30 são 4 h = 240 min; tirando a pausa, 240 − 20 = 220 min.<br>2) Passe tudo para segundos: 220 min = 13.200 s; cada triagem tem 6 min 40 s = 360 + 40 = 400 s.<br>3) Divida: 13.200 ÷ 400 = 33 triagens.<br>Outro caminho: 6 min 40 s = 6 2/3 min = 20/3 min; 220 ÷ (20/3) = 220 × 3/20 = 33.<br>Erros que levam aos distratores: esquecer a pausa dá 14.400 ÷ 400 = 36; ler 6 min 40 s como 6,4 min dá 220 ÷ 6,4 ≈ 34,4, ou seja, 34; cometer os dois erros dá 240 ÷ 6,4 = 37,5, ou seja, 37; arredondar a triagem para 7 min dá 220 ÷ 7 ≈ 31,4, ou seja, 31."
+  },
+  {
+   "id": "m09-q21",
+   "sub": "fuso horário simples",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um engenheiro da prefeitura embarca em São Paulo às 10h50 (horário de Brasília) para uma reunião em Manaus, cujo horário é 1 hora a menos que o de Brasília. O voo dura 3 h 55 min. O horário local de chegada em Manaus é",
+   "alternativas": [
+    "12h45",
+    "13h45",
+    "14h05",
+    "14h45",
+    "15h45"
+   ],
+   "correta": 1,
+   "explicacao": "<b>1.</b> Some a duração no relógio de origem: 10h50 + 3 h 55 min = 13 h 105 min. Como 105 min = 1 h 45 min, a chegada é às 14h45 no horário de Brasília.<br><b>2.</b> Ajuste o fuso: Manaus tem 1 hora a menos, então 14h45 − 1 h = <b>13h45</b>.<br>De onde vêm os erros: 14h45 é esquecer o fuso (parar no valor intermediário); 15h45 é somar a hora em vez de subtrair; 14h05 é tratar 105 minutos como se a hora tivesse 100 minutos (13 h 105 min → 14 h 05 min) e ainda esquecer o fuso; 12h45 é descontar 2 horas em vez de 1. Método seguro: primeiro a duração no relógio de saída, depois a diferença de fuso."
+  },
+  {
+   "id": "m09-q22",
+   "sub": "hora decimal x hora:minuto",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na planilha de um fiscal de obras, as horas são registradas em forma decimal. Na segunda-feira, ele anotou 2,6 h de vistoria em uma obra e 3,25 h em outra. O tempo total de vistoria nesse dia foi de",
+   "alternativas": [
+    "5 h 21 min",
+    "5 h 51 min",
+    "6 h 1 min",
+    "6 h 15 min",
+    "6 h 25 min"
+   ],
+   "correta": 1,
+   "explicacao": "A hora tem 60 minutos, não 100. Converta só a parte decimal, multiplicando por 60.<br><b>1.</b> 2,6 h = 2 h + 0,6 × 60 min = 2 h 36 min.<br><b>2.</b> 3,25 h = 3 h + 0,25 × 60 min = 3 h 15 min.<br><b>3.</b> Soma: 5 h 51 min.<br><b>Conferência:</b> 2,6 + 3,25 = 5,85 h, e 0,85 × 60 = 51 min → <b>5 h 51 min</b>.<br>Erros que caem nas outras respostas: 6 h 25 min é ler os dois decimais como minutos (2 h 60 min + 3 h 25 min = 5 h 85 min); 6 h 15 min é ler 2,6 h como 2 h 60 min; 6 h 1 min é ler 3,25 h como 3 h 25 min; 5 h 21 min é ler 2,6 h como 2 h 06 min."
+  },
+  {
+   "id": "m09-q23",
+   "sub": "velocidade x tempo",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um caminhão da prefeitura leva entulho de uma obra até o aterro municipal com velocidade média de 45 km/h. Se o trajeto dura 1 h 20 min, a distância percorrida é de",
+   "alternativas": [
+    "36 km",
+    "54 km",
+    "58,5 km",
+    "60 km",
+    "65 km"
+   ],
+   "correta": 3,
+   "explicacao": "Distância = velocidade × tempo, com o tempo em uma só unidade.<br><b>1.</b> 1 h 20 min = 80 min = 80/60 h = 4/3 h (e não 1,2 h).<br><b>2.</b> 45 × 4/3 = 45 ÷ 3 × 4 = 15 × 4 = <b>60 km</b>.<br><b>Atalho:</b> 45 km/h são 45 km em 60 min, ou 15 km a cada 20 min. Em 80 min há quatro blocos de 20 min: 4 × 15 = 60 km.<br>De onde vêm os erros: 54 km é usar 1,2 h (ler 20 min como 0,2 h); 58,5 km é usar 1,3 h; 36 km é tratar 80 min como 0,8 h (como se a hora tivesse 100 minutos); 65 km é somar 45 com 20."
+  },
+  {
+   "id": "m09-q24",
+   "sub": "conversão m³/h em L/min",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "A bomba de uma estação elevatória de esgoto do município tem vazão de 7,2 m³/h. Essa vazão, em litros por minuto, corresponde a",
+   "alternativas": [
+    "2 L/min",
+    "12 L/min",
+    "120 L/min",
+    "432 L/min",
+    "1.200 L/min"
+   ],
+   "correta": 2,
+   "explicacao": "São duas conversões: volume (m³ para L) e tempo (hora para minuto).<br><b>1.</b> 1 m³ = 1.000 L, então 7,2 m³ = 7.200 L.<br><b>2.</b> 1 h = 60 min, então a vazão é 7.200 L em 60 min: 7.200 ÷ 60 = <b>120 L/min</b>.<br>Regra de bolso: de m³/h para L/min, multiplique por 1.000 e divida por 60.<br>De onde vêm os erros: 432 é esquecer de passar m³ para litros e ainda multiplicar por 60 em vez de dividir (7,2 × 60 = 432); 12 é usar 1 m³ = 100 L; 1.200 é dividir por 6 em vez de 60; 2 é o valor em litros por segundo (7.200 ÷ 3.600), que é outra unidade."
+  },
+  {
+   "id": "m09-q25",
+   "sub": "tempo para esvaziar reservatório",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Um reservatório de uma obra pública contém 18 m³ de água. Abre-se o registro de saída, que escoa 150 L por minuto, mas a tubulação de entrada continua despejando 30 L por minuto. O tempo para o reservatório esvaziar é de",
+   "alternativas": [
+    "1 h 40 min",
+    "1 h 50 min",
+    "2 h",
+    "2 h 30 min",
+    "2 h 50 min"
+   ],
+   "correta": 3,
+   "explicacao": "<b>1.</b> Volume em litros: 18 m³ = 18.000 L.<br><b>2.</b> Vazão líquida de saída: sai 150 L/min e entra 30 L/min, logo o nível baixa 150 − 30 = 120 L por minuto.<br><b>3.</b> Tempo: 18.000 ÷ 120 = 150 min.<br><b>4.</b> 150 min = 120 min + 30 min = <b>2 h 30 min</b>.<br>De onde vêm os erros: 2 h é ignorar a entrada (18.000 ÷ 150 = 120 min); 1 h 40 min é somar as vazões (18.000 ÷ 180 = 100 min), como se a entrada ajudasse a esvaziar; 1 h 50 min é ler 150 min como 1 h 50 min; 2 h 50 min é escrever 2,5 h como 2 h 50 min. Lembre: 0,5 h = 30 min."
+  },
+  {
+   "id": "m09-q26",
+   "sub": "área em hectares",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um parque municipal tem a forma de um retângulo de 400 m por 250 m. A área desse parque, em hectares, é",
+   "alternativas": [
+    "0,1 ha",
+    "1 ha",
+    "10 ha",
+    "100 ha",
+    "1.000 ha"
+   ],
+   "correta": 2,
+   "explicacao": "<b>1.</b> Área do retângulo: 400 × 250 = 100.000 m².<br><b>2.</b> 1 hectare = 10.000 m² (um quadrado de 100 m de lado). Então 100.000 ÷ 10.000 = <b>10 ha</b>.<br><b>Conferência visual:</b> no parque cabem 4 quadrados de 100 m ao longo dos 400 m e 2,5 ao longo dos 250 m: 4 × 2,5 = 10 quadrados de 1 ha.<br>De onde vêm os erros: 1.000 ha é dividir por 100, confundindo hectare com are (1 a = 100 m²); 100 ha é dividir por 1.000; 1 ha e 0,1 ha vêm de dividir por 100.000 ou 1.000.000, confusão com o km² (1 km² = 1.000.000 m² = 100 ha)."
+  },
+  {
+   "id": "m09-q27",
+   "sub": "are e hectare",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma área de 3,5 ha foi doada ao município. Dela, 80 ares serão destinados a uma escola e o restante a uma horta comunitária. A área da horta, em metros quadrados, será de",
+   "alternativas": [
+    "2.700 m²",
+    "27.000 m²",
+    "34.200 m²",
+    "34.920 m²",
+    "43.000 m²"
+   ],
+   "correta": 1,
+   "explicacao": "Converta tudo para m² antes de subtrair.<br><b>1.</b> 1 ha = 10.000 m², então 3,5 ha = 35.000 m².<br><b>2.</b> 1 are = 100 m², então 80 a = 8.000 m².<br><b>3.</b> Horta: 35.000 − 8.000 = <b>27.000 m²</b> (ou 2,7 ha).<br>De onde vêm os erros: 34.920 m² é tratar 80 ares como 80 m²; 34.200 m² é tratar 80 ares como 800 m²; 2.700 m² é usar 1 ha = 1.000 m² (3.500 − 800); 43.000 m² é somar as áreas em vez de subtrair. Lembre a escada agrária: 1 ha = 100 a = 10.000 m²; 1 a = 100 m²."
+  },
+  {
+   "id": "m09-q28",
+   "sub": "dose de remédio",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Na farmácia de uma unidade de saúde municipal, um paciente recebe a prescrição de 250 mg de um antibiótico de 8 em 8 horas, durante 10 dias. Os comprimidos disponíveis têm 0,5 g e podem ser partidos ao meio. O número mínimo de comprimidos inteiros a entregar é",
+   "alternativas": [
+    "15",
+    "16",
+    "20",
+    "30",
+    "150"
+   ],
+   "correta": 0,
+   "explicacao": "<b>1.</b> Doses por dia: 24 ÷ 8 = 3. Em 10 dias: 3 × 10 = 30 doses.<br><b>2.</b> Massa total: 30 × 250 mg = 7.500 mg = 7,5 g.<br><b>3.</b> Cada comprimido tem 0,5 g = 500 mg, isto é, duas doses (cada metade é uma dose). Comprimidos: 7.500 ÷ 500 = <b>15</b>.<br>De onde vêm os erros: 30 é o número de doses, ou de metades (valor intermediário); 150 é usar 0,5 g = 50 mg (7.500 ÷ 50); 20 é contar 4 doses por dia (0 h, 8 h, 16 h e 24 h), mas a dose das 24 h já é a primeira do dia seguinte; 16 é somar uma dose extra no fim (31 doses = 15,5 comprimidos, arredondados para 16). Em tratamento de 8 em 8 horas por dias inteiros, são 3 doses por dia."
+  },
+  {
+   "id": "m09-q29",
+   "sub": "dúzias e quantidades",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "O almoxarifado da secretaria de obras recebeu 15 dúzias de capacetes. Entregou 7 dúzias e meia a uma frente de trabalho e 48 unidades a outra. O número de capacetes que restou no almoxarifado é",
+   "alternativas": [
+    "27",
+    "42",
+    "57",
+    "90",
+    "132"
+   ],
+   "correta": 1,
+   "explicacao": "Passe tudo para unidades (1 dúzia = 12; meia dúzia = 6).<br><b>1.</b> Recebidos: 15 × 12 = 180 capacetes.<br><b>2.</b> Primeira entrega: 7 dúzias e meia = 7 × 12 + 6 = 90 capacetes.<br><b>3.</b> Restam: 180 − 90 − 48 = <b>42</b>.<br>De onde vêm os erros: 90 é esquecer a entrega de 48 unidades; 132 é esquecer a entrega das 7 dúzias e meia; 57 é ler 7 dúzias e meia como 75 unidades; 27 é usar a dúzia como se fosse 10 (150 − 75 − 48). Quando o enunciado mistura dúzias e unidades, converta tudo para a mesma unidade antes de subtrair."
+  },
+  {
+   "id": "m09-q30",
+   "sub": "ritmo de trabalho por tempo",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma equipe da prefeitura pinta meio-fio no ritmo de 45 metros a cada 20 minutos. Trabalhando sempre nesse ritmo, o tempo necessário para pintar 1,35 km de meio-fio é",
+   "alternativas": [
+    "1 h",
+    "6 h",
+    "30 h",
+    "100 h",
+    "10 h"
+   ],
+   "correta": 4,
+   "explicacao": "<b>1.</b> Mesma unidade de comprimento: 1,35 km = 1.350 m.<br><b>2.</b> Quantos blocos de 45 m: 1.350 ÷ 45 = 30 blocos.<br><b>3.</b> Cada bloco leva 20 min: 30 × 20 = 600 min.<br><b>4.</b> 600 ÷ 60 = <b>10 h</b>.<br><b>Atalho:</b> 20 min é 1/3 de hora, então o ritmo é 135 m por hora; 1.350 ÷ 135 = 10 h.<br>De onde vêm os erros: 1 h é converter 1,35 km em 135 m (fator 100 em vez de 1.000); 100 h é usar 13.500 m; 30 h é responder o número de blocos como se fossem horas; 6 h é ler 600 min como 6 h, como se a hora tivesse 100 minutos."
+  },
+  {
+   "id": "m09-q31",
+   "sub": "somar durações a um horário",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um fiscal sai da prefeitura às 8h15 para vistoriar três obras, nesta ordem: A, B e C. Cada deslocamento (prefeitura até A, A até B, B até C e C até a prefeitura) leva 20 minutos, e cada vistoria dura 45 minutos. Sem outras paradas, ele retorna à prefeitura às",
+   "alternativas": [
+    "11h10",
+    "11h30",
+    "11h50",
+    "12h10",
+    "12h35"
+   ],
+   "correta": 2,
+   "explicacao": "Conte com cuidado os trechos: são 4 deslocamentos (ida até A, A–B, B–C e volta) e 3 vistorias.<br><b>1.</b> Deslocamentos: 4 × 20 = 80 min.<br><b>2.</b> Vistorias: 3 × 45 = 135 min.<br><b>3.</b> Total: 80 + 135 = 215 min = 3 h 35 min.<br><b>4.</b> 8h15 + 3 h 35 min = <b>11h50</b>.<br>De onde vêm os erros: 11h30 é contar só 3 deslocamentos (esquecer a volta, ou a ida); 11h10 é contar só os 2 deslocamentos entre obras; 12h10 é contar 5 deslocamentos; 12h35 é contar uma vistoria a mais (80 + 180 = 260 min = 4 h 20 min). É o erro de \"poste e cerca\": desenhe a rota P → A → B → C → P e conte as setas."
+  },
+  {
+   "id": "m09-q32",
+   "sub": "duração com virada do dia",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A concretagem do tabuleiro de um viaduto municipal começou às 21h40 e terminou às 4h25 do dia seguinte. A duração dessa concretagem foi de",
+   "alternativas": [
+    "6 h 25 min",
+    "6 h 45 min",
+    "7 h 15 min",
+    "7 h 25 min",
+    "17 h 15 min"
+   ],
+   "correta": 1,
+   "explicacao": "Quebre a duração na meia-noite.<br><b>1.</b> De 21h40 até 24h00: 20 min até 22h00 e mais 2 h, ou seja, 2 h 20 min.<br><b>2.</b> De 0h00 até 4h25: 4 h 25 min.<br><b>3.</b> Total: 2 h 20 min + 4 h 25 min = <b>6 h 45 min</b>.<br>De onde vêm os erros: 17 h 15 min é subtrair 21h40 − 4h25, ignorando que o fim é no dia seguinte; 7 h 15 min é fazer 28h25 − 21h40 subtraindo os minutos ao contrário (40 − 25) sem pedir 1 hora emprestada; 7 h 25 min é fazer 24 − 21,40 = 2,60 como se fosse número decimal e somar 4h25 (2 h 60 min + 4 h 25 min); 6 h 25 min é arredondar o início para 22h00 e perder os 20 minutos."
+  },
+  {
+   "id": "m09-q33",
+   "sub": "tempo médio por tarefa",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Durante a fiscalização de uma obra de pavimentação, verificou-se que uma serra de piso executou 72 cortes em 1 h 30 min de trabalho contínuo. O tempo médio gasto em cada corte foi de",
+   "alternativas": [
+    "48 s",
+    "1 min 15 s",
+    "1 min 20 s",
+    "1 min 25 s",
+    "1 min 30 s"
+   ],
+   "correta": 1,
+   "explicacao": "Passe o tempo total para segundos e divida pelo número de cortes.<br><b>1.</b> 1 h 30 min = 90 min = 90 × 60 s = 5.400 s.<br><b>2.</b> 5.400 ÷ 72 = 75 s.<br><b>3.</b> 75 s = 60 s + 15 s = <b>1 min 15 s</b>.<br><b>Outro caminho:</b> 90 ÷ 72 = 1,25 min; a parte decimal vale 0,25 × 60 = 15 s.<br>De onde vêm os erros: 1 min 25 s é ler 1,25 min como 1 min 25 s (decimal lido como segundos); 48 s é inverter a divisão (72 ÷ 90 = 0,8 min); 1 min 20 s e 1 min 30 s são valores vizinhos que só atraem quem estima em vez de fazer a conta."
+  },
+  {
+   "id": "m09-q34",
+   "sub": "tempo para encher reservatório",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "A caixa-d'água de uma escola municipal tem a forma de um bloco retangular de 3 m de comprimento, 2 m de largura e 1,5 m de altura, e está com 1/3 de sua capacidade ocupada. Uma bomba com vazão de 4,8 m³/h é ligada para completá-la. O tempo necessário para encher a caixa é de",
+   "alternativas": [
+    "37 min 30 s",
+    "1 h 12 min",
+    "1 h 15 min",
+    "1 h 25 min",
+    "1 h 52 min 30 s"
+   ],
+   "correta": 2,
+   "explicacao": "<b>1.</b> Capacidade: 3 × 2 × 1,5 = 9 m³.<br><b>2.</b> Falta encher 2/3 (está com 1/3): 2/3 de 9 = 6 m³.<br><b>3.</b> Tempo: 6 ÷ 4,8 = 1,25 h.<br><b>4.</b> 0,25 h = 0,25 × 60 = 15 min, logo <b>1 h 15 min</b>.<br><b>Conferência em litros:</b> 4,8 m³/h = 4.800 L ÷ 60 = 80 L/min; 6.000 ÷ 80 = 75 min.<br>De onde vêm os erros: 1 h 52 min 30 s é encher a caixa inteira (9 m³ ÷ 4,8 = 1,875 h); 37 min 30 s é encher só 1/3 (3 m³), confundindo o que já existe com o que falta; 1 h 25 min é ler 1,25 h como 1 h 25 min; 1 h 12 min é arredondar a vazão para 5 m³/h (6 ÷ 5 = 1,2 h)."
+  },
+  {
+   "id": "m09-q35",
+   "sub": "massa: tonelada e quilograma",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma prefeitura comprou 2,4 t de cimento, em sacos de 50 kg. Foram usados 18 sacos na reforma de uma calçada e 450 kg na base de um abrigo de ônibus. O número de sacos que restou é",
+   "alternativas": [
+    "12",
+    "21",
+    "30",
+    "39",
+    "1.932"
+   ],
+   "correta": 1,
+   "explicacao": "<b>1.</b> 1 t = 1.000 kg, então 2,4 t = 2.400 kg.<br><b>2.</b> Sacos comprados: 2.400 ÷ 50 = 48 sacos.<br><b>3.</b> Os 450 kg equivalem a 450 ÷ 50 = 9 sacos.<br><b>4.</b> Restam: 48 − 18 − 9 = <b>21 sacos</b>.<br>De onde vêm os erros: 30 é esquecer os 450 kg; 39 é esquecer os 18 sacos; 12 é descontar os 18 sacos duas vezes (30 − 18); 1.932 é misturar unidades, subtraindo 18 sacos e 450 kg diretamente dos 2.400 kg. Antes de subtrair, coloque todas as quantidades na mesma unidade (aqui, sacos)."
+  },
+  {
+   "id": "m09-q36",
+   "sub": "quantos copos enche",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para um evento da prefeitura foram preparadas 3 bombonas de 20 L de suco. O suco é servido em copos de 250 mL, cada um preenchido com 4/5 de sua capacidade. O número de copos que podem ser servidos é",
+   "alternativas": [
+    "100",
+    "192",
+    "240",
+    "300",
+    "3.000"
+   ],
+   "correta": 3,
+   "explicacao": "<b>1.</b> Volume total: 3 × 20 L = 60 L = 60.000 mL.<br><b>2.</b> Suco em cada copo: 4/5 de 250 mL = 200 mL.<br><b>3.</b> Copos: 60.000 ÷ 200 = <b>300</b>.<br><b>Conferência:</b> 1 L serve 5 copos de 200 mL; 60 × 5 = 300.<br>De onde vêm os erros: 240 é usar o copo cheio (60.000 ÷ 250); 192 é aplicar 4/5 ao número de copos (4/5 de 240), quando o copo menos cheio rende mais copos, e não menos; 100 é usar só uma bombona (20.000 ÷ 200); 3.000 é usar 1 L = 10.000 mL. Lembre: 1 L = 1.000 mL."
+  },
+  {
+   "id": "m09-q37",
+   "sub": "consumo por minuto e horário final",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um gerador de um canteiro de obras consome 75 mL de diesel por minuto. Ele foi ligado às 6h40 com 36 L no tanque e funcionou sem parar até o combustível acabar. O gerador desligou às",
+   "alternativas": [
+    "11h28",
+    "12h00",
+    "14h00",
+    "15h20",
+    "14h40"
+   ],
+   "correta": 4,
+   "explicacao": "<b>1.</b> Mesma unidade de volume: 36 L = 36.000 mL.<br><b>2.</b> Tempo de funcionamento: 36.000 ÷ 75 = 480 min.<br><b>3.</b> 480 ÷ 60 = 8 h exatas.<br><b>4.</b> 6h40 + 8 h = <b>14h40</b>.<br><b>Conferência:</b> 75 mL/min × 60 = 4.500 mL/h = 4,5 L/h; 36 ÷ 4,5 = 8 h.<br>De onde vêm os erros: 11h28 é tratar 480 min como 4,8 h e ler 4,8 h como 4 h 48 min; 12h00 é ler 480 min como 4 h 80 min (= 5 h 20 min); 14h00 é somar 8 h a 6h e esquecer os 40 minutos do horário inicial; 15h20 é ler 480 min como 8 h 40 min."
+  },
+  {
+   "id": "m09-q38",
+   "sub": "escada de unidades de área",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A prefeitura vai revestir 30 m² de calçada com ladrilhos retangulares de 20 cm por 25 cm. Desconsiderando perdas e juntas, o número de ladrilhos necessários é",
+   "alternativas": [
+    "6",
+    "60",
+    "120",
+    "600",
+    "60.000"
+   ],
+   "correta": 3,
+   "explicacao": "<b>1.</b> Área de um ladrilho: 20 × 25 = 500 cm².<br><b>2.</b> Área da calçada em cm²: na escada de área, cada degrau vale 100. De m² para cm² são dois degraus: × 100 × 100 = × 10.000. Logo 30 m² = 300.000 cm².<br><b>3.</b> Ladrilhos: 300.000 ÷ 500 = <b>600</b>.<br><b>Conferência em metros:</b> 0,20 × 0,25 = 0,05 m²; 30 ÷ 0,05 = 600.<br>De onde vêm os erros: 6 é usar 1 m² = 100 cm² (fator de comprimento); 60 é usar 1 m² = 1.000 cm²; 60.000 é usar 1 m² = 1.000.000 cm² (fator de volume); 120 é dividir 30 por 0,25 m, um só lado do ladrilho. Comprimento anda 10 por degrau, área 100 e volume 1.000."
+  },
+  {
+   "id": "m09-q39",
+   "sub": "vazão com etapas encadeadas e horário",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Para abastecer o reservatório de um canteiro de obras da prefeitura, três caminhões-pipa descarregam, um após o outro: o primeiro traz 9 m³, o segundo 7,5 m³ e o terceiro 6 m³. A bomba transfere 150 litros por minuto e cada troca de caminhão leva 10 minutos, com a bomba parada. Se a primeira descarga começou às 7h30, a última terminou às",
+   "alternativas": [
+    "9h40",
+    "10h00",
+    "10h10",
+    "10h20",
+    "10h30"
+   ],
+   "correta": 3,
+   "explicacao": "<b>1.</b> Volume total: 9 + 7,5 + 6 = 22,5 m³ = 22.500 L.<br><b>2.</b> Tempo de bombeamento: 22.500 ÷ 150 = 150 min.<br><b>3.</b> Trocas: com 3 caminhões em sequência há 2 trocas (1º→2º e 2º→3º): 2 × 10 = 20 min.<br><b>4.</b> Total: 150 + 20 = 170 min = 2 h 50 min.<br><b>5.</b> 7h30 + 2 h 50 min = <b>10h20</b>.<br>De onde vêm os erros: 10h00 é esquecer as trocas; 10h30 é contar 3 trocas, uma por caminhão (erro de \"poste e cerca\": entre 3 descargas há 2 intervalos); 10h10 é contar só 1 troca; 9h40 é ler 150 min como 1 h 50 min (7h30 + 1 h 50 min + 20 min). O certo é 150 min = 2 h 30 min."
+  },
+  {
+   "id": "m09-q40",
+   "sub": "hectares e ritmo de trabalho",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "A prefeitura contratou a roçada de 5,6 ha de áreas verdes. Duas equipes trabalham juntas, 6 horas por dia: a primeira roça 1.200 m² por hora e a segunda, 800 m² por hora. Elas trabalham dias completos até que reste menos que um dia de serviço. No último dia, o número de horas de trabalho será",
+   "alternativas": [
+    "40 min",
+    "2 h 48 min",
+    "4 h",
+    "6 h",
+    "16 h"
+   ],
+   "correta": 2,
+   "explicacao": "<b>1.</b> Área em m²: 5,6 ha × 10.000 = 56.000 m².<br><b>2.</b> Ritmo conjunto: 1.200 + 800 = 2.000 m² por hora; por dia: 2.000 × 6 = 12.000 m².<br><b>3.</b> Dias completos: 4 dias fazem 48.000 m² (5 dias passariam de 56.000).<br><b>4.</b> Sobra: 56.000 − 48.000 = 8.000 m².<br><b>5.</b> Último dia: 8.000 ÷ 2.000 = <b>4 h</b>.<br>De onde vêm os erros: 16 h é fazer 56.000 ÷ 12.000 = 4,666… dias e multiplicar a sobra 2/3 por 24 h, esquecendo que o dia de trabalho tem 6 h (2/3 × 6 = 4 h); 40 min é ler 0,666… como fração de hora; 6 h é supor um último dia completo; 2 h 48 min é usar 1 ha = 1.000 m² (5.600 ÷ 2.000 = 2,8 h)."
+  }
+ ]
+}

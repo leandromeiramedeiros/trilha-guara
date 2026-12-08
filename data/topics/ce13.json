@@ -1,0 +1,791 @@
+{
+ "id": "ce13",
+ "materia": "ce",
+ "titulo": "Patologia das construções",
+ "resumo": [
+  "<b>Molde preferido da VUNESP</b>: descreve o mecanismo e pede o nome. Banco de alternativas que se repete: desagregação, disgregação, segregação, calcinação, eflorescência, lixiviação, reação álcali-agregado.",
+  "<b>Desagregação</b>: o cimento perde o poder aglomerante; os agregados se soltam e a argamassa se desfaz (típico de ataque químico). <b>Disgregação</b> (desplacamento, esfoliação): ruptura e destacamento de lascas, sobretudo nas partes salientes, por esforço anormal; a pasta não perde o poder aglomerante (o concreto quebra, mas não esfarela). <b>Segregação</b>: brita separada da argamassa, no concreto fresco (lançamento e adensamento mal feitos), deixando ninhos.",
+  "<b>Lixiviação</b>: água pura, ácida ou carbônica dissolve e carrega os compostos hidratados da pasta (a cal). <b>Eflorescência</b>: o depósito de sais que fica na superfície quando essa água evapora; manchas esbranquiçadas nas faces verticais e estalactites nas horizontais. <b>Calcinação</b>: dano por fogo. <b>RAA</b>: álcalis do cimento + agregado reativo + umidade = gel expansivo e fissuras mapeadas.",
+  "<b>NBR 6118:2023, item 6.3</b>: mecanismos de envelhecimento do concreto (lixiviação, expansão por sulfatos, reação álcali-agregado) e da armadura (despassivação por carbonatação e por cloretos).",
+  "<b>Carbonatação</b>: o CO₂ do ar reage com o hidróxido de cálcio e baixa o pH do concreto (de 12 a 13 para perto de 8); quando a frente atinge a armadura, o aço perde a película passivadora. <b>Fenolftaleína</b> borrifada no concreto recém-fraturado: <b>incolor = carbonatado</b>; vermelho-carmim = ainda alcalino. <b>Cloretos</b> despassivam mesmo com pH alto, com corrosão localizada (pites).",
+  "<b>Leitura de fissuras</b>: flexão = verticais no meio do vão, abrindo do lado tracionado; cisalhamento = inclinadas perto dos apoios (falta estribo); torção = helicoidais em todas as faces; laje com fissuras na <b>face inferior</b> = armadura positiva (longitudinal de tração) insuficiente; retração plástica = superficiais, nas primeiras horas; assentamento plástico = sobre as barras superiores; térmica (calor de hidratação) = primeiros dias, em peças maciças como blocos e barragens.",
+  "<b>Alvenaria</b>: recalque = fissuras inclinadas, abertura variável, deitando-se para o ponto que mais recalcou; sem verga ou contraverga = inclinadas a partir dos cantos das aberturas; dilatação da laje de cobertura = horizontal no topo das paredes do último pavimento; expansão da argamassa (hidratação retardada da cal) = horizontais; retração do revestimento = mapeadas. <b>Umidade</b>: ascensional (sobe do solo por capilaridade, na base das paredes), infiltração, condensação e acidental (vazamento); favorece bolor e eflorescência. <b>Revestimentos</b>: cerâmica que descola (sem juntas de movimentação, argamassa colante aplicada após o tempo em aberto); vesículas no reboco (núcleo branco = cal mal hidratada); pulverulência (argamassa pobre em aglomerante ou com excesso de finos).",
+  "<b>Termos</b>: sintoma (manifestação) → mecanismo → origem (projeto, execução, materiais, uso) → causa → diagnóstico → prognóstico → terapia (correção) → profilaxia (prevenção). <b>Lei de Sitter</b>: o custo de corrigir cresce em progressão geométrica de razão 5: projeto 1, execução 5, manutenção preventiva 25, corretiva 125.",
+  "<b>Ensaios</b>: esclerometria (dureza superficial, NBR 7584:2012), ultrassom (velocidade de onda), extração de testemunhos (NBR 7680-1:2015, o mais confiável para resistência), pacômetro (posição e cobrimento das barras), potencial de corrosão, percussão (som cavo em revestimento), selo de gesso ou fissurômetro (fissura ativa ou passiva).",
+  "<b>Reparo</b>: fissura <b>passiva</b> (estabilizada) → injeção de epóxi, que devolve o monolitismo; fissura <b>ativa</b> (abre e fecha) → selante flexível ou junta, depois de tratar a causa. Corrosão: remover o concreto contaminado, limpar a barra, repor com argamassa polimérica ou graute; reforço com chapas, fibra de carbono, encamisamento ou protensão externa."
+ ],
+ "normas": [
+  "ABNT NBR 6118:2023 – Projeto de estruturas de concreto (seção 6: durabilidade; item 6.3: mecanismos de envelhecimento e deterioração)",
+  "ABNT NBR 7584:2012 – Concreto endurecido – Avaliação da dureza superficial pelo esclerômetro de reflexão",
+  "ABNT NBR 7680-1:2015 – Concreto – Extração, preparo, ensaio e análise de testemunhos de estruturas de concreto – Parte 1: Resistência à compressão axial",
+  "ABNT NBR 8802:2019 – Concreto endurecido – Determinação da velocidade de propagação de onda ultrassônica",
+  "ABNT NBR 15575-1:2013 (com Emenda 1:2021) – Edificações habitacionais – Desempenho – Parte 1: Requisitos gerais (vida útil de projeto)"
+ ],
+ "licoes": [
+  {
+   "id": "ce13-l1",
+   "titulo": "O glossário do concreto doente",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Manchas brancas e estalactites: que nome isso tem?",
+     "html": "<p>Debaixo de uma marquise antiga aparecem crostas brancas e pequenas estalactites. A VUNESP descreve a cena e pede o nome.</p><svg viewBox=\"0 0 320 150\"><rect x=\"20\" y=\"30\" width=\"280\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"22\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">laje com infiltração</text><line x1=\"20\" y1=\"52\" x2=\"20\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"300\" y1=\"52\" x2=\"300\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"80,52 86,52 83,78\" fill=\"currentColor\"/><polygon points=\"130,52 138,52 134,90\" fill=\"currentColor\"/><polygon points=\"185,52 191,52 188,72\" fill=\"currentColor\"/><polygon points=\"235,52 243,52 239,84\" fill=\"currentColor\"/><text x=\"160\" y=\"112\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">estalactites e crostas brancas</text><text x=\"160\" y=\"130\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">(sais que a água trouxe de dentro)</text></svg><p>Das 4 questões de Patologia nas provas analisadas, 3 foram assim: <b>mecanismo descrito, nome pedido</b>. E as alternativas se repetem: desagregação, disgregação, segregação, calcinação, eflorescência, lixiviação, reação álcali-agregado.</p><div class=\"callout\">Aprenda esses 7 nomes e você garante o molde que mais cai.</div>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Os três \"-gação\" que a banca embaralha",
+     "html": "<table><thead><tr><th>Nome</th><th>O que acontece</th><th>Quando</th></tr></thead><tbody><tr><td><b>Desagregação</b></td><td>o cimento perde o poder aglomerante; a brita se solta e a argamassa se desfaz</td><td>concreto endurecido, em geral por ataque químico</td></tr><tr><td><b>Disgregação</b></td><td>lascas se rompem e destacam, sobretudo nas quinas; a pasta continua íntegra</td><td>endurecido, por esforço anormal (impacto, aço que expande)</td></tr><tr><td><b>Segregação</b></td><td>brita separada da argamassa, deixando ninhos</td><td><b>concreto fresco</b>, no lançamento e no adensamento</td></tr></tbody></table><div class=\"callout\">Des<b>agrega</b>ção: perde o que <b>agrega</b> (a cola). Dis<b>grega</b>ção: sinônimos desplacamento e esfoliação.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Num canal que recebe efluente agressivo, o concreto esfarela na mão: a pasta já não segura a brita, que cai solta, e depois a própria argamassa vira pó. Qual é o nome dessa patologia?",
+     "alternativas": [
+      "Segregação",
+      "Desagregação",
+      "Disgregação",
+      "Calcinação",
+      "Eflorescência"
+     ],
+     "correta": 1,
+     "explicacao": "Perda da \"cola\" (poder aglomerante) com agregados se soltando é desagregação. Segregação também separa brita e argamassa, mas acontece no concreto fresco, no lançamento. Disgregação é o lascamento de partes salientes por esforço, com a pasta ainda íntegra. Calcinação é dano por fogo; eflorescência é depósito de sais."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Lixiviação traz, eflorescência fica",
+     "html": "<p>São duas pontas do mesmo caminho da água:</p><svg viewBox=\"0 0 320 226\"><rect x=\"105\" y=\"6\" width=\"205\" height=\"30\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"207.5\" y=\"25\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">água entra no concreto</text><line x1=\"207\" y1=\"36\" x2=\"207\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"203,46 211,46 207,52\" fill=\"currentColor\"/><rect x=\"105\" y=\"52\" width=\"205\" height=\"30\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"207.5\" y=\"71\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">dissolve a cal da pasta</text><line x1=\"207\" y1=\"82\" x2=\"207\" y2=\"98\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"203,92 211,92 207,98\" fill=\"currentColor\"/><rect x=\"105\" y=\"98\" width=\"205\" height=\"30\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"207.5\" y=\"117\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">carrega a cal para fora</text><line x1=\"207\" y1=\"128\" x2=\"207\" y2=\"144\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"203,138 211,138 207,144\" fill=\"currentColor\"/><rect x=\"105\" y=\"144\" width=\"205\" height=\"30\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"207.5\" y=\"163\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">evapora e reage com o CO₂</text><line x1=\"207\" y1=\"174\" x2=\"207\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"203,184 211,184 207,190\" fill=\"currentColor\"/><rect x=\"105\" y=\"190\" width=\"205\" height=\"30\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"207.5\" y=\"209\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">depósito branco na face</text><text x=\"4\" y=\"71\" text-anchor=\"start\" font-size=\"11\" fill=\"currentColor\">LIXIVIAÇÃO</text><text x=\"4\" y=\"209\" text-anchor=\"start\" font-size=\"11\" fill=\"currentColor\">EFLORESCÊNCIA</text></svg><p><b>Lixiviação</b> é o processo: águas puras, ácidas ou carbônicas dissolvem e carregam os compostos hidratados da pasta. <b>Eflorescência</b> é o resultado visível: sais depositados na face, manchas brancas nas paredes e estalactites no teto.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Num reservatório antigo, a água que percola pelo concreto dissolve e carrega para fora os compostos hidratados da pasta de cimento, deixando o concreto mais poroso. Esse mecanismo se chama:",
+     "alternativas": [
+      "eflorescência",
+      "reação álcali-agregado",
+      "lixiviação",
+      "desagregação"
+     ],
+     "correta": 2,
+     "explicacao": "Dissolver e carrear compostos da pasta é lixiviação (NBR 6118:2023, item 6.3.2.1). Eflorescência é o depósito de sais que aparece depois, quando a água evapora na superfície. A RAA é uma reação expansiva com o agregado. Desagregação é a perda do poder aglomerante."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Fogo, gel e sulfato",
+     "html": "<table><thead><tr><th>Nome</th><th>Pista no enunciado</th></tr></thead><tbody><tr><td><b>Calcinação</b></td><td>incêndio; camadas superficiais ressecadas e enfraquecidas pelo calor</td></tr><tr><td><b>Reação álcali-agregado</b></td><td>álcalis do cimento + agregado reativo + umidade formam um gel que incha; fissuras mapeadas, típicas de blocos de fundação e barragens</td></tr><tr><td><b>Ataque por sulfatos</b></td><td>água ou solo com sulfato; forma etringita expansiva e o concreto fissura e desagrega; prevenção com cimento resistente a sulfatos</td></tr></tbody></table><p>Os três expandem ou enfraquecem o concreto por dentro. A NBR 6118:2023 (item 6.3.2) lista lixiviação, sulfatos e álcali-agregado como mecanismos de deterioração do concreto.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Na vistoria de um viaduto, o fiscal anota crostas brancas de sal nos pilares e pequenas estalactites sob o tabuleiro, onde a água pinga. Que nome recebe essa manifestação?",
+     "alternativas": [
+      "lixiviação",
+      "disgregação",
+      "calcinação",
+      "eflorescência",
+      "segregação"
+     ],
+     "correta": 3,
+     "explicacao": "A pista é o depósito visível: sais cristalizados na face, manchas brancas e estalactites. Isso é eflorescência. A lixiviação é o processo que leva os sais até lá, mas o que se vê, o depósito, recebe o nome de eflorescência. Disgregação é lascamento; calcinação, fogo; segregação, separação no concreto fresco."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra o glossário",
+     "html": "<ul><li>Leia a <b>palavra-chave</b> do enunciado: \"poder aglomerante\" → desagregação; \"partes salientes\" ou \"lascas\" → disgregação; \"logo após o lançamento\" → segregação; \"incêndio\" → calcinação.</li><li>\"Dissolver e carrear compostos hidratados\" → <b>lixiviação</b>. \"Depósito de sais\", \"manchas brancas\", \"estalactites\" → <b>eflorescência</b>.</li><li>Gel expansivo e fissuras mapeadas → <b>reação álcali-agregado</b>.</li></ul><div class=\"callout\">Se as duas aparecem juntas nas alternativas, pergunte: o enunciado descreve o <b>processo</b> (lixiviação) ou a <b>mancha</b> (eflorescência)?</div>"
+    }
+   ]
+  },
+  {
+   "id": "ce13-l2",
+   "titulo": "Fissuras: o desenho conta a causa",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Olhando a laje por baixo",
+     "html": "<p>A VUNESP já mostrou a vista inferior de uma laje armada em cruz, fissurada assim, e pediu a causa provável.</p><svg viewBox=\"0 0 320 200\"><rect x=\"40\" y=\"20\" width=\"240\" height=\"150\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"40,20 100,95 220,95 280,20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"5 3\"/><polyline points=\"40,170 100,95\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"5 3\"/><polyline points=\"280,170 220,95\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"5 3\"/><text x=\"160\" y=\"190\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">vista de baixo da laje (face inferior)</text><text x=\"160\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">fissuras</text></svg><p>Na laje apoiada nas bordas, a <b>face de baixo é a tracionada</b>. Fissura embaixo, no meio e correndo para os cantos, diz: faltou <b>armadura positiva</b> (longitudinal de tração).</p><div class=\"callout\">Regra de ouro: a fissura abre onde há tração e corta a direção dessa tração.</div>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Viga: vertical, inclinada ou em espiral",
+     "html": "<svg viewBox=\"0 0 320 150\"><rect x=\"20\" y=\"40\" width=\"280\" height=\"50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"35,90 25,108 45,108\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"285,90 275,108 295,108\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"90\" x2=\"150\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"165\" y1=\"90\" x2=\"165\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"135\" y1=\"90\" x2=\"135\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"55\" y1=\"88\" x2=\"80\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"265\" y1=\"88\" x2=\"240\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"150\" y=\"125\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">flexão: verticais, no meio, embaixo</text><text x=\"68\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">cisalhamento</text><text x=\"252\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">cisalhamento</text><text x=\"160\" y=\"143\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">cisalhamento: inclinadas, perto dos apoios</text></svg><ul><li><b>Flexão</b>: verticais, no meio do vão, abrindo do lado tracionado (embaixo, em viga biapoiada). Falta armadura longitudinal.</li><li><b>Cisalhamento</b>: inclinadas, perto dos apoios, onde a cortante é maior. Faltam estribos.</li><li><b>Torção</b>: inclinadas em espiral, aparecendo em todas as faces da peça (viga de borda, viga que engasta marquise).</li></ul>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma viga biapoiada apresenta fissuras inclinadas, perto dos dois apoios, e nenhuma fissura no meio do vão. A causa provável é:",
+     "alternativas": [
+      "armadura longitudinal de tração insuficiente",
+      "estribos (armadura de cisalhamento) insuficientes",
+      "retração plástica do concreto",
+      "recalque de um dos apoios"
+     ],
+     "correta": 1,
+     "explicacao": "Fissura inclinada junto ao apoio é a assinatura do esforço cortante, que é máximo ali: faltou estribo. Falta de armadura longitudinal daria fissuras verticais no meio do vão. Retração plástica é superficial e aparece nas primeiras horas. Recalque fissura a peça de forma assimétrica, com abertura variável."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Fissuras precoces: horas, dias e semanas",
+     "html": "<table><thead><tr><th>Tipo</th><th>Quando e onde</th><th>Por quê</th></tr></thead><tbody><tr><td><b>Retração plástica</b></td><td>primeiras horas; fissuras curtas e superficiais em lajes e pisos</td><td>sol e vento secam a superfície depressa</td></tr><tr><td><b>Assentamento plástico</b></td><td>primeiras horas; fissuras <b>sobre as barras superiores</b>, seguindo o traçado delas</td><td>o concreto desce e a barra o segura</td></tr><tr><td><b>Retração por secagem</b></td><td>semanas ou meses; peças longas e presas</td><td>a água sai, o concreto encolhe e é impedido</td></tr><tr><td><b>Térmica</b> (calor de hidratação)</td><td>primeiros dias; peças maciças (blocos, barragens)</td><td>o núcleo aquece, a superfície esfria e é tracionada; prevenção: cimento de baixo calor, resfriamento, concretagem em camadas</td></tr></tbody></table><div class=\"callout\">Prevenção da retração plástica: cura úmida logo após o acabamento.</div>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Paredes: recalque e falta de verga",
+     "html": "<svg viewBox=\"0 0 320 170\"><rect x=\"10\" y=\"20\" width=\"140\" height=\"110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"110\" y1=\"130\" x2=\"140\" y2=\"68\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"90\" y1=\"130\" x2=\"132\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"140\" y1=\"134\" x2=\"140\" y2=\"152\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"135,146 145,146 140,154\" fill=\"currentColor\"/><text x=\"80\" y=\"148\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">apoio direito</text><text x=\"80\" y=\"162\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">recalcou</text><rect x=\"170\" y=\"20\" width=\"140\" height=\"110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"215\" y=\"55\" width=\"50\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"215\" y1=\"55\" x2=\"200\" y2=\"35\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"265\" y1=\"55\" x2=\"280\" y2=\"35\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"215\" y1=\"95\" x2=\"200\" y2=\"115\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"265\" y1=\"95\" x2=\"280\" y2=\"115\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"240\" y=\"148\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">janela sem verga</text><text x=\"240\" y=\"162\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">e sem contraverga</text></svg><ul><li><b>Recalque</b>: fissuras inclinadas, com abertura variável, que se deitam em direção ao ponto que mais recalcou; pode haver esmagamento em escamas.</li><li><b>Sem verga ou contraverga</b>: fissuras a cerca de 45° saindo dos cantos da janela.</li><li><b>Laje de cobertura</b>: o sol dilata a laje; fissura <b>horizontal no topo</b> das paredes do último pavimento.</li><li><b>Mapeadas</b> no reboco: retração da argamassa.</li></ul>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Num sobrado de dois pavimentos, só as paredes do pavimento superior têm uma fissura horizontal contínua logo abaixo da laje de cobertura, que não é protegida termicamente. A causa mais provável é:",
+     "alternativas": [
+      "falta de contraverga nas janelas",
+      "movimentação térmica da laje de cobertura",
+      "retração plástica do concreto da laje",
+      "reação álcali-agregado na fundação"
+     ],
+     "correta": 1,
+     "explicacao": "O sol aquece a laje de cobertura, que dilata e arrasta o topo das paredes de apoio: a fissura horizontal no encontro laje–parede, só no último pavimento, é a assinatura dessa movimentação térmica. Falta de contraverga dá fissuras inclinadas sob os cantos das janelas. Retração plástica fica na superfície da laje. A RAA afetaria a fundação, não só o topo das paredes de cima."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma casa construída em parte sobre aterro mal compactado apresenta, num dos cantos, fissuras inclinadas com abertura que varia ao longo do comprimento e pequenos esmagamentos em forma de escamas. O diagnóstico mais provável é:",
+     "alternativas": [
+      "recalque diferencial da fundação",
+      "ausência de verga",
+      "expansão da argamassa de assentamento",
+      "retração da argamassa de revestimento"
+     ],
+     "correta": 0,
+     "explicacao": "Fissura inclinada, abertura variável e esmagamento em escamas, num canto apoiado sobre aterro, é o retrato do recalque diferencial: a parte sobre o aterro afundou mais. Ausência de verga dá fissuras nos cantos das aberturas. Expansão da argamassa dá fissuras horizontais. Retração do revestimento dá fissuras mapeadas, em rede."
+    },
+    {
+     "t": "dica",
+     "titulo": "Leitura rápida de fissura na prova",
+     "html": "<table><thead><tr><th>Você vê</th><th>Pense em</th></tr></thead><tbody><tr><td>laje, face inferior, do centro aos cantos</td><td>armadura positiva insuficiente</td></tr><tr><td>viga, vertical no meio</td><td>flexão</td></tr><tr><td>viga, inclinada no apoio</td><td>cisalhamento</td></tr><tr><td>espiral em todas as faces</td><td>torção</td></tr><tr><td>sobre as barras de cima</td><td>assentamento plástico</td></tr><tr><td>horizontal no topo, último andar</td><td>laje de cobertura</td></tr><tr><td>inclinada, abertura variável</td><td>recalque</td></tr></tbody></table>"
+    }
+   ]
+  },
+  {
+   "id": "ce13-l3",
+   "titulo": "Corrosão, Lei de Sitter, ensaios e reparo",
+   "min": 6,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "A mancha marrom que acompanha a barra",
+     "html": "<p>Uma viga tem fissura reta, paralela à armadura, e escorre ferrugem. É corrosão. Mas o aço estava protegido: o concreto tem pH de 12 a 13, e nesse meio o aço fica coberto por uma película passivadora.</p><svg viewBox=\"0 0 320 170\"><rect x=\"40\" y=\"20\" width=\"240\" height=\"110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"40\" y1=\"98\" x2=\"280\" y2=\"98\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"5 3\"/><circle cx=\"90\" cy=\"112\" r=\"7\" fill=\"currentColor\"/><circle cx=\"160\" cy=\"112\" r=\"7\" fill=\"currentColor\"/><circle cx=\"230\" cy=\"112\" r=\"7\" fill=\"currentColor\"/><line x1=\"160\" y1=\"150\" x2=\"160\" y2=\"134\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"156,140 164,140 160,132\" fill=\"currentColor\"/><text x=\"160\" y=\"166\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">CO₂ do ar entra pela face</text><text x=\"160\" y=\"60\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">miolo: pH alto, aço protegido</text><text x=\"160\" y=\"92\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">frente de carbonatação subindo</text></svg><p>A <b>carbonatação</b> (CO₂ + hidróxido de cálcio) baixa o pH de fora para dentro. Quando a frente chega à barra, o aço é <b>despassivado</b> e, com água e oxigênio, enferruja.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Carbonatação x cloretos e o teste da fenolftaleína",
+     "html": "<table><thead><tr><th></th><th>Carbonatação</th><th>Cloretos</th></tr></thead><tbody><tr><td>Agente</td><td>CO₂ do ar</td><td>maresia, sais, aditivos</td></tr><tr><td>pH</td><td>cai</td><td>pode continuar alto</td></tr><tr><td>Corrosão</td><td>generalizada</td><td>localizada (pites)</td></tr></tbody></table><p><b>Fenolftaleína</b> borrifada no concreto recém-quebrado: fica <b>vermelho-carmim</b> onde ainda é alcalino e <b>incolor</b> onde já carbonatou. Mede-se a profundidade incolor e compara-se com o cobrimento.</p><p>O produto da corrosão ocupa mais volume que o aço: empurra e destaca o cobrimento.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Num ensaio com fenolftaleína, a faixa externa de 3 cm do concreto ficou incolor e o miolo ficou vermelho-carmim. O cobrimento medido é de 2 cm. O que se conclui?",
+     "alternativas": [
+      "O concreto está todo protegido, porque o miolo ficou vermelho",
+      "A frente de carbonatação já passou da armadura: o aço pode estar despassivado",
+      "Há contaminação por cloretos, que deixa a fenolftaleína incolor",
+      "O concreto sofreu calcinação na faixa externa"
+     ],
+     "correta": 1,
+     "explicacao": "Incolor significa concreto carbonatado (pH baixo). A frente está a 3 cm e a barra a 2 cm: a carbonatação já passou do aço, que perdeu a proteção. O miolo vermelho só mostra que o interior ainda é alcalino. A fenolftaleína não detecta cloretos, e calcinação é dano por fogo."
+    },
+    {
+     "t": "conceito",
+     "titulo": "O vocabulário do médico de prédios",
+     "html": "<table><tbody><tr><td><b>Sintoma</b> (manifestação)</td><td>o que se vê: fissura, mancha</td></tr><tr><td><b>Mecanismo</b></td><td>como o dano evolui</td></tr><tr><td><b>Origem</b></td><td>a etapa: projeto, execução, materiais ou uso</td></tr><tr><td><b>Causa</b></td><td>o agente: água, carga, CO₂</td></tr><tr><td><b>Diagnóstico</b></td><td>juntar tudo e explicar o problema</td></tr><tr><td><b>Prognóstico</b></td><td>o que acontece se nada for feito</td></tr><tr><td><b>Terapia</b></td><td>a correção</td></tr><tr><td><b>Profilaxia</b></td><td>a prevenção</td></tr></tbody></table><svg viewBox=\"0 0 320 170\"><line x1=\"20\" y1=\"140\" x2=\"300\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"35\" y=\"138\" width=\"44\" height=\"2\" fill=\"currentColor\"/><rect x=\"105\" y=\"135\" width=\"44\" height=\"5\" fill=\"currentColor\"/><rect x=\"175\" y=\"116\" width=\"44\" height=\"24\" fill=\"currentColor\"/><rect x=\"245\" y=\"20\" width=\"44\" height=\"120\" fill=\"currentColor\"/><text x=\"57\" y=\"132\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">1</text><text x=\"127\" y=\"129\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">5</text><text x=\"197\" y=\"110\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">25</text><text x=\"267\" y=\"14\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">125</text><text x=\"57\" y=\"156\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">projeto</text><text x=\"127\" y=\"156\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">execução</text><text x=\"197\" y=\"156\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">preventiva</text><text x=\"267\" y=\"156\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">corretiva</text></svg><p><b>Lei de Sitter</b>: o custo de corrigir cresce em progressão geométrica de razão 5 a cada fase.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Lei de Sitter na prática",
+     "enunciado": "Um erro de detalhamento custaria R$ 2 mil se fosse corrigido ainda no projeto. Ele só foi descoberto quando o dano apareceu, na manutenção corretiva. Pela Lei de Sitter, quanto custa a correção?",
+     "passos": [
+      "<b>Sequência.</b> Projeto 1, execução 5, manutenção preventiva 25, manutenção corretiva 125. Cada fase multiplica por 5.",
+      "<b>Fator.</b> Do projeto à corretiva são 3 saltos: 5 × 5 × 5 = 125.",
+      "<b>Conta.</b> R$ 2 mil × 125 = <b>R$ 250 mil</b>."
+     ],
+     "resposta": "<b>R$ 250 mil</b>. Checagem: 2 → 10 (execução) → 50 (preventiva) → 250 (corretiva), em milhares de reais."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Corrigir uma falha durante a execução custaria R$ 10 mil. Pela Lei de Sitter, quanto custaria corrigi-la só na manutenção corretiva?",
+     "alternativas": [
+      "R$ 50 mil",
+      "R$ 125 mil",
+      "R$ 250 mil",
+      "R$ 1,25 milhão"
+     ],
+     "correta": 2,
+     "explicacao": "Da execução à corretiva são 2 saltos (preventiva e corretiva): 10 × 5 × 5 = 250 mil. R$ 50 mil para na preventiva. R$ 1,25 milhão usa o fator 125, que vale a partir do projeto, não da execução. R$ 125 mil confunde o fator com o valor."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Ensaios e reparo em uma tabela",
+     "html": "<table><thead><tr><th>Ensaio</th><th>Para quê</th></tr></thead><tbody><tr><td>Esclerômetro</td><td>dureza superficial (NBR 7584:2012)</td></tr><tr><td>Ultrassom</td><td>homogeneidade e vazios, pela velocidade da onda</td></tr><tr><td>Testemunhos</td><td>resistência real (NBR 7680-1:2015)</td></tr><tr><td>Pacômetro</td><td>posição das barras e cobrimento</td></tr><tr><td>Percussão</td><td>som cavo: revestimento descolado</td></tr><tr><td>Selo de gesso</td><td>se a fissura ainda mexe</td></tr></tbody></table><p>Fissura <b>passiva</b> (parada): injeção de epóxi, que cola as faces. Fissura <b>ativa</b> (abre e fecha): selante flexível ou junta, depois de tratar a causa.</p>"
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar de Patologia",
+     "html": "<ul><li>Glossário: desagregação (perde a cola), disgregação (lasca), segregação (fresco), calcinação (fogo), lixiviação (dissolve e leva), eflorescência (depósito branco), RAA (gel expansivo).</li><li>Fenolftaleína: <b>incolor = carbonatado</b>.</li><li>Laje com fissura embaixo: armadura positiva. Viga inclinada no apoio: estribo.</li><li>Topo da parede do último andar: laje de cobertura. Cantos da janela: verga.</li><li>Sitter: 1, 5, 25, 125.</li></ul><div class=\"callout\">Nas provas analisadas não caíram carbonatação, corrosão nem reparo: estude-os, mas priorize o glossário.</div>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "ce13-f1",
+   "frente": "Desagregação do concreto: o que é?",
+   "verso": "Perda do poder aglomerante do cimento: os agregados se soltam e a argamassa se desfaz. Típica de ataque químico."
+  },
+  {
+   "id": "ce13-f2",
+   "frente": "Disgregação do concreto: o que é?",
+   "verso": "Ruptura e destacamento de lascas, sobretudo nas partes salientes, por esforço anormal (impacto, expansão do aço). Sinônimos: desplacamento, esfoliação. A pasta não perde o poder aglomerante."
+  },
+  {
+   "id": "ce13-f3",
+   "frente": "Segregação do concreto: o que é e quando ocorre?",
+   "verso": "Separação entre a brita e a argamassa no concreto fresco, no lançamento ou no adensamento. Deixa ninhos de concretagem."
+  },
+  {
+   "id": "ce13-f4",
+   "frente": "Calcinação do concreto: qual a causa?",
+   "verso": "Altas temperaturas, como em incêndio: as camadas superficiais ressecam e perdem resistência."
+  },
+  {
+   "id": "ce13-f5",
+   "frente": "Lixiviação: o que é?",
+   "verso": "Águas puras, ácidas ou carbônicas dissolvem e carregam os compostos hidratados da pasta de cimento (NBR 6118:2023, item 6.3.2.1)."
+  },
+  {
+   "id": "ce13-f6",
+   "frente": "Eflorescência: o que é?",
+   "verso": "Depósito de sais na superfície, deixado pela água que evapora: manchas brancas nas faces verticais e estalactites nas horizontais."
+  },
+  {
+   "id": "ce13-f7",
+   "frente": "Lixiviação x eflorescência: qual a diferença?",
+   "verso": "Lixiviação é o processo de dissolver e carregar os compostos. Eflorescência é o depósito de sais visível na superfície."
+  },
+  {
+   "id": "ce13-f8",
+   "frente": "Reação álcali-agregado: o que precisa e o que provoca?",
+   "verso": "Álcalis do cimento + agregado reativo + umidade. Forma gel expansivo e fissuras mapeadas; comum em blocos de fundação e barragens."
+  },
+  {
+   "id": "ce13-f9",
+   "frente": "Ataque por sulfatos: o que forma e como prevenir?",
+   "verso": "Forma etringita expansiva, que fissura e desagrega o concreto. Prevenção: cimento resistente a sulfatos e concreto pouco permeável."
+  },
+  {
+   "id": "ce13-f10",
+   "frente": "Carbonatação: o que é?",
+   "verso": "O CO₂ do ar reage com o hidróxido de cálcio e baixa o pH do concreto; ao chegar à armadura, despassiva o aço."
+  },
+  {
+   "id": "ce13-f11",
+   "frente": "Fenolftaleína no concreto: o que significa cada cor?",
+   "verso": "Vermelho-carmim: concreto ainda alcalino. Incolor: concreto carbonatado."
+  },
+  {
+   "id": "ce13-f12",
+   "frente": "Cloretos x carbonatação: diferença na corrosão?",
+   "verso": "Cloretos despassivam mesmo com pH alto e geram corrosão localizada (pites). Carbonatação baixa o pH e gera corrosão generalizada."
+  },
+  {
+   "id": "ce13-f13",
+   "frente": "Fissura inclinada perto do apoio de uma viga: causa provável?",
+   "verso": "Esforço cortante: armadura de cisalhamento (estribos) insuficiente. Flexão daria fissuras verticais no meio do vão."
+  },
+  {
+   "id": "ce13-f14",
+   "frente": "Laje com fissuras na face inferior, do centro aos cantos: causa provável?",
+   "verso": "Armadura positiva (longitudinal de tração) insuficiente."
+  },
+  {
+   "id": "ce13-f15",
+   "frente": "Fissura horizontal no topo das paredes do último pavimento: causa?",
+   "verso": "Movimentação térmica (dilatação) da laje de cobertura."
+  },
+  {
+   "id": "ce13-f16",
+   "frente": "Fissuras a 45° saindo dos cantos de uma janela: causa?",
+   "verso": "Ausência ou insuficiência de verga (em cima) e contraverga (embaixo)."
+  },
+  {
+   "id": "ce13-f17",
+   "frente": "Lei de Sitter: quais são os fatores de custo?",
+   "verso": "Progressão geométrica de razão 5: projeto 1, execução 5, manutenção preventiva 25, manutenção corretiva 125."
+  },
+  {
+   "id": "ce13-f18",
+   "frente": "Fissura ativa x passiva: como tratar?",
+   "verso": "Passiva (estabilizada): injeção de epóxi, que restabelece o monolitismo. Ativa (abre e fecha): selante flexível ou junta, após tratar a causa."
+  },
+  {
+   "id": "ce13-f19",
+   "frente": "Fissura térmica no concreto jovem: onde e por quê?",
+   "verso": "Peças maciças (blocos, barragens), nos primeiros dias: o calor de hidratação aquece o núcleo e a superfície, mais fria, fica tracionada. Prevenção: cimento de baixo calor, resfriamento, camadas."
+  },
+  {
+   "id": "ce13-f20",
+   "frente": "Placas cerâmicas descolando da fachada: causas típicas?",
+   "verso": "Falta de juntas de movimentação, argamassa colante aplicada após o tempo em aberto (verso da placa liso), falta de dupla colagem em placas grandes, base não preparada."
+  },
+  {
+   "id": "ce13-f21",
+   "frente": "Vesículas no reboco: o que indica a cor do núcleo?",
+   "verso": "Núcleo branco: cal mal hidratada (óxidos que hidratam depois). Núcleo preto: pirita ou matéria orgânica na areia. Núcleo marrom-avermelhado: concreções ferruginosas."
+  },
+  {
+   "id": "ce13-f22",
+   "frente": "Reboco pulverulento (esfarela ao passar a mão): causa provável?",
+   "verso": "Argamassa pobre em aglomerante, excesso de finos no agregado ou cal que não carbonatou. O revestimento perde coesão."
+  },
+  {
+   "id": "ce13-f23",
+   "frente": "Vida útil de projeto (VUP) mínima da estrutura, pela NBR 15575-1?",
+   "verso": "Pelo menos 50 anos para a estrutura principal. VUP é o período para o qual o sistema é projetado, com manutenção adequada."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "ce13-q1",
+   "sub": "desagregação",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em um canal de concreto que recebe efluente industrial ácido, a pasta de cimento perdeu o poder aglomerante: os agregados se soltam com facilidade e, em seguida, a própria argamassa se desfaz. Essa manifestação patológica é denominada",
+   "alternativas": [
+    "disgregação.",
+    "desagregação.",
+    "segregação.",
+    "calcinação.",
+    "eflorescência."
+   ],
+   "correta": 1,
+   "explicacao": "A chave do enunciado é a <b>perda do poder aglomerante do cimento</b>: a pasta deixa de 'colar' os agregados, que se soltam, e depois a argamassa também se desfaz. Esse quadro, típico de ataque químico (ácidos, sulfatos), chama-se <b>desagregação</b>. Os distratores são os vizinhos que a VUNESP embaralha: <b>disgregação</b> é a ruptura e o destacamento de pedaços por esforço anormal (impacto, expansão do aço), sem que a pasta perca o poder aglomerante; <b>segregação</b> é a separação entre brita e argamassa no concreto fresco, que gera ninhos; <b>calcinação</b> é o enfraquecimento superficial causado por altas temperaturas (incêndio); <b>eflorescência</b> é o depósito de sais na superfície. Memorize: desagregação = a pasta morreu; disgregação = o pedaço quebrou.",
+   "fonte": "Vitório & Melo, Fundamentos da patologia das estruturas, item 3.4; Piancastelli, Patologias do concreto armado"
+  },
+  {
+   "id": "ce13-q2",
+   "sub": "disgregação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Numa garagem, a quina de um pilar foi atingida por um veículo. Lascas de concreto romperam e se destacaram da peça, mas o concreto não esfarela e a pasta de cimento continua íntegra, sem perda do poder aglomerante. Esse fenômeno é chamado de",
+   "alternativas": [
+    "segregação.",
+    "calcinação.",
+    "desagregação.",
+    "disgregação.",
+    "lixiviação."
+   ],
+   "correta": 3,
+   "explicacao": "<b>Disgregação</b> (também chamada desplacamento ou esfoliação) é a ruptura e o destacamento do concreto, sobretudo nas partes salientes como quinas, provocada por esforços anormais: impacto, expansão de armadura corroída, cargas excessivas. Os detalhes decisivos do enunciado são o <b>esforço mecânico</b> (impacto na quina) e a <b>pasta íntegra</b>: o material não está quimicamente doente, apenas foi quebrado. O erro mais comum é marcar <b>desagregação</b>, que exige perda do poder aglomerante da pasta, com agregados se soltando e a argamassa esfarelando, o que o enunciado descarta. <b>Segregação</b> ocorre no concreto fresco (separação brita/argamassa); <b>calcinação</b> exige fogo; <b>lixiviação</b> é a dissolução e o carreamento dos compostos da pasta pela água. Atenção: alguns autores usam desagregação e disgregação de forma livre, mas a VUNESP segue a distinção acima (Souza e Ripper).",
+   "fonte": "Vitório & Melo, Fundamentos da patologia das estruturas, item 3.4.3"
+  },
+  {
+   "id": "ce13-q3",
+   "sub": "segregação e ninhos de concretagem",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um pilar alto foi concretado com lançamento em queda livre de grande altura, sem tubo ou funil. Na desforma, apareceram regiões com brita aparente e quase sem argamassa entre os grãos. O fenômeno ocorrido no concreto fresco foi a",
+   "alternativas": [
+    "segregação.",
+    "desagregação.",
+    "disgregação.",
+    "lixiviação.",
+    "calcinação."
+   ],
+   "correta": 0,
+   "explicacao": "<b>Segregação</b> é a separação entre os agregados graúdos (brita) e a argamassa, logo após o lançamento, ainda no <b>concreto fresco</b>. Lançamento de grande altura, vibração excessiva e concreto mal dosado são as causas clássicas. O resultado visível na desforma são os <b>ninhos de concretagem</b> (ou 'bicheiras'): brita aparente sem argamassa, regiões porosas que facilitam a entrada de agentes agressivos e a corrosão da armadura. Os distratores descrevem fenômenos do concreto endurecido: <b>desagregação</b> (perda do poder aglomerante por ataque químico), <b>disgregação</b> (destacamento por esforço anormal), <b>lixiviação</b> (dissolução da pasta pela água) e <b>calcinação</b> (dano por altas temperaturas). A expressão 'concreto fresco' já elimina todos eles.",
+   "fonte": "Vitório & Melo, Fundamentos da patologia das estruturas, item 3.4.4"
+  },
+  {
+   "id": "ce13-q4",
+   "sub": "calcinação",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Após um incêndio num depósito, as camadas superficiais das vigas e pilares de concreto ficaram ressecadas e enfraquecidas, esfarelando ao toque. O fenômeno provocado pelas altas temperaturas é denominado",
+   "alternativas": [
+    "lixiviação.",
+    "carbonatação.",
+    "calcinação.",
+    "segregação.",
+    "eflorescência."
+   ],
+   "correta": 2,
+   "explicacao": "<b>Calcinação</b> é o ressecamento e o enfraquecimento das camadas superficiais do concreto submetidas a <b>altas temperaturas</b>, como em incêndios. A palavra-gatilho do enunciado é 'incêndio'. Os distratores: <b>lixiviação</b> é a dissolução e o carreamento dos compostos hidratados da pasta pela água; <b>carbonatação</b> é a reação do CO₂ do ar com o hidróxido de cálcio, que reduz o pH do concreto e despassiva a armadura, sem relação com fogo; <b>segregação</b> é a separação entre brita e argamassa no concreto fresco; <b>eflorescência</b> é o depósito de sais na superfície. Associação rápida para a prova: fogo → calcinação; água pura → lixiviação; sal branco → eflorescência.",
+   "fonte": "Vitório & Melo, Fundamentos da patologia das estruturas, item 3.4.8"
+  },
+  {
+   "id": "ce13-q5",
+   "sub": "lixiviação (NBR 6118)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Segundo a NBR 6118:2023, o mecanismo de deterioração do concreto que consiste na dissolução e no carreamento dos compostos hidratados da pasta de cimento pela ação de águas puras, carbônicas agressivas, ácidas e outras é a",
+   "alternativas": [
+    "eflorescência.",
+    "expansão por sulfato.",
+    "reação álcali-agregado.",
+    "lixiviação.",
+    "carbonatação."
+   ],
+   "correta": 3,
+   "explicacao": "A NBR 6118:2023, no item 6.3.2, lista três mecanismos preponderantes de deterioração do <b>concreto</b>: <b>lixiviação</b> (6.3.2.1), expansão por sulfato (6.3.2.2) e reação álcali-agregado (6.3.2.3). A definição do enunciado é a da lixiviação: a água 'lava' a pasta, dissolvendo e levando embora os compostos hidratados. Distratores: <b>eflorescência</b> é a consequência visível, o sal que se deposita na superfície quando a água evapora, e não o mecanismo de dissolução; <b>expansão por sulfato</b> envolve reação com a pasta e formação de produtos expansivos; <b>reação álcali-agregado</b> envolve os álcalis do cimento e a sílica reativa do agregado; <b>carbonatação</b> está no item 6.3.3, como mecanismo de deterioração relativo à <b>armadura</b> (despassivação), não ao concreto.",
+   "fonte": "NBR 6118:2023, itens 6.3.2.1 e 6.3.3"
+  },
+  {
+   "id": "ce13-q6",
+   "sub": "eflorescência",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Sob a laje de uma marquise surgiram pequenas estalactites brancas e, nas faces das vigas, manchas esbranquiçadas formadas por sais depositados após a evaporação da água que atravessou o concreto. Esse depósito superficial é denominado",
+   "alternativas": [
+    "lixiviação.",
+    "calcinação.",
+    "reação álcali-agregado.",
+    "carbonatação.",
+    "eflorescência."
+   ],
+   "correta": 4,
+   "explicacao": "<b>Eflorescência</b> é o depósito de sais na superfície do material, formado pela evaporação da solução salina que percola por ele. Nas faces verticais aparece como manchas esbranquiçadas; nas faces horizontais inferiores, como <b>estalactites</b>. O distrator mais perigoso é <b>lixiviação</b>: ela é o processo de dissolução e carreamento dos compostos da pasta pela água, ou seja, a 'causa'; a eflorescência é o 'resultado' que fica na superfície. Lembre: lixiviação traz, eflorescência fica. <b>Carbonatação</b> também gera carbonato de cálcio, mas no interior do concreto, reduzindo o pH; não é um depósito visível. <b>Calcinação</b> exige fogo, e a <b>reação álcali-agregado</b> gera gel expansivo e fissuras mapeadas, não estalactites.",
+   "fonte": "Vitório & Melo, Fundamentos da patologia das estruturas, item 4.2.1.2"
+  },
+  {
+   "id": "ce13-q7",
+   "sub": "umidade ascensional e bolor",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Numa casa térrea, todas as paredes apresentam manchas de umidade, bolor e pintura descascando apenas na faixa inferior, até cerca de 80 cm do piso, inclusive em períodos sem chuva. A causa mais provável é",
+   "alternativas": [
+    "condensação do vapor de água nas superfícies frias das paredes.",
+    "infiltração de chuva por falhas no telhado.",
+    "umidade ascensional por falha na impermeabilização do baldrame.",
+    "vazamento pontual em tubulação de água fria.",
+    "retração da argamassa de revestimento das paredes."
+   ],
+   "correta": 2,
+   "explicacao": "Três pistas apontam para a <b>umidade ascensional</b>: (1) a mancha fica na <b>base</b> das paredes, (2) atinge <b>todas</b> as paredes em contato com o solo e (3) aparece mesmo <b>sem chuva</b>. A água do solo sobe pelos poros por <b>capilaridade</b> quando falta ou falhou a impermeabilização do baldrame (viga de fundação). A umidade constante favorece o <b>bolor</b> (fungos) e o descascamento da pintura. Distratores: a <b>condensação</b> ocorre em ambientes com muito vapor (banheiros, cozinhas) e superfícies frias, sem preferência pela base da parede; a <b>infiltração pelo telhado</b> aparece no alto e depende de chuva; o <b>vazamento</b> é umidade acidental e localizada, perto da tubulação, não em todas as paredes; a <b>retração</b> da argamassa gera fissuras mapeadas, não manchas de umidade.",
+   "fonte": "Vitório & Melo, Fundamentos da patologia das estruturas, item 4.2.1.2"
+  },
+  {
+   "id": "ce13-q8",
+   "sub": "reação álcali-agregado",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O bloco de fundação de uma ponte, em ambiente permanentemente úmido, apresenta, após alguns anos, fissuras mapeadas de grande abertura e um gel esbranquiçado saindo delas. A análise petrográfica mostrou sílica reativa no agregado. O diagnóstico mais provável é",
+   "alternativas": [
+    "reação álcali-agregado.",
+    "ataque por sulfatos.",
+    "retração plástica.",
+    "corrosão por cloretos.",
+    "calcinação superficial."
+   ],
+   "correta": 0,
+   "explicacao": "A <b>reação álcali-agregado</b> (na forma álcali-sílica) é a reação entre os <b>álcalis do cimento</b> e a <b>sílica reativa</b> de certos agregados, em presença de umidade. Forma-se um <b>gel expansivo</b> que absorve água, incha e fissura o concreto em padrão <b>mapeado</b>, com aberturas grandes. É típica de estruturas maciças e úmidas: barragens, pontes, blocos de fundação. A pista decisiva é a sílica reativa no agregado. O <b>ataque por sulfatos</b> também é expansivo e pode fissurar o concreto, mas depende de sulfatos vindos da água ou do solo e reage com a pasta, não com o agregado. <b>Retração plástica</b> ocorre nas primeiras horas, com fissuras superficiais. <b>Cloretos</b> corroem a armadura, gerando manchas marrons e fissuras ao longo das barras. <b>Calcinação</b> exige fogo.",
+   "fonte": "NBR 6118:2023, item 6.3.2.3"
+  },
+  {
+   "id": "ce13-q9",
+   "sub": "ataque por sulfatos",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Uma fundação será executada em solo cuja água subterrânea contém elevado teor de sulfatos. Sobre o ataque por sulfatos ao concreto, é correto afirmar que",
+   "alternativas": [
+    "os sulfatos reagem com a sílica do agregado e formam um gel expansivo.",
+    "a prevenção consiste em usar cimento com alto teor de aluminato tricálcico.",
+    "os sulfatos reagem com a pasta hidratada e formam produtos expansivos.",
+    "o mecanismo atua só na armadura, rompendo a película passivadora.",
+    "o ataque reduz o pH do concreto a cerca de 8, como a carbonatação."
+   ],
+   "correta": 2,
+   "explicacao": "Na <b>expansão por sulfato</b> (NBR 6118:2023, item 6.3.2.2), águas ou solos com sulfatos penetram no concreto e reagem com os compostos da <b>pasta hidratada</b>, formando produtos expansivos, como a <b>etringita</b>, que fissuram e desagregam o concreto. A prevenção é usar <b>cimento resistente a sulfatos</b> e concreto pouco permeável. Erros dos distratores: reagir com a <b>sílica do agregado</b> e formar gel é a reação álcali-agregado; o <b>aluminato tricálcico</b> (C₃A) é justamente o componente que reage com os sulfatos, por isso o cimento resistente tem teor <b>baixo</b> dele, e não alto; romper a película passivadora da armadura é o mecanismo dos <b>cloretos</b>, e o ataque por sulfato é classificado pela norma como deterioração do <b>concreto</b>; a queda do pH para perto de 8 descreve a <b>carbonatação</b>.",
+   "fonte": "NBR 6118:2023, item 6.3.2.2"
+  },
+  {
+   "id": "ce13-q10",
+   "sub": "fissuras em lajes (leitura da configuração)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na vistoria de uma laje maciça apoiada nas quatro bordas, a face inferior apresenta fissuras que partem da região central do painel e seguem em direção aos cantos. A causa mais provável é",
+   "alternativas": [
+    "falta de armadura negativa sobre as vigas de apoio.",
+    "retração plástica por falta de cura nas primeiras horas.",
+    "corrosão da armadura por carbonatação do cobrimento.",
+    "insuficiência de armadura longitudinal positiva no vão.",
+    "recalque diferencial de um dos pilares do edifício."
+   ],
+   "correta": 3,
+   "explicacao": "Na laje apoiada nas quatro bordas, o momento <b>positivo</b> máximo ocorre no centro e traciona a <b>face inferior</b>. Quando a armadura longitudinal de tração (positiva) é insuficiente, surgem fissuras na face de baixo que nascem no centro e caminham para os cantos, desenho clássico de 'charneira' de laje sobrecarregada. Distratores: a falta de armadura <b>negativa</b> gera fissuras na face <b>superior</b>, paralelas e próximas às bordas apoiadas; a <b>retração plástica</b> produz fissuras superficiais, curtas e sem orientação definida, logo após a concretagem; a <b>corrosão</b> gera fissuras que acompanham as barras, com manchas marrons; o <b>recalque</b> de pilar provoca fissuras inclinadas em paredes e vigas, na direção do apoio que desceu, e não um padrão simétrico centro-cantos.",
+   "fonte": "Vitório & Melo, Fundamentos da patologia das estruturas, item 3.3"
+  },
+  {
+   "id": "ce13-q11",
+   "sub": "fissuras de torção em vigas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma viga de borda que recebe o engaste de uma marquise apresenta fissuras inclinadas que contornam a peça, aparecendo simultaneamente em todas as faces livres, num desenho em espiral. O esforço responsável por essas fissuras é o de",
+   "alternativas": [
+    "flexão.",
+    "cisalhamento.",
+    "compressão.",
+    "retração.",
+    "torção."
+   ],
+   "correta": 4,
+   "explicacao": "Fissuras <b>helicoidais</b> (em espiral), inclinadas e presentes <b>simultaneamente em todas as faces</b> são a assinatura da <b>torção</b>. É o caso típico de vigas de borda que recebem o engaste de marquises ou lajes em balanço, ou de vigas com cargas excêntricas: a marquise 'torce' a viga. Para não confundir: a <b>flexão</b> gera fissuras perpendiculares à armadura longitudinal, no trecho de maior momento e do lado tracionado; o <b>cisalhamento</b> também gera fissuras inclinadas, mas perto dos apoios e sem contornar todas as faces, indicando deficiência de estribos; a <b>compressão</b> excessiva provoca fissuras paralelas à carga e esmagamento; a <b>retração</b> gera fissuras regularmente espaçadas, sem o padrão em espiral.",
+   "fonte": "Vitório & Melo, Fundamentos da patologia das estruturas, item 3.3"
+  },
+  {
+   "id": "ce13-q12",
+   "sub": "assentamento plástico x retração plástica",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Poucas horas após a concretagem de uma laje, surgiram fissuras retilíneas na face superior, situadas exatamente sobre as barras da armadura superior e acompanhando o traçado delas. O mecanismo mais provável é",
+   "alternativas": [
+    "retração plástica por evaporação rápida.",
+    "assentamento plástico do concreto.",
+    "retração por secagem do concreto.",
+    "flexão por excesso de carga.",
+    "corrosão das barras superiores."
+   ],
+   "correta": 1,
+   "explicacao": "Duas fissuras 'nascem' com o concreto fresco, e a banca gosta de opor uma à outra. No <b>assentamento plástico</b>, o concreto ainda mole desce (adensa e exsuda) e é 'segurado' pelas barras superiores: a fissura se forma <b>sobre as barras e acompanha o desenho delas</b>, exatamente como no enunciado. Na <b>retração plástica</b>, a água evapora rápido (sol, vento) e surgem fissuras superficiais, sem relação com a posição das barras; a prevenção é a cura imediata. A <b>retração por secagem</b> ocorre após o endurecimento, em peças restringidas, ao longo de semanas. <b>Flexão</b> por carga exige a laje em serviço e fissura a face tracionada. A <b>corrosão</b> também gera fissuras ao longo das barras, mas leva anos e traz manchas marrons, não horas.",
+   "fonte": "N. Braga, Fissuras em alvenarias (UFMG), item 3.6"
+  },
+  {
+   "id": "ce13-q13",
+   "sub": "tratamento de fissuras ativas x passivas",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Numa viga, um selo de gesso colado sobre uma fissura rompeu-se em poucas semanas, e a investigação apontou recalque da fundação ainda em evolução. O tratamento adequado dessa fissura é",
+   "alternativas": [
+    "injetar resina epóxi para restabelecer o monolitismo da peça.",
+    "aplicar bandagem com tela só no revestimento sobre a fissura.",
+    "preencher com argamassa rígida de cimento e areia, sem outra medida.",
+    "aplicar pintura elástica, que dispensa a investigação da causa.",
+    "estabilizar a causa e vedar com selante flexível, como poliuretano."
+   ],
+   "correta": 4,
+   "explicacao": "O selo de gesso rompido indica fissura <b>ativa</b>: ela continua abrindo e fechando. Regra de reparo: primeiro <b>tratar a causa</b> (aqui, o recalque, com reforço de fundação); enquanto houver movimento, vedar com material <b>flexível</b> (selante ou mastique de poliuretano), que acompanha a variação de abertura. Distratores: a <b>injeção de epóxi</b> é rígida e serve para fissuras <b>passivas</b> (estabilizadas), restabelecendo o monolitismo; numa fissura ativa, ela trava a peça e a fissura reabre ao lado. A <b>bandagem</b> atua só no revestimento: absorve pequenas movimentações higrotérmicas, mas não trata a causa (o recalque em evolução) nem veda a fissura da viga. A <b>argamassa rígida</b> trinca de novo. A <b>pintura elástica</b> apenas esconde o sintoma, sem atacar a origem do problema.",
+   "fonte": "N. Braga, Fissuras em alvenarias (UFMG), item 3.8.11"
+  },
+  {
+   "id": "ce13-q14",
+   "sub": "fissuras por recalque diferencial",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Num edifício de estrutura reticulada com alvenaria de vedação, um dos pilares sofreu recalque bem maior que os demais. Nas paredes vizinhas a esse pilar, a configuração típica das fissuras é",
+   "alternativas": [
+    "horizontal, logo abaixo da laje de cobertura do último pavimento.",
+    "inclinada, deitando-se em direção ao pilar que mais recalcou.",
+    "mapeada, restrita à argamassa de revestimento das paredes.",
+    "vertical e regularmente espaçada no meio dos painéis.",
+    "horizontal, ao longo das juntas de assentamento dos blocos."
+   ],
+   "correta": 1,
+   "explicacao": "O <b>recalque diferencial</b> faz a parede trabalhar como uma viga-parede que perdeu um apoio. As fissuras resultantes são <b>inclinadas</b> e 'deitam-se' em direção ao ponto que mais recalcou, com abertura variável e, às vezes, esmagamentos localizados em escamas. Por isso, o desenho das fissuras ajuda a localizar o pilar ou o trecho de fundação problemático. Os distratores são as outras causas clássicas de fissura em alvenaria: horizontal sob a laje de cobertura indica <b>movimentação térmica</b> da laje; mapeada no reboco indica <b>retração</b> da argamassa de revestimento; vertical e regularmente espaçada sugere <b>retração</b> ou variação térmica da própria parede; horizontal nas juntas de assentamento sugere <b>expansão</b> da argamassa por hidratação retardada de óxidos da cal.",
+   "fonte": "N. Braga, Fissuras em alvenarias (UFMG), item 3.5.1 (Thomaz, Trincas em edifícios)"
+  },
+  {
+   "id": "ce13-q15",
+   "sub": "fissuras por ausência de verga",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em paredes de alvenaria de uma escola, surgiram fissuras inclinadas, a cerca de 45°, partindo dos cantos de portas e janelas. A falha construtiva mais provável é a",
+   "alternativas": [
+    "ausência de verga e contraverga.",
+    "movimentação térmica da laje de cobertura.",
+    "expansão da argamassa de assentamento.",
+    "retração plástica do concreto da laje.",
+    "falta de impermeabilização do baldrame."
+   ],
+   "correta": 0,
+   "explicacao": "As aberturas concentram tensões nos seus cantos. A <b>verga</b> (sobre a abertura) e a <b>contraverga</b> (sob a janela) são pequenas vigas que distribuem essas tensões para a alvenaria vizinha, ultrapassando a abertura dos dois lados. Sem elas, aparecem fissuras <b>inclinadas que partem dos cantos</b> de portas e janelas, desenho que a banca associa diretamente a essa falha. Distratores: a <b>movimentação térmica</b> da laje de cobertura fissura o topo das paredes do último pavimento; a <b>expansão</b> da argamassa de assentamento gera fissuras horizontais nas juntas; a <b>retração plástica</b> ocorre no concreto fresco, não na alvenaria; a falta de <b>impermeabilização do baldrame</b> provoca umidade ascensional, manchas e bolor na base das paredes, e não fissuras nos cantos das aberturas.",
+   "fonte": "N. Braga, Fissuras em alvenarias (UFMG), item 3.8"
+  },
+  {
+   "id": "ce13-q16",
+   "sub": "movimentação térmica da laje de cobertura",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Num prédio com laje de cobertura exposta ao sol, as paredes do último pavimento apresentam fissuras horizontais logo abaixo da laje, que não aparecem nos pavimentos inferiores. Uma medida que ataca a causa dessas fissuras é",
+   "alternativas": [
+    "aumentar o cobrimento da armadura da laje.",
+    "trocar o cimento da laje por um cimento resistente a sulfatos.",
+    "executar contravergas sob todas as janelas.",
+    "isolar termicamente a laje e prever apoio deslizante.",
+    "impermeabilizar o baldrame das paredes do térreo."
+   ],
+   "correta": 3,
+   "explicacao": "A laje de cobertura recebe sol direto, aquece muito mais que as paredes e <b>dilata</b>. Ao se movimentar, ela 'arrasta' o topo das paredes do <b>último pavimento</b>, gerando fissuras horizontais logo abaixo da laje (às vezes inclinadas nos cantos). Os pavimentos inferiores, protegidos, não fissuram: essa é a pista de diagnóstico. Atacar a causa significa reduzir a variação de temperatura da laje (<b>isolamento térmico</b>, sombreamento, telhado ventilado) e permitir que ela se movimente sem empurrar a parede (<b>apoio deslizante</b> ou junta entre laje e alvenaria). Distratores: <b>cobrimento</b> trata da durabilidade da armadura; <b>cimento resistente a sulfatos</b> trata de ataque químico; <b>contraverga</b> resolve fissuras nos cantos das janelas; <b>impermeabilizar o baldrame</b> resolve umidade ascensional. Nenhum deles atua sobre a dilatação térmica.",
+   "fonte": "N. Braga, Fissuras em alvenarias (UFMG), item 3.1.2.1 (Thomaz, Trincas em edifícios)"
+  },
+  {
+   "id": "ce13-q17",
+   "sub": "fissuras em alvenarias e revestimentos",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Sobre a leitura de fissuras em alvenarias e revestimentos, considere as afirmações.<br>I. Fissuras mapeadas, em forma de malha, no reboco indicam retração da argamassa de revestimento.<br>II. Fissuras horizontais ao longo das juntas de assentamento podem resultar da expansão da argamassa por hidratação retardada de óxidos da cal.<br>III. Fissuras inclinadas a partir dos cantos das aberturas são típicas da ausência de verga e contraverga.<br>IV. Fissuras horizontais no topo das paredes do último pavimento, logo abaixo da laje, indicam recalque diferencial da fundação.<br>É correto o que se afirma em",
+   "alternativas": [
+    "I e IV, apenas.",
+    "II e III, apenas.",
+    "I, II e III, apenas.",
+    "I, III e IV, apenas.",
+    "I, II, III e IV."
+   ],
+   "correta": 2,
+   "explicacao": "Analise cada afirmação. <b>I – correta</b>: a retração da argamassa de revestimento produz fissuras <b>mapeadas</b>, distribuídas em malha, sem direção preferencial. <b>II – correta</b>: cal mal hidratada contém óxidos livres que se hidratam depois do assentamento e expandem; a argamassa das juntas incha e surgem fissuras <b>horizontais</b> acompanhando as fiadas. <b>III – correta</b>: sem verga e contraverga, as tensões concentradas nos cantos das aberturas geram fissuras <b>inclinadas</b> a partir deles. <b>IV – incorreta</b>: fissuras horizontais no topo das paredes do último pavimento são a assinatura da <b>movimentação térmica da laje de cobertura</b>; o recalque diferencial gera fissuras <b>inclinadas</b>, deitando-se em direção ao ponto que mais recalcou. Quem marca a opção com as quatro afirmações confunde as duas causas; quem marca só II e III desconhece a origem das fissuras mapeadas.",
+   "fonte": "N. Braga, Fissuras em alvenarias (UFMG), itens 3.1, 3.5 e 3.8 (Thomaz, Trincas em edifícios)"
+  },
+  {
+   "id": "ce13-q18",
+   "sub": "carbonatação e ensaio de fenolftaleína",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para medir a profundidade de carbonatação do concreto de uma viga, o procedimento usual e a leitura correta do resultado são:",
+   "alternativas": [
+    "fenolftaleína em fratura recente; a zona carbonatada fica incolor.",
+    "fenolftaleína em fratura recente; a zona carbonatada fica vermelha.",
+    "esclerômetro na superfície; índice baixo marca a zona carbonatada.",
+    "pacômetro na superfície; o aparelho lê a frente de carbonatação.",
+    "fenolftaleína na face antiga; a cor vermelha indica carbonatação."
+   ],
+   "correta": 0,
+   "explicacao": "O concreto são é muito alcalino (pH de 12 a 13). A <b>carbonatação</b> transforma o hidróxido de cálcio em carbonato de cálcio e reduz o pH para perto de 8. O indicador <b>fenolftaleína</b>, aspergido numa superfície <b>recém-fraturada</b> (ou recém-extraída), fica <b>vermelho-carmim</b> no concreto ainda alcalino e <b>incolor</b> na zona carbonatada. Mede-se a espessura da faixa incolor e compara-se com o cobrimento: se a frente chegou à armadura, ela está despassivada. Distratores: inverter as cores é o erro clássico; aspergir na face antiga não funciona, pois a superfície exposta está sempre carbonatada e não revela a profundidade; o <b>esclerômetro</b> mede dureza superficial; o <b>pacômetro</b> localiza barras e mede o cobrimento, mas não detecta carbonatação.",
+   "fonte": "NBR 6118:2023, item 6.3.3.1; Vitório & Melo, item 3.4.1"
+  },
+  {
+   "id": "ce13-q19",
+   "sub": "ataque por cloretos x carbonatação",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Em pilares de um píer marinho, a armadura apresenta corrosão localizada, em pites profundos, embora o ensaio de fenolftaleína mostre o concreto ainda alcalino até a armadura. Sobre esse quadro, é correto afirmar que",
+   "alternativas": [
+    "só a carbonatação explica o caso, pois o aço só corrói com pH baixo.",
+    "os cloretos rompem localmente a película passivadora mesmo com pH alto.",
+    "a corrosão por cloretos é uniforme e generalizada, como na carbonatação.",
+    "os cloretos reagem com a sílica do agregado e formam gel expansivo.",
+    "a corrosão por cloretos progride sem água e sem oxigênio no concreto."
+   ],
+   "correta": 1,
+   "explicacao": "A NBR 6118:2023 (item 6.3.3) distingue dois mecanismos de despassivação da armadura. Na <b>carbonatação</b> (6.3.3.1), o pH do concreto cai e a película passivadora se perde de forma generalizada. Na despassivação por <b>cloretos</b> (6.3.3.2), íons cloreto em concentração elevada rompem a película <b>localmente</b>, mesmo com o concreto ainda alcalino, gerando corrosão por <b>pites</b>, perigosa porque reduz a seção da barra em pontos concentrados. O ambiente marinho e a fenolftaleína ainda vermelha confirmam esse diagnóstico. Distratores: afirmar que só pH baixo corrói o aço ignora os cloretos; corrosão uniforme é característica da carbonatação; gel expansivo com sílica é a reação álcali-agregado; e a corrosão da armadura no concreto é eletroquímica, exigindo eletrólito (água nos poros) e oxigênio.",
+   "fonte": "NBR 6118:2023, itens 6.3.3.1 e 6.3.3.2"
+  },
+  {
+   "id": "ce13-q20",
+   "sub": "corrosão de armaduras (processo e sintomas)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma viga de concreto armado apresenta fissuras paralelas às barras longitudinais, manchas marrons na superfície e destacamento do cobrimento. Sobre o fenômeno, é correto afirmar que",
+   "alternativas": [
+    "é químico seco e ocorre mesmo em concreto totalmente seco.",
+    "seus produtos ocupam volume menor que o do aço que os originou.",
+    "as fissuras são perpendiculares às barras, como as de flexão.",
+    "o pH de 12 a 13 do concreto são acelera a corrosão do aço.",
+    "é eletroquímico: exige ânodo, cátodo, eletrólito e oxigênio."
+   ],
+   "correta": 4,
+   "explicacao": "O quadro descrito (fissuras <b>paralelas</b> às barras, manchas marrons, cobrimento estourado) é o sintoma clássico da <b>corrosão de armaduras</b>. A corrosão do aço no concreto é um processo <b>eletroquímico</b>: precisa de uma região anódica (onde o ferro se dissolve), uma catódica, um <b>eletrólito</b> (a água nos poros) e <b>oxigênio</b>. Por isso, concreto totalmente seco ou totalmente saturado (sem oxigênio) corrói pouco. Os produtos de corrosão (ferrugem) ocupam volume <b>muito maior</b> que o aço original e, ao expandir, fissuram e expulsam o cobrimento. As fissuras são <b>paralelas</b> às barras, e não perpendiculares como as de flexão. Por fim, o pH de 12 a 13 do concreto são <b>protege</b> o aço, mantendo-o passivado; a corrosão só começa quando essa proteção é perdida (carbonatação ou cloretos).",
+   "fonte": "Vitório & Melo, Fundamentos da patologia das estruturas, itens 3.4.1 e 3.4.6"
+  },
+  {
+   "id": "ce13-q21",
+   "sub": "conceitos: diagnóstico, prognóstico, terapia",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Num laudo de patologia, a etapa que estima a evolução do problema e suas consequências para a estrutura, caso nenhuma intervenção seja feita, é denominada",
+   "alternativas": [
+    "diagnóstico.",
+    "terapia.",
+    "profilaxia.",
+    "prognóstico.",
+    "anamnese."
+   ],
+   "correta": 3,
+   "explicacao": "A patologia das construções usa o vocabulário da medicina. <b>Anamnese</b>: levantamento do histórico da obra (projetos, idade, uso, reformas). <b>Diagnóstico</b>: identificação do mecanismo, da origem e da causa do problema, com base em vistoria e ensaios. <b>Prognóstico</b>: previsão da <b>evolução</b> do problema e de suas consequências, com e sem intervenção, como pede o enunciado. <b>Terapia</b>: o tratamento escolhido (recuperação, reforço, proteção). <b>Profilaxia</b>: medidas preventivas para evitar o surgimento ou o retorno do problema. O erro mais comum é marcar diagnóstico, que responde 'o que é e por que aconteceu', enquanto o prognóstico responde 'o que vai acontecer'.",
+   "fonte": "Helene, Manual para reparo, reforço e proteção de estruturas de concreto; Souza & Ripper (1998)"
+  },
+  {
+   "id": "ce13-q22",
+   "sub": "conceitos: sintoma, mecanismo, origem",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma laje fissurou na face inferior porque o projetista subdimensionou a armadura positiva. Nessa situação, a fissura, a flexão excessiva da laje e a falha de cálculo correspondem, respectivamente, a",
+   "alternativas": [
+    "mecanismo, sintoma e origem na execução.",
+    "diagnóstico, causa e origem no projeto.",
+    "sintoma, prognóstico e origem na execução.",
+    "causa, mecanismo e origem no uso.",
+    "sintoma, mecanismo e origem no projeto."
+   ],
+   "correta": 4,
+   "explicacao": "Separe os termos: o <b>sintoma</b> (ou manifestação patológica) é o que se vê, aqui a fissura; o <b>mecanismo</b> é o processo físico ou químico que produz o sintoma, aqui a flexão excessiva que traciona a face inferior além do que a armadura resiste; a <b>origem</b> é a etapa do processo construtivo em que a falha nasceu, que pode ser <b>projeto</b>, <b>execução</b>, <b>materiais</b> ou <b>uso</b> (manutenção). Como o erro foi de cálculo, a origem está no <b>projeto</b>. Distratores: trocar sintoma por mecanismo; atribuir a falha à execução, o que seria correto se o projeto estivesse certo e a armadura tivesse sido mal posicionada na obra; usar 'diagnóstico' ou 'prognóstico', que são etapas da análise, e não elementos do problema.",
+   "fonte": "Helene, Manual para reparo, reforço e proteção de estruturas de concreto"
+  },
+  {
+   "id": "ce13-q23",
+   "sub": "Lei de Sitter",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Corrigir uma falha ainda na fase de projeto custaria R$ 4 mil. Segundo a Lei de Sitter, se a correção só for feita na etapa de manutenção preventiva, o custo estimado será de",
+   "alternativas": [
+    "R$ 12 mil.",
+    "R$ 20 mil.",
+    "R$ 100 mil.",
+    "R$ 124 mil.",
+    "R$ 500 mil."
+   ],
+   "correta": 2,
+   "explicacao": "A <b>Lei de Sitter</b> diz que adiar a correção multiplica o custo em progressão geométrica de <b>razão 5</b> entre as etapas: projeto (1), execução (5), manutenção preventiva (25) e manutenção corretiva (125).<br>1. Projeto: R$ 4 mil.<br>2. Execução: 4 × 5 = R$ 20 mil.<br>3. Manutenção preventiva: 20 × 5 = R$ 100 mil (ou 4 × 25).<br>Distratores: R$ 20 mil para na execução, uma etapa antes; R$ 500 mil é a manutenção corretiva (4 × 125), uma etapa depois; R$ 12 mil supõe crescimento aritmético, somando R$ 4 mil por etapa; R$ 124 mil soma os custos das três etapas (4 + 20 + 100), quando o custo da correção é apenas o da etapa em que ela é feita.",
+   "fonte": "Sitter (1984), apud Helene"
+  },
+  {
+   "id": "ce13-q24",
+   "sub": "ensaios de diagnóstico",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na inspeção de uma estrutura de concreto, o engenheiro precisa escolher os ensaios adequados. Assinale a alternativa que associa corretamente o ensaio à sua finalidade.",
+   "alternativas": [
+    "Pacometria: medir a profundidade de carbonatação.",
+    "Esclerometria: avaliar a dureza superficial do concreto.",
+    "Ultrassom: localizar as barras e medir o cobrimento.",
+    "Fenolftaleína: indicar se uma fissura ainda está em atividade.",
+    "Selo de gesso: estimar a resistência à compressão."
+   ],
+   "correta": 1,
+   "explicacao": "A <b>esclerometria</b> (NBR 7584:2012) usa o esclerômetro de reflexão para avaliar a <b>dureza superficial</b> do concreto, dado usado para comparar regiões e estimar a uniformidade. As demais associações estão trocadas: o <b>pacômetro</b> localiza as barras e mede o <b>cobrimento</b>; o <b>ultrassom</b> (NBR 8802:2019) mede a velocidade de propagação da onda, indicando homogeneidade, vazios e fissuras internas; a <b>fenolftaleína</b> indica a profundidade de <b>carbonatação</b>; o <b>selo de gesso</b> (ou o fissurômetro) mostra se a fissura está <b>ativa</b>, pois se rompe quando ela se movimenta. Para estimar a <b>resistência à compressão</b> do concreto existente, o método mais confiável é a <b>extração de testemunhos</b> (NBR 7680-1:2015), rompidos em laboratório.",
+   "fonte": "NBR 7584:2012; NBR 8802; NBR 7680-1:2015"
+  },
+  {
+   "id": "ce13-q25",
+   "sub": "revestimento cerâmico",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na fachada de um edifício de 10 anos, placas cerâmicas se soltaram em grandes panos. Não há nenhuma junta de movimentação, e o verso das placas caídas está liso, quase sem argamassa aderida. As causas mais prováveis do descolamento são",
+   "alternativas": [
+    "falta de juntas de movimentação e argamassa colante usada após o tempo em aberto.",
+    "carbonatação do emboço e corrosão da armadura dos pilares da fachada.",
+    "reação álcali-agregado na argamassa colante e retração plástica do emboço.",
+    "excesso de juntas de movimentação e dupla colagem das placas cerâmicas.",
+    "umidade ascensional pelo baldrame e condensação nas paredes internas."
+   ],
+   "correta": 0,
+   "explicacao": "Duas pistas: (1) panos contínuos <b>sem juntas de movimentação</b>: a fachada dilata e contrai com o sol e a umidade, e sem juntas as tensões se acumulam na interface placa–argamassa até o descolamento; (2) verso da placa <b>liso</b>: a argamassa colante formou película superficial porque a placa foi assentada depois do <b>tempo em aberto</b>, e a aderência ficou fraca. Outras causas típicas são falta de dupla colagem em placas grandes e base mal preparada. Distratores: carbonatação e corrosão afetam o concreto armado, não a colagem; RAA e retração plástica são fenômenos do concreto; juntas e dupla colagem são justamente as medidas que <b>evitam</b> o problema; umidade ascensional e condensação geram manchas e bolor, e a ascensional fica na base das paredes, não em toda a fachada."
+  },
+  {
+   "id": "ce13-q26",
+   "sub": "vesículas em revestimento",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Meses depois da pintura, o reboco de uma parede apresenta pequenas bolhas que, ao serem rompidas, mostram um núcleo esbranquiçado e pulverulento no centro. A causa mais provável é a",
+   "alternativas": [
+    "retração por secagem da argamassa de revestimento.",
+    "hidratação retardada de óxidos livres da cal mal hidratada.",
+    "movimentação térmica da laje de cobertura do edifício.",
+    "carbonatação, que reduz o pH da argamassa de reboco.",
+    "umidade de condensação nas superfícies frias da parede."
+   ],
+   "correta": 1,
+   "explicacao": "As bolhas com núcleo são <b>vesículas</b>. A cor do núcleo indica a causa: <b>branco</b> = óxidos da cal (de cálcio ou magnésio) que não se hidrataram antes da aplicação e hidratam depois, expandindo; <b>preto</b> = pirita ou matéria orgânica na areia; <b>marrom-avermelhado</b> = concreções ferruginosas. Prevenção: usar cal bem hidratada (ou maturar a pasta) e agregado limpo. Distratores: a <b>retração por secagem</b> gera fissuras mapeadas, não bolhas; a <b>movimentação térmica da laje</b> gera fissura horizontal no topo das paredes do último pavimento; a <b>carbonatação</b> é o endurecimento normal da cal e, no concreto armado, despassiva a armadura, sem formar vesículas; a <b>condensação</b> gera manchas e bolor, sem núcleo expansivo.",
+   "fonte": "Bauer, Materiais de Construção (patologia de revestimentos de argamassa)"
+  }
+ ]
+}

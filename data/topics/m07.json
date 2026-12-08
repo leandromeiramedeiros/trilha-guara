@@ -1,0 +1,1045 @@
+{
+ "id": "m07",
+ "materia": "mat",
+ "titulo": "Equações do 2º grau",
+ "resumo": [
+  "<b>Forma geral</b>: ax² + bx + c = 0, com a ≠ 0. Antes de resolver, <b>arrume</b>: tudo de um lado, zero do outro. O a acompanha x², o b acompanha x e o c é o número sozinho, cada um com seu sinal.",
+  "Na VUNESP o 2º grau vem quase sempre dentro de um <b>problema</b> e costuma fechar com <b>raízes inteiras</b>: procurar dois números de cabeça é mais rápido que usar Bhaskara.",
+  "<b>Molde nº 1</b>: x · (x + k) = N (fileiras, prateleiras, retângulo com lados relacionados). Procure dois números com diferença k e produto N, em volta da raiz quadrada de N. Ex.: x · (x + 3) = 180 → 12 × 15.",
+  "<b>Cada um com cada outro</b> (cada um envia algo a cada um dos outros): total = n · (n − 1), dois números consecutivos. Aperto de mão ou jogo único conta cada par uma vez só: n · (n − 1) ÷ 2.",
+  "<b>Soma e produto</b>: a soma das raízes é −b/a e o produto é c/a. Com a = 1, a soma é o b com sinal trocado e o produto é o c. Produto negativo → raízes de sinais contrários.",
+  "<b>Incompletas</b>: ax² + bx = 0 → x em evidência, raízes 0 e −b/a (nunca corte o x). ax² + c = 0 → isole x² = −c/a: se der positivo, duas raízes opostas (±); se der negativo (ex.: x² + 9 = 0), nenhuma raiz real.",
+  "<b>Bhaskara</b>: Δ = b² − 4ac e x = (−b ± √Δ) ÷ (2a). Δ > 0: duas raízes reais diferentes; Δ = 0: duas iguais (um valor só); Δ < 0: nenhuma raiz real.",
+  "<b>Raiz que não serve</b>: quantidade e medida não são negativas. Se sobrarem duas raízes positivas, uma frase do enunciado decide (\"mais de 100 no total\", \"um grupo menor que o outro\").",
+  "<b>Faixa de largura x em volta de um retângulo</b> (calçada, moldura): cada dimensão cresce <b>2x</b>. As novas medidas são (c + 2x) e (l + 2x).",
+  "<b>Responda o que foi pedido</b>: achado o x, a banca pergunta o perímetro, o total, a diferença ou \"e se fossem 2 a mais\". Na dúvida, teste as alternativas no enunciado."
+ ],
+ "normas": [],
+ "licoes": [
+  {
+   "id": "m07-l1",
+   "titulo": "Produto e diferença: fatore de cabeça",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "180 paletes: quantas fileiras?",
+     "html": "<p>Um pátio guarda <b>180 paletes</b> em <b>x fileiras</b>, cada fileira com <b>x + 3</b> paletes. Quantas fileiras?</p><svg viewBox=\"0 0 320 125\"><rect x=\"110\" y=\"30\" width=\"160\" height=\"81\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"110\" y1=\"57\" x2=\"270\" y2=\"57\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><line x1=\"110\" y1=\"84\" x2=\"270\" y2=\"84\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"190\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">x + 3 paletes por fileira</text><text x=\"102\" y=\"75\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">x fileiras</text><text x=\"190\" y=\"75\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">total: 180</text></svg><p>Total = fileiras × paletes por fileira:</p><div class=\"formula\">x · (x + 3) = 180</div><p>Abrindo a conta aparece x²: é uma <b>equação do 2º grau</b>. Mas não precisa de fórmula. A pergunta real é: <b>quais dois números, com diferença 3, multiplicados dão 180?</b></p><div class=\"callout\">A VUNESP cobra o 2º grau assim: dentro de um problema e com números inteiros.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Fileiras de paletes",
+     "enunciado": "Um pátio de obra guarda 180 paletes de blocos em x fileiras, cada uma com x + 3 paletes. Quantos paletes há em cada fileira?",
+     "passos": [
+      "Monte o total: fileiras × paletes por fileira. <b>x · (x + 3) = 180</b>.",
+      "Traduza: você procura dois números com <b>diferença 3</b> e <b>produto 180</b>. O menor é x; o maior é x + 3.",
+      "Comece perto da raiz de 180. Como 13 × 13 = 169 e 14 × 14 = 196, os dois números ficam em volta de 13 e 14: um abaixo, outro acima.",
+      "Teste 12 e 15 (diferença 3): 12 × 15 = 12 × 10 + 12 × 5 = 120 + 60 = <b>180</b>. Fechou.",
+      "O menor é x: <b>12 fileiras</b>. A pergunta é quantos por fileira: x + 3 = <b>15</b>."
+     ],
+     "resposta": "<b>15 paletes por fileira</b>, em 12 fileiras. Checagem: 12 × 15 = 180. A equação também aceita x = −15, mas número de fileiras não é negativo."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um almoxarifado guarda 154 capacetes em x prateleiras, cada uma com x + 3 capacetes. Quantas prateleiras há?",
+     "alternativas": [
+      "7",
+      "11",
+      "14",
+      "22"
+     ],
+     "correta": 1,
+     "explicacao": "Dois números com diferença 3 e produto 154. Perto da raiz (12 × 12 = 144): 11 × 14 = 154. O menor é x: 11 prateleiras. Quem marca 14 respondeu os capacetes por prateleira. Os números 7 e 22 também multiplicam 154, mas a diferença entre eles é 15, não 3."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Como achar o par em segundos",
+     "html": "<p>Em <code>x · (x + k) = N</code>, os dois números ficam <b>em volta da raiz quadrada de N</b>: um pouco abaixo, outro um pouco acima.</p><ol><li>Veja entre quais quadrados N está.</li><li>Teste o par vizinho com a diferença pedida.</li><li>Confirme multiplicando.</li></ol><table><thead><tr><th>n</th><th>n²</th><th>n</th><th>n²</th></tr></thead><tbody><tr><td>11</td><td>121</td><td>16</td><td>256</td></tr><tr><td>12</td><td>144</td><td>17</td><td>289</td></tr><tr><td>13</td><td>169</td><td>18</td><td>324</td></tr><tr><td>14</td><td>196</td><td>19</td><td>361</td></tr><tr><td>15</td><td>225</td><td>20</td><td>400</td></tr></tbody></table><p>Ex.: produto 306, diferença 1. Como 306 está entre 289 e 324, o par é <b>17 × 18</b>.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Terreno: da área ao perímetro",
+     "enunciado": "Um terreno retangular tem área de 300 m². O comprimento mede 5 m a mais que a largura. Qual é o perímetro do terreno?<svg viewBox=\"0 0 320 115\"><rect x=\"100\" y=\"30\" width=\"180\" height=\"70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"190\" y=\"21\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">comprimento: x + 5</text><text x=\"92\" y=\"70\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">largura: x</text><text x=\"190\" y=\"70\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">300 m²</text></svg>",
+     "passos": [
+      "Chame a largura de x. O comprimento é <b>x + 5</b>.",
+      "Área de retângulo = largura × comprimento: <b>x · (x + 5) = 300</b>.",
+      "Procure dois números com diferença 5 e produto 300. A raiz de 300 fica entre 17 e 18, pois 17 × 17 = 289 e 18 × 18 = 324.",
+      "Teste em volta: 15 e 20. 15 × 20 = <b>300</b>. Largura 15 m, comprimento 20 m.",
+      "Perímetro é a volta inteira: 2 × (15 + 20) = 2 × 35 = <b>70</b>."
+     ],
+     "resposta": "<b>70 m</b>. Checagem: 20 − 15 = 5 e 15 × 20 = 300. Cuidado com 35: é só meia volta (largura + comprimento)."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma sala retangular tem 240 m² e o comprimento mede 8 m a mais que a largura. O perímetro da sala é",
+     "alternativas": [
+      "20 m",
+      "32 m",
+      "62 m",
+      "64 m"
+     ],
+     "correta": 3,
+     "explicacao": "x · (x + 8) = 240. A raiz de 240 fica entre 15 e 16 (225 e 256); o par em volta com diferença 8 é 12 × 20 = 240. Perímetro = 2 × (12 + 20) = 64 m. Quem marca 32 m somou os lados e não dobrou; 20 m é só o comprimento; 62 m vem do par 15 × 16, que também dá 240, mas tem diferença 1."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra: o x não é a resposta",
+     "html": "<p>Nas provas analisadas, depois de achar o x vem uma <b>segunda conta</b>:</p><ul><li>da área para o <b>perímetro</b>: some os dois lados e <b>dobre</b>;</li><li>das prateleiras para a <b>massa total</b>: total de itens × massa de cada um, convertendo g para kg;</li><li>do x para o <b>outro número</b> (x + k) ou para a diferença entre os dois.</li></ul><p>Valores do meio do caminho, como o próprio x, costumam aparecer entre as alternativas.</p><div class=\"callout\"><b>Hábito que vale ponto:</b> antes de marcar, releia a última linha do enunciado.</div><p>E não gaste tempo com fórmula: os produtos da banca são montados para fatorar de cabeça.</p>"
+    }
+   ]
+  },
+  {
+   "id": "m07-l2",
+   "titulo": "Cada um com cada outro e a raiz que não serve",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Cada um com cada outro",
+     "html": "<p>Cada um de <b>4 fiscais</b> envia um relatório a <b>cada um dos outros</b>. Quantos relatórios?</p><svg viewBox=\"0 0 320 135\"><line x1=\"110\" y1=\"28\" x2=\"210\" y2=\"28\" stroke=\"currentColor\"/><line x1=\"110\" y1=\"28\" x2=\"110\" y2=\"98\" stroke=\"currentColor\"/><line x1=\"110\" y1=\"28\" x2=\"210\" y2=\"98\" stroke=\"currentColor\"/><line x1=\"210\" y1=\"28\" x2=\"110\" y2=\"98\" stroke=\"currentColor\"/><line x1=\"210\" y1=\"28\" x2=\"210\" y2=\"98\" stroke=\"currentColor\"/><line x1=\"110\" y1=\"98\" x2=\"210\" y2=\"98\" stroke=\"currentColor\"/><circle cx=\"110\" cy=\"28\" r=\"10\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"210\" cy=\"28\" r=\"10\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"110\" cy=\"98\" r=\"10\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"210\" cy=\"98\" r=\"10\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"160\" y=\"127\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">6 ligações × 2 sentidos = 12 relatórios</text></svg><p>Cada um envia para os outros 3: <b>4 × 3 = 12</b>. Com n pessoas:</p><div class=\"formula\">total = n · (n − 1)</div><p>A prova dá o total e pede o n. Como n e n − 1 são vizinhos, procure <b>dois números consecutivos</b> com aquele produto.</p><div class=\"callout\">Aperto de mão ou jogo único: cada par conta <b>uma vez só</b>. Aí divida por 2.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Mensagens entre fiscais",
+     "enunciado": "Em um grupo de n fiscais de obra, cada um enviou uma mensagem a cada um dos outros, num total de 132 mensagens. Se o grupo tivesse 2 fiscais a mais, quantas mensagens seriam enviadas?",
+     "passos": [
+      "Cada um dos n envia para os outros n − 1: <b>n · (n − 1) = 132</b>.",
+      "Procure dois consecutivos com produto 132. Como 11 × 11 = 121 e 12 × 12 = 144, o par é 11 e 12.",
+      "Confirme: 12 × 11 = <b>132</b>. O maior é o n: <b>12 fiscais</b>.",
+      "Agora a segunda pergunta: com 2 a mais são 14 fiscais, e cada um envia para os outros 13.",
+      "14 × 13 = 14 × 10 + 14 × 3 = 140 + 42 = <b>182</b>."
+     ],
+     "resposta": "<b>182 mensagens</b>. Checagem: 12 × 11 = 132. Armadilhas: responder 12 (o n, que é só o meio do caminho) ou fazer 13 × 12 = 156 (somou 1 em vez de 2)."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Cada um dos n times de um torneio enviou um convite a cada um dos outros, num total de 90 convites. Quantos times são?",
+     "alternativas": [
+      "9",
+      "10",
+      "45",
+      "89"
+     ],
+     "correta": 1,
+     "explicacao": "n · (n − 1) = 90. Dois consecutivos com produto 90: 9 e 10. O n é o maior do par: 10 times (cada um envia 9 convites). Quem marca 9 pegou o n − 1; 45 é 90 ÷ 2, conta de aperto de mão, que não vale aqui porque cada convite tem remetente e destinatário."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Soma conhecida, produto conhecido",
+     "html": "<p>Outro molde da banca: <b>30 pessoas</b> entre engenheiros e técnicos; cada engenheiro conversa com cada técnico; <b>144 conversas</b>.</p><p>Conversas = engenheiros × técnicos. Você procura dois números com <b>soma 30</b> e <b>produto 144</b>. Percorra os pares que somam 30:</p><table><thead><tr><th>par (soma 30)</th><th>produto</th></tr></thead><tbody><tr><td>10 e 20</td><td>200</td></tr><tr><td>8 e 22</td><td>176</td></tr><tr><td><b>6 e 24</b></td><td><b>144</b></td></tr></tbody></table><p>Quanto mais afastados os dois números, <b>menor</b> o produto. Isso mostra para que lado andar.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma equipe tem 20 pessoas entre pedreiros e serventes, com mais serventes que pedreiros. Cada pedreiro formou dupla uma vez com cada servente: 96 duplas. A diferença entre serventes e pedreiros é",
+     "alternativas": [
+      "4",
+      "8",
+      "12",
+      "16"
+     ],
+     "correta": 0,
+     "explicacao": "Duplas = pedreiros × serventes. Dois números com soma 20 e produto 96: 10 × 10 = 100 (passou um pouco), 8 × 12 = 96. São 8 pedreiros e 12 serventes; diferença 12 − 8 = 4. Quem marca 8 ou 12 respondeu um dos grupos, e não a diferença pedida."
+    },
+    {
+     "t": "conceito",
+     "titulo": "A raiz que não serve",
+     "html": "<p>Uma equação do 2º grau costuma dar <b>duas respostas</b> (raízes). O problema aceita só uma.</p><table><thead><tr><th>Saiu</th><th>O que fazer</th></tr></thead><tbody><tr><td>uma raiz negativa</td><td>descarte: quantidade e medida não são negativas</td></tr><tr><td>duas raízes positivas</td><td>volte ao enunciado: uma frase decide</td></tr></tbody></table><p>Frases que decidem: \"mais de 100 no total\", \"um grupo menor que o outro\".</p><div class=\"callout\">Pegadinha real da VUNESP (provas de 2024 e 2026): a equação tinha duas raízes positivas e só uma frase do enunciado eliminava uma delas.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Duas arrumações das mesmas peças",
+     "enunciado": "Um lote de pisos foi arrumado em x pilhas com x + 6 peças cada. As mesmas peças caberiam em x − 2 pilhas de 20 peças. Sabendo que o lote tem mais de 100 peças, quantas peças há no lote?",
+     "passos": [
+      "As duas arrumações têm o mesmo total. Iguale: <b>x · (x + 6) = 20 · (x − 2)</b>.",
+      "Abra os dois lados: x² + 6x = 20x − 40.",
+      "Leve tudo para a esquerda, trocando os sinais: x² + 6x − 20x + 40 = 0, ou seja, <b>x² − 14x + 40 = 0</b>.",
+      "Nessa forma, as raízes são dois números com soma 14 e produto 40 (a próxima aula mostra por quê): <b>4 e 10</b>. As duas são positivas.",
+      "Teste as duas. Com x = 4: 4 × 10 = 40 peças. Com x = 10: 10 × 16 = 160 peças.",
+      "O enunciado diz mais de 100 peças: fica <b>x = 10</b>, total 160."
+     ],
+     "resposta": "<b>160 peças</b>. Checagem na outra arrumação: 10 − 2 = 8 pilhas de 20 = 160. Com x = 4 seriam só 40 peças, o que contraria o enunciado."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra: a segunda pergunta",
+     "html": "<ul><li><b>\"E se fossem 2 a mais?\"</b> Ache o n, some 2 e refaça a conta inteira: (n + 2) × (n + 1).</li><li><b>Soma + produto:</b> a pergunta costuma ser a <b>diferença</b> entre os dois grupos, não um deles.</li><li><b>Duas raízes positivas:</b> teste as duas no enunciado antes de marcar.</li></ul><div class=\"callout\">Em prova de 2026, todas as alternativas eram múltiplos do mesmo número. Eliminar \"no olho\" não funcionava: só acertava quem fechava a conta.</div><p>Desconfie quando o primeiro número que você achou já está entre as alternativas.</p>"
+    }
+   ]
+  },
+  {
+   "id": "m07-l3",
+   "titulo": "Soma e produto: resolva sem fórmula",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Arrume antes de resolver",
+     "html": "<p><b>x² + 10 = 7x</b>. Quanto vale o b? Quem responde 7 errou o sinal.</p><p>Primeiro <b>arrume</b>: tudo de um lado, zero do outro, na ordem x², x, número.</p><div class=\"formula\">a·x² + b·x + c = 0 (a ≠ 0)</div><p>Passando 7x para a esquerda: <b>x² − 7x + 10 = 0</b>.</p><table><thead><tr><th>letra</th><th>acompanha</th><th>aqui vale</th></tr></thead><tbody><tr><td>a</td><td>x²</td><td>1</td></tr><tr><td>b</td><td>x</td><td>−7</td></tr><tr><td>c</td><td>nada (número sozinho)</td><td>10</td></tr></tbody></table><p>O sinal faz parte do valor.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Soma e produto das raízes",
+     "html": "<p>Com a equação arrumada, as duas raízes obedecem a:</p><div class=\"formula\">soma = −b ÷ a | produto = c ÷ a</div><p>Com a = 1 é só ler: a soma é o <b>b com sinal trocado</b>; o produto é o <b>c</b>. Se a ≠ 1, divida a equação toda por a antes.</p><table><thead><tr><th>produto</th><th>raízes</th></tr></thead><tbody><tr><td>positivo</td><td>mesmo sinal: o sinal da soma</td></tr><tr><td>negativo</td><td>sinais contrários</td></tr></tbody></table><p>Comece pelo produto: liste os pares que multiplicam c e veja qual deles dá a soma.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Resolvendo em 5 segundos",
+     "enunciado": "Resolva a equação x² + 10 = 7x.",
+     "passos": [
+      "Arrume: passe 7x para a esquerda trocando o sinal. <b>x² − 7x + 10 = 0</b>. Então a = 1, b = −7, c = 10.",
+      "Soma = b com sinal trocado = <b>7</b>. Produto = c = <b>10</b>.",
+      "Produto positivo e soma positiva: as duas raízes são positivas. Pares que multiplicam 10: 1 × 10 e 2 × 5.",
+      "Qual par soma 7? 2 + 5 = 7. Raízes: <b>2 e 5</b>."
+     ],
+     "resposta": "<b>x = 2 ou x = 5</b>. Checagem com x = 2: 4 + 10 = 14 e 7 × 2 = 14. Com x = 5: 25 + 10 = 35 e 7 × 5 = 35."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Quais são as raízes de x² + 7x + 10 = 0?",
+     "alternativas": [
+      "2 e 5",
+      "−2 e −5",
+      "−2 e 5",
+      "2 e −5"
+     ],
+     "correta": 1,
+     "explicacao": "Soma = b com sinal trocado = −7; produto = 10. Produto positivo: mesmo sinal. Soma negativa: as duas são negativas. −2 e −5 somam −7 e multiplicam 10. Quem marca 2 e 5 esqueceu de trocar o sinal do b: esse par resolve x² − 7x + 10 = 0."
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Um número somado ao seu quadrado",
+     "enunciado": "Um número natural somado ao seu quadrado resulta em 72. Que número é esse?",
+     "passos": [
+      "Chame o número de x. O quadrado dele é x². A frase vira <b>x² + x = 72</b>.",
+      "Arrume: <b>x² + x − 72 = 0</b>. Então a = 1, b = 1, c = −72.",
+      "Soma = <b>−1</b>; produto = <b>−72</b>. Produto negativo: uma raiz positiva e uma negativa.",
+      "Dois números que multiplicam 72 e ficam a 1 de distância: 8 e 9. Para a soma dar −1, o maior fica negativo: <b>8 e −9</b>.",
+      "Número natural não é negativo: descarte −9. Fica <b>x = 8</b>."
+     ],
+     "resposta": "<b>8</b>. Checagem: 8 + 64 = 72. Atalho: x² + x é o mesmo que x · (x + 1), dois consecutivos com produto 72, ou seja, 8 × 9."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Calçada em volta: some 2x",
+     "html": "<p>Um piso de <b>6 m por 4 m</b> ganha em volta uma calçada de largura <b>x</b>. Quanto mede o conjunto?</p><svg viewBox=\"0 0 320 145\"><rect x=\"60\" y=\"24\" width=\"200\" height=\"110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"90\" y=\"54\" width=\"140\" height=\"50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"16\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">6 + 2x</text><text x=\"266\" y=\"83\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">4 + 2x</text><text x=\"160\" y=\"83\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">piso: 6 m por 4 m</text><text x=\"75\" y=\"83\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">x</text><text x=\"245\" y=\"83\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">x</text><text x=\"160\" y=\"44\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">x</text><text x=\"160\" y=\"124\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">x</text></svg><p>A calçada aparece <b>dos dois lados</b> de cada dimensão:</p><div class=\"formula\">área total = (6 + 2x) · (4 + 2x)</div><div class=\"callout\">Pegadinha real da VUNESP: em faixa que contorna o retângulo inteiro, só acertava quem somava <b>duas vezes</b> a largura (+ 2x em cada dimensão). Se a faixa ocupa só um lado de cada dimensão, aí é + x.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um piso retangular de 6 m por 4 m recebe em volta uma calçada de largura constante x. Piso e calçada, juntos, ocupam 48 m². A largura x da calçada é",
+     "alternativas": [
+      "0,5 m",
+      "1 m",
+      "1,5 m",
+      "2 m"
+     ],
+     "correta": 1,
+     "explicacao": "Teste x = 1: (6 + 2) × (4 + 2) = 8 × 6 = 48. Fechou. Pela equação: (6 + 2x) · (4 + 2x) = 48 → 4x² + 20x + 24 = 48 → 4x² + 20x − 24 = 0 → dividindo por 4, x² + 5x − 6 = 0. Soma −5 e produto −6: raízes 1 e −6; a negativa não serve. Quem soma x uma vez só faz (6 + x) · (4 + x) = 48 e marca 2 m."
+    },
+    {
+     "t": "dica",
+     "titulo": "Atalho: teste as alternativas",
+     "html": "<p>Na prova, a resposta está na folha. Se montar a equação for trabalhoso, <b>teste as alternativas</b> no enunciado.</p><p>Ex.: triângulo retângulo com catetos <b>x</b> e <b>x + 7</b> e hipotenusa <b>x + 8</b>. Alternativas para x: 3, 5 e 8.</p><svg viewBox=\"0 0 320 135\"><polygon points=\"80,108 250,108 80,32\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"80\" y=\"96\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\"/><text x=\"72\" y=\"75\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">x</text><text x=\"165\" y=\"126\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">x + 7</text><text x=\"176\" y=\"62\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">x + 8</text></svg><ul><li>x = 3 → lados 3, 10 e 11: 9 + 100 = 109, mas 11² = 121. Não serve.</li><li>x = 5 → lados 5, 12 e 13: 25 + 144 = 169 = 13². <b>Fechou.</b></li></ul><p>Funciona em Pitágoras com x, em calçada e em despesa dividida. Pitágoras: cateto² + cateto² = hipotenusa².</p>"
+    }
+   ]
+  },
+  {
+   "id": "m07-l4",
+   "titulo": "Incompletas, Bhaskara e o que decorar",
+   "min": 6,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Cortou o x? Perdeu uma raiz",
+     "html": "<p><b>x² = 5x</b>. Quem \"corta\" o x dos dois lados acha só x = 5 e perde a raiz <b>x = 0</b>.</p><p><b>Incompleta</b>: falta o termo em x ou o número sozinho. Sai sem fórmula:</p><table><thead><tr><th>forma</th><th>como resolver</th><th>raízes</th></tr></thead><tbody><tr><td>ax² + bx = 0</td><td>x em evidência: x · (ax + b) = 0</td><td>0 e −b/a</td></tr><tr><td>ax² + c = 0</td><td>isole x² = −c/a e tire a raiz</td><td>duas opostas (±) se −c/a > 0; nenhuma real se −c/a < 0</td></tr></tbody></table><p>Ex.: x² − 5x = 0 → x · (x − 5) = 0 → x = 0 ou x = 5.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Três salas quadradas",
+     "enunciado": "Três salas quadradas iguais têm, juntas, 75 m² de piso. Quanto mede o lado de cada sala?",
+     "passos": [
+      "Lado x → área de uma sala = x². Três salas: <b>3x² = 75</b>. Não há termo com x sozinho: é incompleta.",
+      "Isole x²: divida os dois lados por 3. <b>x² = 25</b>.",
+      "Que números ao quadrado dão 25? <b>5 e −5</b>, pois (−5) × (−5) também é 25.",
+      "Lado é medida: descarte −5. Fica <b>x = 5</b>."
+     ],
+     "resposta": "<b>5 m</b>. Checagem: 5 × 5 = 25 m² por sala; 3 × 25 = 75 m²."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "As raízes de 3x² − 12x = 0 são",
+     "alternativas": [
+      "somente 4",
+      "0 e 4",
+      "−2 e 2",
+      "0 e −4"
+     ],
+     "correta": 1,
+     "explicacao": "Ponha x em evidência: x · (3x − 12) = 0. Ou x = 0, ou 3x − 12 = 0, que dá x = 4. \"Somente 4\" é de quem cortou o x e perdeu a raiz zero; −2 e 2 resolvem 3x² − 12 = 0, que é outra equação; 0 e −4 erra o sinal."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Bhaskara: o plano B que nunca falha",
+     "html": "<p>Não achou o par de cabeça? A fórmula resolve <b>qualquer</b> equação arrumada como ax² + bx + c = 0. São dois passos:</p><div class=\"formula\">Δ = b² − 4·a·c</div><div class=\"formula\">x = (−b ± √Δ) ÷ (2·a)</div><p>O <b>Δ</b> (delta, o discriminante) avisa quantas raízes reais existem:</p><table><thead><tr><th>Δ</th><th>raízes reais</th></tr></thead><tbody><tr><td>positivo</td><td>duas diferentes</td></tr><tr><td>zero</td><td>duas iguais (um valor só)</td></tr><tr><td>negativo</td><td>nenhuma</td></tr></tbody></table>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Bhaskara passo a passo",
+     "enunciado": "Resolva a equação 2x² − 7x + 3 = 0.",
+     "passos": [
+      "Identifique com o sinal: <b>a = 2, b = −7, c = 3</b>.",
+      "Delta: b² = (−7) × (−7) = 49. E 4 · a · c = 4 × 2 × 3 = 24. Δ = 49 − 24 = <b>25</b>.",
+      "Raiz do delta: √25 = <b>5</b>. Delta positivo: duas raízes diferentes.",
+      "−b é o b com sinal trocado: <b>7</b>. O divisor é 2 · a = <b>4</b>.",
+      "Com o sinal de mais: (7 + 5) ÷ 4 = 12 ÷ 4 = <b>3</b>.",
+      "Com o sinal de menos: (7 − 5) ÷ 4 = 2 ÷ 4 = <b>1/2</b>."
+     ],
+     "resposta": "<b>x = 3 ou x = 1/2</b>. Checagem com x = 3: 2 × 9 − 7 × 3 + 3 = 18 − 21 + 3 = 0. Com raiz fracionária o par é difícil de adivinhar: aí Bhaskara compensa."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Quantas raízes reais diferentes tem a equação x² − 6x + 9 = 0?",
+     "alternativas": [
+      "nenhuma",
+      "uma",
+      "duas"
+     ],
+     "correta": 1,
+     "explicacao": "Δ = (−6)² − 4 × 1 × 9 = 36 − 36 = 0. Delta zero: as duas raízes são iguais, x = 6 ÷ 2 = 3. Pela soma e produto dá o mesmo: soma 6 e produto 9 → 3 e 3. Delta negativo daria nenhuma raiz real; delta positivo, duas diferentes."
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Despesa dividida e os desistentes",
+     "enunciado": "Um grupo de amigos alugou uma chácara por 600 reais, valor dividido igualmente. Dois desistiram e, por isso, cada um dos que foram pagou 10 reais a mais. Quanto pagou cada um dos que foram?",
+     "passos": [
+      "Chame de x o número inicial de amigos. Cada um pagaria 600 ÷ x. Com 2 a menos, cada um paga 600 ÷ (x − 2).",
+      "A diferença entre os dois valores é 10: <b>600 ÷ (x − 2) − 600 ÷ x = 10</b>.",
+      "Multiplique tudo por x · (x − 2) para sumir com as divisões: 600x − 600 · (x − 2) = 10 · x · (x − 2).",
+      "O lado esquerdo vira 600x − 600x + 1.200 = 1.200. Então 1.200 = 10 · x · (x − 2), ou seja, <b>x · (x − 2) = 120</b>.",
+      "Dois números com diferença 2 e produto 120: 10 × 12. O maior é x: <b>12 amigos</b> no início.",
+      "Foram 12 − 2 = 10 amigos. Cada um pagou 600 ÷ 10 = <b>60</b>."
+     ],
+     "resposta": "<b>60 reais</b>. Checagem: com 12 amigos, cada um pagaria 600 ÷ 12 = 50; com 10, paga 60; a diferença é 10. Na prova, testar as alternativas costuma ser mais rápido que montar essa equação."
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar",
+     "html": "<ul><li><b>Arrume</b>: tudo de um lado, zero do outro.</li><li><b>Fatore</b>: x · (x + k) = N → dois números em volta da raiz de N.</li><li><b>Cada um com cada outro</b>: n · (n − 1).</li><li><b>Soma</b> = −b ÷ a; <b>produto</b> = c ÷ a.</li><li><b>Incompleta</b>: sem número → x em evidência (raiz 0); sem x → isole x² (±).</li><li><b>Bhaskara</b>: Δ = b² − 4ac; x = (−b ± √Δ) ÷ (2a).</li><li><b>Faixa em volta</b>: + 2x em cada dimensão.</li></ul><div class=\"callout\"><b>Roteiro de prova em 4 verbos:</b> arrumar, fatorar, descartar a raiz que não serve, reler o que foi pedido.</div>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "m07-f1",
+   "frente": "Qual é a forma geral da equação do 2º grau?",
+   "verso": "ax² + bx + c = 0, com a ≠ 0. O a acompanha x², o b acompanha x e o c é o número sozinho, cada um com seu sinal."
+  },
+  {
+   "id": "m07-f2",
+   "frente": "Qual é a fórmula do discriminante (delta)?",
+   "verso": "Δ = b² − 4ac."
+  },
+  {
+   "id": "m07-f3",
+   "frente": "Qual é a fórmula de Bhaskara?",
+   "verso": "x = (−b ± √Δ) ÷ (2a), com Δ = b² − 4ac."
+  },
+  {
+   "id": "m07-f4",
+   "frente": "O que o sinal de Δ diz sobre as raízes?",
+   "verso": "Δ > 0: duas raízes reais diferentes. Δ = 0: duas raízes iguais (um valor só). Δ < 0: nenhuma raiz real."
+  },
+  {
+   "id": "m07-f5",
+   "frente": "Quanto vale a soma das raízes de ax² + bx + c = 0?",
+   "verso": "−b/a. Com a = 1, é o b com o sinal trocado. Ex.: x² − 7x + 10 = 0 → soma 7."
+  },
+  {
+   "id": "m07-f6",
+   "frente": "Quanto vale o produto das raízes de ax² + bx + c = 0?",
+   "verso": "c/a. Com a = 1, é o próprio c. Ex.: x² − 7x + 10 = 0 → produto 10 (raízes 2 e 5)."
+  },
+  {
+   "id": "m07-f7",
+   "frente": "O produto das raízes deu negativo. O que isso diz?",
+   "verso": "As raízes têm sinais contrários: uma positiva e uma negativa. Produto positivo: mesmo sinal, igual ao sinal da soma."
+  },
+  {
+   "id": "m07-f8",
+   "frente": "Como resolver ax² + bx = 0 (sem o número sozinho)?",
+   "verso": "Ponha x em evidência: x · (ax + b) = 0. Raízes: 0 e −b/a. Nunca corte o x: você perde a raiz zero."
+  },
+  {
+   "id": "m07-f9",
+   "frente": "Como resolver ax² + c = 0 (sem o termo em x)?",
+   "verso": "Isole x² e tire a raiz. Se x² der positivo, duas raízes opostas: 3x² = 75 → x² = 25 → x = 5 ou x = −5. Se der negativo (x² + 9 = 0 → x² = −9), nenhuma raiz real."
+  },
+  {
+   "id": "m07-f10",
+   "frente": "Como resolver x · (x + k) = N de cabeça?",
+   "verso": "Procure dois números com diferença k e produto N, em volta da raiz quadrada de N. Ex.: x · (x + 3) = 180 → 12 × 15 → x = 12."
+  },
+  {
+   "id": "m07-f11",
+   "frente": "Cada um de n envia algo a cada um dos outros. Qual é o total?",
+   "verso": "n · (n − 1). Dado o total, procure dois consecutivos. Ex.: total 132 → 12 × 11 → n = 12."
+  },
+  {
+   "id": "m07-f12",
+   "frente": "Calçada de largura x em volta de um retângulo de 6 m por 4 m: quais as novas medidas?",
+   "verso": "(6 + 2x) por (4 + 2x). A faixa entra dos dois lados de cada dimensão: some 2x, nunca só x."
+  },
+  {
+   "id": "m07-f13",
+   "frente": "A equação deu duas raízes. Qual delas vale no problema?",
+   "verso": "Descarte a negativa: quantidade e medida não são negativas. Se as duas são positivas, uma frase do enunciado decide, como \"mais de 100 no total\"."
+  },
+  {
+   "id": "m07-f14",
+   "frente": "Antes de usar soma e produto em 2x² − 14x + 20 = 0, o que fazer?",
+   "verso": "Dividir tudo por a (aqui, por 2): x² − 7x + 10 = 0. Aí soma 7 e produto 10 → raízes 2 e 5."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "m07-q1",
+   "sub": "forma geral e coeficientes",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Ao dimensionar uma peça, um técnico chegou à equação 2x² + 15 = 11x. Escrevendo-a na forma ax² + bx + c = 0, com a = 2, os coeficientes b e c são, respectivamente,",
+   "alternativas": [
+    "b = −11 e c = 15",
+    "b = 11 e c = 15",
+    "b = −11 e c = −15",
+    "b = 11 e c = −15",
+    "b = 15 e c = −11"
+   ],
+   "correta": 0,
+   "explicacao": "1) Para ler os coeficientes, a equação precisa estar com tudo de um lado e zero do outro.<br>2) O termo 11x está no lado direito; ao passar para o esquerdo, troca de sinal: 2x² − 11x + 15 = 0.<br>3) Agora é só ler: a = 2 (acompanha x²), b = −11 (acompanha x, com o sinal) e c = 15 (número sozinho).<br>Erros que levam aos distratores: ler b = 11 direto do enunciado, sem passar o termo para o outro lado (é o erro mais comum); trocar também o sinal do 15, que já estava do lado certo (c = −15); confundir a ordem e chamar de b o termo independente. Lembre: o sinal faz parte do coeficiente, e só se lê a, b e c depois de igualar a zero."
+  },
+  {
+   "id": "m07-q2",
+   "sub": "incompleta com c = 0",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em um jogo de raciocínio na escola municipal, o professor pensou em um número cujo quadrado é igual a seis vezes esse próprio número. Os números que satisfazem essa condição são",
+   "alternativas": [
+    "apenas 6",
+    "−6 e 6",
+    "0 e −6",
+    "0 e 6",
+    "apenas 0"
+   ],
+   "correta": 3,
+   "explicacao": "1) Traduzindo: x² = 6x.<br>2) Iguale a zero: x² − 6x = 0. É uma equação incompleta, sem termo independente (c = 0).<br>3) Coloque x em evidência: x · (x − 6) = 0.<br>4) Um produto é zero quando um dos fatores é zero: x = 0 ou x − 6 = 0, ou seja, x = 6.<br>5) Confira: 0² = 6 · 0 = 0 e 6² = 36 = 6 · 6. As duas servem.<br>Erros dos distratores: \"apenas 6\" vem de dividir os dois lados por x (\"cortar o x\"), o que apaga a raiz zero; \"−6 e 6\" vem de tratar a equação como se fosse x² = 36; \"0 e −6\" é erro de sinal ao resolver x − 6 = 0. Em ax² + bx = 0, as raízes são sempre 0 e −b/a."
+  },
+  {
+   "id": "m07-q3",
+   "sub": "incompleta com b = 0",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma área de 980 m² foi dividida pela prefeitura em 5 lotes quadrados e iguais. O perímetro de cada lote é",
+   "alternativas": [
+    "14 m",
+    "28 m",
+    "56 m",
+    "98 m",
+    "196 m"
+   ],
+   "correta": 2,
+   "explicacao": "1) Seja x o lado de cada lote. A área de um lote é x², e os 5 juntos somam 980 m²: 5x² = 980.<br>2) Divida por 5: x² = 196.<br>3) Extraia a raiz: x = 14 ou x = −14. Como é medida, só vale x = 14 m.<br>4) O perímetro do quadrado é 4 × 14 = 56 m.<br>Erros dos distratores: 14 m é o lado (parar na incógnita, sem responder o que foi pedido); 28 m é a soma de só dois lados; 98 m vem de dividir 196 por 2 em vez de extrair a raiz quadrada; 196 m confunde a área de um lote (196 m²) com o perímetro. Equação do tipo ax² + c = 0 se resolve isolando x² e tirando a raiz, sem Bhaskara."
+  },
+  {
+   "id": "m07-q4",
+   "sub": "discriminante e número de raízes",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A equação x² − 8x + k = 0, em que k é um número real, terá duas raízes reais iguais quando k for igual a",
+   "alternativas": [
+    "8",
+    "16",
+    "4",
+    "32",
+    "64"
+   ],
+   "correta": 1,
+   "explicacao": "1) Raízes reais iguais (raiz dupla) acontecem quando o discriminante é zero: Δ = b² − 4ac = 0.<br>2) Aqui a = 1, b = −8 e c = k: Δ = (−8)² − 4 · 1 · k = 64 − 4k.<br>3) 64 − 4k = 0 → 4k = 64 → k = 16.<br>4) Confira: x² − 8x + 16 = (x − 4)², que só se anula em x = 4.<br>Erros dos distratores: 64 é o b² sem dividir por 4; 32 vem de dividir por 2 em vez de 4; 4 é a raiz dupla (metade de 8), não o valor de k; 8 repete o coeficiente b. Lembre a regra: Δ > 0, duas raízes reais diferentes; Δ = 0, duas iguais; Δ < 0, nenhuma raiz real."
+  },
+  {
+   "id": "m07-q5",
+   "sub": "discriminante negativo",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Entre as equações a seguir, assinale a única que não possui raiz real.",
+   "alternativas": [
+    "x² − 4x + 4 = 0",
+    "x² − 4x − 5 = 0",
+    "x² + 4x + 3 = 0",
+    "2x² − 4x − 1 = 0",
+    "x² − 4x + 5 = 0"
+   ],
+   "correta": 4,
+   "explicacao": "Calcule Δ = b² − 4ac em cada uma; não há raiz real quando Δ < 0.<br>1) x² − 4x + 5: Δ = 16 − 20 = −4. Negativo: nenhuma raiz real.<br>2) x² − 4x + 4: Δ = 16 − 16 = 0, raiz dupla (x = 2).<br>3) x² − 4x − 5: Δ = 16 + 20 = 36, raízes 5 e −1.<br>4) x² + 4x + 3: Δ = 16 − 12 = 4, raízes −1 e −3.<br>5) 2x² − 4x − 1: Δ = 16 + 8 = 24, duas raízes reais (irracionais).<br>Erros típicos: achar que c negativo impede raiz (é o contrário: com a > 0 e c < 0, −4ac fica positivo e Δ é sempre positivo); confundir Δ = 0 (raiz dupla) com \"sem raiz\"; achar que raízes negativas, como −1 e −3, \"não existem\". Raiz negativa é real; só Δ < 0 elimina raízes reais."
+  },
+  {
+   "id": "m07-q6",
+   "sub": "fórmula de Bhaskara",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "No cálculo de uma rampa, um projetista obteve a equação 2x² − 9x + 4 = 0. As raízes dessa equação são",
+   "alternativas": [
+    "4 e 1/2",
+    "8 e 1",
+    "4 e 2",
+    "−4 e −1/2",
+    "4 e −1/2"
+   ],
+   "correta": 0,
+   "explicacao": "Como o coeficiente a vale 2 e uma das raízes é fracionária, Bhaskara é o caminho mais seguro.<br>1) a = 2, b = −9, c = 4.<br>2) Δ = b² − 4ac = (−9)² − 4 · 2 · 4 = 81 − 32 = 49; √Δ = 7.<br>3) x = (−b ± √Δ)/(2a) = (9 ± 7)/4.<br>4) x₁ = 16/4 = 4 e x₂ = 2/4 = 1/2.<br>5) Confira pela soma e produto: 4 + 1/2 = 9/2 = −b/a e 4 · 1/2 = 2 = c/a.<br>Erros dos distratores: \"8 e 1\" vem de dividir por 2 em vez de 2a = 4; \"−4 e −1/2\" vem de usar −b = −9 (esquecer que −(−9) = 9); \"4 e −1/2\" erra o sinal só de uma raiz; \"4 e 2\" acerta a raiz 4, mas erra a outra ao tomar o produto como 8 em vez de c/a = 4/2 = 2."
+  },
+  {
+   "id": "m07-q7",
+   "sub": "soma e produto (fatoração mental)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na planilha de um orçamento, a quantidade x de lotes de material é solução da equação x² − 11x + 24 = 0. A diferença entre a maior e a menor raiz dessa equação é",
+   "alternativas": [
+    "3",
+    "8",
+    "5",
+    "11",
+    "24"
+   ],
+   "correta": 2,
+   "explicacao": "1) Com a = 1, a equação tem a forma x² − Sx + P = 0: a soma das raízes é S = 11 e o produto é P = 24.<br>2) Procure dois números com produto 24 e soma 11: 1 × 24 (soma 25), 2 × 12 (14), 3 × 8 (11). O par é 3 e 8.<br>3) Confira: 3² − 11 · 3 + 24 = 9 − 33 + 24 = 0 e 8² − 88 + 24 = 0.<br>4) Diferença: 8 − 3 = 5.<br>Erros dos distratores: 3 e 8 são as raízes, não a diferença pedida (resposta intermediária); 11 é a soma das raízes; 24 é o produto. Na VUNESP, a pergunta final raramente é a raiz crua: leia de novo a última linha antes de marcar."
+  },
+  {
+   "id": "m07-q8",
+   "sub": "soma e produto com a ≠ 1",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A soma das raízes da equação 3x² − 21x + 30 = 0 é igual a",
+   "alternativas": [
+    "21",
+    "−7",
+    "10",
+    "7",
+    "30"
+   ],
+   "correta": 3,
+   "explicacao": "1) A soma das raízes é −b/a = −(−21)/3 = 21/3 = 7.<br>2) Outra forma: divida tudo por 3, obtendo x² − 7x + 10 = 0. Dois números de soma 7 e produto 10: 2 e 5. Soma = 7.<br>3) Confira: 3 · 4 − 42 + 30 = 0 (x = 2) e 3 · 25 − 105 + 30 = 0 (x = 5).<br>Erros dos distratores: 21 vem de ler a soma direto do b sem dividir por a (o atalho \"soma = b com sinal trocado\" só vale com a = 1); −7 esquece de trocar o sinal de b; 10 é o produto das raízes (c/a); 30 é o termo independente sem dividir por a. Regra: soma = −b/a e produto = c/a."
+  },
+  {
+   "id": "m07-q9",
+   "sub": "sinais das raízes",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um número inteiro negativo x é tal que x² + 3x = 40. O valor de x é",
+   "alternativas": [
+    "−5",
+    "−8",
+    "5",
+    "8",
+    "−40"
+   ],
+   "correta": 1,
+   "explicacao": "1) Iguale a zero: x² + 3x − 40 = 0.<br>2) Soma das raízes = −3 e produto = −40.<br>3) Produto negativo indica raízes de sinais contrários. Procure dois números cujo produto seja 40 e cuja diferença seja 3: 5 e 8.<br>4) Para a soma dar −3, o maior em valor absoluto fica negativo: −8 e 5.<br>5) O enunciado pede o negativo: x = −8. Confira: 64 − 24 = 40.<br>Erros dos distratores: −5 troca os sinais (daria soma +3: 25 − 15 = 10, não 40); 5 é a raiz positiva, descartada pelo enunciado; 8 erra o sinal; −40 confunde a raiz com o termo independente. Atenção: aqui quem descarta uma raiz é a condição \"negativo\"."
+  },
+  {
+   "id": "m07-q10",
+   "sub": "prateleiras (x por x + k)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "O almoxarifado da prefeitura guarda 176 caixas de documentos em x prateleiras, cada uma com x + 5 caixas. O número de caixas em cada prateleira é",
+   "alternativas": [
+    "11",
+    "14",
+    "18",
+    "21",
+    "16"
+   ],
+   "correta": 4,
+   "explicacao": "1) Total = prateleiras × caixas por prateleira: x · (x + 5) = 176.<br>2) Em vez de Bhaskara, procure dois números com diferença 5 e produto 176, perto de √176 (entre 13 e 14, pois 13² = 169 e 14² = 196).<br>3) Tente: 12 × 17 = 204 (alto); 11 × 16 = 176. Achou: x = 11 e x + 5 = 16.<br>4) A pergunta é o número de caixas por prateleira: 16.<br>Erros dos distratores: 11 é o número de prateleiras (responder x quando se pede x + 5, erro clássico desse molde); 14 vem de arredondar √176 e parar aí; 18 e 21 vêm de pares que não fecham o produto (18 × 13 = 234; 21 × 16 = 336). Sempre confira multiplicando o par antes de marcar."
+  },
+  {
+   "id": "m07-q11",
+   "sub": "prateleiras com massa (g para kg)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um arquivo tem 280 pastas distribuídas em n prateleiras, cada uma com n + 6 pastas. Se cada pasta tem massa de 350 g, a massa das pastas de uma única prateleira é",
+   "alternativas": [
+    "7 kg",
+    "4,9 kg",
+    "5,6 kg",
+    "70 kg",
+    "98 kg"
+   ],
+   "correta": 0,
+   "explicacao": "1) Equação: n · (n + 6) = 280.<br>2) Dois números com diferença 6 e produto 280, perto de √280 (entre 16 e 17): 14 × 20 = 280. Logo n = 14 prateleiras, com 20 pastas cada.<br>3) Massa de uma prateleira: 20 × 350 g = 7.000 g.<br>4) Converta: 7.000 g ÷ 1.000 = 7 kg.<br>Erros dos distratores: 4,9 kg usa n = 14 (número de prateleiras) no lugar das pastas por prateleira; 5,6 kg vem de usar 16 pastas (√280 arredondado); 70 kg erra a conversão (dividir por 100); 98 kg é a massa de todas as 280 pastas, e não de uma prateleira. Esse molde tem duas armadilhas: escolher o fator certo do par e converter gramas em quilogramas."
+  },
+  {
+   "id": "m07-q12",
+   "sub": "retângulo: área para perímetro",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O canteiro de uma obra é um retângulo com 360 m² de área, e o comprimento mede 9 m a mais que a largura. O perímetro desse canteiro é",
+   "alternativas": [
+    "39 m",
+    "76 m",
+    "78 m",
+    "84 m",
+    "92 m"
+   ],
+   "correta": 2,
+   "explicacao": "1) Largura x, comprimento x + 9: x · (x + 9) = 360.<br>2) Procure dois números com diferença 9 e produto 360, perto de √360 (19 e pouco): 15 × 24 = 360. Largura 15 m, comprimento 24 m.<br>3) Perímetro: 2 × (15 + 24) = 2 × 39 = 78 m.<br>Erros dos distratores: 39 m é só a soma de largura e comprimento (\"meia volta\": o perímetro conta cada dimensão duas vezes); 76 m, 84 m e 92 m são perímetros de outros retângulos com a mesma área, mas com diferença errada entre os lados: 18 × 20 (diferença 2), 12 × 30 (diferença 18) e 10 × 36 (diferença 26). Por isso não basta achar um par com produto 360: a diferença precisa ser 9."
+  },
+  {
+   "id": "m07-q13",
+   "sub": "cada um com cada outro",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Cada uma das n secretarias de uma prefeitura enviou um ofício a cada uma das outras, totalizando 156 ofícios. Se houvesse 2 secretarias a mais, o total de ofícios enviados seria",
+   "alternativas": [
+    "105",
+    "182",
+    "196",
+    "210",
+    "225"
+   ],
+   "correta": 3,
+   "explicacao": "1) Cada uma das n secretarias envia n − 1 ofícios (não envia para si mesma): n · (n − 1) = 156.<br>2) Dois números consecutivos com produto 156: 12 × 13. Logo n = 13 (o maior do par).<br>3) Com 2 a mais: 15 secretarias, cada uma enviando 14 ofícios: 15 × 14 = 210.<br>Erros dos distratores: 182 = 14 × 13 soma só 1 secretaria; 196 = 14² e 225 = 15² esquecem que ninguém envia para si mesmo (usam n × n); 105 divide 210 por 2, contando cada par uma vez só, o que valeria para aperto de mão, mas não para envio com sentido (de A para B e de B para A são dois ofícios)."
+  },
+  {
+   "id": "m07-q14",
+   "sub": "soma conhecida e produto conhecido",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma equipe tem 40 pessoas entre engenheiros e técnicos, com mais técnicos que engenheiros. Cada engenheiro fez uma reunião com cada técnico, num total de 256 reuniões. A diferença entre o número de técnicos e o de engenheiros é",
+   "alternativas": [
+    "16",
+    "24",
+    "8",
+    "32",
+    "20"
+   ],
+   "correta": 1,
+   "explicacao": "1) Engenheiros E e técnicos T: E + T = 40 e E · T = 256 (cada E com cada T).<br>2) Procure pares de soma 40: 20 e 20 (400), 10 e 30 (300), 8 e 32 (256). Com a soma fixa, quanto mais afastados os números, menor o produto.<br>3) E = 8 e T = 32 (há mais técnicos). Pela equação: x(40 − x) = 256 → x² − 40x + 256 = 0 → x = 8 ou x = 32.<br>4) Diferença: 32 − 8 = 24.<br>Erros dos distratores: 8 e 32 são as quantidades, não a diferença; 16 = √256 trata o produto como um quadrado (16 × 16, mas a soma seria 32); 20 é a metade de 40, supondo grupos iguais."
+  },
+  {
+   "id": "m07-q15",
+   "sub": "duas arrumações e descarte de raiz",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "As cadeiras de um auditório municipal podem ser arrumadas em x fileiras com x + 6 cadeiras cada ou, então, em x − 3 fileiras com 24 cadeiras cada, sem sobra em nenhum caso. Sabendo que o auditório tem mais de 100 cadeiras, o número total de cadeiras é",
+   "alternativas": [
+    "72",
+    "144",
+    "180",
+    "288",
+    "216"
+   ],
+   "correta": 4,
+   "explicacao": "1) As duas arrumações têm o mesmo total: x(x + 6) = 24(x − 3).<br>2) Desenvolva: x² + 6x = 24x − 72 → x² − 18x + 72 = 0.<br>3) Soma 18 e produto 72: as raízes são 6 e 12. As duas são positivas, então quem decide é o enunciado.<br>4) x = 6: 6 × 12 = 72 cadeiras (e 3 × 24 = 72). x = 12: 12 × 18 = 216 cadeiras (e 9 × 24 = 216).<br>5) \"Mais de 100 cadeiras\" elimina 72. Resposta: 216.<br>Erros dos distratores: 72 é o total da raiz descartada; 144 = 12² usa x × x; 180 = 12 × 15 erra o número de cadeiras por fileira; 288 = 12 × 24 esquece de tirar as 3 fileiras na segunda arrumação. Com duas raízes positivas, teste ambas no enunciado."
+  },
+  {
+   "id": "m07-q16",
+   "sub": "produto de números consecutivos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um fiscal abriu o manual de uma obra em duas páginas consecutivas cujos números, multiplicados, resultam em 506. A soma dos números dessas duas páginas é",
+   "alternativas": [
+    "43",
+    "44",
+    "45",
+    "46",
+    "47"
+   ],
+   "correta": 2,
+   "explicacao": "1) Páginas x e x + 1: x(x + 1) = 506, ou x² + x − 506 = 0.<br>2) Dois consecutivos com produto 506 ficam perto de √506: 22² = 484 e 23² = 529, então tente 22 × 23 = 506. Confere.<br>3) Soma: 22 + 23 = 45.<br>4) A outra raiz da equação, x = −23, não serve, porque número de página é natural.<br>Erros dos distratores: 44 = 2 × 22 e 46 = 2 × 23 usam só uma das páginas dobrada; 43 e 47 vêm de pares vizinhos (21 × 22 = 462 e 23 × 24 = 552), que não fecham o produto. Atalho: o produto de dois consecutivos fica entre os quadrados do menor e do maior."
+  },
+  {
+   "id": "m07-q17",
+   "sub": "número somado ao seu quadrado",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Somando a idade de seu filho, em anos, ao quadrado dessa mesma idade, um servidor obtém 156. A idade do filho é",
+   "alternativas": [
+    "12 anos",
+    "13 anos",
+    "11 anos",
+    "14 anos",
+    "15 anos"
+   ],
+   "correta": 0,
+   "explicacao": "1) Idade x: x² + x = 156.<br>2) Fatore: x(x + 1) = 156, produto de dois consecutivos.<br>3) √156 está entre 12 e 13; teste 12 × 13 = 156. Confere.<br>4) O número procurado é o menor do par, x = 12: 12² + 12 = 144 + 12 = 156.<br>5) A equação x² + x − 156 = 0 tem também a raiz −13, descartada porque idade não é negativa.<br>Erros dos distratores: 13 é o outro fator do par (x + 1), não a idade; quem marca 13 verifica 13² + 13 = 182, que não dá 156. 11 e 14 vêm de testar pares vizinhos sem conferir (11 × 12 = 132; 14 × 15 = 210); 15 é chute sem conferir: 15² + 15 = 240, não 156."
+  },
+  {
+   "id": "m07-q18",
+   "sub": "malha linhas × colunas",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Em um galpão, sacos de cimento estavam empilhados em uma malha quadrada de x fileiras por x colunas de posições, com 2 sacos por posição. Após uma reorganização, a malha passou a ter 2 fileiras a menos e 4 colunas a mais, e cada posição passou a ter 3 sacos. Com isso, o galpão ficou com 136 sacos a mais. O total de sacos após a reorganização é",
+   "alternativas": [
+    "136",
+    "200",
+    "240",
+    "336",
+    "480"
+   ],
+   "correta": 3,
+   "explicacao": "1) Total inicial: 2 · x · x = 2x².<br>2) Total final: 3 · (x − 2) · (x + 4) = 3(x² + 2x − 8) = 3x² + 6x − 24.<br>3) Diferença de 136: 3x² + 6x − 24 − 2x² = 136 → x² + 6x − 160 = 0.<br>4) Produto −160 e soma −6: raízes 10 e −16. Como x conta fileiras, x = 10.<br>5) Total final: 3 × 8 × 14 = 336 sacos. Confira: inicial 2 × 100 = 200, e 336 − 200 = 136.<br>Erros dos distratores: 200 é o total inicial; 136 é o aumento; 480 = 3 × 10 × 16 esquece de tirar as 2 fileiras; 240 = 3 × 8 × 10 esquece de acrescentar as 4 colunas. Organize as contas no papel: monte os dois totais, iguale a diferença e só então resolva."
+  },
+  {
+   "id": "m07-q19",
+   "sub": "cada um com cada outro (ida e volta)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Em um campeonato entre secretarias, cada time enfrentou cada um dos demais duas vezes (ida e volta), totalizando 240 jogos. Se 4 times desistissem antes do início, o número de jogos a menos seria",
+   "alternativas": [
+    "54",
+    "108",
+    "60",
+    "120",
+    "132"
+   ],
+   "correta": 1,
+   "explicacao": "1) Com ida e volta, cada um dos n times recebe cada um dos outros uma vez em casa: n(n − 1) = 240.<br>2) Dois consecutivos de produto 240: 15 × 16. Logo n = 16.<br>3) Com 4 desistências ficam 12 times: 12 × 11 = 132 jogos.<br>4) Jogos a menos: 240 − 132 = 108.<br>5) Conferência por outro caminho: cada time que sai deixaria 2 × 15 = 30 jogos; 4 × 30 = 120, mas os 12 jogos entre os próprios desistentes (4 × 3) foram contados duas vezes: 120 − 12 = 108.<br>Erros dos distratores: 132 é o total que sobra, não a redução; 120 conta duas vezes os jogos entre desistentes; 60 = 4 × 15 esquece o returno; 54 divide 108 por 2, como se fosse turno único."
+  },
+  {
+   "id": "m07-q20",
+   "sub": "Bhaskara com a ≠ 1 em problema",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um terreno retangular tem 104 m² de área. Sua largura mede x metros e seu comprimento mede (2x − 3) metros. O perímetro desse terreno é",
+   "alternativas": [
+    "21 m",
+    "26 m",
+    "48 m",
+    "90 m",
+    "42 m"
+   ],
+   "correta": 4,
+   "explicacao": "1) Área: x(2x − 3) = 104 → 2x² − 3x − 104 = 0.<br>2) Com a = 2, use Bhaskara: Δ = (−3)² − 4 · 2 · (−104) = 9 + 832 = 841; √841 = 29.<br>3) x = (3 ± 29)/4 → x = 32/4 = 8 ou x = −26/4 = −6,5 (descartada, pois é medida).<br>4) Largura 8 m e comprimento 2 · 8 − 3 = 13 m. Confira: 8 × 13 = 104.<br>5) Perímetro: 2 × (8 + 13) = 42 m.<br>Erros dos distratores: 21 m é a meia volta (só largura + comprimento); 26 m = 2 × 13 conta só os comprimentos; 48 m = 2 × (8 + 16) esquece o \"− 3\" e usa comprimento 2x; 90 m vem de dividir por 2 em vez de 2a = 4 em Bhaskara (x = 16, comprimento 29)."
+  },
+  {
+   "id": "m07-q21",
+   "sub": "incompleta com c = 0",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um fiscal registrou que o número x de lotes irregulares de um loteamento satisfaz a igualdade 4x² = 48x. Sabendo que foi encontrado pelo menos um lote irregular, o valor de x é",
+   "alternativas": [
+    "0",
+    "6",
+    "48",
+    "2√3",
+    "12"
+   ],
+   "correta": 4,
+   "explicacao": "1) Passe tudo para um lado: 4x² − 48x = 0 (incompleta, sem termo independente). 2) Coloque x em evidência: x · (4x − 48) = 0. 3) Um produto é zero quando um dos fatores é zero: x = 0 ou 4x − 48 = 0, isto é, x = 12. 4) O enunciado garante pelo menos um lote irregular, então x = 0 é descartado e x = 12. Erros que levam aos distratores: responder 0 (a raiz que o próprio enunciado exclui); responder 48 (ignorar o coeficiente 4 e resolver x² = 48x); responder 6 (calcular −b/2a, que é o ponto médio das raízes, não uma raiz); responder 2√3 (ler a equação como 4x² = 48, sem o x do lado direito). Atenção: dividir por x \"corta\" a raiz zero; aqui ela não serve, mas em outra questão pode ser a resposta."
+  },
+  {
+   "id": "m07-q22",
+   "sub": "incompleta com b = 0",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No projeto de uma praça, a prefeitura reservou três canteiros quadrados iguais, de lado x metros. A soma das áreas dos três canteiros é 147 m². A medida do lado de cada canteiro é",
+   "alternativas": [
+    "7 m",
+    "12,25 m",
+    "21 m",
+    "24,5 m",
+    "49 m"
+   ],
+   "correta": 0,
+   "explicacao": "1) Área de cada canteiro: x². Três canteiros: 3x² = 147. 2) Divida por 3: x² = 49 (equação incompleta, sem o termo em x). 3) Extraia a raiz: x = 7 ou x = −7. 4) Lado é medida, não pode ser negativo: x = 7 m. Conferência: 3 × 49 = 147. Erros que levam aos distratores: 49 m é a área de um canteiro (esqueceu a raiz quadrada); 24,5 m vem de dividir 147 por 6, como se fosse 2 × 3; 12,25 m é 49 ÷ 4, confundindo lado com área dividida por 4 lados; 21 m é 147 ÷ 7, uma divisão sem sentido no problema. Regra: em ax² + c = 0, isole x² e tire a raiz; as duas raízes são opostas, e em medida só a positiva serve."
+  },
+  {
+   "id": "m07-q23",
+   "sub": "discriminante e número de raízes",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Ao revisar uma planilha de cálculo, um engenheiro encontrou quatro equações: x² − 9 = 0; x² + 9 = 0; x² − 9x = 0; x² − 6x + 9 = 0. Contando as soluções reais distintas de cada equação e somando esses quatro números, obtém-se",
+   "alternativas": [
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "correta": 1,
+   "explicacao": "Conte equação por equação. 1) x² − 9 = 0 → x² = 9 → x = 3 ou x = −3: duas soluções. 2) x² + 9 = 0 → x² = −9: nenhum número real ao quadrado dá negativo, então zero soluções. 3) x² − 9x = 0 → x(x − 9) = 0 → x = 0 ou x = 9: duas soluções. 4) x² − 6x + 9 = 0 → Δ = 36 − 36 = 0 → uma única solução real (raiz dupla, x = 3). Total: 2 + 0 + 2 + 1 = 5. Erros que levam aos distratores: 6 conta a raiz dupla como duas soluções distintas; 7 aceita ±3 também em x² + 9 = 0; 8 supõe que toda equação do 2º grau tem sempre duas soluções; 4 esquece a raiz x = 0 da terceira equação (efeito de \"cortar\" o x). Lembre: Δ > 0, duas raízes; Δ = 0, uma; Δ < 0, nenhuma real."
+  },
+  {
+   "id": "m07-q24",
+   "sub": "discriminante igual a zero",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No dimensionamento de uma peça, a medida x satisfaz x² − 10x + k = 0, em que k é uma constante. Para que essa equação tenha uma única solução real (raiz dupla), o valor de k e o da raiz são, respectivamente,",
+   "alternativas": [
+    "10 e 5",
+    "25 e 5",
+    "25 e 10",
+    "50 e 10",
+    "100 e 5"
+   ],
+   "correta": 1,
+   "explicacao": "1) Uma única solução real (raiz dupla) acontece quando Δ = 0. 2) Δ = b² − 4ac = (−10)² − 4 · 1 · k = 100 − 4k. 3) 100 − 4k = 0 → 4k = 100 → k = 25. 4) Com Δ = 0, a raiz é −b/(2a) = 10/2 = 5. Conferência: x² − 10x + 25 = (x − 5)², que só zera em x = 5. Erros que levam aos distratores: 100 é o b² (esqueceu de dividir por 4); 50 vem de dividir 100 por 2; 10 é o próprio b sem sinal, tomado como k; raiz 10 resulta de esquecer o 2 do denominador 2a. Atalho: x² − 10x + k vira quadrado perfeito quando k é o quadrado da metade de 10, isto é, 5² = 25."
+  },
+  {
+   "id": "m07-q25",
+   "sub": "fórmula de Bhaskara",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um estagiário da Secretaria de Obras precisou resolver a equação 2x² − 11x + 5 = 0. A diferença entre a maior e a menor raiz dessa equação é",
+   "alternativas": [
+    "4,5",
+    "2,25",
+    "2,5",
+    "5,5",
+    "9"
+   ],
+   "correta": 0,
+   "explicacao": "1) Coeficientes: a = 2, b = −11, c = 5. 2) Δ = b² − 4ac = 121 − 40 = 81, e √Δ = 9. 3) Bhaskara: x = (11 ± 9)/4. 4) Raízes: 20/4 = 5 e 2/4 = 0,5. 5) Diferença: 5 − 0,5 = 4,5. Como uma raiz é fracionária, procurar dois inteiros por soma e produto não funciona; aqui Bhaskara é o caminho. Erros que levam aos distratores: 5,5 é a soma das raízes (−b/a = 11/2), e não a diferença; 2,5 é o produto das raízes (c/a = 5/2); 9 aparece quando se divide por 2 em vez de 2a = 4, obtendo 10 e 1; 2,25 vem de dividir √Δ por 2a (9/4), que é a metade da diferença. Atalho para conferir: a diferença entre as raízes é √Δ/a = 9/2 = 4,5."
+  },
+  {
+   "id": "m07-q26",
+   "sub": "soma e produto com a ≠ 1",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O número x de equipes de tapa-buraco que a prefeitura colocou na rua satisfaz 3x² − 27x + 60 = 0. Sabe-se que o número de equipes é par e que cada equipe tem 3 trabalhadores a mais do que o número de equipes. O total de trabalhadores nessas equipes é",
+   "alternativas": [
+    "20",
+    "28",
+    "35",
+    "40",
+    "60"
+   ],
+   "correta": 1,
+   "explicacao": "1) Divida a equação por 3 (a ≠ 1): x² − 9x + 20 = 0. 2) Procure dois números de soma 9 e produto 20: 4 e 5. 3) O número de equipes é par, então x = 4 (o 5 é descartado pela condição do enunciado). 4) Cada equipe tem x + 3 = 7 trabalhadores. 5) Total: 4 × 7 = 28. Erros que levam aos distratores: 40 usa a raiz descartada (5 equipes de 8); 35 mistura as raízes (5 × 7); 20 é o produto das raízes, confundido com a resposta; 60 é o termo independente sem dividir por 3, tomado como produto das raízes e como resposta. Lembre: antes de usar soma e produto, deixe a = 1; e, com duas raízes positivas, uma frase do enunciado decide qual serve."
+  },
+  {
+   "id": "m07-q27",
+   "sub": "sinais das raízes",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A variação x, em centímetros, do nível de água de um reservatório municipal em um dia satisfaz x² + 3x − 40 = 0. Valor positivo indica que o nível subiu; negativo, que desceu. Sabendo que nesse dia o nível desceu, é correto afirmar que ele",
+   "alternativas": [
+    "desceu 3 cm",
+    "desceu 5 cm",
+    "subiu 5 cm",
+    "subiu 8 cm",
+    "desceu 8 cm"
+   ],
+   "correta": 4,
+   "explicacao": "1) Procure dois números de produto −40 e soma −3. 2) Produto negativo: as raízes têm sinais contrários. 3) Pares de produto 40 com diferença 3: 5 e 8. Para a soma dar −3, o maior em módulo é negativo: 5 e −8. Conferência: 5 + (−8) = −3 e 5 × (−8) = −40. 4) O nível desceu, então vale a raiz negativa: x = −8, ou seja, desceu 8 cm. Aqui a raiz negativa é a que tem significado; não a descarte automaticamente. Erros que levam aos distratores: subiu 5 cm é a raiz positiva, que contraria o enunciado; desceu 5 cm e subiu 8 cm trocam os sinais (soma +3, erro comum de não inverter o sinal de b); desceu 3 cm toma o próprio b como resposta."
+  },
+  {
+   "id": "m07-q28",
+   "sub": "calçada de largura x em volta",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Uma praça retangular de 20 m por 12 m será contornada por uma calçada de largura constante x, construída do lado de fora da praça. Pelo projeto, a área ocupada só pela calçada será de 68 m². A largura da calçada será de",
+   "alternativas": [
+    "2,5 m",
+    "2,0 m",
+    "1,5 m",
+    "1,0 m",
+    "0,5 m"
+   ],
+   "correta": 3,
+   "explicacao": "1) A calçada acrescenta x de cada lado, então as medidas externas são (20 + 2x) e (12 + 2x). 2) Área da calçada = área externa − área da praça: (20 + 2x)(12 + 2x) − 240 = 68. 3) Desenvolvendo: 240 + 64x + 4x² − 240 = 68 → 4x² + 64x − 68 = 0 → x² + 16x − 17 = 0. 4) Soma −16 e produto −17: raízes 1 e −17; largura não é negativa, logo x = 1 m. Teste rápido pelas alternativas: com 1 m, o retângulo externo é 22 × 14 = 308 m² e 308 − 240 = 68 m². Distratores: 2,0 m vem de somar x uma vez só em cada dimensão, (20 + x)(12 + x) − 240 = 68, o erro clássico da faixa em volta; 0,5 m, 1,5 m e 2,5 m são valores vizinhos que não fecham o teste (dão 33 m², 105 m² e 185 m²)."
+  },
+  {
+   "id": "m07-q29",
+   "sub": "despesa dividida com desistentes",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um grupo de servidores da prefeitura combinou dividir igualmente R$ 1.800,00, valor de um curso de atualização em fiscalização de obras. Às vésperas da inscrição, 3 servidores desistiram, e a mesma despesa foi dividida igualmente entre os que ficaram, o que aumentou em R$ 50,00 a parte de cada um. Cada servidor que fez o curso pagou",
+   "alternativas": [
+    "R$ 200,00",
+    "R$ 150,00",
+    "R$ 180,00",
+    "R$ 225,00",
+    "R$ 250,00"
+   ],
+   "correta": 0,
+   "explicacao": "1) Seja x o número inicial de servidores. Parte prevista: 1.800/x; parte final: 1.800/(x − 3). 2) Diferença: 1.800/(x − 3) − 1.800/x = 50. 3) Multiplique tudo por x(x − 3): 1.800x − 1.800(x − 3) = 50x(x − 3) → 5.400 = 50x(x − 3) → x(x − 3) = 108. 4) Dois números com diferença 3 e produto 108: 9 × 12, então x = 12 (−9 é descartado). 5) Ficaram 9 servidores, e cada um pagou 1.800/9 = R$ 200,00. Conferência: a parte prevista era 1.800/12 = 150, e 200 − 150 = 50. Erros que levam aos distratores: R$ 150,00 é a parte prevista antes das desistências; R$ 250,00 soma os 50 duas vezes; R$ 180,00 divide por 10 e R$ 225,00 por 8, contas de quem erra o número de pessoas que ficaram. Atalho: teste as alternativas — só 200 dá 1.800/200 = 9 pessoas e 1.800/12 = 150 = 200 − 50."
+  },
+  {
+   "id": "m07-q30",
+   "sub": "Pitágoras com lados em função de x",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma escora inclinada sustenta um muro de arrimo e forma, com o muro e o chão, um triângulo retângulo. Os catetos medem x e x + 14 decímetros, e a escora, que é a hipotenusa, mede x + 16 decímetros. O comprimento da escora é",
+   "alternativas": [
+    "10 dm",
+    "24 dm",
+    "25 dm",
+    "26 dm",
+    "34 dm"
+   ],
+   "correta": 3,
+   "explicacao": "1) Pitágoras: x² + (x + 14)² = (x + 16)². 2) Desenvolva: x² + x² + 28x + 196 = x² + 32x + 256. 3) Arrume: x² − 4x − 60 = 0. 4) Soma 4 e produto −60: raízes 10 e −6; medida não é negativa, então x = 10. 5) Lados: 10, 24 e 26 dm (o terno 5-12-13 multiplicado por 2). A escora (hipotenusa) mede 10 + 16 = 26 dm. Conferência: 100 + 576 = 676 = 26². Erros que levam aos distratores: 10 dm é o x, o menor cateto; 24 dm é o outro cateto; 34 dm soma os catetos; 25 dm é a hipotenusa do terno vizinho 7-24-25, de quem chuta pelo cateto 24. Alternativa rápida: teste as opções como hipotenusa h; os catetos seriam h − 16 e h − 2, e só h = 26 fecha (10² + 24² = 26²)."
+  },
+  {
+   "id": "m07-q31",
+   "sub": "número somado ao seu quadrado",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "O número de fiscais de uma operação de vistoria, somado ao quadrado desse mesmo número, resulta em 110. Quantos fiscais participaram da operação?",
+   "alternativas": [
+    "9",
+    "10",
+    "11",
+    "12",
+    "55"
+   ],
+   "correta": 1,
+   "explicacao": "1) Seja x o número de fiscais: x² + x = 110. 2) Coloque x em evidência: x · (x + 1) = 110, ou seja, dois números consecutivos cujo produto é 110. 3) A raiz de 110 fica perto de 10,5; testando: 10 × 11 = 110. 4) Logo x = 10 (a outra raiz da equação, −11, é descartada porque quantidade de pessoas não é negativa). Conferência: 10² + 10 = 100 + 10 = 110. Erros que levam aos distratores: 11 é o fator maior do produto (x + 1), não o número de fiscais; 55 é a metade de 110, de quem trata x² como 2x; 9 e 12 são vizinhos que não fecham (9² + 9 = 90 e 12² + 12 = 156)."
+  },
+  {
+   "id": "m07-q32",
+   "sub": "descarte da raiz negativa",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Num laudo de vistoria, consta que o quadrado da idade de uma ponte, em anos, menos o quíntuplo dessa idade, é igual a 150. A idade da ponte é de",
+   "alternativas": [
+    "5 anos",
+    "10 anos",
+    "12 anos",
+    "15 anos",
+    "30 anos"
+   ],
+   "correta": 3,
+   "explicacao": "1) Seja x a idade: x² − 5x = 150, ou x² − 5x − 150 = 0. 2) Produto −150: raízes de sinais contrários. Soma +5: a positiva é a maior em módulo. 3) Dois números com produto 150 e diferença 5: 10 e 15. Com os sinais: 15 e −10. 4) Idade não é negativa: x = 15 anos. Conferência: 15² − 5 × 15 = 225 − 75 = 150. Erros que levam aos distratores: 10 anos é o módulo da raiz negativa, de quem erra o sinal (soma −5 em vez de +5); 30 anos vem de dividir 150 pelo 5 e trocar a equação por 5x = 150; 12 anos é a raiz de 150 arredondada, ignorando o termo 5x; 5 anos é o próprio coeficiente. Regra: com produto negativo, a raiz positiva é a de maior módulo quando a soma (−b/a) é positiva."
+  },
+  {
+   "id": "m07-q33",
+   "sub": "duas arrumações e raiz descartável",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "No depósito da Secretaria de Trânsito, os cones de sinalização estão arrumados em x fileiras, cada uma com x + 3 cones. Se fossem arrumados em fileiras de 18 cones cada, ocupariam 2 fileiras a menos do que hoje, sem sobrar cone. Sabe-se que há mais de 50 cones no depósito. O número total de cones é",
+   "alternativas": [
+    "216",
+    "198",
+    "180",
+    "144",
+    "18"
+   ],
+   "correta": 2,
+   "explicacao": "1) Total hoje: x(x + 3). Na outra arrumação: 18(x − 2). Os totais são iguais: x² + 3x = 18x − 36. 2) Arrume: x² − 15x + 36 = 0. 3) Soma 15 e produto 36: raízes 3 e 12. As duas são positivas, então é a condição do enunciado que decide. 4) Com x = 3: 3 × 6 = 18 cones (menos de 50, descartado). Com x = 12: 12 × 15 = 180 cones, e 18 × 10 = 180 confere. Resposta: 180. Erros que levam aos distratores: 18 é o total da raiz descartada; 198 usa 18 × 11, isto é, x − 1 fileiras em vez de x − 2; 216 é 18 × 12, aplicando 18 por fileira às x fileiras atuais; 144 é 12 × 12, esquecendo o \"+ 3\" por fileira. Hábito: com duas raízes positivas, teste as duas na frase do enunciado."
+  },
+  {
+   "id": "m07-q34",
+   "sub": "soma e produto conhecidos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma força-tarefa reuniu 26 agentes, entre fiscais de obras e fiscais de posturas. Cada fiscal de obras fez uma reunião com cada fiscal de posturas, num total de 133 reuniões. A diferença entre as quantidades de fiscais dos dois tipos é",
+   "alternativas": [
+    "7",
+    "10",
+    "19",
+    "26",
+    "12"
+   ],
+   "correta": 4,
+   "explicacao": "1) Sejam A e B as quantidades: A + B = 26 e A · B = 133 (cada um de um grupo com cada um do outro). 2) Isso equivale a x² − 26x + 133 = 0, mas é mais rápido procurar o par: 133 = 7 × 19, e 7 + 19 = 26. 3) Confirme que não há outro par: com soma fixa, os números próximos de 13 dão produto bem maior (13 × 13 = 169; 10 × 16 = 160); afastando, o produto cai até 133 em 7 e 19. 4) Diferença: 19 − 7 = 12. Erros que levam aos distratores: 7 e 19 são as próprias quantidades, não a diferença pedida; 26 é a soma, já dada; 10 é um valor vizinho, sem conta que o justifique (filtra quem chuta). Hábito: releia a última linha — a pergunta é a diferença."
+  },
+  {
+   "id": "m07-q35",
+   "sub": "cada par conta uma vez",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na abertura de uma reunião técnica, cada engenheiro da prefeitura cumprimentou cada um dos outros com um único aperto de mão. Foram 78 apertos de mão ao todo. Quantos engenheiros participaram da reunião?",
+   "alternativas": [
+    "39",
+    "26",
+    "13",
+    "12",
+    "9"
+   ],
+   "correta": 2,
+   "explicacao": "1) Cada aperto de mão envolve duas pessoas e conta uma vez só (A com B é o mesmo que B com A). Com n engenheiros, o total é n(n − 1)/2. 2) n(n − 1)/2 = 78 → n(n − 1) = 156. 3) Dois consecutivos de produto 156: a raiz de 156 está entre 12 e 13; 13 × 12 = 156. Logo n = 13. Conferência: 13 × 12 ÷ 2 = 78. Diferença para o molde mais comum: quando cada um envia algo a cada outro (mensagem, relatório), o par conta duas vezes e o total é n(n − 1), sem dividir por 2. Erros que levam aos distratores: 9 vem de esquecer o ÷ 2 e procurar n(n − 1) = 78 (dá entre 9 e 10); 12 é o número de pessoas que cada um cumprimentou (n − 1); 39 é 78 ÷ 2; 26 é 78 ÷ 3."
+  },
+  {
+   "id": "m07-q36",
+   "sub": "área do retângulo e pergunta deslocada",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um terreno retangular da prefeitura tem 432 m² de área, e a frente é 6 m menor do que a lateral. Para cercar todo o terreno, será usada tela que custa R$ 15,00 o metro linear. O custo da tela será de",
+   "alternativas": [
+    "R$ 1.260,00",
+    "R$ 630,00",
+    "R$ 1.290,00",
+    "R$ 1.440,00",
+    "R$ 6.480,00"
+   ],
+   "correta": 0,
+   "explicacao": "1) Frente x e lateral x + 6: x(x + 6) = 432. 2) Dois números com diferença 6 e produto 432: a raiz de 432 fica perto de 21, então teste em volta: 18 × 24 = 432. Frente 18 m, lateral 24 m. 3) Perímetro: 2 × (18 + 24) = 84 m. 4) Custo: 84 × 15 = R$ 1.260,00. Erros que levam aos distratores: R$ 630,00 usa só a meia volta (18 + 24 = 42 m); R$ 1.440,00 usa o par 12 × 36, que tem produto 432 mas diferença 24, e não 6; R$ 1.290,00 usa 16 × 27, outro par de produto 432 com a diferença errada; R$ 6.480,00 multiplica a área pelo preço do metro linear. Hábito: o par de fatores precisa respeitar a diferença dada, e o perímetro conta cada lado duas vezes."
+  },
+  {
+   "id": "m07-q37",
+   "sub": "incompleta em problema de volume",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um reservatório de uma escola municipal tem forma de bloco retangular com base quadrada de lado x metros e altura de 2 m. Sua capacidade é de 72 m³. A área lateral desse reservatório, formada pelas quatro paredes, é",
+   "alternativas": [
+    "144 m²",
+    "72 m²",
+    "48 m²",
+    "36 m²",
+    "24 m²"
+   ],
+   "correta": 2,
+   "explicacao": "1) Volume = área da base × altura: x² × 2 = 72. 2) Equação incompleta (sem termo em x): x² = 36 → x = 6 ou x = −6; medida positiva, x = 6 m. 3) Cada parede lateral é um retângulo de 6 m por 2 m: 12 m². 4) Quatro paredes: 4 × 12 = 48 m². Erros que levam aos distratores: 36 m² é a área da base (parou no x²); 24 m² soma só duas paredes; 72 m² confunde a área com o volume; 144 m² usa 4 × 36, multiplicando a área da base por 4 em vez das paredes. Hábito: a equação só dá o lado; a pergunta é a área lateral."
+  },
+  {
+   "id": "m07-q38",
+   "sub": "teste de alternativas",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um canteiro retangular de uma praça tem lados que medem x − 4 metros e x + 3 metros, e sua área é de 98 m². O maior lado desse canteiro mede",
+   "alternativas": [
+    "7 m",
+    "11 m",
+    "13 m",
+    "14 m",
+    "21 m"
+   ],
+   "correta": 3,
+   "explicacao": "Caminho rápido: os lados diferem em 7 m e o produto é 98. Pares de 98 com diferença 7: 7 e 14. Então x − 4 = 7 e x + 3 = 14, ou seja, x = 11, e o maior lado mede 14 m. Pela equação: (x − 4)(x + 3) = 98 → x² − x − 12 = 98 → x² − x − 110 = 0 → raízes 11 e −10; com −10 o lado x − 4 ficaria negativo, então x = 11. Teste com outro x vizinho mostra que não fecha: x = 10 dá 6 × 13 = 78; x = 12 dá 8 × 15 = 120. Erros que levam aos distratores: 11 m é o valor de x, não o lado; 7 m é o menor lado; 21 m é a meia volta (7 + 14); 13 m é x + 2, de quem confunde as expressões dos lados."
+  },
+  {
+   "id": "m07-q39",
+   "sub": "vários retângulos: área → perímetro",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "O cadastro da prefeitura traz três lotes retangulares. Lote P: área de 96 m², com lateral 4 m maior do que a frente. Lote Q: área de 150 m², com lateral 5 m maior do que a frente. Lote R: área de 84 m², com lateral 5 m maior do que a frente. A diferença entre o maior e o menor perímetro desses três lotes é",
+   "alternativas": [
+    "2 m",
+    "6 m",
+    "10 m",
+    "24 m",
+    "12 m"
+   ],
+   "correta": 4,
+   "explicacao": "Resolva cada lote como x(x + k) = área, procurando dois números com a diferença dada. 1) Lote P: diferença 4, produto 96 → 8 × 12; perímetro 2 × 20 = 40 m. 2) Lote Q: diferença 5, produto 150 → 10 × 15; perímetro 2 × 25 = 50 m. 3) Lote R: diferença 5, produto 84 → 7 × 12; perímetro 2 × 19 = 38 m. 4) Maior perímetro: 50 m (Q); menor: 38 m (R). Diferença: 50 − 38 = 12 m. Erros que levam aos distratores: 6 m usa as meias voltas (25 − 19), esquecendo que o perímetro dobra cada soma; 10 m compara Q com P, de quem esquece o lote R ou erra o par de fatores dele; 2 m compara P e R, os dois menores; 24 m dobra de novo a diferença já correta, como se ainda faltasse multiplicar por 2. Atenção: o lote de menor área não é, necessariamente, o de menor perímetro; aqui coincidiu ser R, mas confira sempre."
+  },
+  {
+   "id": "m07-q40",
+   "sub": "segunda pergunta sobre o resultado",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Num mês, cada secretaria municipal enviou um relatório a cada uma das outras secretarias, num total de 240 relatórios. Se houvesse 2 secretarias a mais, com a mesma regra de envio, quantos relatórios a mais seriam enviados nesse mês?",
+   "alternativas": [
+    "306",
+    "272",
+    "66",
+    "34",
+    "32"
+   ],
+   "correta": 2,
+   "explicacao": "1) Com n secretarias, cada uma envia n − 1 relatórios: total n(n − 1) = 240 (aqui o envio tem sentido, então A para B e B para A contam separado). 2) Dois consecutivos de produto 240: 16 × 15. Logo n = 16. 3) Com 2 a mais, n = 18: 18 × 17 = 306 relatórios. 4) A mais: 306 − 240 = 66. Erros que levam aos distratores: 306 é o novo total, não o acréscimo pedido; 272 é 17 × 16, de quem soma só 1 secretaria; 32 é 272 − 240, o acréscimo com 1 secretaria a mais; 34 conta só os relatórios enviados pelas 2 novas secretarias (2 × 17), esquecendo os que as antigas passam a enviar a elas. Conferência pelo raciocínio direto: as 2 novas enviam 17 cada (34) e as 16 antigas enviam 2 a mais cada (32); 34 + 32 = 66."
+  }
+ ]
+}

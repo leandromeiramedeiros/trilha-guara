@@ -1,0 +1,743 @@
+{
+ "id": "ce01",
+ "materia": "ce",
+ "titulo": "Canteiro de obras e locação",
+ "resumo": [
+  "Instalação sanitária do canteiro (NR-18, item 18.5.3): <b>1 conjunto</b> (lavatório + bacia sifonada + mictório) para cada <b>20</b> trabalhadores ou fração e <b>1 chuveiro</b> para cada <b>10</b> ou fração.",
+  "O deslocamento do posto de trabalho até a instalação sanitária mais próxima é de, <b>no máximo, 150 m</b> (NR-18, item 18.5.5).",
+  "Água potável, filtrada e fresca: <b>1 bebedouro para cada 25</b> trabalhadores ou fração, a no máximo <b>100 m na horizontal e 15 m na vertical</b>; copo coletivo é vedado (NR-18, itens 18.5.6 e 18.5.6.1).",
+  "Frente de trabalho (área móvel e temporária): bacia + lavatório para cada <b>20</b> ou fração, podendo ser banheiro químico, e local para refeição protegido das intempéries (NR-18, item 18.5.7).",
+  "\"Ou fração\" significa <b>arredondar para cima</b>: 45 trabalhadores pedem 3 conjuntos sanitários, 5 chuveiros e 2 bebedouros.",
+  "Tapume: obrigatório, com <b>altura mínima de 2 m</b> (NR-18, item 18.16.18). Área de tapume = comprimento × altura. A redação antiga pedia 2,20 m.",
+  "Obra no alinhamento do logradouro com <b>mais de 2 pavimentos</b> a partir do meio-fio: galeria sobre o passeio ou outra proteção, conforme projeto de profissional legalmente habilitado (NR-18, item 18.16.19).",
+  "Área de vivência (NR-18, item 18.5.1): instalação sanitária, vestiário, local para refeição e alojamento, se houver alojado. Alojamento pela NR-24 (item 24.7.3): máximo de <b>8 por quarto</b>, <b>3,00 m² por cama</b> simples ou <b>4,50 m² por beliche</b>.",
+  "Canteiro pode ser <b>restrito, amplo ou longo e estreito</b>. Cimento em sacos: local seco, sobre estrado, pilhas baixas (regra usual: até <b>10 sacos</b>), afastadas do chão e das paredes, e consumo na ordem de chegada.",
+  "Locação: <b>tabeira</b> (gabarito contínuo, para muitos elementos) ou <b>cavaletes</b> (obra pequena). Esquadro pelo triângulo <b>3-4-5</b> e pelas diagonais iguais; níveis partem do <b>RN</b>."
+ ],
+ "normas": [
+  "NR-18 – Segurança e Saúde no Trabalho na Indústria da Construção (redação da Portaria SEPRT nº 3.733/2020, com alterações até a Portaria MTE nº 836/2026)",
+  "NR-24 – Condições Sanitárias e de Conforto nos Locais de Trabalho (redação da Portaria SEPRT nº 1.066/2019, com alterações até 2026)",
+  "ABNT NBR 12284:1991 – Áreas de vivência em canteiros de obras (norma antiga; na prova valem os números da NR-18 vigente)",
+  "DNIT 050/2004-EM – Cimento Portland: recebimento e aceitação (armazenamento de sacos)"
+ ],
+ "licoes": [
+  {
+   "id": "ce01-l1",
+   "titulo": "Áreas de vivência: os números da NR-18",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "45 operários, 1 bebedouro: pode?",
+     "html": "<p>Não pode. A NR-18 dimensiona a área de vivência por <b>grupo de trabalhadores ou fração</b>. Sobrou gente fora do grupo completo? Entra mais uma unidade.</p><table><thead><tr><th>Item</th><th>1 para cada</th><th>NR-18</th></tr></thead><tbody><tr><td>Chuveiro</td><td><b>10</b></td><td>18.5.3</td></tr><tr><td>Conjunto sanitário (lavatório + bacia + mictório)</td><td><b>20</b></td><td>18.5.3</td></tr><tr><td>Bebedouro</td><td><b>25</b></td><td>18.5.6</td></tr></tbody></table><div class=\"callout\"><b>\"Ou fração\"</b> = arredonde sempre para cima. Com 45 trabalhadores, 1 bebedouro atende só 25: são 2.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Dimensionando para 45 trabalhadores",
+     "enunciado": "Um canteiro tem 45 trabalhadores. Pela NR-18, quantos conjuntos sanitários, chuveiros e bebedouros são exigidos, no mínimo?",
+     "passos": [
+      "<b>Conjuntos sanitários</b>, 1 para cada 20: 45 ÷ 20 dá 2 grupos completos e sobram 5 pessoas. Sobra é fração, pede mais um: <b>3 conjuntos</b>.",
+      "<b>Chuveiros</b>, 1 para cada 10: 45 ÷ 10 dá 4 grupos e sobram 5 pessoas. Mais um: <b>5 chuveiros</b>.",
+      "<b>Bebedouros</b>, 1 para cada 25: 45 ÷ 25 dá 1 grupo e sobram 20 pessoas. Mais um: <b>2 bebedouros</b>."
+     ],
+     "resposta": "<b>3 conjuntos sanitários, 5 chuveiros e 2 bebedouros.</b> Checagem: 2 conjuntos atenderiam só 40 pessoas; faltariam 5."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um canteiro tem 110 trabalhadores. Pela NR-18, o número mínimo de bebedouros é:",
+     "alternativas": [
+      "4",
+      "5",
+      "6",
+      "11"
+     ],
+     "correta": 1,
+     "explicacao": "Bebedouro: 1 para cada 25 ou fração. 4 × 25 = 100 e sobram 10 pessoas, então são 5. Quem marca 4 arredondou para baixo; 6 usou o grupo de 20 do conjunto sanitário; 11 usou o grupo de 10 do chuveiro."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Até onde o trabalhador pode andar",
+     "html": "<p>A NR-18 também limita o <b>deslocamento</b> a partir do posto de trabalho.</p><svg viewBox=\"0 0 320 112\"><text x=\"4\" y=\"14\" font-size=\"12\" fill=\"currentColor\">Posto de trabalho até o sanitário</text><line x1=\"4\" y1=\"26\" x2=\"304\" y2=\"26\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"/><text x=\"304\" y=\"44\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">máx. 150 m</text><text x=\"4\" y=\"66\" font-size=\"12\" fill=\"currentColor\">Posto de trabalho até a água</text><line x1=\"4\" y1=\"80\" x2=\"204\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"/><line x1=\"204\" y1=\"82\" x2=\"204\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"/><text x=\"204\" y=\"98\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">máx. 100 m na horizontal</text><text x=\"212\" y=\"68\" font-size=\"13\" fill=\"currentColor\">15 m na vertical</text></svg><ul><li><b>Sanitário</b>: no máximo 150 m (item 18.5.5).</li><li><b>Água</b>: no máximo 100 m no plano horizontal e 15 m no vertical (item 18.5.6.1).</li></ul><p>Não dá para pôr bebedouro nesse limite? A empresa leva água potável ao posto em recipiente portátil hermético (item 18.5.6.2).</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Segundo a NR-18, o deslocamento do trabalhador do seu posto de trabalho até a instalação sanitária mais próxima deve ser de, no máximo:",
+     "alternativas": [
+      "150 m",
+      "100 m",
+      "50 m",
+      "15 m"
+     ],
+     "correta": 0,
+     "explicacao": "São 150 m (item 18.5.5). Os outros valores existem, mas respondem a outras perguntas: 100 m e 15 m são os limites horizontal e vertical até o bebedouro; 50 m é a distância máxima entre dormitório e sanitário no alojamento (NR-24)."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Frente de trabalho não é canteiro",
+     "html": "<p><b>Canteiro</b>: área de trabalho <b>fixa</b> e temporária. <b>Frente de trabalho</b>: área <b>móvel</b> e temporária, como a equipe de recapeamento que avança pela rua.</p><table><thead><tr><th></th><th>Canteiro (18.5.3)</th><th>Frente (18.5.7)</th></tr></thead><tbody><tr><td>Sanitário</td><td>lavatório + bacia + mictório, 1 para 20</td><td>bacia + lavatório, 1 para 20; pode ser banheiro químico</td></tr><tr><td>Chuveiro</td><td>1 para 10</td><td>não consta do item</td></tr><tr><td>Refeição</td><td>local para refeição</td><td>local protegido das intempéries</td></tr></tbody></table><p>Na frente, vale convênio formal com estabelecimento próximo (18.5.7.1).</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma frente de trabalho de pavimentação tem 50 trabalhadores e usa banheiros químicos. Pela NR-18, o número mínimo de instalações sanitárias (bacia e lavatório) é:",
+     "alternativas": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "correta": 1,
+     "explicacao": "Na frente de trabalho, 1 instalação para cada 20 ou fração (item 18.5.7): 2 × 20 = 40 e sobram 10, então são 3. Quem marca 2 arredondou para baixo ou usou o 25 do bebedouro; 5 usou o 10 do chuveiro."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra",
+     "html": "<p>Molde: <i>\"Segundo a NR-18, ... deve ser, no máximo (ou no mínimo), de\"</i>. Um número por questão, e os distratores são vizinhos da própria norma.</p><ul><li><b>Três B em ordem crescente</b>: <b>B</b>anho 10, <b>B</b>anheiro 20, <b>B</b>ebedouro 25.</li><li><b>Distâncias</b>: 150 m até o sanitário; 100 m e 15 m até a água.</li><li><b>Mínimo × máximo</b>: quantidade de aparelhos é mínima; deslocamento é máximo.</li></ul><div class=\"callout\">Já caiu: bebedouros para N trabalhadores, os 150 m até o sanitário e o grupo de 20 por sanitário na frente de trabalho.</div>"
+    }
+   ]
+  },
+  {
+   "id": "ce01-l2",
+   "titulo": "Tapume, galeria e alojamento",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Tapume: 2 m ou 2,20 m?",
+     "html": "<p>Quem estudou por apostila antiga marca 2,20 m e erra. Na NR-18 vigente (item 18.16.18), o tapume é obrigatório em toda atividade da construção, com <b>altura mínima de 2 m</b>, para impedir o acesso de pessoas estranhas.</p><svg viewBox=\"0 0 320 120\"><line x1=\"10\" y1=\"96\" x2=\"310\" y2=\"96\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"30\" y=\"36\" width=\"200\" height=\"60\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"70\" y1=\"36\" x2=\"70\" y2=\"96\" stroke=\"currentColor\" fill=\"none\"/><line x1=\"110\" y1=\"36\" x2=\"110\" y2=\"96\" stroke=\"currentColor\" fill=\"none\"/><line x1=\"150\" y1=\"36\" x2=\"150\" y2=\"96\" stroke=\"currentColor\" fill=\"none\"/><line x1=\"190\" y1=\"36\" x2=\"190\" y2=\"96\" stroke=\"currentColor\" fill=\"none\"/><line x1=\"246\" y1=\"36\" x2=\"246\" y2=\"96\" stroke=\"currentColor\" fill=\"none\"/><line x1=\"240\" y1=\"36\" x2=\"252\" y2=\"36\" stroke=\"currentColor\" fill=\"none\"/><line x1=\"240\" y1=\"96\" x2=\"252\" y2=\"96\" stroke=\"currentColor\" fill=\"none\"/><text x=\"256\" y=\"70\" font-size=\"13\" fill=\"currentColor\">mín. 2 m</text><text x=\"130\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">tapume</text><text x=\"130\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">comprimento da frente</text></svg><table><thead><tr><th></th><th>Redação antiga</th><th>Vigente</th></tr></thead><tbody><tr><td>Altura mínima do tapume</td><td>2,20 m</td><td><b>2 m</b></td></tr></tbody></table>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Área de tapume",
+     "enunciado": "Um terreno tem 35 m de frente para a rua. A frente será fechada com tapume na altura mínima da NR-18. Qual é a área de tapume?",
+     "passos": [
+      "Altura mínima pela NR-18 vigente: <b>2 m</b> (item 18.16.18).",
+      "Comprimento a fechar: a frente do terreno, <b>35 m</b>.",
+      "Área = comprimento × altura = 35 × 2 = <b>70 m²</b>."
+     ],
+     "resposta": "<b>70 m²</b>. Quem usa a altura antiga de 2,20 m chega a 77 m², que costuma estar entre as alternativas."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um terreno de esquina tem testadas de 20 m e 30 m, que serão fechadas com tapume na altura mínima da NR-18. A área de tapume é:",
+     "alternativas": [
+      "100 m²",
+      "110 m²",
+      "125 m²",
+      "150 m²"
+     ],
+     "correta": 0,
+     "explicacao": "Some as testadas: 20 + 30 = 50 m. Área = 50 × 2 = 100 m². O valor 110 m² vem da altura antiga de 2,20 m; 125 m² e 150 m² usam alturas de 2,5 m e 3 m, que não são da norma."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Galeria sobre o passeio",
+     "html": "<p>Obra <b>no alinhamento do logradouro</b> com <b>mais de 2 pavimentos</b> a partir do nível do meio-fio: galeria sobre o passeio ou outra proteção para pedestres e trabalhadores, conforme projeto de profissional legalmente habilitado (NR-18, item 18.16.19).</p><svg viewBox=\"0 0 320 150\"><rect x=\"20\" y=\"12\" width=\"90\" height=\"108\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"20\" y1=\"48\" x2=\"110\" y2=\"48\" stroke=\"currentColor\" fill=\"none\"/><line x1=\"20\" y1=\"84\" x2=\"110\" y2=\"84\" stroke=\"currentColor\" fill=\"none\"/><text x=\"65\" y=\"36\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">obra</text><line x1=\"0\" y1=\"120\" x2=\"200\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"200,120 200,128 320,128\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"110\" y1=\"84\" x2=\"190\" y2=\"84\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"/><line x1=\"190\" y1=\"84\" x2=\"190\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"190\" y1=\"84\" x2=\"204\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"150\" cy=\"98\" r=\"4\" stroke=\"currentColor\" fill=\"currentColor\"/><line x1=\"150\" y1=\"102\" x2=\"150\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"150\" y=\"76\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">galeria</text><text x=\"150\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">passeio</text><text x=\"262\" y=\"144\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">rua</text><text x=\"118\" y=\"26\" font-size=\"12\" fill=\"currentColor\">mais de 2 pavimentos,</text><text x=\"118\" y=\"42\" font-size=\"12\" fill=\"currentColor\">no alinhamento</text></svg><div class=\"callout\">A redação antiga fixava altura interna livre de 3,00 m. O texto vigente <b>não traz esse número</b>. Serviço sobre o passeio segue o código de obras municipal e a legislação de trânsito (item 18.16.20).</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Pela NR-18 vigente, a galeria sobre o passeio (ou outra medida de proteção) é exigida em obra executada no alinhamento do logradouro quando ela tem:",
+     "alternativas": [
+      "qualquer número de pavimentos",
+      "mais de 2 pavimentos a partir do nível do meio-fio",
+      "mais de 4 pavimentos a partir do nível do meio-fio",
+      "altura igual ou superior a 24 m"
+     ],
+     "correta": 1,
+     "explicacao": "Item 18.16.19: mais de 2 pavimentos a partir do nível do meio-fio, no alinhamento do logradouro. Tapume é que vale para qualquer obra. Os 24 m são outro gatilho da NR-18: a altura a partir da qual a obra precisa de elevador de passageiros."
+    },
+    {
+     "t": "conceito",
+     "titulo": "O que entra na área de vivência",
+     "html": "<p>NR-18, item 18.5.1: <b>instalação sanitária, vestiário, local para refeição</b> e, se houver trabalhador alojado, <b>alojamento</b>. O detalhe do dimensionamento vem da NR-24.</p><table><thead><tr><th>Alojamento (NR-24, 24.7)</th><th>Valor</th></tr></thead><tbody><tr><td>Trabalhadores por quarto</td><td>máx. <b>8</b></td></tr><tr><td>Área por cama simples</td><td>mín. <b>3,00 m²</b></td></tr><tr><td>Área por beliche</td><td>mín. <b>4,50 m²</b></td></tr><tr><td>Camas na mesma vertical</td><td>máx. 2</td></tr><tr><td>Sanitário com chuveiro</td><td>1 para 10 alojados</td></tr></tbody></table><p>As áreas já incluem circulação e armário.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um quarto de alojamento recebe 8 trabalhadores em 4 beliches. Pela NR-24, a área mínima desse quarto é:",
+     "alternativas": [
+      "36 m²",
+      "24 m²",
+      "18 m²",
+      "12 m²"
+     ],
+     "correta": 2,
+     "explicacao": "A área é por beliche, não por pessoa: 4 × 4,50 = 18 m². O valor 36 m² aplica 4,50 m² a cada um dos 8 trabalhadores; 24 m² usa os 3,00 m² da cama simples para 8 pessoas; 12 m² usa 3,00 m² por beliche."
+    },
+    {
+     "t": "dica",
+     "titulo": "Olho na versão e na fonte do número",
+     "html": "<ul><li><b>NR-18 vigente</b>: tapume de 2 m. Os 2,20 m do tapume e os 3,00 m da galeria são da redação antiga e seguem aparecendo como distrator.</li><li><b>Lei municipal</b>: se o enunciado citar o código de obras do município, responda com o valor da lei local, não com o da NR-18.</li><li><b>Conta de área</b>: tapume = comprimento × altura mínima. Some todas as testadas antes de multiplicar.</li></ul><div class=\"callout\">Uma questão de tapume e galeria foi anulada em prova de 2024. Sinal de alerta: confira sempre qual norma o enunciado cita.</div>"
+    }
+   ]
+  },
+  {
+   "id": "ce01-l3",
+   "titulo": "Locação da obra e organização do canteiro",
+   "min": 6,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "A obra que nasceu torta",
+     "html": "<p>Erro de locação não aparece no dia: aparece quando a parede não fecha com o vizinho. <b>Locar</b> é transferir a planta para o terreno: recuos, eixos de pilares, fundações e paredes.</p><svg viewBox=\"0 0 320 170\"><rect x=\"30\" y=\"24\" width=\"260\" height=\"126\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"/><rect x=\"72\" y=\"52\" width=\"176\" height=\"70\" stroke=\"currentColor\" stroke-width=\"1\" fill=\"none\"/><line x1=\"130\" y1=\"24\" x2=\"130\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"1\" fill=\"none\"/><line x1=\"30\" y1=\"86\" x2=\"290\" y2=\"86\" stroke=\"currentColor\" stroke-width=\"1\" fill=\"none\"/><circle cx=\"130\" cy=\"86\" r=\"5\" stroke=\"currentColor\" fill=\"currentColor\"/><circle cx=\"130\" cy=\"24\" r=\"3\" stroke=\"currentColor\" fill=\"currentColor\"/><circle cx=\"130\" cy=\"150\" r=\"3\" stroke=\"currentColor\" fill=\"currentColor\"/><circle cx=\"30\" cy=\"86\" r=\"3\" stroke=\"currentColor\" fill=\"currentColor\"/><circle cx=\"290\" cy=\"86\" r=\"3\" stroke=\"currentColor\" fill=\"currentColor\"/><text x=\"160\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">gabarito (tabeira)</text><text x=\"190\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">futura construção</text><text x=\"140\" y=\"78\" font-size=\"12\" fill=\"currentColor\">centro do pilar</text><text x=\"160\" y=\"166\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">prego + linha em cada eixo</text></svg><table><thead><tr><th>Cavaletes</th><th>Tabeira (tábua corrida)</th></tr></thead><tbody><tr><td>Isolados; obra pequena, poucos elementos; saem do lugar com facilidade</td><td>Gabarito contínuo em volta da obra, nivelado e em esquadro; obra com muitos elementos</td></tr></tbody></table>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Do gabarito ao piquete",
+     "html": "<ol><li><b>Referências</b>: alinhamento predial e divisas dão a posição; o <b>RN</b> (referência de nível) dá a altura.</li><li><b>Gabarito</b> nivelado e em esquadro, afastado da futura construção para não atrapalhar a escavação.</li><li><b>Eixos</b> marcados com pregos na tábua, medidos com trena metálica.</li><li><b>Duas linhas</b> esticadas: o cruzamento é o centro do pilar ou da estaca.</li><li><b>Prumo</b> desce o ponto até o chão, onde se crava o <b>piquete</b>.</li></ol><div class=\"callout\">Obra grande ou terreno irregular: a locação é feita com instrumentos topográficos, como teodolito e nível ou estação total.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Conferindo o esquadro: 3-4-5",
+     "enunciado": "Um gabarito retangular mede 6 m por 8 m. Quanto deve medir a diagonal para os cantos estarem a 90°?<svg viewBox=\"0 0 320 130\"><polygon points=\"70,108 190,108 70,18\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"70,96 82,96 82,108\" stroke=\"currentColor\" fill=\"none\"/><text x=\"130\" y=\"124\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">8 m</text><text x=\"40\" y=\"68\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">6 m</text><text x=\"142\" y=\"56\" font-size=\"13\" fill=\"currentColor\">diagonal = ?</text></svg>",
+     "passos": [
+      "Triângulo de lados 3, 4 e 5 tem ângulo reto: 3² + 4² = 9 + 16 = 25 = 5².",
+      "Os lados 6 m e 8 m são o <b>dobro</b> de 3 e 4. O triângulo é o mesmo, ampliado 2 vezes.",
+      "A diagonal é o dobro de 5: <b>10 m</b>.",
+      "Meça as <b>duas diagonais</b>. Retângulo em esquadro tem diagonais iguais; se uma der mais que a outra, o gabarito está torto."
+     ],
+     "resposta": "<b>10 m</b> nas duas diagonais. Checagem: 6² + 8² = 36 + 64 = 100 = 10²."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "No canto do gabarito, o mestre marca 3 m sobre uma tábua e 4 m sobre a outra. Para o canto estar no esquadro, a distância entre as duas marcas deve ser:",
+     "alternativas": [
+      "3,5 m",
+      "5 m",
+      "7 m",
+      "12 m"
+     ],
+     "correta": 1,
+     "explicacao": "Triângulo 3-4-5: com catetos de 3 m e 4 m, a hipotenusa mede 5 m, porque 9 + 16 = 25. O valor 7 m é a soma dos lados, 12 m é o produto e 3,5 m é a média. Se a medida der diferente de 5 m, o canto não está a 90°."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Três tipos de canteiro",
+     "html": "<table><thead><tr><th>Tipo</th><th>Como é</th><th>Onde</th></tr></thead><tbody><tr><td><b>Restrito</b></td><td>obra ocupa todo ou quase todo o terreno</td><td>centros urbanos</td></tr><tr><td><b>Amplo</b></td><td>obra ocupa pequena parte; sobram espaço e acessos</td><td>indústrias, conjuntos habitacionais</td></tr><tr><td><b>Longo e estreito</b></td><td>limitado em uma dimensão; poucos acessos</td><td>rodovias, ferrovias, redes de gás</td></tr></tbody></table><p>Em todos, separe as <b>áreas de vivência</b> das <b>áreas operacionais</b>: escritório, almoxarifado, estoques e centrais de armação, fôrmas e argamassa. O arranjo muda a cada fase da obra e busca o menor transporte de material.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Guardar material sem perder material",
+     "html": "<table><thead><tr><th>Material</th><th>Como estocar</th></tr></thead><tbody><tr><td>Cimento em sacos</td><td>local seco, sobre estrado, pilhas baixas (regra usual: até <b>10 sacos</b>), afastadas do chão e das paredes</td></tr><tr><td>Areia e brita</td><td>baias separadas, isoladas do solo</td></tr><tr><td>Aço</td><td>separado por tipo e bitola, identificado</td></tr><tr><td>Madeira reaproveitada</td><td>empilhar só depois de retirar ou rebater os pregos</td></tr><tr><td>Inflamáveis e tóxicos</td><td>local isolado e sinalizado, acesso só a autorizados</td></tr></tbody></table><p>Regra geral da NR-18 (item 18.16.4): estoque não pode atrapalhar circulação, extintores nem saídas de emergência. As regras do cimento seguem a especificação DNIT 050/2004-EM.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Qual arranjo de estoque de cimento em sacos está correto?",
+     "alternativas": [
+      "Pilhas de 20 sacos direto sobre o piso cimentado do depósito",
+      "Pilhas de 10 sacos encostadas na parede, para travar a pilha",
+      "Pilhas de 10 sacos sobre estrado, afastadas das paredes",
+      "Sacos sob lona no pátio, ao lado da baia de areia"
+     ],
+     "correta": 2,
+     "explicacao": "Cimento estraga com umidade: fica em local seco, sobre estrado, em pilhas baixas (até 10 sacos), afastadas do chão e das paredes. Pilha de 20 sacos esmaga os de baixo; parede e piso passam umidade; pátio e areia úmida também."
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar",
+     "html": "<ul><li><b>Banho 10, Banheiro 20, Bebedouro 25</b>, sempre \"ou fração\": arredonde para cima.</li><li><b>150 m</b> até o sanitário; <b>100 m e 15 m</b> até a água.</li><li><b>Tapume: 2 m</b> (2,20 m é a redação antiga). Área = comprimento × altura.</li><li><b>Galeria</b>: mais de 2 pavimentos, no alinhamento.</li><li><b>Alojamento</b>: 8 por quarto; 3,00 m² por cama; 4,50 m² por beliche.</li><li><b>Cimento</b>: 10 sacos, estrado, longe da parede.</li><li><b>Esquadro</b>: 3-4-5 e diagonais iguais.</li></ul><div class=\"callout\">Prioridade: os números da NR-18 caíram em 5 provas; locação e arranjo do canteiro ainda não caíram, mas estão no edital.</div>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "ce01-f1",
+   "frente": "NR-18: quantos conjuntos sanitários (lavatório, bacia e mictório) o canteiro precisa?",
+   "verso": "1 conjunto para cada grupo de 20 trabalhadores ou fração (item 18.5.3)."
+  },
+  {
+   "id": "ce01-f2",
+   "frente": "NR-18: qual a proporção de chuveiros no canteiro?",
+   "verso": "1 chuveiro para cada grupo de 10 trabalhadores ou fração (item 18.5.3)."
+  },
+  {
+   "id": "ce01-f3",
+   "frente": "NR-18: qual a proporção de bebedouros?",
+   "verso": "1 bebedouro (ou dispositivo equivalente) para cada grupo de 25 trabalhadores ou fração; copo coletivo é vedado (item 18.5.6)."
+  },
+  {
+   "id": "ce01-f4",
+   "frente": "NR-18: deslocamento máximo do posto de trabalho até a instalação sanitária?",
+   "verso": "150 m (item 18.5.5)."
+  },
+  {
+   "id": "ce01-f5",
+   "frente": "NR-18: deslocamento máximo do posto de trabalho até o bebedouro?",
+   "verso": "100 m no plano horizontal e 15 m no plano vertical (item 18.5.6.1). Se não for possível, água em recipiente portátil hermético no posto."
+  },
+  {
+   "id": "ce01-f6",
+   "frente": "NR-18: o que deve haver na frente de trabalho?",
+   "verso": "Instalação sanitária (bacia + lavatório) para cada 20 trabalhadores ou fração, podendo ser banheiro químico, e local para refeição protegido das intempéries (item 18.5.7)."
+  },
+  {
+   "id": "ce01-f7",
+   "frente": "Qual a diferença entre canteiro de obras e frente de trabalho na NR-18?",
+   "verso": "Canteiro: área de trabalho fixa e temporária. Frente de trabalho: área de trabalho móvel e temporária (glossário)."
+  },
+  {
+   "id": "ce01-f8",
+   "frente": "NR-18 vigente: altura mínima do tapume?",
+   "verso": "2 m (item 18.16.18). A redação antiga pedia 2,20 m, que hoje é distrator."
+  },
+  {
+   "id": "ce01-f9",
+   "frente": "NR-18: quando a obra precisa de galeria sobre o passeio?",
+   "verso": "Com mais de 2 pavimentos a partir do nível do meio-fio, executada no alinhamento do logradouro. Admite outra proteção, conforme projeto de profissional legalmente habilitado (item 18.16.19)."
+  },
+  {
+   "id": "ce01-f10",
+   "frente": "NR-18: quais instalações compõem a área de vivência?",
+   "verso": "Instalação sanitária, vestiário, local para refeição e alojamento, este quando houver trabalhador alojado (item 18.5.1)."
+  },
+  {
+   "id": "ce01-f11",
+   "frente": "NR-24: capacidade e área mínima do quarto de alojamento?",
+   "verso": "Máximo de 8 trabalhadores por quarto; 3,00 m² por cama simples ou 4,50 m² por beliche, incluídos circulação e armário (item 24.7.3)."
+  },
+  {
+   "id": "ce01-f12",
+   "frente": "NR-24: quantas camas podem ficar na mesma vertical no alojamento?",
+   "verso": "No máximo 2. É vedado o uso de 3 ou mais camas na mesma vertical (item 24.7.3)."
+  },
+  {
+   "id": "ce01-f13",
+   "frente": "NR-24: como se calcula a área mínima do vestiário?",
+   "verso": "Área por trabalhador = 1,5 − (nº de trabalhadores ÷ 1000), em m², até 750 trabalhadores. Acima disso, 0,75 m² por trabalhador (itens 24.4.2 e 24.4.2.1)."
+  },
+  {
+   "id": "ce01-f14",
+   "frente": "Quais são os três tipos de canteiro de obras?",
+   "verso": "Restrito (obra ocupa quase todo o terreno), amplo (obra ocupa pequena parte) e longo e estreito (limitado em uma dimensão, como rodovias e redes)."
+  },
+  {
+   "id": "ce01-f15",
+   "frente": "Como estocar cimento em sacos?",
+   "verso": "Local seco, sobre estrado, pilhas baixas (regra usual: até 10 sacos), afastadas do chão e das paredes, consumo na ordem de chegada (DNIT 050/2004-EM)."
+  },
+  {
+   "id": "ce01-f16",
+   "frente": "Locação por cavaletes ou por tabeira: quando usar cada uma?",
+   "verso": "Cavaletes: obra pequena, poucos elementos; são isolados e saem do lugar com facilidade. Tabeira (tábua corrida): gabarito contínuo em volta da obra, para muitos elementos."
+  },
+  {
+   "id": "ce01-f17",
+   "frente": "Como conferir o esquadro do gabarito?",
+   "verso": "Pelo triângulo 3-4-5 (catetos de 3 m e 4 m, hipotenusa de 5 m) e pela igualdade das duas diagonais do retângulo."
+  },
+  {
+   "id": "ce01-f18",
+   "frente": "NR-18: alturas do guarda-corpo de periferia?",
+   "verso": "Travessão superior a 1,2 m, travessão intermediário a 0,7 m e rodapé de 0,15 m (item 18.9.4.2)."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "ce01-q1",
+   "sub": "instalação sanitária: deslocamento máximo",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Segundo a NR-18, o deslocamento do trabalhador desde o seu posto de trabalho até a instalação sanitária mais próxima, no canteiro de obras, não pode ser superior a",
+   "alternativas": [
+    "50 m.",
+    "100 m.",
+    "150 m.",
+    "200 m.",
+    "15 m."
+   ],
+   "correta": 2,
+   "explicacao": "A NR-18, no item 18.5.5, fixa em <b>150 m</b> o deslocamento máximo entre o posto de trabalho e a instalação sanitária mais próxima. Os distratores vêm de outros números do mesmo assunto: 100 m é o limite horizontal até o <b>bebedouro</b> (item 18.5.6.1), e 15 m é o limite vertical até o bebedouro; 50 m é a distância máxima entre o dormitório do alojamento e a instalação sanitária que fica fora dele (NR-24, item 24.7.2.1). Já 200 m não aparece na norma. Mnemônico: sanitário 150, bebedouro 100 na horizontal e 15 na vertical, alojamento 50.",
+   "fonte": "NR-18, item 18.5.5"
+  },
+  {
+   "id": "ce01-q2",
+   "sub": "bebedouros: dimensionamento",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um canteiro de obras terá, no pico, 130 trabalhadores. De acordo com a NR-18, o número mínimo de bebedouros (ou dispositivos equivalentes) de água potável, filtrada e fresca é",
+   "alternativas": [
+    "5.",
+    "6.",
+    "7.",
+    "9.",
+    "13."
+   ],
+   "correta": 1,
+   "explicacao": "A NR-18 (item 18.5.6) exige <b>1 bebedouro para cada grupo de 25 trabalhadores ou fração</b>.<br>1. 130 ÷ 25 = 5,2.<br>2. \"Ou fração\" significa arredondar para cima: os 5 trabalhadores que sobram formam uma fração e exigem mais um bebedouro.<br>3. Resultado: <b>6 bebedouros</b>.<br>Erros que levam aos distratores: 5 é o arredondamento para baixo (ignora a fração); 7 vem de usar a proporção de 1 para 20, que é a do conjunto sanitário (130 ÷ 20 = 6,5 → 7); 13 vem de usar 1 para 10, que é a proporção dos chuveiros; 9 vem de confundir o 15 (limite vertical de deslocamento até o bebedouro) com a proporção (130 ÷ 15 ≈ 8,7 → 9).",
+   "fonte": "NR-18, item 18.5.6"
+  },
+  {
+   "id": "ce01-q3",
+   "sub": "instalação sanitária e chuveiros: dimensionamento",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O canteiro de uma obra terá 62 trabalhadores. Pela NR-18, a instalação sanitária deve ter, no mínimo, quantos conjuntos de lavatório, bacia sanitária sifonada e mictório, e quantos chuveiros?",
+   "alternativas": [
+    "3 conjuntos sanitários e 6 chuveiros.",
+    "4 conjuntos sanitários e 6 chuveiros.",
+    "7 conjuntos sanitários e 4 chuveiros.",
+    "4 conjuntos sanitários e 7 chuveiros.",
+    "3 conjuntos sanitários e 7 chuveiros."
+   ],
+   "correta": 3,
+   "explicacao": "O item 18.5.3 da NR-18 pede <b>1 conjunto</b> (lavatório + bacia sanitária sifonada com assento e tampo + mictório) para cada <b>20</b> trabalhadores ou fração e <b>1 chuveiro</b> para cada <b>10</b> trabalhadores ou fração.<br>1. Conjuntos: 62 ÷ 20 = 3,1 → arredonda para cima → <b>4</b>.<br>2. Chuveiros: 62 ÷ 10 = 6,2 → arredonda para cima → <b>7</b>.<br>Os distratores com 3 conjuntos ou 6 chuveiros truncam a divisão, esquecendo que \"ou fração\" exige mais uma unidade para os trabalhadores que sobram. A opção com 7 conjuntos e 4 chuveiros inverte as proporções (aplica 1 para 10 aos conjuntos e 1 para 20 aos chuveiros).",
+   "fonte": "NR-18, item 18.5.3"
+  },
+  {
+   "id": "ce01-q4",
+   "sub": "frente de trabalho: instalação sanitária",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma frente de trabalho de recapeamento asfáltico reúne 70 trabalhadores e se desloca ao longo da via. Conforme a NR-18, a instalação sanitária dessa frente de trabalho deve ser de, no mínimo,",
+   "alternativas": [
+    "4 instalações com bacia sifonada e lavatório, admitido banheiro químico.",
+    "3 instalações com bacia sifonada e lavatório, admitido banheiro químico.",
+    "4 instalações com bacia sifonada e lavatório, vedado banheiro químico.",
+    "7 instalações com bacia, lavatório e chuveiro, vedado banheiro químico.",
+    "3 conjuntos com bacia, lavatório e mictório, mais 7 chuveiros."
+   ],
+   "correta": 0,
+   "explicacao": "Na <b>frente de trabalho</b> (área móvel e temporária), o item 18.5.7 da NR-18 exige instalação sanitária composta de <b>bacia sanitária sifonada e lavatório</b>, na proporção de <b>1 para cada 20 trabalhadores ou fração</b>, e admite expressamente o <b>banheiro químico</b>. Também exige local para refeição protegido das intempéries.<br>1. 70 ÷ 20 = 3,5.<br>2. Fração → arredonda para cima → <b>4</b> instalações.<br>Distratores: 3 instalações trunca a divisão; vedar o banheiro químico contraria a própria norma, que o permite justamente porque a frente se desloca; 7 instalações com chuveiro aplica à frente a regra de chuveiros do canteiro (1 para 10); e a opção com mictório e chuveiros transplanta para a frente de trabalho a composição exigida no canteiro fixo (item 18.5.3), com o número de conjuntos ainda truncado.",
+   "fonte": "NR-18, item 18.5.7"
+  },
+  {
+   "id": "ce01-q5",
+   "sub": "bebedouros: deslocamento máximo",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Pela NR-18, o deslocamento do trabalhador do seu posto de trabalho até o bebedouro mais próximo deve ser de, no máximo,",
+   "alternativas": [
+    "150 m na horizontal e 15 m na vertical.",
+    "50 m na horizontal e 10 m na vertical.",
+    "100 m na horizontal e 20 m na vertical.",
+    "150 m na horizontal e 20 m na vertical.",
+    "100 m na horizontal e 15 m na vertical."
+   ],
+   "correta": 4,
+   "explicacao": "O item 18.5.6.1 da NR-18 limita o deslocamento do posto de trabalho até o bebedouro a <b>100 m no plano horizontal</b> e <b>15 m no plano vertical</b>. O limite vertical existe porque, num edifício em execução, subir vários pavimentos para beber água desestimula a hidratação; 15 m correspondem a cerca de cinco pavimentos. Os distratores com 150 m confundem o bebedouro com a <b>instalação sanitária</b>, cujo limite é 150 m (item 18.5.5). Os valores de 50 m, 10 m e 20 m não constam da regra do bebedouro. Se não for possível instalar bebedouro dentro desses limites, a água deve ser levada ao posto de trabalho em recipientes portáteis hermeticamente fechados (item 18.5.6.2).",
+   "fonte": "NR-18, item 18.5.6.1"
+  },
+  {
+   "id": "ce01-q6",
+   "sub": "água potável no canteiro",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Sobre o fornecimento de água para consumo no canteiro de obras, segundo a NR-18, considere as afirmações.<br>I. É permitido o copo coletivo, desde que higienizado diariamente.<br>II. Se for impossível instalar bebedouro dentro dos limites de deslocamento, a água pode ser fornecida em recipientes portáteis hermeticamente fechados, no posto de trabalho.<br>III. A água potável, filtrada e fresca deve ser garantida no canteiro, nas frentes de trabalho e nos alojamentos.<br>Está correto o que se afirma em",
+   "alternativas": [
+    "I, apenas.",
+    "I e II, apenas.",
+    "II e III, apenas.",
+    "II, apenas.",
+    "I, II e III."
+   ],
+   "correta": 2,
+   "explicacao": "Afirmação I: <b>falsa</b>. O item 18.5.6 da NR-18 veda o uso de copo coletivo, sem exceção por higienização; a lógica é sanitária (transmissão de doenças), não de limpeza.<br>Afirmação II: <b>verdadeira</b>. O item 18.5.6.2 admite recipientes portáteis hermeticamente fechados, no posto de trabalho, quando não for possível instalar bebedouro a até 100 m na horizontal e 15 m na vertical.<br>Afirmação III: <b>verdadeira</b>. O item 18.5.6 exige água potável, filtrada e fresca no canteiro, nas frentes de trabalho e nos alojamentos, na proporção de 1 bebedouro para cada 25 trabalhadores ou fração.<br>Quem marca as opções que incluem I aceita a ressalva da higienização, que a norma não prevê. Quem marca só II esquece que a obrigação de água fresca alcança também frentes e alojamentos.",
+   "fonte": "NR-18, itens 18.5.6, 18.5.6.1 e 18.5.6.2"
+  },
+  {
+   "id": "ce01-q7",
+   "sub": "composição da área de vivência",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "De acordo com a NR-18, a área de vivência do canteiro de obras",
+   "alternativas": [
+    "deve ter alojamento em qualquer obra, haja ou não trabalhador alojado.",
+    "inclui alojamento apenas quando houver trabalhador alojado.",
+    "é composta apenas por instalação sanitária e local para refeição.",
+    "segue só a NBR 12284, sem relação com as regras da NR-24.",
+    "deve contar com ambulatório em qualquer obra, de qualquer porte."
+   ],
+   "correta": 1,
+   "explicacao": "O item 18.5.1 da NR-18 define que a área de vivência é composta de <b>instalação sanitária, vestiário, local para refeição e alojamento</b>, este último <b>somente quando houver trabalhador alojado</b>. Por isso, exigir alojamento em qualquer obra é errado: uma obra urbana com trabalhadores que voltam para casa não precisa dele. A opção que reduz a área de vivência a sanitário e refeitório esquece o vestiário. A opção que afasta a NR-24 contraria o item 18.5.2, segundo o qual as instalações da área de vivência atendem, no que couber, à NR-24 (é dela que vêm, por exemplo, os limites de 8 trabalhadores por quarto e de área por cama). Ambulatório não integra a lista da área de vivência da NR-18 vigente.",
+   "fonte": "NR-18, itens 18.5.1 e 18.5.2"
+  },
+  {
+   "id": "ce01-q8",
+   "sub": "canteiro x frente de trabalho",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No glossário da NR-18, canteiro de obra e frente de trabalho recebem definições distintas. A diferença entre eles é que",
+   "alternativas": [
+    "o canteiro é área fixa e permanente; a frente, móvel e temporária.",
+    "o canteiro é área móvel e temporária; a frente, fixa e temporária.",
+    "a frente é qualquer área de obra com menos de 20 trabalhadores.",
+    "o canteiro é área fixa e temporária; a frente, móvel e temporária.",
+    "a frente é a parte do canteiro voltada para o logradouro público."
+   ],
+   "correta": 3,
+   "explicacao": "Pelo glossário da NR-18, <b>canteiro de obra</b> é a área de trabalho <b>fixa e temporária</b> onde se desenvolvem as operações de apoio e execução da obra; <b>frente de trabalho</b> é a área de trabalho <b>móvel e temporária</b>, típica de obras lineares como pavimentação, redes e linhas de transmissão. As duas são temporárias: a opção que chama o canteiro de permanente erra nesse ponto, e a opção que troca fixo por móvel inverte as definições. A diferença não tem relação com número de trabalhadores (o 20 da distração vem da proporção de sanitários) nem com a posição em relação à rua. A distinção importa porque a frente tem regras próprias (item 18.5.7): admite banheiro químico e convênio com estabelecimento próximo.",
+   "fonte": "NR-18, Glossário e item 18.5.7"
+  },
+  {
+   "id": "ce01-q9",
+   "sub": "tapume: área",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um terreno de esquina tem testadas de 18 m e 27 m. As duas divisas com vizinhos já são muradas, de modo que só as testadas receberão tapume, na altura mínima exigida pela NR-18 vigente. A área de tapume a executar é de",
+   "alternativas": [
+    "90 m².",
+    "99 m².",
+    "45 m².",
+    "180 m².",
+    "198 m²."
+   ],
+   "correta": 0,
+   "explicacao": "1. Comprimento a fechar: só as testadas, 18 + 27 = 45 m.<br>2. Altura mínima do tapume pela NR-18 vigente (item 18.16.18): <b>2 m</b>.<br>3. Área = 45 × 2 = <b>90 m²</b>.<br>Distratores: 99 m² usa a altura de 2,20 m da redação antiga da NR-18 (Portaria 4/1995), que não vale mais; 45 m² esquece de multiplicar pela altura (dá o comprimento, não a área); 180 m² fecha o perímetro inteiro do lote, 2 × (18 + 27) = 90 m, ignorando que as divisas já são muradas; 198 m² soma os dois erros (perímetro inteiro com 2,20 m). Atenção: a lei municipal pode exigir mais, mas o enunciado pede o mínimo da NR-18.",
+   "fonte": "NR-18, item 18.16.18"
+  },
+  {
+   "id": "ce01-q10",
+   "sub": "tapume: custo",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma obra tem testada de 36 m, a única face a ser fechada com tapume, na altura mínima exigida pela NR-18 vigente. Se o tapume custa R$ 50,00 por metro quadrado, o custo do fechamento é de",
+   "alternativas": [
+    "R$ 1.800,00.",
+    "R$ 3.960,00.",
+    "R$ 7.200,00.",
+    "R$ 4.500,00.",
+    "R$ 3.600,00."
+   ],
+   "correta": 4,
+   "explicacao": "1. Altura mínima do tapume (NR-18, item 18.16.18): <b>2 m</b>.<br>2. Área: 36 × 2 = 72 m².<br>3. Custo: 72 × 50 = <b>R$ 3.600,00</b>.<br>Distratores: R$ 1.800,00 multiplica o comprimento direto pelo preço, como se o preço fosse por metro linear; R$ 3.960,00 usa a altura de 2,20 m da redação antiga da NR-18 (36 × 2,2 = 79,2 m²); R$ 7.200,00 multiplica por 2 duas vezes (área dobrada); R$ 4.500,00 usa uma altura arbitrada de 2,50 m, que não é a exigência mínima da NR-18. Atalho mental: 36 × 2 × 50 = 36 × 100 = 3.600.",
+   "fonte": "NR-18, item 18.16.18"
+  },
+  {
+   "id": "ce01-q11",
+   "sub": "galeria sobre o passeio",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Pela NR-18 vigente, a obra executada no alinhamento do logradouro deve ter galeria sobre o passeio, ou outra medida de proteção prevista em projeto de profissional legalmente habilitado, quando tiver",
+   "alternativas": [
+    "qualquer número de pavimentos, mesmo que já possua tapume.",
+    "mais de 2 pavimentos a partir do nível do meio-fio.",
+    "mais de 4 pavimentos a partir do nível do meio-fio.",
+    "altura igual ou superior a 24 m a partir do meio-fio.",
+    "2 ou mais subsolos abaixo do nível do meio-fio."
+   ],
+   "correta": 1,
+   "explicacao": "O item 18.16.19 da NR-18 exige galeria sobre o passeio (ou outra proteção, com projeto de profissional legalmente habilitado) nas construções com <b>mais de 2 pavimentos a partir do nível do meio-fio</b>, executadas no alinhamento do logradouro. O objetivo é proteger o pedestre da queda de materiais. Distratores: \"qualquer número de pavimentos\" ignora o critério de altura; 4 pavimentos é um número inventado; 24 m é o limite que torna obrigatório o <b>elevador de passageiros</b> (item 18.11.21), outro número da NR-18; subsolo não gera risco de queda de material sobre o passeio. Cuidado com a redação antiga da norma, que trazia altura interna de 3,00 m para a galeria: a redação vigente não traz esse número. Uma questão de tapume e galeria foi anulada em 2024.",
+   "fonte": "NR-18, item 18.16.19"
+  },
+  {
+   "id": "ce01-q12",
+   "sub": "alojamento: dimensionamento",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Uma obra afastada da cidade alojará 24 trabalhadores em beliches (2 camas cada), em quartos iguais. Aplicando a NR-24, a que a NR-18 remete, o menor número de quartos e a área mínima de cada quarto são",
+   "alternativas": [
+    "2 quartos com área mínima de 27 m² cada.",
+    "3 quartos com área mínima de 24 m² cada.",
+    "3 quartos com área mínima de 18 m² cada.",
+    "4 quartos com área mínima de 13,5 m² cada.",
+    "3 quartos com área mínima de 12 m² cada."
+   ],
+   "correta": 2,
+   "explicacao": "A NR-24 (item 24.7.3) limita o quarto a <b>8 trabalhadores</b> e exige <b>4,50 m² por beliche</b> (ou 3,00 m² por cama simples), incluídas circulação e armário.<br>1. Quartos: 24 ÷ 8 = <b>3</b>.<br>2. Cada quarto: 8 trabalhadores = 4 beliches.<br>3. Área: 4 × 4,50 = <b>18 m²</b>.<br>Distratores: 2 quartos põem 12 pessoas por quarto, acima do limite de 8 (6 beliches × 4,5 = 27 m²); 24 m² aplica 3,00 m² a cada trabalhador, como se fossem camas simples; 4 quartos de 13,5 m² atendem a norma, mas não é o <b>menor</b> número de quartos; 12 m² aplica 3,00 m² por beliche, trocando os valores. Lembre também que é vedado ter 3 ou mais camas na mesma vertical (item 24.7.3, alínea a).",
+   "fonte": "NR-24, item 24.7.3; NR-18, item 18.5.2"
+  },
+  {
+   "id": "ce01-q13",
+   "sub": "sequência executiva",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Nos serviços iniciais da construção de um edifício em terreno com vegetação e entulho, a sequência executiva adequada é",
+   "alternativas": [
+    "limpeza do terreno, implantação do canteiro, locação, escavação das fundações.",
+    "locação, limpeza do terreno, implantação do canteiro, escavação das fundações.",
+    "limpeza do terreno, escavação das fundações, locação, implantação do canteiro.",
+    "implantação do canteiro, escavação das fundações, limpeza do terreno, locação.",
+    "limpeza do terreno, locação, escavação das fundações, implantação do canteiro."
+   ],
+   "correta": 0,
+   "explicacao": "A lógica é: primeiro <b>limpar</b> o terreno (remover vegetação, entulho e camada orgânica); depois <b>implantar o canteiro</b> (tapume, ligações provisórias de água, energia e esgoto, escritório, almoxarifado, áreas de vivência), que dá apoio a todo o resto; em seguida <b>locar</b> a obra (gabarito, eixos, esquadro, nível a partir da RN); só então <b>escavar as fundações</b> nos pontos locados.<br>Erros dos distratores: locar antes de limpar faz a limpeza arrancar piquetes e gabarito; escavar fundações antes de locar não tem sentido, porque é a locação que diz onde escavar; deixar o canteiro para depois das fundações significa trabalhar sem tapume, sem instalações sanitárias e sem energia, contrariando a NR-18 (o tapume é obrigatório sempre que houver atividade da construção, item 18.16.18).",
+   "fonte": "NR-18, item 18.16.18 (tapume desde o início das atividades)"
+  },
+  {
+   "id": "ce01-q14",
+   "sub": "vestiário: área mínima",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Na área de vivência de um canteiro, 200 trabalhadores utilizarão o vestiário. Pela NR-24, a que a NR-18 remete, a área mínima por trabalhador é 1,5 − (nº de trabalhadores ÷ 1.000), em m², até 750 trabalhadores. A área mínima total do vestiário é",
+   "alternativas": [
+    "300 m².",
+    "150 m².",
+    "1,3 m².",
+    "260 m².",
+    "200 m²."
+   ],
+   "correta": 3,
+   "explicacao": "1. Área por trabalhador (NR-24, item 24.4.2): 1,5 − (200 ÷ 1.000) = 1,5 − 0,2 = <b>1,3 m²</b>.<br>2. Área total: 1,3 × 200 = <b>260 m²</b>.<br>A fórmula faz a área por pessoa diminuir à medida que o efetivo cresce, porque nem todos usam o vestiário ao mesmo tempo. Acima de 750 trabalhadores vale o mínimo fixo de 0,75 m² por trabalhador (item 24.4.2.1).<br>Distratores: 300 m² usa 1,5 m² fixo, esquecendo o desconto; 150 m² aplica 0,75 m², que só vale acima de 750 trabalhadores; 1,3 m² é a área por trabalhador, não a área total (esqueceu de multiplicar); 200 m² arredonda a área por trabalhador para 1 m².",
+   "fonte": "NR-24, itens 24.4.2 e 24.4.2.1; NR-18, item 18.5.2"
+  },
+  {
+   "id": "ce01-q15",
+   "sub": "alojamento: instalação sanitária",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Um alojamento de obra hospeda 35 trabalhadores, e as instalações sanitárias ficarão fora do dormitório. Pela NR-24, aplicável por remissão da NR-18, o número mínimo de instalações sanitárias com chuveiro e a distância máxima até o dormitório são",
+   "alternativas": [
+    "4 instalações, a no máximo 150 m, ligadas por passagem coberta.",
+    "2 instalações, a no máximo 50 m, ligadas por passagem coberta.",
+    "3 instalações, a no máximo 50 m, ligadas por passagem coberta.",
+    "4 instalações, a no máximo 100 m, ligadas por passagem coberta.",
+    "4 instalações, a no máximo 50 m, ligadas por passagem coberta."
+   ],
+   "correta": 4,
+   "explicacao": "1. Quantidade: a NR-24 (item 24.7.2, alínea c) exige <b>1 instalação sanitária com chuveiro para cada 10 trabalhadores hospedados ou fração</b>. 35 ÷ 10 = 3,5 → arredonda para cima → <b>4</b>.<br>2. Distância: se não fizerem parte do dormitório, as instalações sanitárias devem ficar a <b>no máximo 50 m</b>, interligadas por passagem com piso lavável e cobertura (item 24.7.2.1).<br>Distratores: 150 m é o limite do posto de trabalho até a instalação sanitária do canteiro (NR-18, item 18.5.5), outra situação; 100 m é o limite horizontal até o bebedouro; 2 instalações usa a proporção de 1 para 20 do canteiro; 3 instalações trunca a divisão.",
+   "fonte": "NR-24, itens 24.7.2 e 24.7.2.1"
+  },
+  {
+   "id": "ce01-q16",
+   "sub": "tipos de canteiro",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na classificação usual de canteiros de obras, o canteiro de uma obra de duplicação de rodovia, restrito em uma das dimensões e com acesso possível apenas em poucos pontos, é do tipo",
+   "alternativas": [
+    "restrito.",
+    "amplo.",
+    "longo e estreito.",
+    "fixo e permanente.",
+    "compacto."
+   ],
+   "correta": 2,
+   "explicacao": "A classificação usual (Illingworth) tem três tipos:<br>• <b>restrito</b>: a obra ocupa todo ou quase todo o terreno (edifício em lote central urbano);<br>• <b>amplo</b>: a construção ocupa pequena parte do terreno, com espaço sobrando e muitos acessos;<br>• <b>longo e estreito</b>: restrito em uma das dimensões, com acesso em poucos pontos, típico de rodovias, ferrovias, adutoras e redes.<br>A rodovia é o exemplo clássico do terceiro tipo. \"Restrito\" atrai porque o espaço lateral é pequeno, mas o canteiro restrito é limitado nas duas dimensões. \"Fixo e permanente\" mistura o vocabulário do glossário da NR-18 e, além disso, nenhum canteiro é permanente. \"Compacto\" não é uma das classes.",
+   "fonte": "Classificação de Illingworth (1993), usada em planejamento de canteiros"
+  },
+  {
+   "id": "ce01-q17",
+   "sub": "layout: canteiro restrito",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um edifício de 12 pavimentos será construído em lote central urbano, ocupando praticamente todo o terreno. Sobre esse canteiro, é correto afirmar que ele é",
+   "alternativas": [
+    "amplo, e os estoques devem ficar concentrados no térreo até o fim da obra.",
+    "restrito, e convém usar pavimentos já executados e entregas programadas.",
+    "longo e estreito, e as instalações devem seguir uma única via de acesso.",
+    "restrito, e convém manter grandes estoques para evitar falta de material.",
+    "amplo, e as instalações podem se espalhar por vários acessos ao redor."
+   ],
+   "correta": 1,
+   "explicacao": "Quando a obra ocupa todo ou quase todo o terreno, o canteiro é <b>restrito</b>. Nele falta espaço para estoques e instalações, por isso as soluções usuais são: ocupar pavimentos (ou subsolos) já executados com almoxarifado, vestiário e refeitório; programar entregas para que o material chegue perto da hora de uso, reduzindo estoque; e rever o layout a cada fase da obra.<br>Distratores: chamar o canteiro de amplo inverte a definição (amplo é aquele em que a obra ocupa pequena parte do terreno); \"longo e estreito\" descreve obras lineares, como rodovias; manter grandes estoques é exatamente o que o canteiro restrito não comporta e ainda atrapalharia a circulação, o que a NR-18 proíbe (item 18.16.4).",
+   "fonte": "Classificação de Illingworth (1993); NR-18, item 18.16.4"
+  },
+  {
+   "id": "ce01-q18",
+   "sub": "layout: instalações provisórias",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No planejamento do layout de um canteiro de obras de edifício, é uma decisão adequada",
+   "alternativas": [
+    "pôr a central de argamassa perto do guincho, com acesso para descarregar areia.",
+    "estocar areia e brita sobre o local em que será executada uma das sapatas.",
+    "posicionar o almoxarifado no fundo do lote, longe do portão de entrada.",
+    "manter o mesmo layout do início ao fim da obra, sem revisões por fase.",
+    "afastar as baias de agregados da central de argamassa, para evitar poeira na massa."
+   ],
+   "correta": 0,
+   "explicacao": "O layout busca <b>reduzir transporte</b> e <b>evitar interferências</b>. A central de argamassa consome agregado e cimento e entrega a massa ao transporte vertical; por isso fica perto do guincho ou elevador de obra e com acesso de caminhão para descarregar a areia, de preferência com as baias de agregados ao lado.<br>Distratores: estocar material sobre o local de uma sapata obriga a remover o estoque na hora da fundação (interferência com a sequência executiva); almoxarifado longe do portão obriga a carregar material por todo o canteiro e dificulta o controle de recebimento; o layout deve ser revisto em cada fase (fundação, estrutura, acabamento), porque as necessidades mudam; afastar os agregados da central aumenta o transporte de material pesado, que é justamente o que se quer evitar.",
+   "fonte": "Planejamento de canteiro de obras (prática consagrada)"
+  },
+  {
+   "id": "ce01-q19",
+   "sub": "armazenamento de cimento",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No almoxarifado da obra, cimento em sacos deve ser armazenado em local seco e protegido. Também é procedimento correto",
+   "alternativas": [
+    "empilhar 25 sacos sobre estrado, para ganhar espaço.",
+    "apoiar a pilha diretamente no contrapiso, coberta com lona.",
+    "encostar a pilha na parede, para lhe dar estabilidade.",
+    "consumir primeiro os sacos mais antigos, na ordem de chegada.",
+    "guardar os sacos ao ar livre, sob lona, ao lado da baia de areia."
+   ],
+   "correta": 3,
+   "explicacao": "O cimento absorve umidade do ar e do contato com piso e paredes e, com o tempo, perde qualidade. Por isso: local seco e protegido, sacos <b>sobre estrados</b>, pilhas baixas (regra usual: <b>até 10 sacos</b>), afastadas do chão e das paredes, e consumo na <b>ordem de chegada</b> (o mais antigo primeiro), para que nenhum lote envelheça no estoque.<br>Distratores: 25 sacos é pilha alta demais, que compacta os sacos de baixo; apoiar no contrapiso deixa o cimento absorver umidade do piso, e a lona não resolve isso; encostar na parede expõe o saco à umidade da alvenaria; ao ar livre, junto à areia úmida, a lona não impede a umidade.",
+   "fonte": "DNIT 050/2004-EM (armazenamento de cimento em sacos)"
+  },
+  {
+   "id": "ce01-q20",
+   "sub": "armazenamento de agregados, aço e madeira",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Sobre o armazenamento de materiais no canteiro, considere as afirmações.<br>I. Areia e brita devem ficar em baias separadas por tipo, evitando mistura e contaminação.<br>II. Barras de aço devem ser apoiadas diretamente sobre o solo, para não fletirem.<br>III. Madeira retirada de fôrmas só pode ser empilhada depois de retirados ou rebatidos pregos e arames.<br>Está correto o que se afirma em",
+   "alternativas": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e II, apenas.",
+    "II e III, apenas.",
+    "I e III, apenas."
+   ],
+   "correta": 4,
+   "explicacao": "Afirmação I: <b>verdadeira</b>. Agregados de tipos diferentes ficam em baias separadas, sobre base limpa, para não se misturarem nem se contaminarem com terra, o que alteraria o traço do concreto e da argamassa.<br>Afirmação II: <b>falsa</b>. O aço deve ficar <b>afastado do solo</b>, apoiado sobre caibros ou pontaletes em vários pontos (o que também evita a flexão), separado por bitola e protegido; em contato com o solo ele se suja e enferruja.<br>Afirmação III: <b>verdadeira</b>. O item 18.16.4.1 da NR-18 manda empilhar madeira retirada de andaimes, tapumes, fôrmas e escoramentos só depois de retirar ou rebater pregos, arames e fitas, para evitar perfurações e cortes.<br>As opções que incluem II aceitam a justificativa de evitar flexão, que se resolve com apoios espaçados, não com o solo.",
+   "fonte": "NR-18, item 18.16.4.1"
+  },
+  {
+   "id": "ce01-q21",
+   "sub": "locação: gabarito x cavaletes",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para locar um edifício com muitos pilares e paredes, o engenheiro prefere o gabarito de tábuas corridas (tabeira) aos cavaletes isolados, porque o gabarito",
+   "alternativas": [
+    "dispensa a referência de nível e a conferência do esquadro da obra.",
+    "é contínuo e menos sujeito a deslocamentos que os cavaletes.",
+    "dispensa o uso de prumo e de linhas para marcar os eixos.",
+    "é exigido sempre que a locação usar estação total.",
+    "é retirado antes da escavação, liberando o terreno."
+   ],
+   "correta": 1,
+   "explicacao": "No <b>gabarito (tabeira)</b>, tábuas corridas e niveladas, pregadas em pontaletes, cercam a área da construção; os eixos são marcados com pregos na tábua, e linhas esticadas entre eles, com prumo, transferem os pontos ao terreno. Por ser contínuo e travado, permite marcar muitos eixos e se desloca menos. Os <b>cavaletes</b> são isolados e mais sujeitos a deslocamento por pancadas e tráfego; servem para obras pequenas, com poucos elementos.<br>Distratores: nenhum método dispensa a RN nem a conferência do esquadro (diagonais, triângulo 3-4-5); o gabarito depende justamente de linhas e prumo; estação total e gabarito são técnicas independentes; e o gabarito permanece durante a execução das fundações, servindo para reconferir os eixos.",
+   "fonte": "Locação de obras (prática consagrada)"
+  },
+  {
+   "id": "ce01-q22",
+   "sub": "locação: esquadro pelas diagonais",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Na locação de uma edificação retangular de 12 m × 16 m, os quatro lados foram medidos e estão corretos, mas as diagonais mediram 19,8 m e 20,2 m. Conclui-se que",
+   "alternativas": [
+    "a locação está correta, pois a média das duas diagonais resulta em 20 m.",
+    "as diagonais deveriam medir 28 m, e o erro está nos lados.",
+    "os ângulos não são retos, e a figura é um paralelogramo a corrigir.",
+    "as diagonais deveriam medir 14 m, e ambas estão longas.",
+    "basta encurtar um dos lados medidos para que as duas diagonais se igualem."
+   ],
+   "correta": 2,
+   "explicacao": "1. Diagonal teórica (Pitágoras): √(12² + 16²) = √(144 + 256) = √400 = <b>20 m</b> (é o triângulo 3-4-5 multiplicado por 4).<br>2. Num retângulo, as duas diagonais são iguais. Com lados corretos e diagonais diferentes, a figura é um <b>paralelogramo</b>: os cantos não estão a 90°.<br>3. Correção: girar os lados até que as duas diagonais meçam 20 m.<br>Distratores: tirar a média esconde o erro, que é de forma, não de tamanho; 28 m é a soma dos lados, não a diagonal; 14 m é a média dos lados; encurtar um lado estragaria uma medida que está certa e deixaria a figura irregular, sem endireitar os ângulos. A conferência pelas diagonais é o método prático para verificar o esquadro do gabarito.",
+   "fonte": "Geometria (teorema de Pitágoras); locação de obras"
+  },
+  {
+   "id": "ce01-q23",
+   "sub": "locação com estação total",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Na locação de uma obra por coordenadas com estação total, o procedimento usual consiste em",
+   "alternativas": [
+    "estacionar em ponto conhecido, orientar por ré, locar por ângulo e distância.",
+    "medir só ângulos com o aparelho e obter as distâncias com trena, ponto a ponto.",
+    "dispensar pontos de apoio, já que o aparelho fornece coordenadas próprias.",
+    "locar os pontos em planta apenas com nível óptico, a partir da RN.",
+    "orientar o aparelho pela bússola, sem visar outro ponto de apoio."
+   ],
+   "correta": 0,
+   "explicacao": "A estação total mede <b>ângulos e distâncias</b> eletronicamente. Na locação por coordenadas (irradiação): 1) o aparelho é instalado sobre um ponto de apoio de coordenadas conhecidas; 2) é orientado por uma visada de <b>ré</b> a outro ponto conhecido, que fixa a direção de referência; 3) cada ponto do projeto é locado pelo ângulo horizontal e pela distância calculados a partir das coordenadas.<br>Distratores: medir só ângulos e completar com trena descreve o uso do teodolito, não o recurso principal da estação total; o aparelho não tem coordenadas próprias, ele depende de pontos de apoio; o nível óptico transfere cotas a partir da RN, mas não posiciona pontos em planta; a orientação por bússola é imprecisa e não substitui a visada de ré a um ponto conhecido.",
+   "fonte": "Topografia aplicada à locação (prática consagrada)"
+  },
+  {
+   "id": "ce01-q24",
+   "sub": "proteção coletiva: guarda-corpo",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Na proteção de periferia do canteiro por guarda-corpo, a NR-18 vigente fixa as alturas do travessão superior, do travessão intermediário e do rodapé, respectivamente, em",
+   "alternativas": [
+    "1,10 m, 0,50 m e 0,10 m.",
+    "1,20 m, 0,60 m e 0,20 m.",
+    "1,00 m, 0,50 m e 0,15 m.",
+    "1,20 m, 0,70 m e 0,15 m.",
+    "1,20 m, 0,70 m e 0,20 m."
+   ],
+   "correta": 3,
+   "explicacao": "O guarda-corpo é proteção coletiva contra queda de pessoas e de materiais. Pela NR-18 vigente (item 18.9.4.2), ele tem <b>travessão superior a 1,20 m</b>, <b>travessão intermediário a 0,70 m</b> e <b>rodapé com altura mínima de 0,15 m</b>.<br>A pegadinha está na opção 1,20 m, 0,70 m e 0,20 m: ela repete a redação <b>antiga</b> da NR-18, que pedia rodapé de 0,20 m. As demais combinam valores que não pertencem à regra (1,10 m e 1,00 m para o travessão superior, 0,50 m e 0,60 m para o intermediário). Dica: o travessão intermediário fica pouco acima da metade da altura do superior, e o rodapé segura ferramentas e materiais no nível do piso.",
+   "fonte": "NR-18, item 18.9.4.2"
+  }
+ ]
+}

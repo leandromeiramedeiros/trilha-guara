@@ -1,0 +1,735 @@
+{
+ "id": "ce08",
+ "materia": "ce",
+ "titulo": "Aços, madeiras, vidros, impermeabilização e tintas",
+ "resumo": [
+  "<b>Impermeabilização é um sistema de camadas</b> (NBR 9575:2010, projeto; NBR 9574:2008, execução). Imprimação favorece a <b>aderência</b> da camada impermeável; proteção mecânica <b>absorve e dissipa esforços</b>; camada separadora <b>evita aderência</b>; drenante facilita o <b>escoamento</b>; berço protege contra agressões do substrato.",
+  "<b>Membrana</b> = camada flexível <b>moldada no local</b>, com ou sem estruturante (véu ou tela). <b>Manta</b> = produto <b>pré-fabricado</b>. <b>Mástique</b> = selante de juntas. A VUNESP descreve a função e pede o nome.",
+  "<b>Regularização</b>: argamassa de cimento e areia 1:3, caimento mínimo de 1% para os ralos (em calhas e áreas internas admite-se 0,5%), cantos arredondados. Para sistema que exige <b>substrato seco</b>, idade mínima de <b>7 dias</b> (caiu em 2 provas).",
+  "<b>Argamassa impermeável rígida</b> com aditivo hidrófugo: aplicada de forma contínua, em camadas sucessivas de <b>15 mm</b>, até <b>30 mm</b> de espessura final. Rígido não acompanha trincas: subsolo, reservatório enterrado. Flexível: laje exposta, terraço.",
+  "<b>Perfis laminados</b> (NBR 15980): <b>W</b> = I/H duplamente simétrico de abas paralelas; <b>HP</b> = H de abas paralelas; <b>I</b> = abas inclinadas; <b>U</b> = monossimétrico, abas inclinadas (cerca de 16,67%); <b>L</b> = cantoneira; <b>WT</b> = T cortado de W. Reparo por solda: soma das áreas soldadas até <b>15%</b> da área inspecionada.",
+  "<b>Vergalhões</b> (NBR 7480): CA-25 (liso) e CA-50 (nervurado) são <b>barras laminadas a quente</b>; CA-60 é <b>fio</b> (até 10 mm) trefilado a frio. O número é o f<sub>yk</sub> em kN/cm²: CA-50 = 50 kN/cm² = <b>500 MPa</b>. CA-60 não tem patamar: escoamento convencional a 0,2%. E<sub>s</sub> = 210 GPa.",
+  "<b>Madeira</b> é anisotrópica: retração <b>tangencial &gt; radial &gt; longitudinal</b>. Umidade de referência <b>12%</b> (NBR 7190-1:2022). Coníferas × folhosas. Preservação em <b>autoclave</b>. Derivados: compensado, MDF, MDP, OSB, MLC (vigas), CLT (painéis).",
+  "<b>Vidros de segurança</b> (NBR 7199:2016): <b>temperado</b> (quebra em pedaços pequenos, não se corta depois), <b>laminado</b> (película segura os cacos) e <b>aramado</b>. Insulado isola; refletivo faz controle solar.",
+  "<b>Tinta</b> = resina (veículo) + pigmento + solvente + aditivos. Defeitos: <b>eflorescência</b> (sais + umidade), <b>saponificação</b> (alcalinidade do reboco fresco), <b>calcinação</b> (pó), <b>desagregamento</b> (reboco sem cura). Selador uniformiza; fundo preparador fixa o que esfarela."
+ ],
+ "normas": [
+  "ABNT NBR 9575:2010 – Impermeabilização – Seleção e projeto",
+  "ABNT NBR 9574:2008 – Execução de impermeabilização",
+  "ABNT NBR 15980 – Perfis laminados de aço para uso estrutural – Dimensões e tolerâncias",
+  "ABNT NBR 7480 – Aço destinado a armaduras para estruturas de concreto armado – Requisitos",
+  "ABNT NBR 6118:2023 – Projeto de estruturas de concreto (item 8.3, aço de armadura passiva)",
+  "ABNT NBR 7190-1:2022 – Projeto de estruturas de madeira – Parte 1: Critérios de dimensionamento",
+  "ABNT NBR 7199:2016 – Vidros na construção civil – Projeto, execução e aplicações"
+ ],
+ "licoes": [
+  {
+   "id": "ce08-l1",
+   "titulo": "Impermeabilização: camadas, nomes e prazos",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "O nome da camada derruba candidatos",
+     "html": "<p>A VUNESP descreve a <b>função</b> de uma camada e pergunta o <b>nome</b>. As alternativas são todas camadas reais. Quem decorou só a palavra \"manta\" erra.</p><svg viewBox=\"0 0 320 170\"><rect x=\"40\" y=\"8\" width=\"190\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"135\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">piso / acabamento</text><rect x=\"40\" y=\"30\" width=\"190\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"135\" y=\"44\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">proteção mecânica</text><rect x=\"40\" y=\"52\" width=\"190\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"135\" y=\"66\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">camada separadora</text><rect x=\"40\" y=\"74\" width=\"190\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"135\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">IMPERMEABILIZAÇÃO</text><rect x=\"40\" y=\"96\" width=\"190\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"135\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">imprimação (primer)</text><rect x=\"40\" y=\"118\" width=\"190\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"135\" y=\"132\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">regularização (caimento)</text><rect x=\"40\" y=\"140\" width=\"190\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"135\" y=\"154\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">laje (substrato)</text><line x1=\"236\" y1=\"74\" x2=\"250\" y2=\"74\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"254\" y=\"78\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">← a que veda</text><line x1=\"236\" y1=\"96\" x2=\"250\" y2=\"96\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"254\" y=\"100\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">← \"cola\"</text><text x=\"10\" y=\"164\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">de baixo para cima: ordem de execução</text></svg><p>Impermeabilização não é um produto: é um <b>sistema de camadas</b> (NBR 9575:2010).</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Cada camada, uma função",
+     "html": "<table><thead><tr><th>Camada</th><th>Função (NBR 9575:2010)</th></tr></thead><tbody><tr><td>Imprimação</td><td>favorecer a <b>aderência</b> da camada impermeável</td></tr><tr><td>Berço</td><td>apoiar e proteger contra agressões do <b>substrato</b></td></tr><tr><td>Separadora</td><td><b>evitar a aderência</b> de outros materiais</td></tr><tr><td>Drenante</td><td>facilitar o <b>escoamento</b> da água</td></tr><tr><td>Amortecimento</td><td>absorver esforços sob a proteção mecânica</td></tr><tr><td>Proteção mecânica</td><td><b>absorver e dissipar esforços</b> estáticos e dinâmicos</td></tr><tr><td>Proteção térmica</td><td>reduzir o gradiente de <b>temperatura</b></td></tr></tbody></table>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Num terraço, a camada que recebe o tráfego e o piso e absorve os esforços para que não cheguem à manta chama-se:",
+     "alternativas": [
+      "camada de imprimação",
+      "camada-berço",
+      "proteção mecânica",
+      "camada separadora"
+     ],
+     "correta": 2,
+     "explicacao": "Proteção mecânica é o estrato que absorve e dissipa esforços estáticos e dinâmicos (NBR 9575:2010). Imprimação favorece a aderência da manta ao substrato; o berço fica embaixo, protegendo contra agressões do substrato; a separadora só evita que a proteção grude na manta."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Rígido ou flexível? Membrana ou manta?",
+     "html": "<table><thead><tr><th>Rígido</th><th>Flexível</th></tr></thead><tbody><tr><td>argamassa com hidrófugo, cimento polimérico, cristalizante</td><td><b>membrana</b>: moldada no local, com ou sem estruturante (véu ou tela)</td></tr><tr><td>não acompanha trincas</td><td><b>manta</b>: pré-fabricada, em rolo</td></tr><tr><td>subsolo, poço, reservatório enterrado</td><td>laje de cobertura, terraço, área sujeita a dilatação</td></tr></tbody></table><div class=\"callout\">Membrana = feita <b>na obra</b>. Manta = vem <b>da fábrica</b>.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Camada impermeável flexível, moldada no local, com espessura para suportar as movimentações do substrato, estruturada ou não. Esse é o conceito de:",
+     "alternativas": [
+      "manta asfáltica",
+      "membrana",
+      "véu estruturante",
+      "argamassa impermeável"
+     ],
+     "correta": 1,
+     "explicacao": "\"Moldada no local\" é a marca da membrana. A manta é pré-fabricada; o véu (ou tela) estruturante é só o reforço que pode ir dentro da membrana; a argamassa impermeável é sistema rígido, sem flexibilidade."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Regularização: 1:3, 1% e 7 dias",
+     "html": "<ul><li>Argamassa de cimento e areia, traço <b>1:3</b>.</li><li>Caimento mínimo de <b>1%</b> para os ralos (em calhas e áreas internas, <b>0,5%</b>).</li><li>Cantos e arestas <b>arredondados</b>: a manta não dobra em ângulo vivo.</li></ul><svg viewBox=\"0 0 320 92\"><line x1=\"20\" y1=\"40\" x2=\"300\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"34\" x2=\"20\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"60\" y1=\"34\" x2=\"60\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"100\" y1=\"34\" x2=\"100\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"140\" y1=\"34\" x2=\"140\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"180\" y1=\"34\" x2=\"180\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"34\" x2=\"220\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"260\" y1=\"34\" x2=\"260\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"300\" y1=\"34\" x2=\"300\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"20\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">dia 0</text><text x=\"300\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">dia 7</text><text x=\"20\" y=\"24\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">regularização 1:3</text><text x=\"300\" y=\"24\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">manta/membrana</text><text x=\"160\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">substrato seco: idade mínima de 7 dias</text></svg><p>Sistema rígido de argamassa com hidrófugo: camadas sucessivas de <b>15 mm</b> até <b>30 mm</b> de espessura final.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Vai ser aplicada manta asfáltica, que exige substrato seco. A argamassa de regularização deve ter idade mínima de:",
+     "alternativas": [
+      "3 dias",
+      "7 dias",
+      "14 dias",
+      "28 dias"
+     ],
+     "correta": 1,
+     "explicacao": "NBR 9574:2008: para sistemas que requerem substrato seco, a regularização deve ter no mínimo 7 dias. A VUNESP cobrou esse número em 2 provas. 28 dias é a idade de referência do concreto, que atrai quem chuta."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra",
+     "html": "<ul><li>Descreve a função e pede o nome: <b>imprimação</b> (aderência) × <b>proteção mecânica</b> (esforços) × <b>berço</b> × <b>drenante</b>.</li><li>Distratores de nome parecido: <b>véu</b> e <b>tela</b> (estruturantes), <b>mástique</b> (selante de juntas).</li><li><b>7 dias</b> de regularização; <b>15 mm</b> por camada e <b>30 mm</b> no total na argamassa rígida.</li><li>Água sob pressão <b>positiva</b> empurra a impermeabilização contra a base; <b>negativa</b> tenta arrancá-la.</li></ul><svg viewBox=\"0 0 320 120\"><rect x=\"140\" y=\"10\" width=\"20\" height=\"90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"150\" y=\"114\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">parede</text><line x1=\"160\" y1=\"10\" x2=\"160\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"4\"/><text x=\"166\" y=\"24\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">manta do</text><text x=\"166\" y=\"38\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">lado da água</text><text x=\"10\" y=\"60\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">água →→</text><text x=\"10\" y=\"78\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">POSITIVA</text><text x=\"10\" y=\"96\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">(empurra a manta</text><text x=\"10\" y=\"110\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">contra a parede)</text><text x=\"225\" y=\"70\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">←← água</text><text x=\"225\" y=\"88\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">NEGATIVA</text></svg><div class=\"callout\">NBR <b>9575</b> = seleção e <b>projeto</b>. NBR <b>9574</b> = <b>execução</b>. Mnemônico: \"5 planeja, 4 executa\".</div>"
+    }
+   ]
+  },
+  {
+   "id": "ce08-l2",
+   "titulo": "Aços: perfis laminados e vergalhões",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Qual perfil é este?",
+     "html": "<p>A banca descreve a <b>forma</b> do perfil e pede a <b>sigla</b>. Olhe as abas: paralelas ou inclinadas?</p><svg viewBox=\"0 0 320 110\">\n<g><line x1=\"10\" y1=\"15\" x2=\"60\" y2=\"15\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"10\" y1=\"75\" x2=\"60\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"35\" y1=\"15\" x2=\"35\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"35\" y=\"95\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">W</text><text x=\"35\" y=\"108\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">abas paralelas</text></g>\n<g><polyline points=\"95,13 140,13 140,17 120,19 120,71 140,73 140,77 95,77 95,73 115,71 115,19 95,17 95,13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"117\" y=\"95\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">I</text><text x=\"117\" y=\"108\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">abas inclinadas</text></g>\n<g><polyline points=\"175,13 215,13 215,17 185,20 185,70 215,73 215,77 175,77 175,13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"195\" y=\"95\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">U</text><text x=\"195\" y=\"108\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">monossimétrico</text></g>\n<g><line x1=\"255\" y1=\"15\" x2=\"255\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"255\" y1=\"75\" x2=\"300\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"277\" y=\"95\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">L</text><text x=\"277\" y=\"108\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">cantoneira</text></g></svg><p>Perfis laminados a quente para uso estrutural: dimensões e tolerâncias na <b>NBR 15980</b>.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "As siglas dos perfis",
+     "html": "<table><thead><tr><th>Sigla</th><th>Como é</th></tr></thead><tbody><tr><td><b>W</b></td><td>I ou H duplamente simétrico, abas <b>paralelas</b>, alma mais fina que as abas</td></tr><tr><td><b>HP</b></td><td>H de abas paralelas, robusto (muito usado como estaca)</td></tr><tr><td><b>I</b></td><td>duplamente simétrico, abas <b>inclinadas</b></td></tr><tr><td><b>U</b></td><td><b>monossimétrico</b>, abas inclinadas (cerca de 16,67%)</td></tr><tr><td><b>L</b></td><td>cantoneira</td></tr><tr><td><b>WT</b></td><td>T obtido cortando um W</td></tr></tbody></table>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Perfil laminado monossimétrico, com faces internas das abas inclinadas, é o perfil:",
+     "alternativas": [
+      "W",
+      "HP",
+      "U",
+      "L"
+     ],
+     "correta": 2,
+     "explicacao": "Monossimétrico (um só eixo de simetria) com abas inclinadas é o U. W e HP têm abas paralelas e dois eixos de simetria. L é a cantoneira, sem abas inclinadas."
+    },
+    {
+     "t": "conceito",
+     "titulo": "CA-25, CA-50, CA-60",
+     "html": "<p>CA = concreto armado. O número é o <b>f<sub>yk</sub> em kN/cm²</b> (historicamente, kgf/mm²): CA-50 → 50 kN/cm² = <b>500 MPa</b>.</p><table><thead><tr><th></th><th>CA-25</th><th>CA-50</th><th>CA-60</th></tr></thead><tbody><tr><td>f<sub>yk</sub></td><td>250 MPa</td><td>500 MPa</td><td>600 MPa</td></tr><tr><td>Produto</td><td>barra</td><td>barra</td><td><b>fio</b> (até 10 mm)</td></tr><tr><td>Fabricação</td><td colspan=\"2\">laminação a quente</td><td>trefilação a frio</td></tr><tr><td>Superfície</td><td>lisa</td><td>nervurada</td><td>lisa, entalhada ou nervurada</td></tr></tbody></table><p>Referência: NBR 7480.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Força que faz uma barra escoar",
+     "enunciado": "Uma barra de aço CA-50 tem área de 2 cm². Usando f<sub>yk</sub>, qual força de tração leva a barra ao início do escoamento?",
+     "passos": [
+      "CA-50 significa f<sub>yk</sub> = <b>500 MPa</b>.",
+      "500 MPa = 500 N/mm². Como 1 cm² = 100 mm², isso dá 50.000 N por cm² = <b>50 kN/cm²</b>.",
+      "Força = tensão × área = 50 kN/cm² × 2 cm²."
+     ],
+     "resposta": "<b>100 kN</b>. Atalho: no CA-50, cada cm² de aço segura 50 kN no escoamento. No projeto, a NBR 6118 ainda divide f<sub>yk</sub> por 1,15 (f<sub>yd</sub>), assunto de concreto armado."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Sobre o aço CA-60, é correto afirmar:",
+     "alternativas": [
+      "é barra laminada a quente, com patamar de escoamento definido",
+      "é fio obtido por trefilação, com escoamento convencional (deformação residual de 0,2%)",
+      "tem f<sub>yk</sub> de 60 MPa",
+      "é o mais dúctil dos três"
+     ],
+     "correta": 1,
+     "explicacao": "O CA-60 é fio trefilado a frio. Por não ter patamar, seu f<sub>yk</sub> é convencional: a tensão que deixa 0,2% de deformação permanente. O f<sub>yk</sub> é 600 MPa (60 kN/cm², não 60 MPa). O CA-60 é de ductilidade normal; CA-25 e CA-50 são de alta ductilidade (NBR 6118, item 8.3)."
+    },
+    {
+     "t": "conceito",
+     "titulo": "O diagrama tensão-deformação",
+     "html": "<svg viewBox=\"0 0 320 130\"><line x1=\"30\" y1=\"110\" x2=\"300\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"30\" y1=\"110\" x2=\"30\" y2=\"10\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"8\" y=\"18\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">σ</text><text x=\"290\" y=\"125\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">ε</text>\n<polyline points=\"30,110 60,50 120,50 160,30 200,24 230,34\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n<text x=\"62\" y=\"44\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">patamar (fy)</text><text x=\"170\" y=\"18\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">f<tspan baseline-shift=\"sub\" font-size=\"8\">st</tspan> (máx.)</text><text x=\"236\" y=\"40\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">ruptura</text><text x=\"40\" y=\"125\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">CA-25 e CA-50: patamar definido</text></svg><ul><li><b>Escoamento</b> (f<sub>y</sub>): o aço deforma sem aumentar a tensão (patamar).</li><li><b>Resistência à tração</b> (f<sub>st</sub>): tensão máxima, no fim do encruamento. Depois vem a estricção e só então a ruptura.</li><li><b>Ductilidade</b>: deformar muito antes de romper, e avisar.</li><li>Módulo de elasticidade: <b>210 GPa</b> (NBR 6118, item 8.3).</li></ul>"
+    },
+    {
+     "t": "dica",
+     "titulo": "Pegadinhas de aço",
+     "html": "<ul><li>Defeito de perfil laminado que não sai no esmeril pode ser <b>reparado por solda</b>, se a soma das áreas soldadas for no máximo <b>15%</b> da área inspecionada (cobrado em 2022).</li><li><b>Galvanização</b> = camada de <b>zinco</b>, que corrói no lugar do aço (proteção de sacrifício).</li><li>Aço de <b>protensão</b> (cordoalhas e fios CP) tem resistência bem maior que o CA e trabalha pré-alongado.</li><li>Vergalhão no canteiro: sobre caibros, longe do solo e coberto.</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "ce08-l3",
+   "titulo": "Madeiras, vidros e tintas",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Por que a tábua empena?",
+     "html": "<p>A madeira é <b>anisotrópica</b>: cada direção se comporta de um jeito. Ao secar abaixo do <b>ponto de saturação das fibras</b>, ela retrai.</p><svg viewBox=\"0 0 320 120\"><circle cx=\"70\" cy=\"60\" r=\"48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"70\" cy=\"60\" r=\"32\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"70\" cy=\"60\" r=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/>\n<line x1=\"70\" y1=\"60\" x2=\"118\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"84\" y=\"54\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">R</text><path d=\"M 70 12 A 48 48 0 0 1 104 26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"100\" y=\"16\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">T</text>\n<text x=\"140\" y=\"30\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">T tangencial: retrai MAIS</text><text x=\"140\" y=\"55\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">R radial: retrai menos</text><text x=\"140\" y=\"80\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">longitudinal (ao longo</text><text x=\"140\" y=\"96\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">das fibras): quase nada</text></svg><p>Umidade de referência das propriedades: <b>12%</b> (NBR 7190). A madeira tende à <b>umidade de equilíbrio</b> com o ar do local.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Tipos, tratamento e derivados",
+     "html": "<ul><li><b>Coníferas</b> (pinus) × <b>folhosas</b>/dicotiledôneas (ipê, peroba).</li><li><b>Autoclave</b>: preservativo (como o CCA) injetado sob pressão.</li><li>Defeitos: nó, racha, fenda, empenamento, ataque de fungo e cupim.</li></ul><table><tbody><tr><td><b>Compensado</b></td><td>lâminas coladas cruzadas (fôrmas)</td></tr><tr><td><b>MDF</b></td><td>fibras + resina</td></tr><tr><td><b>MDP</b></td><td>partículas em camadas</td></tr><tr><td><b>OSB</b></td><td>tiras orientadas</td></tr><tr><td><b>MLC</b></td><td>lâminas coladas no mesmo sentido (vigas)</td></tr><tr><td><b>CLT</b></td><td>camadas cruzadas (painéis)</td></tr></tbody></table>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma peça de madeira secou e retraiu. Em qual direção a retração costuma ser maior?",
+     "alternativas": [
+      "longitudinal, ao longo das fibras",
+      "radial",
+      "tangencial aos anéis de crescimento",
+      "é igual nas três, pois a madeira é isotrópica"
+     ],
+     "correta": 2,
+     "explicacao": "A retração tangencial é a maior, a radial vem depois e a longitudinal é quase desprezível. Por isso a tábua empena e racha. A madeira é anisotrópica, não isotrópica."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Vidros: quem é de segurança",
+     "html": "<table><thead><tr><th>Vidro</th><th>Marca registrada</th></tr></thead><tbody><tr><td>Comum (float, recozido)</td><td>quebra em cacos cortantes</td></tr><tr><td><b>Temperado</b></td><td>bem mais resistente; quebra em pedaços pequenos; <b>não se corta nem fura depois</b></td></tr><tr><td><b>Laminado</b></td><td>lâminas + película (PVB): os cacos <b>ficam presos</b></td></tr><tr><td><b>Aramado</b></td><td>tela metálica dentro</td></tr><tr><td>Insulado</td><td>duas chapas com ar: isola calor e som</td></tr><tr><td>Refletivo</td><td>controle solar</td></tr></tbody></table><p>Temperado, laminado e aramado são de <b>segurança</b> (NBR 7199:2016).</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Tinta = resina + pigmento + solvente",
+     "html": "<ul><li><b>Resina</b> (veículo): forma a película.</li><li><b>Pigmento</b>: cor e cobertura.</li><li><b>Solvente</b>: água ou aguarrás; evapora.</li><li><b>Aditivos</b>: secagem, antimofo.</li></ul><table><tbody><tr><td>Látex PVA</td><td>parede interna</td></tr><tr><td>Acrílica</td><td>externa e áreas úmidas</td></tr><tr><td>Esmalte sintético</td><td>madeira e metal</td></tr><tr><td>Epóxi</td><td>pisos, ataque químico</td></tr></tbody></table><p>Fundos: <b>selador</b> (uniformiza a absorção), <b>fundo preparador</b> (fixa superfície que esfarela), <b>primer anticorrosivo</b> (metal).</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Guarda-corpo de vidro de uma sacada: qual vidro mantém os cacos presos se a placa quebrar?",
+     "alternativas": [
+      "temperado",
+      "laminado",
+      "float comum",
+      "refletivo"
+     ],
+     "correta": 1,
+     "explicacao": "No laminado, a película entre as lâminas segura os cacos e a placa continua no lugar. O temperado também é de segurança, mas se desfaz em pedaços pequenos que caem. Float comum e refletivo não são vidros de segurança."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Defeitos de pintura e a causa",
+     "html": "<table><thead><tr><th>Defeito</th><th>Aparência</th><th>Causa</th></tr></thead><tbody><tr><td>Eflorescência</td><td>manchas brancas</td><td>sais levados pela umidade</td></tr><tr><td>Saponificação</td><td>tinta pegajosa, manchas</td><td>alcalinidade do reboco fresco</td></tr><tr><td>Calcinação</td><td>pó na superfície</td><td>tinta degradada pelo sol</td></tr><tr><td>Desagregamento</td><td>tinta esfarela com o reboco</td><td>reboco sem cura</td></tr><tr><td>Bolhas e descascamento</td><td>película solta</td><td>umidade ou base suja e sem fundo</td></tr></tbody></table><div class=\"callout\">Quase tudo nasce de <b>reboco úmido ou sem cura</b>.</div>"
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar do tópico",
+     "html": "<ul><li>Imprimação = <b>aderência</b>; proteção mecânica = <b>esforços</b>; membrana = <b>moldada no local</b>.</li><li>Regularização: <b>7 dias</b> (substrato seco). Argamassa rígida: <b>15 mm</b> por camada, <b>30 mm</b> no total.</li><li>Perfil <b>U</b> = monossimétrico, abas inclinadas; <b>W</b> = abas paralelas. Reparo por solda: até <b>15%</b>.</li><li>CA-50 = <b>500 MPa</b>; CA-60 = <b>fio</b> trefilado.</li><li>Madeira: retração <b>tangencial</b> maior; umidade de referência <b>12%</b>.</li><li>Laminado segura os cacos; temperado não se corta.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "ce08-f1",
+   "frente": "Na impermeabilização, qual camada tem a função de favorecer a aderência da camada impermeável ao substrato?",
+   "verso": "Camada de <b>imprimação</b> (primer) – NBR 9575:2010."
+  },
+  {
+   "id": "ce08-f2",
+   "frente": "Qual camada absorve e dissipa os esforços estáticos e dinâmicos que atuariam sobre a impermeabilização?",
+   "verso": "<b>Proteção mecânica</b> – NBR 9575:2010."
+  },
+  {
+   "id": "ce08-f3",
+   "frente": "Para que serve a camada separadora?",
+   "verso": "Para <b>evitar a aderência</b> de outros materiais (como a proteção mecânica) à camada impermeável."
+  },
+  {
+   "id": "ce08-f4",
+   "frente": "Membrana ou manta: qual é moldada no local?",
+   "verso": "<b>Membrana</b> (com ou sem estruturante). A manta é pré-fabricada."
+  },
+  {
+   "id": "ce08-f5",
+   "frente": "O que é o véu (ou tela) estruturante?",
+   "verso": "O reforço incorporado à membrana moldada no local. Não é uma camada impermeável sozinha."
+  },
+  {
+   "id": "ce08-f6",
+   "frente": "Idade mínima da regularização para impermeabilização que exige substrato seco?",
+   "verso": "<b>7 dias</b> (NBR 9574:2008)."
+  },
+  {
+   "id": "ce08-f7",
+   "frente": "Argamassa impermeável rígida com hidrófugo: espessura de cada camada e espessura final?",
+   "verso": "Camadas de <b>15 mm</b>; espessura final de <b>30 mm</b>."
+  },
+  {
+   "id": "ce08-f8",
+   "frente": "NBR 9575 × NBR 9574: qual é de projeto e qual é de execução?",
+   "verso": "<b>9575</b> = seleção e projeto. <b>9574</b> = execução."
+  },
+  {
+   "id": "ce08-f9",
+   "frente": "Água sob pressão negativa: o que é?",
+   "verso": "Água que atua no sentido <b>inverso</b> à impermeabilização, tentando descolá-la (ex.: subsolo impermeabilizado por dentro)."
+  },
+  {
+   "id": "ce08-f10",
+   "frente": "Perfil laminado monossimétrico, com abas de faces internas inclinadas?",
+   "verso": "Perfil <b>U</b>."
+  },
+  {
+   "id": "ce08-f11",
+   "frente": "Perfil W: como são as abas?",
+   "verso": "<b>Paralelas</b>; seção I ou H duplamente simétrica, alma mais fina que as abas."
+  },
+  {
+   "id": "ce08-f12",
+   "frente": "Reparo por solda em perfil laminado: limite da soma das áreas soldadas?",
+   "verso": "Até <b>15%</b> da área sob inspeção (defeito que não sai no esmerilhamento)."
+  },
+  {
+   "id": "ce08-f13",
+   "frente": "O que o número de CA-50 indica?",
+   "verso": "f<sub>yk</sub> = 50 kN/cm² = <b>500 MPa</b> (resistência característica de escoamento)."
+  },
+  {
+   "id": "ce08-f14",
+   "frente": "CA-60 é barra ou fio? Como é fabricado?",
+   "verso": "<b>Fio</b> (diâmetro até 10 mm), obtido por <b>trefilação</b> a frio."
+  },
+  {
+   "id": "ce08-f15",
+   "frente": "Por que o f<sub>yk</sub> do CA-60 é convencional?",
+   "verso": "Porque ele não tem patamar de escoamento; adota-se a tensão com 0,2% de deformação permanente."
+  },
+  {
+   "id": "ce08-f16",
+   "frente": "Em que direção a madeira retrai mais ao secar?",
+   "verso": "Na <b>tangencial</b> (depois radial; longitudinal quase nada)."
+  },
+  {
+   "id": "ce08-f17",
+   "frente": "Vidro que mantém os cacos presos após a quebra?",
+   "verso": "<b>Laminado</b> (película de PVB entre as lâminas)."
+  },
+  {
+   "id": "ce08-f18",
+   "frente": "Saponificação da pintura: causa?",
+   "verso": "A <b>alcalinidade</b> do reboco ainda fresco reagindo com a resina da tinta."
+  },
+  {
+   "id": "ce08-f19",
+   "frente": "Na NBR 7190-1:2022, o que indicam as letras C e D nas classes de resistência da madeira?",
+   "verso": "<b>C</b> = coníferas (ex.: pinus); <b>D</b> = folhosas/dicotiledôneas (ex.: ipê). O número é o f<sub>c0k</sub> em MPa."
+  },
+  {
+   "id": "ce08-f20",
+   "frente": "Vidro em cobertura ou claraboia, sobre pessoas: qual tipo usar?",
+   "verso": "Vidro que <b>retém os cacos</b>: <b>laminado</b> (ou aramado). Temperado comum se desfaz e os pedaços caem."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "ce08-q1",
+   "sub": "impermeabilização: membrana",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na laje de cobertura, o aplicador espalha um produto asfáltico a frio em várias demãos, intercalando uma tela de poliéster, até formar no próprio local uma camada impermeável flexível e contínua. Segundo a terminologia da NBR 9575:2010, essa camada é denominada",
+   "alternativas": [
+    "manta",
+    "camada-berço",
+    "membrana",
+    "imprimação",
+    "mástique"
+   ],
+   "correta": 2,
+   "explicacao": "A camada impermeável flexível <b>moldada no local</b>, com espessura capaz de acompanhar as movimentações do substrato, com ou sem estruturante (véu ou tela), é a <b>membrana</b>. A tela de poliéster citada no enunciado é apenas o estruturante incorporado a ela.<br>Por que as outras estão erradas:<ul><li><b>Manta</b> é produto <b>pré-fabricado</b>, que chega em rolos; aqui o material foi formado na obra.</li><li><b>Camada-berço</b> fica sobre a regularização e protege a camada impermeável contra agressões do substrato; não é a camada que veda.</li><li><b>Imprimação</b> é o primer que favorece a aderência; vem antes da camada impermeável.</li><li><b>Mástique</b> é selante de juntas, não uma camada contínua.</li></ul>A VUNESP costuma descrever a função ou o modo de execução e pedir o nome: moldado no local = membrana; pré-fabricado = manta.",
+   "fonte": "NBR 9575:2010 (terminologia de impermeabilização)"
+  },
+  {
+   "id": "ce08-q2",
+   "sub": "impermeabilização: imprimação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Antes de soldar a manta asfáltica com maçarico, a equipe aplica sobre a regularização seca uma solução asfáltica diluída, em demão única. Segundo a NBR 9575:2010, a função dessa camada é",
+   "alternativas": [
+    "evitar a aderência da manta à proteção mecânica",
+    "absorver e dissipar os esforços sobre a manta",
+    "facilitar o escoamento da água que chega à manta",
+    "reduzir o gradiente de temperatura sobre a manta",
+    "favorecer a aderência da manta ao substrato"
+   ],
+   "correta": 4,
+   "explicacao": "A demão de solução asfáltica diluída sobre a regularização é a <b>camada de imprimação</b> (primer). Pela NBR 9575:2010, sua função é <b>favorecer a aderência</b> da camada impermeável ao substrato.<br>Cada distrator descreve outra camada do sistema, e é aí que o candidato se confunde:<ul><li>evitar aderência é a <b>camada separadora</b> (o oposto da imprimação);</li><li>absorver e dissipar esforços é a <b>proteção mecânica</b>;</li><li>facilitar o escoamento dos fluidos é a <b>camada drenante</b>;</li><li>reduzir o gradiente de temperatura é a <b>proteção térmica</b>.</li></ul>Dica de memória: imprimação = <i>primer</i> = aderência. Ela fica embaixo da manta, colada na regularização.",
+   "fonte": "NBR 9575:2010 (termos e definições)"
+  },
+  {
+   "id": "ce08-q3",
+   "sub": "impermeabilização: camada separadora",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Num terraço, entre a manta e a argamassa de proteção mecânica, estende-se um filme plástico para que a argamassa não grude na manta e possa se movimentar sem arrastá-la. Esse filme constitui a camada",
+   "alternativas": [
+    "de imprimação",
+    "separadora",
+    "drenante",
+    "de regularização",
+    "berço"
+   ],
+   "correta": 1,
+   "explicacao": "A função descrita, <b>evitar a aderência</b> de outros materiais à camada impermeável, é a da <b>camada separadora</b> (NBR 9575:2010). Sem ela, a argamassa de proteção, ao dilatar e retrair, puxaria a manta e poderia rasgá-la.<br>Os distratores:<ul><li><b>imprimação</b> faz o contrário: favorece a aderência da manta ao substrato;</li><li><b>drenante</b> facilita o escoamento da água;</li><li><b>regularização</b> é a argamassa de cimento e areia que dá o caimento, abaixo da impermeabilização;</li><li><b>berço</b> fica sob a camada impermeável e a protege das agressões do substrato.</li></ul>Ordem típica num terraço: regularização, imprimação, manta, camada separadora, proteção mecânica, piso.",
+   "fonte": "NBR 9575:2010 (termos e definições)"
+  },
+  {
+   "id": "ce08-q4",
+   "sub": "impermeabilização: funções das camadas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Sobre as camadas de um sistema de impermeabilização, conforme a NBR 9575:2010, considere as afirmações.<br>I. A camada drenante facilita o escoamento dos fluidos que atuam sobre a camada impermeável.<br>II. A proteção térmica tem a função de favorecer a aderência da camada impermeável ao substrato.<br>III. A camada separadora tem a função de evitar a aderência de outros materiais sobre a camada impermeável.<br>IV. A proteção mecânica absorve e dissipa esforços estáticos ou dinâmicos atuantes sobre a camada impermeável.<br>Está correto o que se afirma em",
+   "alternativas": [
+    "I e II, apenas.",
+    "II e IV, apenas.",
+    "I, II e III, apenas.",
+    "I, III e IV, apenas.",
+    "III e IV, apenas."
+   ],
+   "correta": 3,
+   "explicacao": "Confira uma a uma, pelas definições da NBR 9575:2010:<ol><li><b>I – correta.</b> A camada drenante existe para facilitar o escoamento dos fluidos que chegam à impermeabilização.</li><li><b>II – errada.</b> Favorecer a aderência é função da <b>imprimação</b>. A proteção térmica serve para <b>reduzir o gradiente de temperatura</b> sobre a camada impermeável.</li><li><b>III – correta.</b> A camada separadora evita que outros materiais (como a argamassa de proteção mecânica) grudem na camada impermeável.</li><li><b>IV – correta.</b> É exatamente a definição de proteção mecânica.</li></ol>Logo, I, III e IV. Quem marca uma opção com II caiu na troca de função entre camadas, a pegadinha clássica do tema; quem marca só III e IV esqueceu a camada drenante. Não confunda separadora (evita aderência) com imprimação (favorece aderência).",
+   "fonte": "NBR 9575:2010 (termos e definições)"
+  },
+  {
+   "id": "ce08-q5",
+   "sub": "regularização: idade mínima",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A argamassa de regularização de uma laje foi executada no dia 3 de um mês. O sistema especificado exige substrato seco. Respeitada a idade mínima da NBR 9574:2008, a impermeabilização pode começar, no mínimo, no dia",
+   "alternativas": [
+    "10",
+    "6",
+    "17",
+    "24",
+    "31"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Para impermeabilização que exige substrato seco (manta asfáltica, por exemplo), a NBR 9574:2008 pede argamassa de regularização com <b>idade mínima de 7 dias</b>.</li><li>Executada no dia 3, ela completa 7 dias no dia 3 + 7 = <b>10</b>.</li></ol>Os distratores somam outros prazos que o candidato confunde:<ul><li>dia 6: 3 dias, prazo que não existe para esse caso;</li><li>dia 17: 14 dias;</li><li>dia 24: 21 dias;</li><li>dia 31: 28 dias, o prazo de referência da resistência do concreto, que não é o critério aqui.</li></ul>O que importa nessa idade é a argamassa ter perdido a água em excesso e estar firme para receber a imprimação e a manta.",
+   "fonte": "NBR 9574:2008 (preparo do substrato)"
+  },
+  {
+   "id": "ce08-q6",
+   "sub": "regularização: caimento",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Num terraço, o ralo fica a 6,0 m da parede mais distante. A regularização terá o caimento mínimo exigido pela NBR 9574:2008. A diferença mínima de cota entre o ponto junto a essa parede e o ralo é de",
+   "alternativas": [
+    "0,6 cm",
+    "3 cm",
+    "6 cm",
+    "12 cm",
+    "60 cm"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>A NBR 9574:2008 pede regularização (cimento e areia, traço 1:3) com <b>caimento mínimo de 1%</b> em direção aos ralos.</li><li>1% de 6,0 m = 0,01 × 600 cm = <b>6 cm</b>.</li></ol>De onde vêm os erros:<ul><li>0,6 cm: usou 0,1% ou errou a conversão de metros para centímetros;</li><li>3 cm: adotou 0,5%, que a NBR 9575 só admite em calhas e áreas internas; terraço é área externa;</li><li>12 cm: adotou 2%, que é admissível, mas não é o mínimo pedido;</li><li>60 cm: usou 10%.</li></ul>Atalho: com 1%, cada metro de distância dá 1 cm de desnível.",
+   "fonte": "NBR 9574:2008 e NBR 9575:2010 (caimento da regularização)"
+  },
+  {
+   "id": "ce08-q7",
+   "sub": "argamassa impermeável rígida",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um reservatório enterrado tem dimensões internas de 4 m × 3 m em planta e 2 m de altura. Fundo e paredes internas serão impermeabilizados com argamassa com aditivo hidrófugo, aplicada em camadas sucessivas até a espessura final prevista na NBR 9574:2008. Calculando pela área das superfícies internas e sem considerar perdas, o volume de argamassa impermeável necessário é de",
+   "alternativas": [
+    "0,60 m³",
+    "0,84 m³",
+    "1,56 m³",
+    "12,0 m³",
+    "1,20 m³"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Espessura: a argamassa impermeável com hidrófugo é aplicada em camadas sucessivas de 15 mm até <b>30 mm</b> de espessura final.</li><li>Área do fundo: 4 × 3 = 12 m².</li><li>Área das paredes: perímetro × altura = 2 × (4 + 3) × 2 = 28 m².</li><li>Área total: 12 + 28 = 40 m².</li><li>Volume: 40 m² × 0,030 m = <b>1,20 m³</b>.</li></ol>Erros que geram os distratores:<ul><li>0,60 m³: usou só uma camada de 15 mm;</li><li>0,84 m³: esqueceu o fundo (28 × 0,03);</li><li>1,56 m³: incluiu também a tampa (52 × 0,03), que não foi pedida;</li><li>12,0 m³: converteu 30 mm em 0,3 m.</li></ul>Sistema rígido é adequado aqui: reservatório enterrado não fica exposto ao sol e sofre pouca movimentação.",
+   "fonte": "NBR 9574:2008 (argamassa impermeável com aditivo hidrófugo)"
+  },
+  {
+   "id": "ce08-q8",
+   "sub": "solicitação: pressão negativa; rígido × flexível",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "A cortina de um subsolo tem lençol freático do lado de fora e só pode ser impermeabilizada pelo lado de dentro. O tipo de pressão exercida pela água e o sistema mais indicado são, respectivamente,",
+   "alternativas": [
+    "positiva; flexível, com membrana elastomérica",
+    "negativa; rígido, com argamassa ou cristalizante",
+    "negativa; flexível, com manta asfáltica não aderida",
+    "positiva; rígido, com argamassa ou cristalizante",
+    "de percolação; flexível, com pintura asfáltica"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pela NBR 9575:2010, a água sob <b>pressão negativa</b> atua no sentido <b>inverso</b> ao da impermeabilização, tentando descolá-la do substrato. É o caso de quem impermeabiliza por dentro com a água vindo de fora. Pressão <b>positiva</b> seria a água empurrando a camada contra o substrato (por exemplo, impermeabilização na face externa da cortina, ou no interior de um reservatório).</li><li>Sob pressão negativa, uma manta solta ou mal aderida seria simplesmente empurrada para fora. Por isso usam-se <b>sistemas rígidos</b> aderidos ao concreto (argamassa impermeável, cimento polimérico, cristalizante), adequados a estruturas enterradas e pouco sujeitas a fissuração.</li></ol>Distratores: trocar o sentido da pressão; indicar flexível, que é próprio de áreas expostas a sol e movimentação (coberturas, terraços); ou classificar como água de percolação, que escoa sem exercer pressão relevante.",
+   "fonte": "NBR 9575:2010 (tipos de solicitação e seleção do sistema)"
+  },
+  {
+   "id": "ce08-q9",
+   "sub": "ensaio de estanqueidade",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Concluída a manta no box de um banheiro, e antes da proteção mecânica, faz-se o ensaio de estanqueidade com lâmina d'água sobre a área impermeabilizada, com os ralos vedados. Segundo os cadernos de encargos de obras públicas, a duração mínima desse ensaio é de",
+   "alternativas": [
+    "12 h",
+    "24 h",
+    "48 h",
+    "72 h",
+    "7 dias"
+   ],
+   "correta": 3,
+   "explicacao": "O ensaio de estanqueidade (teste de lâmina d'água) deixa a área impermeabilizada cheia, com os ralos tampados, por no mínimo <b>72 horas</b>, prática consagrada na literatura técnica de impermeabilização e nos cadernos de encargos de obras públicas. Nesse período procura-se mancha ou gotejamento na face inferior da laje.<br>Por que antes da proteção mecânica: se houver falha, a manta ainda está exposta e o reparo é localizado; depois do contrapiso e do revestimento, achar o vazamento significa demolir.<br>Os distratores (12 h, 24 h e 48 h) são curtos demais para revelar infiltrações lentas; 7 dias confunde com a idade mínima da regularização para sistemas que exigem substrato seco.",
+   "fonte": "Caderno de encargos SUDECAP/PBH, cap. 9 (impermeabilização)"
+  },
+  {
+   "id": "ce08-q10",
+   "sub": "perfis laminados: identificação",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Perfil laminado de aço para uso estrutural, de seção I ou H duplamente simétrica, com faces das abas paralelas e alma mais fina que as abas, é designado, na NBR 15980, como perfil",
+   "alternativas": [
+    "W",
+    "U",
+    "I padrão",
+    "L",
+    "WT"
+   ],
+   "correta": 0,
+   "explicacao": "Pela NBR 15980, o perfil <b>W</b> é o I ou H <b>duplamente simétrico</b>, com <b>faces de aba paralelas</b> e alma mais fina que as abas. É o perfil de abas paralelas usado em vigas e pilares.<br>Os outros:<ul><li><b>U</b>: monossimétrico, com faces internas das abas inclinadas (cerca de 16,67%);</li><li><b>I padrão</b>: duplamente simétrico, mas com abas <b>inclinadas</b>, e é aí que o candidato desatento escorrega;</li><li><b>L</b>: cantoneira, em forma de L;</li><li><b>WT</b>: perfil T obtido pelo corte de um W ao meio, logo não é I nem H.</li></ul>Para lembrar: abas paralelas = W (vigas e pilares) ou HP (estacas); abas inclinadas = I e U.",
+   "fonte": "NBR 15980 (perfis laminados de aço para uso estrutural)"
+  },
+  {
+   "id": "ce08-q11",
+   "sub": "perfis laminados: reparo por solda",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na inspeção de perfis laminados (NBR 15980), uma peça tem defeitos superficiais que não saem por esmerilhamento. A área sob inspeção é de 2,0 m². Para que o reparo por solda seja admitido, a soma das áreas soldadas pode ser de, no máximo,",
+   "alternativas": [
+    "0,03 m²",
+    "0,10 m²",
+    "0,30 m²",
+    "0,50 m²",
+    "0,60 m²"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pela NBR 15980, defeito superficial que não pode ser removido por esmerilhamento pode ser reparado por solda, desde que a soma das áreas soldadas não passe de <b>15%</b> da área sob inspeção.</li><li>15% de 2,0 m² = 0,15 × 2,0 = <b>0,30 m²</b>.</li></ol>Origem dos distratores:<ul><li>0,03 m²: usou 1,5% (vírgula no lugar errado);</li><li>0,10 m²: usou 5%;</li><li>0,50 m²: usou 25%;</li><li>0,60 m²: usou 30%.</li></ul>Atalho mental: 10% de 2,0 é 0,20; metade disso (5%) é 0,10; somando, 15% = 0,30.",
+   "fonte": "NBR 15980 (condições de superfície e reparo)"
+  },
+  {
+   "id": "ce08-q12",
+   "sub": "aços para concreto armado: categorias",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Sobre os aços destinados a armaduras para concreto armado, classificados pela NBR 7480, é correto afirmar:",
+   "alternativas": [
+    "O CA-50 é fio trefilado a frio e pode ter superfície lisa.",
+    "O CA-25 deve ter obrigatoriamente superfície nervurada.",
+    "O CA-50 tem resistência característica de escoamento de 50 MPa.",
+    "O CA-60 apresenta patamar de escoamento bem definido.",
+    "O CA-60 é fio obtido por trefilação, com diâmetro de até 10 mm."
+   ],
+   "correta": 4,
+   "explicacao": "<ul><li><b>Correta</b>: o CA-60 é <b>fio</b>, obtido por <b>trefilação a frio</b>, com diâmetro nominal até 10 mm (NBR 7480).</li><li>CA-50 como fio trefilado e liso: errado. CA-25 e CA-50 são <b>barras laminadas a quente</b>, e o CA-50 é obrigatoriamente <b>nervurado</b>.</li><li>CA-25 nervurado: errado. O CA-25 é <b>liso</b>.</li><li>CA-50 com 50 MPa: errado. O número é o f<sub>yk</sub> em kN/cm²: 50 kN/cm² = <b>500 MPa</b>. É o erro de unidade preferido das bancas.</li><li>CA-60 com patamar: errado. O trabalho a frio elimina o patamar; o escoamento do CA-60 é convencional, a 0,2% de deformação permanente (NBR 6118, item 8.3).</li></ul>",
+   "fonte": "NBR 7480; NBR 6118:2023, item 8.3"
+  },
+  {
+   "id": "ce08-q13",
+   "sub": "aço CA-50: força de escoamento",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma barra de aço CA-50 tem área de seção transversal de 1,25 cm². A força de tração que leva a barra a atingir sua resistência característica de escoamento é de",
+   "alternativas": [
+    "6,25 kN",
+    "62,5 kN",
+    "75,0 kN",
+    "54,3 kN",
+    "625 kN"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>CA-50: f<sub>yk</sub> = 500 MPa = 500 N/mm² = <b>50 kN/cm²</b> (o número da categoria já está em kN/cm²).</li><li>F = f<sub>yk</sub> × A = 50 × 1,25 = <b>62,5 kN</b>.</li></ol>De onde vêm os distratores:<ul><li>6,25 kN: usou 5 kN/cm², errando a conversão de MPa;</li><li>625 kN: usou 500 kN/cm², sem converter;</li><li>75,0 kN: usou o CA-60 (60 × 1,25);</li><li>54,3 kN: dividiu por γ<sub>s</sub> = 1,15, obtendo a força de cálculo, mas o enunciado pede a resistência <b>característica</b>.</li></ul>Lembrete: 1 MPa = 0,1 kN/cm².",
+   "fonte": "NBR 7480; NBR 6118:2023, item 8.3"
+  },
+  {
+   "id": "ce08-q14",
+   "sub": "aço CA-60: escoamento convencional",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O aço CA-60, obtido por trefilação a frio, não apresenta patamar de escoamento definido no ensaio de tração. Por isso, sua resistência de escoamento é tomada como",
+   "alternativas": [
+    "a tensão máxima atingida no ensaio de tração",
+    "a tensão em que termina o trecho reto do diagrama",
+    "a tensão de ruptura dividida pelo coeficiente 1,15",
+    "a tensão com deformação permanente de 0,2%",
+    "a tensão correspondente a deformação total de 1%"
+   ],
+   "correta": 3,
+   "explicacao": "Aço trabalhado a frio, como o CA-60, sai do regime elástico sem patamar: a curva tensão-deformação encurva aos poucos. Adota-se então um escoamento <b>convencional</b>: a tensão que deixa uma <b>deformação permanente (residual) de 0,2%</b> após o descarregamento (NBR 6118, item 8.3.6).<br>Os distratores:<ul><li>tensão máxima do ensaio é a <b>resistência à tração</b> (f<sub>st</sub>), não o escoamento;</li><li>fim do trecho reto é o <b>limite de proporcionalidade</b>, sem valor normativo de projeto;</li><li>dividir por 1,15 é passar de valor característico para valor de cálculo, e se aplica ao f<sub>yk</sub>, não à ruptura;</li><li>1% de deformação total confunde deformação total com residual.</li></ul>CA-25 e CA-50, laminados a quente, têm patamar e não precisam desse artifício.",
+   "fonte": "NBR 6118:2023, item 8.3.6"
+  },
+  {
+   "id": "ce08-q15",
+   "sub": "diagrama tensão-deformação do aço",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No ensaio de tração de um aço com patamar de escoamento, após o patamar a tensão volta a subir até um valor máximo; em seguida, a seção do corpo de prova se reduz localmente até a ruptura. Essas duas fases são chamadas, respectivamente, de",
+   "alternativas": [
+    "encruamento e estricção",
+    "estricção e encruamento",
+    "fluência e relaxação",
+    "regime elástico e escoamento",
+    "relaxação e fadiga"
+   ],
+   "correta": 0,
+   "explicacao": "Sequência do diagrama de um aço dúctil (como o CA-50 ou um aço estrutural laminado):<ol><li><b>regime elástico</b>: trecho reto, deformação reversível;</li><li><b>escoamento</b>: patamar, a deformação cresce com tensão praticamente constante;</li><li><b>encruamento</b>: o aço volta a ganhar resistência, e a tensão sobe até o máximo (resistência à tração);</li><li><b>estricção</b>: forma-se um pescoço, a área cai localmente e a força diminui até a ruptura.</li></ol>Distratores: inverter a ordem (estricção vem por último); confundir com fenômenos dependentes do tempo, como <b>fluência</b> (deformação crescente sob tensão constante) e <b>relaxação</b> (perda de tensão sob deformação constante); ou com <b>fadiga</b>, ruptura por cargas repetidas.",
+   "fonte": "Conceito consagrado de ensaio de tração de metais"
+  },
+  {
+   "id": "ce08-q16",
+   "sub": "corrosão: galvanização",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma estrutura metálica externa foi galvanizada a fogo. Mesmo onde o revestimento sofre um risco que expõe o aço, a corrosão do aço é retardada porque o zinco",
+   "alternativas": [
+    "é mais nobre que o ferro e por isso não se oxida no ar",
+    "forma liga com cromo e torna o aço inoxidável",
+    "corrói antes do aço, protegendo-o por sacrifício",
+    "isola eletricamente o aço do meio ambiente",
+    "eleva a resistência de escoamento do aço"
+   ],
+   "correta": 2,
+   "explicacao": "A galvanização cobre o aço com <b>zinco</b>, que protege de dois modos:<ol><li><b>barreira</b>: o revestimento impede o contato do aço com água e oxigênio;</li><li><b>sacrifício</b> (proteção catódica): o zinco é <b>menos nobre</b> que o ferro; num risco, ele é que se oxida, e o aço exposto fica protegido.</li></ol>É o segundo mecanismo que explica a situação do enunciado, em que a barreira já foi rompida.<br>Distratores: o zinco é menos nobre, não mais (por isso se sacrifica); aço inoxidável é liga com cromo, outro processo; o zinco é condutor, não isolante; e o revestimento não altera a resistência mecânica do aço. A pintura com fundo anticorrosivo é a outra proteção usual, mas atua só como barreira (ou inibidor).",
+   "fonte": "Conceito consagrado de proteção contra corrosão"
+  },
+  {
+   "id": "ce08-q17",
+   "sub": "aços para protensão: noções",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Sobre os aços utilizados em concreto protendido, é correto afirmar:",
+   "alternativas": [
+    "Têm resistência menor que a do CA-50, pois precisam ser mais dúcteis.",
+    "Só passam a trabalhar depois que o concreto fissura, como no CA-50.",
+    "Fluência é a perda de tensão do aço mantido com comprimento constante.",
+    "Relaxação é o aumento da deformação do aço mantido sob tensão constante.",
+    "Relaxação é a perda de tensão do aço mantido com comprimento constante."
+   ],
+   "correta": 4,
+   "explicacao": "O aço de protensão é <b>tracionado antes</b> de a estrutura receber carga e fica ancorado com comprimento praticamente constante. Com o tempo, a tensão nele cai: é a <b>relaxação</b>, perda de tensão sob deformação constante. Por isso os fabricantes oferecem aços de <b>relaxação baixa</b>, que perdem menos protensão.<br>Os distratores:<ul><li>a resistência do aço de protensão é <b>muito maior</b> que a do CA-50; é isso que permite aplicar grandes forças com pouca área;</li><li>trabalhar só depois da fissuração descreve a armadura passiva, não a ativa, que já é pré-alongada;</li><li>as duas definições trocadas são a pegadinha: <b>fluência</b> é deformação crescente sob tensão constante; <b>relaxação</b> é tensão decrescente sob deformação constante.</li></ul>",
+   "fonte": "Conceito consagrado (aço de armadura ativa)"
+  },
+  {
+   "id": "ce08-q18",
+   "sub": "madeira: umidade e retratibilidade",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Sobre a umidade e a retração da madeira, considere as afirmações.<br>I. Acima do ponto de saturação das fibras, a perda de água praticamente não causa retração.<br>II. A retração na direção longitudinal (axial) é muito menor que nas direções radial e tangencial.<br>III. A NBR 7190 refere as propriedades de resistência e rigidez à umidade de 12%.<br>IV. Em geral, a retração radial é maior que a tangencial.<br>Está correto o que se afirma em",
+   "alternativas": [
+    "I e IV, apenas.",
+    "I, II e III, apenas.",
+    "II e IV, apenas.",
+    "I, III e IV, apenas.",
+    "II e III, apenas."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li><b>I – correta.</b> Acima do ponto de saturação das fibras (PSF) sai a água livre, que fica nos vazios das células; a parede celular continua saturada, e a peça não muda de dimensão. Abaixo do PSF sai a água de impregnação da parede, e aí a madeira retrai.</li><li><b>II – correta.</b> A madeira é anisotrópica: a retração longitudinal é quase nula.</li><li><b>III – correta.</b> A NBR 7190 adota 12% como umidade de referência; resultados a outras umidades são corrigidos para 12%.</li><li><b>IV – errada.</b> A ordem é <b>tangencial &gt; radial &gt; longitudinal</b>. A diferença entre tangencial e radial é o que faz a tábua empenar ao secar.</li></ol>Quem marca uma opção com IV inverteu a ordem radial-tangencial.",
+   "fonte": "NBR 7190-1:2022 (umidade de referência de 12%); conceito consagrado de retratibilidade"
+  },
+  {
+   "id": "ce08-q19",
+   "sub": "madeira: derivados",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Sobre os produtos derivados de madeira usados na construção, é correto afirmar:",
+   "alternativas": [
+    "O CLT tem camadas de tábuas coladas todas com fibras na mesma direção.",
+    "O MDF é feito de partículas grandes orientadas em camadas cruzadas.",
+    "O compensado tem lâminas coladas todas com fibras na mesma direção.",
+    "A MLC tem lâminas coladas com fibras paralelas e serve a vigas longas.",
+    "O OSB é feito de fibras finas prensadas, sem qualquer orientação."
+   ],
+   "correta": 3,
+   "explicacao": "<ul><li><b>Correta</b>: a <b>MLC</b> (madeira lamelada colada) une lâminas com as fibras <b>paralelas</b> ao eixo da peça; o resultado são vigas e arcos de grandes vãos.</li><li><b>CLT</b> (madeira lamelada colada cruzada): camadas de tábuas <b>cruzadas</b> a 90°, formando painéis de parede e laje. A afirmação descreve a MLC.</li><li><b>MDF</b>: <b>fibras</b> finas aglutinadas com resina, sem orientação. Partículas grandes orientadas descrevem o OSB.</li><li><b>Compensado</b>: lâminas finas coladas com fibras <b>cruzadas</b> entre camadas sucessivas; é o painel clássico de fôrmas.</li><li><b>OSB</b>: <b>tiras</b> (lascas) orientadas em camadas cruzadas. Fibras finas sem orientação descrevem o MDF.</li></ul>A pegadinha é trocar paralelo por cruzado e fibra por partícula.",
+   "fonte": "Conceito consagrado de derivados de madeira"
+  },
+  {
+   "id": "ce08-q20",
+   "sub": "madeira: preservação em autoclave",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Mourões de eucalipto que ficarão enterrados devem receber preservativo, como o CCA, impregnado profundamente na madeira por meio de ciclos de vácuo e pressão. Esse tratamento é feito em",
+   "alternativas": [
+    "autoclave",
+    "pincelamento",
+    "imersão rápida",
+    "aspersão",
+    "estufa de secagem"
+   ],
+   "correta": 0,
+   "explicacao": "O tratamento em <b>autoclave</b> coloca a madeira num cilindro fechado: o vácuo retira o ar das células e a pressão força o preservativo (como o CCA) a penetrar fundo no alburno. É o processo indicado para peças em contato com o solo ou a umidade, como mourões, postes e dormentes.<br>Os distratores:<ul><li><b>pincelamento</b>, <b>aspersão</b> e <b>imersão rápida</b> são tratamentos superficiais, sem pressão; a penetração é rasa, insuficiente para peça enterrada;</li><li><b>estufa de secagem</b> reduz a umidade da madeira, mas não aplica preservativo; secar e preservar são etapas diferentes.</li></ul>",
+   "fonte": "Conceito consagrado de preservação de madeira"
+  },
+  {
+   "id": "ce08-q21",
+   "sub": "vidro temperado",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "A folha de vidro temperado de uma porta chegou à obra 2 cm mais larga que o vão. A providência tecnicamente correta é",
+   "alternativas": [
+    "cortar a folha na obra com disco diamantado",
+    "lixar a borda até reduzir os 2 cm",
+    "encomendar nova folha com a medida certa",
+    "reaquecer a borda e cortá-la ainda quente",
+    "furar e recortar a folha antes de instalá-la"
+   ],
+   "correta": 2,
+   "explicacao": "O vidro temperado é aquecido e resfriado bruscamente: a superfície fica comprimida e o miolo tracionado, em equilíbrio. Isso o torna bem mais resistente e faz com que, ao quebrar, se fragmente em pedaços pequenos, por isso é vidro de segurança. A contrapartida: <b>depois da têmpera ele não pode ser cortado, furado nem desbastado</b>, porque qualquer intervenção rompe o equilíbrio de tensões e a peça estilhaça inteira.<br>Logo, cortes, furos e recortes têm de ser feitos <b>antes</b> da têmpera, e uma peça com medida errada deve ser refeita.<br>Os distratores propõem justamente cortar, lixar ou furar a peça já temperada; o reaquecimento local também não resolve, pois desfaz a têmpera de forma descontrolada.",
+   "fonte": "Conceito consagrado; NBR 7199:2016 (vidros na construção civil)"
+  },
+  {
+   "id": "ce08-q22",
+   "sub": "tipos de vidro",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Assinale a alternativa que associa corretamente o tipo de vidro à sua característica.",
+   "alternativas": [
+    "Laminado: ao quebrar, desfaz-se em pequenos fragmentos soltos.",
+    "Temperado: película de PVB entre lâminas retém os cacos.",
+    "Aramado: alta transparência, próprio para controle solar.",
+    "Float comum: vidro de segurança obtido por têmpera térmica.",
+    "Insulado: duas chapas com câmara de ar, melhora o isolamento."
+   ],
+   "correta": 4,
+   "explicacao": "<ul><li><b>Correta</b>: o vidro <b>insulado</b> (duplo) une duas ou mais chapas separadas por câmara de ar ou gás, o que melhora o isolamento térmico e acústico.</li><li><b>Laminado</b>: a película (PVB) entre as lâminas <b>retém os cacos</b>; quem se desfaz em fragmentos pequenos é o temperado. As duas descrições foram trocadas, pegadinha frequente.</li><li><b>Aramado</b>: tem tela metálica incorporada, que segura os pedaços na quebra; é vidro de segurança, não de controle solar. Controle solar é função do vidro <b>refletivo</b>.</li><li><b>Float comum</b> (recozido): é o vidro plano básico, sem têmpera e <b>não</b> é de segurança.</li></ul>Vidros de segurança: temperado, laminado e aramado.",
+   "fonte": "Conceito consagrado; NBR 7199:2016"
+  },
+  {
+   "id": "ce08-q23",
+   "sub": "defeitos de pintura: saponificação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Tinta látex foi aplicada sobre reboco executado poucos dias antes. Semanas depois, a película ficou manchada, amolecida e pegajosa, soltando-se da parede, embora o reboco por baixo esteja firme. O defeito descrito é:",
+   "alternativas": [
+    "eflorescência",
+    "saponificação",
+    "calcinação",
+    "desagregamento",
+    "bolhas"
+   ],
+   "correta": 1,
+   "explicacao": "A <b>saponificação</b> é a reação da <b>alcalinidade</b> do reboco ainda fresco (cal e cimento) com a resina da tinta, na presença de umidade. A resina vira uma espécie de sabão: a película mancha, amolece, fica pegajosa e perde aderência. Prevenção: esperar a cura do reboco e usar fundo adequado.<br>Por que não são os outros:<ul><li><b>eflorescência</b>: depósito de sais brancos levados à superfície pela umidade, sem amolecer a película;</li><li><b>calcinação</b>: a resina se degrada (sol, intempérie) e a superfície libera pó;</li><li><b>desagregamento</b>: é o <b>reboco</b> mal curado que esfarela e se solta junto com a tinta, e aqui o reboco está firme;</li><li><b>bolhas</b>: formam-se geralmente por umidade ou base suja.</li></ul>",
+   "fonte": "Conceito consagrado de patologia de pintura"
+  },
+  {
+   "id": "ce08-q24",
+   "sub": "tintas: fundos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma parede externa com reboco antigo será repintada. A superfície está pulverulenta e esfarela levemente ao toque, mesmo após a limpeza. Antes da tinta de acabamento, o produto indicado é",
+   "alternativas": [
+    "selador acrílico pigmentado",
+    "massa corrida PVA",
+    "primer anticorrosivo",
+    "fundo preparador de paredes",
+    "verniz acrílico"
+   ],
+   "correta": 3,
+   "explicacao": "Superfície que solta pó ou esfarela precisa de <b>fundo preparador de paredes</b>: produto de baixa viscosidade que penetra no substrato e <b>aglutina</b> as partículas soltas, dando coesão para a tinta aderir.<br>Os distratores:<ul><li><b>selador acrílico</b>: uniformiza a absorção de reboco novo e firme, mas não tem a penetração necessária para fixar partículas soltas;</li><li><b>massa corrida PVA</b>: nivela pequenas imperfeições em ambiente interno; sobre base que esfarela, solta junto, e em área externa não é indicada;</li><li><b>primer anticorrosivo</b>: é fundo para metal;</li><li><b>verniz</b>: acabamento transparente, sobretudo para madeira.</li></ul>Resumo: selador uniformiza, fundo preparador fixa, primer protege o metal.",
+   "fonte": "Conceito consagrado de sistemas de pintura"
+  }
+ ]
+}

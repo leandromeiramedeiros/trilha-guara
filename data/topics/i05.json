@@ -1,0 +1,574 @@
+{
+ "id": "i05",
+ "materia": "info",
+ "titulo": "E-mail e Internet",
+ "resumo": [
+  "<b>Busca no Google</b>: <code>\"frase exata\"</code> entre aspas; <code>-palavra</code> exclui (menos colado na palavra e fora das aspas); <code>site:</code> limita a um site ou domínio; <code>filetype:</code> limita ao tipo de arquivo; <code>OR</code> em maiúsculas aceita qualquer um dos termos. Sem espaço depois dos dois-pontos. Ex.: <code>drenagem site:sp.gov.br filetype:pdf</code>.",
+  "<b>Navegação anônima</b> (Chrome) e <b>InPrivate</b> (Edge), atalho <code>Ctrl+Shift+N</code> (no Firefox, a janela privativa é <code>Ctrl+Shift+P</code>): ao fechar, não ficam histórico, cookies e dados de sites nem informações de formulários. <b>Continuam</b> os arquivos baixados e os favoritos. Não é VPN: sites, rede do trabalho e provedor seguem vendo a atividade.",
+  "<b>Atalhos do Chrome</b>: <code>Ctrl+T</code> nova guia; <code>Ctrl+W</code> fecha a guia; <code>Ctrl+Shift+T</code> reabre a guia fechada; <code>Ctrl+N</code> nova janela; <code>Ctrl+H</code> histórico; <code>Ctrl+J</code> downloads; <code>Ctrl+D</code> favoritar; <code>Ctrl+L</code> barra de endereço; <code>Ctrl+9</code> última guia; <code>Ctrl+F</code> localizar; <code>Ctrl+P</code> imprimir; <code>F5</code> recarregar; <code>Ctrl+F5</code> recarregar ignorando o cache; <code>Ctrl</code> + <code>+</code>/<code>-</code> zoom e <code>Ctrl+0</code> volta ao 100%; <code>F11</code> tela cheia.",
+  "<b>Histórico</b> registra sozinho toda página aberta fora da janela anônima, favorita ou não. <b>Favorito</b> só existe se você salvar. <b>Pop-up</b>: bloqueado por padrão, com o ícone \"Pop-up bloqueado\" na barra de endereço. <b>Cookies</b> são arquivos criados pelos sites (login, preferências); <b>cache</b> guarda partes das páginas, como imagens, para abrir mais rápido.",
+  "<b>Para e Cc</b> ficam à vista de todos os destinatários. <b>Cco</b> (cópia oculta): só o remetente vê quem está lá. Quem está em Cco enxerga Para e Cc, mas não enxerga os outros nomes em Cco.",
+  "<b>Responder</b> vai só para o remetente; <b>Responder a todos</b> vai para o remetente e para quem está em Para e Cc (quem estava em Cco não recebe). As respostas <b>não levam</b> os anexos. <b>Encaminhar</b>: você digita os destinatários e os anexos <b>vão junto</b>.",
+  "O <b>anexo</b> vai para todos os destinatários da mesma mensagem: arquivo só para uma pessoa exige <b>duas mensagens</b>. Limites padrão: Gmail, 25 MB na soma dos anexos (acima disso vira link do Google Drive); Outlook 2016 em contas de internet, 20 MB. Executáveis (<code>.exe</code>, <code>.bat</code>) são barrados: o Gmail não deixa anexar nem receber; o Outlook bloqueia a abertura do anexo recebido.",
+  "<b>Pastas</b>: escrita e não enviada fica em <b>Rascunhos</b>; mandada e ainda não saiu, <b>Caixa de Saída</b> (Outlook); já saiu, <b>Itens Enviados</b>; suspeita, <b>Lixo Eletrônico</b> (Spam); apagada, <b>Itens Excluídos</b> (Lixeira; no Gmail, por 30 dias). No Gmail, mensagem marcada com estrela aparece em <b>Com estrela</b>.",
+  "<b>URL</b> = protocolo + domínio + caminho: <code>https://www.exemplo.sp.gov.br/obras/edital.pdf</code>. <b>HTTPS</b> criptografa a conexão, mas não garante que o site é honesto: confira o domínio. <code>.gov.br</code> governo, <code>.com.br</code> comércio, <code>.org.br</code> entidades sem fins lucrativos. <b>Phishing</b>: mensagem ou site falso que imita um confiável para roubar dados.",
+  "<b>Protocolos</b>: <b>SMTP</b> envia; <b>POP</b> e <b>IMAP</b> acessam o que chegou. POP baixa para o computador (no modelo clássico, as mensagens saem do servidor; o programa pode manter uma cópia lá por um tempo, se configurado); IMAP deixa no servidor e sincroniza vários aparelhos. <b>Imprimir página</b>: <code>Ctrl+P</code> e escolher o destino (a impressora ou \"Salvar como PDF\")."
+ ],
+ "normas": [],
+ "licoes": [
+  {
+   "id": "i05-l1",
+   "titulo": "Google e Chrome: busca, anônima e atalhos",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Cinco buscas quase iguais. Qual funciona?",
+     "html": "<p>Você precisa do <b>PDF</b> do edital de drenagem, e só serve o que está no <b>site da prefeitura</b>. A VUNESP mostra cinco buscas parecidas; uma só está certa.</p><table><thead><tr><th>Operador</th><th>O que faz</th></tr></thead><tbody><tr><td><code>\"muro de arrimo\"</code></td><td>frase exata</td></tr><tr><td><code>-gabião</code></td><td>exclui a palavra</td></tr><tr><td><code>site:sp.gov.br</code></td><td>só esse site ou domínio</td></tr><tr><td><code>filetype:pdf</code></td><td>só esse tipo de arquivo</td></tr><tr><td><code>ponte OR viaduto</code></td><td>qualquer um dos dois</td></tr></tbody></table><div class=\"callout\">Nada de espaço depois dos dois-pontos. O menos fica colado na palavra e <b>fora</b> das aspas.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Qual busca no Google traz só arquivos PDF sobre drenagem publicados no site exemplo.sp.gov.br?",
+     "alternativas": [
+      "<code>drenagem paginas:exemplo.sp.gov.br type:pdf</code>",
+      "<code>drenagem site: exemplo.sp.gov.br *.pdf</code>",
+      "<code>\"drenagem site:exemplo.sp.gov.br filetype:pdf\"</code>",
+      "<code>drenagem site:exemplo.sp.gov.br filetype:pdf</code>"
+     ],
+     "correta": 3,
+     "explicacao": "<code>site:</code> prende a busca ao domínio e <code>filetype:</code> ao tipo de arquivo, os dois sem espaço depois dos dois-pontos. <code>paginas:</code> e <code>type:</code> são operadores inventados. <code>*.pdf</code> é curinga de nome de arquivo do Windows, não operador do Google, e ainda há espaço depois de <code>site:</code>. Com tudo entre aspas, o Google procura aquele texto como frase exata."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Navegação anônima: o que some e o que fica",
+     "html": "<p>Atalho no Chrome e no Edge (InPrivate): <code>Ctrl+Shift+N</code>. Ao fechar as janelas anônimas, o navegador apaga o rastro <b>local</b>, o do seu computador.</p><svg viewBox=\"0 0 320 150\"><rect x=\"4\" y=\"4\" width=\"152\" height=\"142\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"164\" y=\"4\" width=\"152\" height=\"142\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"80\" y=\"26\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">NÃO GUARDA</text><line x1=\"14\" y1=\"36\" x2=\"146\" y2=\"36\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"16\" y=\"60\" font-size=\"12\" fill=\"currentColor\">histórico</text><text x=\"16\" y=\"84\" font-size=\"12\" fill=\"currentColor\">cookies</text><text x=\"16\" y=\"108\" font-size=\"12\" fill=\"currentColor\">dados de sites</text><text x=\"16\" y=\"132\" font-size=\"12\" fill=\"currentColor\">formulários</text><text x=\"240\" y=\"26\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">CONTINUA</text><line x1=\"174\" y1=\"36\" x2=\"306\" y2=\"36\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"176\" y=\"60\" font-size=\"12\" fill=\"currentColor\">arquivos baixados</text><text x=\"176\" y=\"84\" font-size=\"12\" fill=\"currentColor\">favoritos salvos</text><text x=\"176\" y=\"108\" font-size=\"12\" fill=\"currentColor\">sites veem você</text><text x=\"176\" y=\"132\" font-size=\"12\" fill=\"currentColor\">rede e provedor veem</text></svg><div class=\"callout\">Anônima não é VPN: os sites, a rede do trabalho e o provedor continuam vendo o que você acessa.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um servidor abre uma janela anônima do Chrome no computador da prefeitura, baixa uma planilha e fecha a janela. O que é verdade?",
+     "alternativas": [
+      "O endereço IP ficou oculto para os sites visitados.",
+      "A planilha baixada continua na pasta Downloads.",
+      "O provedor de internet não registrou os acessos.",
+      "As páginas visitadas aparecem no histórico.",
+      "O administrador da rede não consegue ver os acessos."
+     ],
+     "correta": 1,
+     "explicacao": "A janela anônima só deixa de guardar, no próprio computador, o histórico, os cookies e dados de sites e as informações de formulários. Arquivos baixados e favoritos permanecem. IP oculto, provedor \"cego\" e rede sem visão dos acessos são a pegadinha de vender a anônima como VPN. E a página visitada em modo anônimo não entra no histórico."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Atalhos do Chrome que caem",
+     "html": "<table><thead><tr><th>Atalho</th><th>Faz</th></tr></thead><tbody><tr><td><code>Ctrl+T</code></td><td>nova guia</td></tr><tr><td><code>Ctrl+W</code></td><td>fecha a guia</td></tr><tr><td><code>Ctrl+Shift+T</code></td><td>reabre a guia fechada</td></tr><tr><td><code>Ctrl+N</code></td><td>nova janela</td></tr><tr><td><code>Ctrl+Shift+N</code></td><td>janela anônima</td></tr><tr><td><code>Ctrl+H</code></td><td>histórico</td></tr><tr><td><code>Ctrl+J</code></td><td>downloads</td></tr><tr><td><code>Ctrl+D</code></td><td>salva nos favoritos</td></tr><tr><td><code>Ctrl+L</code></td><td>barra de endereço</td></tr><tr><td><code>Ctrl+9</code></td><td>última guia</td></tr><tr><td><code>Ctrl+F5</code></td><td>recarrega ignorando o cache</td></tr><tr><td><code>Ctrl</code> + <code>+</code> / <code>-</code> / <code>0</code></td><td>aumenta, diminui, volta o zoom a 100%</td></tr></tbody></table><p><b>H</b> de Histórico. <b>D</b> de a<b>D</b>icionar favorito. <b>L</b> de Link, o endereço. <b>T</b> de Tab, guia em inglês. Sobrou o <b>J</b>: downloads.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "No Chrome, há 6 guias abertas e a 2ª está ativa. Você pressiona <code>Ctrl+9</code>. O que acontece?",
+     "alternativas": [
+      "Nada: não existe a 9ª guia.",
+      "O Chrome vai para a 3ª guia, a próxima.",
+      "Abre a página de downloads.",
+      "O Chrome vai para a 6ª guia, a última."
+     ],
+     "correta": 3,
+     "explicacao": "<code>Ctrl+1</code> a <code>Ctrl+8</code> levam à guia daquela posição, mas <code>Ctrl+9</code> leva sempre à <b>última guia</b>, não importa quantas existam: aqui, a 6ª. Quem lê o 9 como \"nona guia\" marca que nada acontece. A próxima guia é <code>Ctrl+Tab</code> e a página de downloads é <code>Ctrl+J</code>."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Histórico, favoritos e pop-up",
+     "html": "<table><thead><tr><th>Recurso</th><th>Guarda o quê</th><th>Atalho</th></tr></thead><tbody><tr><td>Histórico</td><td>toda página aberta, favorita ou não</td><td><code>Ctrl+H</code></td></tr><tr><td>Favoritos</td><td>só o que você salvou</td><td><code>Ctrl+D</code></td></tr><tr><td>Downloads</td><td>lista de arquivos baixados</td><td><code>Ctrl+J</code></td></tr></tbody></table><p>O histórico se forma sozinho; só não entra o que foi visto em janela anônima.</p><p><b>Pop-up</b>: o Chrome bloqueia por padrão e mostra o ícone <b>Pop-up bloqueado</b> na barra de endereço. Clique nele para liberar aquele site.</p>"
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra Internet",
+     "html": "<ul><li><b>Busca</b>: cinco strings vizinhas. Erradas clássicas: parênteses, <code>+</code>, <code>NOT</code>, <code>&lt;&gt;</code>, <code>paginas:</code>, <code>type:</code>, <code>*.pdf</code>, menos dentro das aspas, cada palavra em aspas separadas.</li><li><b>Anônima vendida como VPN</b>: \"oculta o IP\", \"o provedor não rastreia\", \"protege em Wi-Fi aberto\", \"muda a localização\". Tudo falso.</li><li><b>Histórico x favoritos</b>: página visitada e não salva está no histórico, não nos favoritos.</li><li><b>Atalhos com função trocada</b> entre L, J, D, T e H.</li></ul><div class=\"callout\">O enunciado diz \"em sua configuração padrão\": responda pelo comportamento padrão do navegador.</div>"
+    }
+   ]
+  },
+  {
+   "id": "i05-l2",
+   "titulo": "E-mail: Cco, anexos, pastas e URL",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Para, Cc, Cco: quem sabe de quem?",
+     "html": "<p>Você envia a medição da obra com este cabeçalho. Quem fica sabendo que Carla recebeu?</p><svg viewBox=\"0 0 320 132\"><rect x=\"4\" y=\"4\" width=\"128\" height=\"124\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"14\" y=\"28\" font-size=\"13\" fill=\"currentColor\">De: Você</text><text x=\"14\" y=\"56\" font-size=\"13\" fill=\"currentColor\">Para: Ana</text><text x=\"14\" y=\"84\" font-size=\"13\" fill=\"currentColor\">Cc: Bruno</text><line x1=\"4\" y1=\"94\" x2=\"132\" y2=\"94\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"14\" y=\"116\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">Cco: Carla</text><text x=\"144\" y=\"28\" font-size=\"12\" fill=\"currentColor\">Ana vê: Ana e Bruno</text><text x=\"144\" y=\"56\" font-size=\"12\" fill=\"currentColor\">Bruno vê: Ana e Bruno</text><text x=\"144\" y=\"84\" font-size=\"12\" fill=\"currentColor\">Carla vê: Ana e Bruno</text><text x=\"144\" y=\"116\" font-size=\"12\" font-weight=\"bold\" fill=\"currentColor\">Carla: só você vê</text></svg><p><b>Cc</b> é cópia à vista de todos. <b>Cco</b> é cópia oculta: só o remetente sabe quem está lá. Com duas pessoas em Cco, uma não vê a outra.</p><p>No Outlook 2016, o campo aparece pela guia <b>Opções</b>, botão <b>Cco</b>.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Paulo envia um e-mail com Para: Ana; Cc: Bruno; Cco: Carla e Davi. Quais destinatários Carla consegue ver, além dela mesma?",
+     "alternativas": [
+      "Ana, Bruno e Davi",
+      "Apenas Ana",
+      "Ana e Bruno",
+      "Apenas Davi",
+      "Nenhum"
+     ],
+     "correta": 2,
+     "explicacao": "Quem está em Cco enxerga os campos Para e Cc, portanto Ana e Bruno. Não enxerga os outros nomes em Cco: Davi fica oculto para Carla, e Carla para Davi. Incluir Davi é o erro de achar que os ocultos se veem entre si; \"nenhum\" é o erro de inverter a regra, como se o Cco não visse ninguém."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Responder, Responder a todos, Encaminhar",
+     "html": "<table><thead><tr><th>Botão</th><th>Vai para</th><th>Anexos</th></tr></thead><tbody><tr><td>Responder</td><td>só o remetente</td><td>não vão</td></tr><tr><td>Responder a todos</td><td>remetente + Para + Cc</td><td>não vão</td></tr><tr><td>Encaminhar</td><td>quem você digitar</td><td>vão junto</td></tr></tbody></table><p>Quem estava em <b>Cco</b> não recebe o \"Responder a todos\" dos outros.</p><div class=\"callout\">O anexo vai para <b>todos</b> os destinatários da mesma mensagem. Quer mandar o arquivo só para um deles? São <b>duas mensagens</b>.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Ana recebe de Paulo um e-mail com o anexo planta.pdf e com cópia (Cc) para Bruno. No Outlook 2016, ela clica em Responder a Todos e envia. O que acontece?",
+     "alternativas": [
+      "Paulo e Bruno recebem a resposta, sem o anexo.",
+      "Paulo e Bruno recebem a resposta, com o anexo.",
+      "Só Paulo recebe a resposta, sem o anexo.",
+      "Só Paulo recebe a resposta, com o anexo."
+     ],
+     "correta": 0,
+     "explicacao": "Responder a Todos manda para o remetente (Paulo) e para quem está em Para e Cc (Bruno). Respostas não incluem os anexos da mensagem original. \"Só Paulo\" seria o botão Responder. Para o anexo seguir adiante, o botão é Encaminhar, que inclui os anexos automaticamente."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Em que pasta a mensagem está?",
+     "html": "<table><thead><tr><th>Situação</th><th>Pasta</th></tr></thead><tbody><tr><td>chegou</td><td>Caixa de Entrada</td></tr><tr><td>escrita, ainda não enviada</td><td><b>Rascunhos</b></td></tr><tr><td>mandei enviar, ainda não saiu (Outlook)</td><td>Caixa de Saída</td></tr><tr><td>já saiu</td><td>Itens Enviados</td></tr><tr><td>suspeita de propaganda ou golpe</td><td>Lixo Eletrônico (Spam)</td></tr><tr><td>apagada</td><td>Itens Excluídos (Lixeira)</td></tr></tbody></table><p>No Gmail: a Lixeira guarda a mensagem por 30 dias, e a mensagem marcada com estrela aparece em <b>Com estrela</b>.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um engenheiro escreve um e-mail no Outlook 2016, não preenche o destinatário, fecha a janela e aceita salvar. Em que pasta a mensagem fica?",
+     "alternativas": [
+      "Caixa de Saída",
+      "Itens Enviados",
+      "Lixo Eletrônico",
+      "Itens Excluídos",
+      "Rascunhos"
+     ],
+     "correta": 4,
+     "explicacao": "Mensagem escrita e não enviada fica em Rascunhos. A Caixa de Saída só recebe o que você já mandou enviar e ainda não saiu. Itens Enviados guarda o que já foi. Lixo Eletrônico é para mensagens recebidas suspeitas, e Itens Excluídos, para o que foi apagado."
+    },
+    {
+     "t": "conceito",
+     "titulo": "URL e HTTPS",
+     "html": "<svg viewBox=\"0 0 320 128\"><text x=\"160\" y=\"16\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">https://www.exemplo.sp.gov.br/obras/edital.pdf</text><rect x=\"4\" y=\"26\" width=\"312\" height=\"30\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"12\" y=\"46\" font-size=\"12\" font-weight=\"bold\" fill=\"currentColor\">https://</text><text x=\"176\" y=\"46\" font-size=\"11\" fill=\"currentColor\">protocolo (S de seguro)</text><rect x=\"4\" y=\"60\" width=\"312\" height=\"30\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"12\" y=\"80\" font-size=\"12\" font-weight=\"bold\" fill=\"currentColor\">www.exemplo.sp.gov.br</text><text x=\"176\" y=\"80\" font-size=\"11\" fill=\"currentColor\">domínio: dono do site</text><rect x=\"4\" y=\"94\" width=\"312\" height=\"30\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"12\" y=\"114\" font-size=\"12\" font-weight=\"bold\" fill=\"currentColor\">/obras/edital.pdf</text><text x=\"176\" y=\"114\" font-size=\"11\" fill=\"currentColor\">caminho até o arquivo</text></svg><p><b>HTTPS</b> usa certificado para <b>criptografar</b> a conexão entre o navegador e o site. Protege o caminho, não garante que o dono do site é honesto: confira o <b>domínio</b>.</p><p>Finais: <code>.gov.br</code> governo, <code>.com.br</code> comércio, <code>.org.br</code> entidades sem fins lucrativos.</p><div class=\"callout\"><b>Phishing</b>: e-mail ou site falso que imita um confiável para roubar dados.</div>"
+    },
+    {
+     "t": "dica",
+     "titulo": "Pegadinhas de e-mail e o que decorar",
+     "html": "<ul><li><b>Cco invertido</b>: a banca troca quem enxerga quem e põe na alternativa um nome que nem está no cabeçalho. Regra: Cco vê Para e Cc; só o remetente vê o Cco.</li><li><b>Pasta vizinha</b>: não enviada é Rascunhos, não Caixa de Saída. Estrela do Gmail é \"Com estrela\", não Favoritos.</li><li><b>Anexo</b>: Responder não leva, Encaminhar leva; arquivo só para um, duas mensagens.</li><li><b>Busca</b>: aspas, menos, <code>site:</code>, <code>filetype:</code>.</li><li><b>Anônima</b>: some histórico, cookies e formulários; ficam downloads e favoritos; não é VPN.</li><li><b>Chrome</b>: Ctrl + T, W, H, J, D, L e 9.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "i05-f1",
+   "frente": "No Google, como buscar uma frase exata?",
+   "verso": "Entre aspas: <code>\"muro de arrimo\"</code>. Só voltam páginas com essas palavras juntas e nessa ordem."
+  },
+  {
+   "id": "i05-f2",
+   "frente": "No Google, como excluir uma palavra dos resultados?",
+   "verso": "Sinal de menos colado na palavra e fora das aspas: <code>jaguar -carro</code>."
+  },
+  {
+   "id": "i05-f3",
+   "frente": "O que faz o operador <code>site:</code> no Google?",
+   "verso": "Limita os resultados a um site ou domínio, sem espaço depois dos dois-pontos: <code>edital site:sp.gov.br</code>."
+  },
+  {
+   "id": "i05-f4",
+   "frente": "O que faz o operador <code>filetype:</code> no Google?",
+   "verso": "Limita os resultados a um tipo de arquivo: <code>filetype:pdf</code>. Combina com outros: <code>edital site:sp.gov.br filetype:pdf</code>."
+  },
+  {
+   "id": "i05-f5",
+   "frente": "No Google, como pedir \"um termo ou o outro\"?",
+   "verso": "<code>OR</code> em maiúsculas entre os termos: <code>ponte OR viaduto</code>."
+  },
+  {
+   "id": "i05-f6",
+   "frente": "Navegação anônima: o que o Chrome deixa de guardar?",
+   "verso": "Histórico de navegação, cookies e dados de sites e informações de formulários."
+  },
+  {
+   "id": "i05-f7",
+   "frente": "Navegação anônima: o que continua existindo depois de fechar?",
+   "verso": "Os arquivos baixados e os favoritos salvos. E sites, rede do trabalho ou escola e provedor continuam vendo a atividade: não é VPN."
+  },
+  {
+   "id": "i05-f8",
+   "frente": "Atalho da janela anônima (Chrome) e InPrivate (Edge)?",
+   "verso": "<code>Ctrl+Shift+N</code>. Sem o Shift, <code>Ctrl+N</code> abre uma janela comum. No Firefox, a janela privativa é <code>Ctrl+Shift+P</code>."
+  },
+  {
+   "id": "i05-f9",
+   "frente": "Chrome: <code>Ctrl+T</code>, <code>Ctrl+W</code> e <code>Ctrl+Shift+T</code>?",
+   "verso": "Nova guia; fecha a guia atual; reabre a última guia fechada."
+  },
+  {
+   "id": "i05-f10",
+   "frente": "Chrome: <code>Ctrl+H</code>, <code>Ctrl+J</code> e <code>Ctrl+D</code>?",
+   "verso": "Histórico; downloads; salva a página atual nos favoritos."
+  },
+  {
+   "id": "i05-f11",
+   "frente": "Chrome: <code>Ctrl+L</code> e <code>Ctrl+9</code>?",
+   "verso": "<code>Ctrl+L</code> vai para a barra de endereço. <code>Ctrl+9</code> vai para a última guia, não importa quantas estejam abertas."
+  },
+  {
+   "id": "i05-f12",
+   "frente": "Diferença entre histórico e favoritos?",
+   "verso": "O histórico registra sozinho toda página aberta, favorita ou não (menos as da janela anônima). Favorito só existe se você salvar a página."
+  },
+  {
+   "id": "i05-f13",
+   "frente": "Como o Chrome avisa que bloqueou um pop-up?",
+   "verso": "Mostra o ícone \"Pop-up bloqueado\" na barra de endereço. Clicando nele, você libera os pop-ups daquele site. O bloqueio é o padrão."
+  },
+  {
+   "id": "i05-f14",
+   "frente": "Cc x Cco: quem vê quem?",
+   "verso": "Para e Cc ficam à vista de todos. Cco é oculto: só o remetente vê. Quem está em Cco vê Para e Cc, mas não vê os outros nomes em Cco."
+  },
+  {
+   "id": "i05-f15",
+   "frente": "Responder, Responder a todos e Encaminhar: destinatários e anexos?",
+   "verso": "Responder: só o remetente, sem anexos. Responder a todos: remetente + Para + Cc, sem anexos. Encaminhar: quem você digitar, com os anexos."
+  },
+  {
+   "id": "i05-f16",
+   "frente": "Como mandar o anexo só para um dos destinatários?",
+   "verso": "Com duas mensagens: uma com o anexo, outra sem. Na mesma mensagem, o anexo vai para todos os destinatários (Para, Cc e Cco)."
+  },
+  {
+   "id": "i05-f17",
+   "frente": "Rascunhos x Caixa de Saída?",
+   "verso": "Rascunhos: mensagem escrita e ainda não enviada. Caixa de Saída (Outlook): você já mandou enviar e ela ainda não saiu."
+  },
+  {
+   "id": "i05-f18",
+   "frente": "Gmail: onde aparecem as mensagens marcadas com estrela?",
+   "verso": "No item \"Com estrela\" do menu à esquerda. Não é Favoritos, nem Spam, nem Principal."
+  },
+  {
+   "id": "i05-f19",
+   "frente": "O que o HTTPS garante?",
+   "verso": "Que a conexão entre o navegador e o site é criptografada, com certificado. Não garante que o site é legítimo: confira o domínio na barra de endereço."
+  },
+  {
+   "id": "i05-f20",
+   "frente": "SMTP, POP e IMAP: quem faz o quê?",
+   "verso": "SMTP envia. POP e IMAP acessam o que chegou: POP baixa para o aparelho (no modelo clássico, as mensagens saem do servidor; o programa pode manter uma cópia lá, se configurado); IMAP mantém no servidor e sincroniza vários aparelhos."
+  },
+  {
+   "id": "i05-f21",
+   "frente": "Chrome: <code>Ctrl+F5</code> e <code>Ctrl</code> + <code>+</code> / <code>-</code> / <code>0</code>?",
+   "verso": "<code>Ctrl+F5</code> recarrega a página ignorando o cache. <code>Ctrl</code> + <code>+</code> aumenta o zoom, <code>Ctrl</code> + <code>-</code> diminui e <code>Ctrl+0</code> volta ao 100%."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "i05-q1",
+   "sub": "campos Para, Cc e Cco",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No Outlook 2016, em configuração padrão, Rafael envia uma mensagem com Para: Júlia; Cc: Marcos; Cco: Sônia e Tiago. Sobre os nomes de destinatários que aparecem no cabeçalho da mensagem recebida por cada pessoa, é correto afirmar que",
+   "alternativas": [
+    "Marcos vê, no cabeçalho, os nomes de Júlia, Sônia e Tiago.",
+    "Sônia vê, no cabeçalho, os nomes de Júlia, Marcos e Tiago.",
+    "Tiago vê, no cabeçalho, Júlia e Marcos, mas não vê Sônia.",
+    "Júlia vê, no cabeçalho, os nomes de Marcos, Sônia e Tiago.",
+    "Tiago vê apenas o remetente, pois quem está em Cco não vê ninguém."
+   ],
+   "correta": 2,
+   "explicacao": "Regra do campo Cco (cópia oculta): os nomes em Para e Cc aparecem para todos os destinatários; os nomes em Cco não aparecem para ninguém, exceto para o próprio remetente.<br>1. Júlia (Para) e Marcos (Cc) veem apenas Júlia e Marcos. As opções em que Marcos ou Júlia enxergam Sônia e Tiago erram porque tratam Cco como se fosse Cc.<br>2. Sônia e Tiago (Cco) recebem a mensagem e veem Júlia e Marcos no cabeçalho, mas não veem o outro destinatário oculto. Por isso, Tiago não vê Sônia, e Sônia não vê Tiago: a opção que diz que Sônia vê Tiago supõe que os ocultos se enxergam entre si, erro clássico.<br>3. A opção de que quem está em Cco \"não vê ninguém\" inverte a regra: o Cco esconde o destinatário oculto dos outros, e não esconde os outros dele.<br>Só Rafael, o remetente, conhece a lista completa.",
+   "fonte": "Suporte Microsoft – Mostrar, ocultar e ver o campo Cco no Outlook"
+  },
+  {
+   "id": "i05-q2",
+   "sub": "busca no Google: aspas e sinal de menos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um engenheiro quer encontrar, no Google, páginas que contenham a expressão exata muro de arrimo e que não contenham a palavra gabião. A pesquisa que atende ao pedido é",
+   "alternativas": [
+    "<code>&quot;muro de arrimo&quot; NOT gabião</code>",
+    "<code>&quot;muro de arrimo&quot; -gabião</code>",
+    "<code>&quot;muro de arrimo&quot; - gabião</code>",
+    "<code>&quot;muro&quot; &quot;de&quot; &quot;arrimo&quot; -gabião</code>",
+    "<code>&quot;muro de arrimo -gabião&quot;</code>"
+   ],
+   "correta": 1,
+   "explicacao": "Dois operadores resolvem o pedido: aspas para a frase exata e o sinal de menos, colado na palavra e fora das aspas, para excluir.<br>1. <code>\"muro de arrimo\"</code> exige as três palavras juntas e nessa ordem.<br>2. <code>-gabião</code>, sem espaço entre o sinal e a palavra, retira as páginas que contêm gabião.<br>Erros dos distratores:<br>• <code>NOT</code> não é operador do Google (vem de outras linguagens de busca); a palavra é tratada como termo comum.<br>• Com espaço entre o sinal e a palavra, o menos fica solto e deixa de excluir gabião.<br>• Cada palavra em aspas separadas obriga a presença das três palavras, mas não juntas: perde-se a frase exata.<br>• O menos dentro das aspas vira parte da frase procurada, e nada é excluído.",
+   "fonte": "Ajuda da Pesquisa Google – Refinar pesquisas na Web (support.google.com/websearch/answer/2466433)"
+  },
+  {
+   "id": "i05-q3",
+   "sub": "atalhos do Chrome",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No Google Chrome, em configuração padrão, assinale a alternativa que associa corretamente o atalho de teclado à sua função.",
+   "alternativas": [
+    "Ctrl+H: adiciona a página atual aos favoritos.",
+    "Ctrl+D: abre o histórico de navegação.",
+    "Ctrl+J: abre a página de downloads.",
+    "Ctrl+T: reabre a última guia que foi fechada.",
+    "Ctrl+L: abre uma nova janela anônima."
+   ],
+   "correta": 2,
+   "explicacao": "O atalho Ctrl+J abre a página de downloads do Chrome, com a lista de arquivos baixados.<br>As demais trocam funções de atalhos vizinhos, que é o molde preferido da banca:<br>• Ctrl+H abre o Histórico (H de history); quem favorita é Ctrl+D.<br>• Ctrl+D adiciona a página aos favoritos; não abre o histórico.<br>• Ctrl+T abre uma nova guia; reabrir a guia fechada é Ctrl+Shift+T.<br>• Ctrl+L seleciona a barra de endereço; a janela anônima abre com Ctrl+Shift+N.<br>Dica de memorização: T de tab (guia), W fecha, N de new (nova janela), H histórico, J downloads, D favoritar, L barra de endereço.",
+   "fonte": "Ajuda do Google Chrome – Atalhos de teclado do Chrome (support.google.com/chrome/answer/157179)"
+  },
+  {
+   "id": "i05-q4",
+   "sub": "anexos: envio seletivo",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um engenheiro precisa enviar o mesmo aviso a Ana e a Bruno, mas a planilha de custos deve chegar somente a Bruno. Usando o Outlook 2016, em configuração padrão, o procedimento correto é",
+   "alternativas": [
+    "enviar uma só mensagem com o anexo, com Ana em Para e Bruno em Cco.",
+    "enviar duas mensagens: uma a Ana sem anexo e outra a Bruno com ele.",
+    "enviar uma só mensagem com o anexo, com Bruno em Para e Ana em Cc.",
+    "enviar o aviso a ambos e depois usar Responder a todos com o anexo.",
+    "enviar uma só mensagem e marcar o anexo como restrito ao campo Cco."
+   ],
+   "correta": 1,
+   "explicacao": "Uma mensagem de e-mail tem um único conteúdo: o anexo vai para todos os destinatários dela, estejam em Para, Cc ou Cco. Os campos mudam apenas quem vê o nome de quem, não o que cada um recebe.<br>1. Para que só Bruno receba a planilha, é preciso uma mensagem exclusiva para ele, com o anexo.<br>2. Ana recebe outra mensagem, só com o aviso.<br>Erros dos distratores:<br>• Pôr Bruno em Cco esconde o nome dele, mas Ana continua recebendo a planilha.<br>• Pôr Ana em Cc também lhe entrega o anexo.<br>• Responder a todos com o anexo envia o arquivo de novo a Ana.<br>• Não existe, no Outlook, opção de restringir um anexo a um dos campos de destinatário.",
+   "fonte": "Funcionamento padrão do correio eletrônico (uma mensagem, um conteúdo para todos os destinatários)"
+  },
+  {
+   "id": "i05-q5",
+   "sub": "navegação anônima",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um servidor abre uma janela anônima do Google Chrome no computador da prefeitura, ligado à rede da prefeitura, e visita alguns sites. Em configuração padrão, é correto afirmar que a navegação anônima",
+   "alternativas": [
+    "oculta o endereço IP do computador para os sites visitados.",
+    "impede que o provedor de internet saiba quais sites foram visitados.",
+    "não grava no histórico do Chrome as páginas visitadas nessa janela.",
+    "impede que a rede da prefeitura registre os sites que foram acessados.",
+    "apaga do computador, ao ser fechada, os favoritos criados na janela."
+   ],
+   "correta": 2,
+   "explicacao": "A janela anônima é privada só em relação ao próprio computador: ao fechá-la, o Chrome descarta o histórico de navegação, os cookies e dados de sites e as informações digitadas em formulários.<br>Ela não torna o usuário invisível. Segundo a ajuda do Chrome, a atividade continua visível para os sites acessados, para o empregador ou a escola que administra a rede e para o provedor de internet. Por isso erram as opções que prometem ocultar o IP, esconder do provedor ou impedir o registro pela rede da prefeitura: isso seria função de uma VPN, não da janela anônima. Pegadinha frequente da banca.<br>Também erra a opção dos favoritos: favoritos criados e arquivos baixados na janela anônima continuam no computador depois que ela é fechada.",
+   "fonte": "Ajuda do Google Chrome – Navegar com privacidade / modo de navegação anônima (support.google.com/chrome/answer/95464)"
+  },
+  {
+   "id": "i05-q6",
+   "sub": "URL e suas partes",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Considere o endereço https://www.obras.sp.gov.br/editais/2027/aviso.pdf, digitado na barra de endereço de um navegador. Sobre as partes dessa URL, é correto afirmar que",
+   "alternativas": [
+    "https é o protocolo, e /editais/2027/aviso.pdf é o caminho do arquivo.",
+    "www é o protocolo, e obras.sp.gov.br é o caminho do arquivo no servidor.",
+    ".gov.br indica um site de empresa comercial, e aviso.pdf é o domínio.",
+    "https indica que o site é oficial do governo e está livre de golpes.",
+    "/editais/2027 é o domínio, e www.obras.sp.gov.br é o caminho do arquivo."
+   ],
+   "correta": 0,
+   "explicacao": "Uma URL se lê em três partes: protocolo, domínio e caminho.<br>1. <code>https://</code> é o protocolo (HTTP com conexão criptografada).<br>2. <code>www.obras.sp.gov.br</code> é o domínio, ou seja, o nome do servidor. A terminação .gov.br indica órgão de governo; .com.br seria comercial.<br>3. <code>/editais/2027/aviso.pdf</code> é o caminho: pastas e nome do arquivo dentro do servidor.<br>Erros dos distratores: tratar www como protocolo; inverter domínio e caminho; atribuir .gov.br a empresas; e, o mais perigoso, achar que HTTPS atesta que o site é oficial ou honesto. HTTPS apenas criptografa a comunicação entre o navegador e o servidor; um site falso também pode usar HTTPS. Quem confirma a origem é a leitura atenta do domínio.",
+   "fonte": "Conceito de URL (RFC 3986); categorias de domínio do Registro.br"
+  },
+  {
+   "id": "i05-q7",
+   "sub": "Responder, Responder a todos e Encaminhar",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Lúcia recebeu de Fernando um e-mail com o arquivo cronograma.xlsx anexado e com cópia (Cc) para Otávio. No Outlook 2016, em configuração padrão, é correto afirmar que",
+   "alternativas": [
+    "se Lúcia clicar em Responder, a mensagem irá a Fernando com o anexo.",
+    "se Lúcia clicar em Responder a todos, o anexo irá a Fernando e a Otávio.",
+    "se Lúcia clicar em Encaminhar, a mensagem irá a Fernando automaticamente.",
+    "se Lúcia clicar em Encaminhar, o anexo seguirá para quem ela indicar.",
+    "se Lúcia clicar em Responder, a mensagem irá a Fernando e a Otávio."
+   ],
+   "correta": 3,
+   "explicacao": "Compare os três botões do Outlook:<br>• <b>Responder</b>: vai só para o remetente (Fernando) e não leva os anexos da mensagem original.<br>• <b>Responder a todos</b>: vai para o remetente e para quem estava em Para e Cc (Fernando e Otávio), também sem os anexos.<br>• <b>Encaminhar</b>: os campos de destinatário ficam vazios para o usuário preencher, e os anexos da original seguem junto.<br>Portanto, ao encaminhar, o cronograma vai para quem Lúcia digitar.<br>Erros dos distratores: achar que as respostas levam o anexo (só o encaminhamento leva); confundir Responder com Responder a todos (Otávio só recebe no segundo); achar que Encaminhar devolve a mensagem ao remetente (é preciso digitar o destinatário).",
+   "fonte": "Suporte Microsoft – Responder, Responder a todos ou Encaminhar uma mensagem de email no Outlook"
+  },
+  {
+   "id": "i05-q8",
+   "sub": "busca no Google: site:",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um usuário quer que o Google mostre apenas páginas do site guaratingueta.sp.gov.br que contenham a expressão exata alvará de construção. A pesquisa adequada é",
+   "alternativas": [
+    "<code>alvará de construção site:guaratingueta.sp.gov.br</code>",
+    "<code>&quot;alvará de construção&quot; site: guaratingueta.sp.gov.br</code>",
+    "<code>&quot;alvará de construção site:guaratingueta.sp.gov.br&quot;</code>",
+    "<code>&quot;alvará de construção&quot; paginas:guaratingueta.sp.gov.br</code>",
+    "<code>&quot;alvará de construção&quot; site:guaratingueta.sp.gov.br</code>"
+   ],
+   "correta": 4,
+   "explicacao": "O pedido tem duas exigências, e cada uma pede um recurso:<br>1. Expressão exata: as palavras entre aspas, <code>\"alvará de construção\"</code>.<br>2. Só um site: o operador <code>site:</code> colado ao domínio, sem espaço depois dos dois-pontos.<br>Erros dos distratores:<br>• Sem aspas, o Google procura as palavras soltas, em qualquer ordem: perde-se a frase exata.<br>• Com espaço após <code>site:</code>, o operador não funciona; a ajuda do Google avisa que não se deve pôr espaço entre o operador e o termo.<br>• Com o operador dentro das aspas, ele vira texto a ser procurado, e a restrição de site desaparece.<br>• <code>paginas:</code> não existe na lista de operadores do Google.",
+   "fonte": "Ajuda da Pesquisa Google – Refinar pesquisas na Web (support.google.com/websearch/answer/2466433)"
+  },
+  {
+   "id": "i05-q9",
+   "sub": "histórico x favoritos",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "No Chrome, com o histórico vazio e em configuração padrão, um usuário abre 5 páginas diferentes numa janela normal e salva 2 delas como favoritas com Ctrl+D. Depois, abre outras 3 páginas numa janela anônima e a fecha. Quantas dessas páginas aparecem ao pressionar Ctrl+H na janela normal?",
+   "alternativas": [
+    "5 páginas.",
+    "2 páginas.",
+    "8 páginas.",
+    "3 páginas.",
+    "7 páginas."
+   ],
+   "correta": 0,
+   "explicacao": "Separe os dois recursos:<br>1. O <b>histórico</b> (Ctrl+H) registra sozinho toda página aberta numa janela normal, favoritada ou não. As 5 páginas da janela normal entram.<br>2. O <b>favorito</b> (Ctrl+D) é uma lista à parte, que só existe quando o usuário salva. Favoritar não tira nem duplica a página no histórico.<br>3. A janela anônima não grava histórico: as 3 páginas abertas nela não aparecem.<br>Total: 5 páginas.<br>Erros dos distratores: 2 confunde histórico com favoritos; 3 imagina que a página favoritada sai do histórico (5 − 2); 7 soma os favoritos como se fossem novas entradas (5 + 2); 8 inclui as páginas da janela anônima (5 + 3).",
+   "fonte": "Ajuda do Google Chrome – Atalhos de teclado do Chrome (support.google.com/chrome/answer/157179); Ajuda do Chrome – modo de navegação anônima (support.google.com/chrome/answer/95464)"
+  },
+  {
+   "id": "i05-q10",
+   "sub": "pastas do Outlook",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No Outlook 2016, em configuração padrão, assinale a alternativa que associa corretamente a situação da mensagem à pasta em que ela se encontra.",
+   "alternativas": [
+    "Enviar clicado sem rede, à espera de conexão: Caixa de Saída.",
+    "Escrita e fechada sem envio, após aceitar salvá-la: Itens Enviados.",
+    "Já transmitida com sucesso ao servidor de e-mail: Caixa de Saída.",
+    "Apagada pelo usuário com a tecla Delete: Lixo Eletrônico.",
+    "Classificada pelo filtro como suspeita de spam: Rascunhos."
+   ],
+   "correta": 0,
+   "explicacao": "Ciclo de vida de uma mensagem no Outlook:<br>1. Escrita e não enviada: <b>Rascunhos</b>.<br>2. Enviada, mas ainda não saiu do computador (por exemplo, sem rede): <b>Caixa de Saída</b>. Quando a conexão volta, ela é transmitida.<br>3. Transmitida: <b>Itens Enviados</b>.<br>4. Apagada pelo usuário: <b>Itens Excluídos</b>.<br>5. Recebida e considerada suspeita pelo filtro: <b>Lixo Eletrônico</b> (o \"Spam\" do Gmail).<br>Erros dos distratores: pôr o rascunho em Itens Enviados; deixar na Caixa de Saída uma mensagem que já saiu (ela passa para Itens Enviados); confundir Itens Excluídos com Lixo Eletrônico; mandar a mensagem suspeita para Rascunhos.",
+   "fonte": "Microsoft Outlook 2016 – pastas padrão (Caixa de Entrada, Rascunhos, Itens Enviados, Itens Excluídos, Lixo Eletrônico, Caixa de Saída)"
+  },
+  {
+   "id": "i05-q11",
+   "sub": "pop-ups no navegador",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Ao clicar num botão de um site, um usuário percebe que a janela pop-up esperada não abriu. No Google Chrome, em configuração padrão, isso ocorre porque o navegador",
+   "alternativas": [
+    "bloqueou o site inteiro e exibiu uma página de alerta em vermelho.",
+    "abriu o pop-up numa janela anônima, em segundo plano.",
+    "exige senha de administrador para abrir qualquer janela nova.",
+    "bloqueia pop-ups e indica isso com um ícone na barra de endereço.",
+    "baixou o pop-up como arquivo, que pode ser aberto com Ctrl+J."
+   ],
+   "correta": 3,
+   "explicacao": "Em configuração padrão, o Chrome bloqueia pop-ups automaticamente. Quando isso acontece, aparece na barra de endereço o ícone de \"Pop-up bloqueado\". Clicando nele, o usuário pode ver o pop-up ou escolher sempre permitir pop-ups daquele site.<br>Erros dos distratores:<br>• A página de alerta em vermelho é outro recurso (aviso de site perigoso), e o bloqueio de pop-up não impede o acesso ao site.<br>• O bloqueio não abre o pop-up em janela anônima.<br>• Não há exigência de senha de administrador para novas janelas.<br>• O pop-up não vira arquivo baixado; Ctrl+J apenas abre a página de downloads.",
+   "fonte": "Ajuda do Google Chrome – Bloquear ou permitir pop-ups (support.google.com/chrome/answer/95472)"
+  },
+  {
+   "id": "i05-q12",
+   "sub": "Gmail: estrela",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No Gmail, um servidor marcou com estrela as mensagens de um processo de licitação para encontrá-las depois com facilidade. Para ver todas essas mensagens reunidas, ele deve acessar, no menu lateral, o item",
+   "alternativas": [
+    "Importante",
+    "Favoritos",
+    "Com estrela",
+    "Todos os e-mails",
+    "Adiados"
+   ],
+   "correta": 2,
+   "explicacao": "No Gmail, a estrela é uma marca que o próprio usuário coloca na mensagem. Todas as mensagens marcadas assim ficam reunidas no item <b>Com estrela</b> do menu lateral.<br>Erros dos distratores:<br>• <b>Importante</b> reúne as mensagens marcadas com o indicador de importância, que o Gmail atribui automaticamente ou que o usuário marca; é outra marca, não a estrela.<br>• <b>Favoritos</b> é termo de navegador (páginas salvas), não pasta do Gmail.<br>• <b>Todos os e-mails</b> mostra tudo, inclusive o que não tem estrela, então não reúne só as mensagens marcadas.<br>• <b>Adiados</b> guarda mensagens que o usuário mandou reaparecer mais tarde.<br>A banca usa justamente nomes reais de outras pastas como isca.",
+   "fonte": "Ajuda do Gmail – marcar mensagens com estrela"
+  },
+  {
+   "id": "i05-q13",
+   "sub": "Cco e Responder a todos",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "No Outlook 2016, Rafael envia um e-mail com Para: Júlia; Cc: Marcos; Cco: Sônia e Tiago. Sônia recebe a mensagem e clica em Responder a todos, sem alterar os destinatários. Em configuração padrão, a resposta de Sônia será enviada para",
+   "alternativas": [
+    "Rafael, apenas.",
+    "Rafael, Júlia, Marcos e Tiago.",
+    "Júlia e Marcos, apenas.",
+    "Rafael e Tiago, apenas.",
+    "Rafael, Júlia e Marcos."
+   ],
+   "correta": 4,
+   "explicacao": "Responder a todos usa o cabeçalho da mensagem recebida: o remetente e quem aparece em Para e Cc.<br>1. Na cópia de Sônia, o cabeçalho mostra De: Rafael, Para: Júlia, Cc: Marcos. Os nomes em Cco não aparecem.<br>2. Logo, a resposta vai para Rafael, Júlia e Marcos.<br>3. Tiago não recebe, porque Sônia nem sabe que ele estava em cópia oculta.<br>Consequência prática: ao responder a todos, Sônia revela a Júlia e a Marcos que também recebeu a mensagem. Por isso quem está em Cco deve, em geral, usar só Responder.<br>Erros dos distratores: \"Rafael, apenas\" é o efeito do botão Responder; incluir Tiago supõe que os ocultos se enxergam; excluir Rafael esquece que o remetente sempre entra; \"Rafael e Tiago\" imagina que a resposta fica restrita ao grupo oculto.",
+   "fonte": "Suporte Microsoft – Responder, Responder a todos ou Encaminhar uma mensagem de email no Outlook; Suporte Microsoft – Mostrar, ocultar e ver o campo Cco no Outlook"
+  },
+  {
+   "id": "i05-q14",
+   "sub": "impressão de páginas",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um usuário quer guardar em formato PDF uma página de edital aberta no Google Chrome, sem usar impressora nem instalar programas. Em configuração padrão, ele deve",
+   "alternativas": [
+    "pressionar Ctrl+S e escolher o tipo PDF na janela Salvar como.",
+    "pressionar Ctrl+D e salvar a página como favorito em PDF.",
+    "pressionar Ctrl+J e baixar a página pela lista de downloads.",
+    "pressionar Ctrl+P e escolher Salvar como PDF no campo Destino.",
+    "pressionar F5 e aceitar a opção de gravar a página em PDF."
+   ],
+   "correta": 3,
+   "explicacao": "Ctrl+P abre a janela de impressão do Chrome. No campo <b>Destino</b>, além das impressoras instaladas, há a opção <b>Salvar como PDF</b>, que gera o arquivo sem papel e sem programa extra. Na mesma janela se escolhem as páginas a imprimir (intervalo), o layout (retrato ou paisagem) e o número de cópias.<br>Erros dos distratores:<br>• Ctrl+S salva a página da web (HTML ou arquivo único), não em PDF.<br>• Ctrl+D apenas adiciona a página aos favoritos.<br>• Ctrl+J abre a lista de arquivos já baixados.<br>• F5 recarrega a página.",
+   "fonte": "Ajuda do Google Chrome – Atalhos de teclado do Chrome (support.google.com/chrome/answer/157179)"
+  },
+  {
+   "id": "i05-q15",
+   "sub": "anexos: limite de tamanho",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um engenheiro, numa conta pessoal do Gmail em configuração padrão, prepara uma mensagem e anexa, pelo ícone de clipe, um único arquivo de projeto com 40 MB. Nessa situação, o Gmail",
+   "alternativas": [
+    "recusa o arquivo, pois nenhum anexo pode passar de 10 MB.",
+    "compacta automaticamente o arquivo em .zip até ficar abaixo de 25 MB.",
+    "divide o arquivo e o envia em duas mensagens separadas.",
+    "envia o anexo normalmente, pois o limite do Gmail é de 50 MB.",
+    "insere na mensagem um link do Google Drive no lugar do anexo."
+   ],
+   "correta": 4,
+   "explicacao": "O Gmail aceita até 25 MB em anexos por mensagem (somando todos os arquivos). Quando o arquivo passa disso, o Gmail não o anexa: ele o coloca no Google Drive e insere na mensagem um link para o arquivo.<br>Erros dos distratores:<br>• 10 MB não é o limite do Gmail.<br>• O Gmail não compacta arquivos nem os divide em várias mensagens.<br>• 50 MB não é o limite de envio; o valor correto é 25 MB.<br>Para comparar: no Outlook 2016, contas de internet têm limite padrão de 20 MB. Lembre também que o Gmail bloqueia anexos executáveis, como arquivos .exe, qualquer que seja o tamanho.",
+   "fonte": "Ajuda do Gmail – Anexar arquivos (support.google.com/mail/answer/6584); Suporte Microsoft – limite de tamanho de anexo no Outlook (KB 2813269)"
+  },
+  {
+   "id": "i05-q16",
+   "sub": "guias do Chrome: Ctrl+número",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No Google Chrome, em configuração padrão, há 12 guias abertas numa janela, e a 4ª está ativa. O usuário pressiona Ctrl+8 e, em seguida, Ctrl+9. Ao final, fica ativa a",
+   "alternativas": [
+    "8ª guia.",
+    "12ª guia.",
+    "9ª guia.",
+    "4ª guia.",
+    "1ª guia."
+   ],
+   "correta": 1,
+   "explicacao": "No Chrome, os atalhos Ctrl+1 a Ctrl+8 levam à guia daquela posição, contada da esquerda para a direita. Já o Ctrl+9 é diferente: leva sempre à última guia da direita, qualquer que seja o número de guias abertas.<br>1. Ctrl+8: a 8ª guia fica ativa.<br>2. Ctrl+9: vai para a última guia, que é a 12ª.<br>Erros dos distratores: 9ª guia supõe que Ctrl+9 segue a regra da posição (pegadinha da banca); 8ª guia ignora o segundo atalho; 4ª guia supõe que Ctrl+número não troca de guia; 1ª guia imagina que Ctrl+9 volta ao início.",
+   "fonte": "Ajuda do Google Chrome – Atalhos de teclado do Chrome (support.google.com/chrome/answer/157179)"
+  },
+  {
+   "id": "i05-q17",
+   "sub": "busca no Google: OR",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Um usuário quer encontrar, no Google, páginas que contenham a palavra pavimento ou a palavra asfalto, aceitando também as páginas que tenham só uma delas. A pesquisa que atende ao pedido é",
+   "alternativas": [
+    "<code>pavimento OR asfalto</code>",
+    "<code>&quot;pavimento asfalto&quot;</code>",
+    "<code>&quot;pavimento OR asfalto&quot;</code>",
+    "<code>pavimento -asfalto</code>",
+    "<code>&quot;pavimento&quot; &quot;asfalto&quot;</code>"
+   ],
+   "correta": 0,
+   "explicacao": "O operador <code>OR</code>, escrito em letras maiúsculas entre os termos, pede páginas com um termo, com o outro ou com os dois.<br>Erros dos distratores:<br>• Com as duas palavras num único par de aspas, o Google procura a frase exata pavimento asfalto, com as palavras juntas.<br>• Com o OR dentro das aspas, ele deixa de ser operador e vira parte da frase procurada.<br>• <code>-asfalto</code> exclui as páginas com asfalto, ao contrário do pedido.<br>• Cada palavra entre aspas obriga a presença das duas palavras, e o pedido aceitava páginas com só uma delas.<br>Cuidado: em minúsculas, or não funciona como operador. Lembre: por padrão, o Google combina os termos digitados (equivale a E); o OR é que abre a alternativa.",
+   "fonte": "Ajuda da Pesquisa Google – Refinar pesquisas na Web (support.google.com/websearch/answer/2466433)"
+  },
+  {
+   "id": "i05-q18",
+   "sub": "phishing e leitura do domínio",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Um servidor recebe um e-mail cujo remetente aparece como Prefeitura de Guaratinguetá, pedindo que atualize o cadastro no link https://guaratingueta.sp.gov.br.atualiza-dados.com/login e informe sua senha. Sobre essa situação, é correto afirmar que",
+   "alternativas": [
+    "o endereço é seguro, pois começa com https e contém gov.br.",
+    "o domínio real é atualiza-dados.com, sinal típico de phishing.",
+    "o risco só existiria se o e-mail trouxesse um anexo executável, como .exe.",
+    "o nome exibido como remetente confirma que a mensagem saiu da prefeitura.",
+    "o https garante que a página pertence ao órgão público indicado."
+   ],
+   "correta": 1,
+   "explicacao": "Primeiro isole o endereço do servidor: o trecho entre https:// e a primeira barra. Depois, leia-o da direita para a esquerda.<br>1. O endereço do servidor é <code>guaratingueta.sp.gov.br.atualiza-dados.com</code>.<br>2. Quem manda nesse endereço é o domínio final, <code>atualiza-dados.com</code>; o trecho \"guaratingueta.sp.gov.br\" à esquerda é só um subdomínio escolhido pelo golpista para enganar.<br>3. Pedido de senha por link, em nome de órgão conhecido, é o padrão do phishing: mensagem ou site falso que imita entidade confiável para roubar dados.<br>Erros dos distratores: HTTPS só criptografa a conexão e não prova quem é o dono do site; conter \"gov.br\" no meio do endereço não basta; o nome exibido do remetente pode ser falsificado; e o golpe dispensa anexo, bastando o link.",
+   "fonte": "Cartilha de Segurança para Internet (cartilha.cert.br) – phishing"
+  }
+ ]
+}

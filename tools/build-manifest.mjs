@@ -10,6 +10,8 @@ const skipped = [];
 // Só entra no app o tópico cujo editor fechou a revisão (resolução cega + checagem de fatos).
 const revisados = new Set(existsSync(P('tools', 'revisados.json')) ? readJ(P('tools', 'revisados.json')) : []);
 const pend = [];
+// Tópicos publicados com valores de norma ainda não conferidos na fonte oficial (o app avisa o aluno).
+const conferir = new Set(existsSync(P('tools', 'conferir.json')) ? readJ(P('tools', 'conferir.json')) : []);
 const topics = plano.topicos.map(meta => {
   const base = { id: meta.id, materia: meta.materia, titulo: meta.titulo, peso: meta.peso, ready: false, licoes: [], nQuestoes: 0, nFlash: 0 };
   if (!existsSync(topicFile(meta.id))) return base;
@@ -20,7 +22,7 @@ const topics = plano.topicos.map(meta => {
   const raw = readFileSync(topicFile(meta.id), 'utf8');
   const t = JSON.parse(raw.replace(/^﻿/, ''));
   ready++; nq += t.questoes.length; nf += t.flashcards.length; nl += t.licoes.length;
-  return { ...base, ready: true, hash: sha(raw), licoes: t.licoes.map(l => ({ id: l.id, titulo: l.titulo, min: l.min })), nQuestoes: t.questoes.length, nFlash: t.flashcards.length };
+  return { ...base, ready: true, conferir: conferir.has(meta.id) || undefined, hash: sha(raw), licoes: t.licoes.map(l => ({ id: l.id, titulo: l.titulo, min: l.min })), nQuestoes: t.questoes.length, nFlash: t.flashcards.length };
 });
 const manifest = { gerado: new Date().toISOString().slice(0, 10), prova: plano.prova, materias: plano.materias, ordem: plano.ordem, provasOficiais: plano.provasOficiais || [], topics };
 manifest.versao = sha(JSON.stringify(manifest));

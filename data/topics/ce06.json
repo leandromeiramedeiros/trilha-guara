@@ -1,0 +1,727 @@
+{
+ "id": "ce06",
+ "materia": "ce",
+ "titulo": "Manutenção predial e desempenho",
+ "resumo": [
+  "<b>O que a VUNESP cobra aqui é periodicidade</b>: um sistema e uma atividade de manutenção e a pergunta “a cada quanto tempo?”. A fonte é a tabela-modelo do programa de manutenção preventiva (NBR 5674:2012, Anexo A, Tabela A.1) e o Guia Nacional da CBIC (2014) para manuais de uso, operação e manutenção. A NBR 5674 ganhou nova edição em 2024; os prazos aqui são os da tabela-modelo de 2012, que a VUNESP ainda cobrou em 2026.",
+  "<b>A cada 15 dias</b> (NBR 5674:2012, Tabela A.1): teste de funcionamento do <b>grupo gerador</b>; verificar o funcionamento das <b>bombas</b> de água potável, água servida e piscinas e alternar a chave para o rodízio; teste da iluminação de emergência. Toda semana: nível dos reservatórios e boias e nível de óleo do gerador após o uso.",
+  "<b>A cada ano</b> (Tabela A.1): verificar a <b>impermeabilização</b> de áreas molhadas, piscinas, reservatórios, coberturas, jardins e espelhos d’água; verificar a integridade da estrutura; reapertar as conexões do quadro de distribuição; recarregar extintores; inspecionar o SPDA. Fachada: lavar a cada 3 anos.",
+  "<b>Guia CBIC (2014)</b>: iluminação de emergência com baterias centralizadas: teste de autonomia a cada <b>6 meses</b> (após o 3º ano); SPDA de prédio residencial ou comercial: inspeção completa, com medição da resistência de aterramento, a cada <b>5 anos</b> (1 ano em atmosfera agressiva).",
+  "<b>Tipos de manutenção</b> (NBR 5674:2012, 4.1.3): <b>rotineira</b> (fluxo constante, padronizado e cíclico, como limpeza), <b>corretiva</b> (ação imediata para manter o uso ou evitar risco grave) e <b>preventiva</b> (programada com antecedência, com base em durabilidade, gravidade, urgência e relatórios de verificação).",
+  "<b>Quem faz o quê</b>: o construtor ou incorporador <b>entrega</b> o manual de uso, operação e manutenção conforme a NBR 14037 (NBR 5674, 8.3); o proprietário ou o condomínio <b>faz cumprir e custeia</b> o programa de manutenção preventiva das áreas comuns (8.2); o síndico guarda a documentação e a repassa ao sucessor (7.4).",
+  "<b>NBR 15575 (desempenho)</b>: vida útil de projeto (VUP) mínima de <b>50 anos para a estrutura</b>, 40 para a vedação vertical externa, 20 para a vedação interna, a cobertura e o sistema hidrossanitário, e 13 para pisos internos. O nível mínimo (M) é obrigatório; intermediário e superior são opcionais (estrutura: 63 e 75 anos).",
+  "<b>Vida útil não é garantia</b>: a VUP depende da manutenção prevista no manual; garantia é o prazo para reclamar de vícios. Prazos recomendados pela NBR 15575 (Guia CBIC): segurança e estabilidade da estrutura e estanqueidade da impermeabilização, <b>5 anos</b>; contados do Auto de Conclusão (habite-se).",
+  "<b>Lei de Sitter</b>: o custo de corrigir um problema cresce em progressão geométrica de razão <b>5</b> conforme a fase: projeto 1, execução 5, manutenção preventiva 25, manutenção corretiva 125."
+ ],
+ "normas": [
+  "ABNT NBR 5674:2012 – Manutenção de edificações – Requisitos para o sistema de gestão de manutenção (revista em 2024)",
+  "ABNT NBR 14037:2011 – Diretrizes para elaboração de manuais de uso, operação e manutenção das edificações",
+  "ABNT NBR 15575:2013 (com emendas de 2021) – Edificações habitacionais – Desempenho",
+  "ABNT NBR 16747:2020 – Inspeção predial – Diretrizes, conceitos, terminologia e procedimento",
+  "ABNT NBR 16280 – Reforma em edificações – Sistema de gestão de reformas – Requisitos",
+  "CBIC – Guia Nacional para a Elaboração do Manual de Uso, Operação e Manutenção das Edificações (2014)"
+ ],
+ "licoes": [
+  {
+   "id": "ce06-l1",
+   "titulo": "Periodicidades: o que a VUNESP pergunta",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "A pergunta que mais cai",
+     "html": "<p>Numa prova de 2026, a VUNESP mostrou o <b>grupo gerador</b> e as <b>bombas de água</b> e perguntou: a cada quanto tempo? Quem marcou 30 dias errou.</p><p>Neste tópico a banca quase só cobra <b>periodicidade de manutenção</b>. Decore a régua abaixo:</p><svg viewBox=\"0 0 320 110\" xmlns=\"http://www.w3.org/2000/svg\">\n<line x1=\"10\" y1=\"50\" x2=\"310\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"2\"/>\n<circle cx=\"20\" cy=\"50\" r=\"4\" fill=\"currentColor\"/><text x=\"20\" y=\"35\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">semana</text>\n<circle cx=\"62\" cy=\"50\" r=\"6\" fill=\"currentColor\"/><text x=\"62\" y=\"35\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\"><tspan font-weight=\"bold\">15 dias</tspan></text>\n<text x=\"62\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">gerador</text><text x=\"62\" y=\"86\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">bombas</text>\n<circle cx=\"104\" cy=\"50\" r=\"4\" fill=\"currentColor\"/><text x=\"104\" y=\"35\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">mês</text>\n<circle cx=\"146\" cy=\"50\" r=\"6\" fill=\"currentColor\"/><text x=\"146\" y=\"35\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\"><tspan font-weight=\"bold\">6 meses</tspan></text>\n<text x=\"146\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">baterias</text>\n<circle cx=\"196\" cy=\"50\" r=\"6\" fill=\"currentColor\"/><text x=\"196\" y=\"35\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\"><tspan font-weight=\"bold\">1 ano</tspan></text>\n<text x=\"196\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">impermea-</text><text x=\"196\" y=\"86\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">bilização</text>\n<circle cx=\"290\" cy=\"50\" r=\"6\" fill=\"currentColor\"/><text x=\"290\" y=\"35\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\"><tspan font-weight=\"bold\">5 anos</tspan></text>\n<text x=\"290\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">SPDA</text><text x=\"290\" y=\"86\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">medição</text>\n</svg>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "O curto prazo: semana e 15 dias",
+     "html": "<table><thead><tr><th>Quando</th><th>O quê</th></tr></thead><tbody>\n<tr><td>Toda semana</td><td>Nível dos reservatórios e boias; nível de óleo do gerador após o uso</td></tr>\n<tr><td><b>A cada 15 dias</b></td><td><b>Teste do grupo gerador</b>; <b>bombas</b> de água potável, servida e piscina (funcionar e alternar a chave: rodízio); teste da iluminação de emergência</td></tr>\n<tr><td>Todo mês</td><td>Bombas de incêndio; limpar ralos, calhas e grelhas; teste de todo o sistema de iluminação de emergência</td></tr>\n</tbody></table><p>Fonte: NBR 5674:2012, Anexo A, Tabela A.1.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Pela tabela-modelo da NBR 5674, o teste de funcionamento do grupo gerador é feito a cada:",
+     "alternativas": [
+      "7 dias",
+      "15 dias",
+      "30 dias",
+      "60 dias"
+     ],
+     "correta": 1,
+     "explicacao": "A Tabela A.1 da NBR 5674:2012 põe o teste do grupo gerador a cada 15 dias. Toda semana só se confere o nível de óleo após o uso, por isso 7 dias é armadilha. 30 dias é o erro de quem “arredonda para o mês”."
+    },
+    {
+     "t": "conceito",
+     "titulo": "O longo prazo: 1, 2 e 3 anos",
+     "html": "<table><thead><tr><th>Quando</th><th>O quê</th></tr></thead><tbody>\n<tr><td>3 meses</td><td>Lubrificar porta corta-fogo; limpar caixas de esgoto e de gordura</td></tr>\n<tr><td><b>1 ano</b></td><td><b>Impermeabilização</b> (áreas molhadas, piscinas, reservatórios, coberturas, jardins, espelhos d’água); estrutura; reapertar quadro de distribuição; recarregar extintores; inspecionar SPDA</td></tr>\n<tr><td>2 anos</td><td>Pintar esquadrias de madeira e ferro; tomadas e interruptores</td></tr>\n<tr><td>3 anos</td><td>Lavar a fachada</td></tr>\n</tbody></table><p>Fonte: NBR 5674:2012, Tabela A.1.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Quantas vezes por ano?",
+     "enunciado": "Um síndico monta o calendário. Quantas vezes por ano ele testa o gerador (15 dias), confere as centrais de iluminação (2 meses) e verifica a impermeabilização (1 ano)?",
+     "passos": [
+      "15 dias: um mês tem 2 quinzenas, então 2 × 12 = <b>24 testes</b> por ano. Por quê: converter em “vezes por ano” fixa a ordem de grandeza.",
+      "2 meses (bimestral): 12 ÷ 2 = <b>6 verificações</b> por ano.",
+      "1 ano: <b>1 verificação</b> por ano. Semestral seria 12 ÷ 6 = 2."
+     ],
+     "resposta": "24, 6 e 1 vez por ano. Checagem: quanto menor o intervalo, mais vezes por ano; o gerador é o item mais frequente dos três."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Num programa de manutenção, a impermeabilização de coberturas, piscinas e reservatórios deve ser verificada a cada:",
+     "alternativas": [
+      "mês",
+      "semestre",
+      "ano",
+      "cinco anos",
+      "dez anos"
+     ],
+     "correta": 2,
+     "explicacao": "A NBR 5674:2012 (Tabela A.1) indica verificar a integridade da impermeabilização e reconstituir a proteção mecânica <b>a cada ano</b>. Cinco anos é o prazo de garantia de estanqueidade, outro conceito; quem confunde manutenção com garantia cai nesse distrator."
+    },
+    {
+     "t": "conceito",
+     "titulo": "6 meses e 5 anos: do Guia CBIC",
+     "html": "<p>Dois números que a VUNESP já cobrou vêm dos modelos de manual do Guia Nacional da CBIC (2014):</p><ul>\n<li><b>Iluminação de emergência com baterias centralizadas</b>: testar a autonomia (desligar o disjuntor e ver quanto tempo dura) a cada <b>6 meses</b>, a partir do 3º ano.</li>\n<li><b>SPDA</b> (para-raios) de prédio residencial ou comercial: inspeção completa, com <b>medição da resistência de aterramento</b> (terrômetro), a cada <b>5 anos</b>. Em atmosfera agressiva (litoral, indústria), a cada 1 ano. Locais de grande público (escola, hospital, estádio): a cada 3 anos.</li></ul>"
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra",
+     "html": "<ul><li>O enunciado descreve a atividade com as palavras da tabela (“alternar a chave no painel elétrico para rodízio”) e pede o prazo. Ache a palavra-chave: <b>gerador ou bomba = 15 dias</b>.</li>\n<li>Versão em tabela: dois sistemas e “respectivamente”. Responda um de cada vez.</li>\n<li>Converta a palavra em meses: mensal 1, bimestral 2, trimestral 3, quadrimestral 4, semestral 6, anual 12.</li>\n<li>Não confunda <b>verificar todo ano</b> com <b>garantia de 5 anos</b> da impermeabilização.</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "ce06-l2",
+   "titulo": "Tipos de manutenção, programa e manual",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Rotina, conserto ou plano?",
+     "html": "<p>Três cenas no mesmo prédio: o zelador lava o hall toda manhã; um cano estoura e a água precisa ser cortada agora; o síndico agenda a revisão do elevador para março.</p><p>A NBR 5674:2012 (4.1.3) dá um nome a cada uma:</p><table><tbody>\n<tr><td><b>Rotineira</b></td><td>fluxo constante, padronizado e cíclico (limpeza)</td></tr>\n<tr><td><b>Corretiva</b></td><td>ação imediata para manter o uso ou evitar risco grave</td></tr>\n<tr><td><b>Preventiva</b></td><td>programada com antecedência</td></tr></tbody></table>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "A lavagem diária das áreas comuns de um condomínio é, pela NBR 5674, manutenção:",
+     "alternativas": [
+      "corretiva",
+      "rotineira",
+      "preventiva",
+      "preditiva"
+     ],
+     "correta": 1,
+     "explicacao": "A norma define a rotineira como fluxo constante de serviços padronizados e cíclicos e cita como exemplo a limpeza geral e a lavagem de áreas comuns (4.1.3, a). Preventiva é programada a partir de durabilidade e verificações; corretiva exige ação imediata."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Preditiva e detectiva",
+     "html": "<p>Dois termos da manutenção industrial que aparecem em apostilas (não estão entre os três tipos da NBR 5674):</p><ul>\n<li><b>Preditiva</b>: acompanha uma condição do equipamento (vibração, temperatura, desgaste) e intervém quando a medida indica. Decide pelo <b>estado</b>, não pelo calendário.</li>\n<li><b>Detectiva</b>: procura <b>falhas ocultas</b> em sistemas que só funcionam na emergência, como alarme e iluminação de emergência. O teste periódico revela o defeito antes do dia em que o sistema for necessário.</li></ul>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Quem faz o quê",
+     "html": "<svg viewBox=\"0 0 320 120\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect x=\"5\" y=\"10\" width=\"95\" height=\"40\" rx=\"6\" fill=\"none\" stroke=\"currentColor\"/>\n<text x=\"52\" y=\"27\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Construtor ou</text><text x=\"52\" y=\"41\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">incorporador</text>\n<line x1=\"100\" y1=\"30\" x2=\"125\" y2=\"30\" stroke=\"currentColor\"/><polygon points=\"125,25 133,30 125,35\" fill=\"currentColor\"/>\n<rect x=\"135\" y=\"10\" width=\"80\" height=\"40\" rx=\"6\" fill=\"none\" stroke=\"currentColor\"/>\n<text x=\"175\" y=\"27\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">entrega o</text><text x=\"175\" y=\"41\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">manual</text>\n<line x1=\"215\" y1=\"30\" x2=\"230\" y2=\"30\" stroke=\"currentColor\"/><polygon points=\"230,25 238,30 230,35\" fill=\"currentColor\"/>\n<rect x=\"240\" y=\"10\" width=\"75\" height=\"40\" rx=\"6\" fill=\"none\" stroke=\"currentColor\"/>\n<text x=\"277\" y=\"27\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">proprietário</text><text x=\"277\" y=\"41\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">ou síndico</text>\n<line x1=\"277\" y1=\"50\" x2=\"277\" y2=\"68\" stroke=\"currentColor\"/><polygon points=\"272,68 277,76 282,68\" fill=\"currentColor\"/>\n<rect x=\"135\" y=\"78\" width=\"180\" height=\"36\" rx=\"6\" fill=\"none\" stroke=\"currentColor\"/>\n<text x=\"225\" y=\"93\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">cumpre o programa e</text><text x=\"225\" y=\"107\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">guarda os registros</text>\n</svg><ul><li>Construtor ou incorporador <b>entrega</b> o manual conforme a NBR 14037 (NBR 5674, 8.3).</li>\n<li>Proprietário ou condomínio <b>faz cumprir e provê recursos</b> para a manutenção preventiva das áreas comuns (8.2).</li>\n<li>Condôminos: individualmente pela própria unidade, solidariamente pelo conjunto (8.4).</li></ul>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Quem deve elaborar e entregar o manual de uso, operação e manutenção da edificação?",
+     "alternativas": [
+      "O síndico, no primeiro ano",
+      "O construtor ou incorporador",
+      "A prefeitura, com o habite-se",
+      "A empresa de manutenção contratada"
+     ],
+     "correta": 1,
+     "explicacao": "A NBR 5674:2012 (8.3) manda o construtor ou incorporador entregar ao proprietário o manual que atende à NBR 14037. O síndico usa o manual e guarda os registros; não é ele quem o elabora."
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Lei de Sitter na prática",
+     "enunciado": "Um detalhe de impermeabilização custaria R$ 100 para corrigir no projeto. Pela Lei de Sitter (razão 5), quanto custa resolver o mesmo problema como manutenção corretiva?",
+     "passos": [
+      "Execução: 100 × 5 = <b>R$ 500</b>. Por quê: cada fase posterior multiplica o custo por 5.",
+      "Manutenção preventiva: 500 × 5 = <b>R$ 2.500</b>.",
+      "Manutenção corretiva: 2.500 × 5 = <b>R$ 12.500</b>."
+     ],
+     "resposta": "R$ 12.500, ou seja, 125 vezes o custo no projeto (5 × 5 × 5 = 125).<svg viewBox=\"0 0 320 140\" xmlns=\"http://www.w3.org/2000/svg\">\n<line x1=\"10\" y1=\"115\" x2=\"310\" y2=\"115\" stroke=\"currentColor\"/>\n<rect x=\"22\" y=\"111\" width=\"50\" height=\"4\" fill=\"currentColor\"/>\n<rect x=\"92\" y=\"103\" width=\"50\" height=\"12\" fill=\"currentColor\"/>\n<rect x=\"162\" y=\"80\" width=\"50\" height=\"35\" fill=\"currentColor\"/>\n<rect x=\"232\" y=\"15\" width=\"50\" height=\"100\" fill=\"currentColor\"/>\n<text x=\"47\" y=\"104\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1</text>\n<text x=\"117\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">5</text>\n<text x=\"187\" y=\"73\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">25</text>\n<text x=\"257\" y=\"10\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">125</text>\n<text x=\"47\" y=\"131\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">projeto</text>\n<text x=\"117\" y=\"131\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">execução</text>\n<text x=\"187\" y=\"131\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">preventiva</text>\n<text x=\"257\" y=\"131\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">corretiva</text>\n</svg>"
+    },
+    {
+     "t": "dica",
+     "titulo": "Registros e pegadinhas",
+     "html": "<ul><li>A documentação da manutenção é arquivada <b>como parte do manual</b> e fica com o <b>proprietário ou síndico</b>; na troca de síndico, tudo é entregue formalmente ao sucessor (NBR 5674, 7.4).</li>\n<li>A previsão orçamentária anual inclui <b>reserva para manutenção corretiva</b> (5.2).</li>\n<li>Durante a manutenção, sistemas de segurança continuam funcionando e <b>saída de emergência nunca é obstruída</b>, nem temporariamente (6.2.2 e 6.2.3).</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "ce06-l3",
+   "titulo": "Desempenho, vida útil e garantia",
+   "min": 6,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Por que o prédio “desce a ladeira”",
+     "html": "<p>Todo prédio perde desempenho com o tempo. A manutenção devolve parte do que se perdeu e mantém o sistema acima do mínimo exigido. Sem ela, a vida útil acaba antes do previsto.</p><svg viewBox=\"0 0 320 170\" xmlns=\"http://www.w3.org/2000/svg\">\n<line x1=\"30\" y1=\"150\" x2=\"310\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n<line x1=\"30\" y1=\"150\" x2=\"30\" y2=\"10\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n<text x=\"300\" y=\"165\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">tempo</text>\n<text x=\"8\" y=\"80\" font-size=\"11\" fill=\"currentColor\" transform=\"rotate(-90 12 80)\">desempenho</text>\n<line x1=\"30\" y1=\"110\" x2=\"310\" y2=\"110\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/>\n<text x=\"305\" y=\"104\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">mínimo exigido</text>\n<polyline points=\"30,30 90,70 90,40 150,80 150,50 210,90 210,60 270,100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n<path d=\"M30,30 Q120,70 170,140\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"2 3\" stroke-width=\"1.5\"/>\n<text x=\"175\" y=\"138\" font-size=\"11\" fill=\"currentColor\">sem manutenção</text>\n<text x=\"215\" y=\"55\" font-size=\"11\" fill=\"currentColor\">com manutenção</text>\n</svg><p>Por isso, pela NBR 15575, a vida útil de projeto <b>pressupõe</b> que a manutenção do manual seja cumprida.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "VUP mínima (NBR 15575-1)",
+     "html": "<table><thead><tr><th>Sistema</th><th>VUP mínima</th></tr></thead><tbody>\n<tr><td>Estrutura</td><td><b>≥ 50 anos</b></td></tr>\n<tr><td>Vedação vertical externa</td><td>≥ 40 anos</td></tr>\n<tr><td>Vedação interna, cobertura, hidrossanitário</td><td>≥ 20 anos</td></tr>\n<tr><td>Pisos internos</td><td>≥ 13 anos</td></tr></tbody></table>\n<p>Três níveis: <b>mínimo (M)</b>, obrigatório; intermediário (I) e superior (S), opcionais. Estrutura: 50, 63 e 75 anos.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Pela NBR 15575, a vida útil de projeto mínima da estrutura de um edifício habitacional é de:",
+     "alternativas": [
+      "20 anos",
+      "40 anos",
+      "50 anos",
+      "75 anos",
+      "100 anos"
+     ],
+     "correta": 2,
+     "explicacao": "O nível mínimo para a estrutura é 50 anos. 40 anos é a vedação vertical externa; 75 anos é o nível superior da estrutura; 20 anos vale para vedação interna, cobertura e hidrossanitário."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Vida útil, durabilidade e garantia",
+     "html": "<ul><li><b>VUP</b>: tempo para o qual o sistema é projetado, com a manutenção do manual cumprida.</li>\n<li><b>Durabilidade</b>: capacidade de manter o desempenho ao longo do tempo; acaba por degradação ou obsolescência.</li>\n<li><b>Garantia</b>: prazo para reclamar de vícios. Recomendações da NBR 15575 (Guia CBIC): <b>5 anos</b> para segurança e estabilidade da estrutura e para estanqueidade da impermeabilização; 3 anos para a instalação elétrica; equipamentos industrializados (motor de portão, bombas), prazo curto, de 6 meses a 1 ano conforme o item. Conta do <b>Auto de Conclusão (habite-se)</b>.</li></ul>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Qual afirmação está correta?",
+     "alternativas": [
+      "Garantia e vida útil de projeto são o mesmo prazo",
+      "A VUP só vale se a manutenção do manual for cumprida",
+      "O nível superior de desempenho é obrigatório",
+      "A garantia conta da data da escritura"
+     ],
+     "correta": 1,
+     "explicacao": "A NBR 15575 define a VUP considerando a periodicidade e a correta execução da manutenção do manual. Garantia é outro prazo (bem menor); o nível obrigatório é o mínimo; e a garantia conta do Auto de Conclusão."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Inspeção predial e reforma",
+     "html": "<p><b>Inspeção predial (NBR 16747:2020)</b>: vistoria do prédio em uso que separa as irregularidades em:</p><table><tbody>\n<tr><td><b>Anomalia</b></td><td>perda de desempenho com origem na construção (endógena: projeto, material, execução), em agente externo (exógena: terceiros, obra vizinha) ou no envelhecimento natural (funcional)</td></tr>\n<tr><td><b>Falha</b></td><td>vem do uso, operação ou manutenção</td></tr></tbody></table>\n<p>As correções são organizadas por <b>prioridade</b>. <b>Reforma (NBR 16280)</b>: antes da obra, o condômino entrega ao síndico o <b>plano de reforma</b>, feito sob a responsabilidade de profissional habilitado (<b>responsável técnico</b>). Sem plano aprovado, operários e materiais não entram. Ao final, o manual e os registros são atualizados.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Na inspeção predial, um ralo entupido porque o condomínio nunca o limpou é classificado como:",
+     "alternativas": [
+      "anomalia endógena",
+      "anomalia exógena",
+      "falha",
+      "anomalia funcional"
+     ],
+     "correta": 2,
+     "explicacao": "Problema causado por falta de manutenção, uso ou operação é <b>falha</b>. Anomalia vem da própria construção (endógena), de agente externo (exógena) ou do envelhecimento natural (funcional)."
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar",
+     "html": "<ul><li><b>15 dias</b>: gerador e bombas. <b>1 ano</b>: impermeabilização. <b>6 meses</b>: autonomia das baterias centralizadas. <b>5 anos</b>: medição do aterramento do SPDA.</li>\n<li>Rotineira = ciclo; corretiva = imediata; preventiva = programada.</li>\n<li>Manual: construtor entrega; síndico cumpre e guarda.</li>\n<li>VUP estrutura <b>50</b>; vedação externa 40; garantia estrutural 5 anos.</li>\n<li>Sitter: razão <b>5</b> (1, 5, 25, 125).</li></ul>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "ce06-f1",
+   "frente": "Periodicidade do teste de funcionamento do grupo gerador (NBR 5674, Tabela A.1)?",
+   "verso": "A cada 15 dias."
+  },
+  {
+   "id": "ce06-f2",
+   "frente": "Periodicidade de verificar as bombas de água potável, servida e piscinas e alternar a chave para o rodízio?",
+   "verso": "A cada 15 dias (NBR 5674:2012, Tabela A.1)."
+  },
+  {
+   "id": "ce06-f3",
+   "frente": "O que se faz toda semana no gerador e nos reservatórios?",
+   "verso": "Gerador: conferir, após o uso, o nível de óleo e a ventilação. Reservatórios: conferir o nível e as boias."
+  },
+  {
+   "id": "ce06-f4",
+   "frente": "Periodicidade da verificação da impermeabilização (coberturas, piscinas, reservatórios, jardins)?",
+   "verso": "A cada ano (NBR 5674:2012, Tabela A.1)."
+  },
+  {
+   "id": "ce06-f5",
+   "frente": "Teste de autonomia da iluminação de emergência com baterias centralizadas: a cada quanto tempo?",
+   "verso": "A cada 6 meses, a partir do 3º ano (Guia CBIC 2014)."
+  },
+  {
+   "id": "ce06-f6",
+   "frente": "Medição da resistência de aterramento do SPDA em prédio residencial: periodicidade?",
+   "verso": "Inspeção completa a cada 5 anos (Guia CBIC 2014). Em atmosfera agressiva, a cada 1 ano; em locais de grande público, a cada 3 anos."
+  },
+  {
+   "id": "ce06-f7",
+   "frente": "Periodicidade de lavar a fachada pela tabela-modelo da NBR 5674?",
+   "verso": "A cada 3 anos."
+  },
+  {
+   "id": "ce06-f8",
+   "frente": "Manutenção rotineira (NBR 5674)?",
+   "verso": "Fluxo constante de serviços padronizados e cíclicos, como limpeza e lavagem de áreas comuns."
+  },
+  {
+   "id": "ce06-f9",
+   "frente": "Manutenção corretiva (NBR 5674)?",
+   "verso": "Ação ou intervenção imediata para manter o uso dos sistemas ou evitar risco grave a pessoas ou patrimônio."
+  },
+  {
+   "id": "ce06-f10",
+   "frente": "Manutenção preventiva (NBR 5674)?",
+   "verso": "Serviços programados com antecedência, com base em solicitações, durabilidade esperada, gravidade, urgência e relatórios de verificação."
+  },
+  {
+   "id": "ce06-f11",
+   "frente": "Manutenção preditiva x detectiva?",
+   "verso": "Preditiva: intervém pela condição medida do equipamento. Detectiva: busca falhas ocultas em sistemas de emergência."
+  },
+  {
+   "id": "ce06-f12",
+   "frente": "Quem elabora e entrega o manual de uso, operação e manutenção?",
+   "verso": "O construtor ou incorporador, conforme a NBR 14037 (NBR 5674, 8.3)."
+  },
+  {
+   "id": "ce06-f13",
+   "frente": "Quem guarda a documentação da manutenção?",
+   "verso": "O responsável legal (proprietário ou síndico), como parte do manual; na troca, entrega formal ao sucessor (NBR 5674, 7.4)."
+  },
+  {
+   "id": "ce06-f14",
+   "frente": "VUP mínima da estrutura pela NBR 15575?",
+   "verso": "50 anos (intermediário 63, superior 75)."
+  },
+  {
+   "id": "ce06-f15",
+   "frente": "VUP mínima da vedação vertical externa e dos pisos internos?",
+   "verso": "Vedação externa: 40 anos. Pisos internos: 13 anos."
+  },
+  {
+   "id": "ce06-f16",
+   "frente": "Prazo de garantia recomendado para a estanqueidade da impermeabilização?",
+   "verso": "5 anos, contados do Auto de Conclusão (Guia CBIC, com base na NBR 15575)."
+  },
+  {
+   "id": "ce06-f17",
+   "frente": "Lei de Sitter?",
+   "verso": "O custo de correção cresce em progressão geométrica de razão 5: projeto 1, execução 5, preventiva 25, corretiva 125."
+  },
+  {
+   "id": "ce06-f18",
+   "frente": "Anomalia x falha (NBR 16747)?",
+   "verso": "Anomalia: origem construtiva (endógena), externa (exógena) ou envelhecimento natural (funcional). Falha: origem no uso, operação ou manutenção."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "ce06-q1",
+   "sub": "periodicidade: grupo gerador",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No programa de manutenção preventiva de um edifício, segundo o modelo da NBR 5674:2012, o teste de funcionamento do grupo gerador deve ser realizado com qual periodicidade?",
+   "alternativas": [
+    "Toda semana.",
+    "A cada 15 dias.",
+    "A cada mês.",
+    "A cada 3 meses.",
+    "A cada 6 meses."
+   ],
+   "correta": 1,
+   "explicacao": "A tabela-modelo do programa de manutenção preventiva (NBR 5674:2012, Anexo A, Tabela A.1) prevê o teste de funcionamento do grupo gerador a cada 15 dias, a mesma frequência da verificação das bombas de água potável, servida e de piscina. Por que os distratores atraem: 'toda semana' é a frequência de outra atividade ligada ao gerador, a verificação do nível de óleo combustível e da ventilação após o uso; 'a cada mês' é o erro de quem arredonda 15 dias para o mês, frequência que a tabela reserva a itens como o teste das bombas de incêndio e a limpeza de ralos e calhas; '3 meses' e '6 meses' são prazos de porta corta-fogo e de teste de autonomia de baterias, respectivamente. Memorize o par: gerador e bombas = 15 dias.",
+   "fonte": "NBR 5674:2012, Anexo A, Tabela A.1"
+  },
+  {
+   "id": "ce06-q2",
+   "sub": "periodicidade: bombas e rodízio",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em um condomínio residencial, o programa de manutenção prevê verificar o funcionamento das bombas de recalque de água potável e alternar a chave no painel elétrico para que as bombas trabalhem em rodízio. Pelo modelo da NBR 5674:2012, essa atividade deve ocorrer a cada",
+   "alternativas": [
+    "semana.",
+    "mês.",
+    "15 dias.",
+    "2 meses.",
+    "ano."
+   ],
+   "correta": 2,
+   "explicacao": "A NBR 5674:2012 (Anexo A, Tabela A.1) indica, para as bombas de água potável, de água servida e de piscinas, verificar o funcionamento e alternar a chave no painel elétrico para utilizá-las em sistema de rodízio a cada 15 dias. O rodízio evita que a bomba reserva fique parada por longos períodos e trave justamente quando for necessária. Erros que levam aos distratores: 'semana' é a frequência do nível dos reservatórios e do funcionamento das boias, atividade vizinha no mesmo sistema; 'mês' é a frequência do teste das bombas de incêndio, que o candidato confunde com as bombas de água; '2 meses' corresponde ao gerador de água quente e às centrais de iluminação de emergência; 'ano' é o prazo da verificação da impermeabilização dos reservatórios. Palavra-chave do enunciado: rodízio de bombas = 15 dias.",
+   "fonte": "NBR 5674:2012, Anexo A, Tabela A.1"
+  },
+  {
+   "id": "ce06-q3",
+   "sub": "periodicidade: impermeabilização e porta corta-fogo",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Considere duas atividades de um programa de manutenção preventiva baseado no modelo da NBR 5674:2012: (1) verificar a impermeabilização das coberturas, piscinas e reservatórios; (2) lubrificar dobradiças e maçanetas das portas corta-fogo e verificar seu fechamento. As periodicidades são, respectivamente:",
+   "alternativas": [
+    "a cada ano e a cada 3 meses.",
+    "a cada 5 anos e a cada mês.",
+    "a cada 6 meses e a cada ano.",
+    "a cada ano e a cada mês.",
+    "a cada 3 anos e a cada 3 meses."
+   ],
+   "correta": 0,
+   "explicacao": "Pela Tabela A.1 do Anexo A da NBR 5674:2012: (1) a integridade da impermeabilização de áreas molhadas, piscinas, reservatórios, coberturas, jardins e espelhos d'água é verificada a cada ano; (2) a porta corta-fogo tem dobradiças e maçanetas lubrificadas e a abertura e o fechamento verificados a cada 3 meses. Resolva um item de cada vez, como pede o 'respectivamente'. Distratores: '5 anos' confunde a verificação com o prazo de garantia recomendado para a estanqueidade da impermeabilização (Guia CBIC, com base na NBR 15575); '3 anos' é a lavagem da fachada; 'a cada mês' para a porta corta-fogo mistura com os testes mensais de sistemas de incêndio (bombas de incêndio, iluminação de emergência); '6 meses e ano' inverte a escala de grandeza dos dois itens.",
+   "fonte": "NBR 5674:2012, Anexo A, Tabela A.1"
+  },
+  {
+   "id": "ce06-q4",
+   "sub": "periodicidade: iluminação de emergência",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em um edifício com iluminação de emergência alimentada por baterias centralizadas, o modelo de manual da CBIC recomenda testar a autonomia do sistema, desligando o disjuntor, a partir do 3º ano de uso. Essa verificação deve ser feita a cada",
+   "alternativas": [
+    "15 dias.",
+    "mês.",
+    "3 meses.",
+    "6 meses.",
+    "5 anos."
+   ],
+   "correta": 3,
+   "explicacao": "O Guia Nacional para a Elaboração do Manual de Uso, Operação e Manutenção das Edificações (CBIC, 2014) recomenda, para a iluminação de emergência centralizada com baterias, testar a autonomia a cada 6 meses, a partir do 3º ano. Desliga-se o disjuntor e cronometra-se quanto tempo o sistema se mantém aceso, porque a bateria perde capacidade com a idade. Distratores: '15 dias' e 'mês' são os testes de funcionamento previstos na Tabela A.1 da NBR 5674 (acender e conferir), que não medem autonomia; '3 meses' é a periodicidade da porta corta-fogo; '5 anos' é a inspeção completa do SPDA. Note a diferença: testar se acende é frequente; medir quanto tempo dura é semestral.",
+   "fonte": "Guia CBIC 2014 (manual de uso, operação e manutenção), seção iluminação de emergência"
+  },
+  {
+   "id": "ce06-q5",
+   "sub": "periodicidade: SPDA",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No manual de um edifício residencial urbano, sem atmosfera agressiva, a inspeção completa do sistema de proteção contra descargas atmosféricas (SPDA), com medição ôhmica da resistência de aterramento, é recomendada a cada",
+   "alternativas": [
+    "6 meses.",
+    "1 ano.",
+    "2 anos.",
+    "3 anos.",
+    "5 anos."
+   ],
+   "correta": 4,
+   "explicacao": "O Guia CBIC (2014), com base na NBR 5419, recomenda a inspeção completa do SPDA, incluindo a medição da resistência de aterramento com terrômetro, a cada 5 anos para estruturas residenciais, comerciais, administrativas, agrícolas e industriais, exceto as áreas com risco de incêndio e explosão. Em atmosfera agressiva (orla marítima, polo industrial), o prazo cai para 1 ano. Distratores: '1 ano' é a resposta de quem lembra da inspeção visual anual do SPDA na Tabela A.1 da NBR 5674 ou do caso de atmosfera agressiva, excluído pelo enunciado; '6 meses' é o teste de autonomia da iluminação de emergência; '2 anos' é a pintura das esquadrias; '3 anos' é a lavagem de fachada e também o prazo da inspeção completa em locais de grande concentração de público (escola, hospital, estádio), excluídos pelo enunciado (residencial). A palavra-chave é 'medição ôhmica': 5 anos.",
+   "fonte": "Guia CBIC 2014, seção SPDA (com base na NBR 5419)"
+  },
+  {
+   "id": "ce06-q6",
+   "sub": "periodicidades: afirmações",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Sobre periodicidades de manutenção predial, considere:\nI. A verificação do nível dos reservatórios e do funcionamento das boias é semanal (NBR 5674:2012).\nII. A limpeza de ralos, grelhas, calhas e canaletas é anual (NBR 5674:2012).\nIII. Em atmosfera agressiva, a inspeção completa do SPDA passa a ser anual (Guia CBIC).\nEstá correto o que se afirma em",
+   "alternativas": [
+    "I, apenas.",
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "correta": 2,
+   "explicacao": "Analise cada item. I: correta; a Tabela A.1 da NBR 5674:2012 traz como atividade semanal a verificação do nível dos reservatórios e do funcionamento das boias, junto com o nível de óleo do gerador após o uso. II: errada; a limpeza de ralos, grelhas, calhas e canaletas é mensal. Uma calha entupida por um ano inteiro causaria transbordamento e infiltração em qualquer chuva forte, o que ajuda a lembrar que o prazo é curto. III: correta; o Guia CBIC (2014), seguindo a NBR 5419, reduz o intervalo da inspeção completa do SPDA de 5 anos para 1 ano em atmosfera agressiva, porque a corrosão das conexões e do aterramento é acelerada. Quem marca 'I, apenas' esquece a exceção da atmosfera agressiva; quem inclui II confunde a limpeza de calhas com a verificação anual da impermeabilização da cobertura.",
+   "fonte": "NBR 5674:2012, Anexo A, Tabela A.1; Guia CBIC 2014, seção SPDA"
+  },
+  {
+   "id": "ce06-q7",
+   "sub": "periodicidade: associação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Pelo modelo de programa de manutenção preventiva da NBR 5674:2012, assinale a associação correta entre atividade e periodicidade.",
+   "alternativas": [
+    "Recarregar os extintores de incêndio: a cada 2 anos.",
+    "Lavar a fachada: a cada ano.",
+    "Testar as bombas de incêndio: a cada mês.",
+    "Limpar caixas de gordura: a cada semana.",
+    "Verificar a estrutura: a cada 5 anos."
+   ],
+   "correta": 2,
+   "explicacao": "Na Tabela A.1 (Anexo A da NBR 5674:2012), o teste das bombas de incêndio é mensal, junto com a limpeza de ralos e calhas e o teste do sistema de iluminação de emergência. As demais estão erradas: a recarga de extintores é anual (o distrator dobra o prazo); a lavagem da fachada é a cada 3 anos (o distrator usa o prazo anual da verificação dos revestimentos de fachada); a limpeza das caixas de esgoto, gordura e águas servidas é trimestral (semanal é o nível dos reservatórios); a verificação da integridade estrutural de lajes, vigas e pilares é anual (5 anos é a garantia recomendada para segurança e estabilidade da estrutura, prazo de outra natureza). Lembre: periodicidade de manutenção não é prazo de garantia.",
+   "fonte": "NBR 5674:2012, Anexo A, Tabela A.1"
+  },
+  {
+   "id": "ce06-q8",
+   "sub": "periodicidade: fachada e esquadrias",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Segundo a tabela-modelo da NBR 5674:2012, a lavagem da fachada e a pintura ou tratamento das esquadrias de madeira e de ferro devem ocorrer, respectivamente, a cada",
+   "alternativas": [
+    "ano e 3 anos.",
+    "2 anos e ano.",
+    "5 anos e 3 anos.",
+    "6 meses e 2 anos.",
+    "3 anos e 2 anos."
+   ],
+   "correta": 4,
+   "explicacao": "A Tabela A.1 do Anexo A da NBR 5674:2012 traz, no grupo das periodicidades mais longas: a cada 2 anos, pintar e tratar as esquadrias de madeira e de ferro (e revisar tomadas, interruptores e pontos de luz); a cada 3 anos, lavar a fachada. A resposta é '3 anos e 2 anos', na ordem pedida. Distrator 'ano e 3 anos': troca a lavagem pela verificação anual dos revestimentos e põe na esquadria o prazo da fachada. '2 anos e ano': inverte e encurta. '5 anos e 3 anos': empurra tudo para cima, confundindo com o prazo de garantia de 5 anos. '6 meses e 2 anos': acerta a esquadria, mas usa para a fachada o prazo do teste de autonomia das baterias. Cuidado com o 'respectivamente': a ordem das alternativas segue a ordem do enunciado.",
+   "fonte": "NBR 5674:2012, Anexo A, Tabela A.1"
+  },
+  {
+   "id": "ce06-q9",
+   "sub": "periodicidade x garantia",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um síndico afirma: \"A impermeabilização tem garantia de 5 anos; por isso, só preciso inspecioná-la a cada 5 anos\". Com base na NBR 5674:2012 e nas recomendações da NBR 15575, é correto afirmar que a impermeabilização deve ser verificada a cada",
+   "alternativas": [
+    "5 anos, pois a inspeção acompanha o prazo de garantia.",
+    "ano, pois a periodicidade de inspeção independe da garantia.",
+    "3 anos, junto com a lavagem da fachada.",
+    "2 anos, junto com a pintura das esquadrias.",
+    "mês, junto com a limpeza das calhas."
+   ],
+   "correta": 1,
+   "explicacao": "A NBR 5674:2012 (Anexo A, Tabela A.1) manda verificar a integridade e reconstituir, quando necessário, a impermeabilização de áreas molhadas, piscinas, reservatórios, coberturas, jardins e espelhos d'água a cada ano. O prazo de 5 anos recomendado pela NBR 15575 (Guia CBIC, Termo de Garantia) para a estanqueidade da impermeabilização é outra coisa: é o período em que o construtor responde por vícios. Pior: a garantia pode ser perdida se o proprietário não cumprir a manutenção prevista no manual. Distratores: '5 anos' é exatamente o erro do síndico; '3 anos' é a lavagem de fachada; '2 anos' é a pintura das esquadrias; 'mês' é a limpeza de ralos e calhas, que ajuda a impermeabilização, mas não é a sua verificação.",
+   "fonte": "NBR 5674:2012, Tabela A.1; Guia CBIC 2014, Tabela A (garantias)"
+  },
+  {
+   "id": "ce06-q10",
+   "sub": "tipo: rotineira",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "A lavagem diária do hall e das áreas comuns de um condomínio, executada como fluxo constante de serviços padronizados e cíclicos, é classificada pela NBR 5674:2012 como manutenção",
+   "alternativas": [
+    "corretiva.",
+    "preventiva.",
+    "preditiva.",
+    "rotineira.",
+    "detectiva."
+   ],
+   "correta": 3,
+   "explicacao": "A NBR 5674:2012, item 4.1.3, classifica a manutenção em três tipos. Rotineira: caracterizada por um fluxo constante de serviços padronizados e cíclicos, como a limpeza geral e a lavagem de áreas comuns. Corretiva: ação ou intervenção imediata para permitir a continuidade do uso ou evitar graves riscos ou prejuízos. Preventiva: serviços programados com antecedência. A palavra 'cíclicos' e o exemplo da limpeza levam direto à rotineira. Quem marca 'preventiva' confunde 'frequente' com 'programada com antecedência a partir de relatórios e durabilidade'. 'Preditiva' (por condição medida) e 'detectiva' (busca de falhas ocultas) são termos da manutenção industrial e não estão entre os três tipos definidos pela norma.",
+   "fonte": "NBR 5674:2012, item 4.1.3"
+  },
+  {
+   "id": "ce06-q11",
+   "sub": "tipo: corretiva",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um tubo da coluna de água fria rompe e inunda o subsolo; a equipe fecha o registro e substitui o trecho no mesmo dia. Segundo a NBR 5674:2012, essa intervenção é manutenção",
+   "alternativas": [
+    "corretiva, pois é imediata e mantém o uso do sistema.",
+    "preventiva, pois evita danos maiores ao subsolo e à garagem.",
+    "rotineira, pois vazamentos são frequentes em prédios.",
+    "preditiva, pois foi motivada por condição observada.",
+    "detectiva, pois revelou uma falha oculta no sistema."
+   ],
+   "correta": 0,
+   "explicacao": "Pela NBR 5674:2012, item 4.1.3, manutenção corretiva é a que exige ação ou intervenção imediata para permitir a continuidade do uso dos sistemas, elementos ou componentes, ou evitar graves riscos ou prejuízos pessoais e patrimoniais. O rompimento de um tubo é falha já ocorrida, resolvida às pressas: corretiva. Erros dos distratores: chamar de preventiva só porque 'evita danos maiores' (preventiva é programada antes da falha); chamar de rotineira porque vazamentos acontecem (rotineira é serviço padronizado e cíclico, como limpeza); preditiva exigiria monitorar uma condição e intervir antes da quebra; detectiva busca falhas ocultas por teste, e aqui a falha era bem visível. Lembre também que a NBR 5674 (item 5.2) pede reserva de recursos no orçamento anual para esse tipo de serviço.",
+   "fonte": "NBR 5674:2012, itens 4.1.3 e 5.2"
+  },
+  {
+   "id": "ce06-q12",
+   "sub": "tipo: preventiva",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "De acordo com a NBR 5674:2012, a manutenção preventiva é caracterizada por serviços",
+   "alternativas": [
+    "executados somente após a ocorrência de falha que impeça o uso.",
+    "de limpeza contínua, padronizados e repetidos diariamente.",
+    "decididos apenas pela medição contínua de vibração e temperatura.",
+    "realizados só quando o fabricante declarar fim da vida útil.",
+    "programados com antecedência, conforme durabilidade e urgência."
+   ],
+   "correta": 4,
+   "explicacao": "A NBR 5674:2012, item 4.1.3 c), define manutenção preventiva como aquela caracterizada por serviços cuja realização é programada com antecedência, priorizando as solicitações dos usuários, as estimativas da durabilidade esperada dos sistemas, elementos ou componentes, a gravidade e urgência e os relatórios de verificações periódicas sobre o seu estado de degradação. Os distratores descrevem outros conceitos: 'após a ocorrência de falha' é a corretiva; 'limpeza contínua e padronizada' é a rotineira; 'medição de vibração e temperatura' é a preditiva da manutenção industrial, que decide pela condição medida, não pelo planejamento; 'só no fim da vida útil' contraria a própria ideia de manutenção, que existe para preservar o desempenho ao longo da vida útil.",
+   "fonte": "NBR 5674:2012, item 4.1.3 c)"
+  },
+  {
+   "id": "ce06-q13",
+   "sub": "preditiva e detectiva",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em um hospital, a equipe (1) mede periodicamente a vibração dos mancais das bombas e só intervém quando o valor passa do limite e (2) testa mensalmente o alarme de incêndio, que só opera em emergências, para descobrir defeitos ocultos. Esses procedimentos são, respectivamente, manutenção",
+   "alternativas": [
+    "corretiva e preventiva.",
+    "preditiva e detectiva.",
+    "detectiva e preditiva.",
+    "rotineira e corretiva.",
+    "preventiva e rotineira."
+   ],
+   "correta": 1,
+   "explicacao": "Os dois termos vêm da gestão da manutenção industrial e completam os três tipos da NBR 5674:2012. (1) Preditiva: acompanha um parâmetro de condição do equipamento (vibração, temperatura, desgaste, análise de óleo) e decide a intervenção pelo estado medido, não pelo calendário. (2) Detectiva: atua em sistemas de proteção que ficam inativos até a emergência (alarmes, iluminação de emergência, bombas de incêndio) e cujas falhas são ocultas; o teste periódico revela o defeito antes do dia em que o sistema for exigido. A alternativa invertida é o erro mais comum, por isso leia o 'respectivamente'. 'Corretiva' não serve para nenhum dos casos, pois não há falha a reparar com urgência; 'rotineira' é limpeza cíclica.",
+   "fonte": "Conceitos de gestão da manutenção (não constam dos três tipos da NBR 5674:2012)"
+  },
+  {
+   "id": "ce06-q14",
+   "sub": "responsabilidades",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Sobre responsabilidades na gestão da manutenção de um condomínio, segundo a NBR 5674:2012, considere:\nI. O construtor ou incorporador entrega o manual de uso, operação e manutenção, conforme a NBR 14037.\nII. O proprietário ou o condomínio faz cumprir e provê os recursos do programa de manutenção preventiva das áreas comuns.\nIII. Cada condômino responde apenas pela sua unidade, sem responsabilidade pelo conjunto da edificação.\nEstá correto o que se afirma em",
+   "alternativas": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e II, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "correta": 2,
+   "explicacao": "Item a item, pela seção 8 da NBR 5674:2012. I: correta (8.3); cabe ao construtor ou incorporador entregar ao proprietário o manual de uso, operação e manutenção elaborado conforme a NBR 14037. II: correta (8.2); o proprietário, ou o condomínio, deve fazer cumprir a norma e prover os recursos para o programa de manutenção preventiva das áreas comuns. III: errada (8.4); os condôminos respondem individualmente pela manutenção das partes autônomas e solidariamente pelo conjunto da edificação. O erro está em 'apenas pela sua unidade'. A gestão pode ainda ser delegada a empresa ou profissional contratado (8.5), sem que o proprietário deixe de ser o responsável. Quem marca 'I, II e III' não percebeu o 'apenas' do item III.",
+   "fonte": "NBR 5674:2012, seção 8 (itens 8.2 a 8.5)"
+  },
+  {
+   "id": "ce06-q15",
+   "sub": "documentação e registros",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Quanto à documentação e ao planejamento da manutenção previstos na NBR 5674:2012, é correto afirmar que",
+   "alternativas": [
+    "o orçamento anual deve incluir reserva para manutenção corretiva.",
+    "os registros pertencem ao síndico e saem com ele ao fim do mandato.",
+    "a saída de emergência pode ser obstruída se a obra durar menos de um dia.",
+    "o programa deve seguir sem ajustes as periodicidades do Anexo A.",
+    "os relatórios de inspeção dispensam arquivo após a execução do serviço."
+   ],
+   "correta": 0,
+   "explicacao": "A NBR 5674:2012, item 5.2, determina que a previsão orçamentária anual inclua uma reserva de recursos destinada à realização de serviços de manutenção corretiva, porque falhas imprevistas sempre acontecem. Os distratores contrariam a norma: a documentação é arquivada como parte integrante do manual, sob a guarda do proprietário ou síndico, e deve ser entregue formalmente ao sucessor (7.4), nunca levada embora; durante a manutenção os sistemas de segurança devem permanecer em funcionamento e as saídas de emergência não podem ser obstruídas, nem temporariamente (6.2.2 e 6.2.3); o Anexo A é informativo, um modelo não restritivo, e as periodicidades devem ser ajustadas aos projetos e ao manual (4.3.5); relatórios de inspeção e registros de execução fazem parte da documentação que deve ser mantida (7.1).",
+   "fonte": "NBR 5674:2012, itens 4.3.5, 5.2, 6.2, 7.1 e 7.4"
+  },
+  {
+   "id": "ce06-q16",
+   "sub": "manual NBR 14037",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "O manual de uso, operação e manutenção das edificações, cujo conteúdo mínimo é estabelecido pela NBR 14037, deve ser elaborado e entregue",
+   "alternativas": [
+    "pelo síndico, após a primeira assembleia do condomínio.",
+    "pela prefeitura, junto com o Auto de Conclusão.",
+    "pelo projetista estrutural, ao responsável pela obra.",
+    "pela empresa de manutenção, após a primeira inspeção.",
+    "pelo construtor ou incorporador, ao proprietário."
+   ],
+   "correta": 4,
+   "explicacao": "A NBR 14037:2011 estabelece os requisitos mínimos do manual de uso, operação e manutenção, elaborado e entregue pelo construtor ou incorporador. A NBR 5674:2012 (item 8.3) reforça: cabe ao construtor ou incorporador entregar o manual ao proprietário. O manual informa as características da edificação como construída, os procedimentos de uso e de manutenção, orienta a prevenção de falhas por uso inadequado e descreve as ações para que se atinja a vida útil de projeto. Distratores: o síndico não elabora o manual, ele o recebe, faz cumprir o programa e guarda os registros; a prefeitura emite o Auto de Conclusão (habite-se), não o manual; o projetista fornece informações, mas não é quem entrega o documento ao proprietário; a empresa de manutenção executa o programa que deriva do manual.",
+   "fonte": "NBR 14037:2011; NBR 5674:2012, item 8.3"
+  },
+  {
+   "id": "ce06-q17",
+   "sub": "VUP, durabilidade e curva de desempenho",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Num gráfico de desempenho de uma edificação ao longo do tempo, o desempenho cai com a degradação e sobe a cada intervenção de manutenção. Sobre os conceitos ligados a esse gráfico, é correto afirmar que",
+   "alternativas": [
+    "a vida útil de projeto é atingida mesmo sem a manutenção prevista no manual.",
+    "a garantia contratual coincide, por definição, com a vida útil de projeto.",
+    "a vida útil de projeto pressupõe a manutenção prevista no manual.",
+    "a durabilidade termina só por degradação, nunca por obsolescência.",
+    "a manutenção eleva o desempenho acima do inicial em cada intervenção."
+   ],
+   "correta": 2,
+   "explicacao": "Pela NBR 15575-1:2013, a vida útil de projeto (VUP) é o período estimado para o qual um sistema é projetado, considerando o atendimento aos níveis de desempenho e a periodicidade e correta execução dos processos de manutenção especificados no manual de uso, operação e manutenção. Por isso, no gráfico, a curva com manutenção se mantém acima do mínimo exigido por mais tempo; sem manutenção, o mínimo é cruzado antes. Distratores: dizer que a VUP independe da manutenção contraria a própria definição; garantia é o prazo para reclamar de vícios e não se confunde com vida útil; a durabilidade se extingue por degradação ou por obsolescência funcional (Guia CBIC, glossário); a manutenção recupera parte do desempenho perdido, e a norma de manutenção fala em preservar as características originais, não em superá-las a cada intervenção.",
+   "fonte": "NBR 15575-1:2013 (definição de VUP); Guia CBIC 2014, glossário"
+  },
+  {
+   "id": "ce06-q18",
+   "sub": "NBR 15575: requisitos dos usuários",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "A NBR 15575 organiza os requisitos dos usuários em segurança, habitabilidade e sustentabilidade. Assinale a alternativa que associa corretamente o requisito ao grupo.",
+   "alternativas": [
+    "Estanqueidade à água: segurança.",
+    "Desempenho acústico: sustentabilidade.",
+    "Segurança contra incêndio: habitabilidade.",
+    "Manutenibilidade: sustentabilidade.",
+    "Durabilidade: habitabilidade."
+   ],
+   "correta": 3,
+   "explicacao": "A NBR 15575-1:2013 agrupa as exigências dos usuários assim. Segurança: estrutural, contra incêndio e no uso e na operação. Habitabilidade: estanqueidade, desempenho térmico, acústico e lumínico, saúde, higiene e qualidade do ar, funcionalidade e acessibilidade, conforto tátil e antropodinâmico. Sustentabilidade: durabilidade, manutenibilidade e impacto ambiental. Logo, manutenibilidade pertence à sustentabilidade. Erros dos distratores: a estanqueidade é de habitabilidade (molhar o interior afeta o uso, não a estabilidade); desempenho acústico é conforto, portanto habitabilidade; segurança contra incêndio tem grupo próprio, segurança; durabilidade fica, ao lado da manutenibilidade, em sustentabilidade. Truque: tudo o que fala de 'tempo de vida' (durar, ser mantido, impactar o ambiente) é sustentabilidade.",
+   "fonte": "NBR 15575-1:2013, requisitos dos usuários"
+  },
+  {
+   "id": "ce06-q19",
+   "sub": "Lei de Sitter",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um detalhe de impermeabilização mal especificado custaria R$ 400,00 para ser corrigido ainda na fase de projeto. Segundo a Lei de Sitter, se o problema só for corrigido na fase de manutenção corretiva, o custo estimado será de",
+   "alternativas": [
+    "R$ 1.600,00.",
+    "R$ 2.000,00.",
+    "R$ 10.000,00.",
+    "R$ 50.000,00.",
+    "R$ 250.000,00."
+   ],
+   "correta": 3,
+   "explicacao": "A Lei de Sitter diz que o custo de intervenção cresce em progressão geométrica de razão 5 conforme a fase em que o problema é tratado: projeto (1), execução (5), manutenção preventiva (25) e manutenção corretiva (125).\n1) Fator da corretiva em relação ao projeto: 5 × 5 × 5 = 125.\n2) Custo: 400 × 125 = 50.000, ou seja, R$ 50.000,00.\nDistratores: R$ 1.600,00 trata o crescimento como linear (400 × 4 fases); R$ 2.000,00 aplica o fator 5 só uma vez (seria a fase de execução); R$ 10.000,00 usa 25, o fator da manutenção preventiva, parando uma fase antes; R$ 250.000,00 aplica uma potência a mais (625). A mensagem da lei é a defesa econômica do bom projeto e da manutenção preventiva.",
+   "fonte": "Lei de Sitter (Sitter, 1984, CEB)"
+  },
+  {
+   "id": "ce06-q20",
+   "sub": "VUP mínima por sistema",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Pela NBR 15575-1, a vida útil de projeto mínima (nível M) dos sistemas de uma edificação habitacional está corretamente indicada em:",
+   "alternativas": [
+    "vedação vertical externa, 40 anos.",
+    "estrutura, 40 anos.",
+    "pisos internos de áreas secas, 20 anos.",
+    "cobertura, 50 anos.",
+    "sistema hidrossanitário, 13 anos."
+   ],
+   "correta": 0,
+   "explicacao": "A tabela de VUP da NBR 15575-1:2013 fixa os mínimos: estrutura, 50 anos ou mais; vedação vertical externa, 40 anos ou mais; vedação vertical interna, cobertura e sistema hidrossanitário, 20 anos ou mais; pisos internos, 13 anos ou mais. A única associação correta é vedação vertical externa com 40 anos. Os distratores trocam valores vizinhos da própria tabela: a estrutura recebeu o valor da vedação externa; os pisos internos receberam o valor da cobertura; a cobertura recebeu o valor da estrutura; o sistema hidrossanitário recebeu o valor dos pisos. Mnemônico em ordem decrescente: 50 (estrutura), 40 (fachada), 20 (vedação interna, cobertura, hidrossanitário), 13 (piso). O nível mínimo é obrigatório; intermediário e superior são opcionais.",
+   "fonte": "NBR 15575-1:2013, tabela de VUP"
+  },
+  {
+   "id": "ce06-q21",
+   "sub": "níveis de desempenho M, I e S",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Um incorporador quer anunciar que a estrutura de seu edifício atende ao nível superior (S) de vida útil de projeto da NBR 15575. Sobre os níveis de desempenho e a VUP da estrutura, é correto afirmar que",
+   "alternativas": [
+    "o nível S é obrigatório e corresponde a 50 anos.",
+    "os níveis I e S são obrigatórios em habitações de interesse social.",
+    "o nível M é opcional, e a estrutura no nível S exige 63 anos.",
+    "o nível M é obrigatório, e a estrutura no nível S exige 75 anos.",
+    "todos os níveis são opcionais, e o S exige 100 anos."
+   ],
+   "correta": 3,
+   "explicacao": "Na NBR 15575-1:2013, o nível mínimo (M) é obrigatório para toda edificação habitacional; os níveis intermediário (I) e superior (S) são opcionais, uma escolha do incorporador que pode servir de diferencial de mercado. Para a estrutura principal, as VUP são: M = 50 anos, I = 63 anos e S = 75 anos (tabela condensada do Anexo C). Logo, para anunciar o nível S, a estrutura deve ser projetada para 75 anos ou mais. Distratores: 'S obrigatório com 50 anos' troca o nível e usa o valor do mínimo; dizer que I e S são obrigatórios em habitação social não tem base, pois só o M é exigido; '63 anos' é o nível intermediário, e o M não é opcional; '100 anos' não aparece na tabela, e afirmar que todos os níveis são opcionais esvazia a norma.",
+   "fonte": "NBR 15575-1:2013, Anexo C (VUP por nível)"
+  },
+  {
+   "id": "ce06-q22",
+   "sub": "prazos de garantia",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "O Auto de Conclusão de um prédio foi emitido em março de 2022. Em janeiro de 2026, surgem (1) infiltração por perda de estanqueidade da impermeabilização da cobertura e (2) defeito no motor do portão eletrônico. Pelos prazos de garantia recomendados com base na NBR 15575 (Guia CBIC), é correto afirmar que",
+   "alternativas": [
+    "ambos estão em garantia, pois o prazo geral é de 5 anos.",
+    "nenhum está em garantia, pois o prazo geral é de 3 anos.",
+    "só o portão está em garantia, pois equipamentos têm 5 anos.",
+    "ambos estão fora, pois a garantia conta da obra iniciada.",
+    "só a impermeabilização está em garantia, de 5 anos."
+   ],
+   "correta": 4,
+   "explicacao": "Os prazos de garantia recomendados (Guia CBIC 2014, Termo de Garantia, com base na NBR 15575) contam a partir do Auto de Conclusão (habite-se).\n1) Impermeabilização, estanqueidade: 5 anos. De março de 2022 a janeiro de 2026 passaram menos de 4 anos: está em garantia.\n2) Equipamentos industrializados, como o motor do portão: prazo curto, de 6 meses a 1 ano conforme o item. Venceu, no máximo, em março de 2023: fora da garantia.\nDistratores: 'prazo geral de 5 anos' ignora que cada sistema tem prazo próprio; 'prazo geral de 3 anos' usa o valor da instalação elétrica para tudo; dar 5 anos a equipamentos inverte os prazos; contar desde o início da obra é errado, a contagem começa no Auto de Conclusão. Lembre ainda que a garantia é perdida se a manutenção do manual não for feita.",
+   "fonte": "Guia CBIC 2014, cap. 2 e Tabela A (prazos recomendados pela NBR 15575)"
+  },
+  {
+   "id": "ce06-q23",
+   "sub": "inspeção predial: anomalias e falhas",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Em inspeção predial conforme a NBR 16747:2020, o engenheiro registra trincas no revestimento de um prédio causadas pela vibração das fundações profundas cravadas em uma obra no terreno vizinho. Essa irregularidade deve ser classificada como",
+   "alternativas": [
+    "anomalia endógena.",
+    "anomalia funcional.",
+    "anomalia exógena.",
+    "falha de manutenção.",
+    "falha de uso e operação."
+   ],
+   "correta": 2,
+   "explicacao": "A NBR 16747:2020, adotando a terminologia consagrada pelo IBAPE, separa as irregularidades em anomalias, ligadas à construção e ao envelhecimento, e falhas, ligadas ao uso, à operação e à manutenção. As anomalias se dividem em endógenas (origem no próprio edifício: projeto, materiais ou execução), exógenas (fatores externos, provocados por terceiros) e funcionais (envelhecimento natural, fim da vida útil). A trinca foi provocada por uma obra vizinha, agente externo ao prédio: anomalia exógena. Distratores: endógena seria uma trinca por erro de projeto ou de execução do próprio prédio; funcional, uma degradação por idade; falha de manutenção, um problema por falta de serviço previsto no programa (como calha nunca limpa); falha de uso, um dano por uso inadequado dos moradores. Nenhum desses é o caso.",
+   "fonte": "NBR 16747:2020 (classificação das irregularidades)"
+  },
+  {
+   "id": "ce06-q24",
+   "sub": "reformas: NBR 16280",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um condômino quer remover uma parede e trocar o piso do apartamento. Conforme a NBR 16280, que trata de reformas em edificações, é correto afirmar que, antes do início da obra, ele deve",
+   "alternativas": [
+    "comunicar o síndico só depois de concluir a parte estrutural.",
+    "dispensar profissional habilitado, por ser obra interna à unidade.",
+    "pedir à construtora original que execute a reforma.",
+    "entregar ao síndico o plano de reforma e a documentação.",
+    "apenas avisar os vizinhos de andar, sem trâmite no condomínio."
+   ],
+   "correta": 3,
+   "explicacao": "A NBR 16280 estabelece a gestão de reformas em edificações. Antes do início da obra, o proprietário encaminha ao responsável legal da edificação (em geral o síndico) o plano de reforma e a documentação pertinente, com a orientação de profissional habilitado; o responsável legal só autoriza a entrada de insumos e de contratados após o atendimento ao plano. Encerrada a reforma, o manual e os registros de manutenção devem ser atualizados (Guia CBIC 2014, item 7.3.2). Distratores: comunicar depois da obra inverte o fluxo, que é preventivo; dispensar profissional é justamente o que a norma quer evitar, pois remover parede pode afetar estrutura ou instalações; a construtora original não tem obrigação de executar reformas; avisar só os vizinhos não substitui o trâmite com o responsável legal.",
+   "fonte": "NBR 16280 (reformas em edificações); Guia CBIC 2014, item 7.3.2"
+  }
+ ]
+}

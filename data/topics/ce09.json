@@ -1,0 +1,724 @@
+{
+ "id": "ce09",
+ "materia": "ce",
+ "titulo": "Alvenaria, cobertura, revestimentos, pisos e pintura",
+ "resumo": [
+  "<b>Prumo do revestimento de argamassa</b> em parede interna (NBR 13749:2013): desvio máximo = <b>H/900</b>, com H em metros. Atalho: H ÷ 0,9 dá o desvio em milímetros (2,70 m → 3 mm). No teto, o desnível máximo é L/900 (L = maior vão).",
+  "<b>Espessuras admissíveis</b> (NBR 13749:2013): parede interna de 5 a 20 mm; parede externa de 20 a 30 mm; teto até 20 mm. Volume de argamassa = área × espessura em metros (760 m² × 0,020 m = 15,2 m³).",
+  "<b>Argamassa na obra</b> (NBR 7200): mistura mecanizada de 3 a 5 minutos; usar em até <b>2 h 30 min</b> após a mistura. Calor intenso, sol forte sobre o estoque ou ar seco aceleram a perda de água e a pega, e a norma encurta esse prazo. Argamassa que começou a endurecer não pode ser reamassada.",
+  "<b>Idades mínimas</b> (NBR 7200): chapisco com 3 dias antes do emboço (2 dias em clima quente e seco acima de 30 °C); alvenaria de vedação com 14 dias e estrutura de concreto com 28 dias antes de revestir; emboço misto com 7 dias antes do reboco; reboco ou massa única com 21 dias antes do acabamento decorativo (pintura).",
+  "<b>Recebimento do revestimento de argamassa</b> (NBR 13749:2013): percussão com martelo de madeira em cerca de <b>1 m² a cada 100 m²</b>; som cavo obriga a percutir tudo. Aderência à tração: grupos de 12 ensaios, com pelo menos 8 resultados ≥ 0,30 MPa (≥ 0,20 MPa em parede interna que vai receber pintura). Planeza: até 3 mm sob régua de 2 m.",
+  "<b>Junta de movimentação em cerâmica de parede interna</b> (NBR 13754:1996): obrigatória quando a área for ≥ <b>32 m²</b> ou um dos lados passar de <b>8 m</b>. Em fachada (NBR 13755:2017), a argamassa colante é a <b>AC III</b>, de aderência mais alta.",
+  "<b>Telhado</b>: a telha apoia na ripa, a ripa no caibro, o caibro na terça e a terça na tesoura. Na tesoura, a <b>linha</b> é a peça horizontal tracionada, a <b>perna</b> dá a inclinação e o <b>pendural</b> é a peça vertical central. Altura da tesoura = inclinação × meio vão. <b>Rincão</b> (água-furtada) é a aresta reentrante; <b>espigão</b>, a saliente.",
+  "<b>Esquadria</b>: <b>grapa</b> é a peça presa ao marco ou contramarco que fixa a esquadria no vão. <b>Contramarco</b> é o quadro instalado antes do acabamento para receber a esquadria depois. Na alvenaria de vedação, verga e contraverga passam do vão (caderno PBH: comprimento = vão + 20% do vão, com no mínimo 20 cm de cada lado), e o encunhamento vem por último."
+ ],
+ "normas": [
+  "ABNT NBR 13749:2013 – Revestimento de paredes e tetos de argamassas inorgânicas – Especificação",
+  "ABNT NBR 7200:1998 – Execução de revestimento de paredes e tetos de argamassas inorgânicas – Procedimento",
+  "ABNT NBR 13528 – Revestimento de paredes de argamassas inorgânicas – Determinação da resistência de aderência à tração",
+  "ABNT NBR 13754:1996 – Revestimento de paredes internas com placas cerâmicas e com utilização de argamassa colante – Procedimento",
+  "ABNT NBR 13755:2017 – Revestimento cerâmico de fachadas e paredes externas com utilização de argamassa colante – Projeto, execução, inspeção e aceitação",
+  "ABNT NBR 14081-1:2012 – Argamassa colante industrializada para assentamento de placas cerâmicas – Requisitos",
+  "ABNT NBR 15310:2009 – Componentes cerâmicos – Telhas – Terminologia, requisitos e métodos de ensaio",
+  "ABNT NBR 7196:2020 – Telhas de fibrocimento sem amianto – Execução de coberturas e fechamentos laterais",
+  "ABNT NBR 10821 – Esquadrias para edificações",
+  "ABNT NBR 8545:1984 – Execução de alvenaria sem função estrutural de tijolos e blocos cerâmicos"
+ ],
+ "licoes": [
+  {
+   "id": "ce09-l1",
+   "titulo": "Revestimento de argamassa: prumo, espessura e prazos",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Quanto a parede pode sair do prumo?",
+     "html": "<p>A fiscalização mede uma parede interna de 2,70 m já rebocada. O reboco está 4 mm fora do prumo. Aceita ou rejeita?</p><svg viewBox=\"0 0 320 150\"><line x1=\"60\" y1=\"10\" x2=\"60\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"60\" y1=\"140\" x2=\"200\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"60,140 120,140 128,12 68,12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"60\" y1=\"12\" x2=\"68\" y2=\"12\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"64\" y=\"8\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">desvio</text><text x=\"210\" y=\"80\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">H = altura</text><text x=\"210\" y=\"98\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">desvio ≤ H/900</text><text x=\"30\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">prumo</text></svg><div class=\"formula\">desvio máximo = H / 900</div><p>H é a altura da parede em metros (NBR 13749:2013). 2,70 ÷ 900 = 0,003 m = <b>3 mm</b>. Com 4 mm, rejeita.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "As camadas e as espessuras",
+     "html": "<svg viewBox=\"0 0 320 110\"><rect x=\"10\" y=\"10\" width=\"60\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"40\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">base</text><line x1=\"78\" y1=\"10\" x2=\"78\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"78\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">chapisco</text><rect x=\"84\" y=\"10\" width=\"70\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"119\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">emboço</text><rect x=\"154\" y=\"10\" width=\"30\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"170\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">reboco</text><text x=\"260\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">ou: massa única</text><text x=\"260\" y=\"58\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(emboço + reboco</text><text x=\"260\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">numa camada só)</text></svg><table><thead><tr><th>Onde</th><th>Espessura (NBR 13749)</th></tr></thead><tbody><tr><td>Parede interna</td><td>5 a 20 mm</td></tr><tr><td>Parede externa</td><td>20 a 30 mm</td></tr><tr><td>Teto</td><td>até 20 mm</td></tr></tbody></table><p><b>Chapisco</b> dá aderência. <b>Emboço</b> regulariza. <b>Reboco</b> dá o acabamento fino.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Desvio de prumo sem calculadora",
+     "enunciado": "Parede interna com 3,60 m de altura, revestida com argamassa. Qual é o desvio de prumo máximo aceito pela NBR 13749:2013?",
+     "passos": [
+      "Regra: desvio máximo = H ÷ 900, com H em metros. O resultado sai em metros.",
+      "Atalho: dividir por 900 e passar para milímetros (× 1.000) é o mesmo que dividir por 0,9.",
+      "3,60 ÷ 0,9 = 4. Confira: 0,9 × 4 = 3,6."
+     ],
+     "resposta": "Desvio máximo de <b>4 mm</b>. Checagem: 4 mm × 900 = 3.600 mm = 3,60 m."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma parede interna tem 1,80 m de altura. Pela NBR 13749:2013, o desvio de prumo do revestimento não pode passar de:",
+     "alternativas": [
+      "1 mm",
+      "2 mm",
+      "5 mm",
+      "18 mm"
+     ],
+     "correta": 1,
+     "explicacao": "1,80 ÷ 900 = 0,002 m = 2 mm (atalho: 1,8 ÷ 0,9 = 2). Quem marca 18 mm dividiu por 100. Quem marca 5 mm confundiu com o limite mínimo de espessura da parede interna."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Paredes internas com 600 m² vão receber massa única com a espessura máxima admitida pela NBR 13749:2013. Sem perdas, o volume de argamassa é:",
+     "alternativas": [
+      "6 m³",
+      "12 m³",
+      "18 m³",
+      "120 m³"
+     ],
+     "correta": 1,
+     "explicacao": "Parede interna: máximo de 20 mm = 0,020 m. Volume = 600 × 0,02 = 12 m³. Quem marca 18 m³ usou 30 mm, o máximo de parede externa. Quem marca 6 m³ usou 10 mm. Quem marca 120 m³ errou a conversão (usou 0,2 m)."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Os relógios da argamassa (NBR 7200)",
+     "html": "<table><thead><tr><th>Etapa</th><th>Prazo</th></tr></thead><tbody><tr><td>Mistura mecanizada</td><td>3 a 5 min</td></tr><tr><td>Uso após misturar</td><td>até 2 h 30 min</td></tr><tr><td>Uso com calor intenso, sol no estoque ou ar seco</td><td>prazo menor que o normal</td></tr><tr><td>Chapisco → emboço</td><td>3 dias</td></tr><tr><td>Emboço misto → reboco</td><td>7 dias</td></tr><tr><td>Reboco → pintura</td><td>21 dias</td></tr></tbody></table><p>Antes de revestir: alvenaria de vedação com 14 dias; estrutura de concreto com 28 dias.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Dia ameno, argamassa mista preparada na obra às 8h00, protegida do sol. Pela NBR 7200, ela deve ser aplicada, no máximo, até:",
+     "alternativas": [
+      "8h05",
+      "9h00",
+      "10h30",
+      "12h00"
+     ],
+     "correta": 2,
+     "explicacao": "Prazo normal de uso: 2 h 30 min após a mistura → 8h00 + 2h30 = 10h30. Quem marca 8h05 confundiu com o tempo máximo de mistura mecanizada (5 min). Em calor intenso, sol forte ou ar seco, o prazo encurta; depois dele, a argamassa é descartada, sem reamassar."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra o recebimento",
+     "html": "<ul><li><b>Percussão</b> com martelo de madeira: cerca de <b>1 m² a cada 100 m²</b>. Som cavo: percutir tudo e reparar.</li><li><b>Aderência</b>: 12 ensaios; pelo menos 8 com ≥ 0,30 MPa (0,20 MPa em parede interna para pintura).</li><li><b>Planeza</b>: até 3 mm sob régua de 2 m.</li></ul><div class=\"callout\">A banca troca 100 m² por 10, 20 ou 50 m². E põe o tempo de mistura (5 min) ao lado do prazo de uso (2 h 30 min). Leia qual dos dois a questão pede.</div>"
+    }
+   ]
+  },
+  {
+   "id": "ce09-l2",
+   "titulo": "Cerâmica, pisos e pintura",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Por que o azulejo estufou?",
+     "html": "<p>Um corredor com parede de 10 m revestida de cerâmica, sem nenhuma junta. Um ano depois, as placas estufam no meio. A parede dilata e contrai; sem junta, a tensão se acumula até soltar.</p><svg viewBox=\"0 0 320 120\"><rect x=\"10\" y=\"15\" width=\"300\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"160\" y1=\"15\" x2=\"160\" y2=\"95\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"85\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">pano 1</text><text x=\"235\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">pano 2</text><text x=\"160\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">junta de movimentação</text><text x=\"160\" y=\"10\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">lado &gt; 8 m ou área ≥ 32 m²</text></svg><p>Parede interna (NBR 13754:1996): junta de movimentação quando a área for <b>≥ 32 m²</b> ou um dos lados passar de <b>8 m</b>.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Qual parede interna com cerâmica exige junta de movimentação pela NBR 13754?",
+     "alternativas": [
+      "3,0 m × 2,8 m",
+      "5,0 m × 3,0 m",
+      "6,0 m × 2,7 m",
+      "8,5 m × 2,6 m"
+     ],
+     "correta": 3,
+     "explicacao": "A parede de 8,5 m tem um lado maior que 8 m; basta isso, mesmo com área de 22,1 m², abaixo de 32 m². As outras têm 8,4 m², 15 m² e 16,2 m², todas abaixo de 32 m², e nenhum lado passa de 8 m."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Quatro juntas, quatro funções",
+     "html": "<table><thead><tr><th>Junta</th><th>Para quê</th></tr></thead><tbody><tr><td>Assentamento</td><td>Espaço entre placas; recebe o rejunte</td></tr><tr><td>Movimentação</td><td>Divide o pano grande em panos menores</td></tr><tr><td>Dessolidarização</td><td>Separa o revestimento de outro plano: encontro parede–piso, pilar, cantos</td></tr><tr><td>Estrutural</td><td>Repete a junta do prédio; atravessa tudo</td></tr></tbody></table><p>Movimentação e dessolidarização são preenchidas com selante flexível, não com rejunte rígido.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Argamassa colante: AC I, AC II, AC III e E",
+     "html": "<ul><li><b>AC I</b>: interno, sem grandes variações de calor e umidade.</li><li><b>AC II</b>: também externo, com ciclos de sol e chuva.</li><li><b>AC III</b>: aderência mais alta; fachadas, porcelanato, pedras.</li><li><b>E</b>: tempo em aberto estendido (ex.: AC III E).</li></ul><p><b>Tempo em aberto</b>: quanto tempo a argamassa estendida ainda cola a placa. Passou do ponto, forma película: raspe e estenda de novo.</p><p><b>Dupla colagem</b>: argamassa na base <b>e</b> no verso da placa. Em fachada, para placa maior que 20 × 20 cm ou com garras no tardoz mais fundas que 1 mm.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Fachada de prédio será revestida com pastilhas cerâmicas. Pela NBR 13755:2017, a argamassa colante especificada é a:",
+     "alternativas": [
+      "AC I",
+      "AC II",
+      "AC III",
+      "qualquer uma, com dupla colagem"
+     ],
+     "correta": 2,
+     "explicacao": "Em fachada, a NBR 13755:2017 pede AC III, a de aderência mais alta, por causa do sol, da chuva e do vento. A AC I é para uso interno; a AC II, para áreas externas comuns. A dupla colagem é técnica de aplicação e não substitui o tipo de argamassa."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Piso e pintura em um corte",
+     "html": "<svg viewBox=\"0 0 320 120\"><rect x=\"20\" y=\"10\" width=\"280\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"310\" y=\"20\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">acabamento</text><rect x=\"20\" y=\"22\" width=\"280\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"33\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">regularização (caimento)</text><rect x=\"20\" y=\"36\" width=\"280\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">contrapiso</text><rect x=\"20\" y=\"60\" width=\"280\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">lastro de brita</text><text x=\"160\" y=\"105\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">solo compactado</text><line x1=\"20\" y1=\"92\" x2=\"300\" y2=\"92\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/></svg><p><b>Piso</b>: o caimento para o ralo é feito na regularização, não no acabamento. <b>PEI</b> mede a resistência da cerâmica esmaltada ao desgaste, não a absorção de água. Piso industrial de concreto: juntas serradas e barras de transferência entre placas.</p><p><b>Pintura</b>: reboco com 21 dias (NBR 7200), superfície limpa e seca; depois selador → massa → tinta.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "O reboco de uma sala ficou pronto hoje. Pela NBR 7200, o acabamento decorativo (pintura) pode começar quando o reboco tiver, no mínimo:",
+     "alternativas": [
+      "3 dias",
+      "7 dias",
+      "14 dias",
+      "21 dias"
+     ],
+     "correta": 3,
+     "explicacao": "Reboco ou massa única precisa de 21 dias antes do acabamento decorativo. 3 dias é a idade do chapisco antes do emboço; 7 dias, a do emboço misto antes do reboco; 14 dias, a da alvenaria de vedação antes de ser revestida."
+    },
+    {
+     "t": "dica",
+     "titulo": "Pegadinhas de cerâmica",
+     "html": "<ul><li><b>32 m² ou 8 m</b> vale para parede <b>interna</b> (NBR 13754). Basta uma das duas condições.</li><li>Fachada: argamassa colante <b>AC III</b>; AC I é só para interno.</li><li>Tempo em aberto é o tempo da argamassa <b>estendida</b> na parede, não o tempo de uso do saco misturado.</li><li>Emboço de fachada para cerâmica: pelo menos 14 dias de idade.</li></ul><div class=\"callout\">Junta de dessolidarização fica no encontro com outro plano; junta de movimentação, no meio do pano.</div>"
+    }
+   ]
+  },
+  {
+   "id": "ce09-l3",
+   "titulo": "Cobertura, esquadrias e alvenaria",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Do telhado até a parede",
+     "html": "<p>Siga o caminho da carga: <b>telha → ripa → caibro → terça → tesoura → parede</b>.</p><svg viewBox=\"0 0 320 150\"><polygon points=\"20,120 300,120 160,30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"160\" y1=\"30\" x2=\"160\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"160\" y1=\"120\" x2=\"90\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"160\" y1=\"120\" x2=\"230\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"138\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">linha (tracionada)</text><text x=\"70\" y=\"66\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">perna</text><text x=\"168\" y=\"100\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">pendural</text><text x=\"212\" y=\"106\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">diagonal</text><rect x=\"85\" y=\"64\" width=\"10\" height=\"7\" fill=\"currentColor\"/><rect x=\"225\" y=\"64\" width=\"10\" height=\"7\" fill=\"currentColor\"/><text x=\"250\" y=\"60\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">terça</text><text x=\"160\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">cumeeira</text></svg><p>Na tesoura: a <b>linha</b> é a peça horizontal de baixo e trabalha à <b>tração</b>; a <b>perna</b> dá a inclinação; o <b>pendural</b> é a peça vertical central; as diagonais ligam o pendural às pernas.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Altura máxima da tesoura",
+     "enunciado": "Uma tesoura vence 10 m de vão. A telha escolhida dispensa amarração até a inclinação de 40% (valor dado). Qual é a maior altura da tesoura sem precisar amarrar as telhas?",
+     "passos": [
+      "Desenhe meia tesoura: um triângulo retângulo. A base é o meio vão; o lado vertical é a altura h.<svg viewBox=\"0 0 320 120\"><polygon points=\"40,100 280,100 160,30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"160\" y1=\"30\" x2=\"160\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"170\" y=\"70\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">h</text><text x=\"100\" y=\"116\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">meio vão</text><text x=\"220\" y=\"116\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">meio vão</text><text x=\"160\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">h = inclinação × meio vão</text></svg>",
+      "Inclinação em porcentagem = altura ÷ distância horizontal. Então h = inclinação × meio vão.",
+      "Meio vão: 10 ÷ 2 = 5 m.",
+      "h = 0,40 × 5 = 2,0 m."
+     ],
+     "resposta": "Altura máxima de <b>2,0 m</b>. Checagem: 2 ÷ 5 = 0,4 = 40%. O erro clássico é usar o vão inteiro: 0,40 × 10 = 4 m."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Tesoura com vão de 8 m e inclinação de 30%. A altura da tesoura no pendural é:",
+     "alternativas": [
+      "1,2 m",
+      "2,4 m",
+      "2,7 m",
+      "0,8 m"
+     ],
+     "correta": 0,
+     "explicacao": "h = inclinação × meio vão = 0,30 × 4 = 1,2 m. Quem marca 2,4 m usou o vão inteiro (0,30 × 8). Quem marca 2,7 m dividiu 8 por 3. Quem marca 0,8 m usou 10% sobre o vão inteiro (0,10 × 8)."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Os nomes do telhado",
+     "html": "<table><thead><tr><th>Peça</th><th>O que é</th></tr></thead><tbody><tr><td>Cumeeira</td><td>Aresta horizontal mais alta, entre duas águas</td></tr><tr><td>Espigão</td><td>Aresta inclinada <b>saliente</b> entre duas águas</td></tr><tr><td>Rincão ou água-furtada</td><td>Aresta inclinada <b>reentrante</b>; leva calha</td></tr><tr><td>Rufo</td><td>Arremate entre telhado e parede</td></tr><tr><td>Beiral</td><td>Parte do telhado que sai além da parede</td></tr><tr><td>Platibanda</td><td>Mureta que esconde o telhado</td></tr></tbody></table><p>Mnemônico: <b>R</b>incão <b>R</b>ecolhe água; <b>E</b>spigão <b>E</b>spalha água.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Esquadria: as peças pelo nome",
+     "html": "<table><thead><tr><th>Peça</th><th>Função</th></tr></thead><tbody><tr><td>Contramarco</td><td>Quadro instalado antes do acabamento; recebe a esquadria depois</td></tr><tr><td>Marco (batente)</td><td>Quadro fixo onde a folha trabalha</td></tr><tr><td>Folha</td><td>Parte móvel que abre</td></tr><tr><td>Grapa</td><td>Peça presa ao marco ou contramarco que fixa a esquadria no vão</td></tr><tr><td>Guarnição</td><td>Moldura que cobre a junta entre batente e parede</td></tr><tr><td>Gaxeta</td><td>Perfil de borracha de vedação</td></tr></tbody></table>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Na instalação de uma janela de alumínio, a peça acoplada ao contramarco que o prende à alvenaria do vão chama-se:",
+     "alternativas": [
+      "gaxeta",
+      "grapa",
+      "guarnição",
+      "pivô"
+     ],
+     "correta": 1,
+     "explicacao": "Grapa é a peça de fixação do marco ou contramarco no vão, chumbada na alvenaria. Gaxeta é a borracha de vedação. Guarnição é a moldura de acabamento. Pivô é o eixo de giro de um tipo de abertura."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Alvenaria: verga, contraverga e encunhamento",
+     "html": "<svg viewBox=\"0 0 320 130\"><rect x=\"100\" y=\"35\" width=\"120\" height=\"60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"70\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">janela</text><rect x=\"70\" y=\"22\" width=\"180\" height=\"10\" fill=\"currentColor\"/><text x=\"160\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">verga</text><rect x=\"70\" y=\"98\" width=\"180\" height=\"10\" fill=\"currentColor\"/><text x=\"160\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">contraverga</text><text x=\"42\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">passa</text><text x=\"42\" y=\"44\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">do vão</text></svg><p>Sem <b>contraverga</b>, surge trinca a 45° no canto da janela. Comprimento (caderno de encargos da PBH): vão + 20%, com pelo menos 20 cm de cada lado.</p><p><b>Encunhamento</b> é a última fiada, junto à viga ou laje. Pelo mesmo caderno, vem depois das paredes de pelo menos 3 andares acima; em obra térrea, após 7 dias. Na ligação com o pilar: chapisco e tela ou ferro-cabelo.</p>"
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar deste tópico",
+     "html": "<ul><li>Prumo: <b>H/900</b>; espessura interna até <b>20 mm</b>, externa de 20 a 30 mm.</li><li>Argamassa: mistura de 3 a 5 min; uso em até <b>2 h 30 min</b> (menos no calor).</li><li>Percussão: <b>1 m² a cada 100 m²</b>.</li><li>Reboco → pintura: <b>21 dias</b>.</li><li>Cerâmica interna: junta com <b>32 m² ou lado &gt; 8 m</b>. Fachada: <b>AC III</b>.</li><li>Tesoura: h = inclinação × <b>meio</b> vão.</li><li><b>Grapa</b> fixa a esquadria; rincão é reentrante.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "ce09-f1",
+   "frente": "Qual é o desvio de prumo máximo do revestimento de argamassa em parede interna (NBR 13749)?",
+   "verso": "H/900, com H = altura da parede em metros. Atalho em milímetros: H ÷ 0,9. Parede de 2,70 m: 3 mm."
+  },
+  {
+   "id": "ce09-f2",
+   "frente": "Qual é o desnível máximo do revestimento de argamassa de teto (NBR 13749)?",
+   "verso": "L/900, com L = comprimento do maior vão do teto, em metros."
+  },
+  {
+   "id": "ce09-f3",
+   "frente": "Quais são as espessuras admissíveis do revestimento de argamassa (NBR 13749)?",
+   "verso": "Parede interna: 5 a 20 mm. Parede externa: 20 a 30 mm. Teto: até 20 mm."
+  },
+  {
+   "id": "ce09-f4",
+   "frente": "Como calcular o volume de argamassa de uma massa única?",
+   "verso": "Área × espessura em metros. 760 m² com 20 mm: 760 × 0,020 = 15,2 m³."
+  },
+  {
+   "id": "ce09-f5",
+   "frente": "Qual é o tempo de mistura mecanizada da argamassa de revestimento (NBR 7200)?",
+   "verso": "No mínimo 3 e no máximo 5 minutos."
+  },
+  {
+   "id": "ce09-f6",
+   "frente": "Em quanto tempo a argamassa de cimento ou mista deve ser usada (NBR 7200)?",
+   "verso": "Em até 2 h 30 min após a mistura. Com calor intenso, sol forte sobre o estoque ou ar seco, o prazo é menor."
+  },
+  {
+   "id": "ce09-f7",
+   "frente": "Qual é a idade mínima do chapisco antes do emboço (NBR 7200)?",
+   "verso": "3 dias. Em clima quente e seco, acima de 30 °C, pode cair para 2 dias."
+  },
+  {
+   "id": "ce09-f8",
+   "frente": "Com que idade a base pode ser revestida (NBR 7200)?",
+   "verso": "Alvenaria sem função estrutural: 14 dias. Estrutura de concreto e alvenaria estrutural armada: 28 dias."
+  },
+  {
+   "id": "ce09-f9",
+   "frente": "Qual é a idade mínima do reboco ou da massa única antes da pintura (NBR 7200)?",
+   "verso": "21 dias."
+  },
+  {
+   "id": "ce09-f10",
+   "frente": "Como é o ensaio de percussão no recebimento do revestimento de argamassa (NBR 13749)?",
+   "verso": "Impactos leves com martelo de madeira em cerca de 1 m² a cada 100 m². Se houver som cavo, percute-se a área toda."
+  },
+  {
+   "id": "ce09-f11",
+   "frente": "Qual é o critério de aceitação da aderência do revestimento de argamassa (NBR 13749)?",
+   "verso": "Em cada grupo de 12 ensaios, pelo menos 8 com resultado ≥ 0,30 MPa. Em parede interna para pintura: ≥ 0,20 MPa."
+  },
+  {
+   "id": "ce09-f12",
+   "frente": "Quando a cerâmica de parede interna exige junta de movimentação (NBR 13754)?",
+   "verso": "Quando a área for ≥ 32 m² ou um dos lados passar de 8 m. Basta uma das condições."
+  },
+  {
+   "id": "ce09-f13",
+   "frente": "Qual argamassa colante a NBR 13755:2017 exige em fachada?",
+   "verso": "AC III, a de aderência mais alta. AC I é para uso interno."
+  },
+  {
+   "id": "ce09-f14",
+   "frente": "O que é tempo em aberto da argamassa colante?",
+   "verso": "O tempo em que a argamassa já estendida na base ainda cola a placa. Depois disso forma película e deve ser raspada."
+  },
+  {
+   "id": "ce09-f15",
+   "frente": "Junta de dessolidarização: o que é e onde fica?",
+   "verso": "Junta que separa o revestimento de outro plano ou elemento: encontro parede–piso, pilares, mudanças de plano. Preenchida com selante flexível."
+  },
+  {
+   "id": "ce09-f16",
+   "frente": "Quais são a linha, a perna e o pendural de uma tesoura?",
+   "verso": "Linha: peça horizontal inferior, tracionada. Perna: peça inclinada que dá a declividade. Pendural: peça vertical central."
+  },
+  {
+   "id": "ce09-f17",
+   "frente": "Diferença entre espigão e rincão (água-furtada)?",
+   "verso": "Ambos são arestas inclinadas entre duas águas. Espigão: saliente (divide a água). Rincão: reentrante (recolhe a água; leva calha)."
+  },
+  {
+   "id": "ce09-f18",
+   "frente": "O que é a grapa de uma esquadria?",
+   "verso": "Peça acoplada ao marco ou contramarco que fixa a esquadria ou o contramarco na alvenaria do vão."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "ce09-q1",
+   "sub": "revestimento de argamassa: prumo",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na conferência do revestimento de argamassa de uma parede interna com 3,60 m de altura, o engenheiro mede o desvio de prumo. Segundo a NBR 13749, o desvio máximo admissível nessa parede é de",
+   "alternativas": [
+    "3,6 mm",
+    "2,0 mm",
+    "4,0 mm",
+    "6,0 mm",
+    "12,0 mm"
+   ],
+   "correta": 2,
+   "explicacao": "1) A NBR 13749 limita o desvio de prumo do revestimento de parede interna a H/900, com H em metros. 2) 3,60 ÷ 900 = 0,004 m = 4,0 mm. Atalho de prova: H ÷ 0,9 já dá o resultado em milímetros (3,6 ÷ 0,9 = 4). Distratores: 3,6 mm sai de usar H/1.000 (só converter metros em milímetros); 12,0 mm sai de H/300, típico de flecha, não de prumo; 6,0 mm corresponde a H/600; 2,0 mm é o limite de irregularidade abrupta sob régua de 20 cm, outro critério da mesma norma (planeza), não o de prumo.",
+   "fonte": "NBR 13749:2013 – Revestimento de paredes e tetos de argamassas inorgânicas (desvio de prumo ≤ H/900)"
+  },
+  {
+   "id": "ce09-q2",
+   "sub": "revestimento de argamassa: espessura e volume",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma fachada com 450 m² de área receberá revestimento de argamassa em camada única. Para o orçamento, adote a espessura máxima admitida pela NBR 13749 para parede externa. O volume de argamassa, sem considerar perdas, é de",
+   "alternativas": [
+    "9,0 m³",
+    "2,25 m³",
+    "1,35 m³",
+    "135 m³",
+    "13,5 m³"
+   ],
+   "correta": 4,
+   "explicacao": "1) A NBR 13749 admite, em parede externa, espessura de 20 a 30 mm; o máximo é 30 mm = 0,030 m. 2) Volume = área × espessura = 450 × 0,030 = 13,5 m³. Distratores: 9,0 m³ usa 20 mm, que é o máximo de parede interna (e o mínimo de externa); 2,25 m³ usa 5 mm, mínimo de parede interna; 1,35 m³ vem de converter 30 mm como 0,003 m (erro de uma casa decimal); 135 m³ vem de tratar 30 mm como 0,30 m. A VUNESP já cobrou esse molde (área × espessura máxima) em parede interna, com 20 mm; aqui a troca para parede externa é a armadilha.",
+   "fonte": "NBR 13749:2013, Tabela 1 (espessuras admissíveis: parede externa 20 a 30 mm)"
+  },
+  {
+   "id": "ce09-q3",
+   "sub": "revestimento de argamassa: planeza",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na inspeção de planeza de um revestimento de argamassa, a NBR 13749 limita as ondulações a ____ sob régua de 2 m e as irregularidades abruptas a ____ sob régua de 20 cm. Os valores que completam a frase são, respectivamente,",
+   "alternativas": [
+    "3 mm e 2 mm",
+    "2 mm e 3 mm",
+    "5 mm e 3 mm",
+    "3 mm e 1 mm",
+    "10 mm e 5 mm"
+   ],
+   "correta": 0,
+   "explicacao": "A NBR 13749 controla a planeza com duas réguas: na régua longa (2 m), mede-se a ondulação geral, que pode chegar a 3 mm; na régua curta (20 cm), mede-se a irregularidade abrupta (degrau localizado), limitada a 2 mm. Faz sentido: um defeito brusco aparece mais que uma ondulação suave, por isso tem limite menor. Distratores: inverter os números (2 e 3) é o erro mais comum; 3 mm e 1 mm mistura o limite de ondulação com o desnível de 1 mm entre placas cerâmicas contíguas da NBR 13755; 5 e 3 ou 10 e 5 mm são valores folgados demais, sem base na norma. O mesmo limite de 3 mm sob régua de 2 m é exigido do emboço que vai receber cerâmica.",
+   "fonte": "NBR 13749:2013 – planeza do revestimento (3 mm / régua 2 m; 2 mm / régua 20 cm)"
+  },
+  {
+   "id": "ce09-q4",
+   "sub": "revestimento de argamassa: recebimento por percussão",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No recebimento de 1.200 m² de revestimento de argamassa, aplica-se o ensaio de percussão previsto na NBR 13749. Sobre esse ensaio, é correto afirmar que",
+   "alternativas": [
+    "percute-se cerca de 120 m²; havendo som cavo, repara-se só o ponto",
+    "percute-se toda a área com marreta de aço, por ser ensaio destrutivo",
+    "percute-se cerca de 12 m²; som cavo é tolerado em até 10% da área",
+    "percute-se cerca de 12 m²; havendo som cavo, percute-se toda a área",
+    "dispensa-se a percussão se a aderência à tração passar de 0,30 MPa"
+   ],
+   "correta": 3,
+   "explicacao": "1) A NBR 13749 manda fazer a percussão com impactos leves (martelo de madeira ou instrumento rijo, não contundente) em cerca de 1 m² a cada 100 m² de revestimento. 2) Para 1.200 m²: 1.200 ÷ 100 = 12 → cerca de 12 m² percutidos. 3) Se surgir som cavo (oco), indício de descolamento, a percussão se estende a toda a área, e as partes ocas são reparadas. Distratores: 120 m² aplica 10%, não 1%; não há tolerância percentual para som cavo; marreta de aço danificaria o revestimento, e o ensaio não é destrutivo; o ensaio de aderência à tração é complementar (área suspeita), não substitui a percussão.",
+   "fonte": "NBR 13749:2013 – inspeção por percussão (≈ 1 m² a cada 100 m²)"
+  },
+  {
+   "id": "ce09-q5",
+   "sub": "revestimento de argamassa: aderência à tração",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Sobre o ensaio de resistência de aderência à tração usado na aceitação de revestimentos de argamassa (NBR 13749), considere as afirmações.<br>I. Ensaia-se um grupo de 12 corpos de prova, e o revestimento é aceito se ao menos 8 atingirem o limite.<br>II. Em parede interna que receberá pintura, o limite é de 0,30 MPa.<br>III. Em parede externa, o limite é de 0,30 MPa.<br>IV. O ensaio pode ser feito com o revestimento aos 7 dias de idade.<br>Está correto o que se afirma em",
+   "alternativas": [
+    "I, II e III, apenas.",
+    "I e III, apenas.",
+    "II e IV, apenas.",
+    "I, III e IV, apenas.",
+    "III, apenas."
+   ],
+   "correta": 1,
+   "explicacao": "I – correta: a NBR 13749 avalia grupos de 12 ensaios (a cada 100 m² ou menos de área suspeita) e aceita quando pelo menos 8 dos 12 atingem o limite. II – errada: em parede interna que vai receber pintura o limite é menor, 0,20 MPa; 0,30 MPa vale para parede interna que recebe cerâmica. III – correta: parede externa exige 0,30 MPa. IV – errada: o ensaio é feito com o revestimento com no mínimo 28 dias, quando a argamassa já ganhou resistência. Distratores: quem incluir II generaliza o 0,30 MPa para toda parede; quem incluir IV confunde com o prazo de 7 dias do emboço misto antes do reboco (NBR 7200).",
+   "fonte": "NBR 13749:2013 – aderência à tração (NBR 13528): 8 de 12 ≥ 0,30 MPa (externa/cerâmica) ou ≥ 0,20 MPa (interna/pintura)"
+  },
+  {
+   "id": "ce09-q6",
+   "sub": "argamassa: prazo de uso",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Num dia de temperatura amena, a argamassa mista de emboço foi preparada às 13h00 e ficou protegida do sol. Conforme a NBR 7200, essa argamassa deve ser aplicada, no máximo, até as",
+   "alternativas": [
+    "15h30",
+    "14h00",
+    "13h05",
+    "13h30",
+    "16h00"
+   ],
+   "correta": 0,
+   "explicacao": "1) A NBR 7200 fixa o prazo de uso da argamassa de cimento ou mista em 2 h 30 min após a mistura. 2) 13h00 + 2h30 = 15h30. 3) Em calor intenso, sol forte sobre o estoque ou ar seco, a perda de água e a pega aceleram, e o prazo fica menor; não é o caso aqui. Distratores: 13h05 confunde com o tempo máximo de mistura mecanizada (5 min); 14h00 e 13h30 encurtam o prazo sem base; 16h00 soma 3 h. Lembre: depois do prazo, ou se a argamassa começar a endurecer, ela é descartada, e não pode ser reamassada.",
+   "fonte": "NBR 7200:1998 – prazo de utilização da argamassa (2 h 30 min após a mistura)"
+  },
+  {
+   "id": "ce09-q7",
+   "sub": "argamassa: mistura mecânica",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Sobre o preparo mecânico, em betoneira, da argamassa de revestimento na obra, de acordo com a NBR 7200, assinale a alternativa correta.",
+   "alternativas": [
+    "A mistura dura no mínimo 10 minutos, para hidratar a cal.",
+    "A argamassa que iniciou a pega pode ser reamassada.",
+    "Pode-se repor água após a pega se o traço for misto.",
+    "A mistura dura no máximo 1 minuto, para não incorporar ar.",
+    "A mistura dura no mínimo 3 e no máximo 5 minutos."
+   ],
+   "correta": 4,
+   "explicacao": "A NBR 7200 fixa a mistura mecanizada entre 3 e 5 minutos: menos que isso não homogeneíza os materiais; mais que isso é desperdício de tempo e pode incorporar ar em excesso. Distratores: 10 minutos não é regra da norma (o que se faz com cal é a maturação prévia, quando prevista, não uma mistura longa); 1 minuto é curto demais; argamassa com início de endurecimento é rejeitada, sendo proibido reamassá-la ou acrescentar água depois do início da pega, qualquer que seja o traço. Essa proibição aparece com frequência em alternativas erradas da banca.",
+   "fonte": "NBR 7200:1998 – mistura mecanizada de 3 a 5 minutos; vedado reamassar"
+  },
+  {
+   "id": "ce09-q8",
+   "sub": "revestimento de argamassa: idades mínimas",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Uma parede de alvenaria de vedação acaba de ser concluída. Ela receberá chapisco, massa única e pintura. Cada camada é aplicada em um só dia, no primeiro dia permitido, sem clima quente. Pelas idades mínimas da NBR 7200, quantos dias, no mínimo, separam a conclusão da alvenaria do início da pintura?",
+   "alternativas": [
+    "24 dias",
+    "38 dias",
+    "35 dias",
+    "52 dias",
+    "45 dias"
+   ],
+   "correta": 1,
+   "explicacao": "1) Alvenaria sem função estrutural deve ter 14 dias antes de receber o chapisco (dia 14). 2) O chapisco deve ter 3 dias antes da massa única (dia 14 + 3 = 17). 3) A massa única (ou reboco) deve ter 21 dias antes do acabamento decorativo, como a pintura (dia 17 + 21 = 38). Total: 14 + 3 + 21 = 38 dias. Distratores: 24 dias esquece a idade da alvenaria (3 + 21); 35 dias esquece o chapisco (14 + 21); 52 dias usa 28 dias, idade exigida de estruturas de concreto e alvenaria estrutural armada, no lugar dos 14 dias da vedação (28 + 3 + 21); 45 dias troca os 21 dias do reboco por 28 (14 + 3 + 28). Em clima quente e seco, acima de 30 °C, o chapisco poderia receber a camada seguinte com 2 dias.",
+   "fonte": "NBR 7200:1998 – idades mínimas: base de alvenaria de vedação 14 dias; chapisco 3 dias; reboco/camada única 21 dias antes do acabamento"
+  },
+  {
+   "id": "ce09-q9",
+   "sub": "alvenaria: ligação com pilares",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Ao executar alvenaria de vedação encostada em um pilar de concreto armado, qual procedimento garante a ligação adequada entre a parede e o pilar?",
+   "alternativas": [
+    "Encostar os blocos no pilar, sem argamassa na junta vertical.",
+    "Molhar o pilar e encher a junta com argamassa expansiva.",
+    "Deixar folga de 2,5 cm entre bloco e pilar, preenchida com selante.",
+    "Tirar o desmoldante, chapiscar o pilar e pôr ferro-cabelo ou tela.",
+    "Aplicar desmoldante no pilar para a parede poder se movimentar."
+   ],
+   "correta": 3,
+   "explicacao": "A ligação alvenaria–pilar começa pela limpeza da face do pilar, retirando o desmoldante que impede a aderência; depois aplica-se chapisco no pilar e, nas fiadas, ancora-se a parede com ferro-cabelo, tela eletrossoldada ou estribo deixado no concreto. Sem isso, surge fissura vertical no encontro, pela diferença de movimentação entre concreto e alvenaria. Distratores: junta vertical seca deixa a parede solta; argamassa expansiva é usada no encunhamento (fixação superior), não na lateral; a folga de 2,5 cm com material especial é a do topo da parede sob viga ou laje; aplicar desmoldante faz exatamente o contrário do que se quer.",
+   "fonte": "Caderno de Encargos SUDECAP/PBH, cap. 7 – Alvenarias (ligação com pilares: chapisco e ferro-cabelo/tela)"
+  },
+  {
+   "id": "ce09-q10",
+   "sub": "cerâmica: junta de movimentação em parede interna",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Paredes internas de um vestiário serão revestidas com cerâmica assentada com argamassa colante. Segundo a NBR 13754, qual das paredes abaixo exige junta de movimentação?",
+   "alternativas": [
+    "9,0 m × 2,6 m",
+    "7,5 m × 4,0 m",
+    "6,0 m × 5,0 m",
+    "7,0 m × 4,5 m",
+    "5,5 m × 5,5 m"
+   ],
+   "correta": 0,
+   "explicacao": "A NBR 13754 exige junta de movimentação em revestimento cerâmico de parede interna quando a área for igual ou maior que 32 m² OU quando um dos lados passar de 8 m. Basta um dos critérios. 1) 9,0 × 2,6 = 23,4 m²: área abaixo de 32 m², mas o comprimento de 9,0 m passa de 8 m → exige junta. 2) As demais: 7,5 × 4,0 = 30 m²; 6,0 × 5,0 = 30 m²; 7,0 × 4,5 = 31,5 m²; 5,5 × 5,5 = 30,25 m². Todas ficam abaixo de 32 m² e nenhuma tem lado maior que 8 m. A armadilha é olhar só a área: quem faz isso escolhe a parede de 31,5 m², a maior área, e erra.",
+   "fonte": "NBR 13754:1996 – juntas de movimentação (área ≥ 32 m² ou lado maior que 8 m)"
+  },
+  {
+   "id": "ce09-q11",
+   "sub": "cerâmica de fachada: argamassa colante",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um edifício terá a fachada revestida com placas cerâmicas assentadas com argamassa colante. Pela NBR 13755:2017, a argamassa colante especificada para esse assentamento é a do tipo",
+   "alternativas": [
+    "AC I",
+    "AC II",
+    "AC III",
+    "argamassa de cimento e areia feita na obra",
+    "AC I, com aditivo de látex"
+   ],
+   "correta": 2,
+   "explicacao": "A NBR 13755:2017 pede, em fachada, argamassa colante AC III, a classe de aderência mais alta da NBR 14081-1, porque a fachada sofre sol, chuva, vento e grandes variações de temperatura. Distratores: AC I é para ambiente interno; AC II é a classe para áreas externas comuns, abaixo da exigida para fachada; argamassa de cimento e areia feita na obra não é argamassa colante industrializada; aditivo não muda a classificação da argamassa.",
+   "fonte": "NBR 13755:2017 – argamassa colante AC III em fachada"
+  },
+  {
+   "id": "ce09-q13",
+   "sub": "cerâmica: tempo em aberto",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No assentamento de revestimento cerâmico com argamassa colante, o que se entende por tempo em aberto?",
+   "alternativas": [
+    "O prazo entre o assentamento das placas e o rejuntamento",
+    "O período em que a argamassa estendida ainda cola a placa",
+    "O repouso da argamassa entre a mistura e o uso",
+    "O tempo para corrigir a posição da placa já assentada",
+    "O tempo total que a argamassa misturada pode ficar no balde"
+   ],
+   "correta": 1,
+   "explicacao": "Tempo em aberto é o intervalo, contado depois que a argamassa colante é estendida sobre a base, em que ela mantém a capacidade de colar a placa. Passado esse tempo, forma-se uma película seca na superfície e a placa não adere bem, causando descolamento. Na obra, verifica-se tocando os cordões com os dedos: se não sujarem, a argamassa perdeu a pega e deve ser removida e reaplicada. Distratores: o prazo para rejuntar é outro (no mínimo 3 dias para azulejos); o repouso após a mistura é a maturação; corrigir a posição é o tempo de ajustabilidade; o tempo no balde é a vida útil da mistura. A classe E da NBR 14081-1 indica tempo em aberto estendido.",
+   "fonte": "NBR 14081-1:2012 e NBR 13755:2017 – tempo em aberto"
+  },
+  {
+   "id": "ce09-q14",
+   "sub": "cobertura: caminho das cargas",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em um telhado de telhas cerâmicas sobre estrutura de madeira, a sequência correta de transmissão das cargas, da telha até a tesoura, é",
+   "alternativas": [
+    "telha, caibro, ripa, terça, tesoura",
+    "telha, ripa, terça, caibro, tesoura",
+    "telha, terça, caibro, ripa, tesoura",
+    "telha, caibro, terça, ripa, tesoura",
+    "telha, ripa, caibro, terça, tesoura"
+   ],
+   "correta": 4,
+   "explicacao": "A trama do telhado é montada em camadas cruzadas: as telhas encaixam nas ripas (peças finas, com espaçamento igual à galga da telha); as ripas são pregadas sobre os caibros, que correm no sentido da inclinação; os caibros se apoiam nas terças, vigas horizontais; as terças descarregam nas pernas das tesouras, que levam a carga às paredes ou pilares. Mnemônico de cima para baixo: \"Ripa, Caibro, Terça\" (R-C-T). Os distratores apenas trocam a ordem dessas peças, erro comum de quem decora os nomes sem visualizar que cada peça é perpendicular à de baixo e mais robusta que a de cima.",
+   "fonte": "Caderno de Encargos SUDECAP/PBH, cap. 8 – Coberturas (definições de ripa, caibro, terça e tesoura)"
+  },
+  {
+   "id": "ce09-q15",
+   "sub": "cobertura: peças da tesoura",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em uma tesoura de madeira convencional sob cargas de gravidade, a peça horizontal inferior que une os dois apoios e trabalha predominantemente à tração é chamada de",
+   "alternativas": [
+    "linha",
+    "perna",
+    "pendural",
+    "escora",
+    "terça"
+   ],
+   "correta": 0,
+   "explicacao": "Na tesoura, a linha (banzo inferior) é a peça horizontal que une os apoios. As pernas, inclinadas e comprimidas, tendem a abrir os apoios para fora, e a linha segura essa abertura, trabalhando à tração. Distratores: a perna (banzo superior) é a peça inclinada que dá a declividade do telhado e fica comprimida; o pendural é a peça vertical central, que liga a cumeeira à linha (também tracionado, mas não é horizontal); a escora, ou diagonal, liga o pendural à perna e trabalha comprimida; a terça não faz parte da tesoura: é a viga apoiada sobre as pernas que recebe os caibros.",
+   "fonte": "Caderno de Encargos SUDECAP/PBH, cap. 8 – Coberturas (linha, perna, pendural, escora)"
+  },
+  {
+   "id": "ce09-q16",
+   "sub": "cobertura: altura da tesoura",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um telhado de duas águas simétricas cobre um vão de 8,0 m entre apoios, com inclinação de 35%. A altura da tesoura, medida da linha até a cumeeira, é de",
+   "alternativas": [
+    "2,80 m",
+    "0,70 m",
+    "1,14 m",
+    "1,40 m",
+    "4,00 m"
+   ],
+   "correta": 3,
+   "explicacao": "1) Inclinação em porcentagem = altura ÷ projeção horizontal da água × 100. 2) Em telhado de duas águas simétricas, cada água cobre metade do vão: 8,0 ÷ 2 = 4,0 m. 3) Altura = 0,35 × 4,0 = 1,40 m. Distratores: 2,80 m aplica a inclinação ao vão inteiro (0,35 × 8), o erro mais frequente; 0,70 m aplica sobre um quarto do vão (0,35 × 2); 1,14 m divide 4 por 3,5, invertendo a relação; 4,00 m tomaria a altura igual ao meio vão, o que só ocorre com inclinação de 100% (45°). Esse mesmo raciocínio resolve a pergunta inversa: dada a altura, inclinação = altura ÷ meio vão.",
+   "fonte": "Geometria do telhado: altura = inclinação × meio vão"
+  },
+  {
+   "id": "ce09-q17",
+   "sub": "cobertura: nomenclatura das arestas",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em um telhado de várias águas, a aresta inclinada e reentrante formada pelo encontro de duas águas, para onde a água da chuva converge e onde se instala uma calha, é chamada de",
+   "alternativas": [
+    "espigão",
+    "cumeeira",
+    "rincão",
+    "tacaniça",
+    "rufo"
+   ],
+   "correta": 2,
+   "explicacao": "Rincão, também chamado de água-furtada, é a aresta inclinada reentrante (\"em vale\") entre duas águas; como a água escorre para ela, recebe a calha de água-furtada. Distratores: espigão é a aresta inclinada saliente (\"em lombada\"), da qual a água se afasta; cumeeira é a aresta horizontal mais alta, entre duas águas; tacaniça é a água triangular de um telhado de três ou mais águas, não uma aresta; rufo é a peça de concordância entre a cobertura e uma parede ou platibanda, que impede a infiltração no encontro. Dica: rincão recolhe a água, espigão a espalha.",
+   "fonte": "Caderno de Encargos SUDECAP/PBH, cap. 8 – Coberturas (cumeeira, espigão, rincão, rufo, tacaniça)"
+  },
+  {
+   "id": "ce09-q18",
+   "sub": "cobertura: telhas de fibrocimento",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Na montagem de uma cobertura com telhas onduladas de fibrocimento, de acordo com as recomendações de execução associadas à NBR 7196, assinale a alternativa correta.",
+   "alternativas": [
+    "Monta-se da cumeeira para o beiral, para que o recobrimento escoe a água.",
+    "O furo de fixação tem o mesmo diâmetro do parafuso, para evitar goteira.",
+    "No encontro de quatro telhas, sobrepõem-se as quatro espessuras sem corte.",
+    "A largura mínima de apoio da telha sobre a terça é de 2 cm.",
+    "Monta-se do beiral para a cumeeira, contra o vento dominante."
+   ],
+   "correta": 4,
+   "explicacao": "Pela NBR 7196:2020, a montagem é feita em faixas, do beiral para a cumeeira, no sentido contrário ao do vento predominante: assim cada telha de cima recobre a de baixo e o vento não levanta as bordas. Distratores: começar pela cumeeira inverteria os recobrimentos e a água entraria sob as telhas; o furo deve ser 2 mm maior que o parafuso, para permitir a movimentação térmica sem trincar a telha; nos encontros, cortam-se os cantos das telhas intermediárias, justamente para não sobrepor quatro espessuras, o que deixaria frestas e quebraria as peças; a largura mínima de apoio é de 5 cm, não 2 cm.",
+   "fonte": "NBR 7196:2020 – Telha de fibrocimento: execução de coberturas (conforme Caderno de Encargos SUDECAP/PBH, cap. 8)"
+  },
+  {
+   "id": "ce09-q19",
+   "sub": "esquadrias: componentes",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Numa obra, as janelas de alumínio só serão instaladas depois da pintura, para não serem danificadas. Antes do revestimento, fixa-se no vão um quadro que, mais tarde, receberá a esquadria. Essa peça é o",
+   "alternativas": [
+    "batente",
+    "contramarco",
+    "guarnição interna",
+    "pivô",
+    "peitoril"
+   ],
+   "correta": 1,
+   "explicacao": "Contramarco é o quadro (de alumínio, aço ou madeira) chumbado no vão durante a fase de alvenaria e revestimento, que define o vão acabado e permite instalar a esquadria pronta no fim da obra, sem sujá-la nem riscá-la. Distratores: batente é o mesmo que marco, a moldura da própria esquadria, onde a folha se apoia; guarnição é o acabamento (alizar) que cobre a junta entre marco e parede; pivô é o eixo de giro de uma folha pivotante; peitoril é a peça horizontal sob a janela que protege a parede da água. A peça que fixa o marco ou o contramarco no vão chama-se grapa.",
+   "fonte": "NBR 10821 – Esquadrias para edificações (terminologia)"
+  },
+  {
+   "id": "ce09-q20",
+   "sub": "alvenaria: encunhamento",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Sobre o encunhamento (fixação superior) da alvenaria de vedação em edifício de concreto armado de vários pavimentos, é correto afirmar que ele deve ser feito",
+   "alternativas": [
+    "após a elevação das alvenarias dos andares de cima",
+    "no mesmo dia da elevação, para travar a parede no topo",
+    "com a última fiada encostada na viga, sem folga alguma",
+    "antes da retirada do escoramento das lajes do pavimento",
+    "com argamassa rica em cimento, que é rígida e não retrai"
+   ],
+   "correta": 0,
+   "explicacao": "O encunhamento liga o topo da parede à viga ou laje. Ele é deixado por último porque a estrutura ainda vai se deformar com o peso das alvenarias dos pavimentos superiores; se a parede for travada antes, ela passa a receber carga da estrutura e trinca. Por isso, deixa-se uma folga (até cerca de 2,5 cm) e só se faz o encunhamento depois de elevadas as alvenarias de alguns andares acima (o caderno da SUDECAP cita pelo menos 3), com argamassa expansiva ou material deformável. Distratores: travar no mesmo dia ou sem folga ignora a deformação da estrutura; antes de retirar o escoramento é ainda pior, pois a laje vai fletir; argamassa rica em cimento é rígida e retrai, abrindo fissura horizontal no topo.",
+   "fonte": "Caderno de Encargos SUDECAP/PBH, cap. 7 – Alvenarias (encunhamento, citando Thomaz et al., 2009)"
+  },
+  {
+   "id": "ce09-q21",
+   "sub": "alvenaria estrutural: graute e rasgos",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Em edifício de alvenaria estrutural de blocos de concreto, assinale a alternativa correta.",
+   "alternativas": [
+    "Rasgos horizontais para tubos podem ser abertos após a elevação.",
+    "Paredes estruturais podem ser removidas na reforma se houver verga.",
+    "A modulação dispensa o projeto de paginação das fiadas e dos vãos.",
+    "O graute preenche vazios dos blocos e solidariza a armadura à parede.",
+    "O graute substitui a argamassa de assentamento nas juntas horizontais."
+   ],
+   "correta": 3,
+   "explicacao": "Graute é o concreto ou argamassa fluida lançada nos vazios verticais dos blocos (ou em canaletas); ele aumenta a seção resistente e envolve as barras, fazendo a armadura trabalhar junto com a alvenaria. Distratores: em alvenaria estrutural não se abrem rasgos para instalações sem previsão no projeto; por isso as tubulações passam em shafts ou em paredes hidráulicas, sem função estrutural; a parede é a própria estrutura, e removê-la equivale a retirar um pilar, verga não resolve; a modulação exige justamente o projeto de paginação (primeira e segunda fiadas, elevações), para que os vãos e as alturas coincidam com o módulo do bloco; o graute não substitui a argamassa de assentamento, que continua nas juntas.",
+   "fonte": "NBR 16868-1:2020 – Alvenaria estrutural: projeto"
+  },
+  {
+   "id": "ce09-q22",
+   "sub": "pisos: camadas, caimento e PEI",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Sobre a execução de pisos em edificações, assinale a alternativa correta.",
+   "alternativas": [
+    "O caimento para o ralo é obtido variando a espessura da cerâmica.",
+    "O PEI classifica a cerâmica conforme a absorção de água.",
+    "O caimento para o ralo é dado na camada de regularização.",
+    "O lastro de concreto é executado sobre a regularização.",
+    "O PEI indica a resistência do piso ao escorregamento."
+   ],
+   "correta": 2,
+   "explicacao": "Num piso sobre solo, as camadas, de baixo para cima, são: solo compactado, lastro, contrapiso, regularização e acabamento. O caimento para o ralo (em banheiros, áreas de serviço e pisos externos) é feito na regularização, com espessura variável, para que o revestimento final seja assentado com espessura constante de argamassa colante. Distratores: variar a espessura da cerâmica ou da cola não é prática correta; o lastro é a primeira camada sobre o solo, não fica sobre a regularização; o PEI mede a resistência da cerâmica esmaltada à abrasão (desgaste) superficial, não a absorção de água nem o escorregamento, que são propriedades classificadas por outros ensaios.",
+   "fonte": "Prática consagrada de execução de pisos; PEI: resistência à abrasão de placas esmaltadas"
+  },
+  {
+   "id": "ce09-q23",
+   "sub": "piso industrial de concreto: juntas",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Em um piso industrial de concreto, as juntas serradas e as barras de transferência têm, respectivamente, a função de",
+   "alternativas": [
+    "dar acabamento antiderrapante; impedir qualquer movimento entre as placas",
+    "induzir a fissura de retração em local definido; impedir o movimento horizontal",
+    "drenar a água de lavagem; transmitir carga entre as placas vizinhas",
+    "absorver a dilatação térmica; ancorar a placa de concreto à sub-base",
+    "induzir a fissura de retração em local definido; transmitir carga entre placas"
+   ],
+   "correta": 4,
+   "explicacao": "1) Junta serrada: corte feito no concreto ainda jovem, assim que ele suporta o disco sem esborcinar, que enfraquece a seção e faz a fissura de retração surgir exatamente ali, em linha reta, e não em qualquer ponto da placa. 2) Barra de transferência: barra de aço lisa, posicionada no meio da espessura e atravessando a junta, que transmite a carga de uma placa para a vizinha quando uma empilhadeira passa, evitando degrau e quebra de borda. Por ser lisa e engraxada em uma metade, ela deixa a placa se movimentar na horizontal. Distratores: a opção que diz \"impedir o movimento horizontal\" acerta a junta, mas inverte a barra; as demais atribuem às juntas funções de drenagem, textura ou ancoragem que elas não têm.",
+   "fonte": "Prática consagrada de pisos industriais de concreto (juntas serradas e barras de transferência)"
+  },
+  {
+   "id": "ce09-q24",
+   "sub": "pintura: idade do reboco e sequência",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma parede interna recebeu massa única há 10 dias e será pintada com tinta látex. Considerando a NBR 7200 e a boa prática de pintura, o procedimento correto é",
+   "alternativas": [
+    "pintar já, aplicando a tinta antes do selador para fechar os poros",
+    "esperar o reboco completar 21 dias e aplicar selador, massa e tinta, nessa ordem",
+    "esperar o reboco completar 28 dias e aplicar a massa corrida antes do selador",
+    "pintar já, pois o reboco precisa de só 7 dias de cura",
+    "esperar o reboco completar 21 dias e aplicar tinta, massa e selador, nessa ordem"
+   ],
+   "correta": 1,
+   "explicacao": "1) A NBR 7200 exige que o reboco ou a camada única tenha pelo menos 21 dias antes do acabamento decorativo; com 10 dias, faltam 11. Antes disso, a umidade e a alcalinidade da argamassa causam manchas, eflorescência e descascamento. 2) A sequência correta é: superfície limpa e seca → selador (ou fundo preparador), que uniformiza a absorção → massa corrida, que nivela → lixamento → tinta em demãos. Distratores: pintar já desrespeita a idade mínima; 7 dias é o prazo do emboço misto antes do reboco, não do reboco antes da pintura; aplicar massa antes do selador ou inverter toda a sequência prejudica a aderência e o rendimento, ainda que se espere o prazo correto.",
+   "fonte": "NBR 7200:1998 – reboco/camada única com 21 dias antes do acabamento decorativo"
+  }
+ ]
+}

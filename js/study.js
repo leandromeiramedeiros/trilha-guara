@@ -48,6 +48,7 @@ export async function viewTopico(view, id, setTitle) {
   const practice = async (n, calc) => startQuiz({ title: meta.titulo, ids: await pickTopic(id, n, calc), back: '#/t/' + id });
   mount(view, 
     h('div', { class: 'row wrap mb' }, h('span', { class: 'pill ' + meta.materia }, m.materias[meta.materia].nome), h('span', { class: 'pill' }, `~${meta.peso} questão(ões) na prova`)),
+    meta.conferir ? h('div', { class: 'callout small' }, 'Em conferência: alguns números de norma deste tópico ainda estão sendo checados na fonte oficial. As regras gerais e as questões já passaram por revisão.') : null,
     h('details', { class: 'card', open: st.ld === st.lt && st.lt > 0 }, h('summary', null, 'Resumo de 1 minuto'), h('div', { class: 'content' }, h('ul', null, t.resumo.map(r => h('li', { html: r }))))),
     t.mapa && t.mapa.ramos ? h('details', { class: 'card', open: true }, h('summary', null, 'Mapa visual'), h('div', { class: 'mapa' }, h('div', { class: 'mapa-c ' + meta.materia, html: t.mapa.centro }), t.mapa.ramos.map((r, k) => h('div', { class: 'mapa-r c' + (k % 6) }, h('b', { html: r.titulo }), h('ul', null, r.itens.map(x => h('li', { html: x }))))))) : null,
     h('h2', null, 'Aulas'),

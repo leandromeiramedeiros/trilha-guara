@@ -1,0 +1,738 @@
+{
+ "id": "ce04",
+ "materia": "ce",
+ "titulo": "Fiscalização, contratos e recebimento de obras",
+ "resumo": [
+  "Alteração unilateral: acréscimos ou supressões até <b>25%</b> do valor inicial atualizado; em <b>reforma</b> de edifício ou equipamento, acréscimos até <b>50%</b> (Lei 14.133/2021, art. 125).",
+  "Novo aditivo em reforma = 50% do valor inicial menos os acréscimos já feitos. Aditivos sobre valor já alterado se <b>multiplicam</b> (1,1 × 0,9 = 0,99).",
+  "Obras e serviços de engenharia: proposta abaixo de <b>75%</b> do orçado é inexequível; abaixo de <b>85%</b>, exige <b>garantia adicional</b> igual à diferença entre o <b>valor orçado</b> e a proposta (art. 59, §§4º e 5º).",
+  "Garantia contratual: caução, seguro-garantia, fiança bancária ou título de capitalização; até <b>5%</b> do valor inicial, até <b>10%</b> se justificado; grande vulto até <b>30%</b> com seguro-garantia (arts. 96, 98 e 99).",
+  "Regimes (art. 46): preço unitário, preço global, integral, tarefa, <b>integrada</b> (contratado faz projeto básico e executivo), <b>semi-integrada</b> (só o executivo) e fornecimento com serviço associado.",
+  "Recebimento de obra: <b>provisório</b> pelo responsável pela fiscalização; <b>definitivo</b> por servidor ou comissão designada; ambos por termo detalhado (art. 140).",
+  "Responsabilidade pela solidez e segurança: mínimo <b>5 anos</b> após o recebimento definitivo (art. 140, §6º); no Código Civil, 5 anos irredutíveis e ação em <b>180 dias</b> do aparecimento do vício (art. 618).",
+  "O fiscal registra todas as ocorrências em registro próprio (art. 117, §1º); todo contrato de engenharia exige <b>ART</b> (Lei 6.496/1977, art. 1º).",
+  "Vistoria constata; perícia investiga a causa; laudo relata e conclui; parecer é opinião técnica. Depreciação <b>física</b> = desgaste; <b>funcional</b> = obsolescência."
+ ],
+ "normas": [
+  "Lei 14.133/2021 – Licitações e Contratos Administrativos",
+  "Decreto 12.807/2025 – atualização dos valores da Lei 14.133 para 2026",
+  "Decreto 11.246/2022 – agentes de contratação, gestor e fiscais (âmbito federal)",
+  "Código Civil (Lei 10.406/2002), art. 618",
+  "Lei 6.496/1977 – Anotação de Responsabilidade Técnica",
+  "ABNT NBR 13752 – Perícias de engenharia na construção civil",
+  "ABNT NBR 14653 – Avaliação de bens",
+  "ABNT NBR ISO 9001:2015 – Sistemas de gestão da qualidade"
+ ],
+ "licoes": [
+  {
+   "id": "ce04-l1",
+   "titulo": "Aditivos: 25%, 50% e a conta da banca",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Reforma de R$ 800 mil: quanto ainda cabe de aditivo?",
+     "html": "<p>A prefeitura contratou a <b>reforma</b> de uma escola. No meio da obra surgem serviços novos. Quanto o contrato pode crescer?</p><svg viewBox=\"0 0 320 190\">\n<line x1=\"40\" y1=\"120\" x2=\"300\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n<text x=\"4\" y=\"124\" font-size=\"12\" fill=\"currentColor\">100%</text>\n<rect x=\"55\" y=\"60\" width=\"60\" height=\"60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n<rect x=\"55\" y=\"45\" width=\"60\" height=\"15\" fill=\"currentColor\"/>\n<text x=\"64\" y=\"38\" font-size=\"12\" fill=\"currentColor\">+25%</text>\n<text x=\"48\" y=\"140\" font-size=\"12\" fill=\"currentColor\">obra nova</text>\n<text x=\"48\" y=\"155\" font-size=\"12\" fill=\"currentColor\">ou serviço</text>\n<rect x=\"145\" y=\"60\" width=\"60\" height=\"60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n<rect x=\"145\" y=\"30\" width=\"60\" height=\"30\" fill=\"currentColor\"/>\n<text x=\"154\" y=\"23\" font-size=\"12\" fill=\"currentColor\">+50%</text>\n<text x=\"140\" y=\"140\" font-size=\"12\" fill=\"currentColor\">reforma de</text>\n<text x=\"140\" y=\"155\" font-size=\"12\" fill=\"currentColor\">edifício ou</text>\n<text x=\"140\" y=\"170\" font-size=\"12\" fill=\"currentColor\">equipamento</text>\n<rect x=\"235\" y=\"75\" width=\"60\" height=\"45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n<rect x=\"235\" y=\"60\" width=\"60\" height=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/>\n<text x=\"244\" y=\"52\" font-size=\"12\" fill=\"currentColor\">−25%</text>\n<text x=\"232\" y=\"140\" font-size=\"12\" fill=\"currentColor\">supressão</text>\n<text x=\"232\" y=\"155\" font-size=\"12\" fill=\"currentColor\">(qualquer</text>\n<text x=\"232\" y=\"170\" font-size=\"12\" fill=\"currentColor\">contrato)</text>\n</svg><div class=\"formula\">obra ou serviço: +25% · reforma: +50%</div><p>Lei 14.133/2021, art. 125. A base é sempre o <b>valor inicial atualizado</b> do contrato.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Quem pode mudar o contrato",
+     "html": "<table><thead><tr><th>Alteração</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Unilateral</b> (a Administração impõe)</td><td>mudar o projeto; acrescentar ou reduzir quantidades</td></tr><tr><td><b>Por acordo</b> das partes</td><td>trocar a garantia; reequilibrar o preço após fato imprevisível</td></tr></tbody></table><p>A alteração quantitativa unilateral obriga o contratado a aceitar, nas mesmas condições, até os limites do art. 125.</p><div class=\"callout\">Lei 14.133/2021, art. 124, I (unilateral) e II (acordo).</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Contrato de construção de uma creche (obra nova) de R$ 400 mil. Qual o maior acréscimo unilateral permitido?",
+     "alternativas": [
+      "R$ 50 mil",
+      "R$ 100 mil",
+      "R$ 120 mil",
+      "R$ 200 mil"
+     ],
+     "correta": 1,
+     "explicacao": "Obra nova: 25% do valor inicial atualizado. 25% de 400 mil = 100 mil. R$ 200 mil seria o limite de reforma (50%), que não se aplica a obra nova."
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Novo aditivo em reforma",
+     "enunciado": "Contrato de reforma de um prédio público: R$ 800 mil. Já houve um aditivo de acréscimo de R$ 150 mil. Qual o valor máximo de um novo aditivo de acréscimo?",
+     "passos": [
+      "Identifique o tipo: reforma de edifício. Limite de acréscimo = 50% (Lei 14.133/2021, art. 125).",
+      "Calcule o teto total: 50% de 800 mil = 400 mil.",
+      "Desconte o que já foi usado: 400 mil − 150 mil = 250 mil."
+     ],
+     "resposta": "R$ 250 mil. Checagem: 150 mil + 250 mil = 400 mil, que é exatamente 50% de 800 mil."
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Aditivos em sequência: some ou multiplique?",
+     "enunciado": "Contrato de R$ 1.000.000. Primeiro, um acréscimo de 20%. Depois, uma supressão de 10% calculada sobre o valor já aditado. Qual o valor final?",
+     "passos": [
+      "Primeiro aditivo: 1.000.000 × 1,20 = 1.200.000.",
+      "A supressão incide sobre o valor novo: 10% de 1.200.000 = 120.000.",
+      "Valor final: 1.200.000 − 120.000 = 1.080.000."
+     ],
+     "resposta": "R$ 1.080.000, ou seja, +8%, e não +10%. Quem soma 20% − 10% erra, porque a segunda porcentagem foi aplicada sobre outra base."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Contrato de R$ 500 mil recebe acréscimo de 10%. Depois, sobre o novo valor, sofre supressão de 10%. Qual o valor final?",
+     "alternativas": [
+      "R$ 450 mil",
+      "R$ 495 mil",
+      "R$ 500 mil",
+      "R$ 505 mil"
+     ],
+     "correta": 1,
+     "explicacao": "500 mil × 1,10 = 550 mil. 10% de 550 mil = 55 mil. 550 − 55 = 495 mil. Quem acha que \"um anula o outro\" marca 500 mil."
+    },
+    {
+     "t": "dica",
+     "titulo": "Olho na banca",
+     "html": "<ul><li>Os percentuais <b>25%</b> e <b>50%</b> são os mesmos da antiga Lei 8.666/1993 (art. 65, §1º). Provas antigas citam a Lei 8.666; a regra numérica não mudou.</li><li>Leia a base: \"sobre o valor inicial\" → some os percentuais. \"Sobre o valor já alterado\" → multiplique os fatores.</li><li>Novo aditivo em reforma = <b>50% do inicial menos o que já foi acrescido</b>.</li><li>Os 50% valem só para <b>acréscimo</b> em reforma; supressão fica em 25%.</li><li>Acréscimos e supressões têm limites <b>separados</b>, sem compensação: suprimir 10% não libera 10% a mais de acréscimo (entendimento do TCU).</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "ce04-l2",
+   "titulo": "Proposta barata demais, garantias e regimes",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Orçamento de R$ 1 milhão, proposta de R$ 700 mil: ganha?",
+     "html": "<p>Na antiga Lei 8.666, o corte era 70%. Na <b>Lei 14.133/2021</b>, para obras e serviços de engenharia:</p><svg viewBox=\"0 0 320 130\">\n<line x1=\"20\" y1=\"60\" x2=\"300\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2\"/>\n<line x1=\"20\" y1=\"50\" x2=\"20\" y2=\"70\" stroke=\"currentColor\"/>\n<line x1=\"200\" y1=\"45\" x2=\"200\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"2\"/>\n<line x1=\"248\" y1=\"45\" x2=\"248\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"2\"/>\n<line x1=\"300\" y1=\"50\" x2=\"300\" y2=\"70\" stroke=\"currentColor\"/>\n<rect x=\"20\" y=\"54\" width=\"180\" height=\"12\" fill=\"currentColor\" opacity=\"0.35\"/>\n<text x=\"14\" y=\"90\" font-size=\"12\" fill=\"currentColor\">0</text>\n<text x=\"188\" y=\"90\" font-size=\"12\" fill=\"currentColor\">75%</text>\n<text x=\"236\" y=\"105\" font-size=\"12\" fill=\"currentColor\">85%</text>\n<text x=\"284\" y=\"90\" font-size=\"12\" fill=\"currentColor\">100%</text>\n<text x=\"60\" y=\"40\" font-size=\"12\" fill=\"currentColor\">inexequível</text>\n<text x=\"196\" y=\"25\" font-size=\"12\" fill=\"currentColor\">exige garantia</text>\n<text x=\"206\" y=\"39\" font-size=\"12\" fill=\"currentColor\">adicional</text>\n<text x=\"40\" y=\"122\" font-size=\"12\" fill=\"currentColor\">percentual da proposta sobre o orçado</text>\n</svg><ul><li>abaixo de <b>75%</b> do valor orçado → proposta <b>inexequível</b> (art. 59, §4º);</li><li>abaixo de <b>85%</b> → o vencedor presta <b>garantia adicional</b> igual à diferença entre o <b>valor orçado</b> e a proposta (art. 59, §5º). Os 85% são só o gatilho.</li></ul><p>R$ 700 mil é 70%: pela letra do art. 59, §4º, inexequível (o TCU admite que o licitante demonstre a exequibilidade, mas a prova cobra a letra da lei).</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Quanto de garantia adicional?",
+     "enunciado": "Orçamento da Administração: R$ 2 milhões. Proposta vencedora: R$ 1,6 milhão. A proposta é exequível? Há garantia adicional?",
+     "passos": [
+      "Corte de exequibilidade: 75% de 2 milhões = 1,5 milhão. Como 1,6 ≥ 1,5, a proposta não é presumida inexequível.",
+      "Gatilho da garantia adicional: 85% de 2 milhões = 1,7 milhão. Como 1,6 < 1,7, ela é exigida.",
+      "Valor: diferença entre o orçado e a proposta = 2 milhões − 1,6 milhão = 400 mil (art. 59, §5º)."
+     ],
+     "resposta": "Exequível, com garantia adicional de R$ 400 mil, somada à garantia contratual comum."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Obra orçada em R$ 1 milhão. Pela Lei 14.133/2021, qual proposta é considerada inexequível?",
+     "alternativas": [
+      "R$ 740 mil",
+      "R$ 760 mil",
+      "R$ 800 mil",
+      "R$ 850 mil"
+     ],
+     "correta": 0,
+     "explicacao": "75% de 1 milhão = 750 mil. Só 740 mil fica abaixo. 760 mil e 800 mil são exequíveis, mas abaixo de 850 mil (85%) e por isso exigem garantia adicional. Quem usa o corte antigo de 70% (700 mil) não acha nenhuma."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Garantias do contrato",
+     "html": "<table><tbody><tr><td>Modalidades</td><td>caução em dinheiro ou títulos, seguro-garantia, fiança bancária, título de capitalização de pagamento único (art. 96, §1º)</td></tr><tr><td>Valor comum</td><td>até <b>5%</b> do valor inicial; até <b>10%</b> se justificado pela complexidade e riscos (art. 98)</td></tr><tr><td>Grande vulto</td><td>seguro-garantia com cláusula de retomada, até <b>30%</b> (art. 99)</td></tr></tbody></table><div class=\"callout\">Quem escolhe a modalidade é o <b>contratado</b>, entre as previstas.</div>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Regimes de execução (art. 46)",
+     "html": "<table><thead><tr><th>Regime</th><th>Ideia-chave</th></tr></thead><tbody><tr><td>Preço unitário</td><td>paga por unidade medida (m³, m²)</td></tr><tr><td>Preço global</td><td>preço certo e total</td></tr><tr><td>Integral</td><td>empreendimento inteiro, pronto para uso</td></tr><tr><td>Tarefa</td><td>mão de obra para pequenos trabalhos</td></tr><tr><td>Integrada</td><td>contratado faz projeto <b>básico</b> e executivo</td></tr><tr><td>Semi-integrada</td><td>contratado faz só o projeto <b>executivo</b></td></tr></tbody></table><p>Há ainda o fornecimento e prestação de serviço associado (fornece e opera).</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "A prefeitura licita uma ponte apenas com anteprojeto. A contratada fará os projetos básico e executivo e a obra. Qual é o regime?",
+     "alternativas": [
+      "Empreitada por preço global",
+      "Contratação semi-integrada",
+      "Contratação integrada",
+      "Empreitada integral"
+     ],
+     "correta": 2,
+     "explicacao": "Integrada: o contratado elabora o projeto básico e o executivo (Lei 14.133/2021, art. 6º, XXXII). Na semi-integrada ele recebe o projeto básico pronto e faz só o executivo. Preço global e empreitada integral partem de projeto da Administração."
+    },
+    {
+     "t": "dica",
+     "titulo": "Pegadinhas de licitação",
+     "html": "<ul><li>Exequibilidade: <b>70%</b> era a Lei 8.666 (provas de 2021 e 2022). Hoje é <b>75%</b>.</li><li>Garantia adicional: o gatilho é <b>85%</b>, mas o valor é a diferença até o <b>valor orçado</b> (100%).</li><li>Dispensa por valor em obras (art. 75, I) é atualizada todo ano por decreto: em 2026, <b>R$ 130.984,20</b> (Decreto 12.807/2025). Confira o decreto do ano da prova.</li><li>Pregão não serve para obra; vale para <b>serviço comum</b> de engenharia (art. 29, parágrafo único).</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "ce04-l3",
+   "titulo": "Fiscal, recebimento e laudos",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Trinca 3 anos depois da entrega: a culpa ainda é da construtora?",
+     "html": "<p>Sim. Receber a obra não apaga a responsabilidade pela <b>solidez e segurança</b>.</p><svg viewBox=\"0 0 320 150\">\n<line x1=\"15\" y1=\"60\" x2=\"305\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2\"/>\n<circle cx=\"30\" cy=\"60\" r=\"5\" fill=\"currentColor\"/>\n<text x=\"8\" y=\"40\" font-size=\"12\" fill=\"currentColor\">provisório</text>\n<text x=\"8\" y=\"85\" font-size=\"12\" fill=\"currentColor\">fiscal</text>\n<circle cx=\"90\" cy=\"60\" r=\"5\" fill=\"currentColor\"/>\n<text x=\"72\" y=\"40\" font-size=\"12\" fill=\"currentColor\">definitivo</text>\n<text x=\"68\" y=\"85\" font-size=\"12\" fill=\"currentColor\">comissão</text>\n<line x1=\"90\" y1=\"100\" x2=\"270\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n<line x1=\"90\" y1=\"94\" x2=\"90\" y2=\"106\" stroke=\"currentColor\"/>\n<line x1=\"270\" y1=\"94\" x2=\"270\" y2=\"106\" stroke=\"currentColor\"/>\n<text x=\"118\" y=\"120\" font-size=\"12\" fill=\"currentColor\">no mínimo 5 anos de</text>\n<text x=\"118\" y=\"135\" font-size=\"12\" fill=\"currentColor\">solidez e segurança</text>\n<circle cx=\"200\" cy=\"60\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n<text x=\"176\" y=\"40\" font-size=\"12\" fill=\"currentColor\">trinca!</text>\n<path d=\"M200 70 L250 70\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/>\n<text x=\"210\" y=\"85\" font-size=\"12\" fill=\"currentColor\">180 dias</text>\n</svg><ul><li>Lei 14.133/2021, art. 140, §6º: no mínimo <b>5 anos</b> após o recebimento definitivo.</li><li>Código Civil, art. 618: <b>5 anos</b> irredutíveis; o dono deve propor a ação em <b>180 dias</b> do aparecimento do vício.</li></ul>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Provisório x definitivo",
+     "html": "<table><thead><tr><th></th><th>Provisório</th><th>Definitivo</th></tr></thead><tbody><tr><td>Quem</td><td>responsável pelo acompanhamento e fiscalização</td><td>servidor ou comissão designada pela autoridade</td></tr><tr><td>Como</td><td>termo detalhado</td><td>termo detalhado que comprova o atendimento ao contrato</td></tr></tbody></table><p>Lei 14.133/2021, art. 140, I. Prazos e métodos ficam no regulamento ou no contrato (§3º).</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Em obra, quem faz o recebimento provisório, segundo a Lei 14.133/2021?",
+     "alternativas": [
+      "A autoridade que assinou o contrato",
+      "O responsável pelo acompanhamento e fiscalização",
+      "O responsável técnico da contratada",
+      "O órgão de controle interno"
+     ],
+     "correta": 1,
+     "explicacao": "Art. 140, I, a: o provisório é feito pelo responsável pelo acompanhamento e fiscalização, mediante termo detalhado. O definitivo é que cabe a servidor ou comissão designada pela autoridade competente."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Gestor, fiscal técnico, fiscal administrativo",
+     "html": "<table><tbody><tr><td><b>Fiscal técnico</b></td><td>acompanha a execução no campo, confere medições e qualidade, faz o recebimento provisório</td></tr><tr><td><b>Fiscal administrativo</b></td><td>confere obrigações trabalhistas, previdenciárias e a habilitação da empresa</td></tr><tr><td><b>Gestor</b></td><td>coordena os fiscais e conduz aditivos, pagamentos e sanções</td></tr></tbody></table><p>O fiscal anota em <b>registro próprio</b> todas as ocorrências (art. 117, §1º). Divisão de papéis: Decreto federal 11.246/2022.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um vício estrutural aparece 4 anos após a entrega de um prédio. Pelo Código Civil, o dono da obra tem que prazo para propor a ação contra o empreiteiro?",
+     "alternativas": [
+      "1 ano a contar da entrega",
+      "180 dias do aparecimento do vício",
+      "5 anos a contar do vício",
+      "90 dias do recebimento"
+     ],
+     "correta": 1,
+     "explicacao": "Código Civil, art. 618: a garantia de solidez e segurança dura 5 anos; dentro dela, o dono decai do direito se não propuser a ação em 180 dias do aparecimento do vício ou defeito."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Vistoria, perícia, laudo e parecer",
+     "html": "<table><tbody><tr><td><b>Vistoria</b></td><td>constata e descreve um fato no local</td></tr><tr><td><b>Perícia</b></td><td>investiga a causa, com rigor técnico</td></tr><tr><td><b>Laudo</b></td><td>documento que relata a perícia e conclui</td></tr><tr><td><b>Parecer técnico</b></td><td>opinião fundamentada de especialista</td></tr></tbody></table><p>Em avaliação de imóveis (NBR 14653), <b>depreciação física</b> vem do desgaste e da deterioração; <b>depreciação funcional</b> vem da obsolescência. Todo laudo e serviço de engenharia exige <b>ART</b> (Lei 6.496/1977, art. 1º).</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Num laudo de avaliação, a perda de valor de um galpão porque o piso e o telhado se desgastaram com o uso é chamada de:",
+     "alternativas": [
+      "depreciação funcional",
+      "depreciação física",
+      "obsolescência",
+      "vício redibitório"
+     ],
+     "correta": 1,
+     "explicacao": "Desgaste e deterioração dos materiais geram depreciação física. Funcional ou obsolescência é quando o bem fica inadequado ou ultrapassado, mesmo conservado. Vício redibitório é defeito oculto em compra e venda, outro assunto."
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar",
+     "html": "<ul><li>Aditivo: <b>25%</b> obra e serviço; <b>50%</b> acréscimo em reforma (art. 125).</li><li>Inexequível: abaixo de <b>75%</b>; garantia adicional abaixo de <b>85%</b> (art. 59).</li><li>Garantia: até <b>5%</b>, até 10% justificado; grande vulto até 30%.</li><li>Provisório: fiscal. Definitivo: comissão. Solidez: <b>5 anos</b>; ação em <b>180 dias</b>.</li><li>Qualidade: ciclo <b>PDCA</b> (planejar, executar, verificar, agir), base da ISO 9001:2015.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "ce04-f1",
+   "frente": "Lei 14.133/2021: limite de acréscimo ou supressão unilateral em obra ou serviço?",
+   "verso": "Até 25% do valor inicial atualizado do contrato (art. 125)."
+  },
+  {
+   "id": "ce04-f2",
+   "frente": "Limite de acréscimo em reforma de edifício ou equipamento?",
+   "verso": "50% do valor inicial atualizado (art. 125). Supressão continua limitada a 25%."
+  },
+  {
+   "id": "ce04-f3",
+   "frente": "Reforma de R$ 600 mil já teve aditivo de R$ 100 mil. Novo acréscimo máximo?",
+   "verso": "50% de 600 mil = 300 mil; 300 − 100 = R$ 200 mil."
+  },
+  {
+   "id": "ce04-f4",
+   "frente": "Obra/serviço de engenharia: abaixo de quanto do orçado a proposta é inexequível?",
+   "verso": "Abaixo de 75% do valor orçado pela Administração (Lei 14.133/2021, art. 59, §4º). Na Lei 8.666 era 70%."
+  },
+  {
+   "id": "ce04-f5",
+   "frente": "Quando se exige garantia adicional e de quanto?",
+   "verso": "Proposta inferior a 85% do orçado; valor = diferença entre o valor orçado e a proposta (art. 59, §5º)."
+  },
+  {
+   "id": "ce04-f6",
+   "frente": "Garantia contratual comum: qual o percentual?",
+   "verso": "Até 5% do valor inicial do contrato; até 10% se justificado pela complexidade técnica e riscos (art. 98)."
+  },
+  {
+   "id": "ce04-f7",
+   "frente": "Modalidades de garantia previstas no art. 96, §1º?",
+   "verso": "Caução em dinheiro ou títulos da dívida pública, seguro-garantia, fiança bancária e título de capitalização de pagamento único (inciso IV, Lei 14.770/2023). Quem escolhe é o contratado."
+  },
+  {
+   "id": "ce04-f8",
+   "frente": "Obra de grande vulto: garantia especial?",
+   "verso": "Seguro-garantia com cláusula de retomada, até 30% do valor inicial do contrato (art. 99)."
+  },
+  {
+   "id": "ce04-f9",
+   "frente": "Quem faz o recebimento provisório de obra?",
+   "verso": "O responsável pelo acompanhamento e fiscalização, mediante termo detalhado (art. 140, I, a)."
+  },
+  {
+   "id": "ce04-f10",
+   "frente": "Quem faz o recebimento definitivo de obra?",
+   "verso": "Servidor ou comissão designada pela autoridade competente, mediante termo detalhado (art. 140, I, b)."
+  },
+  {
+   "id": "ce04-f11",
+   "frente": "Após o recebimento definitivo, por quanto tempo o contratado responde pela solidez e segurança?",
+   "verso": "No mínimo 5 anos, admitido prazo maior no edital e no contrato (Lei 14.133/2021, art. 140, §6º)."
+  },
+  {
+   "id": "ce04-f12",
+   "frente": "Código Civil, art. 618: prazos?",
+   "verso": "Empreiteiro responde 5 anos (prazo irredutível) pela solidez e segurança; o dono decai do direito se não ajuizar ação em 180 dias do aparecimento do vício."
+  },
+  {
+   "id": "ce04-f13",
+   "frente": "O que exige a Lei 6.496/1977, art. 1º?",
+   "verso": "Todo contrato, escrito ou verbal, de obra ou serviço de engenharia, arquitetura ou agronomia fica sujeito à ART."
+  },
+  {
+   "id": "ce04-f14",
+   "frente": "Onde o fiscal do contrato anota as ocorrências?",
+   "verso": "Em registro próprio, com todas as ocorrências da execução (Lei 14.133/2021, art. 117, §1º)."
+  },
+  {
+   "id": "ce04-f15",
+   "frente": "Contratação integrada x semi-integrada?",
+   "verso": "Integrada: contratado faz projeto básico e executivo. Semi-integrada: só o executivo (art. 6º, XXXII e XXXIII)."
+  },
+  {
+   "id": "ce04-f16",
+   "frente": "Empreitada por preço unitário x preço global?",
+   "verso": "Unitário: preço certo de unidades determinadas, paga pelo medido. Global: preço certo e total da obra."
+  },
+  {
+   "id": "ce04-f17",
+   "frente": "Reajuste x repactuação x reequilíbrio?",
+   "verso": "Reajuste: índice com data-base no orçamento. Repactuação: serviço contínuo com dedicação exclusiva ou predominância de mão de obra, por planilha. Reequilíbrio: fato imprevisível, a qualquer tempo."
+  },
+  {
+   "id": "ce04-f18",
+   "frente": "Sanções da Lei 14.133/2021: limites?",
+   "verso": "Multa de 0,5% a 30% do contrato; impedimento até 3 anos; inidoneidade de 3 a 6 anos (art. 156)."
+  },
+  {
+   "id": "ce04-f19",
+   "frente": "Onde o fiscal registra as ocorrências da obra?",
+   "verso": "Em registro próprio (art. 117, §1º): na prática, o diário de obra ou Livro de Ordem (Resolução CONFEA 1.024/2009)."
+  },
+  {
+   "id": "ce04-f20",
+   "frente": "Acréscimo e supressão se compensam no limite de 25%?",
+   "verso": "Não. Os limites são separados, sempre sobre o valor inicial atualizado (TCU)."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "ce04-q1",
+   "sub": "acréscimo em obra nova",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "A prefeitura contratou, pela Lei 14.133/2021, a construção de uma creche por R$ 1.200.000,00. Durante a obra, decidiu ampliar o objeto. O maior acréscimo unilateral que a contratada é obrigada a aceitar, sobre o valor inicial atualizado, é de",
+   "alternativas": [
+    "R$ 120.000,00.",
+    "R$ 240.000,00.",
+    "R$ 300.000,00.",
+    "R$ 360.000,00.",
+    "R$ 600.000,00."
+   ],
+   "correta": 2,
+   "explicacao": "1) A creche é obra nova, não reforma. Pela Lei 14.133/2021, art. 125, o contratado é obrigado a aceitar acréscimos ou supressões de até 25% do valor inicial atualizado do contrato.<br>2) 25% de R$ 1.200.000,00 = R$ 300.000,00.<br>Distratores: R$ 600.000,00 aplica o limite de 50%, que vale só para acréscimos em reforma de edifício ou de equipamento; R$ 120.000,00, R$ 240.000,00 e R$ 360.000,00 correspondem a 10%, 20% e 30%, percentuais vizinhos que não constam da lei. A regra numérica é a mesma da antiga Lei 8.666/1993 (art. 65, §1º), por isso aparece em provas antigas e novas.",
+   "fonte": "Lei 14.133/2021, art. 125"
+  },
+  {
+   "id": "ce04-q2",
+   "sub": "novo aditivo em reforma",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um contrato de reforma de um prédio escolar, de valor inicial atualizado de R$ 960.000,00, já recebeu um aditivo de acréscimo de R$ 180.000,00. Pela Lei 14.133/2021, o valor máximo de um novo aditivo de acréscimo é de",
+   "alternativas": [
+    "R$ 480.000,00.",
+    "R$ 300.000,00.",
+    "R$ 60.000,00.",
+    "R$ 390.000,00.",
+    "R$ 240.000,00."
+   ],
+   "correta": 1,
+   "explicacao": "1) Reforma de edifício: o limite de acréscimo é de 50% do valor inicial atualizado (Lei 14.133/2021, art. 125).<br>2) 50% de R$ 960.000,00 = R$ 480.000,00. Esse é o teto de TODOS os acréscimos somados.<br>3) Já foram usados R$ 180.000,00. Sobra 480.000 − 180.000 = R$ 300.000,00.<br>Distratores: R$ 480.000,00 esquece de descontar o aditivo anterior; R$ 240.000,00 usa 25% (limite de obra nova) sem descontar; R$ 60.000,00 usa 25% e desconta (240.000 − 180.000); R$ 390.000,00 calcula 50% sobre o valor já aditado (50% de 1.140.000 = 570.000, menos 180.000), mas a base é sempre o valor inicial atualizado.",
+   "fonte": "Lei 14.133/2021, art. 125"
+  },
+  {
+   "id": "ce04-q3",
+   "sub": "aditivos sucessivos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um contrato de pavimentação de R$ 2.000.000,00 recebeu um acréscimo de 20%. Depois, sofreu uma supressão de 20% calculada sobre o valor já alterado. O valor final do contrato é de",
+   "alternativas": [
+    "R$ 2.000.000,00.",
+    "R$ 2.080.000,00.",
+    "R$ 1.600.000,00.",
+    "R$ 1.920.000,00.",
+    "R$ 2.400.000,00."
+   ],
+   "correta": 3,
+   "explicacao": "Quando o segundo percentual incide sobre o valor já alterado, os fatores se multiplicam.<br>1) Acréscimo: 2.000.000 × 1,20 = R$ 2.400.000,00.<br>2) Supressão de 20% sobre 2.400.000 = 480.000.<br>3) 2.400.000 − 480.000 = R$ 1.920.000,00 (ou 2.000.000 × 1,2 × 0,8 = 2.000.000 × 0,96).<br>Distratores: R$ 2.000.000,00 supõe que +20% e −20% se anulam (erro clássico de porcentagem composta); R$ 2.400.000,00 para no primeiro aditivo; R$ 1.600.000,00 aplica só a supressão ao valor inicial; R$ 2.080.000,00 inverte o sinal do efeito líquido (+4% em vez de −4%). Observe que a supressão de 480.000 equivale a 24% do valor inicial, dentro do limite de 25% do art. 125 da Lei 14.133/2021.",
+   "fonte": "Lei 14.133/2021, art. 125"
+  },
+  {
+   "id": "ce04-q4",
+   "sub": "limites de acréscimo e supressão em reforma",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Na reforma de um ginásio municipal contratada por R$ 800.000,00, os limites de acréscimo e de supressão unilaterais que a contratada é obrigada a aceitar, segundo a Lei 14.133/2021, são, respectivamente,",
+   "alternativas": [
+    "R$ 400.000,00 e R$ 400.000,00.",
+    "R$ 200.000,00 e R$ 200.000,00.",
+    "R$ 200.000,00 e R$ 400.000,00.",
+    "R$ 400.000,00 e R$ 160.000,00.",
+    "R$ 400.000,00 e R$ 200.000,00."
+   ],
+   "correta": 4,
+   "explicacao": "O art. 125 da Lei 14.133/2021 dá 25% para acréscimos ou supressões e eleva para 50% apenas os <b>acréscimos</b> em reforma de edifício ou equipamento.<br>1) Acréscimo em reforma: 50% de 800.000 = R$ 400.000,00.<br>2) Supressão: continua em 25% de 800.000 = R$ 200.000,00.<br>Distratores: R$ 400.000,00 nos dois estende os 50% à supressão (erro mais comum); R$ 200.000,00 nos dois ignora que é reforma; R$ 200.000,00 e R$ 400.000,00 inverte os limites; R$ 160.000,00 usa 20%, valor vizinho que não existe na lei.",
+   "fonte": "Lei 14.133/2021, art. 125"
+  },
+  {
+   "id": "ce04-q5",
+   "sub": "exequibilidade da proposta",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em licitação de obra regida pela Lei 14.133/2021, o valor orçado pela Administração é de R$ 2.400.000,00. Será considerada inexequível a proposta cujo valor for inferior a",
+   "alternativas": [
+    "R$ 1.680.000,00.",
+    "R$ 1.920.000,00.",
+    "R$ 1.800.000,00.",
+    "R$ 2.040.000,00.",
+    "R$ 1.200.000,00."
+   ],
+   "correta": 2,
+   "explicacao": "1) Para obras e serviços de engenharia, são inexequíveis as propostas inferiores a 75% do valor orçado pela Administração (Lei 14.133/2021, art. 59, §4º).<br>2) 75% de 2.400.000 = R$ 1.800.000,00.<br>Distratores: R$ 1.680.000,00 é 70% do orçado, corte da antiga Lei 8.666/1993, cobrado em provas de 2021 e 2022; R$ 2.040.000,00 é 85%, que não torna a proposta inexequível, mas obriga o vencedor a prestar garantia adicional (art. 59, §5º); R$ 1.920.000,00 (80%) e R$ 1.200.000,00 (50%) são percentuais sem base legal.",
+   "fonte": "Lei 14.133/2021, art. 59, §4º"
+  },
+  {
+   "id": "ce04-q6",
+   "sub": "garantia adicional",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Na licitação de uma unidade de saúde orçada pela Administração em R$ 4.000.000,00, a proposta vencedora foi de R$ 3.200.000,00. Segundo a Lei 14.133/2021, essa proposta",
+   "alternativas": [
+    "é inexequível e deve ser desclassificada.",
+    "é exequível e dispensa qualquer garantia extra.",
+    "é exequível, mas exige garantia adicional.",
+    "é inexequível, salvo se reduzir o objeto.",
+    "é exequível só se a garantia subir a 30%."
+   ],
+   "correta": 2,
+   "explicacao": "1) Proporção da proposta: 3.200.000 ÷ 4.000.000 = 80% do orçado.<br>2) Corte de inexequibilidade em obras: abaixo de 75% (Lei 14.133/2021, art. 59, §4º). 80% está acima: a proposta é exequível.<br>3) Garantia adicional: exigida do vencedor cuja proposta for inferior a 85% do orçado (art. 59, §5º). 80% está abaixo de 85%: exige-se garantia adicional, sem prejuízo das demais garantias.<br>Distratores: quem usa o corte de 85% como inexequibilidade desclassifica a proposta; quem lembra só dos 75% esquece a garantia adicional; os 30% vêm do seguro-garantia de obras de grande vulto (art. 99), outro assunto; reduzir o objeto não está previsto.",
+   "fonte": "Lei 14.133/2021, art. 59, §§4º e 5º"
+  },
+  {
+   "id": "ce04-q7",
+   "sub": "garantia contratual",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para um contrato de obra de R$ 3.000.000,00 (que não é de grande vulto), o edital justificou a complexidade técnica e os riscos envolvidos. Pela Lei 14.133/2021, a garantia contratual exigida pode chegar a, no máximo,",
+   "alternativas": [
+    "R$ 150.000,00.",
+    "R$ 300.000,00.",
+    "R$ 600.000,00.",
+    "R$ 750.000,00.",
+    "R$ 900.000,00."
+   ],
+   "correta": 1,
+   "explicacao": "1) Regra geral: garantia de até 5% do valor inicial do contrato (Lei 14.133/2021, art. 98).<br>2) Com justificativa de complexidade técnica e riscos, pode ser majorada para até 10%.<br>3) 10% de 3.000.000 = R$ 300.000,00.<br>Distratores: R$ 150.000,00 é o limite comum de 5%, sem a majoração justificada; R$ 900.000,00 corresponde a 30%, teto do seguro-garantia com cláusula de retomada em obras de grande vulto (art. 99), que não é o caso; R$ 750.000,00 confunde com o limite de 25% dos aditivos; R$ 600.000,00 (20%) não tem base legal.",
+   "fonte": "Lei 14.133/2021, arts. 98 e 99"
+  },
+  {
+   "id": "ce04-q8",
+   "sub": "fiscal técnico do contrato",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na fiscalização de um contrato de obra, adotando-se a divisão de funções do Decreto federal 11.246/2022, é atribuição típica do fiscal técnico",
+   "alternativas": [
+    "verificar a regularidade trabalhista e previdenciária da contratada.",
+    "coordenar as fiscalizações técnica, administrativa e setorial.",
+    "fazer o recebimento definitivo do objeto do contrato.",
+    "acompanhar a execução e notificar a contratada para corrigir falhas.",
+    "controlar os prazos de vigência, aditivos e garantias do contrato."
+   ],
+   "correta": 3,
+   "explicacao": "O Decreto 11.246/2022 (âmbito federal, usado como referência por muitos municípios) separa as funções:<br>• Fiscal técnico (art. 22): fiscaliza a execução para que se cumpram as condições do contrato, notifica a contratada para corrigir irregularidades e faz o recebimento provisório quanto às exigências técnicas.<br>• Fiscal administrativo (art. 23): controla prazos, aditivos, pagamentos e garantias e examina a regularidade fiscal, trabalhista e previdenciária.<br>• Gestor (art. 21): coordena as fiscalizações e em regra faz o recebimento definitivo (ou comissão designada).<br>Assim, regularidade trabalhista e controle de prazos e garantias são do fiscal administrativo; coordenar e receber em definitivo são do gestor. Na própria Lei 14.133/2021, art. 117, §1º, o fiscal anota em registro próprio as ocorrências e determina o necessário para regularizar faltas ou defeitos.",
+   "fonte": "Decreto 11.246/2022, arts. 21 a 23; Lei 14.133/2021, art. 117, §1º"
+  },
+  {
+   "id": "ce04-q9",
+   "sub": "recebimento definitivo",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Concluída a construção de uma escola municipal, o recebimento definitivo da obra, segundo a Lei 14.133/2021, será feito",
+   "alternativas": [
+    "por servidor ou comissão designada, por termo detalhado.",
+    "pelo responsável pela fiscalização, por termo detalhado.",
+    "pelo responsável técnico da contratada, mediante ART.",
+    "por perito judicial, mediante laudo de vistoria.",
+    "pelo fiscal administrativo, mediante simples recibo."
+   ],
+   "correta": 0,
+   "explicacao": "Lei 14.133/2021, art. 140, I, para obras e serviços:<br>• Recebimento provisório: pelo responsável pelo acompanhamento e fiscalização, mediante termo detalhado, quando verificado o cumprimento das exigências técnicas.<br>• Recebimento definitivo: por servidor ou comissão designada pela autoridade competente, mediante termo detalhado que comprove o atendimento das exigências contratuais.<br>Distratores: \"responsável pela fiscalização\" descreve o recebimento provisório (troca clássica); o responsável técnico da contratada é a parte fiscalizada, não quem recebe; perito judicial só entra em litígio; \"simples recibo\" contraria a exigência de termo detalhado.",
+   "fonte": "Lei 14.133/2021, art. 140, I"
+  },
+  {
+   "id": "ce04-q10",
+   "sub": "responsabilidade após o recebimento",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Três anos após o recebimento definitivo de um posto de saúde, surgem fissuras estruturais causadas por falha de execução. Pela Lei 14.133/2021, a contratada",
+   "alternativas": [
+    "não responde, pois o recebimento definitivo a exonerou.",
+    "responde, pois o prazo mínimo legal é de 5 anos.",
+    "responde só se houve ressalva no termo provisório.",
+    "não responde, pois a garantia legal é de 2 anos.",
+    "responde só se o contrato previu prazo de garantia."
+   ],
+   "correta": 1,
+   "explicacao": "1) O recebimento, provisório ou definitivo, não exclui a responsabilidade civil pela solidez e segurança da obra nem a ético-profissional (Lei 14.133/2021, art. 140, §2º).<br>2) Em obras, o recebimento definitivo não exime o contratado, pelo prazo mínimo de 5 anos (o edital pode admitir prazo maior), da responsabilidade objetiva pela solidez, segurança e funcionalidade (art. 140, §6º).<br>3) Três anos estão dentro desse prazo: a contratada responde.<br>Distratores: achar que o termo definitivo \"quita\" tudo é o erro que a lei combate; o prazo é legal, não depende de ressalva nem de cláusula contratual; 2 anos não existe nesse contexto. O Código Civil, art. 618, traz regra semelhante de 5 anos para o empreiteiro.",
+   "fonte": "Lei 14.133/2021, art. 140, §§2º e 6º"
+  },
+  {
+   "id": "ce04-q11",
+   "sub": "Código Civil art. 618",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Segundo o Código Civil, nos contratos de empreitada de edifícios com materiais e execução, o prazo de responsabilidade do empreiteiro pela solidez e segurança e o prazo para o dono propor a ação após o aparecimento do vício são, respectivamente,",
+   "alternativas": [
+    "5 anos e 1 ano.",
+    "10 anos e 180 dias.",
+    "3 anos e 180 dias.",
+    "5 anos e 90 dias.",
+    "5 anos e 180 dias."
+   ],
+   "correta": 4,
+   "explicacao": "Código Civil, art. 618:<br>• caput: o empreiteiro de materiais e execução responde, durante o prazo irredutível de 5 anos, pela solidez e segurança do trabalho, em razão dos materiais e do solo;<br>• parágrafo único: decai do direito o dono da obra que não propuser a ação contra o empreiteiro nos 180 dias seguintes ao aparecimento do vício ou defeito.<br>Distratores: 10 anos lembra prazos gerais de prescrição do Código Civil, não o de garantia; 90 dias e 1 ano lembram prazos de vícios aparentes do Código de Defesa do Consumidor e de vícios redibitórios em imóveis; 3 anos é prazo de reparação civil, outro instituto. Para a prova: 5 anos de garantia, 180 dias para agir.",
+   "fonte": "Código Civil (Lei 10.406/2002), art. 618"
+  },
+  {
+   "id": "ce04-q12",
+   "sub": "regime semi-integrado",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A prefeitura licitou uma ponte entregando aos licitantes o projeto básico pronto. A contratada deverá elaborar o projeto executivo e executar a obra. Esse regime de execução é a",
+   "alternativas": [
+    "contratação integrada.",
+    "empreitada integral.",
+    "contratação semi-integrada.",
+    "empreitada por preço global.",
+    "contratação por tarefa."
+   ],
+   "correta": 2,
+   "explicacao": "Lei 14.133/2021, art. 6º:<br>• XXXIII, contratação semi-integrada: o contratado elabora e desenvolve o projeto executivo, executa a obra e entrega o objeto; o projeto básico vem da Administração.<br>• XXXII, contratação integrada: o contratado elabora também o projeto básico (a licitação parte de anteprojeto).<br>• XXX, empreitada integral: o empreendimento é contratado em sua integralidade, até a entrega em condições de uso.<br>• XXIX, preço global: preço certo e total.<br>• XXXI, tarefa: mão de obra para pequenos trabalhos.<br>O que discrimina aqui é quem faz qual projeto: projeto básico pronto e executivo pela contratada = semi-integrada. Marca integrada quem esquece que, nela, a contratada faz também o básico.",
+   "fonte": "Lei 14.133/2021, art. 6º, XXIX a XXXIII"
+  },
+  {
+   "id": "ce04-q13",
+   "sub": "medição em preço unitário",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Numa obra de drenagem contratada por empreitada por preço unitário, a escavação tem preço de R$ 40,00/m³ e quantidade prevista de 2.000 m³. No mês, a fiscalização mediu 1.500 m³ executados. O valor a pagar por esse serviço na medição é",
+   "alternativas": [
+    "R$ 60.000,00.",
+    "R$ 80.000,00.",
+    "R$ 20.000,00.",
+    "R$ 140.000,00.",
+    "R$ 6.000,00."
+   ],
+   "correta": 0,
+   "explicacao": "1) Na empreitada por preço unitário, contrata-se a execução por preço certo de unidades determinadas (Lei 14.133/2021, art. 6º, XXVIII): paga-se o que foi efetivamente medido.<br>2) Valor = quantidade medida × preço unitário = 1.500 × 40 = R$ 60.000,00.<br>Distratores: R$ 80.000,00 paga a quantidade prevista (2.000 × 40), raciocínio de quem confunde com preço global; R$ 20.000,00 é o saldo ainda não executado (500 × 40); R$ 140.000,00 soma previsto e medido; R$ 6.000,00 erra a ordem de grandeza da multiplicação. Por isso o preço unitário é o regime indicado quando as quantidades são imprecisas, como em escavações e drenagem.",
+   "fonte": "Lei 14.133/2021, art. 6º, XXVIII"
+  },
+  {
+   "id": "ce04-q14",
+   "sub": "projeto básico x executivo",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Segundo a Lei 14.133/2021, o conjunto de elementos necessários e suficientes à execução completa da obra, de acordo com as normas técnicas pertinentes, é denominado",
+   "alternativas": [
+    "projeto básico.",
+    "anteprojeto.",
+    "termo de referência.",
+    "projeto executivo.",
+    "estudo técnico preliminar."
+   ],
+   "correta": 3,
+   "explicacao": "Lei 14.133/2021, art. 6º:<br>• XXIV, anteprojeto: peça técnica com os subsídios para elaborar o projeto básico;<br>• XXV, projeto básico: elementos necessários e suficientes, com nível de precisão adequado, para <b>definir e dimensionar</b> a obra ou o serviço;<br>• XXVI, projeto executivo: elementos necessários e suficientes à <b>execução completa</b> da obra.<br>• XXIII, termo de referência: documento para a contratação de bens e serviços, não o projeto de uma obra.<br>O distrator mais forte é o projeto básico, porque as duas definições começam com \"elementos necessários e suficientes\". A palavra-chave que separa é \"execução completa\" (executivo) contra \"definir e dimensionar\" (básico). O estudo técnico preliminar é documento da fase de planejamento.",
+   "fonte": "Lei 14.133/2021, art. 6º, XXIII a XXVI"
+  },
+  {
+   "id": "ce04-q15",
+   "sub": "modalidade de licitação para obra",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um município vai licitar, pela Lei 14.133/2021, a construção de uma unidade básica de saúde, obra que não se enquadra como serviço comum de engenharia. A modalidade aplicável é",
+   "alternativas": [
+    "o pregão.",
+    "a tomada de preços.",
+    "o convite.",
+    "a concorrência.",
+    "o leilão."
+   ],
+   "correta": 3,
+   "explicacao": "1) As modalidades da Lei 14.133/2021 são pregão, concorrência, concurso, leilão e diálogo competitivo (art. 28).<br>2) O pregão não se aplica a obras e serviços de engenharia, exceto aos serviços comuns de engenharia (art. 29, parágrafo único, remetendo ao art. 6º, XXI, a).<br>3) Para uma obra, a modalidade é a concorrência.<br>Distratores: tomada de preços e convite eram modalidades da Lei 8.666/1993 e não existem na Lei 14.133/2021 (erro de quem estudou pela lei antiga); o pregão é tentação porque é o mais usado, mas é vedado para obra; o leilão serve para alienar bens.",
+   "fonte": "Lei 14.133/2021, arts. 28 e 29, parágrafo único"
+  },
+  {
+   "id": "ce04-q16",
+   "sub": "reajuste x repactuação x reequilíbrio",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Durante a execução de uma obra viária, um conflito internacional imprevisível eleva de forma extraordinária o preço do asfalto, inviabilizando a execução nas condições pactuadas. O instrumento adequado para recompor o preço, pela Lei 14.133/2021, é o",
+   "alternativas": [
+    "reajuste em sentido estrito pelo índice do contrato.",
+    "restabelecimento do equilíbrio econômico-financeiro.",
+    "repactuação por demonstração analítica de custos.",
+    "acréscimo quantitativo unilateral de até 25%.",
+    "apostilamento da variação do custo do insumo."
+   ],
+   "correta": 1,
+   "explicacao": "1) Fatos imprevisíveis, ou previsíveis de consequências incalculáveis, força maior, caso fortuito e fato do príncipe autorizam alterar o contrato por acordo para restabelecer o equilíbrio econômico-financeiro inicial, respeitada a repartição de riscos do contrato (Lei 14.133/2021, art. 124, II, d).<br>2) O reajuste em sentido estrito é a correção periódica por índice, com data-base vinculada ao orçamento (art. 92, §3º): repõe inflação ordinária, não choque extraordinário.<br>3) A repactuação vale para serviços contínuos com dedicação exclusiva ou predominância de mão de obra (arts. 6º, LIX, e 135), não para obra.<br>4) Acréscimo de 25% muda a quantidade do objeto, não o preço.<br>5) Apostilamento é o simples registro de reajuste previsto, não recompõe desequilíbrio.<br>Discriminador: imprevisível e extraordinário = reequilíbrio.",
+   "fonte": "Lei 14.133/2021, arts. 92, §3º, 124, II, d, e 135"
+  },
+  {
+   "id": "ce04-q17",
+   "sub": "sanções administrativas",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Pela Lei 14.133/2021, os prazos das sanções de impedimento de licitar e contratar e de declaração de inidoneidade para licitar ou contratar são, respectivamente,",
+   "alternativas": [
+    "até 2 anos; de 2 a 5 anos.",
+    "até 3 anos; de 3 a 6 anos.",
+    "até 5 anos; de 5 a 10 anos.",
+    "até 3 anos; de 6 a 10 anos.",
+    "até 1 ano; de 1 a 3 anos."
+   ],
+   "correta": 1,
+   "explicacao": "Lei 14.133/2021, art. 156:<br>• §4º, impedimento de licitar e contratar: prazo máximo de 3 anos, no âmbito da Administração do ente federativo que aplicou a sanção;<br>• §5º, declaração de inidoneidade: de 3 a 6 anos, impedindo licitar e contratar com todos os entes federativos;<br>• §3º, multa: de 0,5% a 30% do valor do contrato.<br>Mnemônico: impedimento termina onde a inidoneidade começa (3 anos), e a inidoneidade vai até o dobro (6). Distratores: 2 anos lembra a suspensão da Lei 8.666/1993 (art. 87, III) e 5 anos, o impedimento da antiga lei do pregão (Lei 10.520/2002, art. 7º); 5 a 10 anos mistura com prazos de contratos contínuos (art. 106 e 107); 1 a 3 anos encurta os limites.",
+   "fonte": "Lei 14.133/2021, art. 156, §§3º a 5º"
+  },
+  {
+   "id": "ce04-q18",
+   "sub": "prazo e prorrogação do contrato",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Um contrato de construção de escola, de escopo predefinido, tinha vigência de 12 meses, e a obra não foi concluída nesse período. Pela Lei 14.133/2021, a vigência",
+   "alternativas": [
+    "termina, exigindo nova licitação do saldo da obra.",
+    "só se estende por aditivo limitado a 25% do prazo.",
+    "pode ser estendida até 5 anos, como serviço contínuo.",
+    "converte-se em contratação emergencial de 1 ano.",
+    "é prorrogada automaticamente até concluir o objeto."
+   ],
+   "correta": 4,
+   "explicacao": "1) Lei 14.133/2021, art. 111: na contratação que prever a conclusão de escopo predefinido, o prazo de vigência é automaticamente prorrogado quando o objeto não é concluído no período firmado no contrato.<br>2) Parágrafo único: se a não conclusão decorrer de culpa do contratado, ele é constituído em mora e fica sujeito às sanções, podendo a Administração optar pela extinção do contrato.<br>Distratores: \"termina\" é o que acontecia na prática da Lei 8.666/1993 quando a vigência expirava, problema que o art. 111 resolveu; 25% é limite de valor de aditivo, não de prazo; 5 anos é regra de serviços e fornecimentos contínuos (art. 106), não de obra de escopo; contratação emergencial é hipótese de dispensa, sem relação.",
+   "fonte": "Lei 14.133/2021, art. 111"
+  },
+  {
+   "id": "ce04-q19",
+   "sub": "ART e responsabilidade técnica",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Pela Lei 6.496/1977, todo contrato, escrito ou verbal, para execução de obra ou prestação de serviço de engenharia fica sujeito à",
+   "alternativas": [
+    "Anotação de Responsabilidade Técnica.",
+    "Certidão de Acervo Técnico.",
+    "matrícula da obra no INSS.",
+    "aprovação prévia do projeto pelo CREA.",
+    "emissão do alvará de construção."
+   ],
+   "correta": 0,
+   "explicacao": "Lei 6.496/1977:<br>• art. 1º: todo contrato, escrito ou verbal, para execução de obras ou prestação de serviços de engenharia, arquitetura e agronomia fica sujeito à Anotação de Responsabilidade Técnica (ART);<br>• art. 2º: a ART define, para os efeitos legais, os responsáveis técnicos pelo empreendimento.<br>Distratores: a Certidão de Acervo Técnico é emitida depois, a partir das ARTs registradas, para comprovar experiência; matrícula da obra é obrigação previdenciária; o CREA não aprova projetos; o alvará é ato da prefeitura. Para arquitetos, o documento equivalente é o RRT, no CAU.",
+   "fonte": "Lei 6.496/1977, arts. 1º e 2º"
+  },
+  {
+   "id": "ce04-q20",
+   "sub": "parecer técnico x laudo",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A procuradoria pediu ao engenheiro da prefeitura uma opinião técnica fundamentada sobre a viabilidade de um pedido de aditivo, sem investigação de campo. O documento adequado é o",
+   "alternativas": [
+    "laudo pericial.",
+    "termo de vistoria.",
+    "parecer técnico.",
+    "termo de recebimento.",
+    "boletim de medição."
+   ],
+   "correta": 2,
+   "explicacao": "Conceitos usados em engenharia diagnóstica (NBR 13752 e glossário do IBAPE):<br>• Vistoria: constatação de um fato no local, descrevendo o que se vê, sem investigar causas.<br>• Perícia: atividade técnica que apura causas e circunstâncias; seu documento é o laudo, que relata e conclui.<br>• Parecer técnico: opinião fundamentada de especialista sobre uma questão, sem necessidade de perícia.<br>Aqui não há ida a campo nem apuração de causa: pede-se uma opinião, portanto parecer técnico. Um parecer bem estruturado traz identificação do assunto, histórico, análise com fundamentos (contrato, lei, norma) e conclusão. Distratores: o laudo pressupõe perícia; o termo de vistoria registra constatação no local; o termo de recebimento e o boletim de medição são documentos de execução contratual.",
+   "fonte": "ABNT NBR 13752 (conceitos); glossário IBAPE"
+  },
+  {
+   "id": "ce04-q21",
+   "sub": "depreciação em laudo de avaliação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em laudo de avaliação de um prédio administrativo bem conservado, o engenheiro registrou perda de valor porque a planta e as instalações ficaram inadequadas ao uso atual. Essa perda é denominada depreciação",
+   "alternativas": [
+    "física.",
+    "por deterioração.",
+    "por idade aparente.",
+    "funcional.",
+    "por vício construtivo."
+   ],
+   "correta": 3,
+   "explicacao": "Em avaliação de imóveis (NBR 14653), distinguem-se:<br>• depreciação física: perda de valor por desgaste e deterioração dos materiais com o uso e o tempo;<br>• depreciação funcional: perda de valor por inadequação ou obsolescência do bem (projeto, layout, instalações superadas), mesmo bem conservado.<br>O enunciado diz que o prédio está \"bem conservado\": descarta desgaste. A perda vem de inadequação ao uso, logo é funcional.<br>Distratores: física e por deterioração descrevem desgaste material; idade aparente é um parâmetro usado para estimar a depreciação física, não um tipo; vício construtivo é falha de execução, tema de patologia, não de obsolescência.",
+   "fonte": "ABNT NBR 14653 (conceitos de depreciação)"
+  },
+  {
+   "id": "ce04-q22",
+   "sub": "ferramentas da qualidade",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Para investigar infiltrações recorrentes em obras, a fiscalização organizou as causas prováveis em categorias como mão de obra, material, método, máquina, meio ambiente e medida. A ferramenta da qualidade utilizada é o",
+   "alternativas": [
+    "diagrama de Ishikawa.",
+    "gráfico de Pareto.",
+    "plano de ação 5W2H.",
+    "fluxograma do processo.",
+    "programa 5S."
+   ],
+   "correta": 0,
+   "explicacao": "O diagrama de Ishikawa (causa e efeito, ou espinha de peixe) organiza as causas possíveis de um problema em famílias, os chamados 6M: mão de obra, material, método, máquina, meio ambiente e medida.<br>As outras ferramentas têm finalidades diferentes:<br>• gráfico de Pareto: ordena problemas por frequência ou custo para mostrar que poucas causas respondem pela maior parte dos efeitos;<br>• 5W2H: plano de ação (o quê, por quê, onde, quando, quem, como, quanto custa);<br>• fluxograma: representa a sequência das etapas de um processo;<br>• 5S: programa de organização e limpeza do ambiente (utilização, ordenação, limpeza, saúde, autodisciplina).<br>O distrator mais comum é Pareto, também usado em análise de problemas, mas ele prioriza causas já conhecidas, não as classifica por categoria.",
+   "fonte": "Ferramentas da qualidade (conceito consagrado)"
+  },
+  {
+   "id": "ce04-q23",
+   "sub": "ciclo PDCA",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No sistema de gestão da qualidade de uma construtora, baseado no ciclo PDCA, a etapa em que se comparam os resultados das inspeções de serviço com as metas e os padrões definidos é a de",
+   "alternativas": [
+    "planejar.",
+    "executar.",
+    "agir corretivamente.",
+    "padronizar.",
+    "verificar."
+   ],
+   "correta": 4,
+   "explicacao": "O ciclo PDCA, base da abordagem de processo da ISO 9001:2015 e também da ISO 45001 (saúde e segurança do trabalho), tem quatro etapas:<br>• P (Plan, planejar): definir objetivos, metas e métodos;<br>• D (Do, executar): realizar o planejado e coletar dados;<br>• C (Check, verificar): comparar os resultados com as metas e padrões, como nas fichas de verificação de serviço;<br>• A (Act, agir): corrigir desvios e padronizar o que deu certo, reiniciando o ciclo.<br>Comparar resultado com meta é o C, verificar. Distratores: executar é quando se faz e se mede, não quando se compara; agir corretivamente vem depois da verificação; padronizar faz parte da etapa A (e do ciclo SDCA), não é etapa própria do PDCA.",
+   "fonte": "ABNT NBR ISO 9001:2015 (introdução, ciclo PDCA)"
+  },
+  {
+   "id": "ce04-q24",
+   "sub": "PBQP-H / SiAC",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Ao exigir que construtoras comprovem qualificação no SiAC do PBQP-H, a prefeitura deve saber que, no Regimento vigente desde 2021 para execução de obras, os níveis de qualificação são",
+   "alternativas": [
+    "D, C, B e A.",
+    "B e A.",
+    "bronze, prata e ouro.",
+    "I, II e III.",
+    "básico, intermediário e pleno."
+   ],
+   "correta": 1,
+   "explicacao": "O SiAC (Sistema de Avaliação da Conformidade de Empresas de Serviços e Obras), do PBQP-H, teve o regimento revisto em 2021. Para execução de obras, ficaram dois níveis: <b>B</b> (nível de entrada, com parte dos requisitos) e <b>A</b> (nível completo, alinhado à ISO 9001).<br>Distratores: D, C, B e A eram os níveis evolutivos do regimento anterior, por isso é a pegadinha mais provável para quem estudou por material antigo; bronze, prata e ouro, I, II e III e básico, intermediário e pleno são escalas usadas em outros programas e certificações, não no SiAC.<br>Lembre: o nível A do SiAC exige um sistema de gestão da qualidade completo, com controle de materiais e de serviços controlados por fichas de verificação.",
+   "fonte": "PBQP-H, Regimento Geral do SiAC (revisão de 2021)"
+  }
+ ]
+}

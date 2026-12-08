@@ -1,0 +1,554 @@
+{
+ "id": "i04",
+ "materia": "info",
+ "titulo": "PowerPoint 2016",
+ "resumo": [
+  "<b>Iniciar a apresentação</b>: <code>F5</code> começa do <b>primeiro slide não oculto</b> (normalmente o 1), não importa onde você está; <code>Shift+F5</code> começa do <b>slide atual</b>; <code>Alt+F5</code> abre o <b>Modo de Exibição do Apresentador</b>. <code>Esc</code> encerra e devolve à edição no slide em que a apresentação parou.",
+  "<b>Durante a apresentação</b>: avança com <code>Enter</code>, <code>N</code>, barra de espaços, seta para a direita ou para baixo, <code>Page Down</code>; volta com <code>P</code>, <code>Backspace</code>, seta para a esquerda ou para cima, <code>Page Up</code>; número + <code>Enter</code> vai direto ao slide; <code>B</code> ou ponto = tela preta; <code>W</code> ou vírgula = tela branca; <code>H</code> = próximo slide oculto; <code>F1</code> = lista de atalhos.",
+  "<b>Slide oculto</b> (Apresentação de Slides &gt; Ocultar Slide) é pulado na apresentação, mas continua no arquivo e aparece na edição.",
+  "<b>Botões de ação</b>: Inserir &gt; Formas &gt; Botões de Ação; a caixa Configurar Ação tem as abas <b>Clicar com o Mouse</b> e <b>Passar o Mouse</b>. <b>Último slide exibido</b> volta ao slide visto imediatamente antes, não ao último da apresentação.",
+  "<b>Slide Mestre</b> (Exibir &gt; Slide Mestre): o que você coloca nele, como o brasão da prefeitura, aparece em todos os slides baseados nele, fazendo uma vez só. Há também Folheto Mestre e Anotações Mestras.",
+  "<b>Transição</b> = efeito na <b>troca de slide</b> (guia Transições: efeito, som, duração, Aplicar a Todos, avançar ao clicar ou após um tempo). <b>Animação</b> = efeito em um <b>objeto</b> (guia Animações: entrada, ênfase, saída, trajetória; Iniciar Ao Clicar, Com o Anterior ou Após o Anterior).",
+  "<b>Criar e editar</b>: <code>Ctrl+M</code> novo slide; <code>Ctrl+D</code> duplica o selecionado; <code>Ctrl+K</code> hiperlink; <code>Shift+F9</code> linhas de grade; <code>Alt+F9</code> guias. Régua, Linhas de Grade e Guias ficam em Exibir &gt; Mostrar.",
+  "<b>Inserir</b>: arquivo de imagem (mesmo um gráfico salvo em PNG) entra por <b>Imagens</b>; Número do Slide, Data e Hora e Cabeçalho e Rodapé abrem a mesma caixa (Aplicar = só neste slide; Aplicar a Todos). Gráfico de <b>colunas</b> = barras em pé; de <b>barras</b> = deitadas.",
+  "<b>Arquivos</b>: <code>.pptx</code> apresentação; <code>.pptm</code> com macros; <code>.potx</code> modelo; <code>.ppsx</code> abre <b>direto na apresentação</b>; exporta para <code>.pdf</code> e vídeo <code>.mp4</code>.",
+  "<b>Modos de exibição</b> (Exibir): Normal, Estrutura de Tópicos (só texto), Classificação de Slides (miniaturas para reordenar), Anotações, Modo de Exibição de Leitura. As <b>anotações do orador</b> aparecem para quem apresenta, não para a plateia."
+ ],
+ "normas": [],
+ "licoes": [
+  {
+   "id": "i04-l1",
+   "titulo": "Qual slide aparece na tela?",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "F5 ou Shift+F5: onde a apresentação começa?",
+     "html": "<p>Você está editando o <b>slide 4</b>. A VUNESP pergunta qual slide aparece depois de uma tecla. Errar aqui é perder ponto fácil.</p><svg viewBox='0 0 320 120'><rect x='10' y='30' width='50' height='36' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/><rect x='70' y='30' width='50' height='36' rx='4' fill='none' stroke='currentColor' stroke-width='1.5' stroke-dasharray='4 3'/><rect x='130' y='30' width='50' height='36' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/><rect x='190' y='30' width='50' height='36' rx='4' fill='none' stroke='currentColor' stroke-width='3'/><rect x='250' y='30' width='50' height='36' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='35' y='53' text-anchor='middle' font-size='14' fill='currentColor'>1</text><text x='95' y='53' text-anchor='middle' font-size='12' fill='currentColor'>2 oculto</text><text x='155' y='53' text-anchor='middle' font-size='14' fill='currentColor'>3</text><text x='215' y='53' text-anchor='middle' font-size='14' fill='currentColor'>4</text><text x='275' y='53' text-anchor='middle' font-size='14' fill='currentColor'>5</text><text x='35' y='20' text-anchor='middle' font-size='12' fill='currentColor'>F5</text><text x='215' y='20' text-anchor='middle' font-size='12' fill='currentColor'>Shift+F5</text><text x='215' y='88' text-anchor='middle' font-size='12' fill='currentColor'>você está aqui</text><text x='95' y='88' text-anchor='middle' font-size='12' fill='currentColor'>pulado</text></svg><table><tbody><tr><td><code>F5</code></td><td>do primeiro slide não oculto</td></tr><tr><td><code>Shift+F5</code></td><td>do slide atual</td></tr><tr><td><code>Esc</code></td><td>sai e volta à edição no slide em que parou</td></tr></tbody></table><div class='callout'>Slide oculto é pulado na apresentação, mas não é apagado.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Apresentação com 6 slides; o slide 5 está oculto. Você edita o slide 3, pressiona Shift+F5 e depois Enter duas vezes. Qual slide está na tela?",
+     "alternativas": [
+      "Slide 5",
+      "Slide 6",
+      "Slide 2",
+      "Slide 3"
+     ],
+     "correta": 1,
+     "explicacao": "Shift+F5 começa do slide atual, o 3. O primeiro Enter leva ao 4. O segundo pularia para o 5, mas ele está oculto, então aparece o 6. Quem esquece o oculto marca 5; quem pensa que Shift+F5 começa do primeiro slide chega ao 3."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Teclas durante a apresentação",
+     "html": "<table><thead><tr><th>Tecla</th><th>Efeito</th></tr></thead><tbody><tr><td><code>Enter</code>, <code>N</code>, espaço, seta → ou ↓, <code>Page Down</code></td><td>avança</td></tr><tr><td><code>P</code>, <code>Backspace</code>, seta ← ou ↑, <code>Page Up</code></td><td>volta</td></tr><tr><td>número + <code>Enter</code></td><td>vai direto ao slide</td></tr><tr><td><code>B</code> ou ponto</td><td>tela <b>preta</b></td></tr><tr><td><code>W</code> ou vírgula</td><td>tela <b>branca</b></td></tr><tr><td><code>H</code></td><td>mostra o próximo slide oculto</td></tr><tr><td><code>Esc</code></td><td>encerra</td></tr><tr><td><code>F1</code></td><td>lista de atalhos</td></tr></tbody></table><p><code>Alt+F5</code> abre o <b>Modo do Apresentador</b>: você vê as anotações e o próximo slide; a plateia só vê o slide.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "No meio da apresentação, você quer deixar a tela toda preta enquanto responde a uma pergunta, sem sair da apresentação. Qual tecla usar?",
+     "alternativas": [
+      "Esc",
+      "W ou vírgula",
+      "B ou ponto",
+      "H"
+     ],
+     "correta": 2,
+     "explicacao": "B, ou o ponto, alterna para tela preta; a mesma tecla volta ao slide. W, ou a vírgula, deixa a tela branca. Esc encerra a apresentação, e H mostra o próximo slide oculto."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Último slide exibido não é o último slide",
+     "html": "<p>Botões de ação: <b>Inserir &gt; Formas &gt; Botões de Ação</b>. Ao desenhar, abre a caixa <b>Configurar Ação</b>, com as abas <b>Clicar com o Mouse</b> e <b>Passar o Mouse</b>.</p><svg viewBox='0 0 320 110'><rect x='10' y='40' width='50' height='34' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/><rect x='135' y='40' width='50' height='34' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/><rect x='260' y='40' width='50' height='34' rx='4' fill='none' stroke='currentColor' stroke-width='3'/><text x='35' y='62' text-anchor='middle' font-size='13' fill='currentColor'>2</text><text x='160' y='62' text-anchor='middle' font-size='13' fill='currentColor'>7</text><text x='285' y='62' text-anchor='middle' font-size='13' fill='currentColor'>10</text><path d='M60 50 Q98 20 135 50' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='98' y='22' text-anchor='middle' font-size='11' fill='currentColor'>link</text><path d='M135 66 Q98 98 60 66' fill='none' stroke='currentColor' stroke-width='1.5' stroke-dasharray='4 3'/><text x='98' y='104' text-anchor='middle' font-size='11' fill='currentColor'>último exibido</text><text x='285' y='30' text-anchor='middle' font-size='11' fill='currentColor'>último slide</text></svg><p>Hiperlink para: próximo, anterior, primeiro, último, <b>último slide exibido</b>, encerrar apresentação, um slide, URL, outro arquivo.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Apresentação de 10 slides. No slide 3, você clica num hiperlink que leva ao slide 8. No slide 8, clica num botão de ação configurado como Último Slide Exibido. Qual slide aparece?",
+     "alternativas": [
+      "Slide 10",
+      "Slide 7",
+      "Slide 1",
+      "Slide 3"
+     ],
+     "correta": 3,
+     "explicacao": "Último Slide Exibido volta ao slide visto imediatamente antes, o 3. Slide 10 seria a ação Último Slide; slide 7 seria Slide Anterior; slide 1 seria Primeiro Slide."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra",
+     "html": "<ul><li>Sequência narrada: slide atual + oculto + F5 ou Shift+F5 + Enter + Esc. Desenhe a fila de slides de cabeça e risque o oculto.</li><li><code>F5</code> ignora onde você está: começa do primeiro slide não oculto.</li><li>Depois do <code>Esc</code>, a edição volta no slide em que a apresentação parou.</li><li>Distrator preferido: ler <b>Último Slide Exibido</b> como \"último slide da apresentação\".</li><li>Arquivo <code>.ppsx</code> abre direto no modo de apresentação.</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "i04-l2",
+   "titulo": "Slide Mestre, animação x transição e as guias",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Brasão em 40 slides, colocando uma vez só",
+     "html": "<p>A prefeitura quer o brasão em todos os slides do relatório da obra. Colar em cada um é trabalho dobrado. O caminho é <b>Exibir &gt; Slide Mestre</b>.</p><svg viewBox='0 0 320 120'><rect x='110' y='6' width='100' height='34' rx='4' fill='none' stroke='currentColor' stroke-width='3'/><text x='160' y='28' text-anchor='middle' font-size='13' fill='currentColor'>Slide Mestre</text><line x1='160' y1='40' x2='60' y2='70' stroke='currentColor' stroke-width='1.5'/><line x1='160' y1='40' x2='160' y2='70' stroke='currentColor' stroke-width='1.5'/><line x1='160' y1='40' x2='260' y2='70' stroke='currentColor' stroke-width='1.5'/><rect x='20' y='70' width='80' height='30' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/><rect x='120' y='70' width='80' height='30' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/><rect x='220' y='70' width='80' height='30' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='60' y='90' text-anchor='middle' font-size='12' fill='currentColor'>layout título</text><text x='160' y='90' text-anchor='middle' font-size='12' fill='currentColor'>layout conteúdo</text><text x='260' y='90' text-anchor='middle' font-size='12' fill='currentColor'>outros layouts</text><text x='160' y='116' text-anchor='middle' font-size='11' fill='currentColor'>todos os slides herdam do mestre</text></svg><p>Também existem <b>Folheto Mestre</b> e <b>Anotações Mestras</b>, para o que se imprime.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um engenheiro quer o logotipo da prefeitura em todos os slides, inserindo-o uma única vez. Qual caminho usar no PowerPoint 2016?",
+     "alternativas": [
+      "Inserir > Cabeçalho e Rodapé",
+      "Exibir > Slide Mestre",
+      "Design > Variantes",
+      "Inserir a imagem no primeiro slide"
+     ],
+     "correta": 1,
+     "explicacao": "O que entra no Slide Mestre aparece em todos os slides baseados nele. Cabeçalho e Rodapé trata de data, número e texto de rodapé, não de imagem. Variantes trocam cores e fontes do tema. A imagem no primeiro slide fica só nele."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Animação mexe no objeto; transição troca o slide",
+     "html": "<table><thead><tr><th></th><th>Transição</th><th>Animação</th></tr></thead><tbody><tr><td>Age em</td><td>troca de slide</td><td>objeto no slide</td></tr><tr><td>Guia</td><td>Transições</td><td>Animações</td></tr><tr><td>Ajustes</td><td>som, duração, Aplicar a Todos, avançar ao clicar ou após um tempo</td><td>entrada, ênfase, saída, trajetória; duração e atraso</td></tr></tbody></table><p>Iniciar da animação: <b>Ao Clicar</b>, <b>Com o Anterior</b> ou <b>Após o Anterior</b>.</p><div class='callout'>Duas animações na mesma forma: use <b>Adicionar Animação</b>. Escolher outro efeito na galeria troca o efeito atual.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Você quer que uma foto da obra entre voando no slide e que a passagem para o slide seguinte seja em cortina. Esses efeitos são, respectivamente:",
+     "alternativas": [
+      "transição e animação",
+      "animação e animação",
+      "animação e transição",
+      "transição e transição"
+     ],
+     "correta": 2,
+     "explicacao": "A foto é um objeto dentro do slide: o efeito nela é animação de entrada. A cortina acontece na troca de slide: é transição. A inversão na ordem do \"respectivamente\" é a pegadinha clássica."
+    },
+    {
+     "t": "conceito",
+     "titulo": "O que fica em cada guia",
+     "html": "<table><thead><tr><th>Guia</th><th>O que a banca pede</th></tr></thead><tbody><tr><td>Página Inicial</td><td>Novo Slide, Layout, Seção, Fonte, Organizar</td></tr><tr><td>Inserir</td><td>Imagens, Formas (botões de ação), SmartArt, Gráfico, Tabela, Caixa de Texto, Cabeçalho e Rodapé, Número do Slide, Vídeo, Áudio</td></tr><tr><td>Design</td><td>Temas, Variantes, Tamanho do Slide</td></tr><tr><td>Apresentação de Slides</td><td>Do Começo, Ocultar Slide, Testar Intervalos, Modo do Apresentador</td></tr><tr><td>Revisão</td><td>Ortografia, Comentários</td></tr><tr><td>Exibir</td><td>modos de exibição, Slide Mestre, Régua, Linhas de Grade, Guias</td></tr></tbody></table>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Modos de exibição e arquivos",
+     "html": "<table><tbody><tr><td>Normal</td><td>edição, com painel de anotações embaixo</td></tr><tr><td>Estrutura de Tópicos</td><td>só o texto dos slides</td></tr><tr><td>Classificação de Slides</td><td>miniaturas para reordenar</td></tr><tr><td>Anotações</td><td>slide em cima, anotações embaixo</td></tr><tr><td>Leitura</td><td>apresentação dentro da janela</td></tr></tbody></table><table><tbody><tr><td><code>.pptx</code></td><td>apresentação</td></tr><tr><td><code>.ppsx</code></td><td>abre direto na apresentação</td></tr><tr><td><code>.potx</code></td><td>modelo</td></tr><tr><td><code>.pptm</code></td><td>com macros</td></tr></tbody></table>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um gráfico de custos da obra foi salvo como arquivo PNG. Para colocá-lo no slide, qual comando da guia Inserir usar?",
+     "alternativas": [
+      "Gráfico",
+      "SmartArt",
+      "Imagens",
+      "Objeto"
+     ],
+     "correta": 2,
+     "explicacao": "Um PNG é arquivo de imagem, mesmo que mostre um gráfico: entra por Inserir > Imagens. O botão Gráfico cria um gráfico novo a partir de dados; SmartArt é diagrama de texto; Objeto insere arquivo de outro programa incorporado."
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar",
+     "html": "<ul><li><code>F5</code> do início; <code>Shift+F5</code> do atual; <code>Alt+F5</code> apresentador; <code>Esc</code> sai.</li><li><b>Último slide exibido</b> = o visto antes.</li><li>Logo em todos os slides = <b>Slide Mestre</b> (Exibir).</li><li>Objeto = <b>animação</b>; troca de slide = <b>transição</b>.</li><li><code>Ctrl+M</code> novo slide; <code>Ctrl+D</code> duplica.</li><li>Colunas = em pé; barras = deitadas.</li><li><code>.ppsx</code> abre já apresentando.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "i04-f1",
+   "frente": "No PowerPoint 2016, o que faz <code>F5</code>?",
+   "verso": "Inicia a apresentação do primeiro slide não oculto (normalmente o slide 1), não importa em qual slide você está."
+  },
+  {
+   "id": "i04-f2",
+   "frente": "O que faz <code>Shift+F5</code>?",
+   "verso": "Inicia a apresentação a partir do slide atual."
+  },
+  {
+   "id": "i04-f3",
+   "frente": "Qual atalho abre o Modo de Exibição do Apresentador?",
+   "verso": "<code>Alt+F5</code>. Quem apresenta vê anotações e próximo slide; a plateia vê só o slide."
+  },
+  {
+   "id": "i04-f4",
+   "frente": "O que acontece ao pressionar <code>Esc</code> durante a apresentação?",
+   "verso": "Encerra a apresentação e volta à edição no slide em que ela parou."
+  },
+  {
+   "id": "i04-f5",
+   "frente": "Qual tecla deixa a tela preta durante a apresentação?",
+   "verso": "<code>B</code> ou ponto. A mesma tecla volta ao slide."
+  },
+  {
+   "id": "i04-f6",
+   "frente": "Qual tecla deixa a tela branca durante a apresentação?",
+   "verso": "<code>W</code> ou vírgula."
+  },
+  {
+   "id": "i04-f7",
+   "frente": "Como ir direto ao slide 7 durante a apresentação?",
+   "verso": "Digitar 7 e pressionar <code>Enter</code>."
+  },
+  {
+   "id": "i04-f8",
+   "frente": "O que acontece com um slide oculto?",
+   "verso": "É pulado na apresentação, mas continua no arquivo e na edição. Fica em Apresentação de Slides &gt; Ocultar Slide."
+  },
+  {
+   "id": "i04-f9",
+   "frente": "Botão de ação \"Último Slide Exibido\" vai para onde?",
+   "verso": "Para o slide visto imediatamente antes, não para o último slide da apresentação."
+  },
+  {
+   "id": "i04-f10",
+   "frente": "Onde ficam os botões de ação?",
+   "verso": "Inserir &gt; Formas, seção Botões de Ação. Ao desenhar, abre a caixa Configurar Ação (Clicar com o Mouse / Passar o Mouse)."
+  },
+  {
+   "id": "i04-f11",
+   "frente": "Atalho para novo slide?",
+   "verso": "<code>Ctrl+M</code>."
+  },
+  {
+   "id": "i04-f12",
+   "frente": "O que faz <code>Ctrl+D</code> no PowerPoint?",
+   "verso": "Duplica o selecionado: o objeto ou, com a miniatura selecionada, o slide (a cópia entra logo abaixo)."
+  },
+  {
+   "id": "i04-f13",
+   "frente": "Como pôr o logotipo em todos os slides inserindo uma vez só?",
+   "verso": "Exibir &gt; Slide Mestre: o que está no mestre aparece em todos os slides baseados nele."
+  },
+  {
+   "id": "i04-f14",
+   "frente": "Diferença entre transição e animação?",
+   "verso": "Transição: efeito na troca de slide (guia Transições). Animação: efeito num objeto dentro do slide (guia Animações)."
+  },
+  {
+   "id": "i04-f15",
+   "frente": "Quais os quatro tipos de efeito de animação?",
+   "verso": "Entrada, ênfase, saída e trajetória de animação."
+  },
+  {
+   "id": "i04-f16",
+   "frente": "Quais as opções de Iniciar de uma animação?",
+   "verso": "Ao Clicar, Com o Anterior e Após o Anterior."
+  },
+  {
+   "id": "i04-f17",
+   "frente": "Como dar duas animações à mesma forma?",
+   "verso": "Animações &gt; Adicionar Animação. Escolher outro efeito na galeria troca o efeito atual."
+  },
+  {
+   "id": "i04-f18",
+   "frente": "Para que serve o Pincel de Animação?",
+   "verso": "Copia a animação de um objeto para outro (guia Animações, grupo Animação Avançada)."
+  },
+  {
+   "id": "i04-f19",
+   "frente": "Qual extensão abre direto no modo de apresentação?",
+   "verso": "<code>.ppsx</code>. Já <code>.pptx</code> abre para edição, <code>.potx</code> é modelo e <code>.pptm</code> tem macros."
+  },
+  {
+   "id": "i04-f20",
+   "frente": "Atalhos de linhas de grade e de guias?",
+   "verso": "<code>Shift+F9</code> linhas de grade; <code>Alt+F9</code> guias. Também em Exibir &gt; Mostrar, junto com a Régua."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "i04-q1",
+   "sub": "F5 e slide oculto",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-PowerPoint 2016, em sua configuração padrão, uma apresentação tem 7 slides, e os slides 2 e 5 estão ocultos. Um engenheiro está editando o slide 4, pressiona F5 e, em seguida, pressiona Enter duas vezes. O slide exibido na tela será o",
+   "alternativas": [
+    "slide 3.",
+    "slide 4.",
+    "slide 6.",
+    "slide 7.",
+    "slide 1."
+   ],
+   "correta": 1,
+   "explicacao": "1) <code>F5</code> inicia a apresentação <b>do começo</b>, não importa qual slide estava sendo editado: aparece o slide 1. 2) O primeiro Enter avançaria para o slide 2, mas ele está oculto e é pulado: aparece o slide 3. 3) O segundo Enter leva ao slide 4. Resposta: slide 4. Erros que levam aos distratores: quem esquece que o slide 2 está oculto anda 1 → 2 → 3 e marca slide 3; quem confunde <code>F5</code> com <code>Shift+F5</code> (do slide atual) começa no 4, pula o 5 oculto e chega a 6 e depois 7, marcando slide 7; quem faz isso e ainda esquece o oculto conta 4 → 5 → 6 e marca slide 6; quem acha que Enter não avança slide durante a apresentação fica no slide 1. Enter, N, barra de espaços, Page Down e seta para a direita avançam.",
+   "fonte": "Microsoft Support, Usar atalhos de teclado para veicular apresentações do PowerPoint"
+  },
+  {
+   "id": "i04-q2",
+   "sub": "botão de ação Último Slide Exibido",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "No MS-PowerPoint 2016, em sua configuração padrão, uma apresentação tem 10 slides, nenhum oculto. No slide 3 há um botão de ação com hiperlink para o slide 8; no slide 8 há um botão de ação configurado com \"Hiperlink para: Último slide exibido\". Um usuário pressiona F5, avança até o slide 3, clica no botão e, já no slide 8, clica no outro botão. O slide exibido será o",
+   "alternativas": [
+    "slide 10.",
+    "slide 7.",
+    "slide 1.",
+    "slide 3.",
+    "slide 9."
+   ],
+   "correta": 3,
+   "explicacao": "Sequência: F5 abre o slide 1; o usuário avança até o 3; o botão do slide 3 leva direto ao 8. No slide 8, a ação <b>Último slide exibido</b> volta ao slide que foi visto <b>imediatamente antes</b>, ou seja, o último visitado: o slide 3. Por que os distratores atraem: slide 10 é de quem lê \"último slide exibido\" como \"último slide da apresentação\" (essa é outra ação, <b>Último slide</b>); slide 7 é de quem confunde com <b>Slide anterior</b>, que segue a ordem numérica; slide 1 é de quem confunde com <b>Primeiro slide</b>; slide 9 é de quem pensa em <b>Próximo slide</b>. Botões de ação ficam em Inserir &gt; Formas &gt; Botões de Ação; ao desenhar, abre a caixa Configurar Ação, com as abas Clicar com o Mouse e Passar o Mouse.",
+   "fonte": "Microsoft Support, Adicionar comandos à sua apresentação com botões de ação; Microsoft Learn, PpActionType (ppActionLastSlideViewed)"
+  },
+  {
+   "id": "i04-q3",
+   "sub": "Slide Mestre",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Usando o MS-PowerPoint 2016, em sua configuração padrão, um servidor público precisa que o brasão da prefeitura apareça em todos os 40 slides de uma apresentação, inserindo a imagem uma única vez. Para isso, ele deve usar",
+   "alternativas": [
+    "Exibir &gt; Slide Mestre.",
+    "Exibir &gt; Folheto Mestre.",
+    "Inserir &gt; Cabeçalho e Rodapé.",
+    "Exibir &gt; Anotações Mestras.",
+    "a imagem inserida no primeiro slide."
+   ],
+   "correta": 0,
+   "explicacao": "O <b>Slide Mestre</b> (guia Exibir, grupo Modos de Exibição Mestres) é o slide do topo da hierarquia: tudo o que se coloca nele, como logotipo, fontes e cores, aparece em todos os slides baseados nele. Inserindo o brasão ali uma vez, os 40 slides o exibem. Os distratores: <b>Folheto Mestre</b> controla a página impressa de folhetos, não os slides; <b>Anotações Mestras</b> controla a página de anotações; <b>Cabeçalho e Rodapé</b> cuida de data, número do slide e texto de rodapé, não de imagem; e a imagem inserida no primeiro slide fica só nele, porque o primeiro slide não é o mestre (pegadinha clássica de \"Slide Mestre x primeiro slide\").",
+   "fonte": "Microsoft Support, What is a slide master?"
+  },
+  {
+   "id": "i04-q4",
+   "sub": "animação x transição",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No MS-PowerPoint 2016, em sua configuração padrão, um engenheiro quer que a foto de uma fachada entre no slide com um efeito de giro e que a passagem desse slide para o seguinte seja feita com o efeito de transição Cortinas. Ele deve usar, correta e respectivamente, as guias",
+   "alternativas": [
+    "Transições e Animações.",
+    "Animações e Design.",
+    "Animações e Transições.",
+    "Design e Transições.",
+    "Inserir e Animações."
+   ],
+   "correta": 2,
+   "explicacao": "Regra: <b>animação</b> é efeito aplicado a um <b>objeto</b> dentro do slide (imagem, forma, texto); <b>transição</b> é o efeito na <b>troca de um slide para outro</b>. A foto entrando girando é animação de entrada (guia Animações); a passagem para o próximo slide com Cortinas é transição (guia Transições). Logo: Animações e Transições, nessa ordem. Distratores: inverter a ordem (Transições e Animações) é o erro mais comum, porque o enunciado pede \"respectivamente\"; Design trata de tema, variantes, tamanho do slide e plano de fundo, sem efeitos de movimento; Inserir coloca o objeto no slide, mas não o anima."
+  },
+  {
+   "id": "i04-q5",
+   "sub": "Adicionar Animação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-PowerPoint 2016, em sua configuração padrão, uma imagem já tem a animação de entrada Surgir. O usuário quer que, depois de entrar, ela também saia com Esmaecer, mantendo a entrada. Com a imagem selecionada, ele deve escolher Esmaecer (saída) em",
+   "alternativas": [
+    "Animações &gt; galeria Animação.",
+    "Transições &gt; galeria de efeitos.",
+    "Animações &gt; Pincel de Animação.",
+    "Animações &gt; Opções de Efeito.",
+    "Animações &gt; Adicionar Animação."
+   ],
+   "correta": 4,
+   "explicacao": "Um mesmo objeto pode ter várias animações (por exemplo, entrada e saída), executadas em sequência. Para <b>somar</b> um efeito ao que já existe, usa-se <b>Adicionar Animação</b> (guia Animações, grupo Animação Avançada). Distratores: escolher Esmaecer direto na <b>galeria Animação</b> <b>substitui</b> o efeito atual, e a entrada Surgir seria perdida; a galeria da guia <b>Transições</b> aplica efeito à troca de slide, não ao objeto; o <b>Pincel de Animação</b> copia as animações de um objeto para outro; <b>Opções de Efeito</b> só ajusta o efeito já aplicado (direção, sequência), sem criar um novo. Depois de adicionar, o Painel de Animação mostra as duas animações na ordem em que ocorrem.",
+   "fonte": "Microsoft Support, Animate text or objects"
+  },
+  {
+   "id": "i04-q6",
+   "sub": "iniciar animação (Com o Anterior / Após o Anterior)",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "No MS-PowerPoint 2016, em sua configuração padrão, um slide tem três caixas com animação de entrada, nesta ordem no Painel de Animação: caixa A com Iniciar \"Ao Clicar\", caixa B com \"Com o Anterior\" e caixa C com \"Após o Anterior\". Durante a apresentação, ao dar o primeiro clique nesse slide,",
+   "alternativas": [
+    "A e B entram juntas; ao fim delas, C entra sem novo clique.",
+    "só A entra; B e C aguardam, cada uma, um novo clique.",
+    "A e B entram juntas; C só entra depois de um novo clique.",
+    "A entra; quando termina, B entra e, em seguida, C.",
+    "as três caixas entram ao mesmo tempo, sem intervalo."
+   ],
+   "correta": 0,
+   "explicacao": "As opções de Iniciar: <b>Ao Clicar</b> espera um clique; <b>Com o Anterior</b> começa junto com a animação anterior da lista; <b>Após o Anterior</b> começa sozinha quando a anterior termina. 1) O clique dispara A. 2) B está \"Com o Anterior\", então entra ao mesmo tempo que A. 3) C está \"Após o Anterior\", então entra automaticamente quando a entrada anterior acaba. Um único clique mostra as três caixas. Distratores: achar que toda animação precisa de clique dá \"só A entra\"; achar que \"Após o Anterior\" exige clique dá \"C só entra depois de um novo clique\"; trocar \"Com\" por \"Após\" dá a sequência A, depois B, depois C; trocar \"Após\" por \"Com\" dá as três ao mesmo tempo.",
+   "fonte": "Microsoft Support, Animate text or objects"
+  },
+  {
+   "id": "i04-q7",
+   "sub": "Modo do Apresentador e anotações",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-PowerPoint 2016, em sua configuração padrão, um engenheiro vai apresentar um projeto com o notebook ligado a um projetor. Ele quer ver as anotações do orador e o próximo slide no notebook, enquanto a plateia vê só o slide. Ele deve usar",
+   "alternativas": [
+    "o Modo de Exibição de Leitura, na guia Exibir.",
+    "o Modo de Exibição do Apresentador.",
+    "o modo de exibição Anotações, na guia Exibir.",
+    "as Anotações Mestras, na guia Exibir.",
+    "a Apresentação de Slides Personalizada."
+   ],
+   "correta": 1,
+   "explicacao": "O <b>Modo de Exibição do Apresentador</b> (guia Apresentação de Slides, caixa \"Usar Modo de Exibição do Apresentador\"; atalho <code>Alt+F5</code>) mostra a quem apresenta o slide atual, o próximo slide, as anotações do orador e um cronômetro, enquanto o projetor exibe apenas o slide. Distratores: o <b>Modo de Exibição de Leitura</b> mostra a apresentação numa janela, sem anotações; o modo <b>Anotações</b> serve para editar a página de anotações (slide em cima, texto embaixo), não para apresentar; <b>Anotações Mestras</b> define o layout da página de anotações impressa; a <b>Apresentação Personalizada</b> escolhe quais slides exibir, sem relação com anotações. As anotações do orador são digitadas no painel abaixo do slide, no modo Normal.",
+   "fonte": "Microsoft Support, Usar atalhos de teclado para veicular apresentações do PowerPoint"
+  },
+  {
+   "id": "i04-q8",
+   "sub": "inserir imagem",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Usando o MS-PowerPoint 2016, em sua configuração padrão, um arquiteto quer colocar num slide um gráfico de custos que está salvo no computador como arquivo PNG. Na guia Inserir, ele deve clicar em",
+   "alternativas": [
+    "Gráfico.",
+    "SmartArt.",
+    "Imagens Online.",
+    "Imagens.",
+    "Objeto."
+   ],
+   "correta": 3,
+   "explicacao": "Um arquivo PNG é uma <b>imagem</b>, mesmo que o desenho seja um gráfico. Imagem salva no computador entra por <b>Inserir &gt; Imagens</b> (grupo Imagens). Distratores: o botão <b>Gráfico</b> cria um gráfico novo a partir de dados digitados numa planilha, não abre um PNG; <b>SmartArt</b> cria diagramas de texto (listas, processos, hierarquias); <b>Imagens Online</b> busca imagens na internet, não no computador; <b>Objeto</b> incorpora um arquivo de outro programa (como uma planilha do Excel) como objeto editável. A pegadinha da banca é o nome: quem vê \"gráfico\" no enunciado tende a clicar no botão Gráfico."
+  },
+  {
+   "id": "i04-q9",
+   "sub": "Alinhar Parte Superior",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "No MS-PowerPoint 2016, em sua configuração padrão, um slide tem três retângulos em alturas e posições horizontais diferentes. O usuário seleciona os três e, em Formatar &gt; Organizar &gt; Alinhar, com \"Alinhar Objetos Selecionados\" marcado, clica em Alinhar Parte Superior. O resultado é:",
+   "alternativas": [
+    "as bordas superiores vão para a borda superior do slide.",
+    "as bordas superiores alinham-se à do retângulo que está mais abaixo.",
+    "as bordas superiores alinham-se à da forma que está mais acima.",
+    "os três ficam centralizados na vertical, sem mudar o lado.",
+    "os três ficam empilhados um sobre o outro, a partir do topo."
+   ],
+   "correta": 2,
+   "explicacao": "Com <b>Alinhar Objetos Selecionados</b>, o alinhamento usa os próprios objetos como referência. <b>Alinhar Parte Superior</b> leva a borda superior de cada forma até a borda superior da forma que está <b>mais acima</b> no slide; só a posição vertical muda, e cada forma mantém sua posição horizontal. Distratores: ir para o topo do slide seria o efeito com <b>Alinhar ao Slide</b> marcado; alinhar pela forma mais baixa é inverter a referência; centralizar na vertical é o comando <b>Alinhar ao Meio</b>; empilhar as formas não é alinhamento (alinhar nunca muda a ordem lateral das formas). Ou seja, depois do comando as três ficam lado a lado, \"penduradas\" na mesma linha do topo."
+  },
+  {
+   "id": "i04-q10",
+   "sub": "tipo de gráfico (coluna x barra)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-PowerPoint 2016, em sua configuração padrão, um engenheiro usa Inserir &gt; Gráfico para comparar o avanço de cinco obras, com cada obra representada por um retângulo deitado, que cresce da esquerda para a direita. O tipo de gráfico a escolher é",
+   "alternativas": [
+    "Colunas.",
+    "Linhas.",
+    "Área.",
+    "Pizza.",
+    "Barras."
+   ],
+   "correta": 4,
+   "explicacao": "No Office, os dois tipos de \"barrinhas\" têm nomes diferentes: <b>Colunas</b> = retângulos em pé, que crescem de baixo para cima; <b>Barras</b> = retângulos deitados, que crescem da esquerda para a direita. Como o enunciado descreve retângulos horizontais, o tipo é Barras. Distratores: <b>Colunas</b> é a troca clássica cobrada pela banca (barras verticais são colunas, não barras); <b>Linhas</b> liga pontos por segmentos, bom para evolução no tempo; <b>Área</b> é um gráfico de linhas com a região abaixo preenchida; <b>Pizza</b> mostra partes de um todo em setores de círculo. O botão Gráfico fica em Inserir, grupo Ilustrações, e abre uma planilha para digitar os dados."
+  },
+  {
+   "id": "i04-q11",
+   "sub": "transição: avançar após tempo",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-PowerPoint 2016, em sua configuração padrão, um usuário quer que todos os slides avancem sozinhos a cada 10 segundos, sem cliques. Selecionado um slide, na guia Transições, ele deve",
+   "alternativas": [
+    "marcar Após, com 00:10, e clicar em Aplicar a Todos.",
+    "definir Duração de 10 s e clicar em Aplicar a Todos.",
+    "marcar Após, com 00:10, sem clicar em Aplicar a Todos.",
+    "definir Duração de 10 s e desmarcar Ao Clicar com o Mouse.",
+    "marcar Ao Clicar com o Mouse e clicar em Aplicar a Todos."
+   ],
+   "correta": 0,
+   "explicacao": "Na guia Transições, grupo Intervalo, a opção <b>Avançar Slide</b> tem duas caixas: <b>Ao Clicar com o Mouse</b> e <b>Após</b> (tempo de exibição do slide antes de avançar sozinho). 1) Marca-se Após com 00:10. 2) Como a configuração vale só para o slide selecionado, clica-se em <b>Aplicar a Todos</b>. Distratores: <b>Duração</b> é o tempo que o próprio efeito de transição leva para acontecer, não o tempo de permanência do slide (pegadinha mais comum); marcar Após sem Aplicar a Todos só muda o slide selecionado; Ao Clicar com o Mouse é justamente o avanço manual. Também é possível gravar tempos com Apresentação de Slides &gt; Testar Intervalos, mas aí o tempo de cada slide é o ensaiado, não 10 segundos fixos."
+  },
+  {
+   "id": "i04-q12",
+   "sub": "cabeçalho e rodapé: número do slide",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "No MS-PowerPoint 2016, em sua configuração padrão, uma apresentação tem 10 slides; só o slide 1 usa o layout Slide de Título. O usuário abre Inserir &gt; Cabeçalho e Rodapé, marca Número do slide e \"Não mostrar no slide de título\" e clica em Aplicar a Todos. Depois, com apenas o slide 5 selecionado, abre a mesma caixa, desmarca Número do slide e clica em Aplicar. O número aparecerá",
+   "alternativas": [
+    "nos slides 1 a 10, exceto no 5.",
+    "nos slides 2 a 10, inclusive no 5.",
+    "em nenhum slide da apresentação.",
+    "nos slides 2 a 10, exceto no 5.",
+    "nos slides 2 a 9, renumerados de 2 a 9."
+   ],
+   "correta": 3,
+   "explicacao": "1) Aplicar a Todos com Número do slide marcado e \"Não mostrar no slide de título\" põe o número em todos os slides, exceto nos que usam o layout Slide de Título: fica nos slides 2 a 10. 2) Na caixa Cabeçalho e Rodapé, <b>Aplicar</b> vale só para o(s) slide(s) selecionado(s); <b>Aplicar a Todos</b> vale para a apresentação. Desmarcar o número no slide 5 e clicar em Aplicar tira o número só dele. Resultado: slides 2 a 10, exceto o 5. Distratores: esquecer \"Não mostrar no slide de título\" inclui o slide 1; achar que Aplicar não desfaz o que veio de Aplicar a Todos mantém o 5; achar que a última alteração vale para todos apaga o número de toda a apresentação; achar que os slides se renumeram ignora que o número é a posição do slide, que não muda (o slide 6 continua exibindo 6)."
+  },
+  {
+   "id": "i04-q13",
+   "sub": "extensões de arquivo",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Usando o MS-PowerPoint 2016, em sua configuração padrão, um engenheiro quer salvar uma apresentação de modo que, ao ser aberta com duplo clique, ela já comece direto no modo Apresentação de Slides, sem mostrar a tela de edição. A extensão adequada é",
+   "alternativas": [
+    ".pptx",
+    ".ppsx",
+    ".potx",
+    ".pptm",
+    ".thmx"
+   ],
+   "correta": 1,
+   "explicacao": "O formato <b>Apresentação de Slides do PowerPoint</b>, <code>.ppsx</code>, abre sempre direto no modo de apresentação (o \"s\" de <i>show</i>). Os demais: <code>.pptx</code> é a apresentação comum, que abre na edição; <code>.potx</code> é modelo (ao abrir, cria uma apresentação nova baseada nele); <code>.pptm</code> é apresentação habilitada para macros, que também abre na edição; <code>.thmx</code> é arquivo de tema do Office (cores, fontes e efeitos), não uma apresentação. Para lembrar: pp<b>t</b> = edição, pp<b>s</b> = show, po<b>t</b> = modelo (template), terminação <b>m</b> = macros.",
+   "fonte": "Microsoft Support, File formats that are supported in PowerPoint"
+  },
+  {
+   "id": "i04-q14",
+   "sub": "modos de exibição",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-PowerPoint 2016, em sua configuração padrão, um servidor quer ver ao mesmo tempo as miniaturas dos 30 slides de uma apresentação, lado a lado, para arrastá-los e mudar a ordem. Na guia Exibir, o modo de exibição mais adequado é",
+   "alternativas": [
+    "Estrutura de Tópicos.",
+    "Modo de Exibição de Leitura.",
+    "Classificação de Slides.",
+    "Anotações.",
+    "Slide Mestre."
+   ],
+   "correta": 2,
+   "explicacao": "<b>Classificação de Slides</b> mostra todos os slides em miniatura, em grade, e permite selecionar, arrastar, mover, copiar e excluir slides, além de organizá-los em seções. Distratores: <b>Estrutura de Tópicos</b> mostra só o texto dos títulos e tópicos de cada slide, sem miniaturas lado a lado; <b>Modo de Exibição de Leitura</b> mostra a apresentação numa janela, um slide por vez; <b>Anotações</b> mostra um slide por página, com o texto das anotações embaixo; <b>Slide Mestre</b> edita o modelo de formatação, não a ordem dos slides. No modo Normal também dá para arrastar as miniaturas no painel à esquerda, mas ali elas ficam em coluna, poucas de cada vez."
+  },
+  {
+   "id": "i04-q15",
+   "sub": "régua, linhas de grade e guias",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-PowerPoint 2016, em sua configuração padrão, um usuário quer mostrar a régua e as guias na tela para posicionar com precisão as imagens de um slide. Essas opções são marcadas na guia",
+   "alternativas": [
+    "Design, grupo Personalizar.",
+    "Página Inicial, grupo Desenho.",
+    "Inserir, grupo Ilustrações.",
+    "Apresentação de Slides, grupo Configurar.",
+    "Exibir, grupo Mostrar."
+   ],
+   "correta": 4,
+   "explicacao": "<b>Régua</b>, <b>Linhas de Grade</b> e <b>Guias</b> são caixas de seleção da guia <b>Exibir</b>, grupo <b>Mostrar</b>. Elas aparecem só na edição: não são impressas nem exibidas na apresentação. Atalhos: <code>Alt+F9</code> liga e desliga as guias; <code>Shift+F9</code>, as linhas de grade. Distratores: Design, grupo Personalizar, traz Tamanho do Slide e Formatar Plano de Fundo; Página Inicial, grupo Desenho, traz formas, Organizar e estilos rápidos; Inserir, grupo Ilustrações, insere formas, SmartArt e gráfico; Apresentação de Slides, grupo Configurar, traz Configurar Apresentação, Ocultar Slide e Testar Intervalos. O raciocínio que ajuda: tudo o que só muda o que você <b>vê</b> na tela de trabalho fica em Exibir.",
+   "fonte": "Microsoft Support, Use keyboard shortcuts to create PowerPoint presentations"
+  },
+  {
+   "id": "i04-q16",
+   "sub": "impressão",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-PowerPoint 2016, em sua configuração padrão, um engenheiro quer imprimir a apresentação com um slide por folha e, embaixo de cada slide, as anotações do orador que ele digitou. Em Arquivo &gt; Imprimir, o layout a escolher é",
+   "alternativas": [
+    "Folhetos.",
+    "Páginas de Anotações.",
+    "Estrutura de Tópicos.",
+    "Slides em Página Inteira.",
+    "Anotações Mestras."
+   ],
+   "correta": 1,
+   "explicacao": "Em Arquivo &gt; Imprimir, o layout de impressão oferece: <b>Slides em Página Inteira</b> (um slide por folha, sem anotações); <b>Páginas de Anotações</b> (o slide na parte de cima e as anotações do orador embaixo); <b>Estrutura de Tópicos</b> (só o texto de títulos e tópicos, sem imagens); e <b>Folhetos</b> (vários slides por folha, para a plateia, sem as anotações do orador). O pedido é exatamente a página de anotações. Distratores: Folhetos é a confusão mais comum, porque também é \"material de apoio\", mas não traz as anotações; Slides em Página Inteira omite as anotações; Estrutura de Tópicos omite slides e anotações; <b>Anotações Mestras</b> é um modo de exibição (guia Exibir) que define o visual da página de anotações, não uma opção de impressão.",
+   "fonte": "Microsoft Support, Print your PowerPoint slides, handouts, or notes"
+  },
+  {
+   "id": "i04-q17",
+   "sub": "teclas durante a apresentação",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "No MS-PowerPoint 2016, em sua configuração padrão, uma apresentação tem 8 slides, nenhum oculto. O usuário está editando o slide 7 e pressiona, nesta ordem: F5; a tecla 5 seguida de Enter; B; B de novo; P; e Esc. Ao final, o PowerPoint mostra, no modo de edição, o",
+   "alternativas": [
+    "slide 7.",
+    "slide 5.",
+    "slide 1.",
+    "slide 4.",
+    "slide 6."
+   ],
+   "correta": 3,
+   "explicacao": "1) F5 inicia do começo: slide 1. 2) Digitar 5 e Enter vai direto ao slide 5. 3) B escurece a tela (tela preta), sem trocar de slide. 4) B de novo volta à apresentação, ainda no slide 5. 5) P volta um slide: slide 4. 6) Esc encerra a apresentação e o PowerPoint volta à edição <b>no slide em que a apresentação estava</b>: slide 4. Distratores: slide 7 é de quem pensa que Esc devolve ao slide editado antes do F5; slide 5 é de quem acha que P pausa a apresentação; slide 6 é de quem trata o segundo B como avanço; slide 1 é de quem acha que digitar número e Enter não muda de slide. Lembre: B ou ponto = tela preta; W ou vírgula = tela branca; a mesma tecla volta.",
+   "fonte": "Microsoft Support, Usar atalhos de teclado para veicular apresentações do PowerPoint"
+  },
+  {
+   "id": "i04-q18",
+   "sub": "layout x tema x variantes",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-PowerPoint 2016, em sua configuração padrão, um slide já pronto usa o layout Título e Conteúdo. O usuário quer passar só esse slide para o layout Duas Partes de Conteúdo, sem mudar as cores nem as fontes da apresentação. Com o slide selecionado, ele deve usar",
+   "alternativas": [
+    "Página Inicial &gt; Layout.",
+    "Design &gt; Temas.",
+    "Design &gt; Formatar Plano de Fundo.",
+    "Exibir &gt; Slide Mestre.",
+    "Inserir &gt; Novo Slide."
+   ],
+   "correta": 0,
+   "explicacao": "<b>Layout</b> é a disposição dos espaços reservados de um slide (título, caixas de conteúdo, imagens). Para trocar o layout de um slide existente, usa-se <b>Página Inicial &gt; Slides &gt; Layout</b>, que muda só o(s) slide(s) selecionado(s). Distratores: <b>Design &gt; Temas</b> troca o conjunto de cores, fontes e efeitos de toda a apresentação; <b>Design &gt; Formatar Plano de Fundo</b> muda só o fundo (cor, gradiente, imagem), sem mexer na disposição dos espaços reservados; <b>Exibir &gt; Slide Mestre</b> edita o modelo dos layouts, afetando todos os slides que os usam; <b>Inserir &gt; Novo Slide</b> (<code>Ctrl+M</code>) cria outro slide, deixando o slide pronto como estava.",
+   "fonte": "Microsoft Support, What is a slide master?"
+  }
+ ]
+}

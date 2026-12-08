@@ -1,0 +1,737 @@
+{
+ "id": "ce21",
+ "materia": "ce",
+ "titulo": "Topografia",
+ "resumo": [
+  "<b>Azimute</b>: ângulo contado a partir do Norte, no sentido horário, de 0° a 360°. <b>Rumo</b>: menor ângulo entre a linha Norte–Sul e o alinhamento, contado do Norte ou do Sul, de 0° a 90°, sempre com o quadrante (NE, SE, SW, NW).",
+  "<b>Rumo → azimute</b>: NE: Az = R; SE: Az = 180° − R; SW: Az = 180° + R; NW: Az = 360° − R. O molde preferido da VUNESP é o rumo do quadrante SE, com resposta 180° − rumo.",
+  "<b>Subtração com minutos</b>: escreva 180° como 179°60'. Ex.: 180° − 32°40' = 147°20'. Distratores da banca: o próprio rumo, 180° + rumo, 90° + rumo e 360° − rumo.",
+  "<b>Poligonal</b>: azimute do lado seguinte = azimute anterior + deflexão à direita (ou − deflexão à esquerda). Deflexão = 180° − ângulo interno. <b>Contra-azimute</b> = Az ± 180°. Soma dos ângulos internos de poligonal fechada de n lados: (n − 2) × 180°.",
+  "<b>Área por coordenadas (Gauss)</b>: liste os vértices na ordem do contorno, repita o primeiro no fim, some os produtos ↘︎, some os produtos ↙︎, subtraia e <b>divida por 2</b>.",
+  "<b>Declividade</b> = desnível ÷ distância horizontal (× 100 para ter %). Distância horizontal = desnível ÷ declividade. Nas questões desse molde, a escala da planta é dado supérfluo.",
+  "<b>Curva de nível</b>: linha que une pontos de mesma cota ou altitude (NBR 13133:2021, item 3.20). Equidistância vertical constante; curvas juntas = terreno íngreme; não se cruzam; a curva mestra é a 5ª. No talvegue, o V das curvas aponta para a parte alta; no divisor de águas, para a parte baixa.",
+  "<b>Cota</b>: altura em relação a um plano horizontal de referência qualquer (NBR 13133:2021, item 3.18). <b>Altitude</b>: em relação ao nível médio do mar. <b>Nivelamento geométrico</b>: altura do instrumento = cota conhecida + ré; cota nova = altura do instrumento − vante.",
+  "<b>UTM</b>: 60 fusos de 6°, numerados de oeste para leste a partir do antimeridiano de Greenwich; projeção cilíndrica, transversa, conforme e secante; no meridiano central, k<sub>0</sub> = 0,9996 e E = 500.000 m; no Equador, N = 0 (hemisfério norte) ou N = 10.000.000 m (hemisfério sul) (NBR 13133:2021, Anexo O). Referencial oficial do Brasil: SIRGAS2000.",
+  "<b>Planimetria</b> projeta os detalhes no plano horizontal; <b>altimetria</b> (nivelamento) determina alturas; <b>planialtimetria</b> junta as duas (NBR 13133:2021, itens 3.33 a 3.36). <b>Escala 1:M</b>: distância real = distância no papel × M; área real = área no papel × M². Erro de graficismo: 0,2 mm no papel (item 3.24)."
+ ],
+ "normas": [
+  "ABNT NBR 13133:2021 – Execução de levantamento topográfico – Procedimento (2ª edição; substitui a de 1994)",
+  "IBGE, Resolução do Presidente R.PR 1/2015 – SIRGAS2000 como único referencial geodésico oficial do Brasil desde 25/02/2015"
+ ],
+ "licoes": [
+  {
+   "id": "ce21-l1",
+   "titulo": "Rumo e azimute: a conversão que mais cai",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Rumo 35° SE: o azimute é 145° ou 215°?",
+     "html": "<p>Um alinhamento tem <b>rumo 35° SE</b>. Qual é o <b>azimute</b>?</p><p>O candidato apressado soma: 180° + 35° = 215°. Errou. O certo é <b>180° − 35° = 145°</b>.</p><svg viewBox=\"0 0 320 230\"><line x1=\"160\" y1=\"30\" x2=\"160\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"80\" y1=\"110\" x2=\"240\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"160\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">N</text><text x=\"160\" y=\"206\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">S</text><text x=\"246\" y=\"114\" font-size=\"13\" fill=\"currentColor\">E</text><text x=\"74\" y=\"114\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">W</text><line x1=\"160\" y1=\"110\" x2=\"209\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"2.5\"/><path d=\"M160 70 A40 40 0 0 1 183 143\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M160 165 A55 55 0 0 0 192 155\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"204\" y=\"92\" font-size=\"13\" fill=\"currentColor\">azimute 145°</text><text x=\"212\" y=\"200\" font-size=\"13\" fill=\"currentColor\">rumo 35° SE</text></svg><p>Este é o molde que a VUNESP mais repete em Topografia: 5 das 9 questões do tópico. Quem desenha a cruz Norte–Sul não erra o sinal.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Azimute e rumo: a mesma direção, dita de dois jeitos",
+     "html": "<p>Os dois medem a direção de um alinhamento em relação à linha Norte–Sul.</p><table><thead><tr><th></th><th>Azimute</th><th>Rumo</th></tr></thead><tbody><tr><td>Sai do</td><td>Norte, sempre</td><td>Norte ou Sul, o mais próximo</td></tr><tr><td>Gira</td><td>no sentido horário</td><td>para o Leste ou para o Oeste</td></tr><tr><td>Vai de</td><td>0° a 360°</td><td>0° a 90°</td></tr><tr><td>Exemplo</td><td>145°</td><td>35° SE</td></tr></tbody></table><div class=\"callout\">Rumo sem quadrante não existe. As letras dizem de onde ele sai e para que lado abre: <b>35° SE</b> sai do Sul e abre para o Leste. W é Oeste; algumas provas escrevem SO e NO.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Qual das leituras abaixo <b>não</b> pode ser um rumo?",
+     "alternativas": [
+      "15° NE",
+      "89° SW",
+      "120° SE",
+      "45° NW"
+     ],
+     "correta": 2,
+     "explicacao": "Rumo é o menor ângulo até a linha Norte–Sul, então nunca passa de 90°. Um valor de 120° só pode ser azimute. As outras três são rumos válidos: ângulo de até 90° acompanhado do quadrante."
+    },
+    {
+     "t": "conceito",
+     "titulo": "A cruz dos quatro quadrantes",
+     "html": "<p>O Norte vale 0° (ou 360°) e o Sul vale 180°. O azimute cresce no sentido horário.</p><svg viewBox=\"0 0 320 210\"><line x1=\"160\" y1=\"24\" x2=\"160\" y2=\"186\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"105\" x2=\"296\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"16\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">N = 0° ou 360°</text><text x=\"160\" y=\"204\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">S = 180°</text><text x=\"302\" y=\"109\" font-size=\"13\" fill=\"currentColor\">E</text><text x=\"18\" y=\"109\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">W</text><text x=\"232\" y=\"56\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">NE</text><text x=\"232\" y=\"74\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Az = R</text><text x=\"232\" y=\"142\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">SE</text><text x=\"232\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Az = 180° − R</text><text x=\"88\" y=\"142\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">SW</text><text x=\"88\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Az = 180° + R</text><text x=\"88\" y=\"56\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">NW</text><text x=\"88\" y=\"74\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Az = 360° − R</text></svg><ul><li><b>NE e SW</b> abrem no sentido horário: <b>some</b> o rumo ao 0° ou ao 180°.</li><li><b>SE e NW</b> abrem no sentido anti-horário: <b>subtraia</b> o rumo de 180° ou de 360°.</li></ul><p>Caminho de volta: o rumo é quanto falta até a linha Norte–Sul mais próxima. Azimute 250° passou 70° do Sul: rumo <b>70° SW</b>.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Rumo SE com minutos: o empréstimo",
+     "enunciado": "O alinhamento AB de uma divisa tem rumo <b>32°40' SE</b>. Qual é o azimute de AB?",
+     "passos": [
+      "<b>Quadrante.</b> SE: o rumo sai do Sul (180°) e abre para o Leste, no sentido anti-horário. Então subtrai: Az = 180° − 32°40'.",
+      "<b>Empréstimo.</b> Não dá para tirar 40' de 0'. Troque 1° por 60': 180° = <b>179°60'</b>.",
+      "<b>Minutos.</b> 60' − 40' = <b>20'</b>.",
+      "<b>Graus.</b> 179° − 32° = <b>147°</b>."
+     ],
+     "resposta": "<b>Az = 147°20'</b>. Checagem dupla: azimute de rumo SE fica entre 90° e 180° (está); e 147°20' + 32°40' = 180° (fecha)."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um alinhamento tem rumo <b>41°25' SE</b>. Qual é o azimute?",
+     "alternativas": [
+      "41°25'",
+      "131°25'",
+      "138°35'",
+      "139°35'",
+      "221°25'"
+     ],
+     "correta": 2,
+     "explicacao": "SE: Az = 180° − rumo = 179°60' − 41°25' = 138°35'. O erro de cada distrator: 41°25' repete o rumo; 131°25' somou 90°; 139°35' esqueceu o empréstimo (fez 180 − 41 = 139); 221°25' somou 180°, que é a regra do quadrante SW."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "<p>No croqui, o alinhamento AB está no quadrante SE e faz <b>20° com a direção Leste</b>. Quais são o rumo e o azimute de AB?</p><svg viewBox=\"0 0 320 220\"><line x1=\"150\" y1=\"30\" x2=\"150\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"75\" y1=\"105\" x2=\"225\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"150\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">N</text><text x=\"150\" y=\"196\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">S</text><text x=\"231\" y=\"109\" font-size=\"13\" fill=\"currentColor\">E</text><text x=\"69\" y=\"109\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">W</text><line x1=\"150\" y1=\"105\" x2=\"235\" y2=\"136\" stroke=\"currentColor\" stroke-width=\"2.5\"/><path d=\"M200 105 A50 50 0 0 1 197 122\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"205\" y=\"120\" font-size=\"12\" fill=\"currentColor\">20°</text><text x=\"240\" y=\"144\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"138\" y=\"98\" font-size=\"13\" fill=\"currentColor\">A</text></svg>",
+     "alternativas": [
+      "20° SE e 160°",
+      "70° SE e 110°",
+      "70° NE e 70°",
+      "20° SE e 110°"
+     ],
+     "correta": 1,
+     "explicacao": "Rumo se mede a partir da linha Norte–Sul, não da Leste–Oeste. Se o alinhamento está a 20° do Leste, está a 90° − 20° = 70° do Sul: rumo 70° SE. Azimute = 180° − 70° = 110° (ou, direto, 90° + 20°). Quem marca 20° SE usou como rumo o ângulo desenhado com a linha Leste."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra rumo e azimute",
+     "html": "<ul><li><b>Quadrante SE</b> é o preferido: 3 das 5 questões. Resposta = 180° − rumo.</li><li><b>Distratores de sempre</b>: o próprio rumo, 180° + rumo, 90° + rumo e 360° − rumo.</li><li><b>Graus e minutos</b>: escreva 180° como 179°60' antes de subtrair.</li><li><b>Croqui</b>: confira se o ângulo desenhado parte da linha Norte–Sul. Se parte da Leste–Oeste, o rumo é 90° menos ele.</li></ul><div class=\"callout\"><b>Filtro rápido:</b> NE dá azimute de 0° a 90°; SE, de 90° a 180°; SW, de 180° a 270°; NW, de 270° a 360°. Elimine as alternativas fora da faixa antes de fazer conta.</div>"
+    }
+   ]
+  },
+  {
+   "id": "ce21-l2",
+   "titulo": "Área por coordenadas e azimute na poligonal",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Quatro vértices, nenhuma medida de lado: e a área?",
+     "html": "<p>A prefeitura vai desapropriar um lote. O topógrafo entrega só as <b>coordenadas dos 4 vértices</b>, em metros. A questão pede a área.</p><svg viewBox=\"0 0 320 190\"><polygon points=\"60,150 220,150 260,50 100,50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"150\" r=\"3\" fill=\"currentColor\"/><circle cx=\"220\" cy=\"150\" r=\"3\" fill=\"currentColor\"/><circle cx=\"260\" cy=\"50\" r=\"3\" fill=\"currentColor\"/><circle cx=\"100\" cy=\"50\" r=\"3\" fill=\"currentColor\"/><text x=\"60\" y=\"170\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">A (0; 0)</text><text x=\"220\" y=\"170\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">B (40; 0)</text><text x=\"260\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">C (50; 30)</text><text x=\"100\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">D (10; 30)</text><text x=\"160\" y=\"106\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">área = ?</text></svg><p>Não precisa de trena nem de trigonometria: a <b>fórmula de Gauss</b> acha a área só com multiplicações em cruz. A VUNESP cobrou isso 2 vezes, com 4 vértices.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Gauss: o método do cadarço",
+     "html": "<ol><li>Liste os vértices <b>na ordem do contorno</b> e <b>repita o primeiro</b> no fim.</li><li>Multiplique em diagonal descendo para a direita (↘︎) e some.</li><li>Multiplique em diagonal descendo para a esquerda (↙︎) e some.</li><li>Subtraia as duas somas e <b>divida por 2</b>.</li></ol><svg viewBox=\"0 0 320 205\"><text x=\"110\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">X</text><text x=\"210\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Y</text><text x=\"50\" y=\"50\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"110\" y=\"50\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">0</text><text x=\"210\" y=\"50\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">0</text><line x1=\"126\" y1=\"49\" x2=\"194\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"194\" y1=\"49\" x2=\"126\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"110\" y=\"85\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">40</text><text x=\"210\" y=\"85\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">0</text><line x1=\"126\" y1=\"84\" x2=\"194\" y2=\"111\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"194\" y1=\"84\" x2=\"126\" y2=\"111\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"50\" y=\"120\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">C</text><text x=\"110\" y=\"120\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">50</text><text x=\"210\" y=\"120\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">30</text><line x1=\"126\" y1=\"119\" x2=\"194\" y2=\"146\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"194\" y1=\"119\" x2=\"126\" y2=\"146\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"50\" y=\"155\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">D</text><text x=\"110\" y=\"155\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">10</text><text x=\"210\" y=\"155\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">30</text><line x1=\"126\" y1=\"154\" x2=\"194\" y2=\"181\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"194\" y1=\"154\" x2=\"126\" y2=\"181\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"50\" y=\"190\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"110\" y=\"190\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">0</text><text x=\"210\" y=\"190\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">0</text><text x=\"236\" y=\"100\" font-size=\"12\" fill=\"currentColor\">cheia: ↘︎</text><text x=\"236\" y=\"120\" font-size=\"12\" fill=\"currentColor\">tracejada: ↙︎</text></svg><div class=\"formula\">Área = |soma ↘︎ − soma ↙︎| ÷ 2</div><p>As coordenadas podem vir como X e Y ou como E (leste) e N (norte): o método é o mesmo.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Área de um lote de 4 vértices",
+     "enunciado": "Um lote tem os vértices, em metros: A (0; 0), B (40; 0), C (50; 30) e D (10; 30), nessa ordem de contorno. Qual é a área?",
+     "passos": [
+      "<b>Monte a lista</b> repetindo o primeiro vértice: A (0; 0), B (40; 0), C (50; 30), D (10; 30), A (0; 0).",
+      "<b>Soma ↘︎</b> (X de cada linha × Y da linha de baixo): 0 × 0 + 40 × 30 + 50 × 30 + 10 × 0 = 1.200 + 1.500 = <b>2.700</b>.",
+      "<b>Soma ↙︎</b> (Y de cada linha × X da linha de baixo): 0 × 40 + 0 × 50 + 30 × 10 + 30 × 0 = <b>300</b>.",
+      "<b>Subtraia</b>: 2.700 − 300 = <b>2.400</b>.",
+      "<b>Divida por 2</b>: 2.400 ÷ 2 = <b>1.200</b>."
+     ],
+     "resposta": "<b>1.200 m²</b>. Checagem: o lote é um paralelogramo de base 40 m e altura 30 m, e 40 × 30 = 1.200. Fechou."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um terreno tem os vértices, em metros: A (0; 0), B (30; 0), C (30; 20) e D (0; 40), nessa ordem. Qual é a área?",
+     "alternativas": [
+      "450 m²",
+      "600 m²",
+      "900 m²",
+      "1.200 m²",
+      "1.800 m²"
+     ],
+     "correta": 2,
+     "explicacao": "Soma ↘︎: 0 × 0 + 30 × 20 + 30 × 40 + 0 × 0 = 1.800. Soma ↙︎: 0 × 30 + 0 × 30 + 20 × 0 + 40 × 0 = 0. Área = 1.800 ÷ 2 = 900 m². Quem marca 1.800 esqueceu de dividir por 2; 600 e 1.200 são os retângulos 30 × 20 e 30 × 40, que ignoram o lado inclinado; 450 dividiu por 2 duas vezes. Conferência: trapézio de bases 20 e 40 e altura 30: (20 + 40) ÷ 2 × 30 = 900."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Poligonal: levando o azimute de um lado para o outro",
+     "html": "<p>Você tem o azimute de AB e quer o de BC. Pense em quem caminha de A para B e <b>vira</b> em B.</p><svg viewBox=\"0 0 320 200\"><line x1=\"40\" y1=\"50\" x2=\"160\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"90\" x2=\"200\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"90\" x2=\"262\" y2=\"124\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><path d=\"M198 103 A40 40 0 0 1 178 126\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M143 84 A18 18 0 0 0 168 106\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"30\" y=\"44\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"164\" y=\"80\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"206\" y=\"184\" font-size=\"13\" fill=\"currentColor\">C</text><text x=\"198\" y=\"152\" font-size=\"12\" fill=\"currentColor\">deflexão à direita</text><text x=\"134\" y=\"122\" text-anchor=\"end\" font-size=\"12\" fill=\"currentColor\">ângulo interno</text><text x=\"232\" y=\"106\" font-size=\"11\" fill=\"currentColor\">linha reta</text></svg><ul><li><b>Deflexão</b> é o desvio em relação à linha reta. Virou à <b>direita</b>, soma; à <b>esquerda</b>, subtrai.</li><li>Se a questão der o <b>ângulo interno</b> do vértice: deflexão = 180° − ângulo interno.</li><li><b>Contra-azimute</b> (o azimute da volta, de B para A) = Az ± 180°.</li></ul><div class=\"formula\">Az novo = Az anterior ± deflexão</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Do rumo de AB ao rumo de BC",
+     "enunciado": "Numa poligonal aberta, o lado AB tem rumo <b>60° SE</b>. No vértice B, o ângulo interno entre BA e BC é de <b>100°</b>, e o caminhamento vira à direita. Qual é o rumo de BC?",
+     "passos": [
+      "<b>Rumo → azimute.</b> Quadrante SE: Az de AB = 180° − 60° = <b>120°</b>.",
+      "<b>Ângulo interno → deflexão.</b> Seguir reto seria 180°. Como o ângulo em B é 100°, o desvio é 180° − 100° = <b>80°</b>.",
+      "<b>Virou à direita, soma.</b> Az de BC = 120° + 80° = <b>200°</b>.",
+      "<b>Azimute → rumo.</b> 200° está entre 180° e 270°: quadrante SW. Rumo = 200° − 180° = <b>20°</b>."
+     ],
+     "resposta": "<b>Rumo de BC = 20° SW</b> (azimute 200°). Checagem: o contra-azimute de AB é 120° + 180° = 300°; de 300° até 200° são 100°, o ângulo interno dado."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "O lado AB de uma poligonal tem azimute 70°. No vértice B, o caminhamento faz uma deflexão de 40° à esquerda. Qual é o azimute de BC?",
+     "alternativas": [
+      "30°",
+      "110°",
+      "250°",
+      "290°"
+     ],
+     "correta": 0,
+     "explicacao": "Deflexão à esquerda subtrai: 70° − 40° = 30°. Quem marca 110° somou, o que valeria para deflexão à direita; 250° é o contra-azimute de AB (70° + 180°), não o azimute de BC; 290° é esse contra-azimute com os 40° somados."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra área e poligonal",
+     "html": "<ul><li><b>Área por coordenadas</b>: 4 vértices e fórmula de Gauss. Dois tropeços comuns: esquecer o <b>÷ 2</b> e não <b>repetir o primeiro vértice</b>.</li><li>Siga os vértices <b>na ordem do contorno</b>. Fora de ordem, a conta dá outra figura.</li><li>Deu negativo? O sinal só indica o sentido do percurso. Use o valor positivo.</li><li><b>Poligonal aberta com ângulo no vértice</b> é variante do molde de rumo e azimute: converta para azimute, some ou subtraia a deflexão e volte para rumo.</li></ul><div class=\"callout\"><b>Conferência de 5 segundos:</b> a área tem de ser menor que a do retângulo que envolve o terreno. No exemplo: 50 × 30 = 1.500, e a resposta foi 1.200.</div>"
+    }
+   ]
+  },
+  {
+   "id": "ce21-l3",
+   "titulo": "Declividade, curvas de nível, cotas e UTM",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "A escala que não entra na conta",
+     "html": "<p>Planta em escala 1:500. Duas curvas de nível, de cotas 100 m e 104 m. Rampa de 8%. Qual é a distância horizontal entre elas?</p><p>Quem começa convertendo a escala perde tempo: <b>ela não entra na conta</b>. Nesse molde da VUNESP, a escala do desenho é dado supérfluo.</p><svg viewBox=\"0 0 320 180\"><polygon points=\"30,140 240,140 240,60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"226,140 226,126 240,126\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"135\" y=\"160\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">distância horizontal</text><text x=\"248\" y=\"104\" font-size=\"13\" fill=\"currentColor\">desnível</text><text x=\"120\" y=\"86\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">terreno</text></svg><div class=\"formula\">declividade = desnível ÷ distância horizontal</div><p>Invertendo: distância horizontal = desnível ÷ declividade.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Distância horizontal entre duas curvas de nível",
+     "enunciado": "Numa planta em escala 1:500, duas curvas de nível têm cotas 100 m e 104 m. Uma rampa de declividade constante de 8% liga as duas. Qual é a distância horizontal da rampa?",
+     "passos": [
+      "<b>Desnível.</b> 104 − 100 = <b>4 m</b>.",
+      "<b>Declividade em decimal.</b> 8% = 8 ÷ 100 = <b>0,08</b>. Leia assim: sobe 8 m a cada 100 m na horizontal.",
+      "<b>Distância horizontal</b> = desnível ÷ declividade = 4 ÷ 0,08. De cabeça: 4 × 100 ÷ 8 = <b>50 m</b>.",
+      "<b>E a escala?</b> Não entrou. Só serviria para achar o comprimento no papel: 50 m ÷ 500 = 0,10 m = 10 cm."
+     ],
+     "resposta": "<b>50 m</b>. Checagem: 8% de 50 m = 4 m, o desnível dado."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma planta em escala 1:1.000 tem curvas de nível de 2 m em 2 m. Entre duas curvas vizinhas, o terreno tem declividade de 4%. Qual é a distância horizontal entre essas curvas?",
+     "alternativas": [
+      "8 m",
+      "50 m",
+      "500 m",
+      "2.000 m"
+     ],
+     "correta": 1,
+     "explicacao": "Desnível = 2 m (a equidistância). Distância horizontal = 2 ÷ 0,04 = 2 × 100 ÷ 4 = 50 m. A escala é dado supérfluo. Quem marca 8 m multiplicou 2 × 4; 500 m errou a vírgula do percentual (usou 0,004); 2.000 m multiplicou o desnível pela escala."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Curvas de nível: o relevo visto de cima",
+     "html": "<p><b>Curva de nível</b> é a linha que une pontos de mesma cota ou altitude (NBR 13133:2021, item 3.20).</p><svg viewBox=\"0 0 320 200\"><ellipse cx=\"140\" cy=\"100\" rx=\"110\" ry=\"78\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><ellipse cx=\"160\" cy=\"100\" rx=\"75\" ry=\"52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><ellipse cx=\"175\" cy=\"100\" rx=\"45\" ry=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"140\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">10</text><text x=\"160\" y=\"64\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">20</text><text x=\"175\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">30</text><text x=\"175\" y=\"112\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">cume</text><text x=\"58\" y=\"104\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">suave</text><text x=\"256\" y=\"104\" font-size=\"12\" fill=\"currentColor\">íngreme</text></svg><ul><li><b>Equidistância</b>: desnível constante entre curvas vizinhas (no desenho, 10 m).</li><li><b>Juntas</b> = terreno íngreme; <b>afastadas</b> = suave.</li><li>Não se cruzam nem somem de repente no desenho.</li><li><b>Mestra</b>: cada 5ª curva.</li><li><b>Talvegue</b> (fundo de vale): o V das curvas aponta para a parte alta. <b>Divisor de águas</b>: aponta para a parte baixa.</li></ul>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Numa planta, as curvas de nível de um trecho estão bem mais próximas entre si do que no restante do terreno. Nesse trecho, o terreno é",
+     "alternativas": [
+      "mais íngreme.",
+      "mais plano.",
+      "mais baixo.",
+      "mais alto."
+     ],
+     "correta": 0,
+     "explicacao": "A equidistância (desnível entre curvas vizinhas) é constante. Se as curvas estão mais juntas, o mesmo desnível acontece em menos distância horizontal: a declividade é maior. A proximidade das curvas não diz se o trecho é alto ou baixo; isso se lê nas cotas escritas."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Cota, altitude e nivelamento geométrico",
+     "html": "<table><tbody><tr><td><b>Cota</b></td><td>altura em relação a um plano horizontal de referência qualquer (NBR 13133:2021, item 3.18)</td></tr><tr><td><b>Altitude</b></td><td>altura em relação ao nível médio do mar</td></tr></tbody></table><p><b>Nivelamento geométrico</b>: nível e mira, com visada de <b>ré</b> (ponto de cota conhecida) e de <b>vante</b> (ponto novo).</p><div class=\"formula\">altura do instrumento = cota conhecida + ré</div><div class=\"formula\">cota nova = altura do instrumento − vante</div><p>Ex.: cota 100,00 m, ré 1,50 m, vante 0,50 m. Altura do instrumento = 101,50 m; cota nova = 101,00 m.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "UTM: o fuso em um desenho",
+     "html": "<svg viewBox=\"0 0 320 200\"><path d=\"M160 26 Q226 105 160 184 Q94 105 160 26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"160\" y1=\"26\" x2=\"160\" y2=\"184\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"112\" y1=\"105\" x2=\"208\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"160\" y=\"16\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">meridiano central: E = 500.000 m</text><text x=\"214\" y=\"109\" font-size=\"12\" fill=\"currentColor\">Equador</text><text x=\"204\" y=\"150\" font-size=\"12\" fill=\"currentColor\">largura: 6°</text><text x=\"4\" y=\"60\" font-size=\"12\" fill=\"currentColor\">hemisfério norte:</text><text x=\"4\" y=\"77\" font-size=\"13\" fill=\"currentColor\">N = 0</text><text x=\"4\" y=\"92\" font-size=\"11\" fill=\"currentColor\">no Equador</text><text x=\"4\" y=\"140\" font-size=\"12\" fill=\"currentColor\">hemisfério sul:</text><text x=\"4\" y=\"157\" font-size=\"13\" fill=\"currentColor\">N = 10.000.000 m</text><text x=\"4\" y=\"172\" font-size=\"11\" fill=\"currentColor\">no Equador</text></svg><ul><li><b>60 fusos de 6°</b> de longitude (60 × 6 = 360°), numerados de oeste para leste a partir do antimeridiano de Greenwich.</li><li>Projeção <b>cilíndrica, transversa, conforme e secante</b>. Fator de escala no meridiano central: k<sub>0</sub> = 0,9996.</li><li>Coordenadas em metros: <b>E</b> (leste) e <b>N</b> (norte).</li><li>Referencial oficial do Brasil: <b>SIRGAS2000</b>.</li></ul><p>Fonte: NBR 13133:2021, itens 3.65 e 3.66 e Anexo O.</p>"
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar para a prova",
+     "html": "<ul><li><b>Rumo → azimute</b>: NE igual; SE 180° − R; SW 180° + R; NW 360° − R. Minutos: 180° = 179°60'.</li><li><b>Poligonal</b>: deflexão à direita soma, à esquerda subtrai; contra-azimute = Az ± 180°.</li><li><b>Gauss</b>: repete o 1º vértice; |↘︎ − ↙︎| ÷ 2.</li><li><b>Declividade</b> = desnível ÷ distância horizontal. Escala é dado supérfluo.</li><li><b>Curvas de nível</b>: juntas = íngreme; mestra é a 5ª.</li><li><b>Nivelamento</b>: cota + ré = altura do instrumento; menos vante = cota nova.</li><li><b>UTM</b>: 60 fusos de 6°; E = 500.000 m no meridiano central; N = 10.000.000 m no Equador para o hemisfério sul.</li></ul><div class=\"callout\">A VUNESP não cita o número da norma e, em Topografia, cobra cálculo curto. Nivelamento geométrico, taqueometria e erro de fechamento não caíram nas 17 provas analisadas: deixe-os por último.</div>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "ce21-f1",
+   "frente": "O que é azimute?",
+   "verso": "Ângulo contado a partir do Norte, no sentido horário, até o alinhamento. Vai de 0° a 360°."
+  },
+  {
+   "id": "ce21-f2",
+   "frente": "O que é rumo?",
+   "verso": "Menor ângulo entre a linha Norte–Sul e o alinhamento, contado do Norte ou do Sul. Vai de 0° a 90° e sempre leva o quadrante (NE, SE, SW ou NW)."
+  },
+  {
+   "id": "ce21-f3",
+   "frente": "Rumo no quadrante SE: como achar o azimute?",
+   "verso": "Az = 180° − rumo. Ex.: 35° SE → 145°. É o molde preferido da VUNESP."
+  },
+  {
+   "id": "ce21-f4",
+   "frente": "Rumo nos quadrantes SW e NW: como achar o azimute?",
+   "verso": "SW: Az = 180° + rumo (25° SW → 205°). NW: Az = 360° − rumo (40° NW → 320°)."
+  },
+  {
+   "id": "ce21-f5",
+   "frente": "Como subtrair 180° − 32°40'?",
+   "verso": "Troque 1° por 60': 179°60' − 32°40' = 147°20'."
+  },
+  {
+   "id": "ce21-f6",
+   "frente": "Azimute 250°: qual é o rumo?",
+   "verso": "250° está entre 180° e 270°: quadrante SW. Rumo = 250° − 180° = 70° SW."
+  },
+  {
+   "id": "ce21-f7",
+   "frente": "O que é contra-azimute e como se calcula?",
+   "verso": "É o azimute do mesmo alinhamento no sentido contrário (de B para A). Contra-azimute = Az ± 180°. Ex.: 70° → 250°."
+  },
+  {
+   "id": "ce21-f8",
+   "frente": "Como levar o azimute de um lado da poligonal para o seguinte usando a deflexão?",
+   "verso": "Az novo = Az anterior + deflexão à direita, ou − deflexão à esquerda. Se vier o ângulo interno: deflexão = 180° − ângulo interno."
+  },
+  {
+   "id": "ce21-f9",
+   "frente": "Quanto vale a soma dos ângulos internos de uma poligonal fechada de n lados?",
+   "verso": "(n − 2) × 180°. Com 4 lados: 360°."
+  },
+  {
+   "id": "ce21-f10",
+   "frente": "Como calcular a área de um polígono pelas coordenadas dos vértices (Gauss)?",
+   "verso": "Liste os vértices na ordem, repita o primeiro, some os produtos ↘︎, some os produtos ↙︎, subtraia e divida por 2."
+  },
+  {
+   "id": "ce21-f11",
+   "frente": "Fórmula da declividade e da distância horizontal",
+   "verso": "Declividade = desnível ÷ distância horizontal (× 100 para %). Distância horizontal = desnível ÷ declividade. Ex.: 4 m ÷ 0,08 = 50 m."
+  },
+  {
+   "id": "ce21-f12",
+   "frente": "O que são curva de nível e equidistância?",
+   "verso": "Curva de nível: linha que une pontos de mesma cota ou altitude (NBR 13133:2021, item 3.20). Equidistância: desnível constante entre duas curvas vizinhas."
+  },
+  {
+   "id": "ce21-f13",
+   "frente": "O que indicam curvas de nível muito próximas? E qual é a curva mestra?",
+   "verso": "Curvas próximas: terreno íngreme (afastadas: suave). Mestra: cada 5ª curva."
+  },
+  {
+   "id": "ce21-f14",
+   "frente": "Talvegue × divisor de águas nas curvas de nível",
+   "verso": "Talvegue: linha do fundo do vale; o V das curvas aponta para a parte alta. Divisor de águas: linha dos pontos mais altos, que separa as bacias (NBR 13133:2021, item 3.23); o V aponta para a parte baixa."
+  },
+  {
+   "id": "ce21-f15",
+   "frente": "Qual é a diferença entre cota e altitude?",
+   "verso": "Cota: altura em relação a um plano horizontal de referência qualquer (NBR 13133:2021, item 3.18). Altitude: altura em relação ao nível médio do mar."
+  },
+  {
+   "id": "ce21-f16",
+   "frente": "Nivelamento geométrico: as duas contas",
+   "verso": "Altura do instrumento = cota conhecida + leitura de ré. Cota nova = altura do instrumento − leitura de vante."
+  },
+  {
+   "id": "ce21-f17",
+   "frente": "Sistema UTM: quantos fusos e de que largura?",
+   "verso": "60 fusos de 6° de longitude, numerados de oeste para leste a partir do antimeridiano de Greenwich (NBR 13133:2021, Anexo O)."
+  },
+  {
+   "id": "ce21-f18",
+   "frente": "UTM: quais são os valores no meridiano central e no Equador?",
+   "verso": "No meridiano central: E = 500.000 m e k<sub>0</sub> = 0,9996. No Equador: N = 0 para o hemisfério norte e N = 10.000.000 m para o hemisfério sul (NBR 13133:2021, Anexo O)."
+  },
+  {
+   "id": "ce21-f19",
+   "frente": "Como calcular as coordenadas de um ponto B a partir de A, dados o azimute e a distância horizontal AB?",
+   "verso": "ΔE = D × sen Az e ΔN = D × cos Az; E<sub>B</sub> = E<sub>A</sub> + ΔE e N<sub>B</sub> = N<sub>A</sub> + ΔN. No sentido inverso: D = √(ΔE² + ΔN²) e o azimute sai de tg Az = ΔE ÷ ΔN, ajustado ao quadrante pelos sinais de ΔE e ΔN."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "ce21-q1",
+   "sub": "rumo → azimute (quadrante SE)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na caderneta de campo de um levantamento para a reforma de uma praça, o alinhamento entre dois marcos foi registrado com rumo de 27°35' SE. O azimute desse alinhamento, contado a partir do Norte no sentido horário, é",
+   "alternativas": [
+    "27°35'",
+    "207°35'",
+    "152°25'",
+    "117°35'",
+    "332°25'"
+   ],
+   "correta": 2,
+   "explicacao": "1) Rumo SE: o alinhamento está no 2º quadrante, entre o Leste (90°) e o Sul (180°). O rumo é medido a partir do Sul, em direção ao Leste. 2) Logo, Az = 180° − R. 3) Subtração com minutos: escreva 180° como 179°60'. 179°60' − 27°35' = 152°25'. Conferência: 152°25' está entre 90° e 180°, como deve ser no quadrante SE. Os distratores reproduzem os erros clássicos: 27°35' é tomar o próprio rumo como azimute (só vale no quadrante NE); 207°35' é somar 180° (regra do quadrante SW); 117°35' é somar 90°; 332°25' é fazer 360° − R (regra do quadrante NW)."
+  },
+  {
+   "id": "ce21-q2",
+   "sub": "azimute → rumo (quadrante SW)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um alinhamento de uma poligonal tem azimute de 253°40'. Assinale a alternativa que apresenta o rumo correspondente a esse alinhamento.",
+   "alternativas": [
+    "73°40' SW",
+    "73°40' SE",
+    "16°20' SW",
+    "106°20' NW",
+    "73°40' NW"
+   ],
+   "correta": 0,
+   "explicacao": "1) Azimute entre 180° e 270°: o alinhamento está no 3º quadrante, entre o Sul e o Oeste, ou seja, rumo SW. 2) No quadrante SW, R = Az − 180°. 3) 253°40' − 180° = 73°40'. Resposta: 73°40' SW. Conferência: rumo sempre fica entre 0° e 90° e vem acompanhado do quadrante. Erros que geram os distratores: 73°40' SE e 73°40' NW têm o ângulo certo, mas o quadrante errado (o SE cobre azimutes de 90° a 180°; o NW, de 270° a 360°); 16°20' SW é fazer 270° − Az, ou seja, medir o ângulo a partir do Oeste, e não da linha Norte–Sul; 106°20' NW é impossível como rumo, pois rumo nunca passa de 90°."
+  },
+  {
+   "id": "ce21-q3",
+   "sub": "rumo e azimute a partir de croqui",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em um croqui de levantamento, o alinhamento AB aponta para o quadrante sudoeste e forma um ângulo de 25° com a direção Oeste. O azimute de AB vale",
+   "alternativas": [
+    "205°",
+    "115°",
+    "65°",
+    "295°",
+    "245°"
+   ],
+   "correta": 4,
+   "explicacao": "1) O rumo é medido a partir da linha Norte–Sul, e não da linha Leste–Oeste. Se AB faz 25° com o Oeste, faz 90° − 25° = 65° com o Sul. Rumo: 65° SW. 2) No quadrante SW, Az = 180° + R = 180° + 65° = 245°. Conferência: 245° está entre 180° e 270°, como deve ser no quadrante SW. Os distratores: 205° vem de usar os 25° do croqui diretamente como rumo (180° + 25°), a pegadinha mais comum nesse molde; 115° é aplicar a regra do quadrante SE (180° − 65°); 65° é tomar o rumo como azimute; 295° é aplicar a regra do quadrante NW (360° − 65°)."
+  },
+  {
+   "id": "ce21-q4",
+   "sub": "contra-azimute e rumo de ré",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O alinhamento AB tem azimute de 312°15'. Na volta do caminhamento, o topógrafo precisa do rumo do alinhamento BA, isto é, percorrido de B para A. Esse rumo é",
+   "alternativas": [
+    "47°45' NW",
+    "47°45' SE",
+    "132°15' SE",
+    "47°45' SW",
+    "42°15' SE"
+   ],
+   "correta": 1,
+   "explicacao": "1) Contra-azimute: Az BA = Az AB ± 180°. Como 312°15' passa de 180°, subtraia: 312°15' − 180° = 132°15'. 2) Azimute entre 90° e 180°: quadrante SE, com R = 180° − Az = 179°60' − 132°15' = 47°45'. Rumo de BA: 47°45' SE. Atalho: o rumo de ré tem o mesmo ângulo do rumo de vante e o quadrante oposto (AB é 47°45' NW; BA é 47°45' SE). Erros que geram os distratores: 47°45' NW é o rumo de AB, sem inverter o sentido; 132°15' SE apresenta o azimute como se fosse rumo (rumo nunca passa de 90°); 47°45' SW inverte só um dos pontos cardeais; 42°15' SE vem de subtrair 90° do contra-azimute."
+  },
+  {
+   "id": "ce21-q5",
+   "sub": "azimute em poligonal por deflexão",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em uma poligonal aberta, o lado AB tem azimute de 130°. No vértice B, o caminhamento segue para C com deflexão de 75° à esquerda. O azimute do lado BC é",
+   "alternativas": [
+    "205°",
+    "125°",
+    "235°",
+    "55°",
+    "25°"
+   ],
+   "correta": 3,
+   "explicacao": "1) Deflexão é o ângulo entre o prolongamento do lado anterior e o lado seguinte. Deflexão à direita soma ao azimute; à esquerda, subtrai. 2) Az BC = 130° − 75° = 55° (quadrante NE, rumo 55° NE). Conferência visual: AB vai para o sudeste; virar 75° para a esquerda (sentido anti-horário) leva o caminhamento para o nordeste. Erros que geram os distratores: 205° é somar a deflexão como se fosse à direita; 235° é o contra-azimute do resultado correto (55° + 180°); 125° é confundir azimute com rumo e aplicar 180° − 55°; 25° é tratar os 75° como ângulo interno e subtrair a deflexão 180° − 75° = 105° (130° − 105° = 25°)."
+  },
+  {
+   "id": "ce21-q6",
+   "sub": "azimute por ângulo horizontal horário",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "O lado AB de uma poligonal tem azimute de 60°. Estacionado em B, o topógrafo visou A (ré) e, girando no sentido horário, mediu 250° até visar C (vante). O rumo do lado BC é",
+   "alternativas": [
+    "50° SE",
+    "50° NW",
+    "10° SW",
+    "70° NE",
+    "50° NE"
+   ],
+   "correta": 0,
+   "explicacao": "1) Em B, a visada de ré aponta para A, ou seja, tem o contra-azimute de AB: Az BA = 60° + 180° = 240°. 2) O ângulo horário de 250° é contado a partir dessa visada: Az BC = 240° + 250° = 490°; tirando a volta completa, 490° − 360° = 130°. (Regra equivalente: Az vante = Az anterior + ângulo horário − 180°.) 3) 130° está no quadrante SE: R = 180° − 130° = 50°. Rumo: 50° SE. Erros que geram os distratores: 50° NW vem de somar 60° + 250° = 310° sem passar pelo contra-azimute; 10° SW vem de 250° − 60° = 190°; 70° NE vem de 250° − 180° = 70°, esquecendo o azimute de AB; 50° NE tem o ângulo certo e o quadrante errado."
+  },
+  {
+   "id": "ce21-q7",
+   "sub": "erro de fechamento angular e compensação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em uma poligonal fechada de 7 vértices, a soma dos ângulos internos medidos resultou em 900°01'10″. Distribuindo o erro igualmente entre os ângulos, a correção a aplicar em cada ângulo interno é",
+   "alternativas": [
+    "+10″",
+    "−1'10″",
+    "−10″",
+    "−11,7″",
+    "−14″"
+   ],
+   "correta": 2,
+   "explicacao": "1) Soma teórica dos ângulos internos de poligonal fechada de n lados: (n − 2) × 180° = 5 × 180° = 900°. 2) Erro de fechamento angular = medido − teórico = 900°01'10″ − 900° = +1'10″ = +70″. 3) A correção tem sinal contrário ao erro e, distribuída igualmente, vale −70″ ÷ 7 = −10″ por ângulo. Conferência: 7 × 10″ = 70″, e a soma corrigida volta a 900°. Erros que geram os distratores: +10″ acerta o valor, mas soma em vez de subtrair (aumenta o erro); −1'10″ aplica o erro inteiro em cada ângulo; −11,7″ divide por 6 (n − 1) em vez de 7; −14″ divide por 5, confundindo o (n − 2) da fórmula com o número de ângulos. Antes de compensar, o erro deve ser comparado com a tolerância especificada para o levantamento."
+  },
+  {
+   "id": "ce21-q8",
+   "sub": "área por coordenadas (Gauss)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um lote foi levantado por coordenadas planas, em metros, com os vértices percorridos nesta ordem: A (10; 10), B (50; 10), C (60; 40) e D (20; 50), sendo o primeiro valor a abscissa x e o segundo a ordenada y. Pela fórmula de Gauss, a área do lote é, em m²,",
+   "alternativas": [
+    "2.900",
+    "3.850",
+    "2.000",
+    "1.200",
+    "1.450"
+   ],
+   "correta": 4,
+   "explicacao": "Fórmula de Gauss: A = ½ · |Σ (x<sub>i</sub> · y<sub>i+1</sub>) − Σ (x<sub>i+1</sub> · y<sub>i</sub>)|, repetindo o primeiro vértice no fim. 1) Produtos em diagonal descendente: 10·10 + 50·40 + 60·50 + 20·10 = 100 + 2.000 + 3.000 + 200 = 5.300. 2) Produtos em diagonal ascendente: 50·10 + 60·10 + 20·40 + 10·50 = 500 + 600 + 800 + 500 = 2.400. 3) Diferença: 5.300 − 2.400 = 2.900. 4) Metade: 2.900 ÷ 2 = 1.450 m². Erros que geram os distratores: 2.900 é esquecer a divisão por 2; 3.850 é somar as duas somas e dividir por 2; 2.000 é a área do retângulo que envolve o lote (50 × 40); 1.200 é a estimativa grosseira 40 × 30, que despreza a inclinação dos lados BC e DA.",
+   "fonte": "Fórmula de Gauss (área de polígono por coordenadas)"
+  },
+  {
+   "id": "ce21-q9",
+   "sub": "área por coordenadas (trapézio)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Os vértices de um terreno, em metros, são A (10; 10), B (50; 10), C (50; 40) e D (10; 30), nessa ordem (x; y). A área do terreno é, em m²,",
+   "alternativas": [
+    "2.000",
+    "1.000",
+    "1.200",
+    "800",
+    "500"
+   ],
+   "correta": 1,
+   "explicacao": "Atalho geométrico: AB e CD não são paralelos, mas AD (x = 10) e BC (x = 50) são verticais. O terreno é um trapézio de bases verticais AD = 30 − 10 = 20 m e BC = 40 − 10 = 30 m, com altura (distância entre as bases) de 50 − 10 = 40 m. Área = (20 + 30) ÷ 2 × 40 = 1.000 m². Conferência por Gauss: descendente = 10·10 + 50·40 + 50·30 + 10·10 = 3.700; ascendente = 50·10 + 50·10 + 10·40 + 10·30 = 1.700; (3.700 − 1.700) ÷ 2 = 1.000 m². Erros que geram os distratores: 2.000 é esquecer o ½ de Gauss; 1.200 é usar só a base maior (40 × 30); 800 é usar só a base menor (40 × 20); 500 é dividir por 2 duas vezes.",
+   "fonte": "Fórmula de Gauss; decomposição em trapézios"
+  },
+  {
+   "id": "ce21-q10",
+   "sub": "área em escala",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em uma planta na escala 1:2.000, a área de uma praça mede 15 cm² no papel. A área real da praça é",
+   "alternativas": [
+    "3 m²",
+    "600 m²",
+    "60.000 m²",
+    "6.000 m²",
+    "30.000 m²"
+   ],
+   "correta": 3,
+   "explicacao": "Na escala 1:M, as distâncias se multiplicam por M e as áreas por M². 1) M² = 2.000² = 4.000.000. 2) Área real = 15 cm² × 4.000.000 = 60.000.000 cm². 3) Como 1 m² = 10.000 cm², 60.000.000 ÷ 10.000 = 6.000 m². Conferência por lados: um quadrado de 1 cm × 1 cm no papel representa 20 m × 20 m = 400 m² no terreno; 15 × 400 = 6.000 m². Erros que geram os distratores: 3 m² é multiplicar a área só por M (15 × 2.000 = 30.000 cm²); 600 m² e 60.000 m² erram a conversão de cm² para m² por um fator 10; 30.000 m² multiplica a área só por M (15 × 2.000 = 30.000) e ainda lê o resultado como m², sem converter cm².",
+   "fonte": "Escala: área real = área no desenho × M²"
+  },
+  {
+   "id": "ce21-q11",
+   "sub": "precisão gráfica e erro de graficismo",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Adotando o erro de graficismo de 0,2 mm, a menor dimensão do terreno que pode ser representada numa planta na escala 1:5.000 é",
+   "alternativas": [
+    "0,2 m",
+    "2 m",
+    "1 m",
+    "10 m",
+    "0,1 m"
+   ],
+   "correta": 2,
+   "explicacao": "Precisão gráfica = erro de graficismo × denominador da escala. 1) 0,2 mm × 5.000 = 1.000 mm. 2) 1.000 mm = 1 m. Portanto, detalhes menores que 1 m no terreno não aparecem de forma confiável na planta 1:5.000. Esse raciocínio orienta a escolha da escala: se é preciso representar detalhes de 0,2 m, a escala precisa ser 1:1.000 ou maior. Erros que geram os distratores: 0,2 m usa denominador 1.000; 2 m usa 0,4 mm ou escala 1:10.000; 10 m é errar a conversão de mm para m (dividir por 100); 0,1 m é dividir por 10.000.",
+   "fonte": "NBR 13133:2021, item 3.24"
+  },
+  {
+   "id": "ce21-q12",
+   "sub": "declividade e distância horizontal",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Numa planta na escala 1:250, com curvas de nível de 1 m em 1 m, o trecho entre duas curvas consecutivas tem declividade uniforme de 5%. A distância horizontal no terreno entre essas curvas é",
+   "alternativas": [
+    "20 m",
+    "5 m",
+    "50 m",
+    "0,05 m",
+    "2 m"
+   ],
+   "correta": 0,
+   "explicacao": "Declividade = desnível ÷ distância horizontal; logo, distância horizontal = desnível ÷ declividade. 1) Desnível entre curvas consecutivas = equidistância = 1 m. 2) Declividade = 5% = 0,05. 3) DH = 1 ÷ 0,05 = 20 m. A escala 1:250 é dado supérfluo: ela serviria apenas para achar a medida no papel (20 m ÷ 250 = 8 cm), o que a questão não pede. Erros que geram os distratores: 5 m é dividir 5 por 1 (confundir o percentual com a distância); 50 m é usar 2% ou dividir por 0,02; 0,05 m é multiplicar o desnível pela declividade (1 × 0,05) em vez de dividir; 2 m é errar a vírgula (1 ÷ 0,5)."
+  },
+  {
+   "id": "ce21-q13",
+   "sub": "declividade a partir da planta",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em uma planta na escala 1:1.000, os pontos P e Q, de cotas 742,0 m e 745,6 m, estão a 6 cm de distância no papel. A declividade média do terreno entre P e Q é",
+   "alternativas": [
+    "0,6%",
+    "60%",
+    "16,7%",
+    "0,06%",
+    "6%"
+   ],
+   "correta": 4,
+   "explicacao": "1) Distância horizontal real: 6 cm × 1.000 = 6.000 cm = 60 m. 2) Desnível: 745,6 − 742,0 = 3,6 m. 3) Declividade = desnível ÷ distância horizontal = 3,6 ÷ 60 = 0,06 = 6%. Aqui a escala é necessária, porque a distância foi dada no papel. Erros que geram os distratores: 0,6% e 60% vêm de errar a conversão de cm para m por um fator 10; 16,7% é inverter a razão (60 ÷ 3,6 = 16,7, sem sentido físico como declividade); 0,06% é parar na razão 0,06 e escrevê-la como se já fosse percentual, sem multiplicar por 100."
+  },
+  {
+   "id": "ce21-q14",
+   "sub": "distância inclinada x horizontal",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma rampa de acesso vence um desnível de 3,0 m ao longo de uma distância horizontal de 4,0 m. A distância inclinada ao longo da rampa e a declividade valem, respectivamente,",
+   "alternativas": [
+    "5,0 m e 60%",
+    "5,0 m e 75%",
+    "7,0 m e 75%",
+    "5,0 m e 133%",
+    "4,0 m e 75%"
+   ],
+   "correta": 1,
+   "explicacao": "1) Distância inclinada pelo teorema de Pitágoras: √(3,0² + 4,0²) = √(9 + 16) = √25 = 5,0 m. 2) Declividade = desnível ÷ distância horizontal = 3,0 ÷ 4,0 = 0,75 = 75%. Lembre: a declividade usa sempre a distância horizontal, não a inclinada. Referência útil: 100% corresponde a 45° (desnível igual à distância horizontal). Erros que geram os distratores: 60% divide o desnível pela distância inclinada (3 ÷ 5), que dá o seno do ângulo, não a declividade; 7,0 m soma os catetos; 133% inverte a razão (4 ÷ 3); 4,0 m confunde distância inclinada com horizontal."
+  },
+  {
+   "id": "ce21-q15",
+   "sub": "nivelamento geométrico composto",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Num nivelamento geométrico, partiu-se de uma RN de cota 520,000 m. Na 1ª estação: ré na RN = 2,315 m; vante no ponto de mudança 1 = 0,842 m. O nível foi mudado de lugar. Na 2ª estação: ré no ponto 1 = 1,507 m; vante no ponto B = 2,960 m. A cota do ponto B é",
+   "alternativas": [
+    "519,980 m",
+    "521,473 m",
+    "527,624 m",
+    "520,020 m",
+    "522,980 m"
+   ],
+   "correta": 3,
+   "explicacao": "Altura do instrumento (AI) = cota conhecida + ré; cota do ponto = AI − vante. 1) 1ª estação: AI = 520,000 + 2,315 = 522,315 m; cota do ponto 1 = 522,315 − 0,842 = 521,473 m. 2) 2ª estação: AI = 521,473 + 1,507 = 522,980 m; cota de B = 522,980 − 2,960 = 520,020 m. Conferência: Σ ré − Σ vante = (2,315 + 1,507) − (0,842 + 2,960) = 3,822 − 3,802 = +0,020 m, e 520,000 + 0,020 = 520,020 m. Erros que geram os distratores: 519,980 m inverte ré e vante (soma a vante e subtrai a ré); 521,473 m é a cota do ponto de mudança, parando na 1ª estação; 527,624 m soma todas as leituras à cota da RN; 522,980 m é a altura do instrumento da 2ª estação, sem descontar a vante em B.",
+   "fonte": "NBR 13133:2021, item 5.5.2.1 (nivelamento geométrico)"
+  },
+  {
+   "id": "ce21-q16",
+   "sub": "interpolação entre curvas de nível",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "O ponto A está sobre a curva de nível 615 m e o ponto B sobre a curva 620 m, a 40 m de distância horizontal, com declividade uniforme entre eles. Um ponto P, no segmento AB a 16 m de A, tem cota aproximada de",
+   "alternativas": [
+    "617 m",
+    "618 m",
+    "617,5 m",
+    "613 m",
+    "615,4 m"
+   ],
+   "correta": 0,
+   "explicacao": "Interpolação linear: com declividade uniforme, o desnível cresce na mesma proporção da distância. 1) Desnível entre as curvas: 620 − 615 = 5 m em 40 m, ou seja, 5 ÷ 40 = 0,125 m por metro (12,5%). 2) Em 16 m a partir de A: 16 × 0,125 = 2 m. 3) Cota de P = 615 + 2 = 617 m. Conferência pela proporção: 16 ÷ 40 = 0,4 da distância; 0,4 × 5 m = 2 m. Erros que geram os distratores: 618 m mede os 16 m a partir de B (620 − 2) ou arredonda para cima; 617,5 m é a cota do ponto médio, que estaria a 20 m de A; 613 m subtrai os 2 m, descendo a partir de A em vez de subir para B; 615,4 m soma a fração 0,4 diretamente à cota, sem multiplicá-la pelo desnível de 5 m."
+  },
+  {
+   "id": "ce21-q17",
+   "sub": "propriedades das curvas de nível",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Sobre as curvas de nível de uma planta topográfica, é correto afirmar que",
+   "alternativas": [
+    "a curva mestra é desenhada a cada dez curvas.",
+    "curvas de cotas diferentes se cruzam em terrenos muito acidentados.",
+    "curvas mais próximas entre si indicam terreno mais íngreme.",
+    "a equidistância vertical varia conforme a declividade do trecho.",
+    "uma curva pode terminar no meio da planta quando o terreno fica plano."
+   ],
+   "correta": 2,
+   "explicacao": "Curva de nível é a linha que une pontos de mesma cota ou altitude (NBR 13133:2021, item 3.20). Como a equidistância vertical é constante em toda a planta, quanto menor a distância horizontal entre curvas consecutivas, maior a declividade: curvas próximas indicam terreno íngreme; afastadas, terreno suave. Por que as demais estão erradas: a curva mestra é a quinta curva (a cada cinco equidistâncias), não a décima; curvas de cotas diferentes não se cruzam, pois um mesmo ponto não pode ter duas cotas (a exceção teórica, paredão vertical ou saliência negativa, não muda a resposta da prova); a equidistância é fixada para a planta inteira (depende da escala e da precisão), não muda de trecho para trecho; e a curva é contínua: ela fecha sobre si mesma ou sai pelos limites do desenho, nunca termina de repente.",
+   "fonte": "NBR 13133:2021, item 3.20"
+  },
+  {
+   "id": "ce21-q18",
+   "sub": "talvegue e divisor de águas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em uma planta, as curvas de nível formam uma sequência de \"V\" cujos vértices apontam para as curvas de cotas mais altas. Esse desenho indica a presença de",
+   "alternativas": [
+    "um divisor de águas.",
+    "um cume.",
+    "uma garganta (sela).",
+    "uma depressão.",
+    "um talvegue."
+   ],
+   "correta": 4,
+   "explicacao": "Talvegue é a linha de encontro de duas vertentes pela base, por onde as águas correm (vale). Ao atravessar um vale, as curvas de nível sobem para dentro dele e formam um V cujo vértice aponta para montante, isto é, para as cotas mais altas. No divisor de águas (espigão), ocorre o inverso: o V aponta para as cotas mais baixas, porque as curvas contornam uma crista que avança para a parte baixa. Mnemônico: no vale, o V \"sobe o rio\" em direção à nascente. Os demais distratores: cume é representado por curvas fechadas com cota crescendo para o centro; depressão, por curvas fechadas com cota decrescendo para o centro; garganta (sela) é o ponto baixo entre dois cumes, com curvas em forma de ampulheta, e não uma sequência de V."
+  },
+  {
+   "id": "ce21-q19",
+   "sub": "sistema UTM: conceitos",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "A respeito do sistema de projeção UTM, adotado pelo Sistema Cartográfico Brasileiro, é correto afirmar que",
+   "alternativas": [
+    "divide a Terra em 120 fusos de 3° de amplitude.",
+    "divide a Terra em 60 fusos de 6° de amplitude.",
+    "é uma projeção cônica, conforme e tangente.",
+    "atribui E = 0 m ao meridiano central de cada fuso.",
+    "atribui N = 0 m ao Equador no hemisfério sul."
+   ],
+   "correta": 1,
+   "explicacao": "O UTM divide a Terra em 60 fusos de 6° de longitude (360° ÷ 6° = 60), numerados de oeste para leste a partir do antimeridiano de Greenwich. A projeção é cilíndrica, transversa, conforme e secante, com fator de escala k<sub>0</sub> = 0,9996 no meridiano central. Para evitar coordenadas negativas, o meridiano central recebe E = 500.000 m, e o Equador recebe N = 0 m no hemisfério norte e N = 10.000.000 m no hemisfério sul. Erros dos distratores: 120 fusos de 3° não é o UTM (fusos de 2° e 1° aparecem nos sistemas RTM e LTM); a projeção é cilíndrica e secante, não cônica e tangente; E = 0 no meridiano central geraria coordenadas negativas a oeste; N = 0 no Equador vale para o hemisfério norte, não para o sul.",
+   "fonte": "NBR 13133:2021, Anexo O (Tabela O.1)"
+  },
+  {
+   "id": "ce21-q20",
+   "sub": "UTM: fuso e meridiano central",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Um ponto no centro de Guaratinguetá/SP tem longitude aproximada de 45°12' W. Sabendo que os fusos UTM têm 6° e são numerados a partir do antimeridiano de Greenwich (180°), assinale a alternativa correta sobre esse ponto.",
+   "alternativas": [
+    "Fuso 23, MC 45° W; E pouco maior que 500.000 m.",
+    "Fuso 22, MC 45° W; E pouco menor que 500.000 m.",
+    "Fuso 23, MC 48° W; E pouco maior que 500.000 m.",
+    "Fuso 23, MC 45° W; E pouco menor que 500.000 m.",
+    "Fuso 24, MC 42° W; E pouco menor que 500.000 m."
+   ],
+   "correta": 3,
+   "explicacao": "1) Contando de 180° W para leste, em fatias de 6°: o fuso n vai de (186 − 6n)° W a (180 − 6n)° W. Para n = 23: de 48° W a 42° W, faixa que contém 45°12' W. 2) Meridiano central = centro do fuso = 45° W (fórmula: 6n − 183 = 138 − 183 = −45°). 3) O ponto está 12' a oeste do meridiano central. Como o MC recebe E = 500.000 m e E cresce para leste, um ponto a oeste do MC tem E um pouco menor que 500.000 m. Erros dos distratores: E maior que 500.000 m seria um ponto a leste do MC; o fuso 22 tem MC 51° W e o fuso 24 tem MC 39° W (a alternativa que associa o fuso 24 ao MC 42° W erra duas vezes: 42° W é só o limite leste do fuso 23); 48° W e 42° W são os limites do fuso 23, não o seu meridiano central.",
+   "fonte": "NBR 13133:2021, Anexo O"
+  },
+  {
+   "id": "ce21-q21",
+   "sub": "cota, altitude e tipos de levantamento",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Sobre altimetria e levantamentos topográficos, assinale a alternativa correta.",
+   "alternativas": [
+    "Cota refere-se a uma superfície arbitrária; altitude, ao nível médio do mar.",
+    "As altitudes oficiais do Brasil são medidas a partir do elipsoide SIRGAS2000.",
+    "O ângulo zenital é medido a partir do plano horizontal do instrumento.",
+    "O levantamento planialtimétrico dispensa a representação do relevo.",
+    "O nivelamento trigonométrico usa mira vertical e visadas horizontais."
+   ],
+   "correta": 0,
+   "explicacao": "Cota é a distância vertical de um ponto a uma superfície de referência qualquer (NBR 13133:2021, item 3.18); altitude é referida ao nível médio do mar (item 3.11). Por que as demais estão erradas: as altitudes do Sistema Geodésico Brasileiro são referidas aos data verticais de Imbituba (SC) e Santana (AP), definidos por marégrafos; a altura sobre o elipsoide é a altitude geodésica, que não é a usada nas RNs; o ângulo zenital parte da vertical acima do observador, e o que parte do horizonte é o ângulo de inclinação; o levantamento planialtimétrico é o planimétrico acrescido da altimetria do relevo (itens 3.35 e 3.36); e mira vertical com visadas horizontais de ré e vante caracteriza o nivelamento geométrico (item 5.5.2.1), enquanto o trigonométrico usa o ângulo vertical da visada (item 5.5.3).",
+   "fonte": "NBR 13133:2021, itens 3.11, 3.18, 3.35, 3.36, 5.5.2.1 e 5.5.3"
+  },
+  {
+   "id": "ce21-q22",
+   "sub": "declinação magnética",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Com uma bússola, mediu-se o azimute magnético de 40° para um alinhamento. No local, a declinação magnética é de 21° W, isto é, o norte magnético está 21° a oeste do norte verdadeiro. O azimute verdadeiro do alinhamento é",
+   "alternativas": [
+    "61°",
+    "21°",
+    "19°",
+    "341°",
+    "199°"
+   ],
+   "correta": 2,
+   "explicacao": "Declinação magnética é o ângulo entre o norte verdadeiro (geográfico) e o norte magnético; varia com o lugar e com o tempo. 1) O norte magnético está 21° a oeste (à esquerda) do verdadeiro. 2) O azimute magnético de 40° é contado a partir do norte magnético, que já começa 21° à esquerda do norte verdadeiro. 3) Logo, a partir do norte verdadeiro, o alinhamento está a 40° − 21° = 19°. Regra prática: Az verdadeiro = Az magnético + declinação, com declinação leste positiva e oeste negativa. Desenhar as duas setas de norte evita a troca de sinal. Erros que geram os distratores: 61° soma a declinação oeste; 21° é tomar a própria declinação como resposta; 341° calcula 360° − 19°, aplicando regra de rumo; 199° soma 180° ao resultado, confundindo com contra-azimute."
+  },
+  {
+   "id": "ce21-q23",
+   "sub": "distância e direção entre coordenadas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para a locação de uma obra, o ponto A tem coordenadas E = 300 m e N = 500 m, e o ponto B, E = 330 m e N = 460 m. A distância horizontal de A até B e o quadrante do alinhamento AB são",
+   "alternativas": [
+    "50 m, quadrante NE",
+    "70 m, quadrante SE",
+    "50 m, quadrante NW",
+    "10 m, quadrante SE",
+    "50 m, quadrante SE"
+   ],
+   "correta": 4,
+   "explicacao": "1) Diferenças de coordenadas de A para B: ΔE = 330 − 300 = +30 m (para leste) e ΔN = 460 − 500 = −40 m (para sul). 2) Distância horizontal = √(30² + 40²) = √(900 + 1.600) = √2.500 = 50 m (triângulo 3-4-5). 3) Com ΔE positivo e ΔN negativo, AB aponta para o sudeste: quadrante SE. Se quisesse o rumo, seria o ângulo cuja tangente é 30 ÷ 40, medido a partir do Sul. Erros que geram os distratores: NE ignora o sinal negativo de ΔN; NW é o quadrante do alinhamento BA, de B para A; 70 m soma os catetos (30 + 40); 10 m subtrai os catetos (40 − 30)."
+  },
+  {
+   "id": "ce21-q24",
+   "sub": "estadimetria (taqueometria)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Num levantamento por estadimetria com teodolito de constante 100 e luneta na horizontal, as leituras na mira foram: fio superior 1,620 m, fio médio 1,445 m e fio inferior 1,270 m. A distância horizontal do aparelho à mira é",
+   "alternativas": [
+    "3,5 m",
+    "35 m",
+    "350 m",
+    "144,5 m",
+    "17,5 m"
+   ],
+   "correta": 1,
+   "explicacao": "Na estadimetria, a distância horizontal é proporcional ao intervalo lido entre os fios estadimétricos: DH = K × (FS − FI) × cos² α, em que α é o ângulo de inclinação da luneta. 1) Intervalo na mira: 1,620 − 1,270 = 0,350 m. 2) Luneta horizontal: α = 0°, cos² α = 1. 3) DH = 100 × 0,350 × 1 = 35 m. Conferência: o fio médio deve ser a média dos extremos, (1,620 + 1,270) ÷ 2 = 1,445 m, e é; ele serve para conferir a leitura e para o cálculo do desnível, não para a distância. Erros que geram os distratores: 3,5 m e 350 m erram a constante por um fator 10; 144,5 m multiplica o fio médio por 100; 17,5 m usa a metade do intervalo (FS − FM).",
+   "fonte": "Taqueometria (estadimetria): DH = K · (FS − FI) · cos² α"
+  }
+ ]
+}
