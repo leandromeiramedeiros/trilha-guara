@@ -40,8 +40,37 @@ function checkFala(text, where, base, free, E, W, lim = [12, 150]) {
   const extra = nums(text).filter(n => !base.has(n) && !(/^\d+$/.test(n) && Number(n) <= free));
   if (extra.length) E(`${where}: número(s) na narração que não estão no texto verificado da tela: ${[...new Set(extra)].join(', ')} (não acrescente dados; números sempre em algarismos)`);
 }
+/* Lint geométrico de figura: tudo dentro do viewBox, rótulos sem sobreposição, só cores do tema.
+   Estima a largura do texto (0,56 × tamanho da fonte por caractere). Devolve a lista de problemas. */
+export function lintFig(svg) {
+  const out = [], s = String(svg || '');
+  const vb = (s.match(/viewBox\s*=\s*"([^"]+)"/i) || [])[1];
+  if (!vb) return ['sem viewBox'];
+  const [vx, vy, vw, vh] = vb.trim().split(/[\s,]+/).map(Number);
+  if (![vx, vy, vw, vh].every(Number.isFinite) || vw < 200 || vw > 400 || vh < 60 || vh > 320) out.push(`viewBox fora do padrão (largura 200 a 400, altura 60 a 320): "${vb}"`);
+  if (/\stransform\s*=/i.test(s)) out.push('não use transform (posicione por coordenadas)');
+  if (/<(tspan|style|image|foreignObject|script|a|use|defs)\b/i.test(s)) out.push('elemento não permitido em figura (tspan, style, image, foreignObject, script, a, use, defs)');
+  for (const m of s.matchAll(/\s(fill|stroke)\s*=\s*"([^"]*)"/gi)) if (!/^(none|currentColor)$/i.test(m[2].trim())) out.push(`cor fixa ${m[1]}="${m[2]}" (use currentColor ou none; para preencher claro use fill-opacity)`);
+  const attr = (a, k) => { const r = a.match(new RegExp('\\s' + k + '\\s*=\\s*"([^"]*)"', 'i')); return r ? r[1] : null; };
+  const boxes = [];
+  for (const m of s.matchAll(/<text\b([^>]*)>([\s\S]*?)<\/text>/gi)) {
+    const a = ' ' + m[1], txt = strip(m[2]).replace(/&[a-z#0-9]+;/gi, 'x');
+    const x = Number(attr(a, 'x')), y = Number(attr(a, 'y')), fs = Number(attr(a, 'font-size'));
+    if (!Number.isFinite(x) || !Number.isFinite(y) || attr(a, 'x') == null || attr(a, 'y') == null) { out.push(`<text> sem x/y numéricos: "${txt.slice(0, 30)}"`); continue; }
+    if (!Number.isFinite(fs) || fs < 11 || fs > 18) { out.push(`<text> "${txt.slice(0, 30)}": font-size deve ser um número de 11 a 18`); continue; }
+    const w = txt.length * fs * 0.56, anc = (attr(a, 'text-anchor') || 'start').toLowerCase();
+    const x0 = anc === 'middle' ? x - w / 2 : anc === 'end' ? x - w : x;
+    const b = { t: txt, x0, x1: x0 + w, y0: y - 0.8 * fs, y1: y + 0.25 * fs };
+    if (b.x0 < vx - 3 || b.x1 > vx + vw + 3 || b.y0 < vy - 3 || b.y1 > vy + vh + 3) out.push(`texto "${txt.slice(0, 30)}" sai do viewBox (ocupa x ${Math.round(b.x0)} a ${Math.round(b.x1)}, y ${Math.round(b.y0)} a ${Math.round(b.y1)})`);
+    for (const o of boxes) if (Math.min(b.x1, o.x1) - Math.max(b.x0, o.x0) > 3 && Math.min(b.y1, o.y1) - Math.max(b.y0, o.y0) > 3) out.push(`textos sobrepostos: "${txt.slice(0, 24)}" e "${o.t.slice(0, 24)}"`);
+    boxes.push(b);
+  }
+  if (!/<(line|rect|circle|ellipse|path|polygon|polyline)\b/i.test(s)) out.push('figura só com texto (desenhe a ideia: barras, setas, formas)');
+  return out;
+}
 function checkFig(svg, where, base, E, W) {
   checkHtml(svg, where, E, W);
+  for (const p of lintFig(svg)) W(`${where}: figura: ${p}`);
   if (!/^\s*<svg\b/i.test(svg || '')) E(`${where}: fig deve ser um <svg>`);
   const txt = (String(svg || '').match(/<text\b[^>]*>[\s\S]*?<\/text>/gi) || []).join(' ');
   const extra = nums(txt).filter(n => !base.has(n));

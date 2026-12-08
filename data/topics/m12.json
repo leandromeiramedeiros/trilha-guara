@@ -24,12 +24,23 @@
     {
      "t": "conceito",
      "titulo": "Laje: quanto concreto pedir?",
-     "html": "<p>Laje de <b>5 m</b> por <b>4 m</b>, com <b>10 cm</b> de espessura. Quem faz 5 × 4 × 10 pede <b>200 m³</b>: cem vezes o necessário.</p><svg viewBox=\"0 0 320 120\"><polygon points=\"55,78 105,42 275,42 225,78\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"55\" y=\"78\" width=\"170\" height=\"14\"/><polyline points=\"55,78 105,42 275,42 225,78\"/><polyline points=\"275,42 275,56 225,92\"/></g><g fill=\"currentColor\" font-size=\"13\"><text x=\"140\" y=\"112\" text-anchor=\"middle\">5 m</text><text x=\"262\" y=\"86\">4 m</text><text x=\"50\" y=\"90\" text-anchor=\"end\">10 cm</text></g></svg><div class=\"formula\">V = comprimento × largura × altura</div><p>As três medidas precisam estar na <b>mesma unidade</b>. Como 10 cm = 0,1 m:</p><p>5 × 4 × 0,1 = <b>2 m³</b>.</p><div class=\"callout\">Volume conta quantos cubos de 1 m de aresta cabem no sólido. Por isso a unidade é m³.</div>"
+     "html": "<p>Laje de <b>5 m</b> por <b>4 m</b>, com <b>10 cm</b> de espessura. Quem faz 5 × 4 × 10 pede <b>200 m³</b>: cem vezes o necessário.</p><svg viewBox=\"0 0 320 120\"><polygon points=\"55,78 105,42 275,42 225,78\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"55\" y=\"78\" width=\"170\" height=\"14\"/><polyline points=\"55,78 105,42 275,42 225,78\"/><polyline points=\"275,42 275,56 225,92\"/></g><g fill=\"currentColor\" font-size=\"13\"><text x=\"140\" y=\"112\" text-anchor=\"middle\">5 m</text><text x=\"262\" y=\"86\">4 m</text><text x=\"50\" y=\"90\" text-anchor=\"end\">10 cm</text></g></svg><div class=\"formula\">V = comprimento × largura × altura</div><p>As três medidas precisam estar na <b>mesma unidade</b>. Como 10 cm = 0,1 m:</p><p>5 × 4 × 0,1 = <b>2 m³</b>.</p><div class=\"callout\">Volume conta quantos cubos de 1 m de aresta cabem no sólido. Por isso a unidade é m³.</div>",
+     "pontos": [
+      "V = comprimento × largura × altura",
+      "Tudo na <b>mesma unidade</b>: 10 cm = <b>0,1 m</b>",
+      "Laje 5 × 4 × 0,1 = <b>2 m³</b> (não 200 m³)"
+     ]
     },
     {
      "t": "conceito",
      "titulo": "Do volume para os litros",
-     "html": "<p>A prova dá as medidas em metros e pede a resposta em <b>litros</b>. Decore a ponte:</p><table><thead><tr><th>volume</th><th>capacidade</th></tr></thead><tbody><tr><td>1 m³</td><td>1.000 L</td></tr><tr><td>1 dm³</td><td>1 L</td></tr><tr><td>1 cm³</td><td>1 mL</td></tr></tbody></table><p>Por quê? 1 m = 10 dm. Um cubo de 1 m de aresta tem 10 × 10 × 10 = <b>1.000 dm³</b>, e cada dm³ é 1 litro.</p><div class=\"callout\">De m³ para litros: multiplique por 1.000. De litros para m³: divida por 1.000.</div>"
+     "html": "<p>A prova dá as medidas em metros e pede a resposta em <b>litros</b>. Decore a ponte:</p><table><thead><tr><th>volume</th><th>capacidade</th></tr></thead><tbody><tr><td>1 m³</td><td>1.000 L</td></tr><tr><td>1 dm³</td><td>1 L</td></tr><tr><td>1 cm³</td><td>1 mL</td></tr></tbody></table><p>Por quê? 1 m = 10 dm. Um cubo de 1 m de aresta tem 10 × 10 × 10 = <b>1.000 dm³</b>, e cada dm³ é 1 litro.</p><div class=\"callout\">De m³ para litros: multiplique por 1.000. De litros para m³: divida por 1.000.</div>",
+     "pontos": [
+      "1 m³ = <b>1.000 L</b>; 1 dm³ = 1 L; 1 cm³ = 1 mL",
+      "m³ → litros: <b>× 1.000</b>; litros → m³: <b>÷ 1.000</b>",
+      "1 m = 10 dm: 10 × 10 × 10 = 1.000 dm³"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"20\" y=\"50\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"20,50 44,30 124,30 100,50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"124,30 124,110 100,130\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"60\" y=\"95\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">1.000 dm³</text><text x=\"60\" y=\"146\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">10 dm</text><text x=\"150\" y=\"66\" font-size=\"13\" fill=\"currentColor\">m³</text><path d=\"M178,61 H268 M260,55 L268,61 L260,67\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"280\" y=\"66\" font-size=\"13\" fill=\"currentColor\">L</text><text x=\"223\" y=\"49\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">× 1.000</text><text x=\"150\" y=\"121\" font-size=\"13\" fill=\"currentColor\">L</text><path d=\"M178,116 H268 M260,110 L268,116 L260,122\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"280\" y=\"121\" font-size=\"13\" fill=\"currentColor\">m³</text><text x=\"223\" y=\"104\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">÷ 1.000</text></svg>"
     },
     {
      "t": "exemplo",
@@ -41,7 +52,8 @@
       "Ache 1/4 da capacidade, dividindo por 4: 3.000 ÷ 4 = <b>750 L</b>.",
       "O reservatório tem 3/4, que são 3 pedaços de 750 L: 3 × 750 = <b>2.250 L</b>."
      ],
-     "resposta": "<b>2.250 L</b>. Checagem: 3/4 fica entre a metade (1.500 L) e o total (3.000 L). Quem marca 3.000 L parou na capacidade e esqueceu a fração."
+     "resposta": "<b>2.250 L</b>. Checagem: 3/4 fica entre a metade (1.500 L) e o total (3.000 L). Quem marca 3.000 L parou na capacidade e esqueceu a fração.",
+     "fig": "<svg viewBox=\"0 0 320 115\"><text x=\"160\" y=\"20\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">3.000 L = capacidade</text><rect x=\"20\" y=\"30\" width=\"210\" height=\"40\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"none\"/><rect x=\"20\" y=\"30\" width=\"280\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M90,30 V70 M160,30 V70 M230,30 V70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"55\" y=\"55\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">750 L</text><text x=\"125\" y=\"55\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">750 L</text><text x=\"195\" y=\"55\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">750 L</text><text x=\"265\" y=\"55\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">750 L</text><path d=\"M20,78 V84 H230 V78\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"125\" y=\"104\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">3/4 = 2.250 L</text></svg>"
     },
     {
      "t": "quiz",
@@ -58,7 +70,13 @@
     {
      "t": "conceito",
      "titulo": "Cubo: três medidas iguais",
-     "html": "<p>No cubo, comprimento, largura e altura têm a mesma medida: a <b>aresta</b> (a).</p><div class=\"formula\">V = a × a × a = a³</div><p>A banca dá o volume e pede a aresta. Sem calculadora, a saída é reconhecer os <b>cubos perfeitos</b>:</p><table><thead><tr><th>aresta</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>10</th></tr></thead><tbody><tr><td>volume</td><td>8</td><td>27</td><td>64</td><td>125</td><td>216</td><td>1.000</td></tr></tbody></table><div class=\"callout\">a³ não é 3 × a. Com aresta 4, o volume é 4 × 4 × 4 = 64, e não 12.</div>"
+     "html": "<p>No cubo, comprimento, largura e altura têm a mesma medida: a <b>aresta</b> (a).</p><div class=\"formula\">V = a × a × a = a³</div><p>A banca dá o volume e pede a aresta. Sem calculadora, a saída é reconhecer os <b>cubos perfeitos</b>:</p><table><thead><tr><th>aresta</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>10</th></tr></thead><tbody><tr><td>volume</td><td>8</td><td>27</td><td>64</td><td>125</td><td>216</td><td>1.000</td></tr></tbody></table><div class=\"callout\">a³ não é 3 × a. Com aresta 4, o volume é 4 × 4 × 4 = 64, e não 12.</div>",
+     "pontos": [
+      "Cubo: V = a × a × a = <b>a³</b>",
+      "a³ não é 3 × a: aresta 4 → <b>64</b>, não 12",
+      "Cubos perfeitos: 8, 27, 64, 125, 216, 1.000"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 150\"><path d=\"M20,60 H140 M20,52 V68 M60,52 V68 M100,52 V68 M140,52 V68\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"40\" y=\"46\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">4</text><text x=\"80\" y=\"46\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">4</text><text x=\"120\" y=\"46\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">4</text><text x=\"80\" y=\"90\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">3 × 4 = 12</text><text x=\"80\" y=\"108\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">não é a³</text><rect x=\"190\" y=\"50\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M210,50 V130 M230,50 V130 M250,50 V130 M190,70 H270 M190,90 H270 M190,110 H270\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polyline points=\"190,50 210,34 290,34 270,50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"290,34 290,114 270,130\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"240\" y=\"146\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">4 × 4 × 4 = 64</text></svg>"
     },
     {
      "t": "exemplo",
@@ -69,7 +87,8 @@
       "Procure o número que, usado três vezes como fator, dá 64. Da tabela de cubos perfeitos: 4 × 4 × 4 = 64. A aresta mede <b>4 dm</b>.",
       "Converta para a unidade pedida: 1 dm = 10 cm. 4 × 10 = <b>40 cm</b>."
      ],
-     "resposta": "<b>40 cm</b>. Checagem: 40 cm = 4 dm e 4 × 4 × 4 = 64 dm³ = 64 L. Quem marca 4 cm esqueceu que a conta saiu em decímetros."
+     "resposta": "<b>40 cm</b>. Checagem: 40 cm = 4 dm e 4 × 4 × 4 = 64 dm³ = 64 L. Quem marca 4 cm esqueceu que a conta saiu em decímetros.",
+     "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"100\" y=\"40\" width=\"90\" height=\"90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"100,40 125,20 215,20 190,40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"215,20 215,110 190,130\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"145\" y=\"82\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">64 dm³</text><text x=\"145\" y=\"100\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">= 64 L</text><text x=\"222\" y=\"70\" font-size=\"13\" fill=\"currentColor\">4 dm</text><text x=\"145\" y=\"146\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">aresta 4 dm = 40 cm</text></svg>"
     },
     {
      "t": "quiz",
@@ -86,7 +105,13 @@
     {
      "t": "dica",
      "titulo": "Como a VUNESP cobra",
-     "html": "<ul><li><b>Resposta em litros?</b> Calcule em m³ e multiplique por 1.000. Outro caminho: passe as medidas para dm e o volume já sai em litros.</li><li><b>Unidades misturadas</b> (m com cm): converta antes de multiplicar. Laje de 10 cm → 0,1 m.</li><li><b>Valor intermediário nas alternativas</b>: a capacidade total aparece como opção quando a pergunta é sobre 3/4 dela.</li></ul><div class=\"callout\">1 m³ = <b>1.000</b> L, nunca 100 L. O \"100\" vem de 1 m = 100 cm, que é medida de comprimento.</div>"
+     "html": "<ul><li><b>Resposta em litros?</b> Calcule em m³ e multiplique por 1.000. Outro caminho: passe as medidas para dm e o volume já sai em litros.</li><li><b>Unidades misturadas</b> (m com cm): converta antes de multiplicar. Laje de 10 cm → 0,1 m.</li><li><b>Valor intermediário nas alternativas</b>: a capacidade total aparece como opção quando a pergunta é sobre 3/4 dela.</li></ul><div class=\"callout\">1 m³ = <b>1.000</b> L, nunca 100 L. O \"100\" vem de 1 m = 100 cm, que é medida de comprimento.</div>",
+     "pontos": [
+      "Resposta em litros: m³ × 1.000, ou medidas em dm",
+      "Unidades misturadas: converta <b>antes</b> de multiplicar",
+      "Pediu 3/4? A capacidade total é alternativa errada",
+      "1 m³ = <b>1.000 L</b>, nunca 100 L"
+     ]
     }
    ]
   },
@@ -98,7 +123,11 @@
     {
      "t": "conceito",
      "titulo": "Até onde a água sobe?",
-     "html": "<p>Despejaram <b>6.000 L</b> numa piscina vazia com fundo de <b>4 m</b> por <b>3 m</b>. Que altura a água atinge?</p><svg viewBox=\"0 0 320 140\"><rect x=\"100\" y=\"70\" width=\"120\" height=\"45\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"100,20 100,115 220,115 220,20\"/><line x1=\"100\" y1=\"70\" x2=\"220\" y2=\"70\"/><line x1=\"236\" y1=\"70\" x2=\"236\" y2=\"115\"/><line x1=\"230\" y1=\"70\" x2=\"242\" y2=\"70\"/><line x1=\"230\" y1=\"115\" x2=\"242\" y2=\"115\"/></g><g fill=\"currentColor\" font-size=\"13\"><text x=\"160\" y=\"98\" text-anchor=\"middle\">V = 6 m³</text><text x=\"248\" y=\"97\">altura</text><text x=\"160\" y=\"134\" text-anchor=\"middle\">base = 12 m²</text></g></svg><p>A água forma um bloco deitado sobre o fundo:</p><div class=\"formula\">V = área da base × altura</div><p>Para achar a altura, desfaça a multiplicação:</p><div class=\"formula\">altura = V ÷ área da base</div><p>6.000 L = 6 m³; base = 4 × 3 = 12 m². Altura = 6 ÷ 12 = <b>0,5 m</b>.</p>"
+     "html": "<p>Despejaram <b>6.000 L</b> numa piscina vazia com fundo de <b>4 m</b> por <b>3 m</b>. Que altura a água atinge?</p><svg viewBox=\"0 0 320 140\"><rect x=\"100\" y=\"70\" width=\"120\" height=\"45\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"100,20 100,115 220,115 220,20\"/><line x1=\"100\" y1=\"70\" x2=\"220\" y2=\"70\"/><line x1=\"236\" y1=\"70\" x2=\"236\" y2=\"115\"/><line x1=\"230\" y1=\"70\" x2=\"242\" y2=\"70\"/><line x1=\"230\" y1=\"115\" x2=\"242\" y2=\"115\"/></g><g fill=\"currentColor\" font-size=\"13\"><text x=\"160\" y=\"98\" text-anchor=\"middle\">V = 6 m³</text><text x=\"248\" y=\"97\">altura</text><text x=\"160\" y=\"134\" text-anchor=\"middle\">base = 12 m²</text></g></svg><p>A água forma um bloco deitado sobre o fundo:</p><div class=\"formula\">V = área da base × altura</div><p>Para achar a altura, desfaça a multiplicação:</p><div class=\"formula\">altura = V ÷ área da base</div><p>6.000 L = 6 m³; base = 4 × 3 = 12 m². Altura = 6 ÷ 12 = <b>0,5 m</b>.</p>",
+     "pontos": [
+      "Altura = <b>volume ÷ área da base</b>",
+      "6.000 L = 6 m³; base 4 × 3 = 12 m² → <b>0,5 m</b>"
+     ]
     },
     {
      "t": "exemplo",
@@ -127,7 +156,12 @@
     {
      "t": "conceito",
      "titulo": "Quanto falta e quanto demora",
-     "html": "<p>Dois pedidos clássicos em caixa-d'água e piscina:</p><svg viewBox=\"0 0 320 140\"><rect x=\"110\" y=\"85\" width=\"100\" height=\"35\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"110,25 110,120 210,120 210,25\"/><line x1=\"110\" y1=\"85\" x2=\"210\" y2=\"85\"/><polyline points=\"40,15 130,15 130,36\"/></g><polygon points=\"124,36 136,36 130,48\" fill=\"currentColor\"/><g fill=\"currentColor\" font-size=\"13\"><text x=\"40\" y=\"34\">vazão</text><text x=\"220\" y=\"60\">falta</text><text x=\"220\" y=\"108\">já tem</text></g></svg><table><thead><tr><th>pedido</th><th>conta</th></tr></thead><tbody><tr><td>quanto falta</td><td>capacidade − o que já tem</td></tr><tr><td>tempo para encher</td><td>volume que falta ÷ vazão</td></tr></tbody></table><p><b>Vazão</b> é o volume que entra por unidade de tempo: litros por minuto, m³ por hora.</p><div class=\"callout\">Volume e vazão na mesma unidade. Vazão em litros por minuto? Volume em litros, e o tempo sai em minutos.</div>"
+     "html": "<p>Dois pedidos clássicos em caixa-d'água e piscina:</p><svg viewBox=\"0 0 320 140\"><rect x=\"110\" y=\"85\" width=\"100\" height=\"35\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"110,25 110,120 210,120 210,25\"/><line x1=\"110\" y1=\"85\" x2=\"210\" y2=\"85\"/><polyline points=\"40,15 130,15 130,36\"/></g><polygon points=\"124,36 136,36 130,48\" fill=\"currentColor\"/><g fill=\"currentColor\" font-size=\"13\"><text x=\"40\" y=\"34\">vazão</text><text x=\"220\" y=\"60\">falta</text><text x=\"220\" y=\"108\">já tem</text></g></svg><table><thead><tr><th>pedido</th><th>conta</th></tr></thead><tbody><tr><td>quanto falta</td><td>capacidade − o que já tem</td></tr><tr><td>tempo para encher</td><td>volume que falta ÷ vazão</td></tr></tbody></table><p><b>Vazão</b> é o volume que entra por unidade de tempo: litros por minuto, m³ por hora.</p><div class=\"callout\">Volume e vazão na mesma unidade. Vazão em litros por minuto? Volume em litros, e o tempo sai em minutos.</div>",
+     "pontos": [
+      "Falta = <b>capacidade − o que já tem</b>",
+      "Tempo = <b>volume que falta ÷ vazão</b>",
+      "Vazão em litros por minuto: volume em L, tempo em min"
+     ]
     },
     {
      "t": "exemplo",
@@ -141,7 +175,8 @@
       "Tempo = volume que falta ÷ vazão: 20.000 ÷ 50 = <b>400 minutos</b>.",
       "Converta: 6 horas são 360 minutos; 400 − 360 = 40. O tempo é de 6 horas e <b>40 minutos</b>."
      ],
-     "resposta": "<b>6 horas e 40 minutos</b>. Checagem: 400 min × 50 L = 20.000 L. Dois erros comuns: dividir os 30.000 L inteiros (daria 600 minutos) e ler 400 minutos como 4 horas."
+     "resposta": "<b>6 horas e 40 minutos</b>. Checagem: 400 min × 50 L = 20.000 L. Dois erros comuns: dividir os 30.000 L inteiros (daria 600 minutos) e ler 400 minutos como 4 horas.",
+     "fig": "<svg viewBox=\"0 0 320 126\"><text x=\"155\" y=\"20\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">capacidade 30.000 L</text><rect x=\"20\" y=\"30\" width=\"90\" height=\"45\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"none\"/><rect x=\"20\" y=\"30\" width=\"270\" height=\"45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M110,30 V75\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"65\" y=\"48\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">já tem</text><text x=\"65\" y=\"66\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">10.000 L</text><text x=\"200\" y=\"48\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">falta</text><text x=\"200\" y=\"66\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">20.000 L</text><path d=\"M110,82 V88 H290 V82\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"200\" y=\"104\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">20.000 ÷ 50 = 400 min</text><text x=\"200\" y=\"121\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">= 6 h 40 min</text></svg>"
     },
     {
      "t": "quiz",
@@ -158,7 +193,13 @@
     {
      "t": "dica",
      "titulo": "Como a VUNESP cobra: a porcentagem ao contrário",
-     "html": "<p>Molde de prova: você calcula um volume e o enunciado avisa que ele é só <b>uma parte</b> do total.</p><p>\"Vazaram 600 L, o que corresponde a 30% da capacidade da caixa. Qual é a capacidade?\"</p><ul><li>30% vale 600 L</li><li>10% vale 600 ÷ 3 = 200 L</li><li>100% vale 200 × 10 = <b>2.000 L</b></li></ul><div class=\"callout\">O volume calculado (600 L) já apareceu como alternativa errada. Tirar 30% de 600 (180 L) é aplicar o percentual na base errada. Releia a última linha: pede a parte ou o total?</div>"
+     "html": "<p>Molde de prova: você calcula um volume e o enunciado avisa que ele é só <b>uma parte</b> do total.</p><p>\"Vazaram 600 L, o que corresponde a 30% da capacidade da caixa. Qual é a capacidade?\"</p><ul><li>30% vale 600 L</li><li>10% vale 600 ÷ 3 = 200 L</li><li>100% vale 200 × 10 = <b>2.000 L</b></li></ul><div class=\"callout\">O volume calculado (600 L) já apareceu como alternativa errada. Tirar 30% de 600 (180 L) é aplicar o percentual na base errada. Releia a última linha: pede a parte ou o total?</div>",
+     "pontos": [
+      "30% = 600 L → 10% = 200 L → 100% = <b>2.000 L</b>",
+      "Tirar 30% de 600 (180 L) é usar a base errada",
+      "Releia: a pergunta quer a parte ou o total?"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 135\"><text x=\"62\" y=\"20\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">30% = 600 L</text><rect x=\"20\" y=\"30\" width=\"84\" height=\"40\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"none\"/><rect x=\"20\" y=\"30\" width=\"280\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M48,30 V70 M76,30 V70 M104,30 V70 M132,30 V70 M160,30 V70 M188,30 V70 M216,30 V70 M244,30 V70 M272,30 V70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M20,74 V80 H48 V74\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"54\" y=\"88\" font-size=\"13\" fill=\"currentColor\">10% = 200 L</text><path d=\"M20,98 V104 H300 V98\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"124\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">100% = 200 × 10 = 2.000 L</text></svg>"
     }
    ]
   },
@@ -170,7 +211,12 @@
     {
      "t": "conceito",
      "titulo": "A base não é retângulo. E agora?",
-     "html": "<p>Rampa, calha, tubulão: a base não é retângulo e a conta do bloco não serve. Serve a regra-mãe:</p><div class=\"formula\">V = área da base × altura</div><svg viewBox=\"0 0 320 130\"><polygon points=\"15,45 35,30 95,30 75,45\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><polygon points=\"126,40 176,50 192,30\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><ellipse cx=\"265\" cy=\"38\" rx=\"32\" ry=\"10\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"15\" y=\"45\" width=\"60\" height=\"55\"/><polyline points=\"15,45 35,30 95,30 75,45\"/><polyline points=\"95,30 95,85 75,100\"/><polygon points=\"126,40 176,50 192,30\"/><polyline points=\"126,40 126,92 176,102 192,82 192,30\"/><line x1=\"176\" y1=\"50\" x2=\"176\" y2=\"102\"/><ellipse cx=\"265\" cy=\"38\" rx=\"32\" ry=\"10\"/><line x1=\"233\" y1=\"38\" x2=\"233\" y2=\"98\"/><line x1=\"297\" y1=\"38\" x2=\"297\" y2=\"98\"/><path d=\"M233,98 A32,10 0 0 0 297,98\"/></g><g fill=\"currentColor\" font-size=\"13\"><text x=\"55\" y=\"122\" text-anchor=\"middle\">retângulo</text><text x=\"160\" y=\"122\" text-anchor=\"middle\">triângulo</text><text x=\"265\" y=\"122\" text-anchor=\"middle\">círculo</text></g></svg><table><thead><tr><th>base</th><th>área da base</th></tr></thead><tbody><tr><td>retângulo</td><td>comprimento × largura</td></tr><tr><td>triângulo retângulo</td><td>cateto × cateto ÷ 2</td></tr><tr><td>círculo</td><td>π × r²</td></tr></tbody></table><p>Vale para todo sólido <b>reto</b>: a mesma base se repete, fatia por fatia, do começo ao fim.</p>"
+     "html": "<p>Rampa, calha, tubulão: a base não é retângulo e a conta do bloco não serve. Serve a regra-mãe:</p><div class=\"formula\">V = área da base × altura</div><svg viewBox=\"0 0 320 130\"><polygon points=\"15,45 35,30 95,30 75,45\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><polygon points=\"126,40 176,50 192,30\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><ellipse cx=\"265\" cy=\"38\" rx=\"32\" ry=\"10\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"15\" y=\"45\" width=\"60\" height=\"55\"/><polyline points=\"15,45 35,30 95,30 75,45\"/><polyline points=\"95,30 95,85 75,100\"/><polygon points=\"126,40 176,50 192,30\"/><polyline points=\"126,40 126,92 176,102 192,82 192,30\"/><line x1=\"176\" y1=\"50\" x2=\"176\" y2=\"102\"/><ellipse cx=\"265\" cy=\"38\" rx=\"32\" ry=\"10\"/><line x1=\"233\" y1=\"38\" x2=\"233\" y2=\"98\"/><line x1=\"297\" y1=\"38\" x2=\"297\" y2=\"98\"/><path d=\"M233,98 A32,10 0 0 0 297,98\"/></g><g fill=\"currentColor\" font-size=\"13\"><text x=\"55\" y=\"122\" text-anchor=\"middle\">retângulo</text><text x=\"160\" y=\"122\" text-anchor=\"middle\">triângulo</text><text x=\"265\" y=\"122\" text-anchor=\"middle\">círculo</text></g></svg><table><thead><tr><th>base</th><th>área da base</th></tr></thead><tbody><tr><td>retângulo</td><td>comprimento × largura</td></tr><tr><td>triângulo retângulo</td><td>cateto × cateto ÷ 2</td></tr><tr><td>círculo</td><td>π × r²</td></tr></tbody></table><p>Vale para todo sólido <b>reto</b>: a mesma base se repete, fatia por fatia, do começo ao fim.</p>",
+     "pontos": [
+      "Sólido reto: V = <b>área da base × altura</b>",
+      "Triângulo retângulo: <b>cateto × cateto ÷ 2</b>",
+      "Círculo: <b>π × r²</b>; retângulo: comprimento × largura"
+     ]
     },
     {
      "t": "exemplo",
@@ -205,12 +251,19 @@
       "Desfaça o ÷ 2 multiplicando por 2: x × x = <b>64</b>.",
       "Que número vezes ele mesmo dá 64? 8 × 8 = 64. Cada cateto mede <b>8 cm</b>."
      ],
-     "resposta": "<b>8 cm</b>. Checagem: 8 × 8 ÷ 2 = 32 cm² e 32 × 10 = 320 cm³. Quem esquece o ÷ 2 procura um número cujo quadrado é 32 e não acha valor exato: sinal de que pulou um passo."
+     "resposta": "<b>8 cm</b>. Checagem: 8 × 8 ÷ 2 = 32 cm² e 32 × 10 = 320 cm³. Quem esquece o ÷ 2 procura um número cujo quadrado é 32 e não acha valor exato: sinal de que pulou um passo.",
+     "fig": "<svg viewBox=\"0 0 320 145\"><polygon points=\"40,120 140,120 40,20\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M40,110 H50 V120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70\" y=\"95\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">32 cm²</text><text x=\"90\" y=\"138\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">x</text><text x=\"28\" y=\"75\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"end\">x</text><text x=\"170\" y=\"38\" font-size=\"13\" fill=\"currentColor\">320 ÷ 10 = 32</text><text x=\"170\" y=\"60\" font-size=\"13\" fill=\"currentColor\">x × x = 64</text><text x=\"170\" y=\"82\" font-size=\"13\" fill=\"currentColor\">8 × 8 = 64</text><text x=\"170\" y=\"104\" font-size=\"13\" fill=\"currentColor\">cateto = 8 cm</text></svg>"
     },
     {
      "t": "conceito",
      "titulo": "Cilindro: a base é um círculo",
-     "html": "<svg viewBox=\"0 0 320 130\"><ellipse cx=\"150\" cy=\"28\" rx=\"60\" ry=\"14\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><ellipse cx=\"150\" cy=\"28\" rx=\"60\" ry=\"14\"/><line x1=\"90\" y1=\"28\" x2=\"90\" y2=\"105\"/><line x1=\"210\" y1=\"28\" x2=\"210\" y2=\"105\"/><path d=\"M90,105 A60,14 0 0 0 210,105\"/><line x1=\"150\" y1=\"28\" x2=\"210\" y2=\"28\"/><line x1=\"228\" y1=\"28\" x2=\"228\" y2=\"105\"/><line x1=\"222\" y1=\"28\" x2=\"234\" y2=\"28\"/><line x1=\"222\" y1=\"105\" x2=\"234\" y2=\"105\"/></g><circle cx=\"150\" cy=\"28\" r=\"2.5\" fill=\"currentColor\"/><g fill=\"currentColor\" font-size=\"13\"><text x=\"180\" y=\"19\" text-anchor=\"middle\">r</text><text x=\"240\" y=\"71\">altura</text></g></svg><div class=\"formula\">V = π × r² × altura</div><ul><li>O enunciado informa o valor de π, como 3 ou 3,14. Use o que ele der.</li><li><b>r</b> é o raio. Se o enunciado dá o <b>diâmetro</b>, divida por 2 antes de tudo.</li><li>r² é r × r, e não 2 × r.</li></ul><p>Tubulão com raio de 1 m e altura de 5 m, com π = 3: 3 × 1 × 1 × 5 = <b>15 m³</b>.</p>"
+     "html": "<svg viewBox=\"0 0 320 130\"><ellipse cx=\"150\" cy=\"28\" rx=\"60\" ry=\"14\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><ellipse cx=\"150\" cy=\"28\" rx=\"60\" ry=\"14\"/><line x1=\"90\" y1=\"28\" x2=\"90\" y2=\"105\"/><line x1=\"210\" y1=\"28\" x2=\"210\" y2=\"105\"/><path d=\"M90,105 A60,14 0 0 0 210,105\"/><line x1=\"150\" y1=\"28\" x2=\"210\" y2=\"28\"/><line x1=\"228\" y1=\"28\" x2=\"228\" y2=\"105\"/><line x1=\"222\" y1=\"28\" x2=\"234\" y2=\"28\"/><line x1=\"222\" y1=\"105\" x2=\"234\" y2=\"105\"/></g><circle cx=\"150\" cy=\"28\" r=\"2.5\" fill=\"currentColor\"/><g fill=\"currentColor\" font-size=\"13\"><text x=\"180\" y=\"19\" text-anchor=\"middle\">r</text><text x=\"240\" y=\"71\">altura</text></g></svg><div class=\"formula\">V = π × r² × altura</div><ul><li>O enunciado informa o valor de π, como 3 ou 3,14. Use o que ele der.</li><li><b>r</b> é o raio. Se o enunciado dá o <b>diâmetro</b>, divida por 2 antes de tudo.</li><li>r² é r × r, e não 2 × r.</li></ul><p>Tubulão com raio de 1 m e altura de 5 m, com π = 3: 3 × 1 × 1 × 5 = <b>15 m³</b>.</p>",
+     "pontos": [
+      "Cilindro: V = <b>π × r² × altura</b>",
+      "Use o π que o enunciado der (3 ou 3,14)",
+      "Deu diâmetro? <b>Divida por 2</b>; r² = r × r, não 2 × r",
+      "Raio 1 m, altura 5 m, π = 3 → <b>15 m³</b>"
+     ]
     },
     {
      "t": "quiz",
@@ -227,7 +280,13 @@
     {
      "t": "dica",
      "titulo": "Pitágoras escondido no volume",
-     "html": "<p>A VUNESP já escondeu a aresta do cubo dentro de um triângulo retângulo: primeiro Pitágoras, depois o volume. Ternos prontos poupam a conta:</p><table><thead><tr><th>catetos</th><th>hipotenusa</th></tr></thead><tbody><tr><td>3 e 4</td><td>5</td></tr><tr><td>6 e 8</td><td>10</td></tr><tr><td>5 e 12</td><td>13</td></tr></tbody></table><p>Se a aresta do cubo é a hipotenusa 5, V = 5 × 5 × 5 = 125.</p><div class=\"callout\"><b>Diferença de volumes</b> de dois cubos: calcule cada volume e só depois subtraia. Arestas 5 e 4: 125 − 64 = <b>61</b>. Subtrair as arestas antes (5 − 4 = 1) dá 1, que está errado.</div>"
+     "html": "<p>A VUNESP já escondeu a aresta do cubo dentro de um triângulo retângulo: primeiro Pitágoras, depois o volume. Ternos prontos poupam a conta:</p><table><thead><tr><th>catetos</th><th>hipotenusa</th></tr></thead><tbody><tr><td>3 e 4</td><td>5</td></tr><tr><td>6 e 8</td><td>10</td></tr><tr><td>5 e 12</td><td>13</td></tr></tbody></table><p>Se a aresta do cubo é a hipotenusa 5, V = 5 × 5 × 5 = 125.</p><div class=\"callout\"><b>Diferença de volumes</b> de dois cubos: calcule cada volume e só depois subtraia. Arestas 5 e 4: 125 − 64 = <b>61</b>. Subtrair as arestas antes (5 − 4 = 1) dá 1, que está errado.</div>",
+     "pontos": [
+      "Ternos: 3-4-5, 6-8-10, 5-12-13",
+      "Aresta = hipotenusa 5 → V = <b>125</b>",
+      "Diferença: volumes primeiro: 125 − 64 = <b>61</b>, não 1"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"30\" y=\"45\" width=\"75\" height=\"75\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"30,45 50,25 125,25 105,45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"125,25 125,100 105,120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"67\" y=\"88\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">125</text><text x=\"67\" y=\"140\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">aresta 5</text><text x=\"145\" y=\"90\" font-size=\"16\" fill=\"currentColor\" text-anchor=\"middle\">−</text><rect x=\"165\" y=\"60\" width=\"60\" height=\"60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"165,60 181,44 241,44 225,60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"241,44 241,104 225,120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"195\" y=\"95\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">64</text><text x=\"195\" y=\"140\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">aresta 4</text><text x=\"252\" y=\"95\" font-size=\"13\" fill=\"currentColor\">= 61</text></svg>"
     }
    ]
   },
@@ -239,7 +298,11 @@
     {
      "t": "conceito",
      "titulo": "Dobrei as medidas. O volume dobra?",
-     "html": "<p>Uma caixa cúbica tem aresta de 1 m. Outra tem aresta de 2 m. A segunda guarda o dobro?</p><svg viewBox=\"0 0 320 140\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"45\" y=\"85\" width=\"30\" height=\"30\"/><polyline points=\"45,85 57,75 87,75 75,85\"/><polyline points=\"87,75 87,105 75,115\"/><rect x=\"180\" y=\"55\" width=\"60\" height=\"60\"/><polyline points=\"180,55 204,35 264,35 240,55\"/><polyline points=\"264,35 264,95 240,115\"/></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"><line x1=\"210\" y1=\"55\" x2=\"210\" y2=\"115\"/><line x1=\"180\" y1=\"85\" x2=\"240\" y2=\"85\"/><line x1=\"210\" y1=\"55\" x2=\"234\" y2=\"35\"/><line x1=\"192\" y1=\"45\" x2=\"252\" y2=\"45\"/><line x1=\"252\" y1=\"45\" x2=\"252\" y2=\"105\"/><line x1=\"240\" y1=\"85\" x2=\"264\" y2=\"65\"/></g><g fill=\"currentColor\" font-size=\"13\"><text x=\"66\" y=\"134\" text-anchor=\"middle\">aresta 1 m</text><text x=\"222\" y=\"134\" text-anchor=\"middle\">aresta 2 m: 8 cubos</text></g></svg><p>Não: 2 × 2 × 2 = <b>8 vezes</b> mais.</p><div class=\"formula\">fator do volume = produto dos fatores das três medidas</div><table><thead><tr><th>o que dobra</th><th>volume</th></tr></thead><tbody><tr><td>só uma medida</td><td>× 2</td></tr><tr><td>duas medidas</td><td>× 4</td></tr><tr><td>as três medidas</td><td>× 8</td></tr></tbody></table>"
+     "html": "<p>Uma caixa cúbica tem aresta de 1 m. Outra tem aresta de 2 m. A segunda guarda o dobro?</p><svg viewBox=\"0 0 320 140\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"45\" y=\"85\" width=\"30\" height=\"30\"/><polyline points=\"45,85 57,75 87,75 75,85\"/><polyline points=\"87,75 87,105 75,115\"/><rect x=\"180\" y=\"55\" width=\"60\" height=\"60\"/><polyline points=\"180,55 204,35 264,35 240,55\"/><polyline points=\"264,35 264,95 240,115\"/></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"><line x1=\"210\" y1=\"55\" x2=\"210\" y2=\"115\"/><line x1=\"180\" y1=\"85\" x2=\"240\" y2=\"85\"/><line x1=\"210\" y1=\"55\" x2=\"234\" y2=\"35\"/><line x1=\"192\" y1=\"45\" x2=\"252\" y2=\"45\"/><line x1=\"252\" y1=\"45\" x2=\"252\" y2=\"105\"/><line x1=\"240\" y1=\"85\" x2=\"264\" y2=\"65\"/></g><g fill=\"currentColor\" font-size=\"13\"><text x=\"66\" y=\"134\" text-anchor=\"middle\">aresta 1 m</text><text x=\"222\" y=\"134\" text-anchor=\"middle\">aresta 2 m: 8 cubos</text></g></svg><p>Não: 2 × 2 × 2 = <b>8 vezes</b> mais.</p><div class=\"formula\">fator do volume = produto dos fatores das três medidas</div><table><thead><tr><th>o que dobra</th><th>volume</th></tr></thead><tbody><tr><td>só uma medida</td><td>× 2</td></tr><tr><td>duas medidas</td><td>× 4</td></tr><tr><td>as três medidas</td><td>× 8</td></tr></tbody></table>",
+     "pontos": [
+      "Fatores das medidas se <b>multiplicam</b>",
+      "Dobrar 1 medida: × 2; duas: × 4; as três: <b>× 8</b>"
+     ]
     },
     {
      "t": "exemplo",
@@ -250,7 +313,8 @@
       "Multiplique os fatores: 1,2 × 1,5 é 1,2 mais a metade de 1,2. 1,2 + 0,6 = <b>1,8</b>.",
       "Fator 1,8 quer dizer 180% do volume antigo. Aumento: 180% − 100% = <b>80%</b>."
      ],
-     "resposta": "<b>80%</b>. Checagem com números: bloco de 10 × 10 × 1 = 100; o novo tem 12 × 15 × 1 = 180. Quem soma 20% + 50% marca 70%, a alternativa-armadilha."
+     "resposta": "<b>80%</b>. Checagem com números: bloco de 10 × 10 × 1 = 100; o novo tem 12 × 15 × 1 = 180. Quem soma 20% + 50% marca 70%, a alternativa-armadilha.",
+     "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"30\" y=\"60\" width=\"60\" height=\"60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"60\" y=\"95\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">100</text><text x=\"60\" y=\"138\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">10</text><text x=\"24\" y=\"95\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"end\">10</text><path d=\"M105,90 H150 M142,84 L150,90 L142,96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"128\" y=\"76\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">+80%</text><rect x=\"170\" y=\"30\" width=\"72\" height=\"90\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"206\" y=\"80\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">180</text><text x=\"206\" y=\"138\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">12</text><text x=\"250\" y=\"80\" font-size=\"13\" fill=\"currentColor\">15</text></svg>"
     },
     {
      "t": "quiz",
@@ -267,7 +331,12 @@
     {
      "t": "conceito",
      "titulo": "Área das paredes: abra a caixa",
-     "html": "<p>Revestir, pintar ou impermeabilizar pede <b>área</b> (m²), não volume. Abra as 4 paredes do bloco: elas viram um retângulo só.</p><svg viewBox=\"0 0 320 110\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"22\" width=\"250\" height=\"45\"/><line x1=\"95\" y1=\"22\" x2=\"95\" y2=\"67\"/><line x1=\"145\" y1=\"22\" x2=\"145\" y2=\"67\"/><line x1=\"220\" y1=\"22\" x2=\"220\" y2=\"67\"/><line x1=\"20\" y1=\"82\" x2=\"270\" y2=\"82\"/><line x1=\"20\" y1=\"76\" x2=\"20\" y2=\"88\"/><line x1=\"270\" y1=\"76\" x2=\"270\" y2=\"88\"/></g><g fill=\"currentColor\" font-size=\"13\"><text x=\"57\" y=\"49\" text-anchor=\"middle\">3 m</text><text x=\"120\" y=\"49\" text-anchor=\"middle\">2 m</text><text x=\"182\" y=\"49\" text-anchor=\"middle\">3 m</text><text x=\"245\" y=\"49\" text-anchor=\"middle\">2 m</text><text x=\"278\" y=\"49\">1 m</text><text x=\"145\" y=\"103\" text-anchor=\"middle\">perímetro da base = 10 m</text></g></svg><div class=\"formula\">área lateral = perímetro da base × altura</div><div class=\"formula\">área total = área lateral + 2 × área da base</div><p>Base de 3 m × 2 m e altura de 1 m: perímetro = 3 + 2 + 3 + 2 = 10 m; lateral = 10 × 1 = <b>10 m²</b>; total = 10 + 2 × 6 = <b>22 m²</b>.</p>"
+     "html": "<p>Revestir, pintar ou impermeabilizar pede <b>área</b> (m²), não volume. Abra as 4 paredes do bloco: elas viram um retângulo só.</p><svg viewBox=\"0 0 320 110\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"22\" width=\"250\" height=\"45\"/><line x1=\"95\" y1=\"22\" x2=\"95\" y2=\"67\"/><line x1=\"145\" y1=\"22\" x2=\"145\" y2=\"67\"/><line x1=\"220\" y1=\"22\" x2=\"220\" y2=\"67\"/><line x1=\"20\" y1=\"82\" x2=\"270\" y2=\"82\"/><line x1=\"20\" y1=\"76\" x2=\"20\" y2=\"88\"/><line x1=\"270\" y1=\"76\" x2=\"270\" y2=\"88\"/></g><g fill=\"currentColor\" font-size=\"13\"><text x=\"57\" y=\"49\" text-anchor=\"middle\">3 m</text><text x=\"120\" y=\"49\" text-anchor=\"middle\">2 m</text><text x=\"182\" y=\"49\" text-anchor=\"middle\">3 m</text><text x=\"245\" y=\"49\" text-anchor=\"middle\">2 m</text><text x=\"278\" y=\"49\">1 m</text><text x=\"145\" y=\"103\" text-anchor=\"middle\">perímetro da base = 10 m</text></g></svg><div class=\"formula\">área lateral = perímetro da base × altura</div><div class=\"formula\">área total = área lateral + 2 × área da base</div><p>Base de 3 m × 2 m e altura de 1 m: perímetro = 3 + 2 + 3 + 2 = 10 m; lateral = 10 × 1 = <b>10 m²</b>; total = 10 + 2 × 6 = <b>22 m²</b>.</p>",
+     "pontos": [
+      "Área lateral = <b>perímetro da base × altura</b>",
+      "Área total = lateral + <b>2 × área da base</b>",
+      "Base 3 × 2, altura 1: lateral 10 m², total <b>22 m²</b>"
+     ]
     },
     {
      "t": "exemplo",
@@ -279,7 +348,8 @@
       "Perímetro da base: 3 + 4 + 3 + 4 = <b>14 m</b>.",
       "Área lateral = perímetro da base × altura: 14 × 5 = <b>70 m²</b>."
      ],
-     "resposta": "<b>70 m²</b>. Checagem: duas paredes de 4 × 5 = 20 e duas de 3 × 5 = 15; 20 + 20 + 15 + 15 = 70. Os 12 m² da base são valor intermediário: não marque."
+     "resposta": "<b>70 m²</b>. Checagem: duas paredes de 4 × 5 = 20 e duas de 3 × 5 = 15; 20 + 20 + 15 + 15 = 70. Os 12 m² da base são valor intermediário: não marque.",
+     "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"20\" y=\"20\" width=\"252\" height=\"90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M92,20 V110 M146,20 V110 M218,20 V110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"56\" y=\"70\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">20 m²</text><text x=\"119\" y=\"70\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">15 m²</text><text x=\"182\" y=\"70\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">20 m²</text><text x=\"245\" y=\"70\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">15 m²</text><text x=\"278\" y=\"70\" font-size=\"13\" fill=\"currentColor\">5 m</text><text x=\"56\" y=\"126\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">4 m</text><text x=\"119\" y=\"126\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">3 m</text><text x=\"182\" y=\"126\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">4 m</text><text x=\"245\" y=\"126\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">3 m</text><text x=\"146\" y=\"144\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">perímetro 14 m × 5 = 70 m²</text></svg>"
     },
     {
      "t": "quiz",
@@ -296,12 +366,24 @@
     {
      "t": "conceito",
      "titulo": "Dois moldes de reserva",
-     "html": "<svg viewBox=\"0 0 320 130\"><rect x=\"90\" y=\"52\" width=\"140\" height=\"63\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"90,15 90,115 230,115 230,15\"/><line x1=\"90\" y1=\"52\" x2=\"230\" y2=\"52\"/><line x1=\"90\" y1=\"72\" x2=\"230\" y2=\"72\" stroke-dasharray=\"5 4\"/><ellipse cx=\"160\" cy=\"101\" rx=\"32\" ry=\"11\"/></g><g fill=\"currentColor\" font-size=\"13\"><text x=\"238\" y=\"66\">subida</text><text x=\"160\" y=\"105\" text-anchor=\"middle\" font-size=\"11\">objeto</text></g></svg><p><b>Objeto totalmente mergulhado</b>: a água que subiu tem o volume do objeto.</p><div class=\"formula\">V do objeto = área da base × subida do nível</div><p>Aquário de base 50 cm × 40 cm; o nível sobe 2 cm: 2.000 × 2 = <b>4.000 cm³</b> = 4 L.</p><p><b>Quantas caixas cabem</b>: divida medida por medida e multiplique. Caixas cúbicas de 0,5 m num baú de 4 m × 2 m × 2 m: 8 × 4 × 4 = <b>128</b>.</p>"
+     "html": "<svg viewBox=\"0 0 320 130\"><rect x=\"90\" y=\"52\" width=\"140\" height=\"63\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"90,15 90,115 230,115 230,15\"/><line x1=\"90\" y1=\"52\" x2=\"230\" y2=\"52\"/><line x1=\"90\" y1=\"72\" x2=\"230\" y2=\"72\" stroke-dasharray=\"5 4\"/><ellipse cx=\"160\" cy=\"101\" rx=\"32\" ry=\"11\"/></g><g fill=\"currentColor\" font-size=\"13\"><text x=\"238\" y=\"66\">subida</text><text x=\"160\" y=\"105\" text-anchor=\"middle\" font-size=\"11\">objeto</text></g></svg><p><b>Objeto totalmente mergulhado</b>: a água que subiu tem o volume do objeto.</p><div class=\"formula\">V do objeto = área da base × subida do nível</div><p>Aquário de base 50 cm × 40 cm; o nível sobe 2 cm: 2.000 × 2 = <b>4.000 cm³</b> = 4 L.</p><p><b>Quantas caixas cabem</b>: divida medida por medida e multiplique. Caixas cúbicas de 0,5 m num baú de 4 m × 2 m × 2 m: 8 × 4 × 4 = <b>128</b>.</p>",
+     "pontos": [
+      "Objeto mergulhado: V = <b>área da base × subida</b>",
+      "Base 50 × 40 cm, sobe 2 cm → 4.000 cm³ = <b>4 L</b>",
+      "Quantas caixas: divida medida por medida e multiplique",
+      "Cubo de 0,5 m em baú 4 × 2 × 2: 8 × 4 × 4 = <b>128</b>"
+     ]
     },
     {
      "t": "dica",
      "titulo": "O que decorar",
-     "html": "<ul><li>Bloco: comprimento × largura × altura. Cubo: a³.</li><li>Prisma reto e cilindro: área da base × altura.</li><li>1 m³ = 1.000 L · 1 dm³ = 1 L · 1 cm³ = 1 mL.</li><li>Altura = volume ÷ área da base. Tempo = volume ÷ vazão.</li><li>Medidas mudam: multiplique os fatores (dobrar tudo = × 8).</li><li>Área lateral = perímetro da base × altura.</li><li>Cubos perfeitos: 8, 27, 64, 125, 216, 1.000.</li></ul><div class=\"callout\">Pirâmide e cone valem <b>1/3</b> de área da base × altura. Não apareceram nas provas analisadas; guarde só a fração.</div><p>Antes de marcar: unidades iguais? A pergunta quer o total, a parte ou a diferença?</p>"
+     "html": "<ul><li>Bloco: comprimento × largura × altura. Cubo: a³.</li><li>Prisma reto e cilindro: área da base × altura.</li><li>1 m³ = 1.000 L · 1 dm³ = 1 L · 1 cm³ = 1 mL.</li><li>Altura = volume ÷ área da base. Tempo = volume ÷ vazão.</li><li>Medidas mudam: multiplique os fatores (dobrar tudo = × 8).</li><li>Área lateral = perímetro da base × altura.</li><li>Cubos perfeitos: 8, 27, 64, 125, 216, 1.000.</li></ul><div class=\"callout\">Pirâmide e cone valem <b>1/3</b> de área da base × altura. Não apareceram nas provas analisadas; guarde só a fração.</div><p>Antes de marcar: unidades iguais? A pergunta quer o total, a parte ou a diferença?</p>",
+     "pontos": [
+      "Prisma reto e cilindro: área da base × altura",
+      "Altura = V ÷ área da base; tempo = V ÷ vazão",
+      "Pirâmide e cone: <b>1/3</b> de área da base × altura",
+      "Antes de marcar: unidades iguais? Total, parte ou diferença?"
+     ]
     }
    ]
   }
@@ -1019,5 +1101,59 @@
    "correta": 1,
    "explicacao": "1) Litro e decímetro cúbico são a mesma coisa: 64 L = 64 dm³.<br>2) Cubo: V = a³. Procure o número que, multiplicado por ele mesmo três vezes, dá 64: 4 × 4 × 4 = 64. Logo, a = 4 dm.<br>3) Converta para centímetros: 4 dm = 40 cm.<br>Erros que levam aos distratores: achar a aresta certa (4) mas esquecer que ela está em decímetros, marcando 4 cm; tirar raiz quadrada em vez de cúbica (√64 = 8, lido como 8 cm ou 8 dm = 80 cm); dividir 64 por 4 e obter 16. Conferência: uma caixa de 40 cm × 40 cm × 40 cm tem 64.000 cm³ = 64.000 mL = 64 L."
   }
- ]
+ ],
+ "mapa": {
+  "centro": "Volumes: base × altura e litros",
+  "ramos": [
+   {
+    "titulo": "Fórmulas",
+    "itens": [
+     "Bloco: comprimento × largura × altura",
+     "Cubo: a³ = a × a × a (não 3 × a)",
+     "Prisma reto e cilindro: área da base × altura",
+     "Cilindro: π × r² × altura; r = diâmetro ÷ 2"
+    ]
+   },
+   {
+    "titulo": "Unidades",
+    "itens": [
+     "1 m³ = 1.000 L (nunca 100 L)",
+     "1 dm³ = 1 L; 1 cm³ = 1 mL",
+     "Converta antes de multiplicar: 10 cm = 0,1 m"
+    ]
+   },
+   {
+    "titulo": "Caminho de volta",
+    "itens": [
+     "Altura do nível = volume ÷ área da base",
+     "Cubos perfeitos: 8, 27, 64, 125, 216, 1.000",
+     "Tempo = volume que falta ÷ vazão"
+    ]
+   },
+   {
+    "titulo": "Partes e porcentagens",
+    "itens": [
+     "3/4 da capacidade: capacidade × 3/4",
+     "600 L são 30% → total = 600 ÷ 0,3 = 2.000 L",
+     "Falta = capacidade − o que já tem"
+    ]
+   },
+   {
+    "titulo": "Medidas que mudam",
+    "itens": [
+     "Multiplique os fatores: dobrar tudo = × 8",
+     "+20% e +50%: 1,2 × 1,5 = 1,8 → +80% (não 70%)"
+    ]
+   },
+   {
+    "titulo": "Faces e moldes de reserva",
+    "itens": [
+     "Área lateral = perímetro da base × altura",
+     "Total = lateral + 2 bases; sem tampa: + 1 base",
+     "Objeto mergulhado: área da base × subida do nível",
+     "Pirâmide e cone: 1/3 de área da base × altura"
+    ]
+   }
+  ]
+ }
 }
