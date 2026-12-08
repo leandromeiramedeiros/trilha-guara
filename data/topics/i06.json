@@ -1,796 +1,819 @@
 {
-  "id": "i06",
-  "materia": "info",
-  "titulo": "Google Workspace e Microsoft Teams",
-  "resumo": [
-    "<b>Google Formulários</b>: \"Limitar a 1 resposta\" obriga o respondente a <b>fazer login</b> numa Conta do Google. São nativos: vários tipos de pergunta, seções, \"Transformar em teste\" (pontos, gabarito, liberar nota na hora ou depois), link pré-preenchido e respostas enviadas a uma <b>planilha</b> do Google Planilhas. \"Limitar a 1 resposta\" vale para <b>cada pessoa</b>; encerrar o formulário sozinho (por data/hora ou ao atingir um número de respostas) é outra configuração. Provas antigas da VUNESP trataram esse encerramento automático como complemento; em 2026 o Google passou a oferecê-lo de forma nativa.",
-    "<b>Teams, gravação de reunião</b>: continua mesmo que quem começou a gravar saia; para quando <b>o último participante sai</b>. Se alguém esquecer de sair, ela encerra e reinicia a cada 4 horas. Todos são avisados quando a gravação começa. Convidados e pessoas de outra organização não podem gravar.",
-    "<b>Onde fica a gravação</b>: reunião comum, no <b>OneDrive do organizador</b>; reunião de canal, no <b>SharePoint</b> da equipe. O link aparece no chat da reunião.",
-    "<b>Teams, equipes e canais</b>: equipe = grupo de pessoas; canal = assunto dentro da equipe. Canal <b>padrão</b> é aberto a todos os membros; <b>privado</b>, só a quem o dono adicionou; <b>compartilhado</b>, só aos membros dele, que podem ser de fora da organização. Arquivos de canal ficam no <b>SharePoint</b>; arquivos enviados em chat, no <b>OneDrive</b> de quem enviou.",
-    "<b>Menção com @</b>: no Google Chat e no Teams, <code>@nome</code> menciona a pessoa, que é notificada. No Chat, <code>@all</code> menciona todos do espaço.",
-    "<b>Google Drive</b>: papéis <b>Leitor</b> (vê), <b>Comentarista</b> (vê, comenta e sugere) e <b>Editor</b> (altera e, por padrão, compartilha). Acesso geral: <b>Restrito</b> (só quem foi adicionado) ou <b>Qualquer pessoa com o link</b> (abre sem fazer login). Lixeira apaga de vez após <b>30 dias</b>. Conta gratuita: <b>15 GB</b> divididos entre Gmail, Drive e Fotos.",
-    "<b>Documentos, Planilhas e Apresentações</b>: salvam sozinhos, aceitam edição simultânea, comentários e <b>modo Sugestão</b> (a mudança só entra no texto quando é aceita). O <b>histórico de versões</b> permite restaurar uma versão anterior e exige permissão de edição.",
-    "<b>Gmail</b>: <b>marcadores</b> no lugar de pastas (uma mensagem pode ter vários); <b>Arquivar</b> tira da Caixa de entrada sem apagar (fica em \"Todos os e-mails\" e volta se alguém responder); <b>Desfazer envio</b> com prazo de 5, 10, 20 ou 30 segundos; <b>Programar envio</b>; <b>modo confidencial</b> com validade e bloqueio de encaminhar, copiar, imprimir e baixar, mas sem impedir captura de tela.",
-    "<b>Teams, status de presença</b>: Disponível, Ocupado (recebe notificações), Não incomodar (não recebe), Volto logo, Aparecer como ausente e Aparecer offline (as mensagens continuam chegando)."
-  ],
-  "normas": [],
-  "licoes": [
+ "id": "i06",
+ "materia": "info",
+ "titulo": "Google Workspace e Microsoft Teams",
+ "resumo": [
+  "<b>Google Formulários</b>: \"Limitar a 1 resposta\" obriga o respondente a <b>fazer login</b> numa Conta do Google. São nativos: vários tipos de pergunta, seções, \"Transformar em teste\" (pontos, gabarito, liberar nota na hora ou depois), link pré-preenchido e respostas enviadas a uma <b>planilha</b> do Google Planilhas. \"Limitar a 1 resposta\" vale para <b>cada pessoa</b>; encerrar o formulário sozinho (por data/hora ou ao atingir um número de respostas) é outra configuração. Provas antigas da VUNESP trataram esse encerramento automático como complemento; em 2026 o Google passou a oferecê-lo de forma nativa.",
+  "<b>Teams, gravação de reunião</b>: continua mesmo que quem começou a gravar saia; para quando <b>o último participante sai</b>. Se alguém esquecer de sair, ela encerra e reinicia a cada 4 horas. Todos são avisados quando a gravação começa. Convidados e pessoas de outra organização não podem gravar.",
+  "<b>Onde fica a gravação</b>: reunião comum, no <b>OneDrive do organizador</b>; reunião de canal, no <b>SharePoint</b> da equipe. O link aparece no chat da reunião.",
+  "<b>Teams, equipes e canais</b>: equipe = grupo de pessoas; canal = assunto dentro da equipe. Canal <b>padrão</b> é aberto a todos os membros; <b>privado</b>, só a quem o dono adicionou; <b>compartilhado</b>, só aos membros dele, que podem ser de fora da organização. Arquivos de canal ficam no <b>SharePoint</b>; arquivos enviados em chat, no <b>OneDrive</b> de quem enviou.",
+  "<b>Menção com @</b>: no Google Chat e no Teams, <code>@nome</code> menciona a pessoa, que é notificada. No Chat, <code>@all</code> menciona todos do espaço.",
+  "<b>Google Drive</b>: papéis <b>Leitor</b> (vê), <b>Comentarista</b> (vê, comenta e sugere) e <b>Editor</b> (altera e, por padrão, compartilha). Acesso geral: <b>Restrito</b> (só quem foi adicionado) ou <b>Qualquer pessoa com o link</b> (abre sem fazer login). Lixeira apaga de vez após <b>30 dias</b>. Conta gratuita: <b>15 GB</b> divididos entre Gmail, Drive e Fotos.",
+  "<b>Documentos, Planilhas e Apresentações</b>: salvam sozinhos, aceitam edição simultânea, comentários e <b>modo Sugestão</b> (a mudança só entra no texto quando é aceita). O <b>histórico de versões</b> permite restaurar uma versão anterior e exige permissão de edição.",
+  "<b>Gmail</b>: <b>marcadores</b> no lugar de pastas (uma mensagem pode ter vários); <b>Arquivar</b> tira da Caixa de entrada sem apagar (fica em \"Todos os e-mails\" e volta se alguém responder); <b>Desfazer envio</b> com prazo de 5, 10, 20 ou 30 segundos; <b>Programar envio</b>; <b>modo confidencial</b> com validade e bloqueio de encaminhar, copiar, imprimir e baixar, mas sem impedir captura de tela.",
+  "<b>Teams, status de presença</b>: Disponível, Ocupado (recebe notificações), Não incomodar (não recebe), Volto logo, Aparecer como ausente e Aparecer offline (as mensagens continuam chegando)."
+ ],
+ "normas": [],
+ "licoes": [
+  {
+   "id": "i06-l1",
+   "titulo": "Google: Formulários, Drive, Documentos e Chat",
+   "min": 5,
+   "telas": [
     {
-      "id": "i06-l1",
-      "titulo": "Google: Formulários, Drive, Documentos e Chat",
-      "min": 5,
-      "telas": [
-        {
-          "t": "conceito",
-          "titulo": "\"Só uma resposta por pessoa\": o que isso exige?",
-          "html": "<p>Você monta no <b>Google Formulários</b> uma pesquisa com os moradores sobre a obra da praça e liga <b>\"Limitar a 1 resposta\"</b>. Como o Google sabe quem já respondeu?</p><div class=\"formula\">1 resposta por pessoa → exige LOGIN no Google</div><p>Quem não tem Conta do Google, ou não entra nela, não consegue responder.</p><div class=\"callout\">A VUNESP oferece iscas como \"só funciona no Chrome\", \"bloqueia pelo IP\" ou \"só para quem é da organização\". Nada disso: o controle é feito pela <b>conta</b>.</div>",
-          "pontos": [
-            "\"Limitar a 1 resposta\" exige <b>login</b> na Conta do Google",
-            "Sem conta (ou sem entrar nela): não consegue responder",
-            "Iscas: Chrome, IP, só da organização. O controle é pela <b>conta</b>"
-          ],
-          "fig": "<svg viewBox=\"0 0 320 110\"><rect x=\"10\" y=\"15\" width=\"90\" height=\"50\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"55\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Limitar a</text><text x=\"55\" y=\"52\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">1 resposta</text><path d=\"M102 40 H113 M106 35 L113 40 L106 45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"115\" y=\"15\" width=\"90\" height=\"50\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" font-weight=\"bold\">LOGIN</text><text x=\"160\" y=\"52\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Conta Google</text><path d=\"M207 40 H218 M211 35 L218 40 L211 45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"220\" y=\"15\" width=\"90\" height=\"50\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"265\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">controle</text><text x=\"265\" y=\"52\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">pela conta</text><text x=\"160\" y=\"92\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Iscas: Chrome, IP, organização</text></svg>"
-        },
-        {
-          "t": "quiz",
-          "pergunta": "No Google Formulários, ao ativar \"Limitar a 1 resposta\", o que acontece com quem vai responder?",
-          "alternativas": [
-            "Precisa fazer login em uma Conta do Google para abrir e enviar o formulário.",
-            "Só consegue responder pelo navegador Google Chrome.",
-            "É bloqueado pelo endereço IP depois do primeiro envio.",
-            "Só consegue responder se estiver conectado ao Wi-Fi da organização."
-          ],
-          "correta": 0,
-          "explicacao": "O Formulários controla \"uma resposta por pessoa\" pela Conta do Google, por isso exige login. Navegador, IP e rede Wi-Fi são restrições inventadas, o molde de distrator que a VUNESP usa nesse tema."
-        },
-        {
-          "t": "conceito",
-          "titulo": "O que o Formulários faz sozinho",
-          "html": "<table><thead><tr><th>Recurso</th><th>Nativo?</th></tr></thead><tbody><tr><td>Vários tipos de pergunta e <b>seções</b></td><td>sim</td></tr><tr><td><b>Transformar em teste</b>: pontos, gabarito, nota na hora ou depois</td><td>sim</td></tr><tr><td><b>Link pré-preenchido</b></td><td>sim</td></tr><tr><td>Respostas numa <b>planilha</b> do Planilhas</td><td>sim</td></tr><tr><td>Encerrar sozinho por data/hora ou ao atingir <b>N respostas</b></td><td>sim, desde 2026 (provas antigas: complemento)</td></tr></tbody></table><div class=\"callout\">\"Limitar a 1 resposta\" vale para cada pessoa; não é limite do total de respostas.</div>",
-          "pontos": [
-            "Nativos: tipos de pergunta, <b>seções</b>, link pré-preenchido",
-            "<b>Transformar em teste</b>: pontos, gabarito, nota na hora ou depois",
-            "Respostas vão para uma <b>planilha</b> do Planilhas",
-            "1 resposta vale por <b>pessoa</b>, não é limite do total"
-          ],
-          "fig": "<svg viewBox=\"0 0 320 130\"><rect x=\"10\" y=\"10\" width=\"145\" height=\"110\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"82.5\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Limitar a 1 resposta</text><circle cx=\"42\" cy=\"62\" r=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"42\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">1</text><circle cx=\"82.5\" cy=\"62\" r=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"82.5\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">1</text><circle cx=\"123\" cy=\"62\" r=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"123\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">1</text><text x=\"82.5\" y=\"104\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">vale por PESSOA</text><rect x=\"165\" y=\"10\" width=\"145\" height=\"110\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"237.5\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Encerrar sozinho</text><text x=\"237.5\" y=\"58\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">por data/hora</text><text x=\"237.5\" y=\"78\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">ou N respostas</text><text x=\"237.5\" y=\"104\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">outra configuração</text></svg>"
-        },
-        {
-          "t": "conceito",
-          "titulo": "Drive: a escada de permissões",
-          "html": "<p>Ao compartilhar um arquivo do <b>Google Drive</b>, você escolhe um papel para cada pessoa:</p><svg viewBox=\"0 0 320 150\"><rect x=\"6\" y=\"110\" width=\"100\" height=\"32\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"56\" y=\"131\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Leitor</text><text x=\"56\" y=\"100\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">vê</text><rect x=\"110\" y=\"75\" width=\"100\" height=\"67\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"93\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Comentarista</text><text x=\"160\" y=\"65\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">vê + comenta</text><text x=\"160\" y=\"118\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">e sugere</text><rect x=\"214\" y=\"35\" width=\"100\" height=\"107\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"264\" y=\"53\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Editor</text><text x=\"264\" y=\"13\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">vê + comenta</text><text x=\"264\" y=\"28\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">+ altera</text><text x=\"264\" y=\"85\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">e, por padrão,</text><text x=\"264\" y=\"101\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">compartilha</text></svg><p><b>Acesso geral</b> do link: <b>Restrito</b> (só quem foi adicionado abre) ou <b>Qualquer pessoa com o link</b> (abre sem fazer login).</p><div class=\"callout\">Arquivo na <b>lixeira</b> é apagado de vez depois de <b>30 dias</b>. A conta gratuita tem <b>15 GB</b>, divididos entre Gmail, Drive e Fotos.</div>",
-          "pontos": [
-            "Leitor vê; Comentarista vê, comenta e <b>sugere</b>",
-            "Editor altera e, por padrão, <b>compartilha</b>",
-            "Restrito: só adicionados; com o link: abre <b>sem login</b>",
-            "Lixeira: <b>30 dias</b>; grátis: <b>15 GB</b> (Gmail, Drive, Fotos)"
-          ]
-        },
-        {
-          "t": "quiz",
-          "pergunta": "Um engenheiro quer que o fiscal da obra leia o memorial no Google Drive e deixe observações, mas sem alterar o texto. Qual papel ele deve dar?",
-          "alternativas": [
-            "Leitor",
-            "Comentarista",
-            "Editor",
-            "Proprietário"
-          ],
-          "correta": 1,
-          "explicacao": "Comentarista vê, comenta e sugere, sem mudar o original. Leitor só vê, não comenta. Editor altera o arquivo. Proprietário é o dono, que pode até transferir a propriedade."
-        },
-        {
-          "t": "conceito",
-          "titulo": "Documentos em equipe e o Chat",
-          "html": "<ul><li><b>Salvamento automático</b>: não há botão Salvar.</li><li><b>Edição simultânea</b>: várias pessoas no mesmo arquivo, ao mesmo tempo.</li><li><b>Modo Sugestão</b>: a mudança aparece colorida e só entra no texto quando o dono aceita.</li><li><b>Histórico de versões</b>: restaura uma versão anterior; exige permissão de <b>edição</b>.</li><li>Abre e baixa <code>.docx</code>, <code>.xlsx</code>, <code>.pptx</code> e PDF.</li></ul><div class=\"formula\">Chat: @nome → a pessoa é NOTIFICADA</div><p><code>@all</code> menciona todos do espaço.</p>",
-          "pontos": [
-            "Salva sozinho; edição <b>simultânea</b>",
-            "Modo Sugestão: só entra no texto se o dono <b>aceitar</b>",
-            "Histórico de versões restaura; exige permissão de <b>edição</b>",
-            "@nome <b>notifica</b> a pessoa; @all menciona todo o espaço"
-          ]
-        },
-        {
-          "t": "quiz",
-          "pergunta": "Num espaço do Google Chat com toda a equipe, um servidor escreve \"@Carla, o laudo chegou\". Qual o efeito do @Carla?",
-          "alternativas": [
-            "Abre uma conversa privada só com Carla.",
-            "Carla recebe uma notificação de que foi mencionada.",
-            "Todos os membros do espaço são notificados.",
-            "A mensagem fica visível apenas para Carla."
-          ],
-          "correta": 1,
-          "explicacao": "O @ antes do nome menciona a pessoa, que recebe a notificação. A mensagem continua no espaço, visível para todos. Para mencionar todo o grupo, usa-se @all. Conversa privada é outra coisa: mensagem direta."
-        },
-        {
-          "t": "dica",
-          "titulo": "Como a VUNESP cobra Workspace",
-          "html": "<ul><li>As erradas trazem <b>restrições técnicas inventadas</b>: só no Chrome, só em Wi-Fi, bloqueio por IP, só dentro da organização.</li><li>A certa é o <b>comportamento simples e documentado</b>: login para 1 resposta, @ notifica, comentarista não altera.</li><li>Iscas de nome: \"limite de 1 resposta\" lido como limite total; \"Restrito\" confundido com \"Qualquer pessoa com o link\".</li></ul><div class=\"callout\">Na dúvida entre uma frase simples e uma cheia de condição técnica, desconfie da condição.</div>",
-          "pontos": [
-            "Erradas: restrições técnicas inventadas (Chrome, Wi-Fi, IP)",
-            "Certa: o comportamento <b>simples</b> e documentado",
-            "Isca: \"1 resposta\" lida como limite <b>total</b>",
-            "Isca: \"Restrito\" trocado por \"Qualquer pessoa com o link\""
-          ]
-        }
-      ]
+     "t": "conceito",
+     "titulo": "\"Só uma resposta por pessoa\": o que isso exige?",
+     "html": "<p>Você monta no <b>Google Formulários</b> uma pesquisa com os moradores sobre a obra da praça e liga <b>\"Limitar a 1 resposta\"</b>. Como o Google sabe quem já respondeu?</p><div class=\"formula\">1 resposta por pessoa → exige LOGIN no Google</div><p>Quem não tem Conta do Google, ou não entra nela, não consegue responder.</p><div class=\"callout\">A VUNESP oferece iscas como \"só funciona no Chrome\", \"bloqueia pelo IP\" ou \"só para quem é da organização\". Nada disso: o controle é feito pela <b>conta</b>.</div>",
+     "pontos": [
+      "\"Limitar a 1 resposta\" exige <b>login</b> na Conta do Google",
+      "Sem conta (ou sem entrar nela): não consegue responder",
+      "Iscas: Chrome, IP, só da organização. O controle é pela <b>conta</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 110\"><rect x=\"10\" y=\"15\" width=\"90\" height=\"50\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"55\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Limitar a</text><text x=\"55\" y=\"52\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">1 resposta</text><path d=\"M102 40 H113 M106 35 L113 40 L106 45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"115\" y=\"15\" width=\"90\" height=\"50\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" font-weight=\"bold\">LOGIN</text><text x=\"160\" y=\"52\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Conta Google</text><path d=\"M207 40 H218 M211 35 L218 40 L211 45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"220\" y=\"15\" width=\"90\" height=\"50\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"265\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">controle</text><text x=\"265\" y=\"52\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">pela conta</text><text x=\"160\" y=\"92\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Iscas: Chrome, IP, organização</text></svg>"
     },
     {
-      "id": "i06-l2",
-      "titulo": "Teams, Gmail, Meet e Agenda",
-      "min": 5,
-      "telas": [
-        {
-          "t": "conceito",
-          "titulo": "Quem saiu primeiro desliga a gravação?",
-          "html": "<p>Reunião de obra no <b>Teams</b>. Ana começa a gravar e sai. Bruno para de compartilhar a tela. Os demais seguem e, por fim, saem. Quando a gravação parou?</p><svg viewBox=\"0 0 320 150\"><line x1=\"20\" y1=\"70\" x2=\"300\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"30\" y=\"58\" width=\"240\" height=\"24\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"150\" y=\"75\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">GRAVANDO</text><line x1=\"30\" y1=\"40\" x2=\"30\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"30\" y=\"32\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Ana grava</text><line x1=\"100\" y1=\"82\" x2=\"100\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"100\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Ana sai</text><line x1=\"180\" y1=\"40\" x2=\"180\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"180\" y=\"32\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">fim da tela</text><line x1=\"270\" y1=\"40\" x2=\"270\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"270\" y=\"32\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">último sai</text><text x=\"270\" y=\"142\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"currentColor\">PARA AQUI</text></svg><div class=\"callout\">A gravação <b>continua</b> mesmo que quem começou saia, e para quando <b>o último participante sai</b>. Esquecida aberta, encerra e reinicia a cada 4 horas.</div>",
-          "pontos": [
-            "Quem começou a gravar sai: a gravação <b>continua</b>",
-            "Para quando <b>o último participante</b> sai",
-            "Esquecida aberta: encerra e reinicia a cada <b>4 horas</b>"
-          ]
-        },
-        {
-          "t": "quiz",
-          "pergunta": "Numa reunião do Teams, Marcos inicia a gravação e sai 10 minutos depois; Lia compartilha a tela e encerra o compartilhamento; Rui é o último a sair. Sem ninguém parar a gravação manualmente, quando ela termina?",
-          "alternativas": [
-            "Quando Marcos sai da reunião.",
-            "Quando Lia encerra o compartilhamento de tela.",
-            "Quando Rui, o último participante, sai.",
-            "Exatamente 10 minutos depois de iniciada."
-          ],
-          "correta": 2,
-          "explicacao": "Pela documentação da Microsoft, a gravação continua mesmo depois da saída de quem a iniciou e para quando todos saem. Saída do organizador e fim do compartilhamento são os eventos isca que a VUNESP usa."
-        },
-        {
-          "t": "conceito",
-          "titulo": "Equipe, canal e chat",
-          "html": "<table><thead><tr><th>Lugar</th><th>Quem vê</th><th>Arquivos em</th></tr></thead><tbody><tr><td>Canal <b>padrão</b></td><td>todos da equipe</td><td>SharePoint</td></tr><tr><td>Canal <b>privado</b></td><td>só quem o dono adicionou</td><td>SharePoint, separado</td></tr><tr><td>Canal <b>compartilhado</b></td><td>só os membros dele, até de fora</td><td>SharePoint, separado</td></tr><tr><td><b>Chat</b> individual ou em grupo</td><td>quem está na conversa</td><td>OneDrive de quem enviou</td></tr></tbody></table><p><b>Equipe</b> = grupo de pessoas; <b>canal</b> = assunto dentro dela. Arquivo Word, Excel ou PowerPoint aberto no Teams aceita <b>coautoria</b>.</p>",
-          "pontos": [
-            "Padrão: todos; privado: só adicionados; compartilhado: até de fora",
-            "Arquivo de canal: <b>SharePoint</b>",
-            "Arquivo de chat: <b>OneDrive</b> de quem enviou",
-            "Word, Excel e PowerPoint no Teams: <b>coautoria</b>"
-          ],
-          "fig": "<svg viewBox=\"0 0 320 200\"><rect x=\"10\" y=\"10\" width=\"190\" height=\"120\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"105\" y=\"30\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" font-weight=\"bold\">EQUIPE</text><text x=\"105\" y=\"56\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">padrão: todos da equipe</text><text x=\"105\" y=\"82\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">privado: só adicionados</text><text x=\"105\" y=\"108\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">compartilhado: até de fora</text><path d=\"M202 70 H224 M217 65 L224 70 L217 75\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"228\" y=\"52\" width=\"84\" height=\"34\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"270\" y=\"74\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">SharePoint</text><rect x=\"10\" y=\"150\" width=\"190\" height=\"36\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"105\" y=\"173\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Chat individual ou grupo</text><path d=\"M202 168 H224 M217 163 L224 168 L217 173\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"228\" y=\"146\" width=\"84\" height=\"44\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"270\" y=\"164\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">OneDrive de</text><text x=\"270\" y=\"180\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">quem enviou</text></svg>"
-        },
-        {
-          "t": "quiz",
-          "pergunta": "No Teams, onde fica armazenado um arquivo enviado numa conversa de chat em grupo?",
-          "alternativas": [
-            "No SharePoint da equipe.",
-            "No OneDrive de quem enviou o arquivo.",
-            "Somente no computador de cada participante.",
-            "No Google Drive da organização."
-          ],
-          "correta": 1,
-          "explicacao": "Arquivo enviado em chat vai para o OneDrive de quem enviou e é compartilhado com quem está na conversa. SharePoint é o lugar dos arquivos de canal. O Teams não guarda no computador nem no Google Drive."
-        },
-        {
-          "t": "conceito",
-          "titulo": "Na reunião e no status",
-          "html": "<ul><li><b>Sala de espera</b> (lobby): quem chega aguarda até ser admitido.</li><li><b>Levantar a mão</b>, <b>compartilhar tela</b>, <b>plano de fundo</b>, <b>Reunir agora</b> ou agendar.</li></ul><table><thead><tr><th>Status</th><th>Notificações</th></tr></thead><tbody><tr><td>Ocupado</td><td>recebe</td></tr><tr><td>Não incomodar</td><td>não recebe</td></tr><tr><td>Volto logo</td><td>ausência rápida, nunca automática</td></tr><tr><td>Aparecer offline</td><td>mensagens continuam chegando</td></tr></tbody></table><div class=\"callout\">Computador bloqueado ou ocioso: o status muda sozinho para Ausente.</div>",
-          "pontos": [
-            "Sala de espera (lobby): aguarda até ser <b>admitido</b>",
-            "Ocupado <b>recebe</b> notificações; Não incomodar, <b>não</b>",
-            "Aparecer offline: as mensagens <b>continuam</b> chegando",
-            "PC bloqueado ou ocioso: vira <b>Ausente</b> sozinho"
-          ]
-        },
-        {
-          "t": "conceito",
-          "titulo": "Gmail, Meet e Agenda em uma tela",
-          "html": "<ul><li><b>Marcadores</b> no lugar de pastas: uma mensagem pode ter vários.</li><li><b>Arquivar</b> não apaga: sai da Caixa de entrada, fica em \"Todos os e-mails\" e volta se alguém responder.</li><li><b>Desfazer envio</b>: 5, 10, 20 ou 30 segundos.</li><li><b>Programar envio</b>: escolhe dia e hora.</li><li><b>Modo confidencial</b>: validade e bloqueio de encaminhar, copiar, imprimir e baixar. <b>Não</b> impede captura de tela.</li><li><b>Estrela</b>: mensagem marcada aparece em \"Com estrela\". <b>Filtros</b>: regra que aplica marcador, arquiva ou exclui automaticamente.</li><li>Anexo acima de <b>25 MB</b>: o Gmail o insere como <b>link do Google Drive</b>.</li><li><b>Meet</b>: entra por link ou código; apresentar tela, legendas, levantar a mão, chat; a gravação vai para o <b>Drive do organizador</b>.</li><li><b>Agenda</b>: evento com convidados (Sim, Não, Talvez), lembretes, link do Meet; agenda compartilhada pode mostrar só <b>livre/ocupado</b>.</li></ul>",
-          "pontos": [
-            "Marcadores no lugar de pastas; arquivar <b>não apaga</b>",
-            "Desfazer envio: 5, 10, 20 ou <b>30 s</b>",
-            "Modo confidencial <b>não</b> impede captura de tela",
-            "Anexo acima de <b>25 MB</b> vira link do Google Drive"
-          ],
-          "fig": "<svg viewBox=\"0 0 320 150\"><text x=\"160\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Desfazer envio: opções</text><line x1=\"20\" y1=\"58\" x2=\"300\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M20 50 V66 M66.7 50 V66 M113.3 50 V66 M206.7 50 V66 M300 50 V66\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"66.7\" y=\"84\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">5 s</text><text x=\"113.3\" y=\"84\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">10 s</text><text x=\"206.7\" y=\"84\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">20 s</text><text x=\"300\" y=\"84\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">30 s</text><rect x=\"10\" y=\"104\" width=\"150\" height=\"36\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"85\" y=\"127\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">anexo acima de 25 MB</text><path d=\"M162 122 H177 M170 117 L177 122 L170 127\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"180\" y=\"104\" width=\"130\" height=\"36\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"245\" y=\"127\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">vira link do Drive</text></svg>"
-        },
-        {
-          "t": "quiz",
-          "pergunta": "Um engenheiro envia pelo Gmail, em modo confidencial, uma planilha de custos. O que esse modo NÃO consegue impedir?",
-          "alternativas": [
-            "Que o destinatário encaminhe a mensagem.",
-            "Que o destinatário imprima a mensagem.",
-            "Que o destinatário faça uma captura de tela.",
-            "Que o destinatário baixe o conteúdo."
-          ],
-          "correta": 2,
-          "explicacao": "O modo confidencial desativa encaminhar, copiar, imprimir e baixar, e pode ter data de validade. O próprio Google avisa que o destinatário ainda pode tirar captura de tela ou foto da mensagem."
-        },
-        {
-          "t": "dica",
-          "titulo": "O que decorar",
-          "html": "<ul><li>Gravação do Teams: para quando <b>o último sai</b>; não para com a saída de quem gravou nem com o fim da tela compartilhada.</li><li>Gravação: <b>OneDrive do organizador</b>; de canal, <b>SharePoint</b>.</li><li>Canal privado: só os adicionados. Compartilhado: aceita gente de fora.</li><li>Formulários: 1 resposta = <b>login</b>.</li><li>Drive: Leitor, Comentarista, Editor; lixeira <b>30 dias</b>; <b>15 GB</b> grátis.</li><li>Gmail: arquivar não apaga; desfazer até <b>30 s</b>.</li><li><code>@nome</code> notifica a pessoa.</li></ul>",
-          "pontos": [
-            "Gravação do Teams para quando <b>o último sai</b>",
-            "Gravação: <b>OneDrive</b> do organizador; de canal, <b>SharePoint</b>",
-            "Formulários: 1 resposta = <b>login</b>; @nome notifica",
-            "Drive: lixeira <b>30 dias</b>, <b>15 GB</b>; Gmail desfaz até <b>30 s</b>"
-          ]
-        }
-      ]
+     "t": "quiz",
+     "pergunta": "No Google Formulários, ao ativar \"Limitar a 1 resposta\", o que acontece com quem vai responder?",
+     "alternativas": [
+      "Precisa fazer login em uma Conta do Google para abrir e enviar o formulário.",
+      "Só consegue responder pelo navegador Google Chrome.",
+      "É bloqueado pelo endereço IP depois do primeiro envio.",
+      "Só consegue responder se estiver conectado ao Wi-Fi da organização."
+     ],
+     "correta": 0,
+     "explicacao": "O Formulários controla \"uma resposta por pessoa\" pela Conta do Google, por isso exige login. Navegador, IP e rede Wi-Fi são restrições inventadas, o molde de distrator que a VUNESP usa nesse tema."
+    },
+    {
+     "t": "conceito",
+     "titulo": "O que o Formulários faz sozinho",
+     "html": "<table><thead><tr><th>Recurso</th><th>Nativo?</th></tr></thead><tbody><tr><td>Vários tipos de pergunta e <b>seções</b></td><td>sim</td></tr><tr><td><b>Transformar em teste</b>: pontos, gabarito, nota na hora ou depois</td><td>sim</td></tr><tr><td><b>Link pré-preenchido</b></td><td>sim</td></tr><tr><td>Respostas numa <b>planilha</b> do Planilhas</td><td>sim</td></tr><tr><td>Encerrar sozinho por data/hora ou ao atingir <b>N respostas</b></td><td>sim, desde 2026 (provas antigas: complemento)</td></tr></tbody></table><div class=\"callout\">\"Limitar a 1 resposta\" vale para cada pessoa; não é limite do total de respostas.</div>",
+     "pontos": [
+      "Nativos: tipos de pergunta, <b>seções</b>, link pré-preenchido",
+      "<b>Transformar em teste</b>: pontos, gabarito, nota na hora ou depois",
+      "Respostas vão para uma <b>planilha</b> do Planilhas",
+      "1 resposta vale por <b>pessoa</b>, não é limite do total"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 130\"><rect x=\"10\" y=\"10\" width=\"145\" height=\"110\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"82.5\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Limitar a 1 resposta</text><circle cx=\"42\" cy=\"62\" r=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"42\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">1</text><circle cx=\"82.5\" cy=\"62\" r=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"82.5\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">1</text><circle cx=\"123\" cy=\"62\" r=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"123\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">1</text><text x=\"82.5\" y=\"104\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">vale por PESSOA</text><rect x=\"165\" y=\"10\" width=\"145\" height=\"110\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"237.5\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Encerrar sozinho</text><text x=\"237.5\" y=\"58\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">por data/hora</text><text x=\"237.5\" y=\"78\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">ou N respostas</text><text x=\"237.5\" y=\"104\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">outra configuração</text></svg>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Drive: a escada de permissões",
+     "html": "<p>Ao compartilhar um arquivo do <b>Google Drive</b>, você escolhe um papel para cada pessoa:</p><svg viewBox=\"0 0 320 150\"><rect x=\"6\" y=\"110\" width=\"100\" height=\"32\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"56\" y=\"131\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Leitor</text><text x=\"56\" y=\"100\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">vê</text><rect x=\"110\" y=\"75\" width=\"100\" height=\"67\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"93\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Comentarista</text><text x=\"160\" y=\"65\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">vê + comenta</text><text x=\"160\" y=\"118\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">e sugere</text><rect x=\"214\" y=\"35\" width=\"100\" height=\"107\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"264\" y=\"53\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Editor</text><text x=\"264\" y=\"13\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">vê + comenta</text><text x=\"264\" y=\"28\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">+ altera</text><text x=\"264\" y=\"85\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">e, por padrão,</text><text x=\"264\" y=\"101\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">compartilha</text></svg><p><b>Acesso geral</b> do link: <b>Restrito</b> (só quem foi adicionado abre) ou <b>Qualquer pessoa com o link</b> (abre sem fazer login).</p><div class=\"callout\">Arquivo na <b>lixeira</b> é apagado de vez depois de <b>30 dias</b>. A conta gratuita tem <b>15 GB</b>, divididos entre Gmail, Drive e Fotos.</div>",
+     "pontos": [
+      "Leitor vê; Comentarista vê, comenta e <b>sugere</b>",
+      "Editor altera e, por padrão, <b>compartilha</b>",
+      "Restrito: só adicionados; com o link: abre <b>sem login</b>",
+      "Lixeira: <b>30 dias</b>; grátis: <b>15 GB</b> (Gmail, Drive, Fotos)"
+     ]
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um engenheiro quer que o fiscal da obra leia o memorial no Google Drive e deixe observações, mas sem alterar o texto. Qual papel ele deve dar?",
+     "alternativas": [
+      "Leitor",
+      "Comentarista",
+      "Editor",
+      "Proprietário"
+     ],
+     "correta": 1,
+     "explicacao": "Comentarista vê, comenta e sugere, sem mudar o original. Leitor só vê, não comenta. Editor altera o arquivo. Proprietário é o dono, que pode até transferir a propriedade."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Documentos em equipe e o Chat",
+     "html": "<ul><li><b>Salvamento automático</b>: não há botão Salvar.</li><li><b>Edição simultânea</b>: várias pessoas no mesmo arquivo, ao mesmo tempo.</li><li><b>Modo Sugestão</b>: a mudança aparece colorida e só entra no texto quando o dono aceita.</li><li><b>Histórico de versões</b>: restaura uma versão anterior; exige permissão de <b>edição</b>.</li><li>Abre e baixa <code>.docx</code>, <code>.xlsx</code>, <code>.pptx</code> e PDF.</li></ul><div class=\"formula\">Chat: @nome → a pessoa é NOTIFICADA</div><p><code>@all</code> menciona todos do espaço.</p>",
+     "pontos": [
+      "Salva sozinho; edição <b>simultânea</b>",
+      "Modo Sugestão: só entra no texto se o dono <b>aceitar</b>",
+      "Histórico de versões restaura; exige permissão de <b>edição</b>",
+      "@nome <b>notifica</b> a pessoa; @all menciona todo o espaço"
+     ]
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Num espaço do Google Chat com toda a equipe, um servidor escreve \"@Carla, o laudo chegou\". Qual o efeito do @Carla?",
+     "alternativas": [
+      "Abre uma conversa privada só com Carla.",
+      "Carla recebe uma notificação de que foi mencionada.",
+      "Todos os membros do espaço são notificados.",
+      "A mensagem fica visível apenas para Carla."
+     ],
+     "correta": 1,
+     "explicacao": "O @ antes do nome menciona a pessoa, que recebe a notificação. A mensagem continua no espaço, visível para todos. Para mencionar todo o grupo, usa-se @all. Conversa privada é outra coisa: mensagem direta."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra Workspace",
+     "html": "<ul><li>As erradas trazem <b>restrições técnicas inventadas</b>: só no Chrome, só em Wi-Fi, bloqueio por IP, só dentro da organização.</li><li>A certa é o <b>comportamento simples e documentado</b>: login para 1 resposta, @ notifica, comentarista não altera.</li><li>Iscas de nome: \"limite de 1 resposta\" lido como limite total; \"Restrito\" confundido com \"Qualquer pessoa com o link\".</li></ul><div class=\"callout\">Na dúvida entre uma frase simples e uma cheia de condição técnica, desconfie da condição.</div>",
+     "pontos": [
+      "Erradas: restrições técnicas inventadas (Chrome, Wi-Fi, IP)",
+      "Certa: o comportamento <b>simples</b> e documentado",
+      "Isca: \"1 resposta\" lida como limite <b>total</b>",
+      "Isca: \"Restrito\" trocado por \"Qualquer pessoa com o link\""
+     ]
     }
-  ],
-  "flashcards": [
+   ]
+  },
+  {
+   "id": "i06-l2",
+   "titulo": "Teams, Gmail, Meet e Agenda",
+   "min": 5,
+   "telas": [
     {
-      "id": "i06-f1",
-      "frente": "No Google Formulários, o que \"Limitar a 1 resposta\" exige de quem responde?",
-      "verso": "Fazer login em uma Conta do Google. É pela conta que o Formulários sabe quem já respondeu."
+     "t": "conceito",
+     "titulo": "Quem saiu primeiro desliga a gravação?",
+     "html": "<p>Reunião de obra no <b>Teams</b>. Ana começa a gravar e sai. Bruno para de compartilhar a tela. Os demais seguem e, por fim, saem. Quando a gravação parou?</p><svg viewBox=\"0 0 320 150\"><line x1=\"20\" y1=\"70\" x2=\"300\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"30\" y=\"58\" width=\"240\" height=\"24\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"150\" y=\"75\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">GRAVANDO</text><line x1=\"30\" y1=\"40\" x2=\"30\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"30\" y=\"32\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Ana grava</text><line x1=\"100\" y1=\"82\" x2=\"100\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"100\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Ana sai</text><line x1=\"180\" y1=\"40\" x2=\"180\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"180\" y=\"32\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">fim da tela</text><line x1=\"270\" y1=\"40\" x2=\"270\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"270\" y=\"32\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">último sai</text><text x=\"270\" y=\"142\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"currentColor\">PARA AQUI</text></svg><div class=\"callout\">A gravação <b>continua</b> mesmo que quem começou saia, e para quando <b>o último participante sai</b>. Esquecida aberta, encerra e reinicia a cada 4 horas.</div>",
+     "pontos": [
+      "Quem começou a gravar sai: a gravação <b>continua</b>",
+      "Para quando <b>o último participante</b> sai",
+      "Esquecida aberta: encerra e reinicia a cada <b>4 horas</b>"
+     ]
     },
     {
-      "id": "i06-f2",
-      "frente": "\"Limitar a 1 resposta\" limita o total de respostas do formulário?",
-      "verso": "Não. Limita cada pessoa a uma resposta. Encerrar o formulário por data ou por número total de respostas é outra configuração."
+     "t": "quiz",
+     "pergunta": "Numa reunião do Teams, Marcos inicia a gravação e sai 10 minutos depois; Lia compartilha a tela e encerra o compartilhamento; Rui é o último a sair. Sem ninguém parar a gravação manualmente, quando ela termina?",
+     "alternativas": [
+      "Quando Marcos sai da reunião.",
+      "Quando Lia encerra o compartilhamento de tela.",
+      "Quando Rui, o último participante, sai.",
+      "Exatamente 10 minutos depois de iniciada."
+     ],
+     "correta": 2,
+     "explicacao": "Pela documentação da Microsoft, a gravação continua mesmo depois da saída de quem a iniciou e para quando todos saem. Saída do organizador e fim do compartilhamento são os eventos isca que a VUNESP usa."
     },
     {
-      "id": "i06-f3",
-      "frente": "Como transformar um Google Formulário em prova com nota?",
-      "verso": "Configurações → \"Transformar em teste\": define pontos por pergunta, gabarito e se a nota sai na hora ou depois de revisão."
+     "t": "conceito",
+     "titulo": "Equipe, canal e chat",
+     "html": "<table><thead><tr><th>Lugar</th><th>Quem vê</th><th>Arquivos em</th></tr></thead><tbody><tr><td>Canal <b>padrão</b></td><td>todos da equipe</td><td>SharePoint</td></tr><tr><td>Canal <b>privado</b></td><td>só quem o dono adicionou</td><td>SharePoint, separado</td></tr><tr><td>Canal <b>compartilhado</b></td><td>só os membros dele, até de fora</td><td>SharePoint, separado</td></tr><tr><td><b>Chat</b> individual ou em grupo</td><td>quem está na conversa</td><td>OneDrive de quem enviou</td></tr></tbody></table><p><b>Equipe</b> = grupo de pessoas; <b>canal</b> = assunto dentro dela. Arquivo Word, Excel ou PowerPoint aberto no Teams aceita <b>coautoria</b>.</p>",
+     "pontos": [
+      "Padrão: todos; privado: só adicionados; compartilhado: até de fora",
+      "Arquivo de canal: <b>SharePoint</b>",
+      "Arquivo de chat: <b>OneDrive</b> de quem enviou",
+      "Word, Excel e PowerPoint no Teams: <b>coautoria</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 200\"><rect x=\"10\" y=\"10\" width=\"190\" height=\"120\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"105\" y=\"30\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" font-weight=\"bold\">EQUIPE</text><text x=\"105\" y=\"56\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">padrão: todos da equipe</text><text x=\"105\" y=\"82\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">privado: só adicionados</text><text x=\"105\" y=\"108\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">compartilhado: até de fora</text><path d=\"M202 70 H224 M217 65 L224 70 L217 75\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"228\" y=\"52\" width=\"84\" height=\"34\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"270\" y=\"74\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">SharePoint</text><rect x=\"10\" y=\"150\" width=\"190\" height=\"36\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"105\" y=\"173\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Chat individual ou grupo</text><path d=\"M202 168 H224 M217 163 L224 168 L217 173\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"228\" y=\"146\" width=\"84\" height=\"44\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"270\" y=\"164\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">OneDrive de</text><text x=\"270\" y=\"180\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">quem enviou</text></svg>"
     },
     {
-      "id": "i06-f4",
-      "frente": "Para onde o Google Formulários pode mandar as respostas?",
-      "verso": "Para uma planilha do Google Planilhas (nova ou existente), além da guia Respostas (Resumo e Individual)."
+     "t": "quiz",
+     "pergunta": "No Teams, onde fica armazenado um arquivo enviado numa conversa de chat em grupo?",
+     "alternativas": [
+      "No SharePoint da equipe.",
+      "No OneDrive de quem enviou o arquivo.",
+      "Somente no computador de cada participante.",
+      "No Google Drive da organização."
+     ],
+     "correta": 1,
+     "explicacao": "Arquivo enviado em chat vai para o OneDrive de quem enviou e é compartilhado com quem está na conversa. SharePoint é o lugar dos arquivos de canal. O Teams não guarda no computador nem no Google Drive."
     },
     {
-      "id": "i06-f5",
-      "frente": "Teams: a gravação para quando quem a iniciou sai da reunião?",
-      "verso": "Não. Continua e só para quando o último participante sai (ou quando alguém a interrompe)."
+     "t": "conceito",
+     "titulo": "Na reunião e no status",
+     "html": "<ul><li><b>Sala de espera</b> (lobby): quem chega aguarda até ser admitido.</li><li><b>Levantar a mão</b>, <b>compartilhar tela</b>, <b>plano de fundo</b>, <b>Reunir agora</b> ou agendar.</li></ul><table><thead><tr><th>Status</th><th>Notificações</th></tr></thead><tbody><tr><td>Ocupado</td><td>recebe</td></tr><tr><td>Não incomodar</td><td>não recebe</td></tr><tr><td>Volto logo</td><td>ausência rápida, nunca automática</td></tr><tr><td>Aparecer offline</td><td>mensagens continuam chegando</td></tr></tbody></table><div class=\"callout\">Computador bloqueado ou ocioso: o status muda sozinho para Ausente.</div>",
+     "pontos": [
+      "Sala de espera (lobby): aguarda até ser <b>admitido</b>",
+      "Ocupado <b>recebe</b> notificações; Não incomodar, <b>não</b>",
+      "Aparecer offline: as mensagens <b>continuam</b> chegando",
+      "PC bloqueado ou ocioso: vira <b>Ausente</b> sozinho"
+     ]
     },
     {
-      "id": "i06-f6",
-      "frente": "Teams: e se ninguém sair e a gravação ficar ligada?",
-      "verso": "Ela encerra e reinicia automaticamente a cada 4 horas, até o último participante sair."
+     "t": "conceito",
+     "titulo": "Gmail, Meet e Agenda em uma tela",
+     "html": "<ul><li><b>Marcadores</b> no lugar de pastas: uma mensagem pode ter vários.</li><li><b>Arquivar</b> não apaga: sai da Caixa de entrada, fica em \"Todos os e-mails\" e volta se alguém responder.</li><li><b>Desfazer envio</b>: 5, 10, 20 ou 30 segundos.</li><li><b>Programar envio</b>: escolhe dia e hora.</li><li><b>Modo confidencial</b>: validade e bloqueio de encaminhar, copiar, imprimir e baixar. <b>Não</b> impede captura de tela.</li><li><b>Estrela</b>: mensagem marcada aparece em \"Com estrela\". <b>Filtros</b>: regra que aplica marcador, arquiva ou exclui automaticamente.</li><li>Anexo acima de <b>25 MB</b>: o Gmail o insere como <b>link do Google Drive</b>.</li><li><b>Meet</b>: entra por link ou código; apresentar tela, legendas, levantar a mão, chat; a gravação vai para o <b>Drive do organizador</b>.</li><li><b>Agenda</b>: evento com convidados (Sim, Não, Talvez), lembretes, link do Meet; agenda compartilhada pode mostrar só <b>livre/ocupado</b>.</li></ul>",
+     "pontos": [
+      "Marcadores no lugar de pastas; arquivar <b>não apaga</b>",
+      "Desfazer envio: 5, 10, 20 ou <b>30 s</b>",
+      "Modo confidencial <b>não</b> impede captura de tela",
+      "Anexo acima de <b>25 MB</b> vira link do Google Drive"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 150\"><text x=\"160\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Desfazer envio: opções</text><line x1=\"20\" y1=\"58\" x2=\"300\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M20 50 V66 M66.7 50 V66 M113.3 50 V66 M206.7 50 V66 M300 50 V66\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"66.7\" y=\"84\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">5 s</text><text x=\"113.3\" y=\"84\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">10 s</text><text x=\"206.7\" y=\"84\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">20 s</text><text x=\"300\" y=\"84\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">30 s</text><rect x=\"10\" y=\"104\" width=\"150\" height=\"36\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"85\" y=\"127\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">anexo acima de 25 MB</text><path d=\"M162 122 H177 M170 117 L177 122 L170 127\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"180\" y=\"104\" width=\"130\" height=\"36\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"245\" y=\"127\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">vira link do Drive</text></svg>"
     },
     {
-      "id": "i06-f7",
-      "frente": "Onde o Teams guarda a gravação de uma reunião comum? E de canal?",
-      "verso": "Comum: no OneDrive do organizador. De canal: no SharePoint da equipe."
+     "t": "quiz",
+     "pergunta": "Um engenheiro envia pelo Gmail, em modo confidencial, uma planilha de custos. O que esse modo NÃO consegue impedir?",
+     "alternativas": [
+      "Que o destinatário encaminhe a mensagem.",
+      "Que o destinatário imprima a mensagem.",
+      "Que o destinatário faça uma captura de tela.",
+      "Que o destinatário baixe o conteúdo."
+     ],
+     "correta": 2,
+     "explicacao": "O modo confidencial desativa encaminhar, copiar, imprimir e baixar, e pode ter data de validade. O próprio Google avisa que o destinatário ainda pode tirar captura de tela ou foto da mensagem."
     },
     {
-      "id": "i06-f8",
-      "frente": "Teams: diferença entre canal padrão e canal privado?",
-      "verso": "Padrão: aberto a todos os membros da equipe. Privado: só para quem o dono do canal adicionou."
-    },
-    {
-      "id": "i06-f9",
-      "frente": "Teams: para que serve o canal compartilhado?",
-      "verso": "Trabalhar com pessoas de dentro e de fora da organização; só os membros do canal o acessam."
-    },
-    {
-      "id": "i06-f10",
-      "frente": "Teams: onde ficam os arquivos de canal e os de chat?",
-      "verso": "Canal: SharePoint da equipe. Chat: OneDrive de quem enviou, compartilhado com quem está na conversa."
-    },
-    {
-      "id": "i06-f11",
-      "frente": "Google Chat ou Teams: o que faz <code>@nome</code> numa conversa em grupo?",
-      "verso": "Menciona a pessoa, que recebe notificação. A mensagem continua visível para o grupo."
-    },
-    {
-      "id": "i06-f12",
-      "frente": "Google Drive: o que o Comentarista pode fazer?",
-      "verso": "Ver, comentar e sugerir mudanças, sem alterar o original."
-    },
-    {
-      "id": "i06-f13",
-      "frente": "Google Drive: \"Restrito\" x \"Qualquer pessoa com o link\"?",
-      "verso": "Restrito: só quem foi adicionado abre. Qualquer pessoa com o link: abre sem fazer login."
-    },
-    {
-      "id": "i06-f14",
-      "frente": "Quanto tempo um arquivo fica na lixeira do Google Drive?",
-      "verso": "30 dias; depois é apagado para sempre."
-    },
-    {
-      "id": "i06-f15",
-      "frente": "Quanto armazenamento grátis tem uma Conta do Google?",
-      "verso": "15 GB, divididos entre Gmail, Google Drive e Google Fotos."
-    },
-    {
-      "id": "i06-f16",
-      "frente": "Google Documentos: o que é o modo Sugestão?",
-      "verso": "A alteração aparece destacada e só entra no texto quando o dono a aceita."
-    },
-    {
-      "id": "i06-f17",
-      "frente": "Quem pode ver o histórico de versões no Documentos?",
-      "verso": "Quem tem permissão de edição no arquivo."
-    },
-    {
-      "id": "i06-f18",
-      "frente": "Gmail: arquivar apaga a mensagem?",
-      "verso": "Não. Tira da Caixa de entrada; ela fica em \"Todos os e-mails\" e volta se alguém responder."
-    },
-    {
-      "id": "i06-f19",
-      "frente": "Gmail: quais prazos do \"Desfazer envio\"?",
-      "verso": "5, 10, 20 ou 30 segundos."
-    },
-    {
-      "id": "i06-f20",
-      "frente": "Gmail: o que o modo confidencial não impede?",
-      "verso": "Captura de tela ou foto da mensagem. Ele bloqueia encaminhar, copiar, imprimir e baixar."
-    },
-    {
-      "id": "i06-f21",
-      "frente": "Gmail: onde aparece uma mensagem marcada com estrela?",
-      "verso": "Na seção \"Com estrela\"."
-    },
-    {
-      "id": "i06-f22",
-      "frente": "Gmail: para que serve um filtro?",
-      "verso": "Aplica uma ação automática (marcador, arquivar, excluir, estrela, encaminhar) às mensagens que atendem a um critério."
-    },
-    {
-      "id": "i06-f23",
-      "frente": "Gmail: o que acontece com anexo acima de 25 MB?",
-      "verso": "É inserido como link do Google Drive em vez de anexo comum."
-    },
-    {
-      "id": "i06-f24",
-      "frente": "Drive: de quem são os arquivos de um drive compartilhado?",
-      "verso": "Da equipe (organização), não de quem os criou: continuam lá se a pessoa sair."
-    },
-    {
-      "id": "i06-f25",
-      "frente": "Onde fica a gravação de uma reunião do Google Meet?",
-      "verso": "No Google Drive do organizador, pasta \"Meet Recordings\"."
-    },
-    {
-      "id": "i06-f26",
-      "frente": "Google Agenda: como mostrar quando você está ocupado sem revelar os eventos?",
-      "verso": "Compartilhar a agenda com a permissão \"Ver apenas livre/ocupado\"."
-    },
-    {
-      "id": "i06-f27",
-      "frente": "Teams: como fazer uma chamada de áudio ou vídeo com alguém?",
-      "verso": "Pelo chat com a pessoa (botões de chamada de áudio ou vídeo) ou pelo app Chamadas."
-    },
-    {
-      "id": "i06-f28",
-      "frente": "Colaboração síncrona x assíncrona?",
-      "verso": "Síncrona: ao mesmo tempo (reunião, edição simultânea). Assíncrona: cada um no seu tempo (e-mail, comentários)."
-    },
-    {
-      "id": "i06-f29",
-      "frente": "Google Drive, Gmail e Teams são que modelo de nuvem?",
-      "verso": "SaaS: aplicativo pronto oferecido como serviço, usado pelo navegador ou app."
+     "t": "dica",
+     "titulo": "O que decorar",
+     "html": "<ul><li>Gravação do Teams: para quando <b>o último sai</b>; não para com a saída de quem gravou nem com o fim da tela compartilhada.</li><li>Gravação: <b>OneDrive do organizador</b>; de canal, <b>SharePoint</b>.</li><li>Canal privado: só os adicionados. Compartilhado: aceita gente de fora.</li><li>Formulários: 1 resposta = <b>login</b>.</li><li>Drive: Leitor, Comentarista, Editor; lixeira <b>30 dias</b>; <b>15 GB</b> grátis.</li><li>Gmail: arquivar não apaga; desfazer até <b>30 s</b>.</li><li><code>@nome</code> notifica a pessoa.</li></ul>",
+     "pontos": [
+      "Gravação do Teams para quando <b>o último sai</b>",
+      "Gravação: <b>OneDrive</b> do organizador; de canal, <b>SharePoint</b>",
+      "Formulários: 1 resposta = <b>login</b>; @nome notifica",
+      "Drive: lixeira <b>30 dias</b>, <b>15 GB</b>; Gmail desfaz até <b>30 s</b>"
+     ]
     }
-  ],
-  "questoes": [
-    {
-      "id": "i06-q1",
-      "sub": "Formulários: limitar a 1 resposta",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "Um servidor público criou, no Google Formulários, em sua configuração padrão, uma ficha de inscrição para uma vistoria e ativou a opção \"Limitar a 1 resposta\". Com isso, é correto afirmar que",
-      "alternativas": [
-        "o formulário será encerrado após a primeira resposta recebida.",
-        "o controle será feito pelo endereço IP de quem responde.",
-        "cada respondente precisará entrar em uma Conta do Google.",
-        "só pessoas da organização do criador poderão abrir o link.",
-        "o formulário passará a funcionar apenas no Google Chrome."
-      ],
-      "correta": 2,
-      "explicacao": "Para impedir que a mesma pessoa responda duas vezes, o Formulários precisa saber quem está respondendo. Por isso, ao ativar \"Limitar a 1 resposta\", quem vai responder é obrigado a fazer login numa Conta do Google para abrir e enviar o formulário. Os distratores exploram erros típicos: (1) achar que o limite vale para o total de respostas do formulário, quando na verdade vale para cada pessoa (encerrar o formulário por número de respostas é outra configuração); (2) imaginar um controle técnico por endereço IP, que o recurso não usa; (3) confundir com a restrição a usuários da organização, que é outra configuração, própria de contas de trabalho ou escola; (4) inventar dependência de navegador. A VUNESP gosta exatamente dessas restrições técnicas inventadas: a resposta certa costuma ser o comportamento simples e documentado.",
-      "fonte": "Ajuda do Google Formulários, configurações de resposta (support.google.com/docs/answer/2839588)"
-    },
-    {
-      "id": "i06-q2",
-      "sub": "Formulários: recursos nativos",
-      "dif": 1,
-      "calc": "mental",
-      "enunciado": "Uma engenheira vai aplicar, com o Google Formulários em sua configuração padrão, uma avaliação de segurança do trabalho aos operários. Assinale o recurso que o Formulários oferece de forma nativa.",
-      "alternativas": [
-        "Transformar o formulário em teste com pontuação.",
-        "Bloquear respostas vindas de um mesmo endereço IP.",
-        "Aceitar respostas apenas de quem usa o Google Chrome.",
-        "Impedir respostas enviadas a partir de Wi-Fi público.",
-        "Exigir a instalação de um aplicativo para responder."
-      ],
-      "correta": 0,
-      "explicacao": "Nas Configurações do Formulários existe a opção \"Transformar em teste\": cada pergunta recebe uma pontuação, o criador marca o gabarito e escolhe quando a nota é liberada. Também são nativos os vários tipos de pergunta (resposta curta, parágrafo, múltipla escolha, caixas de seleção, lista suspensa, escala linear, data, horário), as seções e o envio das respostas para uma planilha do Google Planilhas. As demais opções são restrições técnicas inventadas, o tipo de distrator preferido da banca nesse assunto: o Formulários não filtra por endereço IP, não depende de navegador específico, não distingue o tipo de rede Wi-Fi e abre direto no navegador, sem instalar nada.",
-      "fonte": "Ajuda do Google Formulários, criar um teste (support.google.com/docs/answer/7032287)"
-    },
-    {
-      "id": "i06-q3",
-      "sub": "Formulários: teste e liberação de nota",
-      "dif": 3,
-      "calc": "mental",
-      "enunciado": "Um engenheiro transformou um formulário do Google Formulários em teste, com questões objetivas e uma pergunta do tipo Parágrafo. Ele quer que os candidatos só vejam a nota depois que ele corrigir as respostas dissertativas. Nas configurações do teste, ele deve escolher",
-      "alternativas": [
-        "liberar nota imediatamente após cada envio.",
-        "permitir a edição de resposta depois do envio.",
-        "limitar a 1 resposta por pessoa.",
-        "mostrar link para enviar outra resposta.",
-        "liberar nota mais tarde, após revisão manual."
-      ],
-      "correta": 4,
-      "explicacao": "Ao transformar o formulário em teste, o Formulários pergunta quando liberar a nota: \"Imediatamente após cada envio\" ou \"Mais tarde, após revisão manual\". Como a pergunta do tipo Parágrafo não tem correção automática, o engenheiro precisa primeiro corrigi-la e só então liberar as notas: a segunda opção é a correta. Por que as outras falham: (1) liberar imediatamente mostraria a nota antes da correção manual; (2) permitir edição de resposta deixa o candidato mudar o que enviou, nada tem a ver com a nota; (3) limitar a 1 resposta controla quantas vezes cada pessoa responde (e exige login), não o momento da nota; (4) o link para enviar outra resposta apenas aparece na tela de confirmação. Todas são configurações reais, o que torna a questão mais difícil: é preciso saber o que cada uma faz.",
-      "fonte": "Ajuda do Google Formulários, criar um teste (support.google.com/docs/answer/7032287)"
-    },
-    {
-      "id": "i06-q4",
-      "sub": "Teams: fim da gravação de reunião",
-      "dif": 3,
-      "calc": "papel",
-      "enunciado": "Em uma reunião do Microsoft Teams, ocorreu, nesta ordem: às 14h, Ana, a organizadora, abre a reunião e Bruno, Carla e Davi entram; às 14h10, Bruno inicia a gravação; às 14h30, Bruno sai; às 14h40, Carla compartilha a tela; às 14h50, Carla encerra o compartilhamento e Ana sai; às 15h05, Davi sai; às 15h20, Carla, a última na reunião, sai. Ninguém clicou em parar a gravação. A gravação terminou",
-      "alternativas": [
-        "às 14h30, quando Bruno, que a iniciou, saiu.",
-        "às 14h50, quando a organizadora Ana saiu.",
-        "às 14h50, quando Carla parou de compartilhar a tela.",
-        "às 15h20, quando a última participante saiu.",
-        "às 18h10, quatro horas após seu início."
-      ],
-      "correta": 3,
-      "explicacao": "Regra do Teams: a gravação continua mesmo que a pessoa que a iniciou saia da reunião, e só para sozinha quando todos os participantes saem. Linha do tempo: (1) 14h10, Bruno começa a gravar; (2) 14h30, Bruno sai, mas a gravação segue; (3) 14h40 a 14h50, o compartilhamento de tela de Carla não interfere na gravação; (4) 14h50, a saída da organizadora também não para nada, porque ainda há gente na reunião; (5) 15h20, Carla, a última, sai: a gravação termina. Os distratores são os eventos isca que a banca usa: saída de quem iniciou, saída da organizadora, fim do compartilhamento. O limite de quatro horas só se aplica quando ninguém sai: nesse caso a gravação é encerrada e reiniciada a cada quatro horas, o que não ocorreu aqui.",
-      "fonte": "Microsoft Support, \"Record a meeting in Microsoft Teams\""
-    },
-    {
-      "id": "i06-q5",
-      "sub": "Teams: canal padrão, privado e compartilhado",
-      "dif": 3,
-      "calc": "mental",
-      "enunciado": "No Microsoft Teams, a equipe \"Obra da Escola\" tem 25 servidores. O engenheiro quer um canal para tratar do projeto elétrico só com dois colegas da equipe e um consultor de outra empresa, sem incluir o consultor na equipe. Supondo que a organização permita colaboração externa, o tipo de canal adequado é o",
-      "alternativas": [
-        "privado, pois só quem é adicionado ao canal o vê.",
-        "compartilhado, que aceita pessoas de fora da equipe.",
-        "padrão, pois todo canal aceita convidados de outras empresas.",
-        "Geral, criado automaticamente com a equipe.",
-        "padrão oculto, que só aparece para quem o exibir."
-      ],
-      "correta": 1,
-      "explicacao": "No Teams há três tipos de canal: (1) padrão, aberto a todos os membros da equipe; (2) privado, visível só para quem o dono adicionar, mas essas pessoas precisam ser membros da equipe; (3) compartilhado, acessível só a seus próprios membros, que podem ser de dentro ou de fora da equipe e até de outra organização. Como o consultor não deve entrar na equipe, o canal privado não serve, embora pareça atraente por ser restrito: esse é o distrator mais forte. O canal padrão, inclusive o Geral, que é criado junto com a equipe, fica aberto aos 25 membros. \"Ocultar\" um canal só muda a lista de canais de quem ocultou; não restringe o acesso. Logo, o tipo adequado é o canal compartilhado.",
-      "fonte": "Microsoft Support, \"Standard, private, or shared channels in Microsoft Teams\""
-    },
-    {
-      "id": "i06-q6",
-      "sub": "Teams: onde ficam os arquivos",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "No Microsoft Teams, em sua configuração padrão, um engenheiro publica uma planilha de medição na conversa de um canal padrão da equipe da obra. Esse arquivo fica armazenado",
-      "alternativas": [
-        "no OneDrive do engenheiro, em uma pasta de arquivos de chat.",
-        "no OneDrive do proprietário da equipe.",
-        "no site do SharePoint associado à equipe.",
-        "na caixa de correio do Outlook de cada membro.",
-        "na pasta Downloads do computador de cada membro."
-      ],
-      "correta": 2,
-      "explicacao": "O Teams guarda arquivos em lugares diferentes conforme o local onde são enviados: (1) arquivo publicado em um canal fica no site do SharePoint da equipe e aparece na guia Arquivos do canal (no Teams novo para desktop, guia Compartilhado); (2) arquivo enviado em um chat, individual ou em grupo, fica no OneDrive de quem enviou, na pasta \"Microsoft Teams Chat Files\", compartilhado com os participantes da conversa. O primeiro distrator descreve justamente a regra do chat, aplicada ao lugar errado: é a troca que a banca explora. O dono da equipe não recebe os arquivos no seu OneDrive, e o Teams não distribui cópias por e-mail nem para a pasta Downloads: todos trabalham sobre o mesmo arquivo na nuvem.",
-      "fonte": "Microsoft Support, \"File storage in Teams\""
-    },
-    {
-      "id": "i06-q7",
-      "sub": "Teams: status de presença",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "Um engenheiro quer mostrar aos colegas, no Microsoft Teams, que está ocupado com um relatório, mas sem deixar de receber as notificações de mensagens e chamadas. Ele deve definir manualmente o status",
-      "alternativas": [
-        "Ocupado.",
-        "Não incomodar.",
-        "Volto logo.",
-        "Aparecer como ausente.",
-        "Aparecer offline."
-      ],
-      "correta": 0,
-      "explicacao": "No Teams, os status de presença têm efeitos diferentes: (1) Ocupado sinaliza que a pessoa está em atividade, mas as notificações continuam chegando; (2) Não incomodar também sinaliza indisponibilidade, porém silencia as notificações, o que contraria o enunciado: é o distrator mais forte; (3) Volto logo e Aparecer como ausente comunicam que a pessoa não está no computador, não que está ocupada; (4) Aparecer offline faz a pessoa parecer desconectada, embora as mensagens continuem chegando. Só Ocupado atende às duas exigências: mostrar que está ocupado e continuar notificado. Vale lembrar também que o status muda sozinho para Ausente quando o computador é bloqueado ou fica ocioso.",
-      "fonte": "Microsoft Support, \"Change your status in Teams\""
-    },
-    {
-      "id": "i06-q8",
-      "sub": "Teams: sala de espera (lobby)",
-      "dif": 1,
-      "calc": "mental",
-      "enunciado": "Em uma reunião do Microsoft Teams agendada pela prefeitura, os participantes de fora da organização ficam aguardando em um espaço separado até que o organizador ou um apresentador permita a entrada deles. Esse recurso é chamado de",
-      "alternativas": [
-        "Reunir agora.",
-        "salas de sessão (breakout rooms).",
-        "levantar a mão.",
-        "sala de espera (lobby).",
-        "modo Juntos."
-      ],
-      "correta": 3,
-      "explicacao": "A sala de espera (lobby) é o espaço onde ficam as pessoas que ainda não foram admitidas na reunião; o organizador ou um apresentador vê a lista e clica para admiti-las. As opções da reunião definem quem pula a sala de espera, e é comum que pessoas de fora da organização tenham de aguardar. Os distratores são nomes reais de outros recursos do Teams, a isca preferida da banca: (1) Reunir agora inicia uma reunião imediata, sem agendamento; (2) salas de sessão dividem os participantes em grupos menores durante a reunião; (3) levantar a mão sinaliza que a pessoa quer falar; (4) modo Juntos é um layout de vídeo que coloca os participantes num cenário comum. Nenhum deles controla a entrada na reunião.",
-      "fonte": "Microsoft Support, recursos de reunião do Teams"
-    },
-    {
-      "id": "i06-q9",
-      "sub": "Teams: coautoria em Word/Excel/PowerPoint",
-      "dif": 1,
-      "calc": "mental",
-      "enunciado": "No Microsoft Teams, Ana e Bruno abrem, ao mesmo tempo, o mesmo documento do Word salvo nos arquivos de um canal da equipe e começam a editá-lo. É correto afirmar que",
-      "alternativas": [
-        "o arquivo fica bloqueado para Bruno até Ana fechar o documento.",
-        "cada um passa a editar uma cópia separada do documento.",
-        "Bruno precisa baixar o arquivo, editar e enviá-lo de novo.",
-        "só o proprietário da equipe pode editar arquivos do canal.",
-        "os dois editam o mesmo arquivo, com salvamento automático."
-      ],
-      "correta": 4,
-      "explicacao": "Documentos do Word, do Excel e do PowerPoint armazenados no Teams (no SharePoint da equipe ou no OneDrive) admitem coautoria: várias pessoas editam o mesmo arquivo ao mesmo tempo, cada uma vê as alterações das outras e o salvamento é automático na nuvem. Os distratores descrevem o modelo antigo de arquivos em pasta local ou de rede: (1) bloqueio do arquivo enquanto outra pessoa o usa; (2) cópias separadas, que depois precisariam ser conciliadas; (3) baixar, editar e reenviar, o que geraria versões paralelas. A restrição ao proprietário da equipe é inventada: por padrão, os membros da equipe podem editar os arquivos do canal. Esse é o núcleo do \"trabalho colaborativo usando ferramentas como Word, Excel, PowerPoint\" citado no edital.",
-      "fonte": "Microsoft Support, \"File storage in Teams\""
-    },
-    {
-      "id": "i06-q10",
-      "sub": "Drive: papel de Editor e compartilhamento",
-      "dif": 3,
-      "calc": "mental",
-      "enunciado": "No Google Drive, em sua configuração padrão, Paulo, proprietário de um memorial, compartilhou-o com Rita no papel de Editor, sem alterar outras configurações. Rita então adicionou o e-mail de um fornecedor como Leitor. Isso foi possível porque",
-      "alternativas": [
-        "Rita virou proprietária ao fazer a primeira edição.",
-        "editores podem compartilhar, se o dono não desativar isso.",
-        "qualquer pessoa com acesso, até leitores, pode compartilhar.",
-        "o Drive transfere a propriedade a quem compartilha.",
-        "o acesso geral Restrito libera novos compartilhamentos."
-      ],
-      "correta": 1,
-      "explicacao": "No Drive, os papéis são Leitor (vê), Comentarista (vê, comenta e sugere) e Editor (altera o conteúdo e organiza o arquivo). Por padrão, o Editor também pode compartilhar o arquivo e mudar permissões; o proprietário pode impedir isso desmarcando a opção que permite aos editores alterar permissões e compartilhar. Como Paulo não mexeu nessa configuração, Rita pôde adicionar o fornecedor. Os distratores: as opções sobre virar proprietária e transferência de propriedade confundem editar ou compartilhar com tornar-se dono, mas a propriedade só muda quando o proprietário a transfere; a opção sobre leitores estende ao Leitor um poder que ele não tem por padrão; a opção sobre o acesso Restrito inverte o sentido de \"Restrito\", que significa que só as pessoas adicionadas abrem o arquivo, sem liberar nada.",
-      "fonte": "Ajuda do Google Drive, compartilhar arquivos (support.google.com/drive/answer/2494822)"
-    },
-    {
-      "id": "i06-q11",
-      "sub": "Drive: acesso Restrito x qualquer pessoa com o link",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "Uma engenheira compartilha uma planilha no Google Drive com acesso geral \"Restrito\" e adiciona só os colegas da obra. Depois, copia o link e o envia por e-mail a um fornecedor que não foi adicionado. Ao abrir o link, o fornecedor",
-      "alternativas": [
-        "verá a planilha só para leitura, sem editar.",
-        "poderá editar, pois recebeu o link da própria dona.",
-        "verá a planilha após fazer login no Google.",
-        "não terá acesso, mas poderá solicitá-lo à dona.",
-        "receberá uma cópia da planilha no próprio Drive."
-      ],
-      "correta": 3,
-      "explicacao": "O acesso geral de um arquivo do Drive pode ser: (1) Restrito, em que só as pessoas adicionadas conseguem abrir; (2) Qualquer pessoa com o link, em que quem tem o link abre sem precisar fazer login; (3) a organização, em contas de trabalho ou escola. Como a planilha está Restrita e o fornecedor não foi adicionado, ter o link não basta: ele verá uma tela de acesso negado com a opção de pedir acesso à dona. Os distratores tratam o link como se ele próprio desse permissão (leitura, edição ou acesso após login), o que só ocorreria com \"Qualquer pessoa com o link\" e no papel escolhido. O Drive também não cria cópias automáticas no Drive de quem abre o link.",
-      "fonte": "Ajuda do Google Drive, compartilhar arquivos (support.google.com/drive/answer/2494822)"
-    },
-    {
-      "id": "i06-q12",
-      "sub": "Drive: lixeira de 30 dias",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "No Google Drive, um engenheiro excluiu uma planilha da qual é proprietário e que estava compartilhada com a equipe. Doze dias depois percebeu o erro, sem ter esvaziado a lixeira. É correto afirmar que a planilha",
-      "alternativas": [
-        "ainda está na lixeira e pode ser restaurada.",
-        "foi apagada de vez, pois a lixeira guarda só 7 dias.",
-        "só pode ser recuperada por um colaborador da equipe.",
-        "passou a pertencer a quem a abriu por último.",
-        "foi apagada na hora, por ser um arquivo compartilhado."
-      ],
-      "correta": 0,
-      "explicacao": "Arquivos enviados para a lixeira do Google Drive ficam lá por 30 dias e só então são excluídos para sempre; esvaziar a lixeira antes disso apaga na hora. Doze dias é menos que 30 e a lixeira não foi esvaziada, portanto a planilha ainda pode ser restaurada pelo proprietário. Enquanto o arquivo está na lixeira, os colaboradores ainda conseguem acessá-lo; eles só perdem o acesso quando o arquivo é excluído para sempre. Os distratores trazem um prazo errado (7 dias), transferem a recuperação ou a propriedade para colaboradores (a propriedade só muda se o dono a transferir) e inventam uma regra de exclusão imediata para arquivos compartilhados, que não existe.",
-      "fonte": "Ajuda do Google Drive, excluir e restaurar arquivos (support.google.com/drive/answer/2375102)"
-    },
-    {
-      "id": "i06-q13",
-      "sub": "Armazenamento na nuvem: cota de 15 GB",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "Uma servidora usa uma Conta do Google gratuita e recebeu aviso de que seus 15 GB de armazenamento estão quase cheios, embora tenha poucos arquivos no Drive. Uma explicação correta para isso é que",
-      "alternativas": [
-        "o Gmail tem cota própria de 15 GB e o Drive, só de 5 GB.",
-        "os arquivos que outros compartilharam com ela ocupam sua cota.",
-        "os 15 GB são divididos entre Gmail, Drive e Google Fotos.",
-        "a cota de 15 GB vale só para o Drive e diminui a cada mês.",
-        "o aviso considera o espaço ocupado no disco do computador."
-      ],
-      "correta": 2,
-      "explicacao": "Cada Conta do Google tem até 15 GB gratuitos, e esse espaço é um só, compartilhado entre Gmail, Google Drive e Google Fotos. Assim, e-mails com anexos grandes e muitas fotos podem encher a cota mesmo com o Drive quase vazio. Os distratores: (1) inventa cotas separadas por serviço; (2) confunde \"Compartilhados comigo\" com arquivos próprios, mas os arquivos de outras pessoas ocupam a cota de quem é dono deles, não de quem os recebeu; (3) inventa uma cota que encolhe com o tempo; (4) mistura armazenamento na nuvem com o disco local, quando a cota é medida nos servidores do Google. Esse é um ponto de conceito de nuvem: o Drive é um aplicativo oferecido como serviço (SaaS), e o espaço na nuvem tem limite por conta.",
-      "fonte": "Ajuda do Google One, como funciona o armazenamento (support.google.com/googleone/answer/9312312)"
-    },
-    {
-      "id": "i06-q14",
-      "sub": "Documentos: modo Sugestão",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "No Google Documentos, um fiscal com acesso de Comentarista, usando o modo Sugestão, troca \"25 MPa\" por \"30 MPa\" em um memorial compartilhado. Essa alteração",
-      "alternativas": [
-        "entra no texto na hora e fica só no histórico de versões.",
-        "é descartada, pois comentaristas só podem comentar.",
-        "gera automaticamente uma cópia do memorial alterado.",
-        "fica visível só para o fiscal até ele mesmo confirmá-la.",
-        "só entra no texto se for aceita por quem pode editar."
-      ],
-      "correta": 4,
-      "explicacao": "No modo Sugestão, as mudanças aparecem marcadas (texto riscado e texto novo em destaque, com um balão ao lado) e não alteram o original até que alguém com permissão de edição as aceite; também podem ser rejeitadas, uma a uma ou todas de uma vez em Ferramentas, Revisar edições sugeridas. Quem tem acesso de Comentarista pode comentar e também sugerir, por isso a opção que diz que a alteração é descartada está errada. A sugestão não entra direto no texto (isso seria edição comum, que exige papel de Editor), não gera cópia do arquivo e fica visível para os demais colaboradores, não só para o autor. O histórico de versões é outro recurso: guarda versões anteriores e permite restaurá-las, mas também exige permissão de edição.",
-      "fonte": "Ajuda do Google Documentos, sugerir edições (support.google.com/docs/answer/6033474)"
-    },
-    {
-      "id": "i06-q15",
-      "sub": "Gmail: arquivar x excluir",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "No Gmail, em sua configuração padrão, um engenheiro arquiva uma conversa com o fornecedor de concreto. Dias depois, o fornecedor responde a essa mesma conversa. É correto afirmar que",
-      "alternativas": [
-        "a resposta vai para a lixeira, pois a conversa foi arquivada.",
-        "a conversa volta à Caixa de entrada com a nova resposta.",
-        "a resposta fica só em \"Todos os e-mails\", fora da Caixa de entrada.",
-        "a resposta é recusada e o fornecedor recebe aviso de erro.",
-        "a conversa vai para Spam, por ter saído da Caixa de entrada."
-      ],
-      "correta": 1,
-      "explicacao": "Arquivar, no Gmail, apenas tira a conversa da Caixa de entrada, sem apagá-la: ela continua em \"Todos os e-mails\" e com os marcadores que tinha. Quando alguém responde a uma conversa arquivada, ela volta automaticamente para a Caixa de entrada. O distrator mais forte é o que mantém a resposta só em \"Todos os e-mails\": é verdade que a conversa arquivada está lá, mas ele ignora o retorno automático. As demais opções confundem arquivar com excluir (lixeira), inventam recusa de mensagens ou associam arquivamento a Spam. Excluir é diferente: a mensagem vai para a Lixeira e sai da Caixa de entrada e de todos os marcadores.",
-      "fonte": "Ajuda do Gmail, arquivar mensagens (support.google.com/mail/answer/6576)"
-    },
-    {
-      "id": "i06-q16",
-      "sub": "Gmail: desfazer envio",
-      "dif": 1,
-      "calc": "mental",
-      "enunciado": "No Gmail, o recurso \"Desfazer envio\" permite configurar o período de cancelamento após clicar em Enviar. O maior período que pode ser escolhido é de",
-      "alternativas": [
-        "5 segundos.",
-        "10 segundos.",
-        "20 segundos.",
-        "30 segundos.",
-        "60 segundos."
-      ],
-      "correta": 3,
-      "explicacao": "Nas Configurações do Gmail, em Desfazer envio, o período de cancelamento pode ser de 5, 10, 20 ou 30 segundos. Durante esse tempo, a mensagem fica retida e aparece o aviso com o botão Desfazer; depois disso, ela é enviada de fato e não pode mais ser recuperada pelo remetente. O maior valor, portanto, é 30 segundos. Os distratores 5, 10 e 20 segundos são valores possíveis, mas não o máximo (5 é o mais curto da lista); 60 segundos não existe e pega quem imagina um minuto inteiro. Não confunda com Programar envio, que agenda a mensagem para uma data e hora escolhidas, ou com o modo confidencial, que define data de validade para o acesso à mensagem.",
-      "fonte": "Ajuda do Gmail, cancelar o envio (support.google.com/mail/answer/2819488)"
-    },
-    {
-      "id": "i06-q17",
-      "sub": "Chat: menção a todos com @all",
-      "dif": 1,
-      "calc": "mental",
-      "enunciado": "Em um espaço do Google Chat com toda a equipe da obra, um engenheiro quer mencionar todos os membros num aviso, sem digitar o nome de cada um. Ele deve incluir na mensagem",
-      "alternativas": [
-        "#todos",
-        "/all",
-        "@all",
-        "*all*",
-        "!todos"
-      ],
-      "correta": 2,
-      "explicacao": "No Google Chat, digitar @ seguido do nome de uma pessoa a menciona e faz com que ela receba uma notificação; para mencionar todos do espaço de uma vez, usa-se @all (cada membro é avisado conforme suas próprias configurações de notificação). A mesma lógica de menção com @ vale no Microsoft Teams. Os distratores vêm de outros contextos: (1) # é usado para hashtags em redes sociais; (2) a barra inicia comandos de aplicativos no Chat, não notifica pessoas; (3) palavras entre asteriscos ficam em negrito na formatação do Chat, apenas um efeito visual; (4) o ponto de exclamação não tem função de menção. A VUNESP já cobrou o efeito do @nome em conversa de grupo; aqui a variação é a menção coletiva.",
-      "fonte": "Ajuda do Google Chat, mencionar alguém (support.google.com/chat/answer/14170425)"
-    },
-    {
-      "id": "i06-q18",
-      "sub": "Meet: participar por código",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "Um engenheiro recebe por mensagem apenas o código de uma reunião do Google Meet, sem o link. Para participar pelo navegador do computador, ele deve",
-      "alternativas": [
-        "abrir o Meet e digitar o código em \"Digite um código ou link\".",
-        "colar o código na barra de pesquisa do Gmail e abrir o resultado.",
-        "pedir ao organizador que o adicione como Editor do evento na Agenda.",
-        "instalar o aplicativo do Meet, pois o navegador não aceita código.",
-        "enviar o código ao organizador por e-mail para receber uma senha."
-      ],
-      "correta": 0,
-      "explicacao": "Há duas formas simples de entrar numa reunião do Google Meet: clicar ou colar o link recebido, ou abrir a página do Meet e digitar o código (ou o link) no campo \"Digite um código ou link\" e clicar em Participar. Não é preciso instalar nada no computador: o Meet funciona no navegador. Os distratores: (1) a pesquisa do Gmail procura mensagens, não abre reuniões; (2) a permissão de editar o evento na Agenda não é necessária para participar, basta o link ou o código; (3) inventa a exigência de aplicativo; (4) inventa uma senha extra. Lembre também que, ao criar um evento na Google Agenda, é possível incluir nele o link de videochamada do Meet, que os convidados recebem junto com o convite.",
-      "fonte": "Ajuda do Google Meet, iniciar ou participar de uma videochamada (support.google.com/meet/answer/9302870)"
-    },
-    {
-      "id": "i06-q19",
-      "sub": "Drive: drives compartilhados",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "Na prefeitura, um engenheiro criou vários arquivos dentro de um drive compartilhado da Secretaria de Obras, no Google Drive. Ele se aposentou e sua conta foi excluída. Com isso, os arquivos que ele criou nesse drive compartilhado",
-      "alternativas": [
-        "são excluídos junto com a conta dele.",
-        "continuam no drive compartilhado, pois pertencem à equipe.",
-        "vão para a lixeira e somem em 30 dias.",
-        "passam para o Meu Drive do secretário de Obras.",
-        "ficam só para leitura até alguém copiá-los."
-      ],
-      "correta": 1,
-      "explicacao": "No Google Drive há três lugares que a banca pode confundir: (1) Meu Drive, onde cada arquivo pertence a quem o criou; (2) Compartilhados comigo, que só lista arquivos de outras pessoas; (3) drives compartilhados, onde os arquivos pertencem à equipe (à organização), e não a quem os criou. Por isso, quando um membro sai e sua conta é excluída, os arquivos do drive compartilhado continuam lá, disponíveis para a equipe: é a razão de existir desse recurso. Os distratores aplicam a regra do Meu Drive (arquivos ligados à conta da pessoa), inventam envio automático à lixeira, transferência para o Meu Drive de um chefe ou bloqueio de edição.",
-      "fonte": "Ajuda do Google Drive, sobre drives compartilhados (support.google.com/a/users/answer/9310156)"
-    },
-    {
-      "id": "i06-q20",
-      "sub": "Gmail: anexo grande pelo Drive",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "Um engenheiro tenta anexar no Gmail um vídeo de vistoria de 80 MB, acima do limite de 25 MB para anexos. Nesse caso, o Gmail",
-      "alternativas": [
-        "compacta o vídeo até caber em 25 MB.",
-        "divide o vídeo em várias mensagens menores.",
-        "insere o vídeo como link do Google Drive.",
-        "reduz a resolução do vídeo automaticamente.",
-        "envia só a primeira parte do vídeo."
-      ],
-      "correta": 2,
-      "explicacao": "O Gmail aceita anexos comuns de até 25 MB. Quando o arquivo é maior, ele não é anexado de forma comum: o Gmail o envia ao Google Drive e coloca na mensagem um link para ele. Quem envia deve cuidar para que o destinatário tenha permissão de abrir o arquivo no Drive. Os distratores inventam tratamentos que o Gmail não faz: compactar o arquivo, dividir em várias mensagens, reduzir a resolução ou cortar o vídeo.",
-      "fonte": "Ajuda do Gmail, enviar anexos grandes pelo Google Drive (support.google.com/mail/answer/2480713)"
-    },
-    {
-      "id": "i06-q21",
-      "sub": "Meet: onde fica a gravação",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "Uma reunião de obra pelo Google Meet foi gravada, numa conta da organização que permite gravar. Em geral, o arquivo da gravação fica salvo",
-      "alternativas": [
-        "no computador de quem clicou em gravar.",
-        "no Google Drive do organizador da reunião.",
-        "no Drive de cada participante, em cópias.",
-        "no OneDrive da organização.",
-        "só no histórico do chat da reunião."
-      ],
-      "correta": 1,
-      "explicacao": "A gravação do Google Meet é salva no Google Drive do organizador da reunião, na pasta Meet Recordings, e o link é enviado ao organizador e a quem iniciou a gravação; se a reunião veio de um evento da Agenda, o link também aparece no evento. Os distratores: (1) a gravação é feita na nuvem, não no computador; (2) não há cópias no Drive de cada participante; (3) OneDrive é o armazenamento da Microsoft, usado pelo Teams, troca que a banca pode explorar; (4) o chat da reunião não guarda o vídeo. Compare com o Teams: lá a gravação de reunião comum fica no OneDrive do organizador.",
-      "fonte": "Ajuda do Google Meet, gravar uma videochamada (support.google.com/meet/answer/9308681)"
-    },
-    {
-      "id": "i06-q22",
-      "sub": "Agenda: compartilhar só livre/ocupado",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "Uma engenheira quer compartilhar sua Google Agenda com a equipe para que todos vejam em que horários ela está ocupada, mas sem ver os títulos e detalhes dos compromissos. Ela deve dar a permissão",
-      "alternativas": [
-        "Ver todos os detalhes dos eventos.",
-        "Fazer alterações nos eventos.",
-        "Ver apenas livre/ocupado.",
-        "Fazer alterações e gerenciar o compartilhamento.",
-        "Editor da agenda."
-      ],
-      "correta": 2,
-      "explicacao": "Ao compartilhar uma agenda no Google Agenda, as permissões vão da menor para a maior: (1) Ver apenas livre/ocupado, que mostra só os horários ocupados, sem título nem detalhes; (2) Ver todos os detalhes dos eventos; (3) Fazer alterações nos eventos; (4) Fazer alterações e gerenciar o compartilhamento. Só a primeira atende ao pedido. As demais revelam os detalhes ou ainda permitem alterar a agenda. \"Editor da agenda\" mistura o nome dos papéis do Drive com a Agenda, que usa outros nomes.",
-      "fonte": "Ajuda do Google Agenda, compartilhar sua agenda (support.google.com/calendar/answer/37082)"
-    }
-  ],
-  "mapa": {
-    "centro": "Google Workspace e Microsoft Teams",
-    "ramos": [
-      {
-        "titulo": "Google Formulários",
-        "itens": [
-          "\"Limitar a 1 resposta\" exige login na Conta do Google",
-          "Vale por pessoa; não limita o total de respostas",
-          "Transformar em teste: pontos, gabarito, nota",
-          "Respostas vão para uma planilha do Planilhas"
-        ]
-      },
-      {
-        "titulo": "Drive e Documentos",
-        "itens": [
-          "Leitor vê; Comentarista sugere; Editor altera e compartilha",
-          "Restrito: só adicionados; com o link: abre sem login",
-          "Lixeira 30 dias; 15 GB grátis (Gmail, Drive, Fotos)",
-          "Modo Sugestão só entra no texto se for aceito"
-        ]
-      },
-      {
-        "titulo": "Teams: gravação",
-        "itens": [
-          "Para quando o último participante sai",
-          "Esquecida: encerra e reinicia a cada 4 horas",
-          "Fica no OneDrive do organizador; de canal, SharePoint"
-        ]
-      },
-      {
-        "titulo": "Teams: canais e status",
-        "itens": [
-          "Privado: só adicionados; compartilhado: até de fora",
-          "Arquivo de canal: SharePoint; de chat: OneDrive",
-          "Ocupado recebe notificações; Não incomodar, não"
-        ]
-      },
-      {
-        "titulo": "Gmail",
-        "itens": [
-          "Arquivar não apaga; volta se alguém responder",
-          "Desfazer envio: 5, 10, 20 ou 30 segundos",
-          "Confidencial não impede captura de tela",
-          "Anexo acima de 25 MB vira link do Drive"
-        ]
-      },
-      {
-        "titulo": "Menção e iscas da VUNESP",
-        "itens": [
-          "@nome notifica; @all menciona todo o espaço",
-          "Iscas: só Chrome, só Wi-Fi, bloqueio por IP",
-          "Certa costuma ser o comportamento simples"
-        ]
-      }
-    ]
+   ]
   }
+ ],
+ "flashcards": [
+  {
+   "id": "i06-f1",
+   "frente": "No Google Formulários, o que \"Limitar a 1 resposta\" exige de quem responde?",
+   "verso": "Fazer login em uma Conta do Google. É pela conta que o Formulários sabe quem já respondeu."
+  },
+  {
+   "id": "i06-f2",
+   "frente": "\"Limitar a 1 resposta\" limita o total de respostas do formulário?",
+   "verso": "Não. Limita cada pessoa a uma resposta. Encerrar o formulário por data ou por número total de respostas é outra configuração."
+  },
+  {
+   "id": "i06-f3",
+   "frente": "Como transformar um Google Formulário em prova com nota?",
+   "verso": "Configurações → \"Transformar em teste\": define pontos por pergunta, gabarito e se a nota sai na hora ou depois de revisão."
+  },
+  {
+   "id": "i06-f4",
+   "frente": "Para onde o Google Formulários pode mandar as respostas?",
+   "verso": "Para uma planilha do Google Planilhas (nova ou existente), além da guia Respostas (Resumo e Individual)."
+  },
+  {
+   "id": "i06-f5",
+   "frente": "Teams: a gravação para quando quem a iniciou sai da reunião?",
+   "verso": "Não. Continua e só para quando o último participante sai (ou quando alguém a interrompe)."
+  },
+  {
+   "id": "i06-f6",
+   "frente": "Teams: e se ninguém sair e a gravação ficar ligada?",
+   "verso": "Ela encerra e reinicia automaticamente a cada 4 horas, até o último participante sair."
+  },
+  {
+   "id": "i06-f7",
+   "frente": "Onde o Teams guarda a gravação de uma reunião comum? E de canal?",
+   "verso": "Comum: no OneDrive do organizador. De canal: no SharePoint da equipe."
+  },
+  {
+   "id": "i06-f8",
+   "frente": "Teams: diferença entre canal padrão e canal privado?",
+   "verso": "Padrão: aberto a todos os membros da equipe. Privado: só para quem o dono do canal adicionou."
+  },
+  {
+   "id": "i06-f9",
+   "frente": "Teams: para que serve o canal compartilhado?",
+   "verso": "Trabalhar com pessoas de dentro e de fora da organização; só os membros do canal o acessam."
+  },
+  {
+   "id": "i06-f10",
+   "frente": "Teams: onde ficam os arquivos de canal e os de chat?",
+   "verso": "Canal: SharePoint da equipe. Chat: OneDrive de quem enviou, compartilhado com quem está na conversa."
+  },
+  {
+   "id": "i06-f11",
+   "frente": "Google Chat ou Teams: o que faz <code>@nome</code> numa conversa em grupo?",
+   "verso": "Menciona a pessoa, que recebe notificação. A mensagem continua visível para o grupo."
+  },
+  {
+   "id": "i06-f12",
+   "frente": "Google Drive: o que o Comentarista pode fazer?",
+   "verso": "Ver, comentar e sugerir mudanças, sem alterar o original."
+  },
+  {
+   "id": "i06-f13",
+   "frente": "Google Drive: \"Restrito\" x \"Qualquer pessoa com o link\"?",
+   "verso": "Restrito: só quem foi adicionado abre. Qualquer pessoa com o link: abre sem fazer login."
+  },
+  {
+   "id": "i06-f14",
+   "frente": "Quanto tempo um arquivo fica na lixeira do Google Drive?",
+   "verso": "30 dias; depois é apagado para sempre."
+  },
+  {
+   "id": "i06-f15",
+   "frente": "Quanto armazenamento grátis tem uma Conta do Google?",
+   "verso": "15 GB, divididos entre Gmail, Google Drive e Google Fotos."
+  },
+  {
+   "id": "i06-f16",
+   "frente": "Google Documentos: o que é o modo Sugestão?",
+   "verso": "A alteração aparece destacada e só entra no texto quando o dono a aceita."
+  },
+  {
+   "id": "i06-f17",
+   "frente": "Quem pode ver o histórico de versões no Documentos?",
+   "verso": "Quem tem permissão de edição no arquivo."
+  },
+  {
+   "id": "i06-f18",
+   "frente": "Gmail: arquivar apaga a mensagem?",
+   "verso": "Não. Tira da Caixa de entrada; ela fica em \"Todos os e-mails\" e volta se alguém responder."
+  },
+  {
+   "id": "i06-f19",
+   "frente": "Gmail: quais prazos do \"Desfazer envio\"?",
+   "verso": "5, 10, 20 ou 30 segundos."
+  },
+  {
+   "id": "i06-f20",
+   "frente": "Gmail: o que o modo confidencial não impede?",
+   "verso": "Captura de tela ou foto da mensagem. Ele bloqueia encaminhar, copiar, imprimir e baixar."
+  },
+  {
+   "id": "i06-f21",
+   "frente": "Gmail: onde aparece uma mensagem marcada com estrela?",
+   "verso": "Na seção \"Com estrela\"."
+  },
+  {
+   "id": "i06-f22",
+   "frente": "Gmail: para que serve um filtro?",
+   "verso": "Aplica uma ação automática (marcador, arquivar, excluir, estrela, encaminhar) às mensagens que atendem a um critério."
+  },
+  {
+   "id": "i06-f23",
+   "frente": "Gmail: o que acontece com anexo acima de 25 MB?",
+   "verso": "É inserido como link do Google Drive em vez de anexo comum."
+  },
+  {
+   "id": "i06-f24",
+   "frente": "Drive: de quem são os arquivos de um drive compartilhado?",
+   "verso": "Da equipe (organização), não de quem os criou: continuam lá se a pessoa sair."
+  },
+  {
+   "id": "i06-f25",
+   "frente": "Onde fica a gravação de uma reunião do Google Meet?",
+   "verso": "No Google Drive do organizador, pasta \"Meet Recordings\"."
+  },
+  {
+   "id": "i06-f26",
+   "frente": "Google Agenda: como mostrar quando você está ocupado sem revelar os eventos?",
+   "verso": "Compartilhar a agenda com a permissão \"Ver apenas livre/ocupado\"."
+  },
+  {
+   "id": "i06-f27",
+   "frente": "Teams: como fazer uma chamada de áudio ou vídeo com alguém?",
+   "verso": "Pelo chat com a pessoa (botões de chamada de áudio ou vídeo) ou pelo app Chamadas."
+  },
+  {
+   "id": "i06-f28",
+   "frente": "Colaboração síncrona x assíncrona?",
+   "verso": "Síncrona: ao mesmo tempo (reunião, edição simultânea). Assíncrona: cada um no seu tempo (e-mail, comentários)."
+  },
+  {
+   "id": "i06-f29",
+   "frente": "Google Drive, Gmail e Teams são que modelo de nuvem?",
+   "verso": "SaaS: aplicativo pronto oferecido como serviço, usado pelo navegador ou app."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "i06-q1",
+   "sub": "Formulários: limitar a 1 resposta",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um servidor público criou, no Google Formulários, em sua configuração padrão, uma ficha de inscrição para uma vistoria e ativou a opção \"Limitar a 1 resposta\". Com isso, é correto afirmar que",
+   "alternativas": [
+    "o formulário será encerrado após a primeira resposta recebida.",
+    "o controle será feito pelo endereço IP de quem responde.",
+    "cada respondente precisará entrar em uma Conta do Google.",
+    "só pessoas da organização do criador poderão abrir o link.",
+    "o formulário passará a funcionar apenas no Google Chrome."
+   ],
+   "correta": 2,
+   "explicacao": "Para impedir que a mesma pessoa responda duas vezes, o Formulários precisa saber quem está respondendo. Por isso, ao ativar \"Limitar a 1 resposta\", quem vai responder é obrigado a fazer login numa Conta do Google para abrir e enviar o formulário. Os distratores exploram erros típicos: (1) achar que o limite vale para o total de respostas do formulário, quando na verdade vale para cada pessoa (encerrar o formulário por número de respostas é outra configuração); (2) imaginar um controle técnico por endereço IP, que o recurso não usa; (3) confundir com a restrição a usuários da organização, que é outra configuração, própria de contas de trabalho ou escola; (4) inventar dependência de navegador. A VUNESP gosta exatamente dessas restrições técnicas inventadas: a resposta certa costuma ser o comportamento simples e documentado.",
+   "fonte": "Ajuda do Google Formulários, configurações de resposta (support.google.com/docs/answer/2839588)"
+  },
+  {
+   "id": "i06-q2",
+   "sub": "Formulários: recursos nativos",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma engenheira vai aplicar, com o Google Formulários em sua configuração padrão, uma avaliação de segurança do trabalho aos operários. Assinale o recurso que o Formulários oferece de forma nativa.",
+   "alternativas": [
+    "Transformar o formulário em teste com pontuação.",
+    "Bloquear respostas vindas de um mesmo endereço IP.",
+    "Aceitar respostas apenas de quem usa o Google Chrome.",
+    "Impedir respostas enviadas a partir de Wi-Fi público.",
+    "Exigir a instalação de um aplicativo para responder."
+   ],
+   "correta": 0,
+   "explicacao": "Nas Configurações do Formulários existe a opção \"Transformar em teste\": cada pergunta recebe uma pontuação, o criador marca o gabarito e escolhe quando a nota é liberada. Também são nativos os vários tipos de pergunta (resposta curta, parágrafo, múltipla escolha, caixas de seleção, lista suspensa, escala linear, data, horário), as seções e o envio das respostas para uma planilha do Google Planilhas. As demais opções são restrições técnicas inventadas, o tipo de distrator preferido da banca nesse assunto: o Formulários não filtra por endereço IP, não depende de navegador específico, não distingue o tipo de rede Wi-Fi e abre direto no navegador, sem instalar nada.",
+   "fonte": "Ajuda do Google Formulários, criar um teste (support.google.com/docs/answer/7032287)"
+  },
+  {
+   "id": "i06-q3",
+   "sub": "Formulários: teste e liberação de nota",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Um engenheiro transformou um formulário do Google Formulários em teste, com questões objetivas e uma pergunta do tipo Parágrafo. Ele quer que os candidatos só vejam a nota depois que ele corrigir as respostas dissertativas. Nas configurações do teste, ele deve escolher",
+   "alternativas": [
+    "liberar nota imediatamente após cada envio.",
+    "permitir a edição de resposta depois do envio.",
+    "limitar a 1 resposta por pessoa.",
+    "mostrar link para enviar outra resposta.",
+    "liberar nota mais tarde, após revisão manual."
+   ],
+   "correta": 4,
+   "explicacao": "Ao transformar o formulário em teste, o Formulários pergunta quando liberar a nota: \"Imediatamente após cada envio\" ou \"Mais tarde, após revisão manual\". Como a pergunta do tipo Parágrafo não tem correção automática, o engenheiro precisa primeiro corrigi-la e só então liberar as notas: a segunda opção é a correta. Por que as outras falham: (1) liberar imediatamente mostraria a nota antes da correção manual; (2) permitir edição de resposta deixa o candidato mudar o que enviou, nada tem a ver com a nota; (3) limitar a 1 resposta controla quantas vezes cada pessoa responde (e exige login), não o momento da nota; (4) o link para enviar outra resposta apenas aparece na tela de confirmação. Todas são configurações reais, o que torna a questão mais difícil: é preciso saber o que cada uma faz.",
+   "fonte": "Ajuda do Google Formulários, criar um teste (support.google.com/docs/answer/7032287)"
+  },
+  {
+   "id": "i06-q4",
+   "sub": "Teams: fim da gravação de reunião",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Em uma reunião do Microsoft Teams, ocorreu, nesta ordem: às 14h, Ana, a organizadora, abre a reunião e Bruno, Carla e Davi entram; às 14h10, Bruno inicia a gravação; às 14h30, Bruno sai; às 14h40, Carla compartilha a tela; às 14h50, Carla encerra o compartilhamento e Ana sai; às 15h05, Davi sai; às 15h20, Carla, a última na reunião, sai. Ninguém clicou em parar a gravação. A gravação terminou",
+   "alternativas": [
+    "às 14h30, quando Bruno, que a iniciou, saiu.",
+    "às 14h50, quando a organizadora Ana saiu.",
+    "às 14h50, quando Carla parou de compartilhar a tela.",
+    "às 15h20, quando a última participante saiu.",
+    "às 18h10, quatro horas após seu início."
+   ],
+   "correta": 3,
+   "explicacao": "Regra do Teams: a gravação continua mesmo que a pessoa que a iniciou saia da reunião, e só para sozinha quando todos os participantes saem. Linha do tempo: (1) 14h10, Bruno começa a gravar; (2) 14h30, Bruno sai, mas a gravação segue; (3) 14h40 a 14h50, o compartilhamento de tela de Carla não interfere na gravação; (4) 14h50, a saída da organizadora também não para nada, porque ainda há gente na reunião; (5) 15h20, Carla, a última, sai: a gravação termina. Os distratores são os eventos isca que a banca usa: saída de quem iniciou, saída da organizadora, fim do compartilhamento. O limite de quatro horas só se aplica quando ninguém sai: nesse caso a gravação é encerrada e reiniciada a cada quatro horas, o que não ocorreu aqui.",
+   "fonte": "Microsoft Support, \"Record a meeting in Microsoft Teams\""
+  },
+  {
+   "id": "i06-q5",
+   "sub": "Teams: canal padrão, privado e compartilhado",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "No Microsoft Teams, a equipe \"Obra da Escola\" tem 25 servidores. O engenheiro quer um canal para tratar do projeto elétrico só com dois colegas da equipe e um consultor de outra empresa, sem incluir o consultor na equipe. Supondo que a organização permita colaboração externa, o tipo de canal adequado é o",
+   "alternativas": [
+    "privado, pois só quem é adicionado ao canal o vê.",
+    "compartilhado, que aceita pessoas de fora da equipe.",
+    "padrão, pois todo canal aceita convidados de outras empresas.",
+    "Geral, criado automaticamente com a equipe.",
+    "padrão oculto, que só aparece para quem o exibir."
+   ],
+   "correta": 1,
+   "explicacao": "No Teams há três tipos de canal: (1) padrão, aberto a todos os membros da equipe; (2) privado, visível só para quem o dono adicionar, mas essas pessoas precisam ser membros da equipe; (3) compartilhado, acessível só a seus próprios membros, que podem ser de dentro ou de fora da equipe e até de outra organização. Como o consultor não deve entrar na equipe, o canal privado não serve, embora pareça atraente por ser restrito: esse é o distrator mais forte. O canal padrão, inclusive o Geral, que é criado junto com a equipe, fica aberto aos 25 membros. \"Ocultar\" um canal só muda a lista de canais de quem ocultou; não restringe o acesso. Logo, o tipo adequado é o canal compartilhado.",
+   "fonte": "Microsoft Support, \"Standard, private, or shared channels in Microsoft Teams\""
+  },
+  {
+   "id": "i06-q6",
+   "sub": "Teams: onde ficam os arquivos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No Microsoft Teams, em sua configuração padrão, um engenheiro publica uma planilha de medição na conversa de um canal padrão da equipe da obra. Esse arquivo fica armazenado",
+   "alternativas": [
+    "no OneDrive do engenheiro, em uma pasta de arquivos de chat.",
+    "no OneDrive do proprietário da equipe.",
+    "no site do SharePoint associado à equipe.",
+    "na caixa de correio do Outlook de cada membro.",
+    "na pasta Downloads do computador de cada membro."
+   ],
+   "correta": 2,
+   "explicacao": "O Teams guarda arquivos em lugares diferentes conforme o local onde são enviados: (1) arquivo publicado em um canal fica no site do SharePoint da equipe e aparece na guia Arquivos do canal (no Teams novo para desktop, guia Compartilhado); (2) arquivo enviado em um chat, individual ou em grupo, fica no OneDrive de quem enviou, na pasta \"Microsoft Teams Chat Files\", compartilhado com os participantes da conversa. O primeiro distrator descreve justamente a regra do chat, aplicada ao lugar errado: é a troca que a banca explora. O dono da equipe não recebe os arquivos no seu OneDrive, e o Teams não distribui cópias por e-mail nem para a pasta Downloads: todos trabalham sobre o mesmo arquivo na nuvem.",
+   "fonte": "Microsoft Support, \"File storage in Teams\""
+  },
+  {
+   "id": "i06-q7",
+   "sub": "Teams: status de presença",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um engenheiro quer mostrar aos colegas, no Microsoft Teams, que está ocupado com um relatório, mas sem deixar de receber as notificações de mensagens e chamadas. Ele deve definir manualmente o status",
+   "alternativas": [
+    "Ocupado.",
+    "Não incomodar.",
+    "Volto logo.",
+    "Aparecer como ausente.",
+    "Aparecer offline."
+   ],
+   "correta": 0,
+   "explicacao": "No Teams, os status de presença têm efeitos diferentes: (1) Ocupado sinaliza que a pessoa está em atividade, mas as notificações continuam chegando; (2) Não incomodar também sinaliza indisponibilidade, porém silencia as notificações, o que contraria o enunciado: é o distrator mais forte; (3) Volto logo e Aparecer como ausente comunicam que a pessoa não está no computador, não que está ocupada; (4) Aparecer offline faz a pessoa parecer desconectada, embora as mensagens continuem chegando. Só Ocupado atende às duas exigências: mostrar que está ocupado e continuar notificado. Vale lembrar também que o status muda sozinho para Ausente quando o computador é bloqueado ou fica ocioso.",
+   "fonte": "Microsoft Support, \"Change your status in Teams\""
+  },
+  {
+   "id": "i06-q8",
+   "sub": "Teams: sala de espera (lobby)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em uma reunião do Microsoft Teams agendada pela prefeitura, os participantes de fora da organização ficam aguardando em um espaço separado até que o organizador ou um apresentador permita a entrada deles. Esse recurso é chamado de",
+   "alternativas": [
+    "Reunir agora.",
+    "salas de sessão (breakout rooms).",
+    "levantar a mão.",
+    "sala de espera (lobby).",
+    "modo Juntos."
+   ],
+   "correta": 3,
+   "explicacao": "A sala de espera (lobby) é o espaço onde ficam as pessoas que ainda não foram admitidas na reunião; o organizador ou um apresentador vê a lista e clica para admiti-las. As opções da reunião definem quem pula a sala de espera, e é comum que pessoas de fora da organização tenham de aguardar. Os distratores são nomes reais de outros recursos do Teams, a isca preferida da banca: (1) Reunir agora inicia uma reunião imediata, sem agendamento; (2) salas de sessão dividem os participantes em grupos menores durante a reunião; (3) levantar a mão sinaliza que a pessoa quer falar; (4) modo Juntos é um layout de vídeo que coloca os participantes num cenário comum. Nenhum deles controla a entrada na reunião.",
+   "fonte": "Microsoft Support, recursos de reunião do Teams"
+  },
+  {
+   "id": "i06-q9",
+   "sub": "Teams: coautoria em Word/Excel/PowerPoint",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No Microsoft Teams, Ana e Bruno abrem, ao mesmo tempo, o mesmo documento do Word salvo nos arquivos de um canal da equipe e começam a editá-lo. É correto afirmar que",
+   "alternativas": [
+    "o arquivo fica bloqueado para Bruno até Ana fechar o documento.",
+    "cada um passa a editar uma cópia separada do documento.",
+    "Bruno precisa baixar o arquivo, editar e enviá-lo de novo.",
+    "só o proprietário da equipe pode editar arquivos do canal.",
+    "os dois editam o mesmo arquivo, com salvamento automático."
+   ],
+   "correta": 4,
+   "explicacao": "Documentos do Word, do Excel e do PowerPoint armazenados no Teams (no SharePoint da equipe ou no OneDrive) admitem coautoria: várias pessoas editam o mesmo arquivo ao mesmo tempo, cada uma vê as alterações das outras e o salvamento é automático na nuvem. Os distratores descrevem o modelo antigo de arquivos em pasta local ou de rede: (1) bloqueio do arquivo enquanto outra pessoa o usa; (2) cópias separadas, que depois precisariam ser conciliadas; (3) baixar, editar e reenviar, o que geraria versões paralelas. A restrição ao proprietário da equipe é inventada: por padrão, os membros da equipe podem editar os arquivos do canal. Esse é o núcleo do \"trabalho colaborativo usando ferramentas como Word, Excel, PowerPoint\" citado no edital.",
+   "fonte": "Microsoft Support, \"File storage in Teams\""
+  },
+  {
+   "id": "i06-q10",
+   "sub": "Drive: papel de Editor e compartilhamento",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "No Google Drive, em sua configuração padrão, Paulo, proprietário de um memorial, compartilhou-o com Rita no papel de Editor, sem alterar outras configurações. Rita então adicionou o e-mail de um fornecedor como Leitor. Isso foi possível porque",
+   "alternativas": [
+    "Rita virou proprietária ao fazer a primeira edição.",
+    "editores podem compartilhar, se o dono não desativar isso.",
+    "qualquer pessoa com acesso, até leitores, pode compartilhar.",
+    "o Drive transfere a propriedade a quem compartilha.",
+    "o acesso geral Restrito libera novos compartilhamentos."
+   ],
+   "correta": 1,
+   "explicacao": "No Drive, os papéis são Leitor (vê), Comentarista (vê, comenta e sugere) e Editor (altera o conteúdo e organiza o arquivo). Por padrão, o Editor também pode compartilhar o arquivo e mudar permissões; o proprietário pode impedir isso desmarcando a opção que permite aos editores alterar permissões e compartilhar. Como Paulo não mexeu nessa configuração, Rita pôde adicionar o fornecedor. Os distratores: as opções sobre virar proprietária e transferência de propriedade confundem editar ou compartilhar com tornar-se dono, mas a propriedade só muda quando o proprietário a transfere; a opção sobre leitores estende ao Leitor um poder que ele não tem por padrão; a opção sobre o acesso Restrito inverte o sentido de \"Restrito\", que significa que só as pessoas adicionadas abrem o arquivo, sem liberar nada.",
+   "fonte": "Ajuda do Google Drive, compartilhar arquivos (support.google.com/drive/answer/2494822)"
+  },
+  {
+   "id": "i06-q11",
+   "sub": "Drive: acesso Restrito x qualquer pessoa com o link",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma engenheira compartilha uma planilha no Google Drive com acesso geral \"Restrito\" e adiciona só os colegas da obra. Depois, copia o link e o envia por e-mail a um fornecedor que não foi adicionado. Ao abrir o link, o fornecedor",
+   "alternativas": [
+    "verá a planilha só para leitura, sem editar.",
+    "poderá editar, pois recebeu o link da própria dona.",
+    "verá a planilha após fazer login no Google.",
+    "não terá acesso, mas poderá solicitá-lo à dona.",
+    "receberá uma cópia da planilha no próprio Drive."
+   ],
+   "correta": 3,
+   "explicacao": "O acesso geral de um arquivo do Drive pode ser: (1) Restrito, em que só as pessoas adicionadas conseguem abrir; (2) Qualquer pessoa com o link, em que quem tem o link abre sem precisar fazer login; (3) a organização, em contas de trabalho ou escola. Como a planilha está Restrita e o fornecedor não foi adicionado, ter o link não basta: ele verá uma tela de acesso negado com a opção de pedir acesso à dona. Os distratores tratam o link como se ele próprio desse permissão (leitura, edição ou acesso após login), o que só ocorreria com \"Qualquer pessoa com o link\" e no papel escolhido. O Drive também não cria cópias automáticas no Drive de quem abre o link.",
+   "fonte": "Ajuda do Google Drive, compartilhar arquivos (support.google.com/drive/answer/2494822)"
+  },
+  {
+   "id": "i06-q12",
+   "sub": "Drive: lixeira de 30 dias",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No Google Drive, um engenheiro excluiu uma planilha da qual é proprietário e que estava compartilhada com a equipe. Doze dias depois percebeu o erro, sem ter esvaziado a lixeira. É correto afirmar que a planilha",
+   "alternativas": [
+    "ainda está na lixeira e pode ser restaurada.",
+    "foi apagada de vez, pois a lixeira guarda só 7 dias.",
+    "só pode ser recuperada por um colaborador da equipe.",
+    "passou a pertencer a quem a abriu por último.",
+    "foi apagada na hora, por ser um arquivo compartilhado."
+   ],
+   "correta": 0,
+   "explicacao": "Arquivos enviados para a lixeira do Google Drive ficam lá por 30 dias e só então são excluídos para sempre; esvaziar a lixeira antes disso apaga na hora. Doze dias é menos que 30 e a lixeira não foi esvaziada, portanto a planilha ainda pode ser restaurada pelo proprietário. Enquanto o arquivo está na lixeira, os colaboradores ainda conseguem acessá-lo; eles só perdem o acesso quando o arquivo é excluído para sempre. Os distratores trazem um prazo errado (7 dias), transferem a recuperação ou a propriedade para colaboradores (a propriedade só muda se o dono a transferir) e inventam uma regra de exclusão imediata para arquivos compartilhados, que não existe.",
+   "fonte": "Ajuda do Google Drive, excluir e restaurar arquivos (support.google.com/drive/answer/2375102)"
+  },
+  {
+   "id": "i06-q13",
+   "sub": "Armazenamento na nuvem: cota de 15 GB",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma servidora usa uma Conta do Google gratuita e recebeu aviso de que seus 15 GB de armazenamento estão quase cheios, embora tenha poucos arquivos no Drive. Uma explicação correta para isso é que",
+   "alternativas": [
+    "o Gmail tem cota própria de 15 GB e o Drive, só de 5 GB.",
+    "os arquivos que outros compartilharam com ela ocupam sua cota.",
+    "os 15 GB são divididos entre Gmail, Drive e Google Fotos.",
+    "a cota de 15 GB vale só para o Drive e diminui a cada mês.",
+    "o aviso considera o espaço ocupado no disco do computador."
+   ],
+   "correta": 2,
+   "explicacao": "Cada Conta do Google tem até 15 GB gratuitos, e esse espaço é um só, compartilhado entre Gmail, Google Drive e Google Fotos. Assim, e-mails com anexos grandes e muitas fotos podem encher a cota mesmo com o Drive quase vazio. Os distratores: (1) inventa cotas separadas por serviço; (2) confunde \"Compartilhados comigo\" com arquivos próprios, mas os arquivos de outras pessoas ocupam a cota de quem é dono deles, não de quem os recebeu; (3) inventa uma cota que encolhe com o tempo; (4) mistura armazenamento na nuvem com o disco local, quando a cota é medida nos servidores do Google. Esse é um ponto de conceito de nuvem: o Drive é um aplicativo oferecido como serviço (SaaS), e o espaço na nuvem tem limite por conta.",
+   "fonte": "Ajuda do Google One, como funciona o armazenamento (support.google.com/googleone/answer/9312312)"
+  },
+  {
+   "id": "i06-q14",
+   "sub": "Documentos: modo Sugestão",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No Google Documentos, um fiscal com acesso de Comentarista, usando o modo Sugestão, troca \"25 MPa\" por \"30 MPa\" em um memorial compartilhado. Essa alteração",
+   "alternativas": [
+    "entra no texto na hora e fica só no histórico de versões.",
+    "é descartada, pois comentaristas só podem comentar.",
+    "gera automaticamente uma cópia do memorial alterado.",
+    "fica visível só para o fiscal até ele mesmo confirmá-la.",
+    "só entra no texto se for aceita por quem pode editar."
+   ],
+   "correta": 4,
+   "explicacao": "No modo Sugestão, as mudanças aparecem marcadas (texto riscado e texto novo em destaque, com um balão ao lado) e não alteram o original até que alguém com permissão de edição as aceite; também podem ser rejeitadas, uma a uma ou todas de uma vez em Ferramentas, Revisar edições sugeridas. Quem tem acesso de Comentarista pode comentar e também sugerir, por isso a opção que diz que a alteração é descartada está errada. A sugestão não entra direto no texto (isso seria edição comum, que exige papel de Editor), não gera cópia do arquivo e fica visível para os demais colaboradores, não só para o autor. O histórico de versões é outro recurso: guarda versões anteriores e permite restaurá-las, mas também exige permissão de edição.",
+   "fonte": "Ajuda do Google Documentos, sugerir edições (support.google.com/docs/answer/6033474)"
+  },
+  {
+   "id": "i06-q15",
+   "sub": "Gmail: arquivar x excluir",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No Gmail, em sua configuração padrão, um engenheiro arquiva uma conversa com o fornecedor de concreto. Dias depois, o fornecedor responde a essa mesma conversa. É correto afirmar que",
+   "alternativas": [
+    "a resposta vai para a lixeira, pois a conversa foi arquivada.",
+    "a conversa volta à Caixa de entrada com a nova resposta.",
+    "a resposta fica só em \"Todos os e-mails\", fora da Caixa de entrada.",
+    "a resposta é recusada e o fornecedor recebe aviso de erro.",
+    "a conversa vai para Spam, por ter saído da Caixa de entrada."
+   ],
+   "correta": 1,
+   "explicacao": "Arquivar, no Gmail, apenas tira a conversa da Caixa de entrada, sem apagá-la: ela continua em \"Todos os e-mails\" e com os marcadores que tinha. Quando alguém responde a uma conversa arquivada, ela volta automaticamente para a Caixa de entrada. O distrator mais forte é o que mantém a resposta só em \"Todos os e-mails\": é verdade que a conversa arquivada está lá, mas ele ignora o retorno automático. As demais opções confundem arquivar com excluir (lixeira), inventam recusa de mensagens ou associam arquivamento a Spam. Excluir é diferente: a mensagem vai para a Lixeira e sai da Caixa de entrada e de todos os marcadores.",
+   "fonte": "Ajuda do Gmail, arquivar mensagens (support.google.com/mail/answer/6576)"
+  },
+  {
+   "id": "i06-q16",
+   "sub": "Gmail: desfazer envio",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No Gmail, o recurso \"Desfazer envio\" permite configurar o período de cancelamento após clicar em Enviar. O maior período que pode ser escolhido é de",
+   "alternativas": [
+    "5 segundos.",
+    "10 segundos.",
+    "20 segundos.",
+    "30 segundos.",
+    "60 segundos."
+   ],
+   "correta": 3,
+   "explicacao": "Nas Configurações do Gmail, em Desfazer envio, o período de cancelamento pode ser de 5, 10, 20 ou 30 segundos. Durante esse tempo, a mensagem fica retida e aparece o aviso com o botão Desfazer; depois disso, ela é enviada de fato e não pode mais ser recuperada pelo remetente. O maior valor, portanto, é 30 segundos. Os distratores 5, 10 e 20 segundos são valores possíveis, mas não o máximo (5 é o mais curto da lista); 60 segundos não existe e pega quem imagina um minuto inteiro. Não confunda com Programar envio, que agenda a mensagem para uma data e hora escolhidas, ou com o modo confidencial, que define data de validade para o acesso à mensagem.",
+   "fonte": "Ajuda do Gmail, cancelar o envio (support.google.com/mail/answer/2819488)"
+  },
+  {
+   "id": "i06-q17",
+   "sub": "Chat: menção a todos com @all",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em um espaço do Google Chat com toda a equipe da obra, um engenheiro quer mencionar todos os membros num aviso, sem digitar o nome de cada um. Ele deve incluir na mensagem",
+   "alternativas": [
+    "#todos",
+    "/all",
+    "@all",
+    "*all*",
+    "!todos"
+   ],
+   "correta": 2,
+   "explicacao": "No Google Chat, digitar @ seguido do nome de uma pessoa a menciona e faz com que ela receba uma notificação; para mencionar todos do espaço de uma vez, usa-se @all (cada membro é avisado conforme suas próprias configurações de notificação). A mesma lógica de menção com @ vale no Microsoft Teams. Os distratores vêm de outros contextos: (1) # é usado para hashtags em redes sociais; (2) a barra inicia comandos de aplicativos no Chat, não notifica pessoas; (3) palavras entre asteriscos ficam em negrito na formatação do Chat, apenas um efeito visual; (4) o ponto de exclamação não tem função de menção. A VUNESP já cobrou o efeito do @nome em conversa de grupo; aqui a variação é a menção coletiva.",
+   "fonte": "Ajuda do Google Chat, mencionar alguém (support.google.com/chat/answer/14170425)"
+  },
+  {
+   "id": "i06-q18",
+   "sub": "Meet: participar por código",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um engenheiro recebe por mensagem apenas o código de uma reunião do Google Meet, sem o link. Para participar pelo navegador do computador, ele deve",
+   "alternativas": [
+    "abrir o Meet e digitar o código em \"Digite um código ou link\".",
+    "colar o código na barra de pesquisa do Gmail e abrir o resultado.",
+    "pedir ao organizador que o adicione como Editor do evento na Agenda.",
+    "instalar o aplicativo do Meet, pois o navegador não aceita código.",
+    "enviar o código ao organizador por e-mail para receber uma senha."
+   ],
+   "correta": 0,
+   "explicacao": "Há duas formas simples de entrar numa reunião do Google Meet: clicar ou colar o link recebido, ou abrir a página do Meet e digitar o código (ou o link) no campo \"Digite um código ou link\" e clicar em Participar. Não é preciso instalar nada no computador: o Meet funciona no navegador. Os distratores: (1) a pesquisa do Gmail procura mensagens, não abre reuniões; (2) a permissão de editar o evento na Agenda não é necessária para participar, basta o link ou o código; (3) inventa a exigência de aplicativo; (4) inventa uma senha extra. Lembre também que, ao criar um evento na Google Agenda, é possível incluir nele o link de videochamada do Meet, que os convidados recebem junto com o convite.",
+   "fonte": "Ajuda do Google Meet, iniciar ou participar de uma videochamada (support.google.com/meet/answer/9302870)"
+  },
+  {
+   "id": "i06-q19",
+   "sub": "Drive: drives compartilhados",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na prefeitura, um engenheiro criou vários arquivos dentro de um drive compartilhado da Secretaria de Obras, no Google Drive. Ele se aposentou e sua conta foi excluída. Com isso, os arquivos que ele criou nesse drive compartilhado",
+   "alternativas": [
+    "são excluídos junto com a conta dele.",
+    "continuam no drive compartilhado, pois pertencem à equipe.",
+    "vão para a lixeira e somem em 30 dias.",
+    "passam para o Meu Drive do secretário de Obras.",
+    "ficam só para leitura até alguém copiá-los."
+   ],
+   "correta": 1,
+   "explicacao": "No Google Drive há três lugares que a banca pode confundir: (1) Meu Drive, onde cada arquivo pertence a quem o criou; (2) Compartilhados comigo, que só lista arquivos de outras pessoas; (3) drives compartilhados, onde os arquivos pertencem à equipe (à organização), e não a quem os criou. Por isso, quando um membro sai e sua conta é excluída, os arquivos do drive compartilhado continuam lá, disponíveis para a equipe: é a razão de existir desse recurso. Os distratores aplicam a regra do Meu Drive (arquivos ligados à conta da pessoa), inventam envio automático à lixeira, transferência para o Meu Drive de um chefe ou bloqueio de edição.",
+   "fonte": "Ajuda do Google Drive, sobre drives compartilhados (support.google.com/a/users/answer/9310156)"
+  },
+  {
+   "id": "i06-q20",
+   "sub": "Gmail: anexo grande pelo Drive",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um engenheiro tenta anexar no Gmail um vídeo de vistoria de 80 MB, acima do limite de 25 MB para anexos. Nesse caso, o Gmail",
+   "alternativas": [
+    "compacta o vídeo até caber em 25 MB.",
+    "divide o vídeo em várias mensagens menores.",
+    "insere o vídeo como link do Google Drive.",
+    "reduz a resolução do vídeo automaticamente.",
+    "envia só a primeira parte do vídeo."
+   ],
+   "correta": 2,
+   "explicacao": "O Gmail aceita anexos comuns de até 25 MB. Quando o arquivo é maior, ele não é anexado de forma comum: o Gmail o envia ao Google Drive e coloca na mensagem um link para ele. Quem envia deve cuidar para que o destinatário tenha permissão de abrir o arquivo no Drive. Os distratores inventam tratamentos que o Gmail não faz: compactar o arquivo, dividir em várias mensagens, reduzir a resolução ou cortar o vídeo.",
+   "fonte": "Ajuda do Gmail, enviar anexos grandes pelo Google Drive (support.google.com/mail/answer/2480713)"
+  },
+  {
+   "id": "i06-q21",
+   "sub": "Meet: onde fica a gravação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma reunião de obra pelo Google Meet foi gravada, numa conta da organização que permite gravar. Em geral, o arquivo da gravação fica salvo",
+   "alternativas": [
+    "no computador de quem clicou em gravar.",
+    "no Google Drive do organizador da reunião.",
+    "no Drive de cada participante, em cópias.",
+    "no OneDrive da organização.",
+    "só no histórico do chat da reunião."
+   ],
+   "correta": 1,
+   "explicacao": "A gravação do Google Meet é salva no Google Drive do organizador da reunião, na pasta Meet Recordings, e o link é enviado ao organizador e a quem iniciou a gravação; se a reunião veio de um evento da Agenda, o link também aparece no evento. Os distratores: (1) a gravação é feita na nuvem, não no computador; (2) não há cópias no Drive de cada participante; (3) OneDrive é o armazenamento da Microsoft, usado pelo Teams, troca que a banca pode explorar; (4) o chat da reunião não guarda o vídeo. Compare com o Teams: lá a gravação de reunião comum fica no OneDrive do organizador.",
+   "fonte": "Ajuda do Google Meet, gravar uma videochamada (support.google.com/meet/answer/9308681)"
+  },
+  {
+   "id": "i06-q22",
+   "sub": "Agenda: compartilhar só livre/ocupado",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma engenheira quer compartilhar sua Google Agenda com a equipe para que todos vejam em que horários ela está ocupada, mas sem ver os títulos e detalhes dos compromissos. Ela deve dar a permissão",
+   "alternativas": [
+    "Ver todos os detalhes dos eventos.",
+    "Fazer alterações nos eventos.",
+    "Ver apenas livre/ocupado.",
+    "Fazer alterações e gerenciar o compartilhamento.",
+    "Editor da agenda."
+   ],
+   "correta": 2,
+   "explicacao": "Ao compartilhar uma agenda no Google Agenda, as permissões vão da menor para a maior: (1) Ver apenas livre/ocupado, que mostra só os horários ocupados, sem título nem detalhes; (2) Ver todos os detalhes dos eventos; (3) Fazer alterações nos eventos; (4) Fazer alterações e gerenciar o compartilhamento. Só a primeira atende ao pedido. As demais revelam os detalhes ou ainda permitem alterar a agenda. \"Editor da agenda\" mistura o nome dos papéis do Drive com a Agenda, que usa outros nomes.",
+   "fonte": "Ajuda do Google Agenda, compartilhar sua agenda (support.google.com/calendar/answer/37082)"
+  }
+ ],
+ "mapa": {
+  "centro": "Google Workspace e Microsoft Teams",
+  "ramos": [
+   {
+    "titulo": "Google Formulários",
+    "itens": [
+     "\"Limitar a 1 resposta\" exige login na Conta do Google",
+     "Vale por pessoa; não limita o total de respostas",
+     "Transformar em teste: pontos, gabarito, nota",
+     "Respostas vão para uma planilha do Planilhas"
+    ]
+   },
+   {
+    "titulo": "Drive e Documentos",
+    "itens": [
+     "Leitor vê; Comentarista sugere; Editor altera e compartilha",
+     "Restrito: só adicionados; com o link: abre sem login",
+     "Lixeira 30 dias; 15 GB grátis (Gmail, Drive, Fotos)",
+     "Modo Sugestão só entra no texto se for aceito"
+    ]
+   },
+   {
+    "titulo": "Teams: gravação",
+    "itens": [
+     "Para quando o último participante sai",
+     "Esquecida: encerra e reinicia a cada 4 horas",
+     "Fica no OneDrive do organizador; de canal, SharePoint"
+    ]
+   },
+   {
+    "titulo": "Teams: canais e status",
+    "itens": [
+     "Privado: só adicionados; compartilhado: até de fora",
+     "Arquivo de canal: SharePoint; de chat: OneDrive",
+     "Ocupado recebe notificações; Não incomodar, não"
+    ]
+   },
+   {
+    "titulo": "Gmail",
+    "itens": [
+     "Arquivar não apaga; volta se alguém responder",
+     "Desfazer envio: 5, 10, 20 ou 30 segundos",
+     "Confidencial não impede captura de tela",
+     "Anexo acima de 25 MB vira link do Drive"
+    ]
+   },
+   {
+    "titulo": "Menção e iscas da VUNESP",
+    "itens": [
+     "@nome notifica; @all menciona todo o espaço",
+     "Iscas: só Chrome, só Wi-Fi, bloqueio por IP",
+     "Certa costuma ser o comportamento simples"
+    ]
+   }
+  ]
+ },
+ "videos": [
+  {
+   "titulo": "Informática para concursos: MS Tems e Google Meet para Vunesp | Dica 17/2024",
+   "canal": "Professor Josuel Machado",
+   "url": "https://www.youtube.com/watch?v=zI7L1yM3lkg",
+   "nota": "MS Teams e Google Meet com foco VUNESP",
+   "verificado": true
+  },
+  {
+   "titulo": "Google Workspace para Concurso | FERRAMENTAS GOOGLE WORKSPACE | G SUITE | Informática para Concursos",
+   "canal": "ROMILTON JÚNIOR",
+   "url": "https://www.youtube.com/watch?v=RWuboNyBADA",
+   "nota": "Google Workspace: Gmail, Drive, Docs, Agenda",
+   "verificado": true
+  },
+  {
+   "titulo": "Informática para concursos: MS Teams",
+   "canal": "PGF Concursos",
+   "url": "https://www.youtube.com/watch?v=AwqgPYRLTEs",
+   "nota": "Microsoft Teams: equipes, canais, reuniões",
+   "verificado": true
+  }
+ ]
 }
