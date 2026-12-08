@@ -1,13 +1,16 @@
 import { dstr, addDays, diffDays } from './util.js';
 
 const KEY = 'gc.v1';
-const defSettings = () => ({ examDate: '2027-02-21', vacStart: null, vacDays: 15, busDays: [1, 2, 3, 4, 5], theme: 'auto', newCards: 20 });
+/* férias informadas pelo aluno: 11 a 25 de janeiro de 2027 (15 dias); dá para mudar em Ajustes */
+const defSettings = () => ({ examDate: '2027-02-21', vacStart: '2027-01-11', vacDays: 15, busDays: [1, 2, 3, 4, 5], theme: 'auto', newCards: 20 });
 const def = () => ({ v: 1, settings: defSettings(), lessons: {}, unlocked: {}, cards: {}, q: {}, days: {}, sessions: {}, sims: [], seenIntro: false });
+/* quem abriu o app antes de as férias serem definidas tem vacStart nulo salvo: vale o padrão */
+const mergeSettings = s => { const o = Object.assign(defSettings(), s); if (!o.vacStart) o.vacStart = defSettings().vacStart; return o; };
 
 function load() {
   try {
     const r = JSON.parse(localStorage.getItem(KEY));
-    if (r && r.v === 1) return Object.assign(def(), r, { settings: Object.assign(defSettings(), r.settings) });
+    if (r && r.v === 1) return Object.assign(def(), r, { settings: mergeSettings(r.settings) });
   } catch (e) { /* storage indisponível */ }
   return def();
 }
@@ -72,7 +75,7 @@ export function exportData() { return JSON.stringify(S); }
 export function importData(text) {
   const r = JSON.parse(text);
   if (!r || r.v !== 1 || !r.settings) throw new Error('Arquivo inválido');
-  S = Object.assign(def(), r, { settings: Object.assign(defSettings(), r.settings) });
+  S = Object.assign(def(), r, { settings: mergeSettings(r.settings) });
   save();
 }
 export function resetAll() { S = def(); save(); }
