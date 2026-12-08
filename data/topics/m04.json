@@ -1,1185 +1,1185 @@
 {
- "id": "m04",
- "materia": "mat",
- "titulo": "Razão e proporção",
- "resumo": [
-  "<b>Razão entre A e B</b> é A ÷ B, nessa ordem. \"3 para 5\" quer dizer 3 partes de A para 5 partes de B, todas do mesmo tamanho.",
-  "<b>Razão com total</b>: uma parte = total ÷ (soma das partes). Ex.: 3:5 com 64 no total → 64 ÷ 8 = 8 → 24 e 40.",
-  "<b>Razão com diferença</b>: uma parte = diferença ÷ (diferença das partes). Ex.: 7:2 com 45 de diferença → 45 ÷ 5 = 9 → total 9 × 9 = 81.",
-  "<b>Proporção</b> é a igualdade de duas razões; nela, o produto dos meios é igual ao produto dos extremos: a/b = c/d → a·d = b·c.",
-  "<b>Razão que muda</b> (entrada, saída, transferência): escreva 2k e 5k, altere só quem se mexeu, iguale à nova razão e multiplique em X. Numa transferência, o total não muda.",
-  "<b>Divisão diretamente proporcional</b>: some os pesos, divida o total e multiplique. Um peso costuma vir disfarçado (\"5 horas a mais que…\").",
-  "<b>Divisão inversamente proporcional</b>: inverta os números, multiplique pelo MMC dos denominadores e divida direto. O maior número recebe a menor parte.",
-  "<b>Mista</b>: direta a A e a B → peso A × B; direta a A e inversa a B → peso A ÷ B. <b>Sociedade</b> \"proporcional ao capital e ao tempo\" → peso capital × tempo.",
-  "<b>Escala</b> = desenho ÷ real, na mesma unidade. Comprimento real = desenho × n; área real = área no desenho × n². Na escala 1:100, 1 cm vale 1 m e 1 cm² vale 1 m².",
-  "<b>Razões com nome</b>: velocidade média (km/h), consumo médio (km/L), densidade (g/cm³), densidade demográfica (hab./km²). Em mistura, a razão dá o número de partes de cada componente."
- ],
- "normas": [],
- "licoes": [
-  {
-   "id": "m04-l1",
-   "titulo": "Razão com total ou diferença: o método das partes",
-   "min": 4,
-   "telas": [
+  "id": "m04",
+  "materia": "mat",
+  "titulo": "Razão e proporção",
+  "resumo": [
+    "<b>Razão entre A e B</b> é A ÷ B, nessa ordem. \"3 para 5\" quer dizer 3 partes de A para 5 partes de B, todas do mesmo tamanho.",
+    "<b>Razão com total</b>: uma parte = total ÷ (soma das partes). Ex.: 3:5 com 64 no total → 64 ÷ 8 = 8 → 24 e 40.",
+    "<b>Razão com diferença</b>: uma parte = diferença ÷ (diferença das partes). Ex.: 7:2 com 45 de diferença → 45 ÷ 5 = 9 → total 9 × 9 = 81.",
+    "<b>Proporção</b> é a igualdade de duas razões; nela, o produto dos meios é igual ao produto dos extremos: a/b = c/d → a·d = b·c.",
+    "<b>Razão que muda</b> (entrada, saída, transferência): escreva 2k e 5k, altere só quem se mexeu, iguale à nova razão e multiplique em X. Numa transferência, o total não muda.",
+    "<b>Divisão diretamente proporcional</b>: some os pesos, divida o total e multiplique. Um peso costuma vir disfarçado (\"5 horas a mais que…\").",
+    "<b>Divisão inversamente proporcional</b>: inverta os números, multiplique pelo MMC dos denominadores e divida direto. O maior número recebe a menor parte.",
+    "<b>Mista</b>: direta a A e a B → peso A × B; direta a A e inversa a B → peso A ÷ B. <b>Sociedade</b> \"proporcional ao capital e ao tempo\" → peso capital × tempo.",
+    "<b>Escala</b> = desenho ÷ real, na mesma unidade. Comprimento real = desenho × n; área real = área no desenho × n². Na escala 1:100, 1 cm vale 1 m e 1 cm² vale 1 m².",
+    "<b>Razões com nome</b>: velocidade média (km/h), consumo médio (km/L), densidade (g/cm³), densidade demográfica (hab./km²). Em mistura, a razão dá o número de partes de cada componente."
+  ],
+  "normas": [],
+  "licoes": [
     {
-     "t": "conceito",
-     "titulo": "Para cada 3 homens, 5 mulheres. São 64. Quantas mulheres?",
-     "html": "<p>Numa obra, <b>para cada 3 homens há 5 mulheres</b>. São 64 operários. Quantas mulheres?</p><svg viewBox=\"0 0 320 86\"><rect x=\"10\" y=\"22\" width=\"37.5\" height=\"30\" fill=\"none\" stroke=\"currentColor\"/><text x=\"28.75\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">H</text><rect x=\"47.5\" y=\"22\" width=\"37.5\" height=\"30\" fill=\"none\" stroke=\"currentColor\"/><text x=\"66.25\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">H</text><rect x=\"85\" y=\"22\" width=\"37.5\" height=\"30\" fill=\"none\" stroke=\"currentColor\"/><text x=\"103.75\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">H</text><rect x=\"122.5\" y=\"22\" width=\"37.5\" height=\"30\" fill=\"none\" stroke=\"currentColor\"/><text x=\"141.25\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">M</text><rect x=\"160\" y=\"22\" width=\"37.5\" height=\"30\" fill=\"none\" stroke=\"currentColor\"/><text x=\"178.75\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">M</text><rect x=\"197.5\" y=\"22\" width=\"37.5\" height=\"30\" fill=\"none\" stroke=\"currentColor\"/><text x=\"216.25\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">M</text><rect x=\"235\" y=\"22\" width=\"37.5\" height=\"30\" fill=\"none\" stroke=\"currentColor\"/><text x=\"253.75\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">M</text><rect x=\"272.5\" y=\"22\" width=\"37.5\" height=\"30\" fill=\"none\" stroke=\"currentColor\"/><text x=\"291.25\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">M</text><text x=\"66\" y=\"16\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">3 partes: homens</text><text x=\"216\" y=\"16\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">5 partes: mulheres</text><line x1=\"10\" y1=\"64\" x2=\"310\" y2=\"64\" stroke=\"currentColor\"/><text x=\"160\" y=\"80\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">8 partes iguais = 64 operários</text></svg><p>\"Razão entre A e B é 3 para 5\" quer dizer: <b>A tem 3 partes, B tem 5 partes, todas do mesmo tamanho</b>. A ordem importa: <code>A ÷ B = 3/5</code>.</p><div class=\"callout\">Não divida 64 por 3 nem por 5. Primeiro some as partes.</div>",
-     "pontos": [
-      "\"3 para 5\": A tem <b>3 partes</b>, B tem <b>5</b>, todas iguais",
-      "Ordem importa: razão entre A e B = <b>A ÷ B</b>",
-      "Com total: some as partes (3 + 5 = <b>8</b>) antes de dividir",
-      "Não divida 64 por 3 nem por 5"
-     ]
+      "id": "m04-l1",
+      "titulo": "Razão com total ou diferença: o método das partes",
+      "min": 4,
+      "telas": [
+        {
+          "t": "conceito",
+          "titulo": "Para cada 3 homens, 5 mulheres. São 64. Quantas mulheres?",
+          "html": "<p>Numa obra, <b>para cada 3 homens há 5 mulheres</b>. São 64 operários. Quantas mulheres?</p><svg viewBox=\"0 0 320 90\"><rect x=\"10\" y=\"22\" width=\"37.5\" height=\"30\" fill=\"none\" stroke=\"currentColor\"/><text x=\"28.75\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">H</text><rect x=\"47.5\" y=\"22\" width=\"37.5\" height=\"30\" fill=\"none\" stroke=\"currentColor\"/><text x=\"66.25\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">H</text><rect x=\"85\" y=\"22\" width=\"37.5\" height=\"30\" fill=\"none\" stroke=\"currentColor\"/><text x=\"103.75\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">H</text><rect x=\"122.5\" y=\"22\" width=\"37.5\" height=\"30\" fill=\"none\" stroke=\"currentColor\"/><text x=\"141.25\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">M</text><rect x=\"160\" y=\"22\" width=\"37.5\" height=\"30\" fill=\"none\" stroke=\"currentColor\"/><text x=\"178.75\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">M</text><rect x=\"197.5\" y=\"22\" width=\"37.5\" height=\"30\" fill=\"none\" stroke=\"currentColor\"/><text x=\"216.25\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">M</text><rect x=\"235\" y=\"22\" width=\"37.5\" height=\"30\" fill=\"none\" stroke=\"currentColor\"/><text x=\"253.75\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">M</text><rect x=\"272.5\" y=\"22\" width=\"37.5\" height=\"30\" fill=\"none\" stroke=\"currentColor\"/><text x=\"291.25\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">M</text><text x=\"66\" y=\"16\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">3 partes: homens</text><text x=\"216\" y=\"16\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">5 partes: mulheres</text><line x1=\"10\" y1=\"64\" x2=\"310\" y2=\"64\" stroke=\"currentColor\"/><text x=\"160\" y=\"80\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">8 partes iguais = 64 operários</text></svg><p>\"Razão entre A e B é 3 para 5\" quer dizer: <b>A tem 3 partes, B tem 5 partes, todas do mesmo tamanho</b>. A ordem importa: <code>A ÷ B = 3/5</code>.</p><div class=\"callout\">Não divida 64 por 3 nem por 5. Primeiro some as partes.</div>",
+          "pontos": [
+            "\"3 para 5\": A tem <b>3 partes</b>, B tem <b>5</b>, todas iguais",
+            "Ordem importa: razão entre A e B = <b>A ÷ B</b>",
+            "Com total: some as partes (3 + 5 = <b>8</b>) antes de dividir",
+            "Não divida 64 por 3 nem por 5"
+          ]
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Razão com o total: o caso dos 64 operários",
+          "enunciado": "Numa obra, a razão entre homens e mulheres é 3 para 5. São 64 operários ao todo. Quantas mulheres trabalham na obra?",
+          "passos": [
+            "Some as partes: 3 + 5 = <b>8 partes</b>. Por quê: o total é formado pelas duas turmas juntas.",
+            "Ache o tamanho de uma parte: 64 ÷ 8 = <b>8 operários por parte</b>.",
+            "Mulheres têm 5 partes: 5 × 8 = <b>40</b>.",
+            "Homens têm 3 partes: 3 × 8 = 24. Serve para conferir."
+          ],
+          "resposta": "<b>40 mulheres</b>. Checagem: 24 + 40 = 64 e 24/40 = 3/5 (dividindo os dois por 8)."
+        },
+        {
+          "t": "quiz",
+          "pergunta": "No almoxarifado, a razão entre sacos de cimento e sacos de cal é 4 para 3. São 140 sacos ao todo. Quantos sacos de cal?",
+          "alternativas": [
+            "20",
+            "60",
+            "80",
+            "105"
+          ],
+          "correta": 1,
+          "explicacao": "Partes: 4 + 3 = 7. Uma parte: 140 ÷ 7 = 20. Cal tem 3 partes: 3 × 20 = 60. Quem marca 20 parou no tamanho de uma parte; 80 é o cimento (a outra quantidade); 105 tomou 3/4 de 140, como se 4 fosse o total."
+        },
+        {
+          "t": "conceito",
+          "titulo": "E se o enunciado der a diferença?",
+          "html": "<p>A diferença também é contada em partes. Se A e B estão na razão <b>7 para 2</b>, A tem <b>7 − 2 = 5 partes</b> a mais que B.</p><svg viewBox=\"0 0 320 96\"><rect x=\"60\" y=\"10\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"90\" y=\"10\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"120\" y=\"10\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"150\" y=\"10\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"180\" y=\"10\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"210\" y=\"10\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"240\" y=\"10\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"60\" y=\"46\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"90\" y=\"46\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"currentColor\"/><text x=\"8\" y=\"27\" font-size=\"12\" fill=\"currentColor\">A: 7</text><text x=\"8\" y=\"63\" font-size=\"12\" fill=\"currentColor\">B: 2</text><line x1=\"120\" y1=\"78\" x2=\"270\" y2=\"78\" stroke=\"currentColor\"/><line x1=\"120\" y1=\"72\" x2=\"120\" y2=\"84\" stroke=\"currentColor\"/><line x1=\"270\" y1=\"72\" x2=\"270\" y2=\"84\" stroke=\"currentColor\"/><text x=\"195\" y=\"94\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">diferença = 5 partes</text></svg><div class=\"formula\">uma parte = diferença ÷ (diferença das partes)</div><p>Por que funciona: numa proporção, a soma (ou a diferença) dos antecedentes está para a soma (ou a diferença) dos consequentes como cada antecedente está para o seu consequente.</p>",
+          "pontos": [
+            "Diferença também é contada em partes",
+            "7 para 2 → A tem <b>7 − 2 = 5 partes</b> a mais",
+            "Uma parte = diferença ÷ (diferença das partes)"
+          ]
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Razão com a diferença",
+          "enunciado": "Num processo seletivo interno, a razão entre aprovados e reprovados foi de 7 para 2. Houve 45 aprovados a mais que reprovados. Quantos candidatos participaram?",
+          "passos": [
+            "Escreva em partes: aprovados = 7 partes, reprovados = 2 partes.",
+            "A diferença vale 7 − 2 = <b>5 partes</b>. Por quê: é o que os aprovados têm a mais.",
+            "Uma parte: 45 ÷ 5 = <b>9 candidatos</b>.",
+            "O total tem 7 + 2 = 9 partes: 9 × 9 = <b>81</b>. Por quê: a pergunta é o total, não a diferença."
+          ],
+          "resposta": "<b>81 candidatos</b>. Checagem: aprovados 7 × 9 = 63; reprovados 2 × 9 = 18; 63 − 18 = 45 e 63 + 18 = 81."
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Num terreno, a razão entre a área construída e a área livre é 2 para 3. A área livre tem 120 m² a mais que a construída. Qual é a área total do terreno?",
+          "alternativas": [
+            "240 m²",
+            "360 m²",
+            "600 m²",
+            "720 m²"
+          ],
+          "correta": 2,
+          "explicacao": "A diferença é 3 − 2 = 1 parte, então uma parte vale 120 m². Total: 2 + 3 = 5 partes = 600 m². Quem marca 240 m² deu a área construída; 360 m², a área livre; 720 m² multiplicou 2 × 3 = 6 partes em vez de somar."
+        },
+        {
+          "t": "dica",
+          "titulo": "Como a VUNESP cobra",
+          "html": "<ul><li><b>A pergunta final é outra coisa</b>: o enunciado dá o total e pede a diferença, ou dá a diferença e pede o total. O tamanho de uma parte e a primeira quantidade achada costumam estar nas alternativas.</li><li><b>Ordem da razão</b>: \"entre A e B\" é A ÷ B. Inverter troca as respostas.</li><li><b>Desconfie</b> quando o primeiro número que você achou já aparece entre as alternativas: releia a última linha.</li></ul>",
+          "pontos": [
+            "Dá o total e pede a diferença (ou o contrário)",
+            "Uma parte e o primeiro valor achado costumam ser alternativa",
+            "\"Entre A e B\" = A ÷ B; inverter troca a resposta",
+            "Releia a última linha antes de marcar"
+          ]
+        }
+      ]
     },
     {
-     "t": "exemplo",
-     "titulo": "Razão com o total: o caso dos 64 operários",
-     "enunciado": "Numa obra, a razão entre homens e mulheres é 3 para 5. São 64 operários ao todo. Quantas mulheres trabalham na obra?",
-     "passos": [
-      "Some as partes: 3 + 5 = <b>8 partes</b>. Por quê: o total é formado pelas duas turmas juntas.",
-      "Ache o tamanho de uma parte: 64 ÷ 8 = <b>8 operários por parte</b>.",
-      "Mulheres têm 5 partes: 5 × 8 = <b>40</b>.",
-      "Homens têm 3 partes: 3 × 8 = 24. Serve para conferir."
-     ],
-     "resposta": "<b>40 mulheres</b>. Checagem: 24 + 40 = 64 e 24/40 = 3/5 (dividindo os dois por 8)."
+      "id": "m04-l2",
+      "titulo": "Razão que muda: entrou, saiu, trocou de lado",
+      "min": 5,
+      "telas": [
+        {
+          "t": "conceito",
+          "titulo": "Chegaram 6 engenheiros e a razão mudou",
+          "html": "<p>Uma equipe tem engenheiros e técnicos na razão <b>2 para 5</b>. Chegam 6 engenheiros e a razão vira <b>1 para 2</b>. Quantos técnicos há?</p><table><thead><tr><th></th><th>engenheiros</th><th>técnicos</th></tr></thead><tbody><tr><td>antes</td><td>2k</td><td>5k</td></tr><tr><td>depois</td><td>2k + 6</td><td>5k</td></tr></tbody></table><p>Chame o tamanho da parte de <b>k</b>. O que não se mexeu continua com o mesmo k. Depois, iguale a nova razão.</p>",
+          "pontos": [
+            "Antes: <b>2k</b> e <b>5k</b> (mesmo tamanho de parte k)",
+            "Mexa só em quem entrou: 2k + 6; técnicos seguem 5k",
+            "Depois iguale à nova razão (1 para 2)"
+          ],
+          "fig": "<svg viewBox=\"0 0 320 130\"><text x=\"78\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">engenheiros</text><text x=\"219\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">técnicos</text><text x=\"2\" y=\"39\" font-size=\"12\" fill=\"currentColor\">antes</text><rect x=\"48\" y=\"22\" width=\"60\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"78\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">2k</text><rect x=\"144\" y=\"22\" width=\"150\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"219\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">5k</text><text x=\"115.5\" y=\"60\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">+6</text><text x=\"2\" y=\"81\" font-size=\"12\" fill=\"currentColor\">depois</text><rect x=\"48\" y=\"64\" width=\"60\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"78\" y=\"81\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">2k</text><rect x=\"108\" y=\"64\" width=\"15\" height=\"24\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"144\" y=\"64\" width=\"150\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"219\" y=\"81\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">5k</text><text x=\"160\" y=\"116\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">(2k + 6) / 5k = 1/2</text></svg>"
+        },
+        {
+          "t": "conceito",
+          "titulo": "Propriedade fundamental: multiplique em X",
+          "html": "<p><b>Proporção</b> é uma igualdade entre duas razões. Nela, o produto dos meios é igual ao produto dos extremos: multiplique \"em X\".</p><svg viewBox=\"0 0 320 90\"><text x=\"100\" y=\"32\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">3</text><line x1=\"88\" y1=\"40\" x2=\"112\" y2=\"40\" stroke=\"currentColor\"/><text x=\"100\" y=\"60\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">4</text><text x=\"160\" y=\"46\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">=</text><text x=\"220\" y=\"32\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">x</text><line x1=\"208\" y1=\"40\" x2=\"232\" y2=\"40\" stroke=\"currentColor\"/><text x=\"220\" y=\"60\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">20</text><line x1=\"112\" y1=\"26\" x2=\"146\" y2=\"37\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><line x1=\"174\" y1=\"46\" x2=\"206\" y2=\"56\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><line x1=\"112\" y1=\"56\" x2=\"146\" y2=\"45\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><line x1=\"174\" y1=\"36\" x2=\"206\" y2=\"26\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"160\" y=\"84\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">4 · x = 3 · 20  →  x = 15</text></svg><div class=\"formula\">a/b = c/d  →  a · d = b · c</div><p>É a ferramenta para destravar a razão que muda.</p>",
+          "pontos": [
+            "Proporção = igualdade de duas razões",
+            "Produto dos meios = produto dos extremos",
+            "a/b = c/d → <b>a · d = b · c</b> (multiplique em X)",
+            "3/4 = x/20 → 4 · x = 3 · 20 → <b>x = 15</b>"
+          ]
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Na proporção x/12 = 5/4, quanto vale x?",
+          "alternativas": [
+            "15",
+            "3",
+            "48",
+            "60"
+          ],
+          "correta": 0,
+          "explicacao": "Multiplique em X: 4 · x = 12 · 5 = 60. Divida por 4: x = 15. Quem marca 60 parou antes de dividir; 3 fez 12 ÷ 4; 48 fez 12 × 4."
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Resolvendo o caso dos engenheiros",
+          "enunciado": "A razão entre engenheiros e técnicos de uma equipe é 2 para 5. Chegam mais 6 engenheiros, e a razão passa a ser 1 para 2. Quantos técnicos há na equipe?",
+          "passos": [
+            "Antes: engenheiros = 2k, técnicos = 5k. Por quê: as duas turmas usam partes do mesmo tamanho k.",
+            "Depois: engenheiros = 2k + 6; técnicos continuam 5k.",
+            "Nova razão: <code>(2k + 6) / 5k = 1/2</code>.",
+            "Multiplique em X: 2 · (2k + 6) = 1 · 5k, ou seja, <code>4k + 12 = 5k</code>.",
+            "Isole k: 12 = 5k − 4k, então <b>k = 12</b>.",
+            "Técnicos: 5k = 5 × 12 = <b>60</b>."
+          ],
+          "resposta": "<b>60 técnicos</b>. Checagem: engenheiros eram 24 e viraram 30; 30/60 = 1/2."
+        },
+        {
+          "t": "quiz",
+          "pergunta": "As equipes A e B têm operários na razão 3 para 5. Se 4 operários passarem de B para A, as duas ficam com o mesmo número. Quantos operários há ao todo?",
+          "alternativas": [
+            "8",
+            "12",
+            "20",
+            "32"
+          ],
+          "correta": 3,
+          "explicacao": "A = 3k e B = 5k. Depois da troca: 3k + 4 = 5k − 4, então 8 = 2k e k = 4. A tem 12, B tem 20, total 32. Quem marca 8 parou em 2k; 12 e 20 são as equipes separadas. Na troca, o total não muda: um lado ganha e o outro perde."
+        },
+        {
+          "t": "conceito",
+          "titulo": "Parte com parte ou parte com o todo?",
+          "html": "<table><thead><tr><th>o enunciado diz</th><th>A</th><th>B</th><th>total</th></tr></thead><tbody><tr><td>A está para B como 2 para 3</td><td>2k</td><td>3k</td><td>5k</td></tr><tr><td>A é 2/3 de B</td><td>2k</td><td>3k</td><td>5k</td></tr><tr><td>A é 2/5 do total</td><td>2k</td><td>3k</td><td>5k</td></tr></tbody></table><p>\"Vendidos para não vendidos é 2 para 3\" significa que <b>2 de cada 5</b> foram vendidos. A fração do total é 2/5, não 2/3.</p>",
+          "pontos": [
+            "\"A para B é 2 para 3\" → A é <b>2 de cada 5</b>",
+            "Fração do total = <b>2/5</b>, não 2/3",
+            "Parte:parte soma as partes para achar o todo"
+          ],
+          "fig": "<svg viewBox=\"0 0 320 120\"><text x=\"85\" y=\"30\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">A: 2 partes</text><text x=\"210\" y=\"30\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">B: 3 partes</text><rect x=\"35\" y=\"40\" width=\"50\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"85\" y=\"40\" width=\"50\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"135\" y=\"40\" width=\"50\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"185\" y=\"40\" width=\"50\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"235\" y=\"40\" width=\"50\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"60\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"110\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"160\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"210\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"260\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"160\" y=\"90\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">total = 5 partes</text><text x=\"160\" y=\"112\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">A = 2/5 do total (não 2/3)</text></svg>"
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Assentados e a assentar: a razão depois de um dia",
+          "enunciado": "Um lote tem 360 blocos. Ao fim do dia, a razão entre blocos já assentados e blocos ainda a assentar era 5 para 3. No dia seguinte, foram assentados mais 45 blocos. Qual passou a ser a razão entre assentados e a assentar?",
+          "passos": [
+            "Some as partes: 5 + 3 = <b>8</b>.",
+            "Uma parte: 360 ÷ 8 = <b>45 blocos</b>.",
+            "Assentados: 5 × 45 = 225. A assentar: 3 × 45 = 135. Por quê: cada grupo tem o seu número de partes.",
+            "Mais 45 assentados: 225 + 45 = <b>270</b>. Os que faltam caem: 135 − 45 = <b>90</b>. Por quê: o bloco sai de um grupo e entra no outro.",
+            "Nova razão: 270 ÷ 90 = 3, ou seja, <b>3 para 1</b>."
+          ],
+          "resposta": "<b>3 para 1</b>. Checagem: 270 + 90 = 360, o total não mudou.",
+          "fig": "<svg viewBox=\"0 0 320 140\"><text x=\"16\" y=\"22\" font-size=\"13\" fill=\"currentColor\">antes: 5 para 3</text><rect x=\"16\" y=\"28\" width=\"180\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"106\" y=\"46\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">225 assentados</text><rect x=\"196\" y=\"28\" width=\"108\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"250\" y=\"46\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">135</text><text x=\"16\" y=\"78\" font-size=\"13\" fill=\"currentColor\">depois de +45: 3 para 1</text><rect x=\"16\" y=\"84\" width=\"216\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"124\" y=\"102\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">270</text><rect x=\"232\" y=\"84\" width=\"72\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"268\" y=\"102\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">90</text><text x=\"160\" y=\"132\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">total 360 não muda</text></svg>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Numa turma, a razão entre quem já entregou o relatório e quem ainda não entregou é 2 para 3. Que fração da turma já entregou?",
+          "alternativas": [
+            "2/5",
+            "1/3",
+            "3/5",
+            "2/3"
+          ],
+          "correta": 0,
+          "explicacao": "São 2 partes que entregaram e 3 que não: 5 partes no total. Entregaram 2/5. Quem marca 2/3 confundiu parte com parte e parte com o todo; 3/5 é a fração de quem não entregou; 1/3 não sai dos dados."
+        }
+      ]
     },
     {
-     "t": "quiz",
-     "pergunta": "No almoxarifado, a razão entre sacos de cimento e sacos de cal é 4 para 3. São 140 sacos ao todo. Quantos sacos de cal?",
-     "alternativas": [
-      "20",
-      "60",
-      "80",
-      "105"
-     ],
-     "correta": 1,
-     "explicacao": "Partes: 4 + 3 = 7. Uma parte: 140 ÷ 7 = 20. Cal tem 3 partes: 3 × 20 = 60. Quem marca 20 parou no tamanho de uma parte; 80 é o cimento (a outra quantidade); 105 tomou 3/4 de 140, como se 4 fosse o total."
+      "id": "m04-l3",
+      "titulo": "Divisão proporcional: direta, inversa e mista",
+      "min": 5,
+      "telas": [
+        {
+          "t": "conceito",
+          "titulo": "Quem tem mais faltas deve ganhar mais?",
+          "html": "<p>Um prêmio dividido <b>inversamente</b> às faltas dá <b>mais</b> a quem faltou <b>menos</b>. Antes de dividir, descubra o tipo:</p><table><thead><tr><th>tipo</th><th>o que acontece</th><th>exemplo</th></tr></thead><tbody><tr><td><b>direta</b></td><td>uma dobra, a outra dobra (a razão fica constante)</td><td>metros de parede e tijolos</td></tr><tr><td><b>inversa</b></td><td>uma dobra, a outra cai à metade (o produto fica constante)</td><td>pedreiros e dias de obra, no mesmo ritmo</td></tr></tbody></table>",
+          "pontos": [
+            "<b>Direta</b>: uma dobra, a outra dobra (razão constante)",
+            "<b>Inversa</b>: uma dobra, a outra cai à metade",
+            "Inversa: o <b>produto</b> fica constante",
+            "Inversa às faltas: quem falta <b>menos</b> ganha <b>mais</b>"
+          ],
+          "fig": "<svg viewBox=\"0 0 320 150\"><text x=\"80\" y=\"16\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">direta</text><text x=\"240\" y=\"16\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">inversa</text><line x1=\"160\" y1=\"6\" x2=\"160\" y2=\"124\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"30\" y=\"80\" width=\"18\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"60\" width=\"18\" height=\"40\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"95\" y=\"80\" width=\"18\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"117\" y=\"60\" width=\"18\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"190\" y=\"80\" width=\"18\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"212\" y=\"60\" width=\"18\" height=\"40\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"255\" y=\"60\" width=\"18\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"277\" y=\"80\" width=\"18\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"50\" y=\"118\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"115\" y=\"118\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"210\" y=\"118\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"275\" y=\"118\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"80\" y=\"142\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">razão constante</text><text x=\"240\" y=\"142\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">produto constante</text></svg>"
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Divisão diretamente proporcional",
+          "enunciado": "Um prêmio de 9.000 reais será dividido entre três fiscais em partes diretamente proporcionais aos anos de serviço: 2, 3 e 4 anos. Qual a diferença entre a maior e a menor parte?",
+          "passos": [
+            "Direta: cada ano de serviço vira uma parte. Some: 2 + 3 + 4 = <b>9 partes</b>.",
+            "Uma parte: 9.000 ÷ 9 = <b>1.000 reais</b>.",
+            "Maior parte (4 anos): 4 × 1.000 = <b>4.000</b>.",
+            "Menor parte (2 anos): 2 × 1.000 = <b>2.000</b>.",
+            "A pergunta é a diferença: 4.000 − 2.000 = <b>2.000</b>."
+          ],
+          "resposta": "<b>2.000 reais</b>. Checagem: 2.000 + 3.000 + 4.000 = 9.000.",
+          "fig": "<svg viewBox=\"0 0 320 140\"><text x=\"4\" y=\"39\" font-size=\"13\" fill=\"currentColor\">2 anos</text><rect x=\"60\" y=\"24\" width=\"100\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">2.000</text><text x=\"4\" y=\"69\" font-size=\"13\" fill=\"currentColor\">3 anos</text><rect x=\"60\" y=\"54\" width=\"150\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"69\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">3.000</text><text x=\"4\" y=\"99\" font-size=\"13\" fill=\"currentColor\">4 anos</text><rect x=\"60\" y=\"84\" width=\"200\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"99\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">4.000</text><line x1=\"160\" y1=\"18\" x2=\"160\" y2=\"112\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><line x1=\"160\" y1=\"112\" x2=\"260\" y2=\"112\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"210\" y=\"130\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">diferença = 2.000</text></svg>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Um bônus de 6.000 reais é dividido entre Ana e Beto, diretamente proporcional às horas extras. Ana fez 10 horas e Beto fez 5 horas a mais que Ana. Quanto recebe Beto?",
+          "alternativas": [
+            "2.400",
+            "3.000",
+            "3.600",
+            "4.000"
+          ],
+          "correta": 2,
+          "explicacao": "O peso de Beto está disfarçado: 10 + 5 = 15 horas. Partes: 10 + 15 = 25. Uma parte: 6.000 ÷ 25 = 240. Beto: 15 × 240 = 3.600. Quem marca 2.400 deu a parte de Ana; 3.000 dividiu igual; 4.000 usou 5 como peso de Beto e deu a parte de Ana nesse erro."
+        },
+        {
+          "t": "conceito",
+          "titulo": "Inversa: inverta e tire o MMC",
+          "html": "<p>Dividir <b>inversamente</b> a 2, 3 e 6 é dividir <b>diretamente</b> aos inversos ½, 1/3 e 1/6. Para fugir das frações, multiplique todos pelo MMC dos denominadores (6):</p><table><thead><tr><th>número</th><th>inverso</th><th>× 6</th></tr></thead><tbody><tr><td>2</td><td>½</td><td><b>3</b></td></tr><tr><td>3</td><td>1/3</td><td><b>2</b></td></tr><tr><td>6</td><td>1/6</td><td><b>1</b></td></tr></tbody></table><div class=\"callout\">O maior número recebe a <b>menor</b> parte.</div>",
+          "pontos": [
+            "Inversa a 2, 3 e 6 = direta a ½, 1/3 e 1/6",
+            "× MMC dos denominadores (6) → partes <b>3, 2 e 1</b>",
+            "O <b>maior</b> número recebe a <b>menor</b> parte"
+          ],
+          "fig": "<svg viewBox=\"0 0 320 140\"><text x=\"30\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">número</text><text x=\"170\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">partes (× MMC 6)</text><text x=\"30\" y=\"40\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">2</text><rect x=\"60\" y=\"24\" width=\"150\" height=\"22\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"218\" y=\"40\" font-size=\"13\" fill=\"currentColor\">3 partes</text><text x=\"30\" y=\"75\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">3</text><rect x=\"60\" y=\"59\" width=\"100\" height=\"22\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"168\" y=\"75\" font-size=\"13\" fill=\"currentColor\">2 partes</text><text x=\"30\" y=\"110\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">6</text><rect x=\"60\" y=\"94\" width=\"50\" height=\"22\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"118\" y=\"110\" font-size=\"13\" fill=\"currentColor\">1 parte</text><text x=\"160\" y=\"136\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">maior número → menor parte</text></svg>"
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Gratificação inversamente proporcional às faltas",
+          "enunciado": "Uma gratificação de 1.800 reais será dividida entre três servidores em partes inversamente proporcionais ao número de faltas: 2, 3 e 6 faltas. Quanto recebe quem teve 2 faltas?",
+          "passos": [
+            "Inverta: ½, 1/3 e 1/6. Por quê: inversa a um número é direta ao seu inverso.",
+            "MMC de 2, 3 e 6 é 6. Multiplique: <b>3, 2 e 1</b> partes.",
+            "Some: 3 + 2 + 1 = <b>6 partes</b>.",
+            "Uma parte: 1.800 ÷ 6 = <b>300</b>.",
+            "Quem teve 2 faltas tem 3 partes: 3 × 300 = <b>900</b>."
+          ],
+          "resposta": "<b>900 reais</b>. Os outros recebem 600 e 300; 900 + 600 + 300 = 1.800. Quem faltou menos ganhou mais."
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Divida 1.800 em partes inversamente proporcionais a 3, 4 e 6. Quanto cabe ao número 6?",
+          "alternativas": [
+            "200",
+            "400",
+            "600",
+            "800"
+          ],
+          "correta": 1,
+          "explicacao": "Inversos: 1/3, ¼ e 1/6. MMC 12: 4, 3 e 2 partes; soma 9. Uma parte: 1.800 ÷ 9 = 200. O número 6 fica com 2 partes: 400. Quem marca 800 deu ao número 6 as 4 partes que cabem ao 3 (4 × 200), trocando a ordem das partes; 600 é a parte do 4; 200 é uma parte só."
+        },
+        {
+          "t": "conceito",
+          "titulo": "Mista e regra de sociedade",
+          "html": "<table><thead><tr><th>o enunciado diz</th><th>peso de cada um</th></tr></thead><tbody><tr><td>direta a A e direta a B</td><td><b>A × B</b></td></tr><tr><td>direta a A e inversa a B</td><td><b>A ÷ B</b></td></tr></tbody></table><p><b>Regra de sociedade</b>: o lucro é dividido proporcionalmente ao capital. Se o enunciado disser \"proporcional ao capital e ao tempo\", o peso é <b>capital × tempo</b>.</p><p>Ex.: A pôs 4 mil por 6 meses (24); B pôs 6 mil por 2 meses (12). Lucro de 3.000: A leva 2.000, B leva 1.000.</p>",
+          "pontos": [
+            "Direta a A e direta a B → peso <b>A × B</b>",
+            "Direta a A e inversa a B → peso <b>A ÷ B</b>",
+            "Sociedade com tempo → peso <b>capital × tempo</b>",
+            "4 mil × 6 = 24; 6 mil × 2 = 12 → 2.000 e 1.000"
+          ],
+          "fig": "<svg viewBox=\"0 0 320 156\"><text x=\"10\" y=\"20\" font-size=\"13\" fill=\"currentColor\">A: 4 mil × 6 meses = 24</text><rect x=\"10\" y=\"28\" width=\"200\" height=\"24\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"45\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">leva 2.000</text><text x=\"10\" y=\"76\" font-size=\"13\" fill=\"currentColor\">B: 6 mil × 2 meses = 12</text><rect x=\"10\" y=\"84\" width=\"100\" height=\"24\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"60\" y=\"101\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">leva 1.000</text><text x=\"160\" y=\"130\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">peso = capital × tempo</text><text x=\"160\" y=\"150\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">lucro de 3.000</text></svg>"
+        },
+        {
+          "t": "dica",
+          "titulo": "Pegadinha: inversa tratada como direta",
+          "html": "<div class=\"callout\">A VUNESP já pôs nas alternativas o valor de quem dividiu <b>direto</b> quando o enunciado dizia <b>inversamente</b>.</div><ul><li>Circule a palavra \"inversamente\" antes de fazer conta.</li><li>Teste rápido: na inversa, o <b>maior</b> número leva a <b>menor</b> parte.</li><li>Um dos pesos costuma vir disfarçado (\"2 horas a mais que…\"). Calcule-o antes de somar as partes.</li><li>A pergunta final pode ser a diferença entre a maior e a menor parte.</li></ul>",
+          "pontos": [
+            "Circule \"<b>inversamente</b>\" antes de fazer conta",
+            "Direto no lugar de inverso já virou alternativa",
+            "Peso disfarçado (\"2 horas a mais\"): calcule antes",
+            "Pergunta pode ser maior − menor parte"
+          ]
+        }
+      ]
     },
     {
-     "t": "conceito",
-     "titulo": "E se o enunciado der a diferença?",
-     "html": "<p>A diferença também é contada em partes. Se A e B estão na razão <b>7 para 2</b>, A tem <b>7 − 2 = 5 partes</b> a mais que B.</p><svg viewBox=\"0 0 320 96\"><rect x=\"60\" y=\"10\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"90\" y=\"10\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"120\" y=\"10\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"150\" y=\"10\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"180\" y=\"10\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"210\" y=\"10\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"240\" y=\"10\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"60\" y=\"46\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"90\" y=\"46\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"currentColor\"/><text x=\"8\" y=\"27\" font-size=\"12\" fill=\"currentColor\">A: 7</text><text x=\"8\" y=\"63\" font-size=\"12\" fill=\"currentColor\">B: 2</text><line x1=\"120\" y1=\"78\" x2=\"270\" y2=\"78\" stroke=\"currentColor\"/><line x1=\"120\" y1=\"72\" x2=\"120\" y2=\"84\" stroke=\"currentColor\"/><line x1=\"270\" y1=\"72\" x2=\"270\" y2=\"84\" stroke=\"currentColor\"/><text x=\"195\" y=\"94\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">diferença = 5 partes</text></svg><div class=\"formula\">uma parte = diferença ÷ (diferença das partes)</div><p>Por que funciona: numa proporção, a soma (ou a diferença) dos antecedentes está para a soma (ou a diferença) dos consequentes como cada antecedente está para o seu consequente.</p>",
-     "pontos": [
-      "Diferença também é contada em partes",
-      "7 para 2 → A tem <b>7 − 2 = 5 partes</b> a mais",
-      "Uma parte = diferença ÷ (diferença das partes)"
-     ]
-    },
-    {
-     "t": "exemplo",
-     "titulo": "Razão com a diferença",
-     "enunciado": "Num processo seletivo interno, a razão entre aprovados e reprovados foi de 7 para 2. Houve 45 aprovados a mais que reprovados. Quantos candidatos participaram?",
-     "passos": [
-      "Escreva em partes: aprovados = 7 partes, reprovados = 2 partes.",
-      "A diferença vale 7 − 2 = <b>5 partes</b>. Por quê: é o que os aprovados têm a mais.",
-      "Uma parte: 45 ÷ 5 = <b>9 candidatos</b>.",
-      "O total tem 7 + 2 = 9 partes: 9 × 9 = <b>81</b>. Por quê: a pergunta é o total, não a diferença."
-     ],
-     "resposta": "<b>81 candidatos</b>. Checagem: aprovados 7 × 9 = 63; reprovados 2 × 9 = 18; 63 − 18 = 45 e 63 + 18 = 81."
-    },
-    {
-     "t": "quiz",
-     "pergunta": "Num terreno, a razão entre a área construída e a área livre é 2 para 3. A área livre tem 120 m² a mais que a construída. Qual é a área total do terreno?",
-     "alternativas": [
-      "240 m²",
-      "360 m²",
-      "600 m²",
-      "720 m²"
-     ],
-     "correta": 2,
-     "explicacao": "A diferença é 3 − 2 = 1 parte, então uma parte vale 120 m². Total: 2 + 3 = 5 partes = 600 m². Quem marca 240 m² deu a área construída; 360 m², a área livre; 720 m² multiplicou 2 × 3 = 6 partes em vez de somar."
-    },
-    {
-     "t": "dica",
-     "titulo": "Como a VUNESP cobra",
-     "html": "<ul><li><b>A pergunta final é outra coisa</b>: o enunciado dá o total e pede a diferença, ou dá a diferença e pede o total. O tamanho de uma parte e a primeira quantidade achada costumam estar nas alternativas.</li><li><b>Ordem da razão</b>: \"entre A e B\" é A ÷ B. Inverter troca as respostas.</li><li><b>Desconfie</b> quando o primeiro número que você achou já aparece entre as alternativas: releia a última linha.</li></ul>",
-     "pontos": [
-      "Dá o total e pede a diferença (ou o contrário)",
-      "Uma parte e o primeiro valor achado costumam ser alternativa",
-      "\"Entre A e B\" = A ÷ B; inverter troca a resposta",
-      "Releia a última linha antes de marcar"
-     ]
+      "id": "m04-l4",
+      "titulo": "Escala, razões do dia a dia e misturas",
+      "min": 5,
+      "telas": [
+        {
+          "t": "conceito",
+          "titulo": "Planta 1:50, sala de 8 cm × 6 cm. Quantos m²?",
+          "html": "<svg viewBox=\"0 0 320 130\"><rect x=\"16\" y=\"26\" width=\"72\" height=\"54\" fill=\"none\" stroke=\"currentColor\"/><text x=\"52\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">8 cm</text><text x=\"94\" y=\"58\" font-size=\"13\" fill=\"currentColor\">6 cm</text><text x=\"60\" y=\"124\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">na planta 1:50</text><line x1=\"128\" y1=\"60\" x2=\"148\" y2=\"60\" stroke=\"currentColor\"/><polygon points=\"148,56 156,60 148,64\" fill=\"currentColor\"/><rect x=\"164\" y=\"24\" width=\"112\" height=\"84\" fill=\"none\" stroke=\"currentColor\"/><text x=\"220\" y=\"16\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">? m</text><text x=\"282\" y=\"70\" font-size=\"13\" fill=\"currentColor\">? m</text><text x=\"220\" y=\"124\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">na obra</text></svg><p><b>Escala</b> é a razão entre a medida no desenho e a medida real, <b>na mesma unidade</b>. Na escala 1:50, 1 cm no papel vale 50 cm na obra.</p><div class=\"formula\">real = desenho × 50</div><p>Para comprimentos, multiplique pelo número da escala. Para áreas, há um passo a mais.</p>",
+          "pontos": [
+            "Escala = desenho ÷ real, na <b>mesma unidade</b>",
+            "1:50 → 1 cm no papel = <b>50 cm</b> na obra",
+            "Comprimento: real = desenho × 50"
+          ]
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Escala em mapa: de centímetros para quilômetros",
+          "enunciado": "Num mapa na escala 1:25.000, a distância entre a prefeitura e uma obra é de 8 cm. Qual é a distância real?",
+          "passos": [
+            "Real = desenho × 25.000: 8 × 25.000 = <b>200.000 cm</b>. Por quê: 1 cm do mapa vale 25.000 cm.",
+            "Passe para metros (÷ 100): 200.000 cm = <b>2.000 m</b>.",
+            "Passe para quilômetros (÷ 1.000): 2.000 m = <b>2 km</b>."
+          ],
+          "resposta": "<b>2 km</b>. Checagem: 2 km ÷ 25.000 = 200.000 cm ÷ 25.000 = 8 cm.",
+          "fig": "<svg viewBox=\"0 0 320 150\"><text x=\"80\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">8 cm</text><line x1=\"80\" y1=\"26\" x2=\"80\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"75,42 85,42 80,48\" fill=\"currentColor\"/><text x=\"90\" y=\"40\" font-size=\"12\" fill=\"currentColor\">× 25.000</text><text x=\"80\" y=\"62\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">200.000 cm</text><line x1=\"80\" y1=\"68\" x2=\"80\" y2=\"84\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"75,84 85,84 80,90\" fill=\"currentColor\"/><text x=\"90\" y=\"82\" font-size=\"12\" fill=\"currentColor\">÷ 100</text><text x=\"80\" y=\"104\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">2.000 m</text><line x1=\"80\" y1=\"110\" x2=\"80\" y2=\"126\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"75,126 85,126 80,132\" fill=\"currentColor\"/><text x=\"90\" y=\"124\" font-size=\"12\" fill=\"currentColor\">÷ 1.000</text><text x=\"80\" y=\"146\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">2 km</text><text x=\"240\" y=\"80\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">1 cm = 25.000 cm</text></svg>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Numa planta na escala 1:100, uma parede mede 4,5 cm. Qual o comprimento real?",
+          "alternativas": [
+            "450 m",
+            "45 m",
+            "4,5 m",
+            "45 cm"
+          ],
+          "correta": 2,
+          "explicacao": "4,5 × 100 = 450 cm = 4,5 m. Na escala 1:100, cada centímetro do papel vale 1 metro. Quem marca 45 cm multiplicou por 10; 45 m e 450 m erraram a conversão de centímetro para metro."
+        },
+        {
+          "t": "conceito",
+          "titulo": "Área: a escala entra ao quadrado",
+          "html": "<svg viewBox=\"0 0 320 120\"><rect x=\"30\" y=\"50\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\"/><text x=\"40\" y=\"44\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">1 cm</text><text x=\"40\" y=\"90\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">1 cm²</text><line x1=\"70\" y1=\"60\" x2=\"110\" y2=\"60\" stroke=\"currentColor\"/><polygon points=\"110,56 118,60 110,64\" fill=\"currentColor\"/><text x=\"94\" y=\"52\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">lado × 100</text><rect x=\"140\" y=\"10\" width=\"100\" height=\"100\" fill=\"none\" stroke=\"currentColor\"/><text x=\"190\" y=\"56\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">1 m²</text><text x=\"190\" y=\"74\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">= 10.000 cm²</text><text x=\"246\" y=\"64\" font-size=\"12\" fill=\"currentColor\">1 m</text></svg><p>Na escala 1:100, cada lado cresce 100 vezes; a área cresce <b>100 × 100 = 10.000</b> vezes.</p><div class=\"formula\">área real = área no desenho × n²</div><p>Caminho seguro: <b>converta os lados primeiro</b> e só depois multiplique. Na planta 1:50, 8 cm × 6 cm vira 4 m × 3 m = <b>12 m²</b>.</p>",
+          "pontos": [
+            "Área: a escala entra <b>ao quadrado</b> (× n²)",
+            "1:100 → área × <b>10.000</b>; 1 cm² = 1 m²",
+            "Converta os lados primeiro, depois multiplique",
+            "1:50, 8 × 6 cm → 4 × 3 m = <b>12 m²</b>"
+          ]
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Numa planta na escala 1:200, um terreno retangular aparece com 10 cm × 5 cm. Qual é a área real?",
+          "alternativas": [
+            "1 m²",
+            "20 m²",
+            "200 m²",
+            "2.000 m²"
+          ],
+          "correta": 2,
+          "explicacao": "Converta os lados: 10 × 200 = 2.000 cm = 20 m; 5 × 200 = 1.000 cm = 10 m. Área: 20 × 10 = 200 m². Quem marca 1 m² multiplicou a área do desenho (50 cm²) só por 200; 2.000 m² converteu 2.000.000 cm² dividindo por 1.000 em vez de 10.000; 20 m² confundiu o lado de 20 m com a área."
+        },
+        {
+          "t": "conceito",
+          "titulo": "Razões com nome próprio",
+          "html": "<table><thead><tr><th>razão</th><th>conta</th><th>unidade</th></tr></thead><tbody><tr><td>velocidade média</td><td>distância ÷ tempo</td><td>km/h</td></tr><tr><td>consumo médio</td><td>distância ÷ combustível</td><td>km/L</td></tr><tr><td>densidade</td><td>massa ÷ volume</td><td>g/cm³</td></tr><tr><td>densidade demográfica</td><td>habitantes ÷ área</td><td>hab./km²</td></tr><tr><td>escala</td><td>desenho ÷ real</td><td>sem unidade</td></tr></tbody></table><p><b>Mistura</b>: a razão dá as partes de cada componente (tinta e água 5:1 são 6 partes). Em rótulo com uma grandeza em % e outra em gramas, ponha as duas na mesma unidade antes de dividir.</p>",
+          "pontos": [
+            "Velocidade = distância ÷ tempo (km/h)",
+            "Consumo = km/L; densidade = g/cm³; hab./km²",
+            "Mistura 5:1 = <b>6 partes</b>",
+            "Rótulo em % e gramas: mesma unidade antes de dividir"
+          ]
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Mistura: tinta e água",
+          "enunciado": "Uma tinta deve ser diluída com água na razão de 5 partes de tinta para 1 de água. (a) Para preparar 36 L de mistura, quantos litros de tinta são usados? (b) Se você tem só 20 L de tinta, quanta água deve acrescentar?",
+          "passos": [
+            "(a) Some as partes: 5 + 1 = <b>6</b>. Por quê: a mistura inteira tem as duas.",
+            "Uma parte: 36 ÷ 6 = <b>6 L</b>.",
+            "Tinta tem 5 partes: 5 × 6 = <b>30 L</b> (a água fica com 6 L).",
+            "(b) Agora o dado é a tinta: 20 L são 5 partes, então uma parte = 20 ÷ 5 = <b>4 L</b>.",
+            "Água é 1 parte: <b>4 L</b>. Por quê: a razão diz quanto de cada para cada parte."
+          ],
+          "resposta": "(a) <b>30 L de tinta</b>; (b) <b>4 L de água</b>. Checagem: 30/6 = 5 e 20/4 = 5.",
+          "fig": "<svg viewBox=\"0 0 320 140\"><text x=\"160\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">(a) 36 L = 6 partes de 6 L</text><rect x=\"25\" y=\"28\" width=\"225\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"137.5\" y=\"47\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">tinta 30 L</text><rect x=\"250\" y=\"28\" width=\"45\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"272.5\" y=\"47\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">6 L</text><text x=\"160\" y=\"88\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">(b) 20 L = 5 partes de 4 L</text><rect x=\"25\" y=\"96\" width=\"150\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"100\" y=\"115\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">tinta 20 L</text><rect x=\"175\" y=\"96\" width=\"30\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"213\" y=\"115\" font-size=\"13\" fill=\"currentColor\">água 4 L</text></svg>"
+        },
+        {
+          "t": "dica",
+          "titulo": "O que decorar de razão e proporção",
+          "html": "<ul><li><b>Razão a:b com total</b>: total ÷ (a + b) = uma parte. Com diferença: diferença ÷ (a − b).</li><li><b>Razão que muda</b>: 2k e 5k, mexa só em quem entrou ou saiu, iguale à nova razão e multiplique em X.</li><li><b>Inversa</b>: inverta, tire o MMC, divida direto. O maior número leva a menor parte.</li><li><b>Sociedade com tempo</b>: peso = capital × tempo.</li><li><b>Escala</b>: comprimento × n; área × n². Mesma unidade sempre.</li><li>Releia a última linha: diferença, total ou a outra parte?</li></ul>",
+          "pontos": [
+            "Total ÷ (a + b); diferença ÷ (a − b) = uma parte",
+            "Razão que muda: 2k e 5k, iguale e multiplique em X",
+            "Inversa: inverta, MMC, divida; maior leva menor",
+            "Escala: comprimento × n; área × n²"
+          ]
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "m04-l2",
-   "titulo": "Razão que muda: entrou, saiu, trocou de lado",
-   "min": 5,
-   "telas": [
+  ],
+  "flashcards": [
     {
-     "t": "conceito",
-     "titulo": "Chegaram 6 engenheiros e a razão mudou",
-     "html": "<p>Uma equipe tem engenheiros e técnicos na razão <b>2 para 5</b>. Chegam 6 engenheiros e a razão vira <b>1 para 2</b>. Quantos técnicos há?</p><table><thead><tr><th></th><th>engenheiros</th><th>técnicos</th></tr></thead><tbody><tr><td>antes</td><td>2k</td><td>5k</td></tr><tr><td>depois</td><td>2k + 6</td><td>5k</td></tr></tbody></table><p>Chame o tamanho da parte de <b>k</b>. O que não se mexeu continua com o mesmo k. Depois, iguale a nova razão.</p>",
-     "pontos": [
-      "Antes: <b>2k</b> e <b>5k</b> (mesmo tamanho de parte k)",
-      "Mexa só em quem entrou: 2k + 6; técnicos seguem 5k",
-      "Depois iguale à nova razão (1 para 2)"
-     ],
-     "fig": "<svg viewBox=\"0 0 320 130\"><text x=\"78\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">engenheiros</text><text x=\"219\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">técnicos</text><text x=\"2\" y=\"39\" font-size=\"12\" fill=\"currentColor\">antes</text><rect x=\"48\" y=\"22\" width=\"60\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"78\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">2k</text><rect x=\"144\" y=\"22\" width=\"150\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"219\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">5k</text><text x=\"115.5\" y=\"60\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">+6</text><text x=\"2\" y=\"81\" font-size=\"12\" fill=\"currentColor\">depois</text><rect x=\"48\" y=\"64\" width=\"60\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"78\" y=\"81\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">2k</text><rect x=\"108\" y=\"64\" width=\"15\" height=\"24\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"144\" y=\"64\" width=\"150\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"219\" y=\"81\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">5k</text><text x=\"160\" y=\"116\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">(2k + 6) / 5k = 1/2</text></svg>"
+      "id": "m04-f1",
+      "frente": "\"A razão entre A e B é 3/5.\" Qual número vai em cima?",
+      "verso": "A. Razão entre A e B é A ÷ B, na ordem em que aparecem."
     },
     {
-     "t": "conceito",
-     "titulo": "Propriedade fundamental: multiplique em X",
-     "html": "<p><b>Proporção</b> é uma igualdade entre duas razões. Nela, o produto dos meios é igual ao produto dos extremos: multiplique \"em X\".</p><svg viewBox=\"0 0 320 90\"><text x=\"100\" y=\"32\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">3</text><line x1=\"88\" y1=\"40\" x2=\"112\" y2=\"40\" stroke=\"currentColor\"/><text x=\"100\" y=\"60\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">4</text><text x=\"160\" y=\"46\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">=</text><text x=\"220\" y=\"32\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">x</text><line x1=\"208\" y1=\"40\" x2=\"232\" y2=\"40\" stroke=\"currentColor\"/><text x=\"220\" y=\"60\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">20</text><line x1=\"112\" y1=\"26\" x2=\"206\" y2=\"56\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><line x1=\"112\" y1=\"56\" x2=\"206\" y2=\"26\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"160\" y=\"84\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">4 · x = 3 · 20  →  x = 15</text></svg><div class=\"formula\">a/b = c/d  →  a · d = b · c</div><p>É a ferramenta para destravar a razão que muda.</p>",
-     "pontos": [
-      "Proporção = igualdade de duas razões",
-      "Produto dos meios = produto dos extremos",
-      "a/b = c/d → <b>a · d = b · c</b> (multiplique em X)",
-      "3/4 = x/20 → 4 · x = 3 · 20 → <b>x = 15</b>"
-     ]
+      "id": "m04-f2",
+      "frente": "Razão 3:5 e total 64. Como achar cada parte?",
+      "verso": "Some as partes (8), divida o total (64 ÷ 8 = 8) e multiplique: 24 e 40."
     },
     {
-     "t": "quiz",
-     "pergunta": "Na proporção x/12 = 5/4, quanto vale x?",
-     "alternativas": [
-      "15",
-      "3",
-      "48",
-      "60"
-     ],
-     "correta": 0,
-     "explicacao": "Multiplique em X: 4 · x = 12 · 5 = 60. Divida por 4: x = 15. Quem marca 60 parou antes de dividir; 3 fez 12 ÷ 4; 48 fez 12 × 4."
+      "id": "m04-f3",
+      "frente": "Razão 7:2 e diferença 45. Quanto vale uma parte?",
+      "verso": "Diferença ÷ (7 − 2) = 45 ÷ 5 = 9. Total = 9 partes × 9 = 81."
     },
     {
-     "t": "exemplo",
-     "titulo": "Resolvendo o caso dos engenheiros",
-     "enunciado": "A razão entre engenheiros e técnicos de uma equipe é 2 para 5. Chegam mais 6 engenheiros, e a razão passa a ser 1 para 2. Quantos técnicos há na equipe?",
-     "passos": [
-      "Antes: engenheiros = 2k, técnicos = 5k. Por quê: as duas turmas usam partes do mesmo tamanho k.",
-      "Depois: engenheiros = 2k + 6; técnicos continuam 5k.",
-      "Nova razão: <code>(2k + 6) / 5k = 1/2</code>.",
-      "Multiplique em X: 2 · (2k + 6) = 1 · 5k, ou seja, <code>4k + 12 = 5k</code>.",
-      "Isole k: 12 = 5k − 4k, então <b>k = 12</b>.",
-      "Técnicos: 5k = 5 × 12 = <b>60</b>."
-     ],
-     "resposta": "<b>60 técnicos</b>. Checagem: engenheiros eram 24 e viraram 30; 30/60 = 1/2."
+      "id": "m04-f4",
+      "frente": "Propriedade fundamental das proporções?",
+      "verso": "Produto dos meios = produto dos extremos: se a/b = c/d, então a·d = b·c."
     },
     {
-     "t": "quiz",
-     "pergunta": "As equipes A e B têm operários na razão 3 para 5. Se 4 operários passarem de B para A, as duas ficam com o mesmo número. Quantos operários há ao todo?",
-     "alternativas": [
-      "8",
-      "12",
-      "20",
-      "32"
-     ],
-     "correta": 3,
-     "explicacao": "A = 3k e B = 5k. Depois da troca: 3k + 4 = 5k − 4, então 8 = 2k e k = 4. A tem 12, B tem 20, total 32. Quem marca 8 parou em 2k; 12 e 20 são as equipes separadas. Na troca, o total não muda: um lado ganha e o outro perde."
+      "id": "m04-f5",
+      "frente": "Propriedade da soma numa proporção?",
+      "verso": "A soma dos antecedentes está para a soma dos consequentes assim como cada antecedente está para o seu consequente: (a + c)/(b + d) = a/b."
     },
     {
-     "t": "conceito",
-     "titulo": "Parte com parte ou parte com o todo?",
-     "html": "<table><thead><tr><th>o enunciado diz</th><th>A</th><th>B</th><th>total</th></tr></thead><tbody><tr><td>A está para B como 2 para 3</td><td>2k</td><td>3k</td><td>5k</td></tr><tr><td>A é 2/3 de B</td><td>2k</td><td>3k</td><td>5k</td></tr><tr><td>A é 2/5 do total</td><td>2k</td><td>3k</td><td>5k</td></tr></tbody></table><p>\"Vendidos para não vendidos é 2 para 3\" significa que <b>2 de cada 5</b> foram vendidos. A fração do total é 2/5, não 2/3.</p>",
-     "pontos": [
-      "\"A para B é 2 para 3\" → A é <b>2 de cada 5</b>",
-      "Fração do total = <b>2/5</b>, não 2/3",
-      "Parte:parte soma as partes para achar o todo"
-     ],
-     "fig": "<svg viewBox=\"0 0 320 120\"><text x=\"85\" y=\"30\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">A: 2 partes</text><text x=\"210\" y=\"30\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">B: 3 partes</text><rect x=\"35\" y=\"40\" width=\"50\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"85\" y=\"40\" width=\"50\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"135\" y=\"40\" width=\"50\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"185\" y=\"40\" width=\"50\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"235\" y=\"40\" width=\"50\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"60\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"110\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"160\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"210\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"260\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"160\" y=\"90\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">total = 5 partes</text><text x=\"160\" y=\"112\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">A = 2/5 do total (não 2/3)</text></svg>"
+      "id": "m04-f6",
+      "frente": "Razão 2:5; entram 6 no primeiro grupo e a razão vira 1:2. Primeiro passo?",
+      "verso": "Escrever 2k e 5k; depois (2k + 6)/5k = 1/2 e multiplicar em X: 4k + 12 = 5k → k = 12."
     },
     {
-     "t": "exemplo",
-     "titulo": "Assentados e a assentar: a razão depois de um dia",
-     "enunciado": "Um lote tem 360 blocos. Ao fim do dia, a razão entre blocos já assentados e blocos ainda a assentar era 5 para 3. No dia seguinte, foram assentados mais 45 blocos. Qual passou a ser a razão entre assentados e a assentar?",
-     "passos": [
-      "Some as partes: 5 + 3 = <b>8</b>.",
-      "Uma parte: 360 ÷ 8 = <b>45 blocos</b>.",
-      "Assentados: 5 × 45 = 225. A assentar: 3 × 45 = 135. Por quê: cada grupo tem o seu número de partes.",
-      "Mais 45 assentados: 225 + 45 = <b>270</b>. Os que faltam caem: 135 − 45 = <b>90</b>. Por quê: o bloco sai de um grupo e entra no outro.",
-      "Nova razão: 270 ÷ 90 = 3, ou seja, <b>3 para 1</b>."
-     ],
-     "resposta": "<b>3 para 1</b>. Checagem: 270 + 90 = 360, o total não mudou.",
-     "fig": "<svg viewBox=\"0 0 320 140\"><text x=\"16\" y=\"22\" font-size=\"13\" fill=\"currentColor\">antes: 5 para 3</text><rect x=\"16\" y=\"28\" width=\"180\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"106\" y=\"46\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">225 assentados</text><rect x=\"196\" y=\"28\" width=\"108\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"250\" y=\"46\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">135</text><text x=\"16\" y=\"78\" font-size=\"13\" fill=\"currentColor\">depois de +45: 3 para 1</text><rect x=\"16\" y=\"84\" width=\"216\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"124\" y=\"102\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">270</text><rect x=\"232\" y=\"84\" width=\"72\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"268\" y=\"102\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">90</text><text x=\"160\" y=\"132\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">total 360 não muda</text></svg>"
+      "id": "m04-f7",
+      "frente": "Vendidos para não vendidos é 2 para 3. Que fração do total foi vendida?",
+      "verso": "2/5. São 2 + 3 = 5 partes; a fração 2/3 é parte com parte."
     },
     {
-     "t": "quiz",
-     "pergunta": "Numa turma, a razão entre quem já entregou o relatório e quem ainda não entregou é 2 para 3. Que fração da turma já entregou?",
-     "alternativas": [
-      "2/5",
-      "1/3",
-      "3/5",
-      "2/3"
-     ],
-     "correta": 0,
-     "explicacao": "São 2 partes que entregaram e 3 que não: 5 partes no total. Entregaram 2/5. Quem marca 2/3 confundiu parte com parte e parte com o todo; 3/5 é a fração de quem não entregou; 1/3 não sai dos dados."
+      "id": "m04-f8",
+      "frente": "Grandezas diretamente proporcionais: o que fica constante?",
+      "verso": "A razão entre elas. Se uma dobra, a outra dobra."
+    },
+    {
+      "id": "m04-f9",
+      "frente": "Grandezas inversamente proporcionais: o que fica constante?",
+      "verso": "O produto entre elas. Se uma dobra, a outra cai à metade."
+    },
+    {
+      "id": "m04-f10",
+      "frente": "Como dividir inversamente proporcional a 2, 3 e 6?",
+      "verso": "Inverta (½, 1/3, 1/6), multiplique pelo MMC 6 (3, 2, 1) e divida direto nessas partes."
+    },
+    {
+      "id": "m04-f11",
+      "frente": "Divisão direta a A e inversa a B: qual o peso de cada um?",
+      "verso": "A ÷ B. Ex.: direta a 6 e 4, inversa a 2 e 1 → pesos 3 e 4."
+    },
+    {
+      "id": "m04-f12",
+      "frente": "Regra de sociedade \"proporcional ao capital e ao tempo\": qual o peso de cada sócio?",
+      "verso": "Capital × tempo. Ex.: 4 mil por 6 meses (24) contra 6 mil por 2 meses (12): razão 2 para 1."
+    },
+    {
+      "id": "m04-f13",
+      "frente": "Escala 1:n: como passar comprimento e área do desenho para o real?",
+      "verso": "Comprimento × n; área × n². Na 1:100, 1 cm vale 1 m e 1 cm² vale 10.000 cm² = 1 m²."
+    },
+    {
+      "id": "m04-f14",
+      "frente": "Velocidade média, consumo médio e densidade: qual a conta de cada?",
+      "verso": "Velocidade = distância ÷ tempo (km/h); consumo = distância ÷ combustível (km/L); densidade = massa ÷ volume (g/cm³)."
     }
-   ]
-  },
-  {
-   "id": "m04-l3",
-   "titulo": "Divisão proporcional: direta, inversa e mista",
-   "min": 5,
-   "telas": [
+  ],
+  "questoes": [
     {
-     "t": "conceito",
-     "titulo": "Quem tem mais faltas deve ganhar mais?",
-     "html": "<p>Um prêmio dividido <b>inversamente</b> às faltas dá <b>mais</b> a quem faltou <b>menos</b>. Antes de dividir, descubra o tipo:</p><table><thead><tr><th>tipo</th><th>o que acontece</th><th>exemplo</th></tr></thead><tbody><tr><td><b>direta</b></td><td>uma dobra, a outra dobra (a razão fica constante)</td><td>metros de parede e tijolos</td></tr><tr><td><b>inversa</b></td><td>uma dobra, a outra cai à metade (o produto fica constante)</td><td>pedreiros e dias de obra, no mesmo ritmo</td></tr></tbody></table>",
-     "pontos": [
-      "<b>Direta</b>: uma dobra, a outra dobra (razão constante)",
-      "<b>Inversa</b>: uma dobra, a outra cai à metade",
-      "Inversa: o <b>produto</b> fica constante",
-      "Inversa às faltas: quem falta <b>menos</b> ganha <b>mais</b>"
-     ],
-     "fig": "<svg viewBox=\"0 0 320 150\"><text x=\"80\" y=\"16\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">direta</text><text x=\"240\" y=\"16\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">inversa</text><line x1=\"160\" y1=\"6\" x2=\"160\" y2=\"124\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"30\" y=\"80\" width=\"18\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"60\" width=\"18\" height=\"40\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"95\" y=\"80\" width=\"18\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"117\" y=\"60\" width=\"18\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"190\" y=\"80\" width=\"18\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"212\" y=\"60\" width=\"18\" height=\"40\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"255\" y=\"60\" width=\"18\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"277\" y=\"80\" width=\"18\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"50\" y=\"118\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"115\" y=\"118\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"210\" y=\"118\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"275\" y=\"118\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"80\" y=\"142\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">razão constante</text><text x=\"240\" y=\"142\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">produto constante</text></svg>"
+      "id": "m04-q1",
+      "sub": "razão com total",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Em uma equipe de obra, para cada 3 pedreiros há 5 serventes. Se a equipe tem 64 trabalhadores ao todo, o número de serventes supera o número de pedreiros em",
+      "alternativas": [
+        "8",
+        "16",
+        "24",
+        "32",
+        "40"
+      ],
+      "correta": 1,
+      "explicacao": "Método das partes.<br>1) A razão 3 para 5 divide a equipe em 3 + 5 = 8 partes iguais.<br>2) Cada parte vale 64 ÷ 8 = 8 trabalhadores.<br>3) Pedreiros: 3 × 8 = 24; serventes: 5 × 8 = 40.<br>4) Diferença: 40 − 24 = 16 (ou, direto, 5 − 3 = 2 partes = 2 × 8 = 16).<br>Distratores: 8 é o tamanho de uma parte (parou no valor intermediário); 24 e 40 são o número de pedreiros e o de serventes (respondeu a outra grandeza, e não a diferença pedida); 32 é a metade do total, como se a equipe fosse dividida meio a meio, ignorando a razão."
     },
     {
-     "t": "exemplo",
-     "titulo": "Divisão diretamente proporcional",
-     "enunciado": "Um prêmio de 9.000 reais será dividido entre três fiscais em partes diretamente proporcionais aos anos de serviço: 2, 3 e 4 anos. Qual a diferença entre a maior e a menor parte?",
-     "passos": [
-      "Direta: cada ano de serviço vira uma parte. Some: 2 + 3 + 4 = <b>9 partes</b>.",
-      "Uma parte: 9.000 ÷ 9 = <b>1.000 reais</b>.",
-      "Maior parte (4 anos): 4 × 1.000 = <b>4.000</b>.",
-      "Menor parte (2 anos): 2 × 1.000 = <b>2.000</b>.",
-      "A pergunta é a diferença: 4.000 − 2.000 = <b>2.000</b>."
-     ],
-     "resposta": "<b>2.000 reais</b>. Checagem: 2.000 + 3.000 + 4.000 = 9.000.",
-     "fig": "<svg viewBox=\"0 0 320 140\"><text x=\"4\" y=\"39\" font-size=\"13\" fill=\"currentColor\">2 anos</text><rect x=\"60\" y=\"24\" width=\"100\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">2.000</text><text x=\"4\" y=\"69\" font-size=\"13\" fill=\"currentColor\">3 anos</text><rect x=\"60\" y=\"54\" width=\"150\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"69\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">3.000</text><text x=\"4\" y=\"99\" font-size=\"13\" fill=\"currentColor\">4 anos</text><rect x=\"60\" y=\"84\" width=\"200\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"99\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">4.000</text><line x1=\"160\" y1=\"18\" x2=\"160\" y2=\"112\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><line x1=\"160\" y1=\"112\" x2=\"260\" y2=\"112\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"210\" y=\"130\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">diferença = 2.000</text></svg>"
+      "id": "m04-q2",
+      "sub": "razão entre grandezas de mesma espécie",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Uma viga mede 4,5 m de comprimento e um pilar mede 90 cm de altura. A razão entre o comprimento da viga e a altura do pilar é",
+      "alternativas": [
+        "1/20",
+        "1/5",
+        "5",
+        "20",
+        "50"
+      ],
+      "correta": 2,
+      "explicacao": "Razão entre grandezas da mesma espécie exige a mesma unidade antes de dividir.<br>1) Converta: 4,5 m = 450 cm.<br>2) Razão viga/pilar = 450 ÷ 90 = 5 (sem unidade).<br>Distratores: 1/20 vem de dividir 4,5 por 90 sem converter metros em centímetros; 1/5 é a razão invertida (pilar sobre viga) — \"razão entre A e B\" é sempre A ÷ B, nessa ordem; 20 é a razão invertida e ainda sem conversão (90 ÷ 4,5); 50 aparece quando se converte 4,5 m como se 1 m tivesse 1.000 cm (4.500 ÷ 90)."
     },
     {
-     "t": "quiz",
-     "pergunta": "Um bônus de 6.000 reais é dividido entre Ana e Beto, diretamente proporcional às horas extras. Ana fez 10 horas e Beto fez 5 horas a mais que Ana. Quanto recebe Beto?",
-     "alternativas": [
-      "2.400",
-      "3.000",
-      "3.600",
-      "4.000"
-     ],
-     "correta": 2,
-     "explicacao": "O peso de Beto está disfarçado: 10 + 5 = 15 horas. Partes: 10 + 15 = 25. Uma parte: 6.000 ÷ 25 = 240. Beto: 15 × 240 = 3.600. Quem marca 2.400 deu a parte de Ana; 3.000 dividiu igual; 4.000 usou 5 como peso de Beto e deu a parte de Ana nesse erro."
+      "id": "m04-q3",
+      "sub": "velocidade média",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Um caminhão levou entulho de uma obra até um aterro distante 120 km, gastando 1 hora e 20 minutos no percurso. A velocidade média do caminhão nesse trajeto foi de",
+      "alternativas": [
+        "80 km/h",
+        "100 km/h",
+        "90 km/h",
+        "120 km/h",
+        "60 km/h"
+      ],
+      "correta": 2,
+      "explicacao": "Velocidade média = distância ÷ tempo, com o tempo em horas.<br>1) 20 minutos = 20/60 h = 1/3 h. Logo, 1 h 20 min = 4/3 h.<br>2) v = 120 ÷ 4/3 = 120 × 3/4 = 90 km/h.<br>Conferência: em 1 h o caminhão faz 90 km; em 20 min (1/3 h), mais 30 km; total 120 km.<br>Distratores: 100 km/h vem de escrever 1 h 20 min como 1,2 h (erro clássico: minutos não são décimos de hora); 120 km/h ignora os 20 minutos; 80 km/h corresponde a 1,5 h (leu 1 h 30 min); 60 km/h arredonda o tempo para 2 h."
     },
     {
-     "t": "conceito",
-     "titulo": "Inversa: inverta e tire o MMC",
-     "html": "<p>Dividir <b>inversamente</b> a 2, 3 e 6 é dividir <b>diretamente</b> aos inversos ½, 1/3 e 1/6. Para fugir das frações, multiplique todos pelo MMC dos denominadores (6):</p><table><thead><tr><th>número</th><th>inverso</th><th>× 6</th></tr></thead><tbody><tr><td>2</td><td>½</td><td><b>3</b></td></tr><tr><td>3</td><td>1/3</td><td><b>2</b></td></tr><tr><td>6</td><td>1/6</td><td><b>1</b></td></tr></tbody></table><div class=\"callout\">O maior número recebe a <b>menor</b> parte.</div>",
-     "pontos": [
-      "Inversa a 2, 3 e 6 = direta a ½, 1/3 e 1/6",
-      "× MMC dos denominadores (6) → partes <b>3, 2 e 1</b>",
-      "O <b>maior</b> número recebe a <b>menor</b> parte"
-     ],
-     "fig": "<svg viewBox=\"0 0 320 140\"><text x=\"30\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">número</text><text x=\"170\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">partes (× MMC 6)</text><text x=\"30\" y=\"40\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">2</text><rect x=\"60\" y=\"24\" width=\"150\" height=\"22\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"218\" y=\"40\" font-size=\"13\" fill=\"currentColor\">3 partes</text><text x=\"30\" y=\"75\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">3</text><rect x=\"60\" y=\"59\" width=\"100\" height=\"22\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"168\" y=\"75\" font-size=\"13\" fill=\"currentColor\">2 partes</text><text x=\"30\" y=\"110\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">6</text><rect x=\"60\" y=\"94\" width=\"50\" height=\"22\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"118\" y=\"110\" font-size=\"13\" fill=\"currentColor\">1 parte</text><text x=\"160\" y=\"136\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">maior número → menor parte</text></svg>"
+      "id": "m04-q4",
+      "sub": "consumo médio",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Um carro da prefeitura percorreu 360 km consumindo 30 litros de combustível. Mantido o mesmo consumo médio, para percorrer 540 km esse carro precisará de",
+      "alternativas": [
+        "12 litros",
+        "18 litros",
+        "20 litros",
+        "45 litros",
+        "54 litros"
+      ],
+      "correta": 3,
+      "explicacao": "Consumo médio = distância ÷ combustível.<br>1) Consumo: 360 ÷ 30 = 12 km por litro.<br>2) Combustível para 540 km: 540 ÷ 12 = 45 litros.<br>Atalho: 540 é 1,5 vez 360, e distância e combustível são diretamente proporcionais; então 1,5 × 30 = 45 litros.<br>Distratores: 12 é o consumo médio (km/L), valor intermediário e com outra unidade; 18 vem de dividir 540 pelos 30 litros (operação trocada); 20 litros é o resultado de tratar as grandezas como inversamente proporcionais (360 × 30 ÷ 540); 54 litros supõe, sem base no enunciado, um consumo de 10 km/L."
     },
     {
-     "t": "exemplo",
-     "titulo": "Gratificação inversamente proporcional às faltas",
-     "enunciado": "Uma gratificação de 1.800 reais será dividida entre três servidores em partes inversamente proporcionais ao número de faltas: 2, 3 e 6 faltas. Quanto recebe quem teve 2 faltas?",
-     "passos": [
-      "Inverta: ½, 1/3 e 1/6. Por quê: inversa a um número é direta ao seu inverso.",
-      "MMC de 2, 3 e 6 é 6. Multiplique: <b>3, 2 e 1</b> partes.",
-      "Some: 3 + 2 + 1 = <b>6 partes</b>.",
-      "Uma parte: 1.800 ÷ 6 = <b>300</b>.",
-      "Quem teve 2 faltas tem 3 partes: 3 × 300 = <b>900</b>."
-     ],
-     "resposta": "<b>900 reais</b>. Os outros recebem 600 e 300; 900 + 600 + 300 = 1.800. Quem faltou menos ganhou mais."
+      "id": "m04-q5",
+      "sub": "densidade de um material",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Um bloco maciço de concreto, com volume de 0,5 m³, tem massa de 1.200 kg. Uma peça do mesmo concreto, com volume de 0,2 m³, terá massa de",
+      "alternativas": [
+        "240 kg",
+        "480 kg",
+        "600 kg",
+        "2.400 kg",
+        "6.000 kg"
+      ],
+      "correta": 1,
+      "explicacao": "Densidade = massa ÷ volume, e ela é a mesma para todo o concreto.<br>1) Densidade: 1.200 ÷ 0,5 = 2.400 kg/m³.<br>2) Massa da peça: 2.400 × 0,2 = 480 kg.<br>Atalho: 0,2 é 2/5 de 0,5; então a massa é 2/5 de 1.200 = 480 kg.<br>Distratores: 2.400 kg é a densidade (valor intermediário, cuja unidade é kg/m³, e não kg); 6.000 kg vem de dividir 1.200 por 0,2 (confundiu o volume da peça com o do bloco); 600 kg é a metade de 1.200, como se a peça tivesse metade do volume; 240 kg vem de multiplicar 1.200 por 0,2, esquecendo de dividir pelo volume do bloco."
     },
     {
-     "t": "quiz",
-     "pergunta": "Divida 1.800 em partes inversamente proporcionais a 3, 4 e 6. Quanto cabe ao número 6?",
-     "alternativas": [
-      "200",
-      "400",
-      "600",
-      "800"
-     ],
-     "correta": 1,
-     "explicacao": "Inversos: 1/3, ¼ e 1/6. MMC 12: 4, 3 e 2 partes; soma 9. Uma parte: 1.800 ÷ 9 = 200. O número 6 fica com 2 partes: 400. Quem marca 800 deu ao número 6 as 4 partes que cabem ao 3 (4 × 200), trocando a ordem das partes; 600 é a parte do 4; 200 é uma parte só."
+      "id": "m04-q6",
+      "sub": "densidade demográfica",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "O bairro A tem 6.000 moradores em 2 km², e o bairro B tem 9.000 moradores em 4 km². A razão entre a densidade demográfica do bairro A e a do bairro B é",
+      "alternativas": [
+        "1/2",
+        "2/3",
+        "3/4",
+        "4/3",
+        "3/2"
+      ],
+      "correta": 3,
+      "explicacao": "Densidade demográfica = habitantes ÷ área.<br>1) Bairro A: 6.000 ÷ 2 = 3.000 hab./km².<br>2) Bairro B: 9.000 ÷ 4 = 2.250 hab./km².<br>3) Razão A/B = 3.000/2.250; dividindo os dois por 750: 4/3.<br>Interpretação: o bairro A é mais adensado, por isso a razão é maior que 1.<br>Distratores: 2/3 é a razão entre as populações (comparou só habitantes); 3/2 é essa razão invertida; 1/2 é a razão entre as áreas (comparou só a área); 3/4 é a resposta certa invertida (B sobre A), erro de ordem — \"razão entre A e B\" é A ÷ B."
     },
     {
-     "t": "conceito",
-     "titulo": "Mista e regra de sociedade",
-     "html": "<table><thead><tr><th>o enunciado diz</th><th>peso de cada um</th></tr></thead><tbody><tr><td>direta a A e direta a B</td><td><b>A × B</b></td></tr><tr><td>direta a A e inversa a B</td><td><b>A ÷ B</b></td></tr></tbody></table><p><b>Regra de sociedade</b>: o lucro é dividido proporcionalmente ao capital. Se o enunciado disser \"proporcional ao capital e ao tempo\", o peso é <b>capital × tempo</b>.</p><p>Ex.: A pôs 4 mil por 6 meses (24); B pôs 6 mil por 2 meses (12). Lucro de 3.000: A leva 2.000, B leva 1.000.</p>",
-     "pontos": [
-      "Direta a A e direta a B → peso <b>A × B</b>",
-      "Direta a A e inversa a B → peso <b>A ÷ B</b>",
-      "Sociedade com tempo → peso <b>capital × tempo</b>",
-      "4 mil × 6 = 24; 6 mil × 2 = 12 → 2.000 e 1.000"
-     ],
-     "fig": "<svg viewBox=\"0 0 320 156\"><text x=\"10\" y=\"20\" font-size=\"13\" fill=\"currentColor\">A: 4 mil × 6 meses = 24</text><rect x=\"10\" y=\"28\" width=\"200\" height=\"24\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"45\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">leva 2.000</text><text x=\"10\" y=\"76\" font-size=\"13\" fill=\"currentColor\">B: 6 mil × 2 meses = 12</text><rect x=\"10\" y=\"84\" width=\"100\" height=\"24\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"60\" y=\"101\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">leva 1.000</text><text x=\"160\" y=\"130\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">peso = capital × tempo</text><text x=\"160\" y=\"150\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">lucro de 3.000</text></svg>"
+      "id": "m04-q7",
+      "sub": "escala (comprimento)",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Em uma planta baixa desenhada na escala 1:50, uma parede aparece com 12 cm de comprimento. O comprimento real dessa parede é",
+      "alternativas": [
+        "6 m",
+        "0,24 m",
+        "0,6 m",
+        "60 m",
+        "600 m"
+      ],
+      "correta": 0,
+      "explicacao": "Escala 1:50 significa que 1 cm no desenho vale 50 cm na realidade.<br>1) Real = 12 × 50 = 600 cm.<br>2) Converta: 600 cm ÷ 100 = 6 m.<br>Conferência: uma parede de 6 m é plausível em uma residência.<br>Distratores: 0,24 m vem de dividir 12 por 50 (fez o caminho do real para o desenho); 0,6 m e 60 m são erros de conversão de 600 cm (dividir por 1.000 ou por 10, em vez de 100); 600 m esquece a conversão e troca a unidade de centímetros por metros."
     },
     {
-     "t": "dica",
-     "titulo": "Pegadinha: inversa tratada como direta",
-     "html": "<div class=\"callout\">A VUNESP já pôs nas alternativas o valor de quem dividiu <b>direto</b> quando o enunciado dizia <b>inversamente</b>.</div><ul><li>Circule a palavra \"inversamente\" antes de fazer conta.</li><li>Teste rápido: na inversa, o <b>maior</b> número leva a <b>menor</b> parte.</li><li>Um dos pesos costuma vir disfarçado (\"2 horas a mais que…\"). Calcule-o antes de somar as partes.</li><li>A pergunta final pode ser a diferença entre a maior e a menor parte.</li></ul>",
-     "pontos": [
-      "Circule \"<b>inversamente</b>\" antes de fazer conta",
-      "Direto no lugar de inverso já virou alternativa",
-      "Peso disfarçado (\"2 horas a mais\"): calcule antes",
-      "Pergunta pode ser maior − menor parte"
-     ]
+      "id": "m04-q8",
+      "sub": "proporção e propriedade fundamental",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Em uma obra, a razão entre sacos de cimento e latas de areia da argamassa deve ser mantida. Se para 4 sacos de cimento são usadas 18 latas de areia, para 10 sacos de cimento devem ser usadas",
+      "alternativas": [
+        "24 latas",
+        "7,2 latas",
+        "45 latas",
+        "72 latas",
+        "180 latas"
+      ],
+      "correta": 2,
+      "explicacao": "Se a razão é mantida, vale a proporção 4/18 = 10/x.<br>1) Propriedade fundamental (produto dos extremos = produto dos meios): 4 · x = 18 · 10 = 180.<br>2) x = 180 ÷ 4 = 45 latas.<br>Conferência: 10 sacos são 2,5 vezes 4 sacos; 2,5 × 18 = 45.<br>Distratores: 24 latas é o erro aditivo (10 − 4 = 6 sacos a mais, então 18 + 6 latas), que não mantém a razão; 7,2 latas trata as grandezas como inversamente proporcionais (4 × 18 ÷ 10); 72 é o produto 4 × 18, sem sentido no problema; 180 é o produto dos meios, esquecendo a última divisão por 4."
+    },
+    {
+      "id": "m04-q9",
+      "sub": "razão com diferença",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Em um terreno, a razão entre a área construída e a área livre é de 7 para 2. Sabendo que a área construída supera a área livre em 450 m², a área total do terreno é de",
+      "alternativas": [
+        "180 m²",
+        "630 m²",
+        "810 m²",
+        "1.080 m²",
+        "2.025 m²"
+      ],
+      "correta": 2,
+      "explicacao": "Método das partes com a diferença.<br>1) Construída = 7 partes; livre = 2 partes. A diferença corresponde a 7 − 2 = 5 partes.<br>2) Uma parte = 450 ÷ 5 = 90 m².<br>3) Total = 7 + 2 = 9 partes = 9 × 90 = 810 m².<br>Conferência: construída 630 m², livre 180 m²; 630 − 180 = 450.<br>Distratores: 630 m² e 180 m² são a área construída e a área livre (respondeu a uma das partes, e não ao total); 1.080 m² soma a diferença com a área construída; 2.025 m² aparece quando se toma os 450 m² como se fossem a área livre (construída = 450 × 7/2 = 1.575; total = 2.025)."
+    },
+    {
+      "id": "m04-q10",
+      "sub": "razão vendidos/a vender com estoque",
+      "dif": 3,
+      "calc": "mental",
+      "enunciado": "Uma loja de materiais tinha 280 sacos de argamassa. Após algumas vendas, a razão entre sacos vendidos e sacos não vendidos ficou 3:4. Para que o número de sacos vendidos fique igual ao de não vendidos, ainda devem ser vendidos",
+      "alternativas": [
+        "20 sacos",
+        "40 sacos",
+        "120 sacos",
+        "140 sacos",
+        "160 sacos"
+      ],
+      "correta": 0,
+      "explicacao": "1) Vendidos : não vendidos = 3 : 4 → 3 + 4 = 7 partes; uma parte = 280 ÷ 7 = 40 sacos.<br>2) Vendidos: 3 × 40 = 120; não vendidos: 4 × 40 = 160.<br>3) Para ficarem iguais, cada grupo deve ter 280 ÷ 2 = 140 sacos.<br>4) Faltam vender 140 − 120 = 20 sacos (que saem dos 160, deixando 140).<br>Distratores: 40 é a diferença 160 − 120; mas, ao vender um saco, um grupo ganha 1 e o outro perde 1, então basta vender metade da diferença; 40 também é o tamanho de uma parte. 120 e 160 são as quantidades atuais de vendidos e não vendidos; 140 é a quantidade final de cada grupo, e não quanto falta vender."
+    },
+    {
+      "id": "m04-q11",
+      "sub": "razão parte:parte × parte:todo",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Em um concurso, para cada 2 candidatos aprovados houve 7 reprovados. A fração do total de candidatos que foi aprovada corresponde a",
+      "alternativas": [
+        "2/9",
+        "2/7",
+        "5/9",
+        "7/9",
+        "7/2"
+      ],
+      "correta": 0,
+      "explicacao": "A razão 2 para 7 compara parte com parte (aprovados com reprovados), e não parte com o todo.<br>1) Em cada grupo de 2 + 7 = 9 candidatos, 2 são aprovados.<br>2) Fração de aprovados no total = 2/9.<br>Exemplo: com 90 candidatos, 20 aprovados e 70 reprovados; 20/90 = 2/9.<br>Distratores: 2/7 é a razão aprovados/reprovados, lida como se fosse fração do total (erro mais comum); 7/9 é a fração de reprovados; 7/2 é a razão invertida; 5/9 vem de subtrair 7 − 2 = 5 e usar a diferença no numerador."
+    },
+    {
+      "id": "m04-q12",
+      "sub": "grandezas inversamente proporcionais",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Uma equipe de 6 pedreiros, todos com o mesmo ritmo, conclui a alvenaria de um galpão em 12 dias. Mantido o ritmo de cada um, uma equipe de 8 pedreiros concluiria o mesmo serviço em",
+      "alternativas": [
+        "8 dias",
+        "9 dias",
+        "10 dias",
+        "14 dias",
+        "16 dias"
+      ],
+      "correta": 1,
+      "explicacao": "Mais pedreiros → menos dias: as grandezas são inversamente proporcionais, e o produto (pedreiros × dias) é constante.<br>1) Serviço total: 6 × 12 = 72 pedreiro-dias.<br>2) Com 8 pedreiros: 72 ÷ 8 = 9 dias.<br>Conferência: 8 × 9 = 72.<br>Distratores: 16 dias trata as grandezas como diretamente proporcionais (12 × 8 ÷ 6), aumentando o prazo com mais gente; 10 dias é o raciocínio aditivo (2 pedreiros a mais, 2 dias a menos); 14 dias soma em vez de subtrair; 8 dias confunde o prazo com o número de pedreiros da nova equipe."
+    },
+    {
+      "id": "m04-q13",
+      "sub": "identificar grandezas direta e inversamente proporcionais",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Assinale a alternativa que apresenta duas grandezas inversamente proporcionais.",
+      "alternativas": [
+        "Massa de cimento comprada e valor pago, com preço fixo por quilograma",
+        "Medida na planta e medida real, com a escala fixa",
+        "Distância percorrida e tempo gasto, com velocidade constante",
+        "Volume despejado e tempo de enchimento, com vazão constante",
+        "Velocidade média e tempo de viagem, em um trajeto de distância fixa"
+      ],
+      "correta": 4,
+      "explicacao": "Duas grandezas são inversamente proporcionais quando o produto entre elas é constante: se uma dobra, a outra cai à metade. Diretamente proporcionais têm a razão constante: se uma dobra, a outra dobra.<br>• Velocidade × tempo = distância. Com a distância fixa, o produto é constante: dobrar a velocidade reduz o tempo à metade. É inversa.<br>• Cimento e valor pago: valor ÷ massa = preço fixo → direta.<br>• Planta e real: real ÷ planta = fator da escala → direta.<br>• Distância e tempo com velocidade constante: distância ÷ tempo = velocidade → direta.<br>• Volume e tempo com vazão constante: volume ÷ tempo = vazão → direta.<br>Dica: pergunte-se \"se uma dobra, a outra dobra ou cai à metade?\"."
+    },
+    {
+      "id": "m04-q14",
+      "sub": "divisão diretamente proporcional",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Uma prefeitura dividiu um bônus de R$ 7.200,00 entre três servidores, em partes diretamente proporcionais aos anos de serviço de cada um: 3, 4 e 5 anos. A diferença entre o maior e o menor valor recebido foi de",
+      "alternativas": [
+        "R$ 600,00",
+        "R$ 1.200,00",
+        "R$ 1.800,00",
+        "R$ 2.400,00",
+        "R$ 3.000,00"
+      ],
+      "correta": 1,
+      "explicacao": "Divisão diretamente proporcional: cada um recebe uma quantidade de \"partes\" igual ao seu peso.<br>1) Soma dos pesos: 3 + 4 + 5 = 12 partes.<br>2) Valor de uma parte: 7.200 ÷ 12 = 600.<br>3) Valores: 3 × 600 = 1.800; 4 × 600 = 2.400; 5 × 600 = 3.000.<br>4) Diferença entre maior e menor: 3.000 − 1.800 = 1.200 (ou 5 − 3 = 2 partes × 600).<br>Distratores: R$ 600,00 é o valor de uma parte (parou no intermediário); R$ 1.800,00 e R$ 3.000,00 são o menor e o maior valor (respondeu a uma das partes, não à diferença); R$ 2.400,00 é o valor do servidor com 4 anos, que coincide com a divisão em partes iguais (7.200 ÷ 3)."
+    },
+    {
+      "id": "m04-q15",
+      "sub": "divisão proporcional com peso disfarçado",
+      "dif": 3,
+      "calc": "papel",
+      "enunciado": "Um valor de R$ 8.400,00 será dividido entre três técnicos, em partes diretamente proporcionais às horas extras que fizeram no mês. Ana fez 12 horas extras, Bruno fez 4 horas a mais que Ana, e Carla fez um número de horas igual à média das horas de Ana e de Bruno. Bruno receberá",
+      "alternativas": [
+        "R$ 1.400,00",
+        "R$ 2.400,00",
+        "R$ 2.800,00",
+        "R$ 3.200,00",
+        "R$ 4.800,00"
+      ],
+      "correta": 3,
+      "explicacao": "Antes de dividir, calcule os pesos que vieram disfarçados.<br>1) Ana: 12 h. Bruno: 12 + 4 = 16 h. Carla: média de 12 e 16 = (12 + 16) ÷ 2 = 14 h.<br>2) Soma dos pesos: 12 + 16 + 14 = 42.<br>3) Valor por hora: 8.400 ÷ 42 = 200.<br>4) Bruno: 16 × 200 = R$ 3.200,00. (Ana: 2.400; Carla: 2.800; soma 8.400.)<br>Distratores: R$ 1.400,00 usa \"4 horas\" como as horas de Bruno (pesos 12, 4 e 8 → 350 por hora → 4 × 350); R$ 2.400,00 soma as horas de Ana e Bruno para Carla em vez de tirar a média (pesos 12, 16 e 28 → 150 por hora → 16 × 150); R$ 2.800,00 é a divisão em partes iguais (e também o valor de Carla); R$ 4.800,00 esquece Carla e divide só entre dois (8.400 ÷ 28 = 300; 16 × 300)."
+    },
+    {
+      "id": "m04-q16",
+      "sub": "razão com diferença (aplicação em área)",
+      "dif": 3,
+      "calc": "mental",
+      "enunciado": "Em um lote retangular, a razão entre o comprimento e a largura é de 5 para 3, e o comprimento tem 12 m a mais que a largura. A área desse lote é de",
+      "alternativas": [
+        "540 m²",
+        "96 m²",
+        "324 m²",
+        "900 m²",
+        "2.160 m²"
+      ],
+      "correta": 0,
+      "explicacao": "1) Comprimento = 5 partes; largura = 3 partes. A diferença de 12 m corresponde a 5 − 3 = 2 partes.<br>2) Uma parte = 12 ÷ 2 = 6 m.<br>3) Comprimento = 5 × 6 = 30 m; largura = 3 × 6 = 18 m.<br>4) Área = 30 × 18 = 540 m².<br>Conferência: 30 − 18 = 12 e 30/18 = 5/3.<br>Distratores: 2.160 m² usa os 12 m como se fossem uma parte (60 m por 36 m); 900 m² e 324 m² elevam ao quadrado só o comprimento (30²) ou só a largura (18²), como se o lote fosse quadrado; 96 é o perímetro (2 × 30 + 2 × 18 = 96 m), outra grandeza."
+    },
+    {
+      "id": "m04-q17",
+      "sub": "razão alterada por transferência",
+      "dif": 3,
+      "calc": "papel",
+      "enunciado": "Os almoxarifados A e B de uma prefeitura guardavam caixas de material na razão de 3 para 5, nessa ordem. Foram transferidas 20 caixas de B para A e, com isso, a razão entre o número de caixas de A e o de B passou a ser de 7 para 9. O total de caixas nos dois almoxarifados é",
+      "alternativas": [
+        "40",
+        "140",
+        "180",
+        "200",
+        "320"
+      ],
+      "correta": 4,
+      "explicacao": "Numa transferência, o total não muda; só se mexe em quem deu e em quem recebeu.<br>1) Antes: A = 3k e B = 5k.<br>2) Depois: A = 3k + 20 e B = 5k − 20.<br>3) Nova razão: (3k + 20)/(5k − 20) = 7/9. Multiplicando em cruz: 9(3k + 20) = 7(5k − 20) → 27k + 180 = 35k − 140 → 8k = 320 → k = 40.<br>4) Total = 3k + 5k = 8k = 320 caixas.<br>Conferência: antes 120 e 200; depois 140 e 180; 140/180 = 7/9.<br>Distratores: 40 é o valor de k (parou no intermediário); 140 e 180 são as quantidades de A e de B depois da transferência; 200 é a quantidade inicial de B."
+    },
+    {
+      "id": "m04-q18",
+      "sub": "razão alterada por entrada e saída",
+      "dif": 3,
+      "calc": "mental",
+      "enunciado": "Em uma turma de capacitação, a razão entre homens e mulheres era de 4 para 3. Saíram 2 homens e entraram 6 mulheres, e a turma passou a ter o mesmo número de homens e de mulheres. O número inicial de alunos da turma era",
+      "alternativas": [
+        "8",
+        "24",
+        "32",
+        "56",
+        "60"
+      ],
+      "correta": 3,
+      "explicacao": "1) Antes: homens = 4k; mulheres = 3k.<br>2) Depois: homens = 4k − 2; mulheres = 3k + 6.<br>3) Ficaram iguais: 4k − 2 = 3k + 6 → k = 8.<br>4) Total inicial = 4k + 3k = 7k = 7 × 8 = 56 alunos.<br>Conferência: antes, 32 homens e 24 mulheres (32/24 = 4/3); depois, 30 homens e 30 mulheres.<br>Distratores: 8 é o valor de k; 32 e 24 são os números iniciais de homens e de mulheres (responderam a uma parte, não ao total); 60 é o total depois das mudanças (56 − 2 + 6), e o enunciado pede o total inicial."
+    },
+    {
+      "id": "m04-q19",
+      "sub": "razão com conversão de unidades (rótulo)",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Segundo o rótulo, um saco de 25 kg de argamassa contém 20% de cimento, em massa, e 250 g de aditivo. A razão entre a massa de aditivo e a massa de cimento desse saco é",
+      "alternativas": [
+        "1/100",
+        "1/2",
+        "20",
+        "50",
+        "1/20"
+      ],
+      "correta": 4,
+      "explicacao": "Antes de dividir, as duas massas precisam estar na mesma unidade.<br>1) Cimento: 20% de 25 kg = 5 kg = 5.000 g.<br>2) Razão aditivo/cimento = 250/5.000 = 1/20.<br>Distratores: 1/100 compara o aditivo com o saco inteiro (250/25.000), e não com o cimento; 1/2 vem de converter 5 kg em 500 g (erro de conversão: 1 kg = 1.000 g); 50 divide 250 por 5 sem converter quilogramas em gramas; 20 é a razão invertida (cimento sobre aditivo) — a ordem da razão segue a ordem do enunciado."
+    },
+    {
+      "id": "m04-q20",
+      "sub": "divisão proporcional com uma parte conhecida",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Um prêmio foi dividido entre três equipes de manutenção, em partes diretamente proporcionais ao número de integrantes de cada uma: 5, 7 e 8. A equipe com 7 integrantes recebeu R$ 2.100,00. O valor total do prêmio era de",
+      "alternativas": [
+        "R$ 300,00",
+        "R$ 1.500,00",
+        "R$ 2.400,00",
+        "R$ 6.300,00",
+        "R$ 6.000,00"
+      ],
+      "correta": 4,
+      "explicacao": "Quando o valor de uma das partes é dado, descubra primeiro quanto vale cada \"parte\".<br>1) A equipe de 7 integrantes tem 7 partes: uma parte = 2.100 ÷ 7 = 300.<br>2) Total de partes: 5 + 7 + 8 = 20.<br>3) Prêmio total: 20 × 300 = R$ 6.000,00.<br>Conferência: 1.500 + 2.100 + 2.400 = 6.000.<br>Distratores: R$ 300,00 é o valor de uma parte (por integrante); R$ 1.500,00 e R$ 2.400,00 são os valores das equipes de 5 e de 8 integrantes; R$ 6.300,00 supõe que as três equipes receberam o mesmo valor (3 × 2.100), ignorando a proporcionalidade."
+    },
+    {
+      "id": "m04-q21",
+      "sub": "grandezas inversamente proporcionais (dados em lista)",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Num teste da fiscalização, bombas iguais encheram um mesmo reservatório. Com 2 bombas, levaram 30 minutos; com 3, 20 minutos; com 5, 12 minutos. Mantida essa relação entre número de bombas e tempo, com 8 bombas o reservatório ficará cheio em",
+      "alternativas": [
+        "7 min 50 s",
+        "7 min 30 s",
+        "7 min 05 s",
+        "9 min",
+        "19 min 12 s"
+      ],
+      "correta": 1,
+      "explicacao": "1) Teste a relação: 2 × 30 = 60; 3 × 20 = 60; 5 × 12 = 60. O produto é constante, então bombas e tempo são grandezas <b>inversamente proporcionais</b> (dobra uma, a outra cai à metade).<br>2) Com 8 bombas: 8 × t = 60 → t = 7,5 min.<br>3) 0,5 min = 30 s → 7 min 30 s.<br>Distratores: 7 min 50 s e 7 min 05 s leem o decimal 7,5 como se fosse minutos e segundos (pegadinha clássica: 0,5 min é meio minuto, 30 s); 19 min 12 s trata as grandezas como diretamente proporcionais (12 × 8/5 = 19,2 min), o que faria mais bombas demorarem mais; 9 min supõe que cada bomba extra tira 1 minuto, uma queda linear que a tabela não confirma."
+    },
+    {
+      "id": "m04-q22",
+      "sub": "razão especial: velocidade média",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Uma viatura da fiscalização de obras percorreu 45 km entre duas vistorias em 36 minutos. A velocidade média da viatura nesse trecho foi de",
+      "alternativas": [
+        "125 km/h",
+        "48 km/h",
+        "1,25 km/h",
+        "75 km/h",
+        "90 km/h"
+      ],
+      "correta": 3,
+      "explicacao": "Velocidade média é uma razão entre grandezas de espécies diferentes: distância ÷ tempo, com o tempo em horas para dar km/h.<br>1) 36 min = 36/60 h = 0,6 h.<br>2) v = 45 ÷ 0,6 = 75 km/h. Conferência: em 1 h (60 min) a viatura faria 45 × 60/36 = 75 km.<br>Distratores: 125 km/h escreve 36 min como 0,36 h (minuto não é centésimo de hora); 1,25 km/h divide 45 por 36 e chama o resultado de km/h, mas isso é km por minuto; 48 km/h inverte a regra de três (36 × 60/45); 90 km/h arredonda 36 min para meia hora."
+    },
+    {
+      "id": "m04-q23",
+      "sub": "escala em mapa (comprimento)",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Em um mapa de Guaratinguetá na escala 1:30.000, a Secretaria de Obras precisa marcar o traçado de uma nova adutora que, na realidade, terá 4,5 km em linha reta. No mapa, esse traçado deve medir",
+      "alternativas": [
+        "15 cm",
+        "1,5 cm",
+        "150 cm",
+        "13,5 cm",
+        "0,15 cm"
+      ],
+      "correta": 0,
+      "explicacao": "Escala 1:30.000 significa que 1 cm no mapa vale 30.000 cm na realidade (mesma unidade nos dois lados).<br>1) Converta a medida real para centímetros: 4,5 km = 4.500 m = 450.000 cm.<br>2) Medida no mapa = real ÷ 30.000 = 450.000 ÷ 30.000 = 15 cm.<br>Atalho: 30.000 cm = 300 m; 4.500 m ÷ 300 m = 15.<br>Distratores: 1,5 cm e 150 cm surgem de converter km para cm com um zero a menos ou a mais (45.000 ou 4.500.000 cm); 0,15 cm erra por dois zeros; 13,5 cm multiplica 4,5 por 3, como se a escala fosse aplicada sobre o número sem converter unidade."
+    },
+    {
+      "id": "m04-q24",
+      "sub": "escala em planta (área)",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Na planta de um terreno destinado a uma praça pública, desenhada na escala 1:500, o terreno ocupa uma área de 24 cm². A área real desse terreno é de",
+      "alternativas": [
+        "1,2 m²",
+        "120 m²",
+        "6.000 m²",
+        "60 m²",
+        "600 m²"
+      ],
+      "correta": 4,
+      "explicacao": "Em escala, comprimentos são multiplicados por n, mas áreas são multiplicadas por n² (cada área tem duas dimensões).<br>1) n = 500 → n² = 250.000.<br>2) Área real = 24 × 250.000 = 6.000.000 cm².<br>3) 1 m² = 10.000 cm² → 6.000.000 ÷ 10.000 = 600 m².<br>Distratores: 1,2 m² multiplica só por 500 (esquece o quadrado) e converte certo; 120 m² multiplica só por 500 e ainda divide por 100 na conversão; 6.000 m² usa o fator certo mas converte cm² para m² dividindo por 1.000; 60 m² divide por 100.000. Conferência por lados: um retângulo de 6 cm × 4 cm vira 30 m × 20 m = 600 m²."
+    },
+    {
+      "id": "m04-q25",
+      "sub": "razão especial: densidade",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "No recebimento de materiais de uma obra pública, uma barra maciça de aço com volume de 0,05 m³ foi pesada e registrou 390 kg. A densidade do aço dessa barra, em g/cm³, é",
+      "alternativas": [
+        "780",
+        "7.800",
+        "7,8",
+        "0,0078",
+        "78"
+      ],
+      "correta": 2,
+      "explicacao": "Densidade = massa ÷ volume. Para obter g/cm³, as duas grandezas precisam estar em gramas e centímetros cúbicos.<br>1) Massa: 390 kg = 390.000 g.<br>2) Volume: 1 m³ = 100 cm × 100 cm × 100 cm = 1.000.000 cm³ → 0,05 m³ = 50.000 cm³.<br>3) d = 390.000 ÷ 50.000 = 7,8 g/cm³ (valor típico do aço).<br>Distratores: 7.800 é o mesmo valor em kg/m³ (390 ÷ 0,05), lido como se fosse g/cm³, ou o resultado de usar 1 m³ = 1.000 cm³; 780 usa o fator de área (10.000) no lugar do de volume; 78 usa 100.000; 0,0078 esquece de converter os quilogramas em gramas."
+    },
+    {
+      "id": "m04-q26",
+      "sub": "divisão inversamente proporcional",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Um lote de 1.360 m de tubos será repartido entre três frentes de obra em partes inversamente proporcionais às distâncias de cada uma ao depósito: 2 km, 5 km e 10 km. A frente mais próxima receberá, a mais que a frente mais distante,",
+      "alternativas": [
+        "640 m",
+        "850 m",
+        "170 m",
+        "680 m",
+        "510 m"
+      ],
+      "correta": 3,
+      "explicacao": "Inversamente proporcional a 2, 5 e 10 = diretamente proporcional a 1/2, 1/5 e 1/10.<br>1) Multiplique pelo MMC (10): pesos 5, 2 e 1. Soma = 8 partes.<br>2) Uma parte = 1.360 ÷ 8 = 170 m.<br>3) Partes: 2 km → 5 × 170 = 850 m; 5 km → 340 m; 10 km → 170 m (quem está mais perto recebe mais).<br>4) Diferença pedida: 850 − 170 = 680 m.<br>Distratores: 640 m trata a divisão como direta (pesos 2, 5, 10: uma parte = 80; 800 − 160); 850 m é a parte da frente mais próxima, não a diferença; 170 m é o tamanho de uma parte (valor intermediário); 510 m compara a mais próxima com a intermediária (850 − 340)."
+    },
+    {
+      "id": "m04-q27",
+      "sub": "divisão mista (direta e inversa)",
+      "dif": 3,
+      "calc": "papel",
+      "enunciado": "Uma prefeitura dividiu uma gratificação de R$ 7.980,00 entre três fiscais em partes diretamente proporcionais ao número de vistorias realizadas no mês e inversamente proporcionais ao número de faltas. O fiscal A fez 12 vistorias e teve 2 faltas; o fiscal B fez 15 vistorias e teve 3 faltas; o fiscal C fez 8 vistorias e teve 1 falta. O fiscal que realizou o maior número de vistorias recebeu",
+      "alternativas": [
+        "R$ 2.100,00",
+        "R$ 3.420,00",
+        "R$ 3.360,00",
+        "R$ 2.520,00",
+        "R$ 420,00"
+      ],
+      "correta": 0,
+      "explicacao": "Na divisão mista, direta a uma grandeza e inversa a outra, o peso de cada um é (vistorias ÷ faltas).<br>1) Pesos: A = 12 ÷ 2 = 6; B = 15 ÷ 3 = 5; C = 8 ÷ 1 = 8. Soma = 19.<br>2) Uma parte = 7.980 ÷ 19 = 420.<br>3) A = 2.520; B = 2.100; C = 3.360 (soma 7.980, confere).<br>4) Quem fez mais vistorias foi B (15), e B recebeu R$ 2.100,00, a menor parte, porque teve mais faltas.<br>Distratores: R$ 3.420,00 divide só pelas vistorias (12 + 15 + 8 = 35; 7.980 ÷ 35 = 228; 228 × 15), esquecendo as faltas; R$ 3.360,00 é a maior parte (a de C), para quem confunde \"mais vistorias\" com \"recebeu mais\"; R$ 2.520,00 é a parte de A; R$ 420,00 é o valor de uma parte."
+    },
+    {
+      "id": "m04-q28",
+      "sub": "regra de sociedade",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Duas empreiteiras formaram um consórcio para uma obra municipal: uma entrou com R$ 40 mil e a outra com R$ 60 mil. O lucro de R$ 25 mil foi dividido proporcionalmente ao capital de cada uma. A empreiteira de maior capital recebeu, a mais que a outra,",
+      "alternativas": [
+        "R$ 15 mil",
+        "R$ 10 mil",
+        "R$ 5 mil",
+        "R$ 20 mil",
+        "R$ 2,5 mil"
+      ],
+      "correta": 2,
+      "explicacao": "Regra de sociedade: o lucro é dividido em partes diretamente proporcionais ao capital investido.<br>1) Capitais 40 e 60 mil → razão 2 : 3 → 5 partes.<br>2) Uma parte = 25 ÷ 5 = 5 mil.<br>3) Menor capital: 2 × 5 = 10 mil; maior capital: 3 × 5 = 15 mil.<br>4) Diferença pedida: 15 − 10 = R$ 5 mil.<br>Distratores: R$ 15 mil e R$ 10 mil são as partes de cada empreiteira, e não a diferença (a banca quase nunca pede a incógnita crua); R$ 20 mil é a diferença entre os capitais investidos, não entre os lucros; R$ 2,5 mil é o valor de uma parte quando se usa a razão 4 : 6 sem simplificar (25 ÷ 10), um valor intermediário."
+    },
+    {
+      "id": "m04-q29",
+      "sub": "regra de sociedade com capital e tempo",
+      "dif": 3,
+      "calc": "papel",
+      "enunciado": "Dois sócios montaram uma empresa para prestar serviços de manutenção predial a uma prefeitura. Marta aplicou R$ 30 mil desde o início; Rui aplicou R$ 40 mil, mas entrou na sociedade 3 meses depois do início. Ao fim de 8 meses de atividade, o lucro de R$ 30.800,00 foi dividido em partes proporcionais ao capital e ao tempo de permanência de cada sócio. Rui recebeu",
+      "alternativas": [
+        "R$ 17.600,00",
+        "R$ 16.800,00",
+        "R$ 15.400,00",
+        "R$ 2.800,00",
+        "R$ 14.000,00"
+      ],
+      "correta": 4,
+      "explicacao": "Quando o lucro é proporcional ao capital e ao tempo, o peso de cada sócio é capital × tempo.<br>1) Tempo de Rui: entrou 3 meses depois, então ficou 8 − 3 = 5 meses.<br>2) Pesos (em mil × mês): Marta = 30 × 8 = 240; Rui = 40 × 5 = 200. Simplificando por 40: 6 e 5 → 11 partes.<br>3) Uma parte = 30.800 ÷ 11 = 2.800.<br>4) Rui = 5 × 2.800 = R$ 14.000,00 (Marta = 16.800; soma 30.800, confere).<br>Distratores: R$ 17.600,00 divide só pelo capital (3 : 4; 30.800 ÷ 7 × 4), ignorando o tempo; R$ 16.800,00 é a parte de Marta; R$ 15.400,00 divide o lucro ao meio; R$ 2.800,00 é o valor de uma parte."
+    },
+    {
+      "id": "m04-q30",
+      "sub": "mistura (razão entre componentes)",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Na obra de uma escola municipal, a argamassa é preparada na razão de 1 lata de cimento para cada 4 latas de areia. Se o servente já colocou 36 latas de areia na betoneira, a mistura de cimento e areia terá, ao todo,",
+      "alternativas": [
+        "9 latas",
+        "45 latas",
+        "40 latas",
+        "144 latas",
+        "180 latas"
+      ],
+      "correta": 1,
+      "explicacao": "Razão cimento : areia = 1 : 4. O dado é um componente (areia), então primeiro ache o tamanho de uma parte.<br>1) A areia corresponde a 4 partes: uma parte = 36 ÷ 4 = 9 latas.<br>2) Cimento = 1 parte = 9 latas.<br>3) Total = 36 + 9 = 45 latas (ou 5 partes × 9).<br>Distratores: 9 latas é a quantidade de cimento, o valor intermediário, e não o total pedido; 40 latas soma 36 com 4, misturando um número da razão com uma quantidade real; 144 latas multiplica a areia por 4 em vez de dividir (inverte a razão); 180 latas soma 144 com 36, mantendo a razão invertida."
+    },
+    {
+      "id": "m04-q31",
+      "sub": "mistura com ajuste de razão",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Um tambor contém 60 L de impermeabilizante diluído, com produto e água na razão 3 para 1. Para a aplicação numa laje, o fiscal exigiu que produto e água ficassem em quantidades iguais. Quantos litros de água devem ser acrescentados ao tambor?",
+      "alternativas": [
+        "30 L",
+        "15 L",
+        "45 L",
+        "20 L",
+        "60 L"
+      ],
+      "correta": 0,
+      "explicacao": "Só a água muda; o produto fica igual.<br>1) Razão 3 : 1 → 4 partes. Uma parte = 60 ÷ 4 = 15 L.<br>2) Produto = 3 × 15 = 45 L; água = 15 L.<br>3) Quantidades iguais: a água precisa chegar a 45 L. Falta acrescentar 45 − 15 = 30 L.<br>Conferência: 45 L de produto e 45 L de água, razão 1 : 1.<br>Distratores: 15 L é a água que já existe (valor intermediário); 45 L é a quantidade de produto, ou a água final, e não o acréscimo; 20 L divide 60 por 3, lendo a razão 3 : 1 como \"um terço é água\" (confunde parte com parte com parte com todo); 60 L dobra o volume inteiro sem olhar a composição."
+    },
+    {
+      "id": "m04-q32",
+      "sub": "alteração de razão por transferência",
+      "dif": 3,
+      "calc": "papel",
+      "enunciado": "Na Secretaria de Obras de um município, os servidores dos setores de Projetos e de Fiscalização estavam na razão de 5 para 3, nessa ordem. Para reforçar a fiscalização, 6 servidores foram transferidos de Projetos para Fiscalização, e a razão entre os servidores de Projetos e de Fiscalização passou a ser de 7 para 5. Após a transferência, o setor de Fiscalização ficou com",
+      "alternativas": [
+        "54 servidores",
+        "84 servidores",
+        "144 servidores",
+        "60 servidores",
+        "18 servidores"
+      ],
+      "correta": 3,
+      "explicacao": "Na transferência, um setor perde o que o outro ganha; o total não muda.<br>1) Antes: Projetos = 5k; Fiscalização = 3k.<br>2) Depois: Projetos = 5k − 6; Fiscalização = 3k + 6.<br>3) Nova razão: (5k − 6)/(3k + 6) = 7/5. Multiplicando em X: 25k − 30 = 21k + 42 → 4k = 72 → k = 18.<br>4) Fiscalização depois = 3 × 18 + 6 = 60 (Projetos = 84; 84/60 = 7/5, confere).<br>Distratores: 54 é a Fiscalização antes da transferência (esqueceu de somar 6); 84 é o setor de Projetos depois; 144 é o total de servidores; 18 é o valor de k, a parte intermediária."
+    },
+    {
+      "id": "m04-q33",
+      "sub": "alteração de razão por entrada",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Na frota de uma prefeitura, a razão entre veículos leves e pesados era de 3 para 2. Foram comprados 8 veículos pesados, e nenhum leve, e a razão entre leves e pesados passou a ser de 4 para 3. Após a compra, a frota passou a ter, no total,",
+      "alternativas": [
+        "160 veículos",
+        "72 veículos",
+        "96 veículos",
+        "32 veículos",
+        "168 veículos"
+      ],
+      "correta": 4,
+      "explicacao": "Só os pesados mudaram; os leves ficam iguais.<br>1) Antes: leves = 3k; pesados = 2k.<br>2) Depois: leves = 3k; pesados = 2k + 8.<br>3) 3k/(2k + 8) = 4/3 → produto dos meios = produto dos extremos: 9k = 8k + 32 → k = 32.<br>4) Leves = 96; pesados = 64 + 8 = 72. Total depois = 96 + 72 = 168 (96/72 = 4/3, confere).<br>Distratores: 160 é o total antes da compra (esqueceu os 8 novos); 72 é o número de pesados depois; 96 é o número de leves; 32 é o valor de k."
+    },
+    {
+      "id": "m04-q34",
+      "sub": "razão com a diferença",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "No projeto de um galpão municipal, a razão entre o comprimento e a largura é de 7 para 4, e o comprimento excede a largura em 15 m. O perímetro do galpão é de",
+      "alternativas": [
+        "55 m",
+        "110 m",
+        "165 m",
+        "70 m",
+        "140 m"
+      ],
+      "correta": 1,
+      "explicacao": "Use o método das partes com a diferença (propriedade da diferença dos termos da proporção).<br>1) Comprimento = 7k; largura = 4k. A diferença vale 7k − 4k = 3k.<br>2) 3k = 15 → k = 5.<br>3) Comprimento = 35 m; largura = 20 m (35/20 = 7/4, confere).<br>4) Perímetro = 2 × (35 + 20) = 110 m.<br>Distratores: 55 m é só comprimento + largura (esquece que cada lado aparece duas vezes no perímetro); 165 m multiplica 15 por 11 (7 + 4), usando a diferença como se fosse o tamanho de uma parte; 70 m conta só os dois comprimentos; 140 m trata o galpão como quadrado de lado 35 m."
+    },
+    {
+      "id": "m04-q35",
+      "sub": "escala em maquete",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Na maquete de uma creche municipal, uma parede de 6 m de altura foi representada com 12 cm. Na mesma maquete, o comprimento de uma quadra coberta que mede 40 m deve ser representado com",
+      "alternativas": [
+        "20 cm",
+        "8 cm",
+        "80 cm",
+        "800 cm",
+        "48 cm"
+      ],
+      "correta": 2,
+      "explicacao": "1) Escala = medida na maquete ÷ medida real, na mesma unidade: 12 cm ÷ 600 cm = 1/50. Cada centímetro da maquete vale 50 cm reais.<br>2) Quadra: 40 m = 4.000 cm → 4.000 ÷ 50 = 80 cm.<br>Atalho: 12 cm para 6 m dá 2 cm por metro; 40 m × 2 = 80 cm.<br>Distratores: 20 cm inverte a proporção (40 × 6 ÷ 12), como se objeto maior virasse desenho menor que a parede; 8 cm e 800 cm erram a conversão de metros para centímetros por um zero (dividir por 500 ou por 5); 48 cm multiplica 12 por 4, sem relação com a escala."
+    },
+    {
+      "id": "m04-q36",
+      "sub": "parte com parte × parte com o todo",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Entre os pedidos de alvará de construção analisados pela prefeitura em um mês, a razão entre os aprovados e os reprovados foi de 5 para 3. Em relação ao total de pedidos analisados, os reprovados correspondem a",
+      "alternativas": [
+        "60%",
+        "62,5%",
+        "30%",
+        "40%",
+        "37,5%"
+      ],
+      "correta": 4,
+      "explicacao": "A razão 5 : 3 compara parte com parte (aprovados com reprovados). A pergunta pede parte com o todo.<br>1) Total = 5 + 3 = 8 partes.<br>2) Reprovados = 3 de 8 partes = 3/8.<br>3) 3/8 = 0,375 = 37,5%. Atalho: 1/8 = 12,5%; 3 × 12,5% = 37,5%.<br>Distratores: 60% é 3/5, a razão reprovados : aprovados lida como se fosse fração do total (erro de parte com parte); 62,5% é a fração dos aprovados (5/8); 40% é 1 − 3/5, complemento do erro anterior; 30% transforma o número 3 da razão direto em percentual."
+    },
+    {
+      "id": "m04-q37",
+      "sub": "divisão diretamente proporcional com peso disfarçado",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Um prêmio de R$ 8.400,00 será dividido entre três engenheiros da prefeitura em partes proporcionais ao número de projetos aprovados. Ana aprovou 8 projetos, Bruno aprovou 6, e Carla aprovou a média dos dois. Ana receberá, a mais que Bruno,",
+      "alternativas": [
+        "R$ 800,00",
+        "R$ 1.200,00",
+        "R$ 400,00",
+        "R$ 3.200,00",
+        "R$ 2.800,00"
+      ],
+      "correta": 0,
+      "explicacao": "Primeiro descubra o peso disfarçado; depois divida.<br>1) Carla = média de 8 e 6 = 7.<br>2) Pesos 8, 6 e 7 → 21 partes.<br>3) Uma parte = 8.400 ÷ 21 = 400.<br>4) Ana = 8 × 400 = 3.200; Bruno = 6 × 400 = 2.400; Carla = 2.800.<br>5) Diferença pedida: 3.200 − 2.400 = R$ 800,00 (atalho: 2 partes × 400).<br>Distratores: R$ 1.200,00 esquece Carla e divide entre dois (8.400 ÷ 14 = 600; 2 × 600); R$ 400,00 é o valor de uma parte; R$ 3.200,00 é o que Ana recebe, não a diferença; R$ 2.800,00 é a parte de Carla."
+    },
+    {
+      "id": "m04-q38",
+      "sub": "escala a partir de áreas",
+      "dif": 3,
+      "calc": "papel",
+      "enunciado": "Um terreno retangular de 60 m por 40 m, onde será construída uma unidade básica de saúde, foi desenhado em uma planta e ocupou nela uma área de 96 cm². A escala dessa planta é",
+      "alternativas": [
+        "1:250.000",
+        "1:5.000",
+        "1:500",
+        "1:250",
+        "1:50"
+      ],
+      "correta": 2,
+      "explicacao": "Áreas estão na razão do quadrado da escala: área real = área no desenho × n².<br>1) Área real = 60 × 40 = 2.400 m² = 2.400 × 10.000 cm² = 24.000.000 cm².<br>2) n² = 24.000.000 ÷ 96 = 250.000.<br>3) n = √250.000 = 500 → escala 1:500.<br>Conferência por lados: 60 m = 6.000 cm ÷ 500 = 12 cm; 40 m = 4.000 cm ÷ 500 = 8 cm; 12 × 8 = 96 cm².<br>Distratores: 1:250.000 para na razão entre áreas e esquece a raiz quadrada; 1:50 e 1:5.000 resultam de converter m² para cm² com fator 100 ou 1.000.000, respectivamente (e então extrair a raiz); 1:250 divide 250.000 por 1.000 em vez de tirar a raiz."
+    },
+    {
+      "id": "m04-q39",
+      "sub": "razão feito/a fazer alterada em etapas",
+      "dif": 3,
+      "calc": "papel",
+      "enunciado": "A prefeitura contratou a troca de todas as lâmpadas da iluminação pública de um bairro por lâmpadas LED. Ao fim da primeira semana, a razão entre as lâmpadas já trocadas e as que faltavam trocar era de 1 para 3. Na segunda semana, foram trocadas mais 90 lâmpadas, e a razão entre trocadas e não trocadas passou a ser de 3 para 5. Ao fim da segunda semana, ainda faltavam ser trocadas",
+      "alternativas": [
+        "720 lâmpadas",
+        "450 lâmpadas",
+        "540 lâmpadas",
+        "270 lâmpadas",
+        "180 lâmpadas"
+      ],
+      "correta": 1,
+      "explicacao": "O total de lâmpadas (T) não muda; só a divisão entre trocadas e não trocadas.<br>1) Razão 1 : 3 é parte com parte → trocadas = 1/4 de T.<br>2) Razão 3 : 5 → trocadas = 3/8 de T.<br>3) As 90 lâmpadas da segunda semana são a diferença: 3T/8 − T/4 = T/8 = 90 → T = 720.<br>4) Trocadas ao fim da 2ª semana = 3/8 × 720 = 270; faltam 720 − 270 = 450 (270/450 = 3/5, confere).<br>Distratores: 720 é o total do bairro; 540 é o que faltava ao fim da primeira semana (esqueceu as 90); 270 é o total já trocado, a outra parte; 180 é o que foi trocado na primeira semana."
+    },
+    {
+      "id": "m04-q40",
+      "sub": "razão entre grandezas da mesma espécie",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Ao fiscalizar uma obra, um engenheiro cronometrou duas etapas: a concretagem de uma laje levou 2 h 40 min, e a montagem das formas de uma escada levou 40 min. A razão entre o tempo da montagem das formas e o tempo da concretagem é",
+      "alternativas": [
+        "4",
+        "1/3",
+        "1",
+        "1/4",
+        "1/6"
+      ],
+      "correta": 3,
+      "explicacao": "Razão entre grandezas da mesma espécie: as duas medidas na mesma unidade, e na ordem pedida (formas ÷ concretagem).<br>1) Concretagem: 2 h 40 min = 120 + 40 = 160 min.<br>2) Razão = 40 ÷ 160 = 1/4.<br>Distratores: 4 inverte a ordem da razão (concretagem ÷ formas); 1/3 converte só as 2 horas (40 ÷ 120) e esquece os 40 minutos; 1 compara apenas os minutos (40 ÷ 40), ignorando as horas; 1/6 lê 2 h 40 min como 240 min, tratando o tempo como número decimal."
     }
-   ]
-  },
-  {
-   "id": "m04-l4",
-   "titulo": "Escala, razões do dia a dia e misturas",
-   "min": 5,
-   "telas": [
-    {
-     "t": "conceito",
-     "titulo": "Planta 1:50, sala de 8 cm × 6 cm. Quantos m²?",
-     "html": "<svg viewBox=\"0 0 320 110\"><rect x=\"20\" y=\"20\" width=\"120\" height=\"72\" fill=\"none\" stroke=\"currentColor\"/><text x=\"80\" y=\"14\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">8 cm</text><text x=\"146\" y=\"60\" font-size=\"13\" fill=\"currentColor\">6 cm</text><text x=\"80\" y=\"106\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">na planta 1:50</text><line x1=\"175\" y1=\"56\" x2=\"195\" y2=\"56\" stroke=\"currentColor\"/><polygon points=\"195,52 203,56 195,60\" fill=\"currentColor\"/><rect x=\"210\" y=\"20\" width=\"80\" height=\"60\" fill=\"none\" stroke=\"currentColor\"/><text x=\"250\" y=\"14\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">? m</text><text x=\"294\" y=\"54\" font-size=\"13\" fill=\"currentColor\">? m</text><text x=\"250\" y=\"106\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">na obra</text></svg><p><b>Escala</b> é a razão entre a medida no desenho e a medida real, <b>na mesma unidade</b>. Na escala 1:50, 1 cm no papel vale 50 cm na obra.</p><div class=\"formula\">real = desenho × 50</div><p>Para comprimentos, multiplique pelo número da escala. Para áreas, há um passo a mais.</p>",
-     "pontos": [
-      "Escala = desenho ÷ real, na <b>mesma unidade</b>",
-      "1:50 → 1 cm no papel = <b>50 cm</b> na obra",
-      "Comprimento: real = desenho × 50"
-     ]
-    },
-    {
-     "t": "exemplo",
-     "titulo": "Escala em mapa: de centímetros para quilômetros",
-     "enunciado": "Num mapa na escala 1:25.000, a distância entre a prefeitura e uma obra é de 8 cm. Qual é a distância real?",
-     "passos": [
-      "Real = desenho × 25.000: 8 × 25.000 = <b>200.000 cm</b>. Por quê: 1 cm do mapa vale 25.000 cm.",
-      "Passe para metros (÷ 100): 200.000 cm = <b>2.000 m</b>.",
-      "Passe para quilômetros (÷ 1.000): 2.000 m = <b>2 km</b>."
-     ],
-     "resposta": "<b>2 km</b>. Checagem: 2 km ÷ 25.000 = 200.000 cm ÷ 25.000 = 8 cm.",
-     "fig": "<svg viewBox=\"0 0 320 150\"><text x=\"80\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">8 cm</text><line x1=\"80\" y1=\"26\" x2=\"80\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"75,42 85,42 80,48\" fill=\"currentColor\"/><text x=\"90\" y=\"40\" font-size=\"12\" fill=\"currentColor\">× 25.000</text><text x=\"80\" y=\"62\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">200.000 cm</text><line x1=\"80\" y1=\"68\" x2=\"80\" y2=\"84\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"75,84 85,84 80,90\" fill=\"currentColor\"/><text x=\"90\" y=\"82\" font-size=\"12\" fill=\"currentColor\">÷ 100</text><text x=\"80\" y=\"104\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">2.000 m</text><line x1=\"80\" y1=\"110\" x2=\"80\" y2=\"126\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"75,126 85,126 80,132\" fill=\"currentColor\"/><text x=\"90\" y=\"124\" font-size=\"12\" fill=\"currentColor\">÷ 1.000</text><text x=\"80\" y=\"146\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">2 km</text><text x=\"240\" y=\"80\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">1 cm = 25.000 cm</text></svg>"
-    },
-    {
-     "t": "quiz",
-     "pergunta": "Numa planta na escala 1:100, uma parede mede 4,5 cm. Qual o comprimento real?",
-     "alternativas": [
-      "450 m",
-      "45 m",
-      "4,5 m",
-      "45 cm"
-     ],
-     "correta": 2,
-     "explicacao": "4,5 × 100 = 450 cm = 4,5 m. Na escala 1:100, cada centímetro do papel vale 1 metro. Quem marca 45 cm multiplicou por 10; 45 m e 450 m erraram a conversão de centímetro para metro."
-    },
-    {
-     "t": "conceito",
-     "titulo": "Área: a escala entra ao quadrado",
-     "html": "<svg viewBox=\"0 0 320 120\"><rect x=\"30\" y=\"50\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\"/><text x=\"40\" y=\"44\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">1 cm</text><text x=\"40\" y=\"90\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">1 cm²</text><line x1=\"70\" y1=\"60\" x2=\"110\" y2=\"60\" stroke=\"currentColor\"/><polygon points=\"110,56 118,60 110,64\" fill=\"currentColor\"/><text x=\"94\" y=\"52\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">× 100</text><rect x=\"140\" y=\"10\" width=\"100\" height=\"100\" fill=\"none\" stroke=\"currentColor\"/><text x=\"190\" y=\"56\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">1 m²</text><text x=\"190\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">= 10.000 cm²</text><text x=\"246\" y=\"64\" font-size=\"12\" fill=\"currentColor\">1 m</text></svg><p>Na escala 1:100, cada lado cresce 100 vezes; a área cresce <b>100 × 100 = 10.000</b> vezes.</p><div class=\"formula\">área real = área no desenho × n²</div><p>Caminho seguro: <b>converta os lados primeiro</b> e só depois multiplique. Na planta 1:50, 8 cm × 6 cm vira 4 m × 3 m = <b>12 m²</b>.</p>",
-     "pontos": [
-      "Área: a escala entra <b>ao quadrado</b> (× n²)",
-      "1:100 → área × <b>10.000</b>; 1 cm² = 1 m²",
-      "Converta os lados primeiro, depois multiplique",
-      "1:50, 8 × 6 cm → 4 × 3 m = <b>12 m²</b>"
-     ]
-    },
-    {
-     "t": "quiz",
-     "pergunta": "Numa planta na escala 1:200, um terreno retangular aparece com 10 cm × 5 cm. Qual é a área real?",
-     "alternativas": [
-      "1 m²",
-      "20 m²",
-      "200 m²",
-      "2.000 m²"
-     ],
-     "correta": 2,
-     "explicacao": "Converta os lados: 10 × 200 = 2.000 cm = 20 m; 5 × 200 = 1.000 cm = 10 m. Área: 20 × 10 = 200 m². Quem marca 1 m² multiplicou a área do desenho (50 cm²) só por 200; 2.000 m² converteu 2.000.000 cm² dividindo por 1.000 em vez de 10.000; 20 m² confundiu o lado de 20 m com a área."
-    },
-    {
-     "t": "conceito",
-     "titulo": "Razões com nome próprio",
-     "html": "<table><thead><tr><th>razão</th><th>conta</th><th>unidade</th></tr></thead><tbody><tr><td>velocidade média</td><td>distância ÷ tempo</td><td>km/h</td></tr><tr><td>consumo médio</td><td>distância ÷ combustível</td><td>km/L</td></tr><tr><td>densidade</td><td>massa ÷ volume</td><td>g/cm³</td></tr><tr><td>densidade demográfica</td><td>habitantes ÷ área</td><td>hab./km²</td></tr><tr><td>escala</td><td>desenho ÷ real</td><td>sem unidade</td></tr></tbody></table><p><b>Mistura</b>: a razão dá as partes de cada componente (tinta e água 5:1 são 6 partes). Em rótulo com uma grandeza em % e outra em gramas, ponha as duas na mesma unidade antes de dividir.</p>",
-     "pontos": [
-      "Velocidade = distância ÷ tempo (km/h)",
-      "Consumo = km/L; densidade = g/cm³; hab./km²",
-      "Mistura 5:1 = <b>6 partes</b>",
-      "Rótulo em % e gramas: mesma unidade antes de dividir"
-     ]
-    },
-    {
-     "t": "exemplo",
-     "titulo": "Mistura: tinta e água",
-     "enunciado": "Uma tinta deve ser diluída com água na razão de 5 partes de tinta para 1 de água. (a) Para preparar 36 L de mistura, quantos litros de tinta são usados? (b) Se você tem só 20 L de tinta, quanta água deve acrescentar?",
-     "passos": [
-      "(a) Some as partes: 5 + 1 = <b>6</b>. Por quê: a mistura inteira tem as duas.",
-      "Uma parte: 36 ÷ 6 = <b>6 L</b>.",
-      "Tinta tem 5 partes: 5 × 6 = <b>30 L</b> (a água fica com 6 L).",
-      "(b) Agora o dado é a tinta: 20 L são 5 partes, então uma parte = 20 ÷ 5 = <b>4 L</b>.",
-      "Água é 1 parte: <b>4 L</b>. Por quê: a razão diz quanto de cada para cada parte."
-     ],
-     "resposta": "(a) <b>30 L de tinta</b>; (b) <b>4 L de água</b>. Checagem: 30/6 = 5 e 20/4 = 5.",
-     "fig": "<svg viewBox=\"0 0 320 140\"><text x=\"160\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">(a) 36 L = 6 partes de 6 L</text><rect x=\"25\" y=\"28\" width=\"225\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"137.5\" y=\"47\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">tinta 30 L</text><rect x=\"250\" y=\"28\" width=\"45\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"272.5\" y=\"47\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">6 L</text><text x=\"160\" y=\"88\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">(b) 20 L = 5 partes de 4 L</text><rect x=\"25\" y=\"96\" width=\"150\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"100\" y=\"115\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">tinta 20 L</text><rect x=\"175\" y=\"96\" width=\"30\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"213\" y=\"115\" font-size=\"13\" fill=\"currentColor\">água 4 L</text></svg>"
-    },
-    {
-     "t": "dica",
-     "titulo": "O que decorar de razão e proporção",
-     "html": "<ul><li><b>Razão a:b com total</b>: total ÷ (a + b) = uma parte. Com diferença: diferença ÷ (a − b).</li><li><b>Razão que muda</b>: 2k e 5k, mexa só em quem entrou ou saiu, iguale à nova razão e multiplique em X.</li><li><b>Inversa</b>: inverta, tire o MMC, divida direto. O maior número leva a menor parte.</li><li><b>Sociedade com tempo</b>: peso = capital × tempo.</li><li><b>Escala</b>: comprimento × n; área × n². Mesma unidade sempre.</li><li>Releia a última linha: diferença, total ou a outra parte?</li></ul>",
-     "pontos": [
-      "Total ÷ (a + b); diferença ÷ (a − b) = uma parte",
-      "Razão que muda: 2k e 5k, iguale e multiplique em X",
-      "Inversa: inverta, MMC, divida; maior leva menor",
-      "Escala: comprimento × n; área × n²"
-     ]
-    }
-   ]
+  ],
+  "mapa": {
+    "centro": "Razão e proporção",
+    "ramos": [
+      {
+        "titulo": "Método das partes",
+        "itens": [
+          "Razão entre A e B = A ÷ B, nessa ordem",
+          "Total: uma parte = total ÷ soma das partes",
+          "Diferença: uma parte = diferença ÷ (a − b)",
+          "3:5 e 64 → 8 por parte → 24 e 40"
+        ]
+      },
+      {
+        "titulo": "Proporção e razão que muda",
+        "itens": [
+          "a/b = c/d → a·d = b·c (multiplique em X)",
+          "Escreva 2k e 5k; mexa só em quem entrou/saiu",
+          "Transferência: o total não muda",
+          "Parte:parte 2:3 → fração do total 2/5"
+        ]
+      },
+      {
+        "titulo": "Divisão proporcional",
+        "itens": [
+          "Direta: some os pesos, divida, multiplique",
+          "Inversa: inverta, × MMC, divida direto",
+          "Inversa: maior número leva a menor parte",
+          "Peso disfarçado: \"5 horas a mais que…\""
+        ]
+      },
+      {
+        "titulo": "Mista e sociedade",
+        "itens": [
+          "Direta a A e a B → peso A × B",
+          "Direta a A, inversa a B → peso A ÷ B",
+          "Capital e tempo → peso capital × tempo"
+        ]
+      },
+      {
+        "titulo": "Escala",
+        "itens": [
+          "Escala = desenho ÷ real, mesma unidade",
+          "Comprimento × n; área × n²",
+          "1:100 → 1 cm = 1 m e 1 cm² = 1 m²"
+        ]
+      },
+      {
+        "titulo": "Razões com nome e misturas",
+        "itens": [
+          "Velocidade km/h; consumo km/L",
+          "Densidade g/cm³; demográfica hab./km²",
+          "Mistura 5:1 = 6 partes"
+        ]
+      }
+    ]
   }
- ],
- "flashcards": [
-  {
-   "id": "m04-f1",
-   "frente": "\"A razão entre A e B é 3/5.\" Qual número vai em cima?",
-   "verso": "A. Razão entre A e B é A ÷ B, na ordem em que aparecem."
-  },
-  {
-   "id": "m04-f2",
-   "frente": "Razão 3:5 e total 64. Como achar cada parte?",
-   "verso": "Some as partes (8), divida o total (64 ÷ 8 = 8) e multiplique: 24 e 40."
-  },
-  {
-   "id": "m04-f3",
-   "frente": "Razão 7:2 e diferença 45. Quanto vale uma parte?",
-   "verso": "Diferença ÷ (7 − 2) = 45 ÷ 5 = 9. Total = 9 partes × 9 = 81."
-  },
-  {
-   "id": "m04-f4",
-   "frente": "Propriedade fundamental das proporções?",
-   "verso": "Produto dos meios = produto dos extremos: se a/b = c/d, então a·d = b·c."
-  },
-  {
-   "id": "m04-f5",
-   "frente": "Propriedade da soma numa proporção?",
-   "verso": "A soma dos antecedentes está para a soma dos consequentes assim como cada antecedente está para o seu consequente: (a + c)/(b + d) = a/b."
-  },
-  {
-   "id": "m04-f6",
-   "frente": "Razão 2:5; entram 6 no primeiro grupo e a razão vira 1:2. Primeiro passo?",
-   "verso": "Escrever 2k e 5k; depois (2k + 6)/5k = 1/2 e multiplicar em X: 4k + 12 = 5k → k = 12."
-  },
-  {
-   "id": "m04-f7",
-   "frente": "Vendidos para não vendidos é 2 para 3. Que fração do total foi vendida?",
-   "verso": "2/5. São 2 + 3 = 5 partes; a fração 2/3 é parte com parte."
-  },
-  {
-   "id": "m04-f8",
-   "frente": "Grandezas diretamente proporcionais: o que fica constante?",
-   "verso": "A razão entre elas. Se uma dobra, a outra dobra."
-  },
-  {
-   "id": "m04-f9",
-   "frente": "Grandezas inversamente proporcionais: o que fica constante?",
-   "verso": "O produto entre elas. Se uma dobra, a outra cai à metade."
-  },
-  {
-   "id": "m04-f10",
-   "frente": "Como dividir inversamente proporcional a 2, 3 e 6?",
-   "verso": "Inverta (½, 1/3, 1/6), multiplique pelo MMC 6 (3, 2, 1) e divida direto nessas partes."
-  },
-  {
-   "id": "m04-f11",
-   "frente": "Divisão direta a A e inversa a B: qual o peso de cada um?",
-   "verso": "A ÷ B. Ex.: direta a 6 e 4, inversa a 2 e 1 → pesos 3 e 4."
-  },
-  {
-   "id": "m04-f12",
-   "frente": "Regra de sociedade \"proporcional ao capital e ao tempo\": qual o peso de cada sócio?",
-   "verso": "Capital × tempo. Ex.: 4 mil por 6 meses (24) contra 6 mil por 2 meses (12): razão 2 para 1."
-  },
-  {
-   "id": "m04-f13",
-   "frente": "Escala 1:n: como passar comprimento e área do desenho para o real?",
-   "verso": "Comprimento × n; área × n². Na 1:100, 1 cm vale 1 m e 1 cm² vale 10.000 cm² = 1 m²."
-  },
-  {
-   "id": "m04-f14",
-   "frente": "Velocidade média, consumo médio e densidade: qual a conta de cada?",
-   "verso": "Velocidade = distância ÷ tempo (km/h); consumo = distância ÷ combustível (km/L); densidade = massa ÷ volume (g/cm³)."
-  }
- ],
- "questoes": [
-  {
-   "id": "m04-q1",
-   "sub": "razão com total",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "Em uma equipe de obra, para cada 3 pedreiros há 5 serventes. Se a equipe tem 64 trabalhadores ao todo, o número de serventes supera o número de pedreiros em",
-   "alternativas": [
-    "8",
-    "16",
-    "24",
-    "32",
-    "40"
-   ],
-   "correta": 1,
-   "explicacao": "Método das partes.<br>1) A razão 3 para 5 divide a equipe em 3 + 5 = 8 partes iguais.<br>2) Cada parte vale 64 ÷ 8 = 8 trabalhadores.<br>3) Pedreiros: 3 × 8 = 24; serventes: 5 × 8 = 40.<br>4) Diferença: 40 − 24 = 16 (ou, direto, 5 − 3 = 2 partes = 2 × 8 = 16).<br>Distratores: 8 é o tamanho de uma parte (parou no valor intermediário); 24 e 40 são o número de pedreiros e o de serventes (respondeu a outra grandeza, e não a diferença pedida); 32 é a metade do total, como se a equipe fosse dividida meio a meio, ignorando a razão."
-  },
-  {
-   "id": "m04-q2",
-   "sub": "razão entre grandezas de mesma espécie",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "Uma viga mede 4,5 m de comprimento e um pilar mede 90 cm de altura. A razão entre o comprimento da viga e a altura do pilar é",
-   "alternativas": [
-    "1/20",
-    "1/5",
-    "5",
-    "20",
-    "50"
-   ],
-   "correta": 2,
-   "explicacao": "Razão entre grandezas da mesma espécie exige a mesma unidade antes de dividir.<br>1) Converta: 4,5 m = 450 cm.<br>2) Razão viga/pilar = 450 ÷ 90 = 5 (sem unidade).<br>Distratores: 1/20 vem de dividir 4,5 por 90 sem converter metros em centímetros; 1/5 é a razão invertida (pilar sobre viga) — \"razão entre A e B\" é sempre A ÷ B, nessa ordem; 20 é a razão invertida e ainda sem conversão (90 ÷ 4,5); 50 aparece quando se converte 4,5 m como se 1 m tivesse 1.000 cm (4.500 ÷ 90)."
-  },
-  {
-   "id": "m04-q3",
-   "sub": "velocidade média",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Um caminhão levou entulho de uma obra até um aterro distante 120 km, gastando 1 hora e 20 minutos no percurso. A velocidade média do caminhão nesse trajeto foi de",
-   "alternativas": [
-    "80 km/h",
-    "100 km/h",
-    "90 km/h",
-    "120 km/h",
-    "60 km/h"
-   ],
-   "correta": 2,
-   "explicacao": "Velocidade média = distância ÷ tempo, com o tempo em horas.<br>1) 20 minutos = 20/60 h = 1/3 h. Logo, 1 h 20 min = 4/3 h.<br>2) v = 120 ÷ 4/3 = 120 × 3/4 = 90 km/h.<br>Conferência: em 1 h o caminhão faz 90 km; em 20 min (1/3 h), mais 30 km; total 120 km.<br>Distratores: 100 km/h vem de escrever 1 h 20 min como 1,2 h (erro clássico: minutos não são décimos de hora); 120 km/h ignora os 20 minutos; 80 km/h corresponde a 1,5 h (leu 1 h 30 min); 60 km/h arredonda o tempo para 2 h."
-  },
-  {
-   "id": "m04-q4",
-   "sub": "consumo médio",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Um carro da prefeitura percorreu 360 km consumindo 30 litros de combustível. Mantido o mesmo consumo médio, para percorrer 540 km esse carro precisará de",
-   "alternativas": [
-    "12 litros",
-    "18 litros",
-    "20 litros",
-    "45 litros",
-    "54 litros"
-   ],
-   "correta": 3,
-   "explicacao": "Consumo médio = distância ÷ combustível.<br>1) Consumo: 360 ÷ 30 = 12 km por litro.<br>2) Combustível para 540 km: 540 ÷ 12 = 45 litros.<br>Atalho: 540 é 1,5 vez 360, e distância e combustível são diretamente proporcionais; então 1,5 × 30 = 45 litros.<br>Distratores: 12 é o consumo médio (km/L), valor intermediário e com outra unidade; 18 vem de dividir 540 pelos 30 litros (operação trocada); 20 litros é o resultado de tratar as grandezas como inversamente proporcionais (360 × 30 ÷ 540); 54 litros supõe, sem base no enunciado, um consumo de 10 km/L."
-  },
-  {
-   "id": "m04-q5",
-   "sub": "densidade de um material",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Um bloco maciço de concreto, com volume de 0,5 m³, tem massa de 1.200 kg. Uma peça do mesmo concreto, com volume de 0,2 m³, terá massa de",
-   "alternativas": [
-    "240 kg",
-    "480 kg",
-    "600 kg",
-    "2.400 kg",
-    "6.000 kg"
-   ],
-   "correta": 1,
-   "explicacao": "Densidade = massa ÷ volume, e ela é a mesma para todo o concreto.<br>1) Densidade: 1.200 ÷ 0,5 = 2.400 kg/m³.<br>2) Massa da peça: 2.400 × 0,2 = 480 kg.<br>Atalho: 0,2 é 2/5 de 0,5; então a massa é 2/5 de 1.200 = 480 kg.<br>Distratores: 2.400 kg é a densidade (valor intermediário, cuja unidade é kg/m³, e não kg); 6.000 kg vem de dividir 1.200 por 0,2 (confundiu o volume da peça com o do bloco); 600 kg é a metade de 1.200, como se a peça tivesse metade do volume; 240 kg vem de multiplicar 1.200 por 0,2, esquecendo de dividir pelo volume do bloco."
-  },
-  {
-   "id": "m04-q6",
-   "sub": "densidade demográfica",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "O bairro A tem 6.000 moradores em 2 km², e o bairro B tem 9.000 moradores em 4 km². A razão entre a densidade demográfica do bairro A e a do bairro B é",
-   "alternativas": [
-    "1/2",
-    "2/3",
-    "3/4",
-    "4/3",
-    "3/2"
-   ],
-   "correta": 3,
-   "explicacao": "Densidade demográfica = habitantes ÷ área.<br>1) Bairro A: 6.000 ÷ 2 = 3.000 hab./km².<br>2) Bairro B: 9.000 ÷ 4 = 2.250 hab./km².<br>3) Razão A/B = 3.000/2.250; dividindo os dois por 750: 4/3.<br>Interpretação: o bairro A é mais adensado, por isso a razão é maior que 1.<br>Distratores: 2/3 é a razão entre as populações (comparou só habitantes); 3/2 é essa razão invertida; 1/2 é a razão entre as áreas (comparou só a área); 3/4 é a resposta certa invertida (B sobre A), erro de ordem — \"razão entre A e B\" é A ÷ B."
-  },
-  {
-   "id": "m04-q7",
-   "sub": "escala (comprimento)",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "Em uma planta baixa desenhada na escala 1:50, uma parede aparece com 12 cm de comprimento. O comprimento real dessa parede é",
-   "alternativas": [
-    "6 m",
-    "0,24 m",
-    "0,6 m",
-    "60 m",
-    "600 m"
-   ],
-   "correta": 0,
-   "explicacao": "Escala 1:50 significa que 1 cm no desenho vale 50 cm na realidade.<br>1) Real = 12 × 50 = 600 cm.<br>2) Converta: 600 cm ÷ 100 = 6 m.<br>Conferência: uma parede de 6 m é plausível em uma residência.<br>Distratores: 0,24 m vem de dividir 12 por 50 (fez o caminho do real para o desenho); 0,6 m e 60 m são erros de conversão de 600 cm (dividir por 1.000 ou por 10, em vez de 100); 600 m esquece a conversão e troca a unidade de centímetros por metros."
-  },
-  {
-   "id": "m04-q8",
-   "sub": "proporção e propriedade fundamental",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Em uma obra, a razão entre sacos de cimento e latas de areia da argamassa deve ser mantida. Se para 4 sacos de cimento são usadas 18 latas de areia, para 10 sacos de cimento devem ser usadas",
-   "alternativas": [
-    "24 latas",
-    "7,2 latas",
-    "45 latas",
-    "72 latas",
-    "180 latas"
-   ],
-   "correta": 2,
-   "explicacao": "Se a razão é mantida, vale a proporção 4/18 = 10/x.<br>1) Propriedade fundamental (produto dos extremos = produto dos meios): 4 · x = 18 · 10 = 180.<br>2) x = 180 ÷ 4 = 45 latas.<br>Conferência: 10 sacos são 2,5 vezes 4 sacos; 2,5 × 18 = 45.<br>Distratores: 24 latas é o erro aditivo (10 − 4 = 6 sacos a mais, então 18 + 6 latas), que não mantém a razão; 7,2 latas trata as grandezas como inversamente proporcionais (4 × 18 ÷ 10); 72 é o produto 4 × 18, sem sentido no problema; 180 é o produto dos meios, esquecendo a última divisão por 4."
-  },
-  {
-   "id": "m04-q9",
-   "sub": "razão com diferença",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Em um terreno, a razão entre a área construída e a área livre é de 7 para 2. Sabendo que a área construída supera a área livre em 450 m², a área total do terreno é de",
-   "alternativas": [
-    "180 m²",
-    "630 m²",
-    "810 m²",
-    "1.080 m²",
-    "2.025 m²"
-   ],
-   "correta": 2,
-   "explicacao": "Método das partes com a diferença.<br>1) Construída = 7 partes; livre = 2 partes. A diferença corresponde a 7 − 2 = 5 partes.<br>2) Uma parte = 450 ÷ 5 = 90 m².<br>3) Total = 7 + 2 = 9 partes = 9 × 90 = 810 m².<br>Conferência: construída 630 m², livre 180 m²; 630 − 180 = 450.<br>Distratores: 630 m² e 180 m² são a área construída e a área livre (respondeu a uma das partes, e não ao total); 1.080 m² soma a diferença com a área construída; 2.025 m² aparece quando se toma os 450 m² como se fossem a área livre (construída = 450 × 7/2 = 1.575; total = 2.025)."
-  },
-  {
-   "id": "m04-q10",
-   "sub": "razão vendidos/a vender com estoque",
-   "dif": 3,
-   "calc": "mental",
-   "enunciado": "Uma loja de materiais tinha 280 sacos de argamassa. Após algumas vendas, a razão entre sacos vendidos e sacos não vendidos ficou 3:4. Para que o número de sacos vendidos fique igual ao de não vendidos, ainda devem ser vendidos",
-   "alternativas": [
-    "20 sacos",
-    "40 sacos",
-    "120 sacos",
-    "140 sacos",
-    "160 sacos"
-   ],
-   "correta": 0,
-   "explicacao": "1) Vendidos : não vendidos = 3 : 4 → 3 + 4 = 7 partes; uma parte = 280 ÷ 7 = 40 sacos.<br>2) Vendidos: 3 × 40 = 120; não vendidos: 4 × 40 = 160.<br>3) Para ficarem iguais, cada grupo deve ter 280 ÷ 2 = 140 sacos.<br>4) Faltam vender 140 − 120 = 20 sacos (que saem dos 160, deixando 140).<br>Distratores: 40 é a diferença 160 − 120; mas, ao vender um saco, um grupo ganha 1 e o outro perde 1, então basta vender metade da diferença; 40 também é o tamanho de uma parte. 120 e 160 são as quantidades atuais de vendidos e não vendidos; 140 é a quantidade final de cada grupo, e não quanto falta vender."
-  },
-  {
-   "id": "m04-q11",
-   "sub": "razão parte:parte × parte:todo",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "Em um concurso, para cada 2 candidatos aprovados houve 7 reprovados. A fração do total de candidatos que foi aprovada corresponde a",
-   "alternativas": [
-    "2/9",
-    "2/7",
-    "5/9",
-    "7/9",
-    "7/2"
-   ],
-   "correta": 0,
-   "explicacao": "A razão 2 para 7 compara parte com parte (aprovados com reprovados), e não parte com o todo.<br>1) Em cada grupo de 2 + 7 = 9 candidatos, 2 são aprovados.<br>2) Fração de aprovados no total = 2/9.<br>Exemplo: com 90 candidatos, 20 aprovados e 70 reprovados; 20/90 = 2/9.<br>Distratores: 2/7 é a razão aprovados/reprovados, lida como se fosse fração do total (erro mais comum); 7/9 é a fração de reprovados; 7/2 é a razão invertida; 5/9 vem de subtrair 7 − 2 = 5 e usar a diferença no numerador."
-  },
-  {
-   "id": "m04-q12",
-   "sub": "grandezas inversamente proporcionais",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Uma equipe de 6 pedreiros, todos com o mesmo ritmo, conclui a alvenaria de um galpão em 12 dias. Mantido o ritmo de cada um, uma equipe de 8 pedreiros concluiria o mesmo serviço em",
-   "alternativas": [
-    "8 dias",
-    "9 dias",
-    "10 dias",
-    "14 dias",
-    "16 dias"
-   ],
-   "correta": 1,
-   "explicacao": "Mais pedreiros → menos dias: as grandezas são inversamente proporcionais, e o produto (pedreiros × dias) é constante.<br>1) Serviço total: 6 × 12 = 72 pedreiro-dias.<br>2) Com 8 pedreiros: 72 ÷ 8 = 9 dias.<br>Conferência: 8 × 9 = 72.<br>Distratores: 16 dias trata as grandezas como diretamente proporcionais (12 × 8 ÷ 6), aumentando o prazo com mais gente; 10 dias é o raciocínio aditivo (2 pedreiros a mais, 2 dias a menos); 14 dias soma em vez de subtrair; 8 dias confunde o prazo com o número de pedreiros da nova equipe."
-  },
-  {
-   "id": "m04-q13",
-   "sub": "identificar grandezas direta e inversamente proporcionais",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "Assinale a alternativa que apresenta duas grandezas inversamente proporcionais.",
-   "alternativas": [
-    "Massa de cimento comprada e valor pago, com preço fixo por quilograma",
-    "Medida na planta e medida real, com a escala fixa",
-    "Distância percorrida e tempo gasto, com velocidade constante",
-    "Volume despejado e tempo de enchimento, com vazão constante",
-    "Velocidade média e tempo de viagem, em um trajeto de distância fixa"
-   ],
-   "correta": 4,
-   "explicacao": "Duas grandezas são inversamente proporcionais quando o produto entre elas é constante: se uma dobra, a outra cai à metade. Diretamente proporcionais têm a razão constante: se uma dobra, a outra dobra.<br>• Velocidade × tempo = distância. Com a distância fixa, o produto é constante: dobrar a velocidade reduz o tempo à metade. É inversa.<br>• Cimento e valor pago: valor ÷ massa = preço fixo → direta.<br>• Planta e real: real ÷ planta = fator da escala → direta.<br>• Distância e tempo com velocidade constante: distância ÷ tempo = velocidade → direta.<br>• Volume e tempo com vazão constante: volume ÷ tempo = vazão → direta.<br>Dica: pergunte-se \"se uma dobra, a outra dobra ou cai à metade?\"."
-  },
-  {
-   "id": "m04-q14",
-   "sub": "divisão diretamente proporcional",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Uma prefeitura dividiu um bônus de R$ 7.200,00 entre três servidores, em partes diretamente proporcionais aos anos de serviço de cada um: 3, 4 e 5 anos. A diferença entre o maior e o menor valor recebido foi de",
-   "alternativas": [
-    "R$ 600,00",
-    "R$ 1.200,00",
-    "R$ 1.800,00",
-    "R$ 2.400,00",
-    "R$ 3.000,00"
-   ],
-   "correta": 1,
-   "explicacao": "Divisão diretamente proporcional: cada um recebe uma quantidade de \"partes\" igual ao seu peso.<br>1) Soma dos pesos: 3 + 4 + 5 = 12 partes.<br>2) Valor de uma parte: 7.200 ÷ 12 = 600.<br>3) Valores: 3 × 600 = 1.800; 4 × 600 = 2.400; 5 × 600 = 3.000.<br>4) Diferença entre maior e menor: 3.000 − 1.800 = 1.200 (ou 5 − 3 = 2 partes × 600).<br>Distratores: R$ 600,00 é o valor de uma parte (parou no intermediário); R$ 1.800,00 e R$ 3.000,00 são o menor e o maior valor (respondeu a uma das partes, não à diferença); R$ 2.400,00 é o valor do servidor com 4 anos, que coincide com a divisão em partes iguais (7.200 ÷ 3)."
-  },
-  {
-   "id": "m04-q15",
-   "sub": "divisão proporcional com peso disfarçado",
-   "dif": 3,
-   "calc": "papel",
-   "enunciado": "Um valor de R$ 8.400,00 será dividido entre três técnicos, em partes diretamente proporcionais às horas extras que fizeram no mês. Ana fez 12 horas extras, Bruno fez 4 horas a mais que Ana, e Carla fez um número de horas igual à média das horas de Ana e de Bruno. Bruno receberá",
-   "alternativas": [
-    "R$ 1.400,00",
-    "R$ 2.400,00",
-    "R$ 2.800,00",
-    "R$ 3.200,00",
-    "R$ 4.800,00"
-   ],
-   "correta": 3,
-   "explicacao": "Antes de dividir, calcule os pesos que vieram disfarçados.<br>1) Ana: 12 h. Bruno: 12 + 4 = 16 h. Carla: média de 12 e 16 = (12 + 16) ÷ 2 = 14 h.<br>2) Soma dos pesos: 12 + 16 + 14 = 42.<br>3) Valor por hora: 8.400 ÷ 42 = 200.<br>4) Bruno: 16 × 200 = R$ 3.200,00. (Ana: 2.400; Carla: 2.800; soma 8.400.)<br>Distratores: R$ 1.400,00 usa \"4 horas\" como as horas de Bruno (pesos 12, 4 e 8 → 350 por hora → 4 × 350); R$ 2.400,00 soma as horas de Ana e Bruno para Carla em vez de tirar a média (pesos 12, 16 e 28 → 150 por hora → 16 × 150); R$ 2.800,00 é a divisão em partes iguais (e também o valor de Carla); R$ 4.800,00 esquece Carla e divide só entre dois (8.400 ÷ 28 = 300; 16 × 300)."
-  },
-  {
-   "id": "m04-q16",
-   "sub": "razão com diferença (aplicação em área)",
-   "dif": 3,
-   "calc": "mental",
-   "enunciado": "Em um lote retangular, a razão entre o comprimento e a largura é de 5 para 3, e o comprimento tem 12 m a mais que a largura. A área desse lote é de",
-   "alternativas": [
-    "540 m²",
-    "96 m²",
-    "324 m²",
-    "900 m²",
-    "2.160 m²"
-   ],
-   "correta": 0,
-   "explicacao": "1) Comprimento = 5 partes; largura = 3 partes. A diferença de 12 m corresponde a 5 − 3 = 2 partes.<br>2) Uma parte = 12 ÷ 2 = 6 m.<br>3) Comprimento = 5 × 6 = 30 m; largura = 3 × 6 = 18 m.<br>4) Área = 30 × 18 = 540 m².<br>Conferência: 30 − 18 = 12 e 30/18 = 5/3.<br>Distratores: 2.160 m² usa os 12 m como se fossem uma parte (60 m por 36 m); 900 m² e 324 m² elevam ao quadrado só o comprimento (30²) ou só a largura (18²), como se o lote fosse quadrado; 96 é o perímetro (2 × 30 + 2 × 18 = 96 m), outra grandeza."
-  },
-  {
-   "id": "m04-q17",
-   "sub": "razão alterada por transferência",
-   "dif": 3,
-   "calc": "papel",
-   "enunciado": "Os almoxarifados A e B de uma prefeitura guardavam caixas de material na razão de 3 para 5, nessa ordem. Foram transferidas 20 caixas de B para A e, com isso, a razão entre o número de caixas de A e o de B passou a ser de 7 para 9. O total de caixas nos dois almoxarifados é",
-   "alternativas": [
-    "40",
-    "140",
-    "180",
-    "200",
-    "320"
-   ],
-   "correta": 4,
-   "explicacao": "Numa transferência, o total não muda; só se mexe em quem deu e em quem recebeu.<br>1) Antes: A = 3k e B = 5k.<br>2) Depois: A = 3k + 20 e B = 5k − 20.<br>3) Nova razão: (3k + 20)/(5k − 20) = 7/9. Multiplicando em cruz: 9(3k + 20) = 7(5k − 20) → 27k + 180 = 35k − 140 → 8k = 320 → k = 40.<br>4) Total = 3k + 5k = 8k = 320 caixas.<br>Conferência: antes 120 e 200; depois 140 e 180; 140/180 = 7/9.<br>Distratores: 40 é o valor de k (parou no intermediário); 140 e 180 são as quantidades de A e de B depois da transferência; 200 é a quantidade inicial de B."
-  },
-  {
-   "id": "m04-q18",
-   "sub": "razão alterada por entrada e saída",
-   "dif": 3,
-   "calc": "mental",
-   "enunciado": "Em uma turma de capacitação, a razão entre homens e mulheres era de 4 para 3. Saíram 2 homens e entraram 6 mulheres, e a turma passou a ter o mesmo número de homens e de mulheres. O número inicial de alunos da turma era",
-   "alternativas": [
-    "8",
-    "24",
-    "32",
-    "56",
-    "60"
-   ],
-   "correta": 3,
-   "explicacao": "1) Antes: homens = 4k; mulheres = 3k.<br>2) Depois: homens = 4k − 2; mulheres = 3k + 6.<br>3) Ficaram iguais: 4k − 2 = 3k + 6 → k = 8.<br>4) Total inicial = 4k + 3k = 7k = 7 × 8 = 56 alunos.<br>Conferência: antes, 32 homens e 24 mulheres (32/24 = 4/3); depois, 30 homens e 30 mulheres.<br>Distratores: 8 é o valor de k; 32 e 24 são os números iniciais de homens e de mulheres (responderam a uma parte, não ao total); 60 é o total depois das mudanças (56 − 2 + 6), e o enunciado pede o total inicial."
-  },
-  {
-   "id": "m04-q19",
-   "sub": "razão com conversão de unidades (rótulo)",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Segundo o rótulo, um saco de 25 kg de argamassa contém 20% de cimento, em massa, e 250 g de aditivo. A razão entre a massa de aditivo e a massa de cimento desse saco é",
-   "alternativas": [
-    "1/100",
-    "1/2",
-    "20",
-    "50",
-    "1/20"
-   ],
-   "correta": 4,
-   "explicacao": "Antes de dividir, as duas massas precisam estar na mesma unidade.<br>1) Cimento: 20% de 25 kg = 5 kg = 5.000 g.<br>2) Razão aditivo/cimento = 250/5.000 = 1/20.<br>Distratores: 1/100 compara o aditivo com o saco inteiro (250/25.000), e não com o cimento; 1/2 vem de converter 5 kg em 500 g (erro de conversão: 1 kg = 1.000 g); 50 divide 250 por 5 sem converter quilogramas em gramas; 20 é a razão invertida (cimento sobre aditivo) — a ordem da razão segue a ordem do enunciado."
-  },
-  {
-   "id": "m04-q20",
-   "sub": "divisão proporcional com uma parte conhecida",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Um prêmio foi dividido entre três equipes de manutenção, em partes diretamente proporcionais ao número de integrantes de cada uma: 5, 7 e 8. A equipe com 7 integrantes recebeu R$ 2.100,00. O valor total do prêmio era de",
-   "alternativas": [
-    "R$ 300,00",
-    "R$ 1.500,00",
-    "R$ 2.400,00",
-    "R$ 6.300,00",
-    "R$ 6.000,00"
-   ],
-   "correta": 4,
-   "explicacao": "Quando o valor de uma das partes é dado, descubra primeiro quanto vale cada \"parte\".<br>1) A equipe de 7 integrantes tem 7 partes: uma parte = 2.100 ÷ 7 = 300.<br>2) Total de partes: 5 + 7 + 8 = 20.<br>3) Prêmio total: 20 × 300 = R$ 6.000,00.<br>Conferência: 1.500 + 2.100 + 2.400 = 6.000.<br>Distratores: R$ 300,00 é o valor de uma parte (por integrante); R$ 1.500,00 e R$ 2.400,00 são os valores das equipes de 5 e de 8 integrantes; R$ 6.300,00 supõe que as três equipes receberam o mesmo valor (3 × 2.100), ignorando a proporcionalidade."
-  },
-  {
-   "id": "m04-q21",
-   "sub": "grandezas inversamente proporcionais (dados em lista)",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Num teste da fiscalização, bombas iguais encheram um mesmo reservatório. Com 2 bombas, levaram 30 minutos; com 3, 20 minutos; com 5, 12 minutos. Mantida essa relação entre número de bombas e tempo, com 8 bombas o reservatório ficará cheio em",
-   "alternativas": [
-    "7 min 50 s",
-    "7 min 30 s",
-    "7 min 05 s",
-    "9 min",
-    "19 min 12 s"
-   ],
-   "correta": 1,
-   "explicacao": "1) Teste a relação: 2 × 30 = 60; 3 × 20 = 60; 5 × 12 = 60. O produto é constante, então bombas e tempo são grandezas <b>inversamente proporcionais</b> (dobra uma, a outra cai à metade).<br>2) Com 8 bombas: 8 × t = 60 → t = 7,5 min.<br>3) 0,5 min = 30 s → 7 min 30 s.<br>Distratores: 7 min 50 s e 7 min 05 s leem o decimal 7,5 como se fosse minutos e segundos (pegadinha clássica: 0,5 min é meio minuto, 30 s); 19 min 12 s trata as grandezas como diretamente proporcionais (12 × 8/5 = 19,2 min), o que faria mais bombas demorarem mais; 9 min supõe que cada bomba extra tira 1 minuto, uma queda linear que a tabela não confirma."
-  },
-  {
-   "id": "m04-q22",
-   "sub": "razão especial: velocidade média",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "Uma viatura da fiscalização de obras percorreu 45 km entre duas vistorias em 36 minutos. A velocidade média da viatura nesse trecho foi de",
-   "alternativas": [
-    "125 km/h",
-    "48 km/h",
-    "1,25 km/h",
-    "75 km/h",
-    "90 km/h"
-   ],
-   "correta": 3,
-   "explicacao": "Velocidade média é uma razão entre grandezas de espécies diferentes: distância ÷ tempo, com o tempo em horas para dar km/h.<br>1) 36 min = 36/60 h = 0,6 h.<br>2) v = 45 ÷ 0,6 = 75 km/h. Conferência: em 1 h (60 min) a viatura faria 45 × 60/36 = 75 km.<br>Distratores: 125 km/h escreve 36 min como 0,36 h (minuto não é centésimo de hora); 1,25 km/h divide 45 por 36 e chama o resultado de km/h, mas isso é km por minuto; 48 km/h inverte a regra de três (36 × 60/45); 90 km/h arredonda 36 min para meia hora."
-  },
-  {
-   "id": "m04-q23",
-   "sub": "escala em mapa (comprimento)",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Em um mapa de Guaratinguetá na escala 1:30.000, a Secretaria de Obras precisa marcar o traçado de uma nova adutora que, na realidade, terá 4,5 km em linha reta. No mapa, esse traçado deve medir",
-   "alternativas": [
-    "15 cm",
-    "1,5 cm",
-    "150 cm",
-    "13,5 cm",
-    "0,15 cm"
-   ],
-   "correta": 0,
-   "explicacao": "Escala 1:30.000 significa que 1 cm no mapa vale 30.000 cm na realidade (mesma unidade nos dois lados).<br>1) Converta a medida real para centímetros: 4,5 km = 4.500 m = 450.000 cm.<br>2) Medida no mapa = real ÷ 30.000 = 450.000 ÷ 30.000 = 15 cm.<br>Atalho: 30.000 cm = 300 m; 4.500 m ÷ 300 m = 15.<br>Distratores: 1,5 cm e 150 cm surgem de converter km para cm com um zero a menos ou a mais (45.000 ou 4.500.000 cm); 0,15 cm erra por dois zeros; 13,5 cm multiplica 4,5 por 3, como se a escala fosse aplicada sobre o número sem converter unidade."
-  },
-  {
-   "id": "m04-q24",
-   "sub": "escala em planta (área)",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Na planta de um terreno destinado a uma praça pública, desenhada na escala 1:500, o terreno ocupa uma área de 24 cm². A área real desse terreno é de",
-   "alternativas": [
-    "1,2 m²",
-    "120 m²",
-    "6.000 m²",
-    "60 m²",
-    "600 m²"
-   ],
-   "correta": 4,
-   "explicacao": "Em escala, comprimentos são multiplicados por n, mas áreas são multiplicadas por n² (cada área tem duas dimensões).<br>1) n = 500 → n² = 250.000.<br>2) Área real = 24 × 250.000 = 6.000.000 cm².<br>3) 1 m² = 10.000 cm² → 6.000.000 ÷ 10.000 = 600 m².<br>Distratores: 1,2 m² multiplica só por 500 (esquece o quadrado) e converte certo; 120 m² multiplica só por 500 e ainda divide por 100 na conversão; 6.000 m² usa o fator certo mas converte cm² para m² dividindo por 1.000; 60 m² divide por 100.000. Conferência por lados: um retângulo de 6 cm × 4 cm vira 30 m × 20 m = 600 m²."
-  },
-  {
-   "id": "m04-q25",
-   "sub": "razão especial: densidade",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "No recebimento de materiais de uma obra pública, uma barra maciça de aço com volume de 0,05 m³ foi pesada e registrou 390 kg. A densidade do aço dessa barra, em g/cm³, é",
-   "alternativas": [
-    "780",
-    "7.800",
-    "7,8",
-    "0,0078",
-    "78"
-   ],
-   "correta": 2,
-   "explicacao": "Densidade = massa ÷ volume. Para obter g/cm³, as duas grandezas precisam estar em gramas e centímetros cúbicos.<br>1) Massa: 390 kg = 390.000 g.<br>2) Volume: 1 m³ = 100 cm × 100 cm × 100 cm = 1.000.000 cm³ → 0,05 m³ = 50.000 cm³.<br>3) d = 390.000 ÷ 50.000 = 7,8 g/cm³ (valor típico do aço).<br>Distratores: 7.800 é o mesmo valor em kg/m³ (390 ÷ 0,05), lido como se fosse g/cm³, ou o resultado de usar 1 m³ = 1.000 cm³; 780 usa o fator de área (10.000) no lugar do de volume; 78 usa 100.000; 0,0078 esquece de converter os quilogramas em gramas."
-  },
-  {
-   "id": "m04-q26",
-   "sub": "divisão inversamente proporcional",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Um lote de 1.360 m de tubos será repartido entre três frentes de obra em partes inversamente proporcionais às distâncias de cada uma ao depósito: 2 km, 5 km e 10 km. A frente mais próxima receberá, a mais que a frente mais distante,",
-   "alternativas": [
-    "640 m",
-    "850 m",
-    "170 m",
-    "680 m",
-    "510 m"
-   ],
-   "correta": 3,
-   "explicacao": "Inversamente proporcional a 2, 5 e 10 = diretamente proporcional a 1/2, 1/5 e 1/10.<br>1) Multiplique pelo MMC (10): pesos 5, 2 e 1. Soma = 8 partes.<br>2) Uma parte = 1.360 ÷ 8 = 170 m.<br>3) Partes: 2 km → 5 × 170 = 850 m; 5 km → 340 m; 10 km → 170 m (quem está mais perto recebe mais).<br>4) Diferença pedida: 850 − 170 = 680 m.<br>Distratores: 640 m trata a divisão como direta (pesos 2, 5, 10: uma parte = 80; 800 − 160); 850 m é a parte da frente mais próxima, não a diferença; 170 m é o tamanho de uma parte (valor intermediário); 510 m compara a mais próxima com a intermediária (850 − 340)."
-  },
-  {
-   "id": "m04-q27",
-   "sub": "divisão mista (direta e inversa)",
-   "dif": 3,
-   "calc": "papel",
-   "enunciado": "Uma prefeitura dividiu uma gratificação de R$ 7.980,00 entre três fiscais em partes diretamente proporcionais ao número de vistorias realizadas no mês e inversamente proporcionais ao número de faltas. O fiscal A fez 12 vistorias e teve 2 faltas; o fiscal B fez 15 vistorias e teve 3 faltas; o fiscal C fez 8 vistorias e teve 1 falta. O fiscal que realizou o maior número de vistorias recebeu",
-   "alternativas": [
-    "R$ 2.100,00",
-    "R$ 3.420,00",
-    "R$ 3.360,00",
-    "R$ 2.520,00",
-    "R$ 420,00"
-   ],
-   "correta": 0,
-   "explicacao": "Na divisão mista, direta a uma grandeza e inversa a outra, o peso de cada um é (vistorias ÷ faltas).<br>1) Pesos: A = 12 ÷ 2 = 6; B = 15 ÷ 3 = 5; C = 8 ÷ 1 = 8. Soma = 19.<br>2) Uma parte = 7.980 ÷ 19 = 420.<br>3) A = 2.520; B = 2.100; C = 3.360 (soma 7.980, confere).<br>4) Quem fez mais vistorias foi B (15), e B recebeu R$ 2.100,00, a menor parte, porque teve mais faltas.<br>Distratores: R$ 3.420,00 divide só pelas vistorias (12 + 15 + 8 = 35; 7.980 ÷ 35 = 228; 228 × 15), esquecendo as faltas; R$ 3.360,00 é a maior parte (a de C), para quem confunde \"mais vistorias\" com \"recebeu mais\"; R$ 2.520,00 é a parte de A; R$ 420,00 é o valor de uma parte."
-  },
-  {
-   "id": "m04-q28",
-   "sub": "regra de sociedade",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "Duas empreiteiras formaram um consórcio para uma obra municipal: uma entrou com R$ 40 mil e a outra com R$ 60 mil. O lucro de R$ 25 mil foi dividido proporcionalmente ao capital de cada uma. A empreiteira de maior capital recebeu, a mais que a outra,",
-   "alternativas": [
-    "R$ 15 mil",
-    "R$ 10 mil",
-    "R$ 5 mil",
-    "R$ 20 mil",
-    "R$ 2,5 mil"
-   ],
-   "correta": 2,
-   "explicacao": "Regra de sociedade: o lucro é dividido em partes diretamente proporcionais ao capital investido.<br>1) Capitais 40 e 60 mil → razão 2 : 3 → 5 partes.<br>2) Uma parte = 25 ÷ 5 = 5 mil.<br>3) Menor capital: 2 × 5 = 10 mil; maior capital: 3 × 5 = 15 mil.<br>4) Diferença pedida: 15 − 10 = R$ 5 mil.<br>Distratores: R$ 15 mil e R$ 10 mil são as partes de cada empreiteira, e não a diferença (a banca quase nunca pede a incógnita crua); R$ 20 mil é a diferença entre os capitais investidos, não entre os lucros; R$ 2,5 mil é o valor de uma parte quando se usa a razão 4 : 6 sem simplificar (25 ÷ 10), um valor intermediário."
-  },
-  {
-   "id": "m04-q29",
-   "sub": "regra de sociedade com capital e tempo",
-   "dif": 3,
-   "calc": "papel",
-   "enunciado": "Dois sócios montaram uma empresa para prestar serviços de manutenção predial a uma prefeitura. Marta aplicou R$ 30 mil desde o início; Rui aplicou R$ 40 mil, mas entrou na sociedade 3 meses depois do início. Ao fim de 8 meses de atividade, o lucro de R$ 30.800,00 foi dividido em partes proporcionais ao capital e ao tempo de permanência de cada sócio. Rui recebeu",
-   "alternativas": [
-    "R$ 17.600,00",
-    "R$ 16.800,00",
-    "R$ 15.400,00",
-    "R$ 2.800,00",
-    "R$ 14.000,00"
-   ],
-   "correta": 4,
-   "explicacao": "Quando o lucro é proporcional ao capital e ao tempo, o peso de cada sócio é capital × tempo.<br>1) Tempo de Rui: entrou 3 meses depois, então ficou 8 − 3 = 5 meses.<br>2) Pesos (em mil × mês): Marta = 30 × 8 = 240; Rui = 40 × 5 = 200. Simplificando por 40: 6 e 5 → 11 partes.<br>3) Uma parte = 30.800 ÷ 11 = 2.800.<br>4) Rui = 5 × 2.800 = R$ 14.000,00 (Marta = 16.800; soma 30.800, confere).<br>Distratores: R$ 17.600,00 divide só pelo capital (3 : 4; 30.800 ÷ 7 × 4), ignorando o tempo; R$ 16.800,00 é a parte de Marta; R$ 15.400,00 divide o lucro ao meio; R$ 2.800,00 é o valor de uma parte."
-  },
-  {
-   "id": "m04-q30",
-   "sub": "mistura (razão entre componentes)",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "Na obra de uma escola municipal, a argamassa é preparada na razão de 1 lata de cimento para cada 4 latas de areia. Se o servente já colocou 36 latas de areia na betoneira, a mistura de cimento e areia terá, ao todo,",
-   "alternativas": [
-    "9 latas",
-    "45 latas",
-    "40 latas",
-    "144 latas",
-    "180 latas"
-   ],
-   "correta": 1,
-   "explicacao": "Razão cimento : areia = 1 : 4. O dado é um componente (areia), então primeiro ache o tamanho de uma parte.<br>1) A areia corresponde a 4 partes: uma parte = 36 ÷ 4 = 9 latas.<br>2) Cimento = 1 parte = 9 latas.<br>3) Total = 36 + 9 = 45 latas (ou 5 partes × 9).<br>Distratores: 9 latas é a quantidade de cimento, o valor intermediário, e não o total pedido; 40 latas soma 36 com 4, misturando um número da razão com uma quantidade real; 144 latas multiplica a areia por 4 em vez de dividir (inverte a razão); 180 latas soma 144 com 36, mantendo a razão invertida."
-  },
-  {
-   "id": "m04-q31",
-   "sub": "mistura com ajuste de razão",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Um tambor contém 60 L de impermeabilizante diluído, com produto e água na razão 3 para 1. Para a aplicação numa laje, o fiscal exigiu que produto e água ficassem em quantidades iguais. Quantos litros de água devem ser acrescentados ao tambor?",
-   "alternativas": [
-    "30 L",
-    "15 L",
-    "45 L",
-    "20 L",
-    "60 L"
-   ],
-   "correta": 0,
-   "explicacao": "Só a água muda; o produto fica igual.<br>1) Razão 3 : 1 → 4 partes. Uma parte = 60 ÷ 4 = 15 L.<br>2) Produto = 3 × 15 = 45 L; água = 15 L.<br>3) Quantidades iguais: a água precisa chegar a 45 L. Falta acrescentar 45 − 15 = 30 L.<br>Conferência: 45 L de produto e 45 L de água, razão 1 : 1.<br>Distratores: 15 L é a água que já existe (valor intermediário); 45 L é a quantidade de produto, ou a água final, e não o acréscimo; 20 L divide 60 por 3, lendo a razão 3 : 1 como \"um terço é água\" (confunde parte com parte com parte com todo); 60 L dobra o volume inteiro sem olhar a composição."
-  },
-  {
-   "id": "m04-q32",
-   "sub": "alteração de razão por transferência",
-   "dif": 3,
-   "calc": "papel",
-   "enunciado": "Na Secretaria de Obras de um município, os servidores dos setores de Projetos e de Fiscalização estavam na razão de 5 para 3, nessa ordem. Para reforçar a fiscalização, 6 servidores foram transferidos de Projetos para Fiscalização, e a razão entre os servidores de Projetos e de Fiscalização passou a ser de 7 para 5. Após a transferência, o setor de Fiscalização ficou com",
-   "alternativas": [
-    "54 servidores",
-    "84 servidores",
-    "144 servidores",
-    "60 servidores",
-    "18 servidores"
-   ],
-   "correta": 3,
-   "explicacao": "Na transferência, um setor perde o que o outro ganha; o total não muda.<br>1) Antes: Projetos = 5k; Fiscalização = 3k.<br>2) Depois: Projetos = 5k − 6; Fiscalização = 3k + 6.<br>3) Nova razão: (5k − 6)/(3k + 6) = 7/5. Multiplicando em X: 25k − 30 = 21k + 42 → 4k = 72 → k = 18.<br>4) Fiscalização depois = 3 × 18 + 6 = 60 (Projetos = 84; 84/60 = 7/5, confere).<br>Distratores: 54 é a Fiscalização antes da transferência (esqueceu de somar 6); 84 é o setor de Projetos depois; 144 é o total de servidores; 18 é o valor de k, a parte intermediária."
-  },
-  {
-   "id": "m04-q33",
-   "sub": "alteração de razão por entrada",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Na frota de uma prefeitura, a razão entre veículos leves e pesados era de 3 para 2. Foram comprados 8 veículos pesados, e nenhum leve, e a razão entre leves e pesados passou a ser de 4 para 3. Após a compra, a frota passou a ter, no total,",
-   "alternativas": [
-    "160 veículos",
-    "72 veículos",
-    "96 veículos",
-    "32 veículos",
-    "168 veículos"
-   ],
-   "correta": 4,
-   "explicacao": "Só os pesados mudaram; os leves ficam iguais.<br>1) Antes: leves = 3k; pesados = 2k.<br>2) Depois: leves = 3k; pesados = 2k + 8.<br>3) 3k/(2k + 8) = 4/3 → produto dos meios = produto dos extremos: 9k = 8k + 32 → k = 32.<br>4) Leves = 96; pesados = 64 + 8 = 72. Total depois = 96 + 72 = 168 (96/72 = 4/3, confere).<br>Distratores: 160 é o total antes da compra (esqueceu os 8 novos); 72 é o número de pesados depois; 96 é o número de leves; 32 é o valor de k."
-  },
-  {
-   "id": "m04-q34",
-   "sub": "razão com a diferença",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "No projeto de um galpão municipal, a razão entre o comprimento e a largura é de 7 para 4, e o comprimento excede a largura em 15 m. O perímetro do galpão é de",
-   "alternativas": [
-    "55 m",
-    "110 m",
-    "165 m",
-    "70 m",
-    "140 m"
-   ],
-   "correta": 1,
-   "explicacao": "Use o método das partes com a diferença (propriedade da diferença dos termos da proporção).<br>1) Comprimento = 7k; largura = 4k. A diferença vale 7k − 4k = 3k.<br>2) 3k = 15 → k = 5.<br>3) Comprimento = 35 m; largura = 20 m (35/20 = 7/4, confere).<br>4) Perímetro = 2 × (35 + 20) = 110 m.<br>Distratores: 55 m é só comprimento + largura (esquece que cada lado aparece duas vezes no perímetro); 165 m multiplica 15 por 11 (7 + 4), usando a diferença como se fosse o tamanho de uma parte; 70 m conta só os dois comprimentos; 140 m trata o galpão como quadrado de lado 35 m."
-  },
-  {
-   "id": "m04-q35",
-   "sub": "escala em maquete",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "Na maquete de uma creche municipal, uma parede de 6 m de altura foi representada com 12 cm. Na mesma maquete, o comprimento de uma quadra coberta que mede 40 m deve ser representado com",
-   "alternativas": [
-    "20 cm",
-    "8 cm",
-    "80 cm",
-    "800 cm",
-    "48 cm"
-   ],
-   "correta": 2,
-   "explicacao": "1) Escala = medida na maquete ÷ medida real, na mesma unidade: 12 cm ÷ 600 cm = 1/50. Cada centímetro da maquete vale 50 cm reais.<br>2) Quadra: 40 m = 4.000 cm → 4.000 ÷ 50 = 80 cm.<br>Atalho: 12 cm para 6 m dá 2 cm por metro; 40 m × 2 = 80 cm.<br>Distratores: 20 cm inverte a proporção (40 × 6 ÷ 12), como se objeto maior virasse desenho menor que a parede; 8 cm e 800 cm erram a conversão de metros para centímetros por um zero (dividir por 500 ou por 5); 48 cm multiplica 12 por 4, sem relação com a escala."
-  },
-  {
-   "id": "m04-q36",
-   "sub": "parte com parte × parte com o todo",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Entre os pedidos de alvará de construção analisados pela prefeitura em um mês, a razão entre os aprovados e os reprovados foi de 5 para 3. Em relação ao total de pedidos analisados, os reprovados correspondem a",
-   "alternativas": [
-    "60%",
-    "62,5%",
-    "30%",
-    "40%",
-    "37,5%"
-   ],
-   "correta": 4,
-   "explicacao": "A razão 5 : 3 compara parte com parte (aprovados com reprovados). A pergunta pede parte com o todo.<br>1) Total = 5 + 3 = 8 partes.<br>2) Reprovados = 3 de 8 partes = 3/8.<br>3) 3/8 = 0,375 = 37,5%. Atalho: 1/8 = 12,5%; 3 × 12,5% = 37,5%.<br>Distratores: 60% é 3/5, a razão reprovados : aprovados lida como se fosse fração do total (erro de parte com parte); 62,5% é a fração dos aprovados (5/8); 40% é 1 − 3/5, complemento do erro anterior; 30% transforma o número 3 da razão direto em percentual."
-  },
-  {
-   "id": "m04-q37",
-   "sub": "divisão diretamente proporcional com peso disfarçado",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Um prêmio de R$ 8.400,00 será dividido entre três engenheiros da prefeitura em partes proporcionais ao número de projetos aprovados. Ana aprovou 8 projetos, Bruno aprovou 6, e Carla aprovou a média dos dois. Ana receberá, a mais que Bruno,",
-   "alternativas": [
-    "R$ 800,00",
-    "R$ 1.200,00",
-    "R$ 400,00",
-    "R$ 3.200,00",
-    "R$ 2.800,00"
-   ],
-   "correta": 0,
-   "explicacao": "Primeiro descubra o peso disfarçado; depois divida.<br>1) Carla = média de 8 e 6 = 7.<br>2) Pesos 8, 6 e 7 → 21 partes.<br>3) Uma parte = 8.400 ÷ 21 = 400.<br>4) Ana = 8 × 400 = 3.200; Bruno = 6 × 400 = 2.400; Carla = 2.800.<br>5) Diferença pedida: 3.200 − 2.400 = R$ 800,00 (atalho: 2 partes × 400).<br>Distratores: R$ 1.200,00 esquece Carla e divide entre dois (8.400 ÷ 14 = 600; 2 × 600); R$ 400,00 é o valor de uma parte; R$ 3.200,00 é o que Ana recebe, não a diferença; R$ 2.800,00 é a parte de Carla."
-  },
-  {
-   "id": "m04-q38",
-   "sub": "escala a partir de áreas",
-   "dif": 3,
-   "calc": "papel",
-   "enunciado": "Um terreno retangular de 60 m por 40 m, onde será construída uma unidade básica de saúde, foi desenhado em uma planta e ocupou nela uma área de 96 cm². A escala dessa planta é",
-   "alternativas": [
-    "1:250.000",
-    "1:5.000",
-    "1:500",
-    "1:250",
-    "1:50"
-   ],
-   "correta": 2,
-   "explicacao": "Áreas estão na razão do quadrado da escala: área real = área no desenho × n².<br>1) Área real = 60 × 40 = 2.400 m² = 2.400 × 10.000 cm² = 24.000.000 cm².<br>2) n² = 24.000.000 ÷ 96 = 250.000.<br>3) n = √250.000 = 500 → escala 1:500.<br>Conferência por lados: 60 m = 6.000 cm ÷ 500 = 12 cm; 40 m = 4.000 cm ÷ 500 = 8 cm; 12 × 8 = 96 cm².<br>Distratores: 1:250.000 para na razão entre áreas e esquece a raiz quadrada; 1:50 e 1:5.000 resultam de converter m² para cm² com fator 100 ou 1.000.000, respectivamente (e então extrair a raiz); 1:250 divide 250.000 por 1.000 em vez de tirar a raiz."
-  },
-  {
-   "id": "m04-q39",
-   "sub": "razão feito/a fazer alterada em etapas",
-   "dif": 3,
-   "calc": "papel",
-   "enunciado": "A prefeitura contratou a troca de todas as lâmpadas da iluminação pública de um bairro por lâmpadas LED. Ao fim da primeira semana, a razão entre as lâmpadas já trocadas e as que faltavam trocar era de 1 para 3. Na segunda semana, foram trocadas mais 90 lâmpadas, e a razão entre trocadas e não trocadas passou a ser de 3 para 5. Ao fim da segunda semana, ainda faltavam ser trocadas",
-   "alternativas": [
-    "720 lâmpadas",
-    "450 lâmpadas",
-    "540 lâmpadas",
-    "270 lâmpadas",
-    "180 lâmpadas"
-   ],
-   "correta": 1,
-   "explicacao": "O total de lâmpadas (T) não muda; só a divisão entre trocadas e não trocadas.<br>1) Razão 1 : 3 é parte com parte → trocadas = 1/4 de T.<br>2) Razão 3 : 5 → trocadas = 3/8 de T.<br>3) As 90 lâmpadas da segunda semana são a diferença: 3T/8 − T/4 = T/8 = 90 → T = 720.<br>4) Trocadas ao fim da 2ª semana = 3/8 × 720 = 270; faltam 720 − 270 = 450 (270/450 = 3/5, confere).<br>Distratores: 720 é o total do bairro; 540 é o que faltava ao fim da primeira semana (esqueceu as 90); 270 é o total já trocado, a outra parte; 180 é o que foi trocado na primeira semana."
-  },
-  {
-   "id": "m04-q40",
-   "sub": "razão entre grandezas da mesma espécie",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "Ao fiscalizar uma obra, um engenheiro cronometrou duas etapas: a concretagem de uma laje levou 2 h 40 min, e a montagem das formas de uma escada levou 40 min. A razão entre o tempo da montagem das formas e o tempo da concretagem é",
-   "alternativas": [
-    "4",
-    "1/3",
-    "1",
-    "1/4",
-    "1/6"
-   ],
-   "correta": 3,
-   "explicacao": "Razão entre grandezas da mesma espécie: as duas medidas na mesma unidade, e na ordem pedida (formas ÷ concretagem).<br>1) Concretagem: 2 h 40 min = 120 + 40 = 160 min.<br>2) Razão = 40 ÷ 160 = 1/4.<br>Distratores: 4 inverte a ordem da razão (concretagem ÷ formas); 1/3 converte só as 2 horas (40 ÷ 120) e esquece os 40 minutos; 1 compara apenas os minutos (40 ÷ 40), ignorando as horas; 1/6 lê 2 h 40 min como 240 min, tratando o tempo como número decimal."
-  }
- ],
- "mapa": {
-  "centro": "Razão e proporção",
-  "ramos": [
-   {
-    "titulo": "Método das partes",
-    "itens": [
-     "Razão entre A e B = A ÷ B, nessa ordem",
-     "Total: uma parte = total ÷ soma das partes",
-     "Diferença: uma parte = diferença ÷ (a − b)",
-     "3:5 e 64 → 8 por parte → 24 e 40"
-    ]
-   },
-   {
-    "titulo": "Proporção e razão que muda",
-    "itens": [
-     "a/b = c/d → a·d = b·c (multiplique em X)",
-     "Escreva 2k e 5k; mexa só em quem entrou/saiu",
-     "Transferência: o total não muda",
-     "Parte:parte 2:3 → fração do total 2/5"
-    ]
-   },
-   {
-    "titulo": "Divisão proporcional",
-    "itens": [
-     "Direta: some os pesos, divida, multiplique",
-     "Inversa: inverta, × MMC, divida direto",
-     "Inversa: maior número leva a menor parte",
-     "Peso disfarçado: \"5 horas a mais que…\""
-    ]
-   },
-   {
-    "titulo": "Mista e sociedade",
-    "itens": [
-     "Direta a A e a B → peso A × B",
-     "Direta a A, inversa a B → peso A ÷ B",
-     "Capital e tempo → peso capital × tempo"
-    ]
-   },
-   {
-    "titulo": "Escala",
-    "itens": [
-     "Escala = desenho ÷ real, mesma unidade",
-     "Comprimento × n; área × n²",
-     "1:100 → 1 cm = 1 m e 1 cm² = 1 m²"
-    ]
-   },
-   {
-    "titulo": "Razões com nome e misturas",
-    "itens": [
-     "Velocidade km/h; consumo km/L",
-     "Densidade g/cm³; demográfica hab./km²",
-     "Mistura 5:1 = 6 partes"
-    ]
-   }
-  ]
- }
 }

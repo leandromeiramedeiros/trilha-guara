@@ -1,1159 +1,1159 @@
 {
- "id": "m12",
- "materia": "mat",
- "titulo": "Geometria espacial: volumes",
- "resumo": [
-  "<b>Bloco retangular</b>: V = comprimento × largura × altura, com as três medidas na <b>mesma unidade</b>. Laje de 5 m × 4 m com 10 cm de espessura: 10 cm = 0,1 m, então V = 5 × 4 × 0,1 = 2 m³.",
-  "<b>Cubo</b>: V = a³ = a × a × a (não é 3 × a). Para voltar do volume para a aresta, reconheça os cubos perfeitos: 8, 27, 64, 125, 216 e 1.000 (arestas 2, 3, 4, 5, 6 e 10).",
-  "<b>Volume e capacidade</b>: 1 m³ = 1.000 L; 1 dm³ = 1 L; 1 cm³ = 1 mL. De m³ para litros, multiplique por 1.000; de litros para m³, divida por 1.000.",
-  "<b>Prisma reto e cilindro</b>: V = área da base × altura. Base em triângulo retângulo: cateto × cateto ÷ 2. Cilindro: V = π × r² × altura, com o π informado na prova e r = metade do diâmetro.",
-  "<b>Caminho de volta</b>: altura do nível = volume ÷ área da base; área da base = volume ÷ altura. Antes de dividir, passe os litros para m³ (ou as medidas para dm).",
-  "<b>Encher o reservatório</b>: o que falta = capacidade − o que já tem; tempo = volume que falta ÷ vazão. Com vazão em litros por minuto, o volume vai em litros e o tempo sai em minutos.",
-  "<b>Fração e porcentagem da capacidade</b>: \"está com 3/4\" → multiplique a capacidade por 3/4. No sentido contrário, se 600 L são 30% da capacidade, o total é 600 ÷ 0,3 = 2.000 L.",
-  "<b>Medidas que mudam</b>: multiplique os fatores de cada medida. Dobrar as três medidas multiplica o volume por 8. Comprimento +20% e largura +50%: 1,2 × 1,5 = 1,8, aumento de 80% (não 70%).",
-  "<b>Área das faces do bloco</b>: área lateral = perímetro da base × altura; área total = área lateral + 2 × área da base. Tanque sem tampa: lateral + 1 base.",
-  "<b>Moldes de reserva</b>: objeto totalmente mergulhado → volume do objeto = área da base × subida do nível; quantas caixas cabem → divida medida por medida e multiplique os três resultados; pirâmide e cone = 1/3 de área da base × altura."
- ],
- "normas": [],
- "licoes": [
-  {
-   "id": "m12-l1",
-   "titulo": "Bloco, cubo e litros",
-   "min": 5,
-   "telas": [
+  "id": "m12",
+  "materia": "mat",
+  "titulo": "Geometria espacial: volumes",
+  "resumo": [
+    "<b>Bloco retangular</b>: V = comprimento × largura × altura, com as três medidas na <b>mesma unidade</b>. Laje de 5 m × 4 m com 10 cm de espessura: 10 cm = 0,1 m, então V = 5 × 4 × 0,1 = 2 m³.",
+    "<b>Cubo</b>: V = a³ = a × a × a (não é 3 × a). Para voltar do volume para a aresta, reconheça os cubos perfeitos: 8, 27, 64, 125, 216 e 1.000 (arestas 2, 3, 4, 5, 6 e 10).",
+    "<b>Volume e capacidade</b>: 1 m³ = 1.000 L; 1 dm³ = 1 L; 1 cm³ = 1 mL. De m³ para litros, multiplique por 1.000; de litros para m³, divida por 1.000.",
+    "<b>Prisma reto e cilindro</b>: V = área da base × altura. Base em triângulo retângulo: cateto × cateto ÷ 2. Cilindro: V = π × r² × altura, com o π informado na prova e r = metade do diâmetro.",
+    "<b>Caminho de volta</b>: altura do nível = volume ÷ área da base; área da base = volume ÷ altura. Antes de dividir, passe os litros para m³ (ou as medidas para dm).",
+    "<b>Encher o reservatório</b>: o que falta = capacidade − o que já tem; tempo = volume que falta ÷ vazão. Com vazão em litros por minuto, o volume vai em litros e o tempo sai em minutos.",
+    "<b>Fração e porcentagem da capacidade</b>: \"está com 3/4\" → multiplique a capacidade por 3/4. No sentido contrário, se 600 L são 30% da capacidade, o total é 600 ÷ 0,3 = 2.000 L.",
+    "<b>Medidas que mudam</b>: multiplique os fatores de cada medida. Dobrar as três medidas multiplica o volume por 8. Comprimento +20% e largura +50%: 1,2 × 1,5 = 1,8, aumento de 80% (não 70%).",
+    "<b>Área das faces do bloco</b>: área lateral = perímetro da base × altura; área total = área lateral + 2 × área da base. Tanque sem tampa: lateral + 1 base.",
+    "<b>Moldes de reserva</b>: objeto totalmente mergulhado → volume do objeto = área da base × subida do nível; quantas caixas cabem → divida medida por medida e multiplique os três resultados; pirâmide e cone = 1/3 de área da base × altura."
+  ],
+  "normas": [],
+  "licoes": [
     {
-     "t": "conceito",
-     "titulo": "Laje: quanto concreto pedir?",
-     "html": "<p>Laje de <b>5 m</b> por <b>4 m</b>, com <b>10 cm</b> de espessura. Quem faz 5 × 4 × 10 pede <b>200 m³</b>: cem vezes o necessário.</p><svg viewBox=\"0 0 320 120\"><polygon points=\"55,78 105,42 275,42 225,78\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"55\" y=\"78\" width=\"170\" height=\"14\"/><polyline points=\"55,78 105,42 275,42 225,78\"/><polyline points=\"275,42 275,56 225,92\"/></g><g fill=\"currentColor\" font-size=\"13\"><text x=\"140\" y=\"112\" text-anchor=\"middle\">5 m</text><text x=\"262\" y=\"86\">4 m</text><text x=\"50\" y=\"90\" text-anchor=\"end\">10 cm</text></g></svg><div class=\"formula\">V = comprimento × largura × altura</div><p>As três medidas precisam estar na <b>mesma unidade</b>. Como 10 cm = 0,1 m:</p><p>5 × 4 × 0,1 = <b>2 m³</b>.</p><div class=\"callout\">Volume conta quantos cubos de 1 m de aresta cabem no sólido. Por isso a unidade é m³.</div>",
-     "pontos": [
-      "V = comprimento × largura × altura",
-      "Tudo na <b>mesma unidade</b>: 10 cm = <b>0,1 m</b>",
-      "Laje 5 × 4 × 0,1 = <b>2 m³</b> (não 200 m³)"
-     ]
+      "id": "m12-l1",
+      "titulo": "Bloco, cubo e litros",
+      "min": 5,
+      "telas": [
+        {
+          "t": "conceito",
+          "titulo": "Laje: quanto concreto pedir?",
+          "html": "<p>Laje de <b>5 m</b> por <b>4 m</b>, com <b>10 cm</b> de espessura. Quem faz 5 × 4 × 10 pede <b>200 m³</b>: cem vezes o necessário.</p><svg viewBox=\"0 0 320 120\"><polygon points=\"55,78 105,42 275,42 225,78\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><rect x=\"55\" y=\"78\" width=\"170\" height=\"14\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"55,78 105,42 275,42 225,78\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"275,42 275,56 225,92\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"140\" y=\"112\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">5 m</text><text x=\"262\" y=\"86\" font-size=\"13\" fill=\"currentColor\">4 m</text><text x=\"50\" y=\"90\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"end\">10 cm</text></svg><div class=\"formula\">V = comprimento × largura × altura</div><p>As três medidas precisam estar na <b>mesma unidade</b>. Como 10 cm = 0,1 m:</p><p>5 × 4 × 0,1 = <b>2 m³</b>.</p><div class=\"callout\">Volume conta quantos cubos de 1 m de aresta cabem no sólido. Por isso a unidade é m³.</div>",
+          "pontos": [
+            "V = comprimento × largura × altura",
+            "Tudo na <b>mesma unidade</b>: 10 cm = <b>0,1 m</b>",
+            "Laje 5 × 4 × 0,1 = <b>2 m³</b> (não 200 m³)"
+          ]
+        },
+        {
+          "t": "conceito",
+          "titulo": "Do volume para os litros",
+          "html": "<p>A prova dá as medidas em metros e pede a resposta em <b>litros</b>. Decore a ponte:</p><table><thead><tr><th>volume</th><th>capacidade</th></tr></thead><tbody><tr><td>1 m³</td><td>1.000 L</td></tr><tr><td>1 dm³</td><td>1 L</td></tr><tr><td>1 cm³</td><td>1 mL</td></tr></tbody></table><p>Por quê? 1 m = 10 dm. Um cubo de 1 m de aresta tem 10 × 10 × 10 = <b>1.000 dm³</b>, e cada dm³ é 1 litro.</p><div class=\"callout\">De m³ para litros: multiplique por 1.000. De litros para m³: divida por 1.000.</div>",
+          "pontos": [
+            "1 m³ = <b>1.000 L</b>; 1 dm³ = 1 L; 1 cm³ = 1 mL",
+            "m³ → litros: <b>× 1.000</b>; litros → m³: <b>÷ 1.000</b>",
+            "1 m = 10 dm: 10 × 10 × 10 = 1.000 dm³"
+          ],
+          "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"20\" y=\"50\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"20,50 44,30 124,30 100,50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"124,30 124,110 100,130\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"60\" y=\"95\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">1.000 dm³</text><text x=\"60\" y=\"146\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">10 dm</text><text x=\"150\" y=\"66\" font-size=\"13\" fill=\"currentColor\">m³</text><path d=\"M178,61 H268 M260,55 L268,61 L260,67\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"280\" y=\"66\" font-size=\"13\" fill=\"currentColor\">L</text><text x=\"223\" y=\"49\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">× 1.000</text><text x=\"150\" y=\"121\" font-size=\"13\" fill=\"currentColor\">L</text><path d=\"M178,116 H268 M260,110 L268,116 L260,122\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"280\" y=\"121\" font-size=\"13\" fill=\"currentColor\">m³</text><text x=\"223\" y=\"104\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">÷ 1.000</text></svg>"
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Reservatório com fração da capacidade",
+          "enunciado": "Um reservatório em forma de bloco retangular tem 2 m de comprimento, 1,5 m de largura e 1 m de altura. Ele está com 3/4 da capacidade. Quantos litros de água há nele?",
+          "passos": [
+            "Volume total: multiplique as três medidas, todas em metros. 2 × 1,5 = 3 e 3 × 1 = <b>3 m³</b>.",
+            "Passe para litros: cada m³ vale 1.000 L. 3 × 1.000 = <b>3.000 L</b>. Essa é a capacidade, com o reservatório cheio.",
+            "Ache 1/4 da capacidade, dividindo por 4: 3.000 ÷ 4 = <b>750 L</b>.",
+            "O reservatório tem 3/4, que são 3 pedaços de 750 L: 3 × 750 = <b>2.250 L</b>."
+          ],
+          "resposta": "<b>2.250 L</b>. Checagem: 3/4 fica entre a metade (1.500 L) e o total (3.000 L). Quem marca 3.000 L parou na capacidade e esqueceu a fração.",
+          "fig": "<svg viewBox=\"0 0 320 115\"><text x=\"160\" y=\"20\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">3.000 L = capacidade</text><rect x=\"20\" y=\"30\" width=\"210\" height=\"40\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"none\"/><rect x=\"20\" y=\"30\" width=\"280\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M90,30 V70 M160,30 V70 M230,30 V70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"55\" y=\"55\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">750 L</text><text x=\"125\" y=\"55\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">750 L</text><text x=\"195\" y=\"55\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">750 L</text><text x=\"265\" y=\"55\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">750 L</text><path d=\"M20,78 V84 H230 V78\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"125\" y=\"104\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">3/4 = 2.250 L</text></svg>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Uma caixa-d'água em forma de bloco retangular mede 2 m × 1 m × 1 m. Qual é a capacidade dela, em litros?",
+          "alternativas": [
+            "20 L",
+            "200 L",
+            "2.000 L",
+            "4.000 L"
+          ],
+          "correta": 2,
+          "explicacao": "Volume = 2 × 1 × 1 = 2 m³. Cada m³ vale 1.000 L, então são 2.000 L. Quem marca 200 L usou 1 m³ = 100 L (confundiu com 1 m = 100 cm); 20 L usou 1 m³ = 10 L; 4.000 L somou as medidas (2 + 1 + 1 = 4) em vez de multiplicar."
+        },
+        {
+          "t": "conceito",
+          "titulo": "Cubo: três medidas iguais",
+          "html": "<p>No cubo, comprimento, largura e altura têm a mesma medida: a <b>aresta</b> (a).</p><div class=\"formula\">V = a × a × a = a³</div><p>A banca dá o volume e pede a aresta. Sem calculadora, a saída é reconhecer os <b>cubos perfeitos</b>:</p><table><thead><tr><th>aresta</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>10</th></tr></thead><tbody><tr><td>volume</td><td>8</td><td>27</td><td>64</td><td>125</td><td>216</td><td>1.000</td></tr></tbody></table><div class=\"callout\">a³ não é 3 × a. Com aresta 4, o volume é 4 × 4 × 4 = 64, e não 12.</div>",
+          "pontos": [
+            "Cubo: V = a × a × a = <b>a³</b>",
+            "a³ não é 3 × a: aresta 4 → <b>64</b>, não 12",
+            "Cubos perfeitos: 8, 27, 64, 125, 216, 1.000"
+          ],
+          "fig": "<svg viewBox=\"0 0 320 150\"><path d=\"M20,60 H140 M20,52 V68 M60,52 V68 M100,52 V68 M140,52 V68\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"40\" y=\"46\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">4</text><text x=\"80\" y=\"46\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">4</text><text x=\"120\" y=\"46\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">4</text><text x=\"80\" y=\"90\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">3 × 4 = 12</text><text x=\"80\" y=\"108\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">não é a³</text><rect x=\"190\" y=\"50\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M210,50 V130 M230,50 V130 M250,50 V130 M190,70 H270 M190,90 H270 M190,110 H270\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polyline points=\"190,50 210,34 290,34 270,50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"290,34 290,114 270,130\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"240\" y=\"146\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">4 × 4 × 4 = 64</text></svg>"
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Do volume em litros para a aresta",
+          "enunciado": "Um recipiente em forma de cubo tem capacidade de exatamente 64 litros. Qual é a medida da aresta interna desse cubo, em centímetros?",
+          "passos": [
+            "Troque litros por dm³, porque 1 L = 1 dm³. O volume é <b>64 dm³</b>.",
+            "Procure o número que, usado três vezes como fator, dá 64. Da tabela de cubos perfeitos: 4 × 4 × 4 = 64. A aresta mede <b>4 dm</b>.",
+            "Converta para a unidade pedida: 1 dm = 10 cm. 4 × 10 = <b>40 cm</b>."
+          ],
+          "resposta": "<b>40 cm</b>. Checagem: 40 cm = 4 dm e 4 × 4 × 4 = 64 dm³ = 64 L. Quem marca 4 cm esqueceu que a conta saiu em decímetros.",
+          "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"100\" y=\"40\" width=\"90\" height=\"90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"100,40 125,20 215,20 190,40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"215,20 215,110 190,130\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"145\" y=\"82\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">64 dm³</text><text x=\"145\" y=\"100\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">= 64 L</text><text x=\"222\" y=\"70\" font-size=\"13\" fill=\"currentColor\">4 dm</text><text x=\"145\" y=\"146\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">aresta 4 dm = 40 cm</text></svg>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Um recipiente em forma de cubo tem capacidade de 125 litros. A aresta desse cubo mede",
+          "alternativas": [
+            "5 cm",
+            "25 cm",
+            "50 cm",
+            "5 m"
+          ],
+          "correta": 2,
+          "explicacao": "125 L = 125 dm³. Como 5 × 5 × 5 = 125, a aresta é 5 dm = 50 cm. Quem marca 5 cm esqueceu que o resultado estava em decímetros; 25 cm é 5 × 5 (parou no quadrado); 5 m daria 125 m³, que são 125.000 L."
+        },
+        {
+          "t": "dica",
+          "titulo": "Como a VUNESP cobra",
+          "html": "<ul><li><b>Resposta em litros?</b> Calcule em m³ e multiplique por 1.000. Outro caminho: passe as medidas para dm e o volume já sai em litros.</li><li><b>Unidades misturadas</b> (m com cm): converta antes de multiplicar. Laje de 10 cm → 0,1 m.</li><li><b>Valor intermediário nas alternativas</b>: a capacidade total aparece como opção quando a pergunta é sobre 3/4 dela.</li></ul><div class=\"callout\">1 m³ = <b>1.000</b> L, nunca 100 L. O \"100\" vem de 1 m = 100 cm, que é medida de comprimento.</div>",
+          "pontos": [
+            "Resposta em litros: m³ × 1.000, ou medidas em dm",
+            "Unidades misturadas: converta <b>antes</b> de multiplicar",
+            "Pediu 3/4? A capacidade total é alternativa errada",
+            "1 m³ = <b>1.000 L</b>, nunca 100 L"
+          ]
+        }
+      ]
     },
     {
-     "t": "conceito",
-     "titulo": "Do volume para os litros",
-     "html": "<p>A prova dá as medidas em metros e pede a resposta em <b>litros</b>. Decore a ponte:</p><table><thead><tr><th>volume</th><th>capacidade</th></tr></thead><tbody><tr><td>1 m³</td><td>1.000 L</td></tr><tr><td>1 dm³</td><td>1 L</td></tr><tr><td>1 cm³</td><td>1 mL</td></tr></tbody></table><p>Por quê? 1 m = 10 dm. Um cubo de 1 m de aresta tem 10 × 10 × 10 = <b>1.000 dm³</b>, e cada dm³ é 1 litro.</p><div class=\"callout\">De m³ para litros: multiplique por 1.000. De litros para m³: divida por 1.000.</div>",
-     "pontos": [
-      "1 m³ = <b>1.000 L</b>; 1 dm³ = 1 L; 1 cm³ = 1 mL",
-      "m³ → litros: <b>× 1.000</b>; litros → m³: <b>÷ 1.000</b>",
-      "1 m = 10 dm: 10 × 10 × 10 = 1.000 dm³"
-     ],
-     "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"20\" y=\"50\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"20,50 44,30 124,30 100,50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"124,30 124,110 100,130\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"60\" y=\"95\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">1.000 dm³</text><text x=\"60\" y=\"146\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">10 dm</text><text x=\"150\" y=\"66\" font-size=\"13\" fill=\"currentColor\">m³</text><path d=\"M178,61 H268 M260,55 L268,61 L260,67\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"280\" y=\"66\" font-size=\"13\" fill=\"currentColor\">L</text><text x=\"223\" y=\"49\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">× 1.000</text><text x=\"150\" y=\"121\" font-size=\"13\" fill=\"currentColor\">L</text><path d=\"M178,116 H268 M260,110 L268,116 L260,122\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"280\" y=\"121\" font-size=\"13\" fill=\"currentColor\">m³</text><text x=\"223\" y=\"104\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">÷ 1.000</text></svg>"
+      "id": "m12-l2",
+      "titulo": "Caminho de volta: nível, falta e tempo",
+      "min": 5,
+      "telas": [
+        {
+          "t": "conceito",
+          "titulo": "Até onde a água sobe?",
+          "html": "<p>Despejaram <b>6.000 L</b> numa piscina vazia com fundo de <b>4 m</b> por <b>3 m</b>. Que altura a água atinge?</p><svg viewBox=\"0 0 320 140\"><rect x=\"100\" y=\"70\" width=\"120\" height=\"45\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><polyline points=\"100,20 100,115 220,115 220,20\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"100\" y1=\"70\" x2=\"220\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"236\" y1=\"70\" x2=\"236\" y2=\"115\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"230\" y1=\"70\" x2=\"242\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"230\" y1=\"115\" x2=\"242\" y2=\"115\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"160\" y=\"98\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">V = 6 m³</text><text x=\"248\" y=\"97\" font-size=\"13\" fill=\"currentColor\">altura</text><text x=\"160\" y=\"134\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">base = 12 m²</text></svg><p>A água forma um bloco deitado sobre o fundo:</p><div class=\"formula\">V = área da base × altura</div><p>Para achar a altura, desfaça a multiplicação:</p><div class=\"formula\">altura = V ÷ área da base</div><p>6.000 L = 6 m³; base = 4 × 3 = 12 m². Altura = 6 ÷ 12 = <b>0,5 m</b>.</p>",
+          "pontos": [
+            "Altura = <b>volume ÷ área da base</b>",
+            "6.000 L = 6 m³; base 4 × 3 = 12 m² → <b>0,5 m</b>"
+          ]
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Altura do nível da água",
+          "enunciado": "Uma caixa-d'água em forma de bloco retangular tem base de 2 m por 1,5 m e está vazia. Ela recebe 1.500 litros de água. Que altura, em centímetros, a água atinge?",
+          "passos": [
+            "Passe os litros para m³, porque a base está em metros: 1.500 ÷ 1.000 = <b>1,5 m³</b>.",
+            "Área da base: 2 × 1,5 = <b>3 m²</b>.",
+            "Altura = volume ÷ área da base: 1,5 ÷ 3 = <b>0,5 m</b>.",
+            "Converta para a unidade pedida: 0,5 × 100 = <b>50 cm</b>."
+          ],
+          "resposta": "<b>50 cm</b>. Checagem: 3 m² × 0,5 m = 1,5 m³ = 1.500 L. Quem divide 1.500 por 3 sem converter acha 500 e marca 500 cm: misturou litros com metros."
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Um reservatório em forma de bloco retangular tem base de 5 m por 2 m e contém 20 m³ de água. A altura do nível da água é",
+          "alternativas": [
+            "0,5 m",
+            "2 m",
+            "10 m",
+            "200 m"
+          ],
+          "correta": 1,
+          "explicacao": "Área da base = 5 × 2 = 10 m². Altura = 20 ÷ 10 = 2 m. Quem marca 0,5 m inverteu a divisão (10 ÷ 20); 10 m parou na área da base; 200 m multiplicou 20 por 10 em vez de dividir."
+        },
+        {
+          "t": "conceito",
+          "titulo": "Quanto falta e quanto demora",
+          "html": "<p>Dois pedidos clássicos em caixa-d'água e piscina:</p><svg viewBox=\"0 0 320 140\"><rect x=\"110\" y=\"85\" width=\"100\" height=\"35\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><polyline points=\"110,25 110,120 210,120 210,25\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"110\" y1=\"85\" x2=\"210\" y2=\"85\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"40,15 130,15 130,36\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"124,36 136,36 130,48\" fill=\"currentColor\" stroke=\"none\"/><text x=\"40\" y=\"34\" font-size=\"13\" fill=\"currentColor\">vazão</text><text x=\"220\" y=\"60\" font-size=\"13\" fill=\"currentColor\">falta</text><text x=\"220\" y=\"108\" font-size=\"13\" fill=\"currentColor\">já tem</text></svg><table><thead><tr><th>pedido</th><th>conta</th></tr></thead><tbody><tr><td>quanto falta</td><td>capacidade − o que já tem</td></tr><tr><td>tempo para encher</td><td>volume que falta ÷ vazão</td></tr></tbody></table><p><b>Vazão</b> é o volume que entra por unidade de tempo: litros por minuto, m³ por hora.</p><div class=\"callout\">Volume e vazão na mesma unidade. Vazão em litros por minuto? Volume em litros, e o tempo sai em minutos.</div>",
+          "pontos": [
+            "Falta = <b>capacidade − o que já tem</b>",
+            "Tempo = <b>volume que falta ÷ vazão</b>",
+            "Vazão em litros por minuto: volume em L, tempo em min"
+          ]
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Tempo para encher a piscina",
+          "enunciado": "Uma piscina em forma de bloco retangular mede 5 m × 4 m × 1,5 m e está com 1/3 da capacidade. Uma mangueira despeja 50 litros por minuto. Em quanto tempo a piscina fica cheia?",
+          "passos": [
+            "Capacidade em m³: 5 × 4 = 20 e 20 × 1,5 = <b>30 m³</b>.",
+            "Passe para litros, porque a vazão está em litros: 30 × 1.000 = <b>30.000 L</b>.",
+            "A piscina já tem 1/3: 30.000 ÷ 3 = <b>10.000 L</b>.",
+            "Falta: 30.000 − 10.000 = <b>20.000 L</b>.",
+            "Tempo = volume que falta ÷ vazão: 20.000 ÷ 50 = <b>400 minutos</b>.",
+            "Converta: 6 horas são 360 minutos; 400 − 360 = 40. O tempo é de 6 horas e <b>40 minutos</b>."
+          ],
+          "resposta": "<b>6 horas e 40 minutos</b>. Checagem: 400 min × 50 L = 20.000 L. Dois erros comuns: dividir os 30.000 L inteiros (daria 600 minutos) e ler 400 minutos como 4 horas.",
+          "fig": "<svg viewBox=\"0 0 320 126\"><text x=\"155\" y=\"20\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">capacidade 30.000 L</text><rect x=\"20\" y=\"30\" width=\"90\" height=\"45\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"none\"/><rect x=\"20\" y=\"30\" width=\"270\" height=\"45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M110,30 V75\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"65\" y=\"48\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">já tem</text><text x=\"65\" y=\"66\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">10.000 L</text><text x=\"200\" y=\"48\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">falta</text><text x=\"200\" y=\"66\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">20.000 L</text><path d=\"M110,82 V88 H290 V82\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"200\" y=\"104\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">20.000 ÷ 50 = 400 min</text><text x=\"200\" y=\"121\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">= 6 h 40 min</text></svg>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Uma caixa-d'água de 2.000 litros está com 500 litros. Uma torneira despeja 25 litros por minuto. Em quanto tempo a caixa fica cheia?",
+          "alternativas": [
+            "20 minutos",
+            "1 hora",
+            "1 hora e 20 minutos",
+            "1 hora e 40 minutos"
+          ],
+          "correta": 1,
+          "explicacao": "Falta: 2.000 − 500 = 1.500 L. Tempo: 1.500 ÷ 25 = 60 minutos = 1 hora. Quem marca 20 minutos dividiu o que já tem (500 ÷ 25); 1 hora e 20 minutos dividiu a capacidade inteira (2.000 ÷ 25 = 80 minutos); 1 hora e 40 minutos somou em vez de subtrair (2.500 ÷ 25 = 100 minutos)."
+        },
+        {
+          "t": "dica",
+          "titulo": "Como a VUNESP cobra: a porcentagem ao contrário",
+          "html": "<p>Molde de prova: você calcula um volume e o enunciado avisa que ele é só <b>uma parte</b> do total.</p><p>\"Vazaram 600 L, o que corresponde a 30% da capacidade da caixa. Qual é a capacidade?\"</p><ul><li>30% vale 600 L</li><li>10% vale 600 ÷ 3 = 200 L</li><li>100% vale 200 × 10 = <b>2.000 L</b></li></ul><div class=\"callout\">O volume calculado (600 L) já apareceu como alternativa errada. Tirar 30% de 600 (180 L) é aplicar o percentual na base errada. Releia a última linha: pede a parte ou o total?</div>",
+          "pontos": [
+            "30% = 600 L → 10% = 200 L → 100% = <b>2.000 L</b>",
+            "Tirar 30% de 600 (180 L) é usar a base errada",
+            "Releia: a pergunta quer a parte ou o total?"
+          ],
+          "fig": "<svg viewBox=\"0 0 320 135\"><text x=\"62\" y=\"20\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">30% = 600 L</text><rect x=\"20\" y=\"30\" width=\"84\" height=\"40\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"none\"/><rect x=\"20\" y=\"30\" width=\"280\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M48,30 V70 M76,30 V70 M104,30 V70 M132,30 V70 M160,30 V70 M188,30 V70 M216,30 V70 M244,30 V70 M272,30 V70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M20,74 V80 H48 V74\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"54\" y=\"88\" font-size=\"13\" fill=\"currentColor\">10% = 200 L</text><path d=\"M20,98 V104 H300 V98\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"124\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">100% = 200 × 10 = 2.000 L</text></svg>"
+        }
+      ]
     },
     {
-     "t": "exemplo",
-     "titulo": "Reservatório com fração da capacidade",
-     "enunciado": "Um reservatório em forma de bloco retangular tem 2 m de comprimento, 1,5 m de largura e 1 m de altura. Ele está com 3/4 da capacidade. Quantos litros de água há nele?",
-     "passos": [
-      "Volume total: multiplique as três medidas, todas em metros. 2 × 1,5 = 3 e 3 × 1 = <b>3 m³</b>.",
-      "Passe para litros: cada m³ vale 1.000 L. 3 × 1.000 = <b>3.000 L</b>. Essa é a capacidade, com o reservatório cheio.",
-      "Ache 1/4 da capacidade, dividindo por 4: 3.000 ÷ 4 = <b>750 L</b>.",
-      "O reservatório tem 3/4, que são 3 pedaços de 750 L: 3 × 750 = <b>2.250 L</b>."
-     ],
-     "resposta": "<b>2.250 L</b>. Checagem: 3/4 fica entre a metade (1.500 L) e o total (3.000 L). Quem marca 3.000 L parou na capacidade e esqueceu a fração.",
-     "fig": "<svg viewBox=\"0 0 320 115\"><text x=\"160\" y=\"20\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">3.000 L = capacidade</text><rect x=\"20\" y=\"30\" width=\"210\" height=\"40\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"none\"/><rect x=\"20\" y=\"30\" width=\"280\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M90,30 V70 M160,30 V70 M230,30 V70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"55\" y=\"55\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">750 L</text><text x=\"125\" y=\"55\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">750 L</text><text x=\"195\" y=\"55\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">750 L</text><text x=\"265\" y=\"55\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">750 L</text><path d=\"M20,78 V84 H230 V78\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"125\" y=\"104\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">3/4 = 2.250 L</text></svg>"
+      "id": "m12-l3",
+      "titulo": "Prisma, cilindro e Pitágoras escondido",
+      "min": 5,
+      "telas": [
+        {
+          "t": "conceito",
+          "titulo": "A base não é retângulo. E agora?",
+          "html": "<p>Rampa, calha, tubulão: a base não é retângulo e a conta do bloco não serve. Serve a regra-mãe:</p><div class=\"formula\">V = área da base × altura</div><svg viewBox=\"0 0 320 130\"><polygon points=\"15,45 35,30 95,30 75,45\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><polygon points=\"126,40 176,50 192,30\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><ellipse cx=\"265\" cy=\"38\" rx=\"32\" ry=\"10\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><rect x=\"15\" y=\"45\" width=\"60\" height=\"55\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"15,45 35,30 95,30 75,45\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"95,30 95,85 75,100\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"126,40 176,50 192,30\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"126,40 126,92 176,102 192,82 192,30\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"176\" y1=\"50\" x2=\"176\" y2=\"102\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><ellipse cx=\"265\" cy=\"38\" rx=\"32\" ry=\"10\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"233\" y1=\"38\" x2=\"233\" y2=\"98\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"297\" y1=\"38\" x2=\"297\" y2=\"98\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M233,98 A32,10 0 0 0 297,98\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"55\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">retângulo</text><text x=\"160\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">triângulo</text><text x=\"265\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">círculo</text></svg><table><thead><tr><th>base</th><th>área da base</th></tr></thead><tbody><tr><td>retângulo</td><td>comprimento × largura</td></tr><tr><td>triângulo retângulo</td><td>cateto × cateto ÷ 2</td></tr><tr><td>círculo</td><td>π × r²</td></tr></tbody></table><p>Vale para todo sólido <b>reto</b>: a mesma base se repete, fatia por fatia, do começo ao fim.</p>",
+          "pontos": [
+            "Sólido reto: V = <b>área da base × altura</b>",
+            "Triângulo retângulo: <b>cateto × cateto ÷ 2</b>",
+            "Círculo: <b>π × r²</b>; retângulo: comprimento × largura"
+          ]
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Rampa de concreto: prisma deitado",
+          "enunciado": "Uma rampa maciça de concreto tem perfil lateral em forma de triângulo retângulo: 4 m de comprimento no chão e 0,5 m de altura no ponto mais alto. A largura da rampa é de 3 m. Qual é o volume de concreto?<svg viewBox=\"0 0 320 130\"><polygon points=\"30,105 200,105 200,65\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><polygon points=\"30,105 200,105 200,65\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"200,105 250,75 250,35 200,65\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"30,105 80,75 250,35\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"115\" y=\"123\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">4 m</text><text x=\"195\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"end\">0,5 m</text><text x=\"232\" y=\"104\" font-size=\"13\" fill=\"currentColor\">3 m</text></svg>",
+          "passos": [
+            "Ache a base do prisma: é a face que se repete ao longo da peça. Aqui é o <b>triângulo</b> do perfil; a \"altura\" do prisma é a largura de 3 m.",
+            "Área do triângulo retângulo = cateto × cateto ÷ 2. 4 × 0,5 = 2 e 2 ÷ 2 = <b>1 m²</b>.",
+            "Volume = área da base × altura do prisma: 1 × 3 = <b>3 m³</b>."
+          ],
+          "resposta": "<b>3 m³</b>. Checagem: o bloco inteiro de 4 m × 0,5 m × 3 m teria 6 m³, e a rampa é metade dele. Quem esquece o ÷ 2 do triângulo marca 6 m³."
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Um prisma reto tem como base um triângulo retângulo de catetos 6 cm e 8 cm. A altura do prisma é 10 cm. O volume desse prisma é",
+          "alternativas": [
+            "140 cm³",
+            "240 cm³",
+            "400 cm³",
+            "480 cm³"
+          ],
+          "correta": 1,
+          "explicacao": "Área da base = 6 × 8 ÷ 2 = 24 cm². Volume = 24 × 10 = 240 cm³. Quem marca 480 cm³ esqueceu o ÷ 2 do triângulo; 400 cm³ usou a hipotenusa (10 cm) no lugar de um cateto: 8 × 10 ÷ 2 = 40 e 40 × 10 = 400; 140 cm³ somou os catetos (6 + 8 = 14) em vez de multiplicar."
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Do volume para o lado da base",
+          "enunciado": "Um prisma reto tem 10 cm de altura e volume de 320 cm³. A base é um triângulo retângulo com os dois catetos iguais. Quanto mede cada cateto?",
+          "passos": [
+            "Desfaça a multiplicação: área da base = volume ÷ altura. 320 ÷ 10 = <b>32 cm²</b>.",
+            "Escreva a área do triângulo com cateto x: x × x ÷ 2 = 32.",
+            "Desfaça o ÷ 2 multiplicando por 2: x × x = <b>64</b>.",
+            "Que número vezes ele mesmo dá 64? 8 × 8 = 64. Cada cateto mede <b>8 cm</b>."
+          ],
+          "resposta": "<b>8 cm</b>. Checagem: 8 × 8 ÷ 2 = 32 cm² e 32 × 10 = 320 cm³. Quem esquece o ÷ 2 procura um número cujo quadrado é 32 e não acha valor exato: sinal de que pulou um passo.",
+          "fig": "<svg viewBox=\"0 0 320 145\"><polygon points=\"40,120 140,120 40,20\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M40,110 H50 V120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70\" y=\"95\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">32 cm²</text><text x=\"90\" y=\"138\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">x</text><text x=\"28\" y=\"75\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"end\">x</text><text x=\"170\" y=\"38\" font-size=\"13\" fill=\"currentColor\">320 ÷ 10 = 32</text><text x=\"170\" y=\"60\" font-size=\"13\" fill=\"currentColor\">x × x = 64</text><text x=\"170\" y=\"82\" font-size=\"13\" fill=\"currentColor\">8 × 8 = 64</text><text x=\"170\" y=\"104\" font-size=\"13\" fill=\"currentColor\">cateto = 8 cm</text></svg>"
+        },
+        {
+          "t": "conceito",
+          "titulo": "Cilindro: a base é um círculo",
+          "html": "<svg viewBox=\"0 0 320 135\"><ellipse cx=\"150\" cy=\"32\" rx=\"60\" ry=\"18\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><ellipse cx=\"150\" cy=\"32\" rx=\"60\" ry=\"18\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"90\" y1=\"32\" x2=\"90\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"210\" y1=\"32\" x2=\"210\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M90,110 A60,18 0 0 0 210,110\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"150\" y1=\"32\" x2=\"210\" y2=\"32\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"228\" y1=\"32\" x2=\"228\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"222\" y1=\"32\" x2=\"234\" y2=\"32\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"222\" y1=\"110\" x2=\"234\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"150\" cy=\"32\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><text x=\"180\" y=\"28\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">r</text><text x=\"240\" y=\"76\" font-size=\"13\" fill=\"currentColor\">altura</text></svg><div class=\"formula\">V = π × r² × altura</div><ul><li>O enunciado informa o valor de π, como 3 ou 3,14. Use o que ele der.</li><li><b>r</b> é o raio. Se o enunciado dá o <b>diâmetro</b>, divida por 2 antes de tudo.</li><li>r² é r × r, e não 2 × r.</li></ul><p>Tubulão com raio de 1 m e altura de 5 m, com π = 3: 3 × 1 × 1 × 5 = <b>15 m³</b>.</p>",
+          "pontos": [
+            "Cilindro: V = <b>π × r² × altura</b>",
+            "Use o π que o enunciado der (3 ou 3,14)",
+            "Deu diâmetro? <b>Divida por 2</b>; r² = r × r, não 2 × r",
+            "Raio 1 m, altura 5 m, π = 3 → <b>15 m³</b>"
+          ]
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Uma caixa-d'água cilíndrica tem 2 m de diâmetro e 3 m de altura. Usando π = 3, a capacidade dessa caixa é de",
+          "alternativas": [
+            "36.000 L",
+            "18.000 L",
+            "9.000 L",
+            "900 L"
+          ],
+          "correta": 2,
+          "explicacao": "Raio = 2 ÷ 2 = 1 m. Volume = 3 × 1 × 1 × 3 = 9 m³ = 9.000 L. Quem marca 36.000 L usou o diâmetro como raio (3 × 2 × 2 × 3 = 36 m³); 18.000 L não elevou ao quadrado (3 × 2 × 3 = 18 m³); 900 L converteu com 1 m³ = 100 L."
+        },
+        {
+          "t": "dica",
+          "titulo": "Pitágoras escondido no volume",
+          "html": "<p>A VUNESP já escondeu a aresta do cubo dentro de um triângulo retângulo: primeiro Pitágoras, depois o volume. Ternos prontos poupam a conta:</p><table><thead><tr><th>catetos</th><th>hipotenusa</th></tr></thead><tbody><tr><td>3 e 4</td><td>5</td></tr><tr><td>6 e 8</td><td>10</td></tr><tr><td>5 e 12</td><td>13</td></tr></tbody></table><p>Se a aresta do cubo é a hipotenusa 5, V = 5 × 5 × 5 = 125.</p><div class=\"callout\"><b>Diferença de volumes</b> de dois cubos: calcule cada volume e só depois subtraia. Arestas 5 e 4: 125 − 64 = <b>61</b>. Subtrair as arestas antes (5 − 4 = 1) dá 1, que está errado.</div>",
+          "pontos": [
+            "Ternos: 3-4-5, 6-8-10, 5-12-13",
+            "Aresta = hipotenusa 5 → V = <b>125</b>",
+            "Diferença: volumes primeiro: 125 − 64 = <b>61</b>, não 1"
+          ],
+          "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"30\" y=\"45\" width=\"75\" height=\"75\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"30,45 50,25 125,25 105,45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"125,25 125,100 105,120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"67\" y=\"88\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">125</text><text x=\"67\" y=\"140\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">aresta 5</text><text x=\"145\" y=\"90\" font-size=\"16\" fill=\"currentColor\" text-anchor=\"middle\">−</text><rect x=\"165\" y=\"60\" width=\"60\" height=\"60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"165,60 181,44 241,44 225,60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"241,44 241,104 225,120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"195\" y=\"95\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">64</text><text x=\"195\" y=\"140\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">aresta 4</text><text x=\"252\" y=\"95\" font-size=\"13\" fill=\"currentColor\">= 61</text></svg>"
+        }
+      ]
     },
     {
-     "t": "quiz",
-     "pergunta": "Uma caixa-d'água em forma de bloco retangular mede 2 m × 1 m × 1 m. Qual é a capacidade dela, em litros?",
-     "alternativas": [
-      "20 L",
-      "200 L",
-      "2.000 L",
-      "4.000 L"
-     ],
-     "correta": 2,
-     "explicacao": "Volume = 2 × 1 × 1 = 2 m³. Cada m³ vale 1.000 L, então são 2.000 L. Quem marca 200 L usou 1 m³ = 100 L (confundiu com 1 m = 100 cm); 20 L usou 1 m³ = 10 L; 4.000 L somou as medidas (2 + 1 + 1 = 4) em vez de multiplicar."
-    },
-    {
-     "t": "conceito",
-     "titulo": "Cubo: três medidas iguais",
-     "html": "<p>No cubo, comprimento, largura e altura têm a mesma medida: a <b>aresta</b> (a).</p><div class=\"formula\">V = a × a × a = a³</div><p>A banca dá o volume e pede a aresta. Sem calculadora, a saída é reconhecer os <b>cubos perfeitos</b>:</p><table><thead><tr><th>aresta</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>10</th></tr></thead><tbody><tr><td>volume</td><td>8</td><td>27</td><td>64</td><td>125</td><td>216</td><td>1.000</td></tr></tbody></table><div class=\"callout\">a³ não é 3 × a. Com aresta 4, o volume é 4 × 4 × 4 = 64, e não 12.</div>",
-     "pontos": [
-      "Cubo: V = a × a × a = <b>a³</b>",
-      "a³ não é 3 × a: aresta 4 → <b>64</b>, não 12",
-      "Cubos perfeitos: 8, 27, 64, 125, 216, 1.000"
-     ],
-     "fig": "<svg viewBox=\"0 0 320 150\"><path d=\"M20,60 H140 M20,52 V68 M60,52 V68 M100,52 V68 M140,52 V68\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"40\" y=\"46\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">4</text><text x=\"80\" y=\"46\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">4</text><text x=\"120\" y=\"46\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">4</text><text x=\"80\" y=\"90\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">3 × 4 = 12</text><text x=\"80\" y=\"108\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">não é a³</text><rect x=\"190\" y=\"50\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M210,50 V130 M230,50 V130 M250,50 V130 M190,70 H270 M190,90 H270 M190,110 H270\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polyline points=\"190,50 210,34 290,34 270,50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"290,34 290,114 270,130\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"240\" y=\"146\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">4 × 4 × 4 = 64</text></svg>"
-    },
-    {
-     "t": "exemplo",
-     "titulo": "Do volume em litros para a aresta",
-     "enunciado": "Um recipiente em forma de cubo tem capacidade de exatamente 64 litros. Qual é a medida da aresta interna desse cubo, em centímetros?",
-     "passos": [
-      "Troque litros por dm³, porque 1 L = 1 dm³. O volume é <b>64 dm³</b>.",
-      "Procure o número que, usado três vezes como fator, dá 64. Da tabela de cubos perfeitos: 4 × 4 × 4 = 64. A aresta mede <b>4 dm</b>.",
-      "Converta para a unidade pedida: 1 dm = 10 cm. 4 × 10 = <b>40 cm</b>."
-     ],
-     "resposta": "<b>40 cm</b>. Checagem: 40 cm = 4 dm e 4 × 4 × 4 = 64 dm³ = 64 L. Quem marca 4 cm esqueceu que a conta saiu em decímetros.",
-     "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"100\" y=\"40\" width=\"90\" height=\"90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"100,40 125,20 215,20 190,40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"215,20 215,110 190,130\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"145\" y=\"82\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">64 dm³</text><text x=\"145\" y=\"100\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">= 64 L</text><text x=\"222\" y=\"70\" font-size=\"13\" fill=\"currentColor\">4 dm</text><text x=\"145\" y=\"146\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">aresta 4 dm = 40 cm</text></svg>"
-    },
-    {
-     "t": "quiz",
-     "pergunta": "Um recipiente em forma de cubo tem capacidade de 125 litros. A aresta desse cubo mede",
-     "alternativas": [
-      "5 cm",
-      "25 cm",
-      "50 cm",
-      "5 m"
-     ],
-     "correta": 2,
-     "explicacao": "125 L = 125 dm³. Como 5 × 5 × 5 = 125, a aresta é 5 dm = 50 cm. Quem marca 5 cm esqueceu que o resultado estava em decímetros; 25 cm é 5 × 5 (parou no quadrado); 5 m daria 125 m³, que são 125.000 L."
-    },
-    {
-     "t": "dica",
-     "titulo": "Como a VUNESP cobra",
-     "html": "<ul><li><b>Resposta em litros?</b> Calcule em m³ e multiplique por 1.000. Outro caminho: passe as medidas para dm e o volume já sai em litros.</li><li><b>Unidades misturadas</b> (m com cm): converta antes de multiplicar. Laje de 10 cm → 0,1 m.</li><li><b>Valor intermediário nas alternativas</b>: a capacidade total aparece como opção quando a pergunta é sobre 3/4 dela.</li></ul><div class=\"callout\">1 m³ = <b>1.000</b> L, nunca 100 L. O \"100\" vem de 1 m = 100 cm, que é medida de comprimento.</div>",
-     "pontos": [
-      "Resposta em litros: m³ × 1.000, ou medidas em dm",
-      "Unidades misturadas: converta <b>antes</b> de multiplicar",
-      "Pediu 3/4? A capacidade total é alternativa errada",
-      "1 m³ = <b>1.000 L</b>, nunca 100 L"
-     ]
+      "id": "m12-l4",
+      "titulo": "Medidas que mudam, área das faces e o que decorar",
+      "min": 6,
+      "telas": [
+        {
+          "t": "conceito",
+          "titulo": "Dobrei as medidas. O volume dobra?",
+          "html": "<p>Uma caixa cúbica tem aresta de 1 m. Outra tem aresta de 2 m. A segunda guarda o dobro?</p><svg viewBox=\"0 0 320 140\"><rect x=\"45\" y=\"85\" width=\"30\" height=\"30\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"45,85 57,75 87,75 75,85\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"87,75 87,105 75,115\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"180\" y=\"55\" width=\"60\" height=\"60\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"180,55 204,35 264,35 240,55\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"264,35 264,95 240,115\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M210,55 V115 M180,85 H240 M210,55 L234,35 M192,45 H252 M252,45 V105 M240,85 L264,65\" stroke=\"currentColor\" stroke-width=\"1\" fill=\"none\"/><text x=\"66\" y=\"134\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">aresta 1 m</text><text x=\"222\" y=\"134\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">aresta 2 m: 8 cubos</text></svg><p>Não: 2 × 2 × 2 = <b>8 vezes</b> mais.</p><div class=\"formula\">fator do volume = produto dos fatores das três medidas</div><table><thead><tr><th>o que dobra</th><th>volume</th></tr></thead><tbody><tr><td>só uma medida</td><td>× 2</td></tr><tr><td>duas medidas</td><td>× 4</td></tr><tr><td>as três medidas</td><td>× 8</td></tr></tbody></table>",
+          "pontos": [
+            "Fatores das medidas se <b>multiplicam</b>",
+            "Dobrar 1 medida: × 2; duas: × 4; as três: <b>× 8</b>"
+          ]
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Aumentos percentuais nas medidas",
+          "enunciado": "Um reservatório em forma de bloco retangular terá o comprimento aumentado em 20% e a largura aumentada em 50%. A altura não muda. Em quantos por cento a capacidade aumenta?",
+          "passos": [
+            "Troque cada aumento pelo fator: +20% → <b>1,2</b>; +50% → <b>1,5</b>; altura igual → <b>1</b>.",
+            "Multiplique os fatores: 1,2 × 1,5 é 1,2 mais a metade de 1,2. 1,2 + 0,6 = <b>1,8</b>.",
+            "Fator 1,8 quer dizer 180% do volume antigo. Aumento: 180% − 100% = <b>80%</b>."
+          ],
+          "resposta": "<b>80%</b>. Checagem com números: bloco de 10 × 10 × 1 = 100; o novo tem 12 × 15 × 1 = 180. Quem soma 20% + 50% marca 70%, a alternativa-armadilha.",
+          "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"30\" y=\"60\" width=\"60\" height=\"60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"60\" y=\"95\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">100</text><text x=\"60\" y=\"138\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">10</text><text x=\"24\" y=\"95\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"end\">10</text><path d=\"M105,90 H150 M142,84 L150,90 L142,96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"128\" y=\"76\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">+80%</text><rect x=\"170\" y=\"30\" width=\"72\" height=\"90\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"206\" y=\"80\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">180</text><text x=\"206\" y=\"138\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">12</text><text x=\"250\" y=\"80\" font-size=\"13\" fill=\"currentColor\">15</text></svg>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "A aresta de um cubo é triplicada. O volume desse cubo fica multiplicado por",
+          "alternativas": [
+            "3",
+            "6",
+            "9",
+            "27"
+          ],
+          "correta": 3,
+          "explicacao": "As três medidas são multiplicadas por 3: 3 × 3 × 3 = 27. Quem marca 3 pensou em uma medida só; 9 é o que acontece com a área de cada face (3 × 3); 6 somou ou dobrou em vez de multiplicar os três fatores."
+        },
+        {
+          "t": "conceito",
+          "titulo": "Área das paredes: abra a caixa",
+          "html": "<p>Revestir, pintar ou impermeabilizar pede <b>área</b> (m²), não volume. Abra as 4 paredes do bloco: elas viram um retângulo só.</p><svg viewBox=\"0 0 320 105\"><rect x=\"20\" y=\"30\" width=\"250\" height=\"25\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"95\" y1=\"30\" x2=\"95\" y2=\"55\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"145\" y1=\"30\" x2=\"145\" y2=\"55\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"220\" y1=\"30\" x2=\"220\" y2=\"55\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"20\" y1=\"70\" x2=\"270\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"20\" y1=\"64\" x2=\"20\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"270\" y1=\"64\" x2=\"270\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"57\" y=\"47\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">3 m</text><text x=\"120\" y=\"47\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">2 m</text><text x=\"182\" y=\"47\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">3 m</text><text x=\"245\" y=\"47\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">2 m</text><text x=\"278\" y=\"47\" font-size=\"13\" fill=\"currentColor\">1 m</text><text x=\"145\" y=\"94\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">perímetro da base = 10 m</text></svg><div class=\"formula\">área lateral = perímetro da base × altura</div><div class=\"formula\">área total = área lateral + 2 × área da base</div><p>Base de 3 m × 2 m e altura de 1 m: perímetro = 3 + 2 + 3 + 2 = 10 m; lateral = 10 × 1 = <b>10 m²</b>; total = 10 + 2 × 6 = <b>22 m²</b>.</p>",
+          "pontos": [
+            "Área lateral = <b>perímetro da base × altura</b>",
+            "Área total = lateral + <b>2 × área da base</b>",
+            "Base 3 × 2, altura 1: lateral 10 m², total <b>22 m²</b>"
+          ]
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Do volume à área lateral",
+          "enunciado": "Um reservatório em forma de bloco retangular tem volume de 60 m³ e altura de 5 m. Na base, o comprimento é 1 m maior que a largura. Qual é a área das quatro paredes laterais?",
+          "passos": [
+            "Área da base = volume ÷ altura: 60 ÷ 5 = <b>12 m²</b>.",
+            "Procure dois números com produto 12 e diferença 1: 3 × 4 = 12 e 4 − 3 = 1. A base mede <b>3 m por 4 m</b>.",
+            "Perímetro da base: 3 + 4 + 3 + 4 = <b>14 m</b>.",
+            "Área lateral = perímetro da base × altura: 14 × 5 = <b>70 m²</b>."
+          ],
+          "resposta": "<b>70 m²</b>. Checagem: duas paredes de 4 × 5 = 20 e duas de 3 × 5 = 15; 20 + 20 + 15 + 15 = 70. Os 12 m² da base são valor intermediário: não marque.",
+          "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"20\" y=\"20\" width=\"252\" height=\"90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M92,20 V110 M146,20 V110 M218,20 V110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"56\" y=\"70\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">20 m²</text><text x=\"119\" y=\"70\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">15 m²</text><text x=\"182\" y=\"70\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">20 m²</text><text x=\"245\" y=\"70\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">15 m²</text><text x=\"278\" y=\"70\" font-size=\"13\" fill=\"currentColor\">5 m</text><text x=\"56\" y=\"126\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">4 m</text><text x=\"119\" y=\"126\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">3 m</text><text x=\"182\" y=\"126\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">4 m</text><text x=\"245\" y=\"126\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">3 m</text><text x=\"146\" y=\"144\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">perímetro 14 m × 5 = 70 m²</text></svg>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Um tanque em forma de bloco retangular, sem tampa, tem base de 3 m por 2 m e altura de 1 m. A área a impermeabilizar por dentro, somando o fundo e as quatro paredes, é",
+          "alternativas": [
+            "6 m²",
+            "10 m²",
+            "16 m²",
+            "22 m²"
+          ],
+          "correta": 2,
+          "explicacao": "Fundo: 3 × 2 = 6 m². Paredes: perímetro 10 m × altura 1 m = 10 m². Soma: 6 + 10 = 16 m². Quem marca 22 m² contou a tampa, que não existe; 10 m² esqueceu o fundo; 6 m² contou só o fundo."
+        },
+        {
+          "t": "conceito",
+          "titulo": "Dois moldes de reserva",
+          "html": "<svg viewBox=\"0 0 320 130\"><rect x=\"90\" y=\"52\" width=\"140\" height=\"63\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><polyline points=\"90,15 90,115 230,115 230,15\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"90\" y1=\"52\" x2=\"230\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"90\" y1=\"72\" x2=\"230\" y2=\"72\" stroke-dasharray=\"5 4\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><ellipse cx=\"160\" cy=\"101\" rx=\"32\" ry=\"11\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"238\" y=\"66\" font-size=\"13\" fill=\"currentColor\">subida</text><text x=\"160\" y=\"105\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">objeto</text></svg><p><b>Objeto totalmente mergulhado</b>: a água que subiu tem o volume do objeto.</p><div class=\"formula\">V do objeto = área da base × subida do nível</div><p>Aquário de base 50 cm × 40 cm; o nível sobe 2 cm: 2.000 × 2 = <b>4.000 cm³</b> = 4 L.</p><p><b>Quantas caixas cabem</b>: divida medida por medida e multiplique. Caixas cúbicas de 0,5 m num baú de 4 m × 2 m × 2 m: 8 × 4 × 4 = <b>128</b>.</p>",
+          "pontos": [
+            "Objeto mergulhado: V = <b>área da base × subida</b>",
+            "Base 50 × 40 cm, sobe 2 cm → 4.000 cm³ = <b>4 L</b>",
+            "Quantas caixas: divida medida por medida e multiplique",
+            "Cubo de 0,5 m em baú 4 × 2 × 2: 8 × 4 × 4 = <b>128</b>"
+          ]
+        },
+        {
+          "t": "dica",
+          "titulo": "O que decorar",
+          "html": "<ul><li>Bloco: comprimento × largura × altura. Cubo: a³.</li><li>Prisma reto e cilindro: área da base × altura.</li><li>1 m³ = 1.000 L · 1 dm³ = 1 L · 1 cm³ = 1 mL.</li><li>Altura = volume ÷ área da base. Tempo = volume ÷ vazão.</li><li>Medidas mudam: multiplique os fatores (dobrar tudo = × 8).</li><li>Área lateral = perímetro da base × altura.</li><li>Cubos perfeitos: 8, 27, 64, 125, 216, 1.000.</li></ul><div class=\"callout\">Pirâmide e cone valem <b>1/3</b> de área da base × altura. Não apareceram nas provas analisadas; guarde só a fração.</div><p>Antes de marcar: unidades iguais? A pergunta quer o total, a parte ou a diferença?</p>",
+          "pontos": [
+            "Prisma reto e cilindro: área da base × altura",
+            "Altura = V ÷ área da base; tempo = V ÷ vazão",
+            "Pirâmide e cone: <b>1/3</b> de área da base × altura",
+            "Antes de marcar: unidades iguais? Total, parte ou diferença?"
+          ]
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "m12-l2",
-   "titulo": "Caminho de volta: nível, falta e tempo",
-   "min": 5,
-   "telas": [
+  ],
+  "flashcards": [
     {
-     "t": "conceito",
-     "titulo": "Até onde a água sobe?",
-     "html": "<p>Despejaram <b>6.000 L</b> numa piscina vazia com fundo de <b>4 m</b> por <b>3 m</b>. Que altura a água atinge?</p><svg viewBox=\"0 0 320 140\"><rect x=\"100\" y=\"70\" width=\"120\" height=\"45\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"100,20 100,115 220,115 220,20\"/><line x1=\"100\" y1=\"70\" x2=\"220\" y2=\"70\"/><line x1=\"236\" y1=\"70\" x2=\"236\" y2=\"115\"/><line x1=\"230\" y1=\"70\" x2=\"242\" y2=\"70\"/><line x1=\"230\" y1=\"115\" x2=\"242\" y2=\"115\"/></g><g fill=\"currentColor\" font-size=\"13\"><text x=\"160\" y=\"98\" text-anchor=\"middle\">V = 6 m³</text><text x=\"248\" y=\"97\">altura</text><text x=\"160\" y=\"134\" text-anchor=\"middle\">base = 12 m²</text></g></svg><p>A água forma um bloco deitado sobre o fundo:</p><div class=\"formula\">V = área da base × altura</div><p>Para achar a altura, desfaça a multiplicação:</p><div class=\"formula\">altura = V ÷ área da base</div><p>6.000 L = 6 m³; base = 4 × 3 = 12 m². Altura = 6 ÷ 12 = <b>0,5 m</b>.</p>",
-     "pontos": [
-      "Altura = <b>volume ÷ área da base</b>",
-      "6.000 L = 6 m³; base 4 × 3 = 12 m² → <b>0,5 m</b>"
-     ]
+      "id": "m12-f1",
+      "frente": "Como se calcula o volume de um bloco retangular?",
+      "verso": "Comprimento × largura × altura, com as três medidas na mesma unidade. Ex.: laje de 5 m × 4 m × 0,1 m = 2 m³."
     },
     {
-     "t": "exemplo",
-     "titulo": "Altura do nível da água",
-     "enunciado": "Uma caixa-d'água em forma de bloco retangular tem base de 2 m por 1,5 m e está vazia. Ela recebe 1.500 litros de água. Que altura, em centímetros, a água atinge?",
-     "passos": [
-      "Passe os litros para m³, porque a base está em metros: 1.500 ÷ 1.000 = <b>1,5 m³</b>.",
-      "Área da base: 2 × 1,5 = <b>3 m²</b>.",
-      "Altura = volume ÷ área da base: 1,5 ÷ 3 = <b>0,5 m</b>.",
-      "Converta para a unidade pedida: 0,5 × 100 = <b>50 cm</b>."
-     ],
-     "resposta": "<b>50 cm</b>. Checagem: 3 m² × 0,5 m = 1,5 m³ = 1.500 L. Quem divide 1.500 por 3 sem converter acha 500 e marca 500 cm: misturou litros com metros."
+      "id": "m12-f2",
+      "frente": "Qual é o volume de um cubo de aresta a?",
+      "verso": "a³ = a × a × a (não é 3 × a). Ex.: aresta 4 → 4 × 4 × 4 = 64."
     },
     {
-     "t": "quiz",
-     "pergunta": "Um reservatório em forma de bloco retangular tem base de 5 m por 2 m e contém 20 m³ de água. A altura do nível da água é",
-     "alternativas": [
-      "0,5 m",
-      "2 m",
-      "10 m",
-      "200 m"
-     ],
-     "correta": 1,
-     "explicacao": "Área da base = 5 × 2 = 10 m². Altura = 20 ÷ 10 = 2 m. Quem marca 0,5 m inverteu a divisão (10 ÷ 20); 10 m parou na área da base; 200 m multiplicou 20 por 10 em vez de dividir."
+      "id": "m12-f3",
+      "frente": "1 m³ equivale a quantos litros?",
+      "verso": "1.000 litros. Um cubo de 1 m de aresta tem 10 × 10 × 10 = 1.000 dm³, e cada dm³ é 1 L."
     },
     {
-     "t": "conceito",
-     "titulo": "Quanto falta e quanto demora",
-     "html": "<p>Dois pedidos clássicos em caixa-d'água e piscina:</p><svg viewBox=\"0 0 320 140\"><rect x=\"110\" y=\"85\" width=\"100\" height=\"35\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"110,25 110,120 210,120 210,25\"/><line x1=\"110\" y1=\"85\" x2=\"210\" y2=\"85\"/><polyline points=\"40,15 130,15 130,36\"/></g><polygon points=\"124,36 136,36 130,48\" fill=\"currentColor\"/><g fill=\"currentColor\" font-size=\"13\"><text x=\"40\" y=\"34\">vazão</text><text x=\"220\" y=\"60\">falta</text><text x=\"220\" y=\"108\">já tem</text></g></svg><table><thead><tr><th>pedido</th><th>conta</th></tr></thead><tbody><tr><td>quanto falta</td><td>capacidade − o que já tem</td></tr><tr><td>tempo para encher</td><td>volume que falta ÷ vazão</td></tr></tbody></table><p><b>Vazão</b> é o volume que entra por unidade de tempo: litros por minuto, m³ por hora.</p><div class=\"callout\">Volume e vazão na mesma unidade. Vazão em litros por minuto? Volume em litros, e o tempo sai em minutos.</div>",
-     "pontos": [
-      "Falta = <b>capacidade − o que já tem</b>",
-      "Tempo = <b>volume que falta ÷ vazão</b>",
-      "Vazão em litros por minuto: volume em L, tempo em min"
-     ]
+      "id": "m12-f4",
+      "frente": "1 litro equivale a qual volume?",
+      "verso": "1 dm³: um cubo de 10 cm de aresta. Também vale 1.000 cm³."
     },
     {
-     "t": "exemplo",
-     "titulo": "Tempo para encher a piscina",
-     "enunciado": "Uma piscina em forma de bloco retangular mede 5 m × 4 m × 1,5 m e está com 1/3 da capacidade. Uma mangueira despeja 50 litros por minuto. Em quanto tempo a piscina fica cheia?",
-     "passos": [
-      "Capacidade em m³: 5 × 4 = 20 e 20 × 1,5 = <b>30 m³</b>.",
-      "Passe para litros, porque a vazão está em litros: 30 × 1.000 = <b>30.000 L</b>.",
-      "A piscina já tem 1/3: 30.000 ÷ 3 = <b>10.000 L</b>.",
-      "Falta: 30.000 − 10.000 = <b>20.000 L</b>.",
-      "Tempo = volume que falta ÷ vazão: 20.000 ÷ 50 = <b>400 minutos</b>.",
-      "Converta: 6 horas são 360 minutos; 400 − 360 = 40. O tempo é de 6 horas e <b>40 minutos</b>."
-     ],
-     "resposta": "<b>6 horas e 40 minutos</b>. Checagem: 400 min × 50 L = 20.000 L. Dois erros comuns: dividir os 30.000 L inteiros (daria 600 minutos) e ler 400 minutos como 4 horas.",
-     "fig": "<svg viewBox=\"0 0 320 126\"><text x=\"155\" y=\"20\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">capacidade 30.000 L</text><rect x=\"20\" y=\"30\" width=\"90\" height=\"45\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"none\"/><rect x=\"20\" y=\"30\" width=\"270\" height=\"45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M110,30 V75\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"65\" y=\"48\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">já tem</text><text x=\"65\" y=\"66\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">10.000 L</text><text x=\"200\" y=\"48\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">falta</text><text x=\"200\" y=\"66\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">20.000 L</text><path d=\"M110,82 V88 H290 V82\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"200\" y=\"104\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">20.000 ÷ 50 = 400 min</text><text x=\"200\" y=\"121\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">= 6 h 40 min</text></svg>"
+      "id": "m12-f5",
+      "frente": "1 cm³ equivale a quanto em capacidade?",
+      "verso": "1 mL. Logo, 1.000 cm³ = 1.000 mL = 1 L."
     },
     {
-     "t": "quiz",
-     "pergunta": "Uma caixa-d'água de 2.000 litros está com 500 litros. Uma torneira despeja 25 litros por minuto. Em quanto tempo a caixa fica cheia?",
-     "alternativas": [
-      "20 minutos",
-      "1 hora",
-      "1 hora e 20 minutos",
-      "1 hora e 40 minutos"
-     ],
-     "correta": 1,
-     "explicacao": "Falta: 2.000 − 500 = 1.500 L. Tempo: 1.500 ÷ 25 = 60 minutos = 1 hora. Quem marca 20 minutos dividiu o que já tem (500 ÷ 25); 1 hora e 20 minutos dividiu a capacidade inteira (2.000 ÷ 25 = 80 minutos); 1 hora e 40 minutos somou em vez de subtrair (2.500 ÷ 25 = 100 minutos)."
+      "id": "m12-f6",
+      "frente": "Quais são os cubos perfeitos das arestas 2, 3, 4, 5, 6 e 10?",
+      "verso": "8, 27, 64, 125, 216 e 1.000. Servem para voltar do volume para a aresta sem calculadora."
     },
     {
-     "t": "dica",
-     "titulo": "Como a VUNESP cobra: a porcentagem ao contrário",
-     "html": "<p>Molde de prova: você calcula um volume e o enunciado avisa que ele é só <b>uma parte</b> do total.</p><p>\"Vazaram 600 L, o que corresponde a 30% da capacidade da caixa. Qual é a capacidade?\"</p><ul><li>30% vale 600 L</li><li>10% vale 600 ÷ 3 = 200 L</li><li>100% vale 200 × 10 = <b>2.000 L</b></li></ul><div class=\"callout\">O volume calculado (600 L) já apareceu como alternativa errada. Tirar 30% de 600 (180 L) é aplicar o percentual na base errada. Releia a última linha: pede a parte ou o total?</div>",
-     "pontos": [
-      "30% = 600 L → 10% = 200 L → 100% = <b>2.000 L</b>",
-      "Tirar 30% de 600 (180 L) é usar a base errada",
-      "Releia: a pergunta quer a parte ou o total?"
-     ],
-     "fig": "<svg viewBox=\"0 0 320 135\"><text x=\"62\" y=\"20\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">30% = 600 L</text><rect x=\"20\" y=\"30\" width=\"84\" height=\"40\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"none\"/><rect x=\"20\" y=\"30\" width=\"280\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M48,30 V70 M76,30 V70 M104,30 V70 M132,30 V70 M160,30 V70 M188,30 V70 M216,30 V70 M244,30 V70 M272,30 V70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M20,74 V80 H48 V74\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"54\" y=\"88\" font-size=\"13\" fill=\"currentColor\">10% = 200 L</text><path d=\"M20,98 V104 H300 V98\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"124\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">100% = 200 × 10 = 2.000 L</text></svg>"
+      "id": "m12-f7",
+      "frente": "Como achar a altura do nível da água num tanque em forma de bloco?",
+      "verso": "Altura = volume ÷ área da base, nas mesmas unidades. Ex.: 6 m³ sobre uma base de 12 m² → 0,5 m."
+    },
+    {
+      "id": "m12-f8",
+      "frente": "Qual é o volume de qualquer prisma reto?",
+      "verso": "Área da base × altura. A base é a face que se repete ao longo da peça. Base em triângulo retângulo: cateto × cateto ÷ 2."
+    },
+    {
+      "id": "m12-f9",
+      "frente": "Qual é o volume do cilindro?",
+      "verso": "π × r² × altura. O r é o raio: se o enunciado der o diâmetro, divida por 2 antes. Use o π informado na prova."
+    },
+    {
+      "id": "m12-f10",
+      "frente": "Como calcular o tempo para encher um reservatório?",
+      "verso": "Volume que falta ÷ vazão, com o volume na unidade da vazão. Falta = capacidade − o que já tem. Ex.: 1.500 L ÷ 25 L por minuto = 60 minutos."
+    },
+    {
+      "id": "m12-f11",
+      "frente": "Se as três medidas de um bloco dobram, o que acontece com o volume?",
+      "verso": "Fica 8 vezes maior: 2 × 2 × 2. Os fatores das medidas se multiplicam, não se somam."
+    },
+    {
+      "id": "m12-f12",
+      "frente": "O volume calculado é 30% da capacidade. Como achar a capacidade?",
+      "verso": "Divida o volume por 0,3. De cabeça: ache 10% e multiplique por 10. Ex.: 600 L são 30% → 10% = 200 L → total de 2.000 L."
+    },
+    {
+      "id": "m12-f13",
+      "frente": "Qual é a área lateral de um bloco retangular?",
+      "verso": "Perímetro da base × altura. A área total soma ainda 2 × área da base (fundo e tampa)."
+    },
+    {
+      "id": "m12-f14",
+      "frente": "Um objeto afunda num aquário e o nível sobe. Qual é o volume do objeto?",
+      "verso": "Área da base do aquário × subida do nível. Ex.: base de 50 cm × 40 cm, sobe 2 cm → 4.000 cm³ = 4 L."
     }
-   ]
-  },
-  {
-   "id": "m12-l3",
-   "titulo": "Prisma, cilindro e Pitágoras escondido",
-   "min": 5,
-   "telas": [
+  ],
+  "questoes": [
     {
-     "t": "conceito",
-     "titulo": "A base não é retângulo. E agora?",
-     "html": "<p>Rampa, calha, tubulão: a base não é retângulo e a conta do bloco não serve. Serve a regra-mãe:</p><div class=\"formula\">V = área da base × altura</div><svg viewBox=\"0 0 320 130\"><polygon points=\"15,45 35,30 95,30 75,45\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><polygon points=\"126,40 176,50 192,30\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><ellipse cx=\"265\" cy=\"38\" rx=\"32\" ry=\"10\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"15\" y=\"45\" width=\"60\" height=\"55\"/><polyline points=\"15,45 35,30 95,30 75,45\"/><polyline points=\"95,30 95,85 75,100\"/><polygon points=\"126,40 176,50 192,30\"/><polyline points=\"126,40 126,92 176,102 192,82 192,30\"/><line x1=\"176\" y1=\"50\" x2=\"176\" y2=\"102\"/><ellipse cx=\"265\" cy=\"38\" rx=\"32\" ry=\"10\"/><line x1=\"233\" y1=\"38\" x2=\"233\" y2=\"98\"/><line x1=\"297\" y1=\"38\" x2=\"297\" y2=\"98\"/><path d=\"M233,98 A32,10 0 0 0 297,98\"/></g><g fill=\"currentColor\" font-size=\"13\"><text x=\"55\" y=\"122\" text-anchor=\"middle\">retângulo</text><text x=\"160\" y=\"122\" text-anchor=\"middle\">triângulo</text><text x=\"265\" y=\"122\" text-anchor=\"middle\">círculo</text></g></svg><table><thead><tr><th>base</th><th>área da base</th></tr></thead><tbody><tr><td>retângulo</td><td>comprimento × largura</td></tr><tr><td>triângulo retângulo</td><td>cateto × cateto ÷ 2</td></tr><tr><td>círculo</td><td>π × r²</td></tr></tbody></table><p>Vale para todo sólido <b>reto</b>: a mesma base se repete, fatia por fatia, do começo ao fim.</p>",
-     "pontos": [
-      "Sólido reto: V = <b>área da base × altura</b>",
-      "Triângulo retângulo: <b>cateto × cateto ÷ 2</b>",
-      "Círculo: <b>π × r²</b>; retângulo: comprimento × largura"
-     ]
+      "id": "m12-q1",
+      "sub": "volume do cubo e conversão m³ → L",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Um reservatório em forma de cubo, instalado no almoxarifado da prefeitura, tem aresta interna de 2 m. A capacidade desse reservatório, em litros, é igual a",
+      "alternativas": [
+        "8.000 L",
+        "800 L",
+        "4.000 L",
+        "6.000 L",
+        "80.000 L"
+      ],
+      "correta": 0,
+      "explicacao": "1) Volume do cubo = aresta × aresta × aresta = 2 × 2 × 2 = 8 m³.<br>2) Como 1 m³ = 1.000 L, a capacidade é 8 × 1.000 = 8.000 L.<br>Erros que geram os distratores: 6.000 L vem de calcular 3 × 2 = 6 (confundir a³ com 3a); 4.000 L vem de calcular só a área de uma face (2 × 2 = 4 m²) e converter; 800 L vem de usar 1 m³ = 100 L (confusão com 1 m = 100 cm); 80.000 L vem de usar 1 m³ = 10.000 L. Grave: 1 m³ = 1.000 L e 1 dm³ = 1 L."
     },
     {
-     "t": "exemplo",
-     "titulo": "Rampa de concreto: prisma deitado",
-     "enunciado": "Uma rampa maciça de concreto tem perfil lateral em forma de triângulo retângulo: 4 m de comprimento no chão e 0,5 m de altura no ponto mais alto. A largura da rampa é de 3 m. Qual é o volume de concreto?<svg viewBox=\"0 0 320 130\"><polygon points=\"30,105 200,105 200,65\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polygon points=\"30,105 200,105 200,65\"/><polyline points=\"200,105 250,75 250,35 200,65\"/><polyline points=\"30,105 80,75 250,35\"/></g><g fill=\"currentColor\" font-size=\"13\"><text x=\"115\" y=\"123\" text-anchor=\"middle\">4 m</text><text x=\"195\" y=\"92\" text-anchor=\"end\">0,5 m</text><text x=\"232\" y=\"104\">3 m</text></g></svg>",
-     "passos": [
-      "Ache a base do prisma: é a face que se repete ao longo da peça. Aqui é o <b>triângulo</b> do perfil; a \"altura\" do prisma é a largura de 3 m.",
-      "Área do triângulo retângulo = cateto × cateto ÷ 2. 4 × 0,5 = 2 e 2 ÷ 2 = <b>1 m²</b>.",
-      "Volume = área da base × altura do prisma: 1 × 3 = <b>3 m³</b>."
-     ],
-     "resposta": "<b>3 m³</b>. Checagem: o bloco inteiro de 4 m × 0,5 m × 3 m teria 6 m³, e a rampa é metade dele. Quem esquece o ÷ 2 do triângulo marca 6 m³."
+      "id": "m12-q2",
+      "sub": "bloco retangular e conversão cm³ → L",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Um aquário em forma de bloco retangular tem medidas internas de 50 cm de comprimento, 40 cm de largura e 30 cm de altura. A capacidade desse aquário é de",
+      "alternativas": [
+        "0,06 L",
+        "60 L",
+        "6 L",
+        "600 L",
+        "60.000 L"
+      ],
+      "correta": 1,
+      "explicacao": "Atalho: medidas em decímetros dão o volume direto em litros, porque 1 dm³ = 1 L.<br>1) Converta: 50 cm = 5 dm; 40 cm = 4 dm; 30 cm = 3 dm.<br>2) Volume = 5 × 4 × 3 = 60 dm³ = 60 L.<br>Conferência por outro caminho: 50 × 40 × 30 = 60.000 cm³; como 1 L = 1.000 cm³, dá 60.000 ÷ 1.000 = 60 L.<br>Distratores: 60.000 L é tomar centímetros cúbicos como litros; 600 L é dividir por 100 (achar que 1 L = 100 cm³); 6 L é dividir por 10.000; 0,06 L é calcular certo em metros (0,5 × 0,4 × 0,3 = 0,06 m³) e esquecer de multiplicar por 1.000."
     },
     {
-     "t": "quiz",
-     "pergunta": "Um prisma reto tem como base um triângulo retângulo de catetos 6 cm e 8 cm. A altura do prisma é 10 cm. O volume desse prisma é",
-     "alternativas": [
-      "140 cm³",
-      "240 cm³",
-      "400 cm³",
-      "480 cm³"
-     ],
-     "correta": 1,
-     "explicacao": "Área da base = 6 × 8 ÷ 2 = 24 cm². Volume = 24 × 10 = 240 cm³. Quem marca 480 cm³ esqueceu o ÷ 2 do triângulo; 400 cm³ usou a hipotenusa (10 cm) no lugar de um cateto: 8 × 10 ÷ 2 = 40 e 40 × 10 = 400; 140 cm³ somou os catetos (6 + 8 = 14) em vez de multiplicar."
+      "id": "m12-q3",
+      "sub": "bloco retangular com fração da capacidade",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Uma caixa-d'água em forma de bloco retangular, com medidas internas de 3 m, 2 m e 1,5 m, está com 2/3 de sua capacidade ocupados por água. O volume de água nessa caixa é de",
+      "alternativas": [
+        "600 L",
+        "3.000 L",
+        "6.000 L",
+        "9.000 L",
+        "60.000 L"
+      ],
+      "correta": 2,
+      "explicacao": "1) Capacidade = 3 × 2 × 1,5 = 9 m³ (faça 3 × 2 = 6 e depois 6 × 1,5 = 9).<br>2) Água = 2/3 de 9 m³ = 9 ÷ 3 × 2 = 6 m³.<br>3) Converta: 6 m³ × 1.000 = 6.000 L.<br>Distratores: 9.000 L é a capacidade total (parar no valor intermediário); 3.000 L é o que falta para encher (1/3), não o que há na caixa; 600 L vem de usar 1 m³ = 100 L; 60.000 L vem de usar 1 m³ = 10.000 L. Leia sempre a pergunta final: a banca põe a capacidade e a parte vazia entre as alternativas."
     },
     {
-     "t": "exemplo",
-     "titulo": "Do volume para o lado da base",
-     "enunciado": "Um prisma reto tem 10 cm de altura e volume de 320 cm³. A base é um triângulo retângulo com os dois catetos iguais. Quanto mede cada cateto?",
-     "passos": [
-      "Desfaça a multiplicação: área da base = volume ÷ altura. 320 ÷ 10 = <b>32 cm²</b>.",
-      "Escreva a área do triângulo com cateto x: x × x ÷ 2 = 32.",
-      "Desfaça o ÷ 2 multiplicando por 2: x × x = <b>64</b>.",
-      "Que número vezes ele mesmo dá 64? 8 × 8 = 64. Cada cateto mede <b>8 cm</b>."
-     ],
-     "resposta": "<b>8 cm</b>. Checagem: 8 × 8 ÷ 2 = 32 cm² e 32 × 10 = 320 cm³. Quem esquece o ÷ 2 procura um número cujo quadrado é 32 e não acha valor exato: sinal de que pulou um passo.",
-     "fig": "<svg viewBox=\"0 0 320 145\"><polygon points=\"40,120 140,120 40,20\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M40,110 H50 V120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70\" y=\"95\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">32 cm²</text><text x=\"90\" y=\"138\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">x</text><text x=\"28\" y=\"75\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"end\">x</text><text x=\"170\" y=\"38\" font-size=\"13\" fill=\"currentColor\">320 ÷ 10 = 32</text><text x=\"170\" y=\"60\" font-size=\"13\" fill=\"currentColor\">x × x = 64</text><text x=\"170\" y=\"82\" font-size=\"13\" fill=\"currentColor\">8 × 8 = 64</text><text x=\"170\" y=\"104\" font-size=\"13\" fill=\"currentColor\">cateto = 8 cm</text></svg>"
+      "id": "m12-q4",
+      "sub": "cubo: da capacidade à aresta",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Uma caixa de armazenamento em forma de cubo tem capacidade interna de 216 litros. A aresta interna dessa caixa mede",
+      "alternativas": [
+        "6 cm",
+        "36 cm",
+        "72 cm",
+        "60 cm",
+        "600 cm"
+      ],
+      "correta": 3,
+      "explicacao": "1) Passe litros para decímetros cúbicos: 216 L = 216 dm³ (1 L = 1 dm³).<br>2) Volume do cubo = a³. Procure o cubo perfeito: 6 × 6 × 6 = 216. Logo a = 6 dm.<br>3) Converta para a unidade pedida: 6 dm = 60 cm.<br>Distratores: 6 cm é esquecer que a aresta saiu em decímetros; 600 cm (6 m) é tratar 216 L como 216 m³; 72 cm vem de dividir 216 por 3 (confundir a³ com 3a); 36 cm vem de dividir 216 pelas 6 faces do cubo. Decore os cubos perfeitos: 8, 27, 64, 125, 216, 1.000."
     },
     {
-     "t": "conceito",
-     "titulo": "Cilindro: a base é um círculo",
-     "html": "<svg viewBox=\"0 0 320 130\"><ellipse cx=\"150\" cy=\"28\" rx=\"60\" ry=\"14\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><ellipse cx=\"150\" cy=\"28\" rx=\"60\" ry=\"14\"/><line x1=\"90\" y1=\"28\" x2=\"90\" y2=\"105\"/><line x1=\"210\" y1=\"28\" x2=\"210\" y2=\"105\"/><path d=\"M90,105 A60,14 0 0 0 210,105\"/><line x1=\"150\" y1=\"28\" x2=\"210\" y2=\"28\"/><line x1=\"228\" y1=\"28\" x2=\"228\" y2=\"105\"/><line x1=\"222\" y1=\"28\" x2=\"234\" y2=\"28\"/><line x1=\"222\" y1=\"105\" x2=\"234\" y2=\"105\"/></g><circle cx=\"150\" cy=\"28\" r=\"2.5\" fill=\"currentColor\"/><g fill=\"currentColor\" font-size=\"13\"><text x=\"180\" y=\"19\" text-anchor=\"middle\">r</text><text x=\"240\" y=\"71\">altura</text></g></svg><div class=\"formula\">V = π × r² × altura</div><ul><li>O enunciado informa o valor de π, como 3 ou 3,14. Use o que ele der.</li><li><b>r</b> é o raio. Se o enunciado dá o <b>diâmetro</b>, divida por 2 antes de tudo.</li><li>r² é r × r, e não 2 × r.</li></ul><p>Tubulão com raio de 1 m e altura de 5 m, com π = 3: 3 × 1 × 1 × 5 = <b>15 m³</b>.</p>",
-     "pontos": [
-      "Cilindro: V = <b>π × r² × altura</b>",
-      "Use o π que o enunciado der (3 ou 3,14)",
-      "Deu diâmetro? <b>Divida por 2</b>; r² = r × r, não 2 × r",
-      "Raio 1 m, altura 5 m, π = 3 → <b>15 m³</b>"
-     ]
+      "id": "m12-q5",
+      "sub": "altura do nível da água",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Uma caixa-d'água em forma de bloco retangular, com fundo de 2,5 m por 2 m (medidas internas) e 1 m de altura, está vazia. Ela recebe 4.000 litros de água. A altura atingida pela água é de",
+      "alternativas": [
+        "8 cm",
+        "125 cm",
+        "160 cm",
+        "200 cm",
+        "80 cm"
+      ],
+      "correta": 4,
+      "explicacao": "1) Converta o volume: 4.000 L = 4 m³ (1 m³ = 1.000 L).<br>2) Área do fundo = 2,5 × 2 = 5 m².<br>3) Altura = volume ÷ área da base = 4 ÷ 5 = 0,8 m = 80 cm. Cabe na caixa, que tem 1 m de altura.<br>Distratores: 8 cm vem de converter 4.000 L em 0,4 m³ (usar 1 m³ = 10.000 L); 125 cm é inverter a divisão (5 ÷ 4 = 1,25 m), resultado que nem caberia na caixa; 160 cm é dividir só por 2,5; 200 cm é dividir só por 2 (esquecer uma das medidas da base). Regra: altura = volume ÷ (comprimento × largura), com tudo em metros."
     },
     {
-     "t": "quiz",
-     "pergunta": "Uma caixa-d'água cilíndrica tem 2 m de diâmetro e 3 m de altura. Usando π = 3, a capacidade dessa caixa é de",
-     "alternativas": [
-      "36.000 L",
-      "18.000 L",
-      "9.000 L",
-      "900 L"
-     ],
-     "correta": 2,
-     "explicacao": "Raio = 2 ÷ 2 = 1 m. Volume = 3 × 1 × 1 × 3 = 9 m³ = 9.000 L. Quem marca 36.000 L usou o diâmetro como raio (3 × 2 × 2 × 3 = 36 m³); 18.000 L não elevou ao quadrado (3 × 2 × 3 = 18 m³); 900 L converteu com 1 m³ = 100 L."
+      "id": "m12-q6",
+      "sub": "tempo de enchimento com vazão",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "A caixa-d'água de uma escola municipal tem capacidade de 5.000 litros e está com 1.400 litros. Uma bomba passa a enviar água para ela a uma vazão constante de 40 litros por minuto. O tempo necessário para encher completamente a caixa é de",
+      "alternativas": [
+        "1 h 30 min",
+        "35 min",
+        "1 h 50 min",
+        "2 h 05 min",
+        "2 h 40 min"
+      ],
+      "correta": 0,
+      "explicacao": "1) Quanto falta: 5.000 − 1.400 = 3.600 L.<br>2) Tempo = volume que falta ÷ vazão = 3.600 ÷ 40 = 90 min.<br>3) Converta: 90 min = 60 min + 30 min = 1 h 30 min.<br>Distratores: 2 h 05 min (125 min) é dividir a capacidade inteira, ignorando a água que já existe; 35 min é dividir só os 1.400 L já presentes; 2 h 40 min (160 min) é somar 5.000 + 1.400; 1 h 50 min é escrever 1,5 h como \"1 h 50 min\" (0,5 h são 30 min, não 50 min)."
     },
     {
-     "t": "dica",
-     "titulo": "Pitágoras escondido no volume",
-     "html": "<p>A VUNESP já escondeu a aresta do cubo dentro de um triângulo retângulo: primeiro Pitágoras, depois o volume. Ternos prontos poupam a conta:</p><table><thead><tr><th>catetos</th><th>hipotenusa</th></tr></thead><tbody><tr><td>3 e 4</td><td>5</td></tr><tr><td>6 e 8</td><td>10</td></tr><tr><td>5 e 12</td><td>13</td></tr></tbody></table><p>Se a aresta do cubo é a hipotenusa 5, V = 5 × 5 × 5 = 125.</p><div class=\"callout\"><b>Diferença de volumes</b> de dois cubos: calcule cada volume e só depois subtraia. Arestas 5 e 4: 125 − 64 = <b>61</b>. Subtrair as arestas antes (5 − 4 = 1) dá 1, que está errado.</div>",
-     "pontos": [
-      "Ternos: 3-4-5, 6-8-10, 5-12-13",
-      "Aresta = hipotenusa 5 → V = <b>125</b>",
-      "Diferença: volumes primeiro: 125 − 64 = <b>61</b>, não 1"
-     ],
-     "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"30\" y=\"45\" width=\"75\" height=\"75\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"30,45 50,25 125,25 105,45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"125,25 125,100 105,120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"67\" y=\"88\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">125</text><text x=\"67\" y=\"140\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">aresta 5</text><text x=\"145\" y=\"90\" font-size=\"16\" fill=\"currentColor\" text-anchor=\"middle\">−</text><rect x=\"165\" y=\"60\" width=\"60\" height=\"60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"165,60 181,44 241,44 225,60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"241,44 241,104 225,120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"195\" y=\"95\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">64</text><text x=\"195\" y=\"140\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">aresta 4</text><text x=\"252\" y=\"95\" font-size=\"13\" fill=\"currentColor\">= 61</text></svg>"
+      "id": "m12-q7",
+      "sub": "prisma reto de base triangular",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Uma peça maciça de concreto tem forma de prisma reto com 5 cm de altura. A base é um triângulo retângulo cujos dois catetos têm a mesma medida. Se o volume da peça é 160 cm³, cada cateto mede",
+      "alternativas": [
+        "4 cm",
+        "8 cm",
+        "16 cm",
+        "32 cm",
+        "64 cm"
+      ],
+      "correta": 1,
+      "explicacao": "1) Volume do prisma = área da base × altura. Então área da base = 160 ÷ 5 = 32 cm².<br>2) Área do triângulo retângulo = cateto × cateto ÷ 2. Com catetos iguais a x: x² ÷ 2 = 32.<br>3) x² = 64, logo x = 8 cm.<br>Conferência: 8 × 8 ÷ 2 = 32 cm²; 32 × 5 = 160 cm³.<br>Distratores: 32 cm é parar na área da base; 64 cm é esquecer a raiz quadrada; 4 cm vem de dividir a área por 2 em vez de multiplicar (x² = 16); 16 cm vem de dividir 32 por 2 achando que já é o cateto."
+    },
+    {
+      "id": "m12-q8",
+      "sub": "diferença de volumes de cubos (com Pitágoras)",
+      "dif": 3,
+      "calc": "mental",
+      "enunciado": "Um triângulo retângulo tem catetos de 6 cm e 8 cm. Um cubo maior tem aresta igual à hipotenusa desse triângulo, e um cubo menor tem aresta igual ao menor dos catetos. A diferença entre o volume do cubo maior e o do cubo menor é",
+      "alternativas": [
+        "64 cm³",
+        "488 cm³",
+        "784 cm³",
+        "1.216 cm³",
+        "2.528 cm³"
+      ],
+      "correta": 2,
+      "explicacao": "1) Pitágoras: hipotenusa² = 6² + 8² = 36 + 64 = 100, logo hipotenusa = 10 cm (terno 6-8-10).<br>2) Cubo maior: 10³ = 1.000 cm³. Cubo menor (aresta 6 cm): 6³ = 216 cm³.<br>3) Diferença: 1.000 − 216 = 784 cm³.<br>Distratores: 64 cm³ é calcular (10 − 6)³, a diferença das arestas ao cubo, o que não vale; 488 cm³ é usar o maior cateto (8 cm) no cubo menor; 1.216 cm³ é somar os volumes; 2.528 cm³ é pular Pitágoras e tomar 6 + 8 = 14 como hipotenusa (14³ − 216)."
+    },
+    {
+      "id": "m12-q9",
+      "sub": "volume com porcentagem reversa",
+      "dif": 3,
+      "calc": "papel",
+      "enunciado": "Para um evento em Guaratinguetá, a prefeitura encheu completamente 4 caixas-d'água iguais, em forma de bloco retangular, cada uma com medidas internas de 2,5 m, 2 m e 1,2 m. Toda essa água foi retirada de um reservatório e correspondeu a 40% da capacidade dele. A capacidade desse reservatório é de",
+      "alternativas": [
+        "6.000 L",
+        "9.600 L",
+        "24.000 L",
+        "60.000 L",
+        "33.600 L"
+      ],
+      "correta": 3,
+      "explicacao": "1) Volume de uma caixa = 2,5 × 2 × 1,2 = 5 × 1,2 = 6 m³.<br>2) Quatro caixas: 4 × 6 = 24 m³ = 24.000 L.<br>3) Esses 24.000 L são 40% da capacidade C: 0,4 × C = 24.000, logo C = 24.000 ÷ 0,4 = 60.000 L.<br>Atalho: se 40% valem 24.000, 10% valem 6.000 e 100% valem 60.000.<br>Distratores: 24.000 L é parar no volume das caixas (valor intermediário); 9.600 L é calcular 40% de 24.000 (porcentagem sobre a base errada); 33.600 L é somar 40% aos 24.000; 6.000 L vem de usar 1 m³ = 100 L (2.400 ÷ 0,4)."
+    },
+    {
+      "id": "m12-q10",
+      "sub": "conversão cm³ → mL",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Uma embalagem de detergente usada na limpeza das escolas municipais tem forma de bloco retangular, com medidas internas de 10 cm, 5 cm e 20 cm. A capacidade dessa embalagem é de",
+      "alternativas": [
+        "35 mL",
+        "100 mL",
+        "10.000 mL",
+        "1.000.000 mL",
+        "1.000 mL"
+      ],
+      "correta": 4,
+      "explicacao": "1) Volume = 10 × 5 × 20 = 1.000 cm³.<br>2) Como 1 cm³ = 1 mL, a capacidade é 1.000 mL (ou seja, 1 L).<br>Distratores: 35 mL é somar as medidas (10 + 5 + 20) em vez de multiplicar; 100 mL vem de achar que 1 L = 100 mL; 10.000 mL vem de achar que 1 cm³ = 10 mL; 1.000.000 mL é tomar os 1.000 cm³ como 1.000 litros. Grave a escada: 1 L = 1 dm³ = 1.000 cm³ = 1.000 mL."
+    },
+    {
+      "id": "m12-q11",
+      "sub": "volume do cilindro",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Um tanque de piscicultura tem forma de cilindro com 6 m de diâmetro interno e 1 m de profundidade. Usando π = 3, a capacidade desse tanque é de",
+      "alternativas": [
+        "27.000 L",
+        "2.700 L",
+        "9.000 L",
+        "18.000 L",
+        "108.000 L"
+      ],
+      "correta": 0,
+      "explicacao": "1) Raio = diâmetro ÷ 2 = 6 ÷ 2 = 3 m.<br>2) Volume do cilindro = π × r² × h = 3 × 3² × 1 = 3 × 9 = 27 m³.<br>3) Converta: 27 m³ × 1.000 = 27.000 L.<br>Distratores: 108.000 L é usar o diâmetro como raio (3 × 6² × 1 = 108 m³); 18.000 L é trocar r² por 2r (3 × 6 × 1); 9.000 L é esquecer o π (só r² × h); 2.700 L vem de usar 1 m³ = 100 L. Sempre divida o diâmetro por 2 antes de elevar ao quadrado."
+    },
+    {
+      "id": "m12-q12",
+      "sub": "cilindro e tempo de enchimento",
+      "dif": 3,
+      "calc": "papel",
+      "enunciado": "Um reservatório cilíndrico vazio tem 2 m de diâmetro interno e 2 m de altura. Ele será enchido por uma torneira com vazão constante de 20 litros por minuto. Usando π = 3,14, o tempo para enchê-lo totalmente é de",
+      "alternativas": [
+        "3 h 14 min",
+        "5 h 14 min",
+        "10 h 28 min",
+        "20 h 56 min",
+        "52 h 20 min"
+      ],
+      "correta": 1,
+      "explicacao": "1) Raio = 2 ÷ 2 = 1 m.<br>2) Volume = π × r² × h = 3,14 × 1² × 2 = 6,28 m³ = 6.280 L.<br>3) Tempo = 6.280 ÷ 20 = 314 min.<br>4) 314 min = 300 min + 14 min = 5 h 14 min (cada hora tem 60 min: 5 × 60 = 300).<br>Distratores: 3 h 14 min é ler 314 min como \"3 h e 14 min\", como se a hora tivesse 100 minutos; 10 h 28 min é trocar r² por 2r (volume 12,56 m³); 20 h 56 min é usar o diâmetro como raio (volume 25,12 m³); 52 h 20 min vem de usar 1 m³ = 10.000 L."
+    },
+    {
+      "id": "m12-q13",
+      "sub": "quanto falta para encher",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Uma piscina infantil em forma de bloco retangular tem medidas internas de 4 m de comprimento, 2 m de largura e 0,5 m de profundidade. Ela já contém 1.500 litros de água. Para enchê-la completamente, faltam",
+      "alternativas": [
+        "1.500 L",
+        "4.000 L",
+        "2.500 L",
+        "5.500 L",
+        "25.000 L"
+      ],
+      "correta": 2,
+      "explicacao": "1) Capacidade = 4 × 2 × 0,5 = 4 m³ = 4.000 L.<br>2) Falta = capacidade − volume atual = 4.000 − 1.500 = 2.500 L.<br>Distratores: 4.000 L é a capacidade total (parar no passo intermediário); 1.500 L é o que já está na piscina; 5.500 L é somar em vez de subtrair; 25.000 L é a resposta certa com um zero a mais (erro de escala na conversão). Leia a pergunta: \"faltam\" pede a diferença entre o total e o que já existe."
+    },
+    {
+      "id": "m12-q14",
+      "sub": "nível da água e volume que falta",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Um reservatório em forma de bloco retangular tem fundo de 4 m por 3 m e 2 m de altura (medidas internas). A água dentro dele está a 50 cm de altura. Para enchê-lo completamente, ainda são necessários",
+      "alternativas": [
+        "1.800 L",
+        "6.000 L",
+        "12.000 L",
+        "18.000 L",
+        "24.000 L"
+      ],
+      "correta": 3,
+      "explicacao": "1) Área do fundo = 4 × 3 = 12 m².<br>2) Altura que falta ocupar = 2 m − 0,5 m = 1,5 m.<br>3) Volume que falta = 12 × 1,5 = 18 m³ = 18.000 L.<br>Conferência: capacidade 12 × 2 = 24 m³; água atual 12 × 0,5 = 6 m³; 24 − 6 = 18 m³.<br>Distratores: 24.000 L é a capacidade total; 6.000 L é a água que já existe; 12.000 L é achar que 50 cm de altura equivalem a \"50% cheio\" (o reservatório tem 2 m, então 50 cm é só 1/4); 1.800 L vem de usar 1 m³ = 100 L."
+    },
+    {
+      "id": "m12-q15",
+      "sub": "tempo para atingir um nível, com entrada e saída",
+      "dif": 3,
+      "calc": "papel",
+      "enunciado": "Um reservatório em forma de bloco retangular tem fundo de 5 m por 4 m e 2 m de altura (medidas internas). A água está a 0,5 m de altura. Ao mesmo tempo, uma bomba passa a colocar 500 litros por minuto e o abastecimento da cidade retira 100 litros por minuto, ambas as vazões constantes. A água atingirá 1,5 m de altura após",
+      "alternativas": [
+        "33 min 20 s",
+        "40 min",
+        "75 min",
+        "100 min",
+        "50 min"
+      ],
+      "correta": 4,
+      "explicacao": "1) O nível precisa subir 1,5 − 0,5 = 1 m.<br>2) Volume a acrescentar = área do fundo × subida = (5 × 4) × 1 = 20 m³ = 20.000 L.<br>3) Vazão líquida = entra − sai = 500 − 100 = 400 L/min.<br>4) Tempo = 20.000 ÷ 400 = 50 min.<br>Distratores: 40 min é ignorar a retirada (20.000 ÷ 500); 33 min 20 s é somar as vazões (20.000 ÷ 600); 75 min é calcular o tempo até encher o reservatório inteiro a partir de 0,5 m (30 m³); 100 min é calcular o volume total do reservatório (40 m³), ignorando a água que já havia e o nível pedido."
+    },
+    {
+      "id": "m12-q16",
+      "sub": "três medidas aumentadas em porcentagem",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Um tanque em forma de bloco retangular será reformado: o comprimento aumentará 10%, a largura aumentará 20% e a altura aumentará 25%. A capacidade do tanque aumentará",
+      "alternativas": [
+        "55%",
+        "65%",
+        "165%",
+        "25%",
+        "32%"
+      ],
+      "correta": 1,
+      "explicacao": "1) Cada aumento vira um fator: +10% → × 1,1; +20% → × 1,2; +25% → × 1,25.<br>2) O volume é produto das três medidas, então o fator do volume é o produto dos fatores: 1,1 × 1,2 = 1,32; 1,32 × 1,25 = 1,65.<br>3) Fator 1,65 significa aumento de 65%.<br>Teste com números: 10 m × 10 m × 4 m = 400 m³; depois, 11 × 12 × 5 = 660 m³; 660 ÷ 400 = 1,65.<br>Distratores: 55% é somar os percentuais (10% + 20% + 25%), erro clássico; 165% é ler o fator 1,65 como aumento (ele indica que o novo volume é 165% do antigo); 32% é esquecer o aumento da altura (1,1 × 1,2); 25% é considerar só o maior aumento."
+    },
+    {
+      "id": "m12-q17",
+      "sub": "volume em litros e número de recipientes",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Um tanque de lavagem em forma de bloco retangular tem medidas internas de 80 cm, 50 cm e 60 cm. Para enchê-lo completamente com baldes de 15 litros, sem desperdício, são necessários",
+      "alternativas": [
+        "2 baldes",
+        "16 baldes",
+        "160 baldes",
+        "240 baldes",
+        "16.000 baldes"
+      ],
+      "correta": 1,
+      "explicacao": "1) Passe para decímetros: 80 cm = 8 dm; 50 cm = 5 dm; 60 cm = 6 dm.<br>2) Volume = 8 × 5 × 6 = 240 dm³ = 240 L.<br>3) Número de baldes = 240 ÷ 15 = 16.<br>Distratores: 240 baldes é parar no volume em litros e esquecer a divisão; 16.000 baldes é usar os 240.000 cm³ como se fossem litros; 160 baldes vem de achar que 1 dm³ = 10 L (2.400 ÷ 15); 2 baldes vem de usar 1 m³ = 100 L (0,24 m³ viraria 24 L) e arredondar 24 ÷ 15 = 1,6 para cima."
+    },
+    {
+      "id": "m12-q18",
+      "sub": "conversão L ↔ mL e número de frascos",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Um galão em forma de cubo, com 20 cm de aresta interna, está cheio de álcool em gel. Todo esse conteúdo será distribuído em frascos de 250 mL. O número de frascos que serão completamente cheios é",
+      "alternativas": [
+        "3",
+        "8",
+        "32",
+        "16",
+        "320"
+      ],
+      "correta": 2,
+      "explicacao": "1) Volume do galão = 20 × 20 × 20 = 8.000 cm³.<br>2) Como 1 cm³ = 1 mL, são 8.000 mL (8 L).<br>3) Frascos = 8.000 ÷ 250 = 32.<br>Atalho: 250 mL = 1/4 de litro; 8 L dão 8 × 4 = 32 frascos.<br>Distratores: 8 é parar no volume em litros; 16 é dividir 8 L por 0,5 L (confundir 250 mL com meio litro); 3 vem de achar que 1 L = 100 mL (800 mL ÷ 250); 320 vem de achar que 1 L = 100 cm³ (80 L ÷ 0,25 L)."
+    },
+    {
+      "id": "m12-q19",
+      "sub": "bloco: área da base e medidas da base",
+      "dif": 3,
+      "calc": "papel",
+      "enunciado": "Um reservatório em forma de bloco retangular tem 2 m de altura e capacidade de 80.000 litros. No fundo retangular, o comprimento é 3 m maior que a largura. Será construída uma mureta em todo o contorno do fundo. O perímetro desse fundo é de",
+      "alternativas": [
+        "44 m",
+        "40 m",
+        "28 m",
+        "26 m",
+        "13 m"
+      ],
+      "correta": 3,
+      "explicacao": "1) Converta: 80.000 L = 80 m³.<br>2) Área do fundo = volume ÷ altura = 80 ÷ 2 = 40 m².<br>3) Largura x e comprimento x + 3: x(x + 3) = 40, ou x² + 3x − 40 = 0. Procure dois números com diferença 3 e produto 40: 5 e 8. Logo x = 5 m e comprimento 8 m (a raiz −8 não serve para medida).<br>4) Perímetro = 2 × (5 + 8) = 26 m.<br>Distratores: 13 m é somar só um comprimento e uma largura; 40 m é parar na área do fundo; 28 m (4 × 10) e 44 m (2 × 20) são perímetros de retângulos de área 40 que não respeitam a diferença de 3 m."
+    },
+    {
+      "id": "m12-q20",
+      "sub": "bloco com unidades misturadas",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Uma jardineira de uma praça tem interior em forma de bloco retangular com 1,5 m de comprimento, 40 cm de largura e 50 cm de profundidade. O volume de terra necessário para enchê-la é de",
+      "alternativas": [
+        "0,03 m³",
+        "3 m³",
+        "30 m³",
+        "3.000 m³",
+        "0,3 m³"
+      ],
+      "correta": 4,
+      "explicacao": "1) Deixe tudo em metros: 40 cm = 0,4 m; 50 cm = 0,5 m.<br>2) Volume = 1,5 × 0,4 × 0,5. Faça 0,4 × 0,5 = 0,2 e depois 1,5 × 0,2 = 0,3 m³ (300 litros).<br>Distratores: 3.000 m³ é multiplicar sem converter (1,5 × 40 × 50); 30 m³ é converter só a largura (1,5 × 0,4 × 50); 3 m³ é errar uma conversão e usar 40 cm = 4 m; 0,03 m³ é usar 50 cm = 0,05 m. Regra: antes de multiplicar, as três medidas na mesma unidade."
+    },
+    {
+      "id": "m12-q21",
+      "sub": "volume de concreto de laje",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "A prefeitura vai concretar a laje de cobertura de um abrigo de ônibus, com 8 m de comprimento, 5 m de largura e 10 cm de espessura. O volume de concreto necessário, em m³, é",
+      "alternativas": [
+        "0,4",
+        "4",
+        "23",
+        "40",
+        "400"
+      ],
+      "correta": 1,
+      "explicacao": "1) Antes de multiplicar, coloque tudo em metros: 10 cm = 0,1 m.<br>2) A laje é um bloco retangular: V = comprimento × largura × espessura.<br>3) V = 8 × 5 × 0,1 = 40 × 0,1 = 4 m³.<br>Erros que levam aos distratores: multiplicar 8 × 5 × 10 sem converter os centímetros dá 400; trocar 10 cm por 1 m (ou por 1 dm lido como 1) dá 40; escrever 10 cm como 0,01 m dá 0,4; somar as medidas (8 + 5 + 10) dá 23, mas volume se calcula multiplicando as três dimensões, nunca somando. Dica de checagem: 40 m² de área com 10 cm de espessura é \"um décimo de 40\", ou seja, 4 m³."
+    },
+    {
+      "id": "m12-q22",
+      "sub": "prisma reto de base trapezoidal (vala)",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Para assentar uma galeria de águas pluviais, será escavada uma vala de 50 m de comprimento cuja seção transversal é um trapézio com 0,8 m de largura no fundo, 1,2 m de largura no topo e 1,0 m de profundidade. O volume de terra escavado, em m³, é",
+      "alternativas": [
+        "150",
+        "40",
+        "50",
+        "60",
+        "100"
+      ],
+      "correta": 2,
+      "explicacao": "1) A vala é um prisma reto deitado: a \"base\" é a seção transversal (o trapézio), que se repete ao longo dos 50 m.<br>2) Área do trapézio = (base maior + base menor) × altura ÷ 2 = (1,2 + 0,8) × 1,0 ÷ 2 = 2 ÷ 2 = 1 m².<br>3) Volume do prisma = área da base × comprimento = 1 × 50 = 50 m³.<br>Erros que levam aos distratores: esquecer de dividir por 2 na área do trapézio dá 100; usar só a largura do fundo (0,8 × 1,0 × 50) dá 40; usar só a largura do topo (1,2 × 1,0 × 50) dá 60; somar as três medidas da seção (1,2 + 0,8 + 1,0 = 3) e multiplicar por 50 dá 150. Repare que a resposta certa equivale a usar a largura média (1,0 m), o que confirma o resultado."
+    },
+    {
+      "id": "m12-q23",
+      "sub": "objeto submerso (subida do nível)",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Em um laboratório de controle de obras, um tanque retangular com base de 2 m por 1,5 m contém água. Ao mergulhar totalmente uma peça de concreto, o nível da água sobe 4 cm, sem transbordar. O volume da peça, em litros, é",
+      "alternativas": [
+        "12.000",
+        "0,12",
+        "12",
+        "120",
+        "1.200"
+      ],
+      "correta": 3,
+      "explicacao": "1) Quando o objeto afunda por inteiro, ele \"empurra\" para cima um volume de água igual ao seu próprio volume. Esse volume é um bloco com a base do tanque e altura igual à subida do nível.<br>2) Converta a subida para metros: 4 cm = 0,04 m.<br>3) V = 2 × 1,5 × 0,04 = 3 × 0,04 = 0,12 m³.<br>4) Como 1 m³ = 1.000 L, 0,12 m³ = 120 L.<br>Erros que levam aos distratores: usar 4 em vez de 0,04 dá 12 m³ = 12.000 L; escrever 4 cm como 0,4 m dá 1.200 L; escrever 4 cm como 0,004 m dá 12 L; parar em 0,12 (que está em m³) e marcar como se fosse litros dá 0,12. Alternativa rápida: trabalhe em decímetros (20 dm × 15 dm × 0,4 dm = 120 dm³ = 120 L)."
+    },
+    {
+      "id": "m12-q24",
+      "sub": "quantas caixas cabem (sobra de espaço)",
+      "dif": 3,
+      "calc": "mental",
+      "enunciado": "O almoxarifado da prefeitura vai guardar caixas cúbicas de 40 cm de aresta em um compartimento de 2,0 m de comprimento, 1,5 m de largura e 1,0 m de altura. As caixas não podem ser abertas nem cortadas e ficam alinhadas às paredes. O número máximo de caixas que cabem é",
+      "alternativas": [
+        "30",
+        "40",
+        "46",
+        "47",
+        "60"
+      ],
+      "correta": 0,
+      "explicacao": "1) Quando as caixas não podem ser cortadas, não basta dividir volume por volume: é preciso ver quantas cabem em cada direção e descartar as sobras.<br>2) Comprimento: 200 ÷ 40 = 5 caixas.<br>3) Largura: 150 ÷ 40 = 3,75 → só 3 caixas inteiras (sobram 30 cm).<br>4) Altura: 100 ÷ 40 = 2,5 → só 2 camadas (sobram 20 cm).<br>5) Total: 5 × 3 × 2 = 30 caixas.<br>Erros que levam aos distratores: dividir volumes (3.000.000 cm³ ÷ 64.000 cm³ ≈ 46,9) dá 46 ou, arredondando para cima, 47 — mas esse espaço \"sobrando\" fica em faixas finas onde nenhuma caixa inteira entra; arredondar 3,75 para 4 dá 5 × 4 × 2 = 40; arredondar para cima também a altura dá 5 × 4 × 3 = 60. A divisão de volumes só vale quando todas as medidas são múltiplas da aresta da caixa."
+    },
+    {
+      "id": "m12-q25",
+      "sub": "medidas que dobram (fator 8)",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Uma escola municipal tem um reservatório cúbico de 1 m de aresta interna. O projeto de ampliação prevê trocá-lo por outro, também cúbico, com o dobro da aresta. Quantos litros a mais o novo reservatório comportará?",
+      "alternativas": [
+        "8.000",
+        "1.000",
+        "3.000",
+        "5.000",
+        "7.000"
+      ],
+      "correta": 4,
+      "explicacao": "1) Volume atual: 1 × 1 × 1 = 1 m³ = 1.000 L.<br>2) Nova aresta: 2 m. Volume novo: 2 × 2 × 2 = 8 m³ = 8.000 L. Dobrar as três medidas multiplica o volume por 2³ = 8.<br>3) A pergunta é quanto a MAIS: 8.000 − 1.000 = 7.000 L.<br>Erros que levam aos distratores: marcar a capacidade nova (8.000) em vez da diferença; achar que dobrar a aresta dobra o volume (2.000 L, ou seja, 1.000 a mais); multiplicar por 4, como se fosse área (4.000 L, ou seja, 3.000 a mais); confundir 2³ com 2 × 3 = 6 (6.000 L, ou seja, 5.000 a mais). Leia sempre o final do enunciado: aqui a grandeza pedida é o acréscimo, não o total."
+    },
+    {
+      "id": "m12-q26",
+      "sub": "aumentos percentuais nas medidas",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Um reservatório em forma de bloco retangular será ampliado: o comprimento aumentará 20% e a largura aumentará 25%, mantendo-se a mesma altura. A capacidade do reservatório aumentará",
+      "alternativas": [
+        "25%",
+        "45%",
+        "50%",
+        "150%",
+        "5%"
+      ],
+      "correta": 2,
+      "explicacao": "1) O volume é o produto das três medidas, então os fatores de aumento se MULTIPLICAM.<br>2) Comprimento +20% → fator 1,2. Largura +25% → fator 1,25. Altura igual → fator 1.<br>3) Fator do volume: 1,2 × 1,25 = 1,5.<br>4) Fator 1,5 significa aumento de 50%.<br>Erros que levam aos distratores: somar os percentuais (20% + 25% = 45%), o erro mais cobrado; ler o fator 1,5 como \"150%\" de aumento (150% é o novo volume em relação ao antigo, não o aumento); considerar só o maior aumento (25%); subtrair os percentuais (5%). Teste com números: base 10 m × 4 m vira 12 m × 5 m; área 40 m² vira 60 m², exatamente 50% a mais."
+    },
+    {
+      "id": "m12-q27",
+      "sub": "área total da superfície (tanque sem tampa)",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Um tanque de concreto sem tampa, com medidas internas de 4 m de comprimento, 3 m de largura e 2 m de altura, terá o fundo e as paredes internas impermeabilizados ao custo de R$ 30,00 por m². O custo total da impermeabilização será",
+      "alternativas": [
+        "R$ 720,00",
+        "R$ 780,00",
+        "R$ 840,00",
+        "R$ 1.200,00",
+        "R$ 1.560,00"
+      ],
+      "correta": 3,
+      "explicacao": "1) Impermeabilização é serviço de ÁREA, não de volume.<br>2) Fundo: 4 × 3 = 12 m².<br>3) Paredes: duas de 4 × 2 = 8 m² e duas de 3 × 2 = 6 m² → 16 + 12 = 28 m².<br>4) Área a tratar (sem tampa): 12 + 28 = 40 m².<br>5) Custo: 40 × 30 = R$ 1.200,00.<br>Erros que levam aos distratores: incluir a tampa (mais 12 m², total 52 m²) dá R$ 1.560,00; esquecer o fundo (28 m²) dá R$ 840,00; somar uma face de cada tipo (12 + 8 + 6 = 26 m²) dá R$ 780,00; usar o volume (4 × 3 × 2 = 24) como se fosse área dá R$ 720,00. Sempre verifique se o enunciado diz \"sem tampa\" ou \"aberto em cima\"."
+    },
+    {
+      "id": "m12-q28",
+      "sub": "cilindro (diâmetro × raio)",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Um poço cilíndrico de abastecimento de um bairro rural tem 2 m de diâmetro interno e está com 3 m de altura de água. Usando π = 3,14, o volume de água no poço, em litros, é",
+      "alternativas": [
+        "9.420",
+        "18.840",
+        "37.680",
+        "942",
+        "3.140"
+      ],
+      "correta": 0,
+      "explicacao": "1) O cilindro usa o RAIO: r = diâmetro ÷ 2 = 2 ÷ 2 = 1 m.<br>2) Área da base: π × r² = 3,14 × 1 × 1 = 3,14 m².<br>3) Volume: área da base × altura = 3,14 × 3 = 9,42 m³.<br>4) Em litros: 9,42 × 1.000 = 9.420 L.<br>Erros que levam aos distratores: usar o diâmetro como raio (3,14 × 4 × 3 = 37,68 m³) dá 37.680 L; trocar r² por 2r (3,14 × 2 × 3) dá 18.840 L; esquecer a altura e parar na área da base (3,14) dá 3.140; usar 1 m³ = 100 L dá 942. O enunciado deu o diâmetro de propósito: é a pegadinha clássica do cilindro."
+    },
+    {
+      "id": "m12-q29",
+      "sub": "cone (fator 1/3)",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "No pátio de obras da prefeitura, um monte de brita tem forma de cone, com raio da base de 3 m e altura de 2 m. Usando π = 3, o volume de brita do monte, em m³, é",
+      "alternativas": [
+        "6",
+        "18",
+        "27",
+        "54",
+        "72"
+      ],
+      "correta": 1,
+      "explicacao": "1) Cone (assim como pirâmide) tem volume igual a 1/3 da área da base × altura.<br>2) Área da base: π × r² = 3 × 3² = 3 × 9 = 27 m².<br>3) Volume: 27 × 2 ÷ 3 = 54 ÷ 3 = 18 m³.<br>Erros que levam aos distratores: esquecer o 1/3, calculando como se fosse um cilindro, dá 54; dividir por 2 em vez de 3 dá 27; usar r em vez de r² (3 × 3 × 2 ÷ 3) dá 6; tratar 3 m como diâmetro e dobrar o raio para 6 m (3 × 36 × 2 ÷ 3) dá 72. Para lembrar: um cone cabe três vezes dentro do cilindro de mesma base e mesma altura."
+    },
+    {
+      "id": "m12-q30",
+      "sub": "tempo de enchimento com nível inicial",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "A cisterna de uma creche municipal tem capacidade de 10.000 L e já contém 2.500 L. Uma bomba lança 25 L de água por minuto na cisterna, sem consumo durante o enchimento. O tempo para completar a cisterna é",
+      "alternativas": [
+        "6 h 40 min",
+        "1 h 40 min",
+        "3 h",
+        "4 h",
+        "5 h"
+      ],
+      "correta": 4,
+      "explicacao": "1) Primeiro, quanto falta: 10.000 − 2.500 = 7.500 L.<br>2) Tempo = volume que falta ÷ vazão = 7.500 ÷ 25 = 300 min.<br>3) Converta: 300 ÷ 60 = 5 h.<br>Erros que levam aos distratores: dividir a capacidade inteira (10.000 ÷ 25 = 400 min = 6 h 40 min), esquecendo a água que já havia; calcular o tempo só dos 2.500 L (100 min = 1 h 40 min); ler 300 min como \"3 h\" ou 400 min como \"4 h\", tratando a hora como se tivesse 100 minutos. Lembre: 1 h = 60 min, então divida os minutos por 60."
+    },
+    {
+      "id": "m12-q31",
+      "sub": "altura do nível a partir do volume",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Uma piscina pública retangular tem 25 m de comprimento e 10 m de largura. Ao receber 50.000 L de água, quantos centímetros o nível da água sobe?",
+      "alternativas": [
+        "500",
+        "0,2",
+        "2",
+        "20",
+        "200"
+      ],
+      "correta": 3,
+      "explicacao": "1) Converta o volume para m³: 50.000 L ÷ 1.000 = 50 m³.<br>2) Área da base (o fundo da piscina): 25 × 10 = 250 m².<br>3) Altura = volume ÷ área da base = 50 ÷ 250 = 0,2 m.<br>4) Em centímetros: 0,2 × 100 = 20 cm.<br>Erros que levam aos distratores: responder 0,2 (que está em metros) como se fosse centímetros; usar 1 m³ = 10.000 L (5 m³ ÷ 250 = 0,02 m = 2 cm); dividir só pelo comprimento (50 ÷ 25 = 2 m = 200 cm) ou só pela largura (50 ÷ 10 = 5 m = 500 cm). A altura do nível sempre se obtém dividindo o volume pela área inteira da base."
+    },
+    {
+      "id": "m12-q32",
+      "sub": "porcentagem reversa com vários reservatórios",
+      "dif": 3,
+      "calc": "papel",
+      "enunciado": "A prefeitura instalou 6 reservatórios iguais, cada um em forma de bloco retangular com 2 m × 1,5 m × 1 m, e todos estão com 3/4 da capacidade. Essa água corresponde a 40% de toda a água armazenada na rede escolar do município. O total armazenado na rede, em litros, é",
+      "alternativas": [
+        "33.750",
+        "45.000",
+        "5.400",
+        "13.500",
+        "18.000"
+      ],
+      "correta": 0,
+      "explicacao": "1) Volume de um reservatório: 2 × 1,5 × 1 = 3 m³.<br>2) Seis reservatórios: 6 × 3 = 18 m³ = 18.000 L de capacidade.<br>3) Estão com 3/4: 18.000 × 3/4 = 13.500 L de água.<br>4) Esses 13.500 L são 40% do total: total = 13.500 ÷ 0,4 = 33.750 L. (Conferência: 40% de 33.750 = 13.500.)<br>Erros que levam aos distratores: parar na água dos reservatórios (13.500) ou na capacidade deles (18.000), que são valores intermediários; ignorar o 3/4 e fazer 18.000 ÷ 0,4 = 45.000; aplicar o percentual sobre a base errada, calculando 40% de 13.500 = 5.400. Quando o enunciado diz \"corresponde a 40% do total\", o valor conhecido é a parte: divida por 0,4, não multiplique."
+    },
+    {
+      "id": "m12-q33",
+      "sub": "prisma de base triangular com Pitágoras",
+      "dif": 3,
+      "calc": "papel",
+      "enunciado": "Uma rampa maciça de concreto tem a forma de um prisma reto cuja seção é um triângulo retângulo: a projeção horizontal mede 2,4 m e a face inclinada mede 2,5 m. A largura da rampa é 1,5 m. O volume de concreto da rampa, em m³, é",
+      "alternativas": [
+        "0,18",
+        "0,84",
+        "1,26",
+        "2,52",
+        "4,50"
+      ],
+      "correta": 2,
+      "explicacao": "1) A seção é um triângulo retângulo cuja hipotenusa é a face inclinada (2,5 m) e um dos catetos é a projeção horizontal (2,4 m). Falta a altura h.<br>2) Pitágoras: h² = 2,5² − 2,4² = 6,25 − 5,76 = 0,49 → h = 0,7 m (é o terno 7, 24, 25 dividido por 10).<br>3) Área do triângulo: 2,4 × 0,7 ÷ 2 = 0,84 m².<br>4) Volume do prisma: 0,84 × 1,5 = 1,26 m³.<br>Erros que levam aos distratores: esquecer o ÷ 2 do triângulo dá 2,52; parar na área da seção dá 0,84; tratar 2,4 e 2,5 como os dois catetos (2,4 × 2,5 ÷ 2 × 1,5) dá 4,50; achar a altura subtraindo 2,5 − 2,4 = 0,1 em vez de usar Pitágoras dá 0,18."
+    },
+    {
+      "id": "m12-q34",
+      "sub": "diferença de volumes de cubos com Pitágoras",
+      "dif": 3,
+      "calc": "papel",
+      "enunciado": "Um fiscal compara duas caixas-d'água cúbicas. A aresta interna da maior é igual à diagonal de um retângulo de 30 cm por 40 cm, e a aresta interna da menor mede 40 cm. Quantos litros a caixa maior comporta a mais que a menor?",
+      "alternativas": [
+        "125",
+        "279",
+        "1",
+        "64",
+        "61"
+      ],
+      "correta": 4,
+      "explicacao": "1) Aresta da maior: diagonal do retângulo 30 × 40 → Pitágoras: d² = 30² + 40² = 900 + 1.600 = 2.500 → d = 50 cm (terno 3, 4, 5 multiplicado por 10).<br>2) Trabalhe em decímetros para obter litros direto: 50 cm = 5 dm e 40 cm = 4 dm.<br>3) Maior: 5³ = 125 dm³ = 125 L. Menor: 4³ = 64 dm³ = 64 L.<br>4) Diferença: 125 − 64 = 61 L.<br>Erros que levam aos distratores: subtrair as arestas antes de elevar ao cubo ((5 − 4)³ = 1) dá 1; somar os lados do retângulo como se fossem a diagonal (7 dm; 7³ − 4³ = 343 − 64) dá 279; marcar só o volume de uma das caixas dá 125 ou 64. Volumes se subtraem depois de calculados: a³ − b³ nunca é (a − b)³."
+    },
+    {
+      "id": "m12-q35",
+      "sub": "empilhamento de peças e conversão cm³ → m³",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Um palete de tijolos maciços entregue em uma obra da prefeitura tem 15 camadas de 60 tijolos cada. Cada tijolo mede 20 cm × 10 cm × 5 cm. O volume total ocupado pelos tijolos, em m³, é",
+      "alternativas": [
+        "0,09",
+        "0,9",
+        "9",
+        "90",
+        "900"
+      ],
+      "correta": 1,
+      "explicacao": "1) Número de tijolos: 15 camadas × 60 = 900 tijolos.<br>2) Volume de um tijolo: 20 × 10 × 5 = 1.000 cm³ = 1 dm³ = 1 L.<br>3) Volume total: 900 × 1 dm³ = 900 dm³.<br>4) Como 1 m³ = 1.000 dm³, 900 dm³ = 0,9 m³.<br>Erros que levam aos distratores: parar em 900 (que está em dm³, ou litros) e marcar como m³; usar 1 m³ = 100 dm³ (fator de comprimento, não de volume) dá 9; usar 1 m³ = 10.000 dm³ dá 0,09; usar 1 m³ = 10 dm³ dá 90. Para volume, o fator entre m e dm (10) vai ao cubo: 10 × 10 × 10 = 1.000."
+    },
+    {
+      "id": "m12-q36",
+      "sub": "comparação de capacidades (dados em texto)",
+      "dif": 2,
+      "calc": "papel",
+      "enunciado": "Em uma vistoria, o fiscal anotou três reservatórios: P, em bloco retangular de 2 m × 1,5 m × 1 m; Q, cúbico, de 1,5 m de aresta; R, cilíndrico, com 1 m de raio e 1 m de altura. Usando π = 3,14, a ordem crescente de capacidade é",
+      "alternativas": [
+        "P, R, Q",
+        "R, P, Q",
+        "P, Q, R",
+        "Q, R, P",
+        "Q, P, R"
+      ],
+      "correta": 0,
+      "explicacao": "1) P: 2 × 1,5 × 1 = 3 m³.<br>2) Q: 1,5³ = 1,5 × 1,5 × 1,5 = 2,25 × 1,5 = 3,375 m³.<br>3) R: π × r² × h = 3,14 × 1 × 1 = 3,14 m³.<br>4) Ordem crescente: 3 < 3,14 < 3,375 → P, R, Q.<br>Erros que levam aos distratores: tomar 1 m como diâmetro do cilindro (raio 0,5 m → 0,785 m³) coloca R em primeiro (R, P, Q); trocar r² por 2r (6,28 m³) põe R por último (P, Q, R); parar em 1,5² = 2,25 (só dois fatores) põe Q em primeiro (Q, P, R). A ordem Q, R, P é a decrescente: surge de ler o comando ao contrário. Os três volumes são próximos de propósito: só a conta completa decide."
+    },
+    {
+      "id": "m12-q37",
+      "sub": "área da base a partir do volume",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Uma cisterna em forma de bloco retangular, com 2 m de altura útil, deve armazenar 30.000 L de água de chuva captada do telhado de um ginásio municipal. A área mínima da base dessa cisterna, em m², é",
+      "alternativas": [
+        "60",
+        "150",
+        "1,5",
+        "15",
+        "30"
+      ],
+      "correta": 3,
+      "explicacao": "1) Converta a capacidade para m³: 30.000 L ÷ 1.000 = 30 m³.<br>2) No bloco, volume = área da base × altura; logo, área da base = volume ÷ altura.<br>3) Área = 30 ÷ 2 = 15 m².<br>Erros que levam aos distratores: multiplicar pela altura em vez de dividir (30 × 2 = 60); esquecer a altura e responder 30; usar 1 m³ = 100 L (300 m³ ÷ 2 = 150) ou 1 m³ = 10.000 L (3 m³ ÷ 2 = 1,5). Conferência: uma base de 5 m × 3 m (15 m²) com 2 m de água guarda 30 m³ = 30.000 L."
+    },
+    {
+      "id": "m12-q38",
+      "sub": "volume de concreto com perdas",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Uma praça terá 40 bancos de concreto maciço, cada um em forma de bloco de 1,5 m × 0,4 m × 0,5 m. O engenheiro da prefeitura manda pedir 10% a mais de concreto para cobrir perdas. O volume a ser pedido, em m³, é",
+      "alternativas": [
+        "132",
+        "0,33",
+        "10,8",
+        "12,0",
+        "13,2"
+      ],
+      "correta": 4,
+      "explicacao": "1) Volume de um banco: 1,5 × 0,4 × 0,5 = 0,6 × 0,5 = 0,3 m³.<br>2) Quarenta bancos: 40 × 0,3 = 12 m³.<br>3) Acréscimo de 10% para perdas: 12 × 1,1 = 13,2 m³.<br>Erros que levam aos distratores: esquecer as perdas e marcar 12,0; descontar 10% em vez de somar (12 × 0,9 = 10,8); fazer a conta para um só banco com perdas (0,3 × 1,1 = 0,33), parando no valor intermediário; errar a vírgula ao multiplicar decimais e chegar a 132. Uma conferência rápida: cada banco tem 0,3 m³, então 10 bancos têm 3 m³ e 40 bancos têm 12 m³, antes das perdas."
+    },
+    {
+      "id": "m12-q39",
+      "sub": "cilindro com vazão de entrada e de saída",
+      "dif": 3,
+      "calc": "papel",
+      "enunciado": "Um reservatório cilíndrico vazio, com 4 m de diâmetro e 2,5 m de altura, recebe 2.000 L de água por hora. Ao mesmo tempo, o abastecimento de um posto de saúde retira 500 L por hora. Usando π = 3, o tempo para encher completamente o reservatório é",
+      "alternativas": [
+        "12 h",
+        "15 h",
+        "20 h",
+        "80 h",
+        "2 h"
+      ],
+      "correta": 2,
+      "explicacao": "1) Raio: 4 ÷ 2 = 2 m. Área da base: π × r² = 3 × 4 = 12 m².<br>2) Volume: 12 × 2,5 = 30 m³ = 30.000 L.<br>3) Vazão líquida (o que fica de fato): 2.000 − 500 = 1.500 L/h.<br>4) Tempo: 30.000 ÷ 1.500 = 20 h.<br>Erros que levam aos distratores: ignorar a saída (30.000 ÷ 2.000 = 15 h); somar as vazões (30.000 ÷ 2.500 = 12 h); usar o diâmetro como raio (3 × 16 × 2,5 = 120 m³; 120.000 ÷ 1.500 = 80 h); usar 1 m³ = 100 L (3.000 ÷ 1.500 = 2 h). Quando há entrada e saída simultâneas, trabalhe com a diferença das vazões."
+    },
+    {
+      "id": "m12-q40",
+      "sub": "cubo: capacidade → aresta",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Para guardar amostras de solo, a fiscalização de obras usa uma caixa cúbica com capacidade de 64 L. A aresta interna dessa caixa mede",
+      "alternativas": [
+        "16 cm",
+        "40 cm",
+        "80 cm",
+        "4 cm",
+        "8 cm"
+      ],
+      "correta": 1,
+      "explicacao": "1) Litro e decímetro cúbico são a mesma coisa: 64 L = 64 dm³.<br>2) Cubo: V = a³. Procure o número que, multiplicado por ele mesmo três vezes, dá 64: 4 × 4 × 4 = 64. Logo, a = 4 dm.<br>3) Converta para centímetros: 4 dm = 40 cm.<br>Erros que levam aos distratores: achar a aresta certa (4) mas esquecer que ela está em decímetros, marcando 4 cm; tirar raiz quadrada em vez de cúbica (√64 = 8, lido como 8 cm ou 8 dm = 80 cm); dividir 64 por 4 e obter 16. Conferência: uma caixa de 40 cm × 40 cm × 40 cm tem 64.000 cm³ = 64.000 mL = 64 L."
     }
-   ]
-  },
-  {
-   "id": "m12-l4",
-   "titulo": "Medidas que mudam, área das faces e o que decorar",
-   "min": 6,
-   "telas": [
-    {
-     "t": "conceito",
-     "titulo": "Dobrei as medidas. O volume dobra?",
-     "html": "<p>Uma caixa cúbica tem aresta de 1 m. Outra tem aresta de 2 m. A segunda guarda o dobro?</p><svg viewBox=\"0 0 320 140\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"45\" y=\"85\" width=\"30\" height=\"30\"/><polyline points=\"45,85 57,75 87,75 75,85\"/><polyline points=\"87,75 87,105 75,115\"/><rect x=\"180\" y=\"55\" width=\"60\" height=\"60\"/><polyline points=\"180,55 204,35 264,35 240,55\"/><polyline points=\"264,35 264,95 240,115\"/></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"><line x1=\"210\" y1=\"55\" x2=\"210\" y2=\"115\"/><line x1=\"180\" y1=\"85\" x2=\"240\" y2=\"85\"/><line x1=\"210\" y1=\"55\" x2=\"234\" y2=\"35\"/><line x1=\"192\" y1=\"45\" x2=\"252\" y2=\"45\"/><line x1=\"252\" y1=\"45\" x2=\"252\" y2=\"105\"/><line x1=\"240\" y1=\"85\" x2=\"264\" y2=\"65\"/></g><g fill=\"currentColor\" font-size=\"13\"><text x=\"66\" y=\"134\" text-anchor=\"middle\">aresta 1 m</text><text x=\"222\" y=\"134\" text-anchor=\"middle\">aresta 2 m: 8 cubos</text></g></svg><p>Não: 2 × 2 × 2 = <b>8 vezes</b> mais.</p><div class=\"formula\">fator do volume = produto dos fatores das três medidas</div><table><thead><tr><th>o que dobra</th><th>volume</th></tr></thead><tbody><tr><td>só uma medida</td><td>× 2</td></tr><tr><td>duas medidas</td><td>× 4</td></tr><tr><td>as três medidas</td><td>× 8</td></tr></tbody></table>",
-     "pontos": [
-      "Fatores das medidas se <b>multiplicam</b>",
-      "Dobrar 1 medida: × 2; duas: × 4; as três: <b>× 8</b>"
-     ]
-    },
-    {
-     "t": "exemplo",
-     "titulo": "Aumentos percentuais nas medidas",
-     "enunciado": "Um reservatório em forma de bloco retangular terá o comprimento aumentado em 20% e a largura aumentada em 50%. A altura não muda. Em quantos por cento a capacidade aumenta?",
-     "passos": [
-      "Troque cada aumento pelo fator: +20% → <b>1,2</b>; +50% → <b>1,5</b>; altura igual → <b>1</b>.",
-      "Multiplique os fatores: 1,2 × 1,5 é 1,2 mais a metade de 1,2. 1,2 + 0,6 = <b>1,8</b>.",
-      "Fator 1,8 quer dizer 180% do volume antigo. Aumento: 180% − 100% = <b>80%</b>."
-     ],
-     "resposta": "<b>80%</b>. Checagem com números: bloco de 10 × 10 × 1 = 100; o novo tem 12 × 15 × 1 = 180. Quem soma 20% + 50% marca 70%, a alternativa-armadilha.",
-     "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"30\" y=\"60\" width=\"60\" height=\"60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"60\" y=\"95\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">100</text><text x=\"60\" y=\"138\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">10</text><text x=\"24\" y=\"95\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"end\">10</text><path d=\"M105,90 H150 M142,84 L150,90 L142,96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"128\" y=\"76\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">+80%</text><rect x=\"170\" y=\"30\" width=\"72\" height=\"90\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"206\" y=\"80\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">180</text><text x=\"206\" y=\"138\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">12</text><text x=\"250\" y=\"80\" font-size=\"13\" fill=\"currentColor\">15</text></svg>"
-    },
-    {
-     "t": "quiz",
-     "pergunta": "A aresta de um cubo é triplicada. O volume desse cubo fica multiplicado por",
-     "alternativas": [
-      "3",
-      "6",
-      "9",
-      "27"
-     ],
-     "correta": 3,
-     "explicacao": "As três medidas são multiplicadas por 3: 3 × 3 × 3 = 27. Quem marca 3 pensou em uma medida só; 9 é o que acontece com a área de cada face (3 × 3); 6 somou ou dobrou em vez de multiplicar os três fatores."
-    },
-    {
-     "t": "conceito",
-     "titulo": "Área das paredes: abra a caixa",
-     "html": "<p>Revestir, pintar ou impermeabilizar pede <b>área</b> (m²), não volume. Abra as 4 paredes do bloco: elas viram um retângulo só.</p><svg viewBox=\"0 0 320 110\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"22\" width=\"250\" height=\"45\"/><line x1=\"95\" y1=\"22\" x2=\"95\" y2=\"67\"/><line x1=\"145\" y1=\"22\" x2=\"145\" y2=\"67\"/><line x1=\"220\" y1=\"22\" x2=\"220\" y2=\"67\"/><line x1=\"20\" y1=\"82\" x2=\"270\" y2=\"82\"/><line x1=\"20\" y1=\"76\" x2=\"20\" y2=\"88\"/><line x1=\"270\" y1=\"76\" x2=\"270\" y2=\"88\"/></g><g fill=\"currentColor\" font-size=\"13\"><text x=\"57\" y=\"49\" text-anchor=\"middle\">3 m</text><text x=\"120\" y=\"49\" text-anchor=\"middle\">2 m</text><text x=\"182\" y=\"49\" text-anchor=\"middle\">3 m</text><text x=\"245\" y=\"49\" text-anchor=\"middle\">2 m</text><text x=\"278\" y=\"49\">1 m</text><text x=\"145\" y=\"103\" text-anchor=\"middle\">perímetro da base = 10 m</text></g></svg><div class=\"formula\">área lateral = perímetro da base × altura</div><div class=\"formula\">área total = área lateral + 2 × área da base</div><p>Base de 3 m × 2 m e altura de 1 m: perímetro = 3 + 2 + 3 + 2 = 10 m; lateral = 10 × 1 = <b>10 m²</b>; total = 10 + 2 × 6 = <b>22 m²</b>.</p>",
-     "pontos": [
-      "Área lateral = <b>perímetro da base × altura</b>",
-      "Área total = lateral + <b>2 × área da base</b>",
-      "Base 3 × 2, altura 1: lateral 10 m², total <b>22 m²</b>"
-     ]
-    },
-    {
-     "t": "exemplo",
-     "titulo": "Do volume à área lateral",
-     "enunciado": "Um reservatório em forma de bloco retangular tem volume de 60 m³ e altura de 5 m. Na base, o comprimento é 1 m maior que a largura. Qual é a área das quatro paredes laterais?",
-     "passos": [
-      "Área da base = volume ÷ altura: 60 ÷ 5 = <b>12 m²</b>.",
-      "Procure dois números com produto 12 e diferença 1: 3 × 4 = 12 e 4 − 3 = 1. A base mede <b>3 m por 4 m</b>.",
-      "Perímetro da base: 3 + 4 + 3 + 4 = <b>14 m</b>.",
-      "Área lateral = perímetro da base × altura: 14 × 5 = <b>70 m²</b>."
-     ],
-     "resposta": "<b>70 m²</b>. Checagem: duas paredes de 4 × 5 = 20 e duas de 3 × 5 = 15; 20 + 20 + 15 + 15 = 70. Os 12 m² da base são valor intermediário: não marque.",
-     "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"20\" y=\"20\" width=\"252\" height=\"90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M92,20 V110 M146,20 V110 M218,20 V110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"56\" y=\"70\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">20 m²</text><text x=\"119\" y=\"70\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">15 m²</text><text x=\"182\" y=\"70\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">20 m²</text><text x=\"245\" y=\"70\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">15 m²</text><text x=\"278\" y=\"70\" font-size=\"13\" fill=\"currentColor\">5 m</text><text x=\"56\" y=\"126\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">4 m</text><text x=\"119\" y=\"126\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">3 m</text><text x=\"182\" y=\"126\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">4 m</text><text x=\"245\" y=\"126\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">3 m</text><text x=\"146\" y=\"144\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">perímetro 14 m × 5 = 70 m²</text></svg>"
-    },
-    {
-     "t": "quiz",
-     "pergunta": "Um tanque em forma de bloco retangular, sem tampa, tem base de 3 m por 2 m e altura de 1 m. A área a impermeabilizar por dentro, somando o fundo e as quatro paredes, é",
-     "alternativas": [
-      "6 m²",
-      "10 m²",
-      "16 m²",
-      "22 m²"
-     ],
-     "correta": 2,
-     "explicacao": "Fundo: 3 × 2 = 6 m². Paredes: perímetro 10 m × altura 1 m = 10 m². Soma: 6 + 10 = 16 m². Quem marca 22 m² contou a tampa, que não existe; 10 m² esqueceu o fundo; 6 m² contou só o fundo."
-    },
-    {
-     "t": "conceito",
-     "titulo": "Dois moldes de reserva",
-     "html": "<svg viewBox=\"0 0 320 130\"><rect x=\"90\" y=\"52\" width=\"140\" height=\"63\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"90,15 90,115 230,115 230,15\"/><line x1=\"90\" y1=\"52\" x2=\"230\" y2=\"52\"/><line x1=\"90\" y1=\"72\" x2=\"230\" y2=\"72\" stroke-dasharray=\"5 4\"/><ellipse cx=\"160\" cy=\"101\" rx=\"32\" ry=\"11\"/></g><g fill=\"currentColor\" font-size=\"13\"><text x=\"238\" y=\"66\">subida</text><text x=\"160\" y=\"105\" text-anchor=\"middle\" font-size=\"11\">objeto</text></g></svg><p><b>Objeto totalmente mergulhado</b>: a água que subiu tem o volume do objeto.</p><div class=\"formula\">V do objeto = área da base × subida do nível</div><p>Aquário de base 50 cm × 40 cm; o nível sobe 2 cm: 2.000 × 2 = <b>4.000 cm³</b> = 4 L.</p><p><b>Quantas caixas cabem</b>: divida medida por medida e multiplique. Caixas cúbicas de 0,5 m num baú de 4 m × 2 m × 2 m: 8 × 4 × 4 = <b>128</b>.</p>",
-     "pontos": [
-      "Objeto mergulhado: V = <b>área da base × subida</b>",
-      "Base 50 × 40 cm, sobe 2 cm → 4.000 cm³ = <b>4 L</b>",
-      "Quantas caixas: divida medida por medida e multiplique",
-      "Cubo de 0,5 m em baú 4 × 2 × 2: 8 × 4 × 4 = <b>128</b>"
-     ]
-    },
-    {
-     "t": "dica",
-     "titulo": "O que decorar",
-     "html": "<ul><li>Bloco: comprimento × largura × altura. Cubo: a³.</li><li>Prisma reto e cilindro: área da base × altura.</li><li>1 m³ = 1.000 L · 1 dm³ = 1 L · 1 cm³ = 1 mL.</li><li>Altura = volume ÷ área da base. Tempo = volume ÷ vazão.</li><li>Medidas mudam: multiplique os fatores (dobrar tudo = × 8).</li><li>Área lateral = perímetro da base × altura.</li><li>Cubos perfeitos: 8, 27, 64, 125, 216, 1.000.</li></ul><div class=\"callout\">Pirâmide e cone valem <b>1/3</b> de área da base × altura. Não apareceram nas provas analisadas; guarde só a fração.</div><p>Antes de marcar: unidades iguais? A pergunta quer o total, a parte ou a diferença?</p>",
-     "pontos": [
-      "Prisma reto e cilindro: área da base × altura",
-      "Altura = V ÷ área da base; tempo = V ÷ vazão",
-      "Pirâmide e cone: <b>1/3</b> de área da base × altura",
-      "Antes de marcar: unidades iguais? Total, parte ou diferença?"
-     ]
-    }
-   ]
+  ],
+  "mapa": {
+    "centro": "Volumes: base × altura e litros",
+    "ramos": [
+      {
+        "titulo": "Fórmulas",
+        "itens": [
+          "Bloco: comprimento × largura × altura",
+          "Cubo: a³ = a × a × a (não 3 × a)",
+          "Prisma reto e cilindro: área da base × altura",
+          "Cilindro: π × r² × altura; r = diâmetro ÷ 2"
+        ]
+      },
+      {
+        "titulo": "Unidades",
+        "itens": [
+          "1 m³ = 1.000 L (nunca 100 L)",
+          "1 dm³ = 1 L; 1 cm³ = 1 mL",
+          "Converta antes de multiplicar: 10 cm = 0,1 m"
+        ]
+      },
+      {
+        "titulo": "Caminho de volta",
+        "itens": [
+          "Altura do nível = volume ÷ área da base",
+          "Cubos perfeitos: 8, 27, 64, 125, 216, 1.000",
+          "Tempo = volume que falta ÷ vazão"
+        ]
+      },
+      {
+        "titulo": "Partes e porcentagens",
+        "itens": [
+          "3/4 da capacidade: capacidade × 3/4",
+          "600 L são 30% → total = 600 ÷ 0,3 = 2.000 L",
+          "Falta = capacidade − o que já tem"
+        ]
+      },
+      {
+        "titulo": "Medidas que mudam",
+        "itens": [
+          "Multiplique os fatores: dobrar tudo = × 8",
+          "+20% e +50%: 1,2 × 1,5 = 1,8 → +80% (não 70%)"
+        ]
+      },
+      {
+        "titulo": "Faces e moldes de reserva",
+        "itens": [
+          "Área lateral = perímetro da base × altura",
+          "Total = lateral + 2 bases; sem tampa: + 1 base",
+          "Objeto mergulhado: área da base × subida do nível",
+          "Pirâmide e cone: 1/3 de área da base × altura"
+        ]
+      }
+    ]
   }
- ],
- "flashcards": [
-  {
-   "id": "m12-f1",
-   "frente": "Como se calcula o volume de um bloco retangular?",
-   "verso": "Comprimento × largura × altura, com as três medidas na mesma unidade. Ex.: laje de 5 m × 4 m × 0,1 m = 2 m³."
-  },
-  {
-   "id": "m12-f2",
-   "frente": "Qual é o volume de um cubo de aresta a?",
-   "verso": "a³ = a × a × a (não é 3 × a). Ex.: aresta 4 → 4 × 4 × 4 = 64."
-  },
-  {
-   "id": "m12-f3",
-   "frente": "1 m³ equivale a quantos litros?",
-   "verso": "1.000 litros. Um cubo de 1 m de aresta tem 10 × 10 × 10 = 1.000 dm³, e cada dm³ é 1 L."
-  },
-  {
-   "id": "m12-f4",
-   "frente": "1 litro equivale a qual volume?",
-   "verso": "1 dm³: um cubo de 10 cm de aresta. Também vale 1.000 cm³."
-  },
-  {
-   "id": "m12-f5",
-   "frente": "1 cm³ equivale a quanto em capacidade?",
-   "verso": "1 mL. Logo, 1.000 cm³ = 1.000 mL = 1 L."
-  },
-  {
-   "id": "m12-f6",
-   "frente": "Quais são os cubos perfeitos das arestas 2, 3, 4, 5, 6 e 10?",
-   "verso": "8, 27, 64, 125, 216 e 1.000. Servem para voltar do volume para a aresta sem calculadora."
-  },
-  {
-   "id": "m12-f7",
-   "frente": "Como achar a altura do nível da água num tanque em forma de bloco?",
-   "verso": "Altura = volume ÷ área da base, nas mesmas unidades. Ex.: 6 m³ sobre uma base de 12 m² → 0,5 m."
-  },
-  {
-   "id": "m12-f8",
-   "frente": "Qual é o volume de qualquer prisma reto?",
-   "verso": "Área da base × altura. A base é a face que se repete ao longo da peça. Base em triângulo retângulo: cateto × cateto ÷ 2."
-  },
-  {
-   "id": "m12-f9",
-   "frente": "Qual é o volume do cilindro?",
-   "verso": "π × r² × altura. O r é o raio: se o enunciado der o diâmetro, divida por 2 antes. Use o π informado na prova."
-  },
-  {
-   "id": "m12-f10",
-   "frente": "Como calcular o tempo para encher um reservatório?",
-   "verso": "Volume que falta ÷ vazão, com o volume na unidade da vazão. Falta = capacidade − o que já tem. Ex.: 1.500 L ÷ 25 L por minuto = 60 minutos."
-  },
-  {
-   "id": "m12-f11",
-   "frente": "Se as três medidas de um bloco dobram, o que acontece com o volume?",
-   "verso": "Fica 8 vezes maior: 2 × 2 × 2. Os fatores das medidas se multiplicam, não se somam."
-  },
-  {
-   "id": "m12-f12",
-   "frente": "O volume calculado é 30% da capacidade. Como achar a capacidade?",
-   "verso": "Divida o volume por 0,3. De cabeça: ache 10% e multiplique por 10. Ex.: 600 L são 30% → 10% = 200 L → total de 2.000 L."
-  },
-  {
-   "id": "m12-f13",
-   "frente": "Qual é a área lateral de um bloco retangular?",
-   "verso": "Perímetro da base × altura. A área total soma ainda 2 × área da base (fundo e tampa)."
-  },
-  {
-   "id": "m12-f14",
-   "frente": "Um objeto afunda num aquário e o nível sobe. Qual é o volume do objeto?",
-   "verso": "Área da base do aquário × subida do nível. Ex.: base de 50 cm × 40 cm, sobe 2 cm → 4.000 cm³ = 4 L."
-  }
- ],
- "questoes": [
-  {
-   "id": "m12-q1",
-   "sub": "volume do cubo e conversão m³ → L",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "Um reservatório em forma de cubo, instalado no almoxarifado da prefeitura, tem aresta interna de 2 m. A capacidade desse reservatório, em litros, é igual a",
-   "alternativas": [
-    "8.000 L",
-    "800 L",
-    "4.000 L",
-    "6.000 L",
-    "80.000 L"
-   ],
-   "correta": 0,
-   "explicacao": "1) Volume do cubo = aresta × aresta × aresta = 2 × 2 × 2 = 8 m³.<br>2) Como 1 m³ = 1.000 L, a capacidade é 8 × 1.000 = 8.000 L.<br>Erros que geram os distratores: 6.000 L vem de calcular 3 × 2 = 6 (confundir a³ com 3a); 4.000 L vem de calcular só a área de uma face (2 × 2 = 4 m²) e converter; 800 L vem de usar 1 m³ = 100 L (confusão com 1 m = 100 cm); 80.000 L vem de usar 1 m³ = 10.000 L. Grave: 1 m³ = 1.000 L e 1 dm³ = 1 L."
-  },
-  {
-   "id": "m12-q2",
-   "sub": "bloco retangular e conversão cm³ → L",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "Um aquário em forma de bloco retangular tem medidas internas de 50 cm de comprimento, 40 cm de largura e 30 cm de altura. A capacidade desse aquário é de",
-   "alternativas": [
-    "0,06 L",
-    "60 L",
-    "6 L",
-    "600 L",
-    "60.000 L"
-   ],
-   "correta": 1,
-   "explicacao": "Atalho: medidas em decímetros dão o volume direto em litros, porque 1 dm³ = 1 L.<br>1) Converta: 50 cm = 5 dm; 40 cm = 4 dm; 30 cm = 3 dm.<br>2) Volume = 5 × 4 × 3 = 60 dm³ = 60 L.<br>Conferência por outro caminho: 50 × 40 × 30 = 60.000 cm³; como 1 L = 1.000 cm³, dá 60.000 ÷ 1.000 = 60 L.<br>Distratores: 60.000 L é tomar centímetros cúbicos como litros; 600 L é dividir por 100 (achar que 1 L = 100 cm³); 6 L é dividir por 10.000; 0,06 L é calcular certo em metros (0,5 × 0,4 × 0,3 = 0,06 m³) e esquecer de multiplicar por 1.000."
-  },
-  {
-   "id": "m12-q3",
-   "sub": "bloco retangular com fração da capacidade",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Uma caixa-d'água em forma de bloco retangular, com medidas internas de 3 m, 2 m e 1,5 m, está com 2/3 de sua capacidade ocupados por água. O volume de água nessa caixa é de",
-   "alternativas": [
-    "600 L",
-    "3.000 L",
-    "6.000 L",
-    "9.000 L",
-    "60.000 L"
-   ],
-   "correta": 2,
-   "explicacao": "1) Capacidade = 3 × 2 × 1,5 = 9 m³ (faça 3 × 2 = 6 e depois 6 × 1,5 = 9).<br>2) Água = 2/3 de 9 m³ = 9 ÷ 3 × 2 = 6 m³.<br>3) Converta: 6 m³ × 1.000 = 6.000 L.<br>Distratores: 9.000 L é a capacidade total (parar no valor intermediário); 3.000 L é o que falta para encher (1/3), não o que há na caixa; 600 L vem de usar 1 m³ = 100 L; 60.000 L vem de usar 1 m³ = 10.000 L. Leia sempre a pergunta final: a banca põe a capacidade e a parte vazia entre as alternativas."
-  },
-  {
-   "id": "m12-q4",
-   "sub": "cubo: da capacidade à aresta",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Uma caixa de armazenamento em forma de cubo tem capacidade interna de 216 litros. A aresta interna dessa caixa mede",
-   "alternativas": [
-    "6 cm",
-    "36 cm",
-    "72 cm",
-    "60 cm",
-    "600 cm"
-   ],
-   "correta": 3,
-   "explicacao": "1) Passe litros para decímetros cúbicos: 216 L = 216 dm³ (1 L = 1 dm³).<br>2) Volume do cubo = a³. Procure o cubo perfeito: 6 × 6 × 6 = 216. Logo a = 6 dm.<br>3) Converta para a unidade pedida: 6 dm = 60 cm.<br>Distratores: 6 cm é esquecer que a aresta saiu em decímetros; 600 cm (6 m) é tratar 216 L como 216 m³; 72 cm vem de dividir 216 por 3 (confundir a³ com 3a); 36 cm vem de dividir 216 pelas 6 faces do cubo. Decore os cubos perfeitos: 8, 27, 64, 125, 216, 1.000."
-  },
-  {
-   "id": "m12-q5",
-   "sub": "altura do nível da água",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Uma caixa-d'água em forma de bloco retangular, com fundo de 2,5 m por 2 m (medidas internas) e 1 m de altura, está vazia. Ela recebe 4.000 litros de água. A altura atingida pela água é de",
-   "alternativas": [
-    "8 cm",
-    "125 cm",
-    "160 cm",
-    "200 cm",
-    "80 cm"
-   ],
-   "correta": 4,
-   "explicacao": "1) Converta o volume: 4.000 L = 4 m³ (1 m³ = 1.000 L).<br>2) Área do fundo = 2,5 × 2 = 5 m².<br>3) Altura = volume ÷ área da base = 4 ÷ 5 = 0,8 m = 80 cm. Cabe na caixa, que tem 1 m de altura.<br>Distratores: 8 cm vem de converter 4.000 L em 0,4 m³ (usar 1 m³ = 10.000 L); 125 cm é inverter a divisão (5 ÷ 4 = 1,25 m), resultado que nem caberia na caixa; 160 cm é dividir só por 2,5; 200 cm é dividir só por 2 (esquecer uma das medidas da base). Regra: altura = volume ÷ (comprimento × largura), com tudo em metros."
-  },
-  {
-   "id": "m12-q6",
-   "sub": "tempo de enchimento com vazão",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "A caixa-d'água de uma escola municipal tem capacidade de 5.000 litros e está com 1.400 litros. Uma bomba passa a enviar água para ela a uma vazão constante de 40 litros por minuto. O tempo necessário para encher completamente a caixa é de",
-   "alternativas": [
-    "1 h 30 min",
-    "35 min",
-    "1 h 50 min",
-    "2 h 05 min",
-    "2 h 40 min"
-   ],
-   "correta": 0,
-   "explicacao": "1) Quanto falta: 5.000 − 1.400 = 3.600 L.<br>2) Tempo = volume que falta ÷ vazão = 3.600 ÷ 40 = 90 min.<br>3) Converta: 90 min = 60 min + 30 min = 1 h 30 min.<br>Distratores: 2 h 05 min (125 min) é dividir a capacidade inteira, ignorando a água que já existe; 35 min é dividir só os 1.400 L já presentes; 2 h 40 min (160 min) é somar 5.000 + 1.400; 1 h 50 min é escrever 1,5 h como \"1 h 50 min\" (0,5 h são 30 min, não 50 min)."
-  },
-  {
-   "id": "m12-q7",
-   "sub": "prisma reto de base triangular",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Uma peça maciça de concreto tem forma de prisma reto com 5 cm de altura. A base é um triângulo retângulo cujos dois catetos têm a mesma medida. Se o volume da peça é 160 cm³, cada cateto mede",
-   "alternativas": [
-    "4 cm",
-    "8 cm",
-    "16 cm",
-    "32 cm",
-    "64 cm"
-   ],
-   "correta": 1,
-   "explicacao": "1) Volume do prisma = área da base × altura. Então área da base = 160 ÷ 5 = 32 cm².<br>2) Área do triângulo retângulo = cateto × cateto ÷ 2. Com catetos iguais a x: x² ÷ 2 = 32.<br>3) x² = 64, logo x = 8 cm.<br>Conferência: 8 × 8 ÷ 2 = 32 cm²; 32 × 5 = 160 cm³.<br>Distratores: 32 cm é parar na área da base; 64 cm é esquecer a raiz quadrada; 4 cm vem de dividir a área por 2 em vez de multiplicar (x² = 16); 16 cm vem de dividir 32 por 2 achando que já é o cateto."
-  },
-  {
-   "id": "m12-q8",
-   "sub": "diferença de volumes de cubos (com Pitágoras)",
-   "dif": 3,
-   "calc": "mental",
-   "enunciado": "Um triângulo retângulo tem catetos de 6 cm e 8 cm. Um cubo maior tem aresta igual à hipotenusa desse triângulo, e um cubo menor tem aresta igual ao menor dos catetos. A diferença entre o volume do cubo maior e o do cubo menor é",
-   "alternativas": [
-    "64 cm³",
-    "488 cm³",
-    "784 cm³",
-    "1.216 cm³",
-    "2.528 cm³"
-   ],
-   "correta": 2,
-   "explicacao": "1) Pitágoras: hipotenusa² = 6² + 8² = 36 + 64 = 100, logo hipotenusa = 10 cm (terno 6-8-10).<br>2) Cubo maior: 10³ = 1.000 cm³. Cubo menor (aresta 6 cm): 6³ = 216 cm³.<br>3) Diferença: 1.000 − 216 = 784 cm³.<br>Distratores: 64 cm³ é calcular (10 − 6)³, a diferença das arestas ao cubo, o que não vale; 488 cm³ é usar o maior cateto (8 cm) no cubo menor; 1.216 cm³ é somar os volumes; 2.528 cm³ é pular Pitágoras e tomar 6 + 8 = 14 como hipotenusa (14³ − 216)."
-  },
-  {
-   "id": "m12-q9",
-   "sub": "volume com porcentagem reversa",
-   "dif": 3,
-   "calc": "papel",
-   "enunciado": "Para um evento em Guaratinguetá, a prefeitura encheu completamente 4 caixas-d'água iguais, em forma de bloco retangular, cada uma com medidas internas de 2,5 m, 2 m e 1,2 m. Toda essa água foi retirada de um reservatório e correspondeu a 40% da capacidade dele. A capacidade desse reservatório é de",
-   "alternativas": [
-    "6.000 L",
-    "9.600 L",
-    "24.000 L",
-    "60.000 L",
-    "33.600 L"
-   ],
-   "correta": 3,
-   "explicacao": "1) Volume de uma caixa = 2,5 × 2 × 1,2 = 5 × 1,2 = 6 m³.<br>2) Quatro caixas: 4 × 6 = 24 m³ = 24.000 L.<br>3) Esses 24.000 L são 40% da capacidade C: 0,4 × C = 24.000, logo C = 24.000 ÷ 0,4 = 60.000 L.<br>Atalho: se 40% valem 24.000, 10% valem 6.000 e 100% valem 60.000.<br>Distratores: 24.000 L é parar no volume das caixas (valor intermediário); 9.600 L é calcular 40% de 24.000 (porcentagem sobre a base errada); 33.600 L é somar 40% aos 24.000; 6.000 L vem de usar 1 m³ = 100 L (2.400 ÷ 0,4)."
-  },
-  {
-   "id": "m12-q10",
-   "sub": "conversão cm³ → mL",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "Uma embalagem de detergente usada na limpeza das escolas municipais tem forma de bloco retangular, com medidas internas de 10 cm, 5 cm e 20 cm. A capacidade dessa embalagem é de",
-   "alternativas": [
-    "35 mL",
-    "100 mL",
-    "10.000 mL",
-    "1.000.000 mL",
-    "1.000 mL"
-   ],
-   "correta": 4,
-   "explicacao": "1) Volume = 10 × 5 × 20 = 1.000 cm³.<br>2) Como 1 cm³ = 1 mL, a capacidade é 1.000 mL (ou seja, 1 L).<br>Distratores: 35 mL é somar as medidas (10 + 5 + 20) em vez de multiplicar; 100 mL vem de achar que 1 L = 100 mL; 10.000 mL vem de achar que 1 cm³ = 10 mL; 1.000.000 mL é tomar os 1.000 cm³ como 1.000 litros. Grave a escada: 1 L = 1 dm³ = 1.000 cm³ = 1.000 mL."
-  },
-  {
-   "id": "m12-q11",
-   "sub": "volume do cilindro",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Um tanque de piscicultura tem forma de cilindro com 6 m de diâmetro interno e 1 m de profundidade. Usando π = 3, a capacidade desse tanque é de",
-   "alternativas": [
-    "27.000 L",
-    "2.700 L",
-    "9.000 L",
-    "18.000 L",
-    "108.000 L"
-   ],
-   "correta": 0,
-   "explicacao": "1) Raio = diâmetro ÷ 2 = 6 ÷ 2 = 3 m.<br>2) Volume do cilindro = π × r² × h = 3 × 3² × 1 = 3 × 9 = 27 m³.<br>3) Converta: 27 m³ × 1.000 = 27.000 L.<br>Distratores: 108.000 L é usar o diâmetro como raio (3 × 6² × 1 = 108 m³); 18.000 L é trocar r² por 2r (3 × 6 × 1); 9.000 L é esquecer o π (só r² × h); 2.700 L vem de usar 1 m³ = 100 L. Sempre divida o diâmetro por 2 antes de elevar ao quadrado."
-  },
-  {
-   "id": "m12-q12",
-   "sub": "cilindro e tempo de enchimento",
-   "dif": 3,
-   "calc": "papel",
-   "enunciado": "Um reservatório cilíndrico vazio tem 2 m de diâmetro interno e 2 m de altura. Ele será enchido por uma torneira com vazão constante de 20 litros por minuto. Usando π = 3,14, o tempo para enchê-lo totalmente é de",
-   "alternativas": [
-    "3 h 14 min",
-    "5 h 14 min",
-    "10 h 28 min",
-    "20 h 56 min",
-    "52 h 20 min"
-   ],
-   "correta": 1,
-   "explicacao": "1) Raio = 2 ÷ 2 = 1 m.<br>2) Volume = π × r² × h = 3,14 × 1² × 2 = 6,28 m³ = 6.280 L.<br>3) Tempo = 6.280 ÷ 20 = 314 min.<br>4) 314 min = 300 min + 14 min = 5 h 14 min (cada hora tem 60 min: 5 × 60 = 300).<br>Distratores: 3 h 14 min é ler 314 min como \"3 h e 14 min\", como se a hora tivesse 100 minutos; 10 h 28 min é trocar r² por 2r (volume 12,56 m³); 20 h 56 min é usar o diâmetro como raio (volume 25,12 m³); 52 h 20 min vem de usar 1 m³ = 10.000 L."
-  },
-  {
-   "id": "m12-q13",
-   "sub": "quanto falta para encher",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "Uma piscina infantil em forma de bloco retangular tem medidas internas de 4 m de comprimento, 2 m de largura e 0,5 m de profundidade. Ela já contém 1.500 litros de água. Para enchê-la completamente, faltam",
-   "alternativas": [
-    "1.500 L",
-    "4.000 L",
-    "2.500 L",
-    "5.500 L",
-    "25.000 L"
-   ],
-   "correta": 2,
-   "explicacao": "1) Capacidade = 4 × 2 × 0,5 = 4 m³ = 4.000 L.<br>2) Falta = capacidade − volume atual = 4.000 − 1.500 = 2.500 L.<br>Distratores: 4.000 L é a capacidade total (parar no passo intermediário); 1.500 L é o que já está na piscina; 5.500 L é somar em vez de subtrair; 25.000 L é a resposta certa com um zero a mais (erro de escala na conversão). Leia a pergunta: \"faltam\" pede a diferença entre o total e o que já existe."
-  },
-  {
-   "id": "m12-q14",
-   "sub": "nível da água e volume que falta",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Um reservatório em forma de bloco retangular tem fundo de 4 m por 3 m e 2 m de altura (medidas internas). A água dentro dele está a 50 cm de altura. Para enchê-lo completamente, ainda são necessários",
-   "alternativas": [
-    "1.800 L",
-    "6.000 L",
-    "12.000 L",
-    "18.000 L",
-    "24.000 L"
-   ],
-   "correta": 3,
-   "explicacao": "1) Área do fundo = 4 × 3 = 12 m².<br>2) Altura que falta ocupar = 2 m − 0,5 m = 1,5 m.<br>3) Volume que falta = 12 × 1,5 = 18 m³ = 18.000 L.<br>Conferência: capacidade 12 × 2 = 24 m³; água atual 12 × 0,5 = 6 m³; 24 − 6 = 18 m³.<br>Distratores: 24.000 L é a capacidade total; 6.000 L é a água que já existe; 12.000 L é achar que 50 cm de altura equivalem a \"50% cheio\" (o reservatório tem 2 m, então 50 cm é só 1/4); 1.800 L vem de usar 1 m³ = 100 L."
-  },
-  {
-   "id": "m12-q15",
-   "sub": "tempo para atingir um nível, com entrada e saída",
-   "dif": 3,
-   "calc": "papel",
-   "enunciado": "Um reservatório em forma de bloco retangular tem fundo de 5 m por 4 m e 2 m de altura (medidas internas). A água está a 0,5 m de altura. Ao mesmo tempo, uma bomba passa a colocar 500 litros por minuto e o abastecimento da cidade retira 100 litros por minuto, ambas as vazões constantes. A água atingirá 1,5 m de altura após",
-   "alternativas": [
-    "33 min 20 s",
-    "40 min",
-    "75 min",
-    "100 min",
-    "50 min"
-   ],
-   "correta": 4,
-   "explicacao": "1) O nível precisa subir 1,5 − 0,5 = 1 m.<br>2) Volume a acrescentar = área do fundo × subida = (5 × 4) × 1 = 20 m³ = 20.000 L.<br>3) Vazão líquida = entra − sai = 500 − 100 = 400 L/min.<br>4) Tempo = 20.000 ÷ 400 = 50 min.<br>Distratores: 40 min é ignorar a retirada (20.000 ÷ 500); 33 min 20 s é somar as vazões (20.000 ÷ 600); 75 min é calcular o tempo até encher o reservatório inteiro a partir de 0,5 m (30 m³); 100 min é calcular o volume total do reservatório (40 m³), ignorando a água que já havia e o nível pedido."
-  },
-  {
-   "id": "m12-q16",
-   "sub": "três medidas aumentadas em porcentagem",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Um tanque em forma de bloco retangular será reformado: o comprimento aumentará 10%, a largura aumentará 20% e a altura aumentará 25%. A capacidade do tanque aumentará",
-   "alternativas": [
-    "55%",
-    "65%",
-    "165%",
-    "25%",
-    "32%"
-   ],
-   "correta": 1,
-   "explicacao": "1) Cada aumento vira um fator: +10% → × 1,1; +20% → × 1,2; +25% → × 1,25.<br>2) O volume é produto das três medidas, então o fator do volume é o produto dos fatores: 1,1 × 1,2 = 1,32; 1,32 × 1,25 = 1,65.<br>3) Fator 1,65 significa aumento de 65%.<br>Teste com números: 10 m × 10 m × 4 m = 400 m³; depois, 11 × 12 × 5 = 660 m³; 660 ÷ 400 = 1,65.<br>Distratores: 55% é somar os percentuais (10% + 20% + 25%), erro clássico; 165% é ler o fator 1,65 como aumento (ele indica que o novo volume é 165% do antigo); 32% é esquecer o aumento da altura (1,1 × 1,2); 25% é considerar só o maior aumento."
-  },
-  {
-   "id": "m12-q17",
-   "sub": "volume em litros e número de recipientes",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Um tanque de lavagem em forma de bloco retangular tem medidas internas de 80 cm, 50 cm e 60 cm. Para enchê-lo completamente com baldes de 15 litros, sem desperdício, são necessários",
-   "alternativas": [
-    "2 baldes",
-    "16 baldes",
-    "160 baldes",
-    "240 baldes",
-    "16.000 baldes"
-   ],
-   "correta": 1,
-   "explicacao": "1) Passe para decímetros: 80 cm = 8 dm; 50 cm = 5 dm; 60 cm = 6 dm.<br>2) Volume = 8 × 5 × 6 = 240 dm³ = 240 L.<br>3) Número de baldes = 240 ÷ 15 = 16.<br>Distratores: 240 baldes é parar no volume em litros e esquecer a divisão; 16.000 baldes é usar os 240.000 cm³ como se fossem litros; 160 baldes vem de achar que 1 dm³ = 10 L (2.400 ÷ 15); 2 baldes vem de usar 1 m³ = 100 L (0,24 m³ viraria 24 L) e arredondar 24 ÷ 15 = 1,6 para cima."
-  },
-  {
-   "id": "m12-q18",
-   "sub": "conversão L ↔ mL e número de frascos",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Um galão em forma de cubo, com 20 cm de aresta interna, está cheio de álcool em gel. Todo esse conteúdo será distribuído em frascos de 250 mL. O número de frascos que serão completamente cheios é",
-   "alternativas": [
-    "3",
-    "8",
-    "32",
-    "16",
-    "320"
-   ],
-   "correta": 2,
-   "explicacao": "1) Volume do galão = 20 × 20 × 20 = 8.000 cm³.<br>2) Como 1 cm³ = 1 mL, são 8.000 mL (8 L).<br>3) Frascos = 8.000 ÷ 250 = 32.<br>Atalho: 250 mL = 1/4 de litro; 8 L dão 8 × 4 = 32 frascos.<br>Distratores: 8 é parar no volume em litros; 16 é dividir 8 L por 0,5 L (confundir 250 mL com meio litro); 3 vem de achar que 1 L = 100 mL (800 mL ÷ 250); 320 vem de achar que 1 L = 100 cm³ (80 L ÷ 0,25 L)."
-  },
-  {
-   "id": "m12-q19",
-   "sub": "bloco: área da base e medidas da base",
-   "dif": 3,
-   "calc": "papel",
-   "enunciado": "Um reservatório em forma de bloco retangular tem 2 m de altura e capacidade de 80.000 litros. No fundo retangular, o comprimento é 3 m maior que a largura. Será construída uma mureta em todo o contorno do fundo. O perímetro desse fundo é de",
-   "alternativas": [
-    "44 m",
-    "40 m",
-    "28 m",
-    "26 m",
-    "13 m"
-   ],
-   "correta": 3,
-   "explicacao": "1) Converta: 80.000 L = 80 m³.<br>2) Área do fundo = volume ÷ altura = 80 ÷ 2 = 40 m².<br>3) Largura x e comprimento x + 3: x(x + 3) = 40, ou x² + 3x − 40 = 0. Procure dois números com diferença 3 e produto 40: 5 e 8. Logo x = 5 m e comprimento 8 m (a raiz −8 não serve para medida).<br>4) Perímetro = 2 × (5 + 8) = 26 m.<br>Distratores: 13 m é somar só um comprimento e uma largura; 40 m é parar na área do fundo; 28 m (4 × 10) e 44 m (2 × 20) são perímetros de retângulos de área 40 que não respeitam a diferença de 3 m."
-  },
-  {
-   "id": "m12-q20",
-   "sub": "bloco com unidades misturadas",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "Uma jardineira de uma praça tem interior em forma de bloco retangular com 1,5 m de comprimento, 40 cm de largura e 50 cm de profundidade. O volume de terra necessário para enchê-la é de",
-   "alternativas": [
-    "0,03 m³",
-    "3 m³",
-    "30 m³",
-    "3.000 m³",
-    "0,3 m³"
-   ],
-   "correta": 4,
-   "explicacao": "1) Deixe tudo em metros: 40 cm = 0,4 m; 50 cm = 0,5 m.<br>2) Volume = 1,5 × 0,4 × 0,5. Faça 0,4 × 0,5 = 0,2 e depois 1,5 × 0,2 = 0,3 m³ (300 litros).<br>Distratores: 3.000 m³ é multiplicar sem converter (1,5 × 40 × 50); 30 m³ é converter só a largura (1,5 × 0,4 × 50); 3 m³ é errar uma conversão e usar 40 cm = 4 m; 0,03 m³ é usar 50 cm = 0,05 m. Regra: antes de multiplicar, as três medidas na mesma unidade."
-  },
-  {
-   "id": "m12-q21",
-   "sub": "volume de concreto de laje",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "A prefeitura vai concretar a laje de cobertura de um abrigo de ônibus, com 8 m de comprimento, 5 m de largura e 10 cm de espessura. O volume de concreto necessário, em m³, é",
-   "alternativas": [
-    "0,4",
-    "4",
-    "23",
-    "40",
-    "400"
-   ],
-   "correta": 1,
-   "explicacao": "1) Antes de multiplicar, coloque tudo em metros: 10 cm = 0,1 m.<br>2) A laje é um bloco retangular: V = comprimento × largura × espessura.<br>3) V = 8 × 5 × 0,1 = 40 × 0,1 = 4 m³.<br>Erros que levam aos distratores: multiplicar 8 × 5 × 10 sem converter os centímetros dá 400; trocar 10 cm por 1 m (ou por 1 dm lido como 1) dá 40; escrever 10 cm como 0,01 m dá 0,4; somar as medidas (8 + 5 + 10) dá 23, mas volume se calcula multiplicando as três dimensões, nunca somando. Dica de checagem: 40 m² de área com 10 cm de espessura é \"um décimo de 40\", ou seja, 4 m³."
-  },
-  {
-   "id": "m12-q22",
-   "sub": "prisma reto de base trapezoidal (vala)",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Para assentar uma galeria de águas pluviais, será escavada uma vala de 50 m de comprimento cuja seção transversal é um trapézio com 0,8 m de largura no fundo, 1,2 m de largura no topo e 1,0 m de profundidade. O volume de terra escavado, em m³, é",
-   "alternativas": [
-    "150",
-    "40",
-    "50",
-    "60",
-    "100"
-   ],
-   "correta": 2,
-   "explicacao": "1) A vala é um prisma reto deitado: a \"base\" é a seção transversal (o trapézio), que se repete ao longo dos 50 m.<br>2) Área do trapézio = (base maior + base menor) × altura ÷ 2 = (1,2 + 0,8) × 1,0 ÷ 2 = 2 ÷ 2 = 1 m².<br>3) Volume do prisma = área da base × comprimento = 1 × 50 = 50 m³.<br>Erros que levam aos distratores: esquecer de dividir por 2 na área do trapézio dá 100; usar só a largura do fundo (0,8 × 1,0 × 50) dá 40; usar só a largura do topo (1,2 × 1,0 × 50) dá 60; somar as três medidas da seção (1,2 + 0,8 + 1,0 = 3) e multiplicar por 50 dá 150. Repare que a resposta certa equivale a usar a largura média (1,0 m), o que confirma o resultado."
-  },
-  {
-   "id": "m12-q23",
-   "sub": "objeto submerso (subida do nível)",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Em um laboratório de controle de obras, um tanque retangular com base de 2 m por 1,5 m contém água. Ao mergulhar totalmente uma peça de concreto, o nível da água sobe 4 cm, sem transbordar. O volume da peça, em litros, é",
-   "alternativas": [
-    "12.000",
-    "0,12",
-    "12",
-    "120",
-    "1.200"
-   ],
-   "correta": 3,
-   "explicacao": "1) Quando o objeto afunda por inteiro, ele \"empurra\" para cima um volume de água igual ao seu próprio volume. Esse volume é um bloco com a base do tanque e altura igual à subida do nível.<br>2) Converta a subida para metros: 4 cm = 0,04 m.<br>3) V = 2 × 1,5 × 0,04 = 3 × 0,04 = 0,12 m³.<br>4) Como 1 m³ = 1.000 L, 0,12 m³ = 120 L.<br>Erros que levam aos distratores: usar 4 em vez de 0,04 dá 12 m³ = 12.000 L; escrever 4 cm como 0,4 m dá 1.200 L; escrever 4 cm como 0,004 m dá 12 L; parar em 0,12 (que está em m³) e marcar como se fosse litros dá 0,12. Alternativa rápida: trabalhe em decímetros (20 dm × 15 dm × 0,4 dm = 120 dm³ = 120 L)."
-  },
-  {
-   "id": "m12-q24",
-   "sub": "quantas caixas cabem (sobra de espaço)",
-   "dif": 3,
-   "calc": "mental",
-   "enunciado": "O almoxarifado da prefeitura vai guardar caixas cúbicas de 40 cm de aresta em um compartimento de 2,0 m de comprimento, 1,5 m de largura e 1,0 m de altura. As caixas não podem ser abertas nem cortadas e ficam alinhadas às paredes. O número máximo de caixas que cabem é",
-   "alternativas": [
-    "30",
-    "40",
-    "46",
-    "47",
-    "60"
-   ],
-   "correta": 0,
-   "explicacao": "1) Quando as caixas não podem ser cortadas, não basta dividir volume por volume: é preciso ver quantas cabem em cada direção e descartar as sobras.<br>2) Comprimento: 200 ÷ 40 = 5 caixas.<br>3) Largura: 150 ÷ 40 = 3,75 → só 3 caixas inteiras (sobram 30 cm).<br>4) Altura: 100 ÷ 40 = 2,5 → só 2 camadas (sobram 20 cm).<br>5) Total: 5 × 3 × 2 = 30 caixas.<br>Erros que levam aos distratores: dividir volumes (3.000.000 cm³ ÷ 64.000 cm³ ≈ 46,9) dá 46 ou, arredondando para cima, 47 — mas esse espaço \"sobrando\" fica em faixas finas onde nenhuma caixa inteira entra; arredondar 3,75 para 4 dá 5 × 4 × 2 = 40; arredondar para cima também a altura dá 5 × 4 × 3 = 60. A divisão de volumes só vale quando todas as medidas são múltiplas da aresta da caixa."
-  },
-  {
-   "id": "m12-q25",
-   "sub": "medidas que dobram (fator 8)",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Uma escola municipal tem um reservatório cúbico de 1 m de aresta interna. O projeto de ampliação prevê trocá-lo por outro, também cúbico, com o dobro da aresta. Quantos litros a mais o novo reservatório comportará?",
-   "alternativas": [
-    "8.000",
-    "1.000",
-    "3.000",
-    "5.000",
-    "7.000"
-   ],
-   "correta": 4,
-   "explicacao": "1) Volume atual: 1 × 1 × 1 = 1 m³ = 1.000 L.<br>2) Nova aresta: 2 m. Volume novo: 2 × 2 × 2 = 8 m³ = 8.000 L. Dobrar as três medidas multiplica o volume por 2³ = 8.<br>3) A pergunta é quanto a MAIS: 8.000 − 1.000 = 7.000 L.<br>Erros que levam aos distratores: marcar a capacidade nova (8.000) em vez da diferença; achar que dobrar a aresta dobra o volume (2.000 L, ou seja, 1.000 a mais); multiplicar por 4, como se fosse área (4.000 L, ou seja, 3.000 a mais); confundir 2³ com 2 × 3 = 6 (6.000 L, ou seja, 5.000 a mais). Leia sempre o final do enunciado: aqui a grandeza pedida é o acréscimo, não o total."
-  },
-  {
-   "id": "m12-q26",
-   "sub": "aumentos percentuais nas medidas",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Um reservatório em forma de bloco retangular será ampliado: o comprimento aumentará 20% e a largura aumentará 25%, mantendo-se a mesma altura. A capacidade do reservatório aumentará",
-   "alternativas": [
-    "25%",
-    "45%",
-    "50%",
-    "150%",
-    "5%"
-   ],
-   "correta": 2,
-   "explicacao": "1) O volume é o produto das três medidas, então os fatores de aumento se MULTIPLICAM.<br>2) Comprimento +20% → fator 1,2. Largura +25% → fator 1,25. Altura igual → fator 1.<br>3) Fator do volume: 1,2 × 1,25 = 1,5.<br>4) Fator 1,5 significa aumento de 50%.<br>Erros que levam aos distratores: somar os percentuais (20% + 25% = 45%), o erro mais cobrado; ler o fator 1,5 como \"150%\" de aumento (150% é o novo volume em relação ao antigo, não o aumento); considerar só o maior aumento (25%); subtrair os percentuais (5%). Teste com números: base 10 m × 4 m vira 12 m × 5 m; área 40 m² vira 60 m², exatamente 50% a mais."
-  },
-  {
-   "id": "m12-q27",
-   "sub": "área total da superfície (tanque sem tampa)",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Um tanque de concreto sem tampa, com medidas internas de 4 m de comprimento, 3 m de largura e 2 m de altura, terá o fundo e as paredes internas impermeabilizados ao custo de R$ 30,00 por m². O custo total da impermeabilização será",
-   "alternativas": [
-    "R$ 720,00",
-    "R$ 780,00",
-    "R$ 840,00",
-    "R$ 1.200,00",
-    "R$ 1.560,00"
-   ],
-   "correta": 3,
-   "explicacao": "1) Impermeabilização é serviço de ÁREA, não de volume.<br>2) Fundo: 4 × 3 = 12 m².<br>3) Paredes: duas de 4 × 2 = 8 m² e duas de 3 × 2 = 6 m² → 16 + 12 = 28 m².<br>4) Área a tratar (sem tampa): 12 + 28 = 40 m².<br>5) Custo: 40 × 30 = R$ 1.200,00.<br>Erros que levam aos distratores: incluir a tampa (mais 12 m², total 52 m²) dá R$ 1.560,00; esquecer o fundo (28 m²) dá R$ 840,00; somar uma face de cada tipo (12 + 8 + 6 = 26 m²) dá R$ 780,00; usar o volume (4 × 3 × 2 = 24) como se fosse área dá R$ 720,00. Sempre verifique se o enunciado diz \"sem tampa\" ou \"aberto em cima\"."
-  },
-  {
-   "id": "m12-q28",
-   "sub": "cilindro (diâmetro × raio)",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Um poço cilíndrico de abastecimento de um bairro rural tem 2 m de diâmetro interno e está com 3 m de altura de água. Usando π = 3,14, o volume de água no poço, em litros, é",
-   "alternativas": [
-    "9.420",
-    "18.840",
-    "37.680",
-    "942",
-    "3.140"
-   ],
-   "correta": 0,
-   "explicacao": "1) O cilindro usa o RAIO: r = diâmetro ÷ 2 = 2 ÷ 2 = 1 m.<br>2) Área da base: π × r² = 3,14 × 1 × 1 = 3,14 m².<br>3) Volume: área da base × altura = 3,14 × 3 = 9,42 m³.<br>4) Em litros: 9,42 × 1.000 = 9.420 L.<br>Erros que levam aos distratores: usar o diâmetro como raio (3,14 × 4 × 3 = 37,68 m³) dá 37.680 L; trocar r² por 2r (3,14 × 2 × 3) dá 18.840 L; esquecer a altura e parar na área da base (3,14) dá 3.140; usar 1 m³ = 100 L dá 942. O enunciado deu o diâmetro de propósito: é a pegadinha clássica do cilindro."
-  },
-  {
-   "id": "m12-q29",
-   "sub": "cone (fator 1/3)",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "No pátio de obras da prefeitura, um monte de brita tem forma de cone, com raio da base de 3 m e altura de 2 m. Usando π = 3, o volume de brita do monte, em m³, é",
-   "alternativas": [
-    "6",
-    "18",
-    "27",
-    "54",
-    "72"
-   ],
-   "correta": 1,
-   "explicacao": "1) Cone (assim como pirâmide) tem volume igual a 1/3 da área da base × altura.<br>2) Área da base: π × r² = 3 × 3² = 3 × 9 = 27 m².<br>3) Volume: 27 × 2 ÷ 3 = 54 ÷ 3 = 18 m³.<br>Erros que levam aos distratores: esquecer o 1/3, calculando como se fosse um cilindro, dá 54; dividir por 2 em vez de 3 dá 27; usar r em vez de r² (3 × 3 × 2 ÷ 3) dá 6; tratar 3 m como diâmetro e dobrar o raio para 6 m (3 × 36 × 2 ÷ 3) dá 72. Para lembrar: um cone cabe três vezes dentro do cilindro de mesma base e mesma altura."
-  },
-  {
-   "id": "m12-q30",
-   "sub": "tempo de enchimento com nível inicial",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "A cisterna de uma creche municipal tem capacidade de 10.000 L e já contém 2.500 L. Uma bomba lança 25 L de água por minuto na cisterna, sem consumo durante o enchimento. O tempo para completar a cisterna é",
-   "alternativas": [
-    "6 h 40 min",
-    "1 h 40 min",
-    "3 h",
-    "4 h",
-    "5 h"
-   ],
-   "correta": 4,
-   "explicacao": "1) Primeiro, quanto falta: 10.000 − 2.500 = 7.500 L.<br>2) Tempo = volume que falta ÷ vazão = 7.500 ÷ 25 = 300 min.<br>3) Converta: 300 ÷ 60 = 5 h.<br>Erros que levam aos distratores: dividir a capacidade inteira (10.000 ÷ 25 = 400 min = 6 h 40 min), esquecendo a água que já havia; calcular o tempo só dos 2.500 L (100 min = 1 h 40 min); ler 300 min como \"3 h\" ou 400 min como \"4 h\", tratando a hora como se tivesse 100 minutos. Lembre: 1 h = 60 min, então divida os minutos por 60."
-  },
-  {
-   "id": "m12-q31",
-   "sub": "altura do nível a partir do volume",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "Uma piscina pública retangular tem 25 m de comprimento e 10 m de largura. Ao receber 50.000 L de água, quantos centímetros o nível da água sobe?",
-   "alternativas": [
-    "500",
-    "0,2",
-    "2",
-    "20",
-    "200"
-   ],
-   "correta": 3,
-   "explicacao": "1) Converta o volume para m³: 50.000 L ÷ 1.000 = 50 m³.<br>2) Área da base (o fundo da piscina): 25 × 10 = 250 m².<br>3) Altura = volume ÷ área da base = 50 ÷ 250 = 0,2 m.<br>4) Em centímetros: 0,2 × 100 = 20 cm.<br>Erros que levam aos distratores: responder 0,2 (que está em metros) como se fosse centímetros; usar 1 m³ = 10.000 L (5 m³ ÷ 250 = 0,02 m = 2 cm); dividir só pelo comprimento (50 ÷ 25 = 2 m = 200 cm) ou só pela largura (50 ÷ 10 = 5 m = 500 cm). A altura do nível sempre se obtém dividindo o volume pela área inteira da base."
-  },
-  {
-   "id": "m12-q32",
-   "sub": "porcentagem reversa com vários reservatórios",
-   "dif": 3,
-   "calc": "papel",
-   "enunciado": "A prefeitura instalou 6 reservatórios iguais, cada um em forma de bloco retangular com 2 m × 1,5 m × 1 m, e todos estão com 3/4 da capacidade. Essa água corresponde a 40% de toda a água armazenada na rede escolar do município. O total armazenado na rede, em litros, é",
-   "alternativas": [
-    "33.750",
-    "45.000",
-    "5.400",
-    "13.500",
-    "18.000"
-   ],
-   "correta": 0,
-   "explicacao": "1) Volume de um reservatório: 2 × 1,5 × 1 = 3 m³.<br>2) Seis reservatórios: 6 × 3 = 18 m³ = 18.000 L de capacidade.<br>3) Estão com 3/4: 18.000 × 3/4 = 13.500 L de água.<br>4) Esses 13.500 L são 40% do total: total = 13.500 ÷ 0,4 = 33.750 L. (Conferência: 40% de 33.750 = 13.500.)<br>Erros que levam aos distratores: parar na água dos reservatórios (13.500) ou na capacidade deles (18.000), que são valores intermediários; ignorar o 3/4 e fazer 18.000 ÷ 0,4 = 45.000; aplicar o percentual sobre a base errada, calculando 40% de 13.500 = 5.400. Quando o enunciado diz \"corresponde a 40% do total\", o valor conhecido é a parte: divida por 0,4, não multiplique."
-  },
-  {
-   "id": "m12-q33",
-   "sub": "prisma de base triangular com Pitágoras",
-   "dif": 3,
-   "calc": "papel",
-   "enunciado": "Uma rampa maciça de concreto tem a forma de um prisma reto cuja seção é um triângulo retângulo: a projeção horizontal mede 2,4 m e a face inclinada mede 2,5 m. A largura da rampa é 1,5 m. O volume de concreto da rampa, em m³, é",
-   "alternativas": [
-    "0,18",
-    "0,84",
-    "1,26",
-    "2,52",
-    "4,50"
-   ],
-   "correta": 2,
-   "explicacao": "1) A seção é um triângulo retângulo cuja hipotenusa é a face inclinada (2,5 m) e um dos catetos é a projeção horizontal (2,4 m). Falta a altura h.<br>2) Pitágoras: h² = 2,5² − 2,4² = 6,25 − 5,76 = 0,49 → h = 0,7 m (é o terno 7, 24, 25 dividido por 10).<br>3) Área do triângulo: 2,4 × 0,7 ÷ 2 = 0,84 m².<br>4) Volume do prisma: 0,84 × 1,5 = 1,26 m³.<br>Erros que levam aos distratores: esquecer o ÷ 2 do triângulo dá 2,52; parar na área da seção dá 0,84; tratar 2,4 e 2,5 como os dois catetos (2,4 × 2,5 ÷ 2 × 1,5) dá 4,50; achar a altura subtraindo 2,5 − 2,4 = 0,1 em vez de usar Pitágoras dá 0,18."
-  },
-  {
-   "id": "m12-q34",
-   "sub": "diferença de volumes de cubos com Pitágoras",
-   "dif": 3,
-   "calc": "papel",
-   "enunciado": "Um fiscal compara duas caixas-d'água cúbicas. A aresta interna da maior é igual à diagonal de um retângulo de 30 cm por 40 cm, e a aresta interna da menor mede 40 cm. Quantos litros a caixa maior comporta a mais que a menor?",
-   "alternativas": [
-    "125",
-    "279",
-    "1",
-    "64",
-    "61"
-   ],
-   "correta": 4,
-   "explicacao": "1) Aresta da maior: diagonal do retângulo 30 × 40 → Pitágoras: d² = 30² + 40² = 900 + 1.600 = 2.500 → d = 50 cm (terno 3, 4, 5 multiplicado por 10).<br>2) Trabalhe em decímetros para obter litros direto: 50 cm = 5 dm e 40 cm = 4 dm.<br>3) Maior: 5³ = 125 dm³ = 125 L. Menor: 4³ = 64 dm³ = 64 L.<br>4) Diferença: 125 − 64 = 61 L.<br>Erros que levam aos distratores: subtrair as arestas antes de elevar ao cubo ((5 − 4)³ = 1) dá 1; somar os lados do retângulo como se fossem a diagonal (7 dm; 7³ − 4³ = 343 − 64) dá 279; marcar só o volume de uma das caixas dá 125 ou 64. Volumes se subtraem depois de calculados: a³ − b³ nunca é (a − b)³."
-  },
-  {
-   "id": "m12-q35",
-   "sub": "empilhamento de peças e conversão cm³ → m³",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "Um palete de tijolos maciços entregue em uma obra da prefeitura tem 15 camadas de 60 tijolos cada. Cada tijolo mede 20 cm × 10 cm × 5 cm. O volume total ocupado pelos tijolos, em m³, é",
-   "alternativas": [
-    "0,09",
-    "0,9",
-    "9",
-    "90",
-    "900"
-   ],
-   "correta": 1,
-   "explicacao": "1) Número de tijolos: 15 camadas × 60 = 900 tijolos.<br>2) Volume de um tijolo: 20 × 10 × 5 = 1.000 cm³ = 1 dm³ = 1 L.<br>3) Volume total: 900 × 1 dm³ = 900 dm³.<br>4) Como 1 m³ = 1.000 dm³, 900 dm³ = 0,9 m³.<br>Erros que levam aos distratores: parar em 900 (que está em dm³, ou litros) e marcar como m³; usar 1 m³ = 100 dm³ (fator de comprimento, não de volume) dá 9; usar 1 m³ = 10.000 dm³ dá 0,09; usar 1 m³ = 10 dm³ dá 90. Para volume, o fator entre m e dm (10) vai ao cubo: 10 × 10 × 10 = 1.000."
-  },
-  {
-   "id": "m12-q36",
-   "sub": "comparação de capacidades (dados em texto)",
-   "dif": 2,
-   "calc": "papel",
-   "enunciado": "Em uma vistoria, o fiscal anotou três reservatórios: P, em bloco retangular de 2 m × 1,5 m × 1 m; Q, cúbico, de 1,5 m de aresta; R, cilíndrico, com 1 m de raio e 1 m de altura. Usando π = 3,14, a ordem crescente de capacidade é",
-   "alternativas": [
-    "P, R, Q",
-    "R, P, Q",
-    "P, Q, R",
-    "Q, R, P",
-    "Q, P, R"
-   ],
-   "correta": 0,
-   "explicacao": "1) P: 2 × 1,5 × 1 = 3 m³.<br>2) Q: 1,5³ = 1,5 × 1,5 × 1,5 = 2,25 × 1,5 = 3,375 m³.<br>3) R: π × r² × h = 3,14 × 1 × 1 = 3,14 m³.<br>4) Ordem crescente: 3 < 3,14 < 3,375 → P, R, Q.<br>Erros que levam aos distratores: tomar 1 m como diâmetro do cilindro (raio 0,5 m → 0,785 m³) coloca R em primeiro (R, P, Q); trocar r² por 2r (6,28 m³) põe R por último (P, Q, R); parar em 1,5² = 2,25 (só dois fatores) põe Q em primeiro (Q, P, R). A ordem Q, R, P é a decrescente: surge de ler o comando ao contrário. Os três volumes são próximos de propósito: só a conta completa decide."
-  },
-  {
-   "id": "m12-q37",
-   "sub": "área da base a partir do volume",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "Uma cisterna em forma de bloco retangular, com 2 m de altura útil, deve armazenar 30.000 L de água de chuva captada do telhado de um ginásio municipal. A área mínima da base dessa cisterna, em m², é",
-   "alternativas": [
-    "60",
-    "150",
-    "1,5",
-    "15",
-    "30"
-   ],
-   "correta": 3,
-   "explicacao": "1) Converta a capacidade para m³: 30.000 L ÷ 1.000 = 30 m³.<br>2) No bloco, volume = área da base × altura; logo, área da base = volume ÷ altura.<br>3) Área = 30 ÷ 2 = 15 m².<br>Erros que levam aos distratores: multiplicar pela altura em vez de dividir (30 × 2 = 60); esquecer a altura e responder 30; usar 1 m³ = 100 L (300 m³ ÷ 2 = 150) ou 1 m³ = 10.000 L (3 m³ ÷ 2 = 1,5). Conferência: uma base de 5 m × 3 m (15 m²) com 2 m de água guarda 30 m³ = 30.000 L."
-  },
-  {
-   "id": "m12-q38",
-   "sub": "volume de concreto com perdas",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Uma praça terá 40 bancos de concreto maciço, cada um em forma de bloco de 1,5 m × 0,4 m × 0,5 m. O engenheiro da prefeitura manda pedir 10% a mais de concreto para cobrir perdas. O volume a ser pedido, em m³, é",
-   "alternativas": [
-    "132",
-    "0,33",
-    "10,8",
-    "12,0",
-    "13,2"
-   ],
-   "correta": 4,
-   "explicacao": "1) Volume de um banco: 1,5 × 0,4 × 0,5 = 0,6 × 0,5 = 0,3 m³.<br>2) Quarenta bancos: 40 × 0,3 = 12 m³.<br>3) Acréscimo de 10% para perdas: 12 × 1,1 = 13,2 m³.<br>Erros que levam aos distratores: esquecer as perdas e marcar 12,0; descontar 10% em vez de somar (12 × 0,9 = 10,8); fazer a conta para um só banco com perdas (0,3 × 1,1 = 0,33), parando no valor intermediário; errar a vírgula ao multiplicar decimais e chegar a 132. Uma conferência rápida: cada banco tem 0,3 m³, então 10 bancos têm 3 m³ e 40 bancos têm 12 m³, antes das perdas."
-  },
-  {
-   "id": "m12-q39",
-   "sub": "cilindro com vazão de entrada e de saída",
-   "dif": 3,
-   "calc": "papel",
-   "enunciado": "Um reservatório cilíndrico vazio, com 4 m de diâmetro e 2,5 m de altura, recebe 2.000 L de água por hora. Ao mesmo tempo, o abastecimento de um posto de saúde retira 500 L por hora. Usando π = 3, o tempo para encher completamente o reservatório é",
-   "alternativas": [
-    "12 h",
-    "15 h",
-    "20 h",
-    "80 h",
-    "2 h"
-   ],
-   "correta": 2,
-   "explicacao": "1) Raio: 4 ÷ 2 = 2 m. Área da base: π × r² = 3 × 4 = 12 m².<br>2) Volume: 12 × 2,5 = 30 m³ = 30.000 L.<br>3) Vazão líquida (o que fica de fato): 2.000 − 500 = 1.500 L/h.<br>4) Tempo: 30.000 ÷ 1.500 = 20 h.<br>Erros que levam aos distratores: ignorar a saída (30.000 ÷ 2.000 = 15 h); somar as vazões (30.000 ÷ 2.500 = 12 h); usar o diâmetro como raio (3 × 16 × 2,5 = 120 m³; 120.000 ÷ 1.500 = 80 h); usar 1 m³ = 100 L (3.000 ÷ 1.500 = 2 h). Quando há entrada e saída simultâneas, trabalhe com a diferença das vazões."
-  },
-  {
-   "id": "m12-q40",
-   "sub": "cubo: capacidade → aresta",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "Para guardar amostras de solo, a fiscalização de obras usa uma caixa cúbica com capacidade de 64 L. A aresta interna dessa caixa mede",
-   "alternativas": [
-    "16 cm",
-    "40 cm",
-    "80 cm",
-    "4 cm",
-    "8 cm"
-   ],
-   "correta": 1,
-   "explicacao": "1) Litro e decímetro cúbico são a mesma coisa: 64 L = 64 dm³.<br>2) Cubo: V = a³. Procure o número que, multiplicado por ele mesmo três vezes, dá 64: 4 × 4 × 4 = 64. Logo, a = 4 dm.<br>3) Converta para centímetros: 4 dm = 40 cm.<br>Erros que levam aos distratores: achar a aresta certa (4) mas esquecer que ela está em decímetros, marcando 4 cm; tirar raiz quadrada em vez de cúbica (√64 = 8, lido como 8 cm ou 8 dm = 80 cm); dividir 64 por 4 e obter 16. Conferência: uma caixa de 40 cm × 40 cm × 40 cm tem 64.000 cm³ = 64.000 mL = 64 L."
-  }
- ],
- "mapa": {
-  "centro": "Volumes: base × altura e litros",
-  "ramos": [
-   {
-    "titulo": "Fórmulas",
-    "itens": [
-     "Bloco: comprimento × largura × altura",
-     "Cubo: a³ = a × a × a (não 3 × a)",
-     "Prisma reto e cilindro: área da base × altura",
-     "Cilindro: π × r² × altura; r = diâmetro ÷ 2"
-    ]
-   },
-   {
-    "titulo": "Unidades",
-    "itens": [
-     "1 m³ = 1.000 L (nunca 100 L)",
-     "1 dm³ = 1 L; 1 cm³ = 1 mL",
-     "Converta antes de multiplicar: 10 cm = 0,1 m"
-    ]
-   },
-   {
-    "titulo": "Caminho de volta",
-    "itens": [
-     "Altura do nível = volume ÷ área da base",
-     "Cubos perfeitos: 8, 27, 64, 125, 216, 1.000",
-     "Tempo = volume que falta ÷ vazão"
-    ]
-   },
-   {
-    "titulo": "Partes e porcentagens",
-    "itens": [
-     "3/4 da capacidade: capacidade × 3/4",
-     "600 L são 30% → total = 600 ÷ 0,3 = 2.000 L",
-     "Falta = capacidade − o que já tem"
-    ]
-   },
-   {
-    "titulo": "Medidas que mudam",
-    "itens": [
-     "Multiplique os fatores: dobrar tudo = × 8",
-     "+20% e +50%: 1,2 × 1,5 = 1,8 → +80% (não 70%)"
-    ]
-   },
-   {
-    "titulo": "Faces e moldes de reserva",
-    "itens": [
-     "Área lateral = perímetro da base × altura",
-     "Total = lateral + 2 bases; sem tampa: + 1 base",
-     "Objeto mergulhado: área da base × subida do nível",
-     "Pirâmide e cone: 1/3 de área da base × altura"
-    ]
-   }
-  ]
- }
 }
