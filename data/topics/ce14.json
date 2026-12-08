@@ -17,8 +17,8 @@
   "ABNT NBR 6484:2020 – Solo – Sondagem de simples reconhecimento com SPT – Método de ensaio",
   "ABNT NBR 8036:1983 – Programação de sondagens de simples reconhecimento dos solos para fundações de edifícios – Procedimento",
   "ABNT NBR 6489:2019 – Solo – Prova de carga estática em fundação direta",
-  "ABNT NBR 6459:2016 – Solo – Determinação do limite de liquidez",
-  "ABNT NBR 7180:2016 – Solo – Determinação do limite de plasticidade"
+  "ABNT NBR 6459:2025 – Solos – Determinação do limite de liquidez",
+  "ABNT NBR 7180:2025 – Solos – Determinação do limite de plasticidade"
  ],
  "licoes": [
   {
@@ -431,8 +431,8 @@
   },
   {
    "id": "ce14-f25",
-   "frente": "Frações granulométricas segundo a ABNT (NBR 6502)?",
-   "verso": "Argila < 0,002 mm; silte 0,002 a 0,06 mm; areia 0,06 a 2,0 mm; pedregulho 2,0 a 60 mm."
+   "frente": "Frações granulométricas na escala da ABNT?",
+   "verso": "Argila < 0,002 mm; silte 0,002 a 0,06 mm; areia 0,06 a 2,0 mm; pedregulho 2,0 a 60 mm (limites da NBR 6502 de 1995; a edição vigente de 2022 não foi conferida)."
   },
   {
    "id": "ce14-f26",
@@ -562,7 +562,7 @@
    ],
    "correta": 0,
    "explicacao": "O índice de plasticidade mede a faixa de umidade em que o solo se comporta como plástico: IP = LL − LP = 48 − 27 = 21%. Os distratores: 75% soma os limites em vez de subtrair; 37,5% é a média entre eles; 27% repete o limite de plasticidade, confundindo LP com IP; 1,78 divide LL por LP, operação sem significado físico. Ordem dos estados: abaixo do LC o solo é sólido; entre LC e LP, semissólido; entre LP e LL, plástico; acima do LL, líquido. Quanto maior o IP, mais plástico e argiloso tende a ser o solo.",
-   "fonte": "NBR 6459:2016 (LL) e NBR 7180:2016 (LP)"
+   "fonte": "NBR 6459:2025 (LL) e NBR 7180:2025 (LP)"
   },
   {
    "id": "ce14-q8",
@@ -680,7 +680,7 @@
    ],
    "correta": 1,
    "explicacao": "A análise conjunta combina peneiramento, para pedregulhos e areias, e sedimentação, para a fração fina (silte e argila), cujos grãos são pequenos demais para peneiras. Na sedimentação, a lei de Stokes relaciona a velocidade de queda de uma esfera no líquido ao quadrado do seu diâmetro: grãos maiores caem mais depressa. Os erros: a argila não é separável por peneira; os grãos maiores decantam mais rápido, não mais devagar; a velocidade depende, sim, do diâmetro (ao quadrado); e a curva granulométrica usa escala logarítmica nos diâmetros, porque eles variam por várias ordens de grandeza.",
-   "fonte": "NBR 7181:2016 (análise granulométrica)"
+   "fonte": "NBR 7181:2025 (análise granulométrica)"
   },
   {
    "id": "ce14-q15",
@@ -1064,7 +1064,7 @@
    "sub": "granulometria: frações segundo a ABNT",
    "dif": 1,
    "calc": "mental",
-   "enunciado": "Pela terminologia da ABNT (NBR 6502), um solo cujos grãos têm diâmetros entre 0,002 mm e 0,06 mm é classificado, quanto à fração granulométrica, como",
+   "enunciado": "Pela escala granulométrica da ABNT, um solo cujos grãos têm diâmetros entre 0,002 mm e 0,06 mm é classificado, quanto à fração granulométrica, como",
    "alternativas": [
     "argila.",
     "silte.",
@@ -1073,8 +1073,8 @@
     "areia grossa."
    ],
    "correta": 1,
-   "explicacao": "Frações da NBR 6502, do menor para o maior diâmetro:<br>1) Argila: menor que 0,002 mm (2 µm).<br>2) <b>Silte</b>: de 0,002 mm a 0,06 mm.<br>3) Areia: de 0,06 mm a 2,0 mm (subdividida em fina, média e grossa).<br>4) Pedregulho: de 2,0 mm a 60 mm.<br>Distratores: argila fica abaixo de 0,002 mm; areia fina começa em 0,06 mm, limite superior do silte; areia grossa e pedregulho estão na faixa de milímetros. A pegadinha comum é trocar o limite silte/areia de 0,06 mm (ABNT) pelo de 0,075 mm, que é a abertura da peneira nº 200 usada no SUCS e na HRB.",
-   "fonte": "ABNT NBR 6502 – Rochas e solos (terminologia)"
+   "explicacao": "Frações da escala da ABNT (limites da NBR 6502 de 1995; a edição vigente, de 2022, não foi conferida), do menor para o maior diâmetro:<br>1) Argila: menor que 0,002 mm (2 µm).<br>2) <b>Silte</b>: de 0,002 mm a 0,06 mm.<br>3) Areia: de 0,06 mm a 2,0 mm (subdividida em fina, média e grossa).<br>4) Pedregulho: de 2,0 mm a 60 mm.<br>Distratores: argila fica abaixo de 0,002 mm; areia fina começa em 0,06 mm, limite superior do silte; areia grossa e pedregulho estão na faixa de milímetros. A pegadinha comum é trocar o limite silte/areia de 0,06 mm (ABNT) pelo de 0,075 mm, que é a abertura da peneira nº 200 usada no SUCS e na HRB.",
+   "fonte": "Escala granulométrica da ABNT (NBR 6502:1995, Solos e rochas – Terminologia; limites não conferidos na edição vigente de 05/2022)"
   }
  ]
 }

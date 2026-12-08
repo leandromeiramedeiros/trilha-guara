@@ -37,6 +37,12 @@ export async function viewTrilha(view) {
 }
 
 /* ---------- Tópico ---------- */
+/* valores de norma que continuam sem confirmação em fonte aberta, por tópico (gerado pela conferência) */
+let SEMFONTE = null;
+async function semFonte(id) {
+  if (!SEMFONTE) { try { const r = await fetch('data/conferir.json', { cache: 'no-cache' }); SEMFONTE = r.ok ? await r.json() : {}; } catch (e) { SEMFONTE = {}; } }
+  return SEMFONTE[id] || [];
+}
 export async function viewTopico(view, id, setTitle) {
   const m = await manifest();
   const meta = m.byId[id];
@@ -45,10 +51,12 @@ export async function viewTopico(view, id, setTitle) {
   const st = topicStats(meta, t);
   const nCards = t.flashcards.length;
   const reais = await provasPorTopico(id);
+  const sf = await semFonte(id);
   const practice = async (n, calc) => startQuiz({ title: meta.titulo, ids: await pickTopic(id, n, calc), back: '#/t/' + id });
   mount(view, 
     h('div', { class: 'row wrap mb' }, h('span', { class: 'pill ' + meta.materia }, m.materias[meta.materia].nome), h('span', { class: 'pill' }, `~${meta.peso} questão(ões) na prova`)),
-    meta.conferir ? h('div', { class: 'callout small' }, 'Em conferência: alguns números de norma deste tópico ainda estão sendo checados na fonte oficial. As regras gerais e as questões já passaram por revisão.') : null,
+    meta.conferir ? h('div', { class: 'callout small' }, 'Em conferência: os números de norma deste tópico ainda estão sendo checados na fonte oficial. As regras gerais e as questões já passaram por revisão.') : null,
+    sf.length ? h('details', { class: 'card' }, h('summary', null, `${sf.length} ${sf.length === 1 ? 'número' : 'números'} de norma sem fonte aberta`), h('p', { class: 'small muted mt' }, 'O resto do tópico foi conferido na fonte. Estes valores não puderam ser checados no texto da norma (as NBR são pagas). Estude-os, mas confirme se tiver acesso à norma.'), h('ul', { class: 'content small' }, sf.map(x => h('li', null, x.texto, h('span', { class: 'muted' }, ` — apoio: ${x.base}`))))) : null,
     h('details', { class: 'card', open: st.ld === st.lt && st.lt > 0 }, h('summary', null, 'Resumo de 1 minuto'), h('div', { class: 'content' }, h('ul', null, t.resumo.map(r => h('li', { html: r }))))),
     t.mapa && t.mapa.ramos ? h('details', { class: 'card', open: true }, h('summary', null, 'Mapa visual'), h('div', { class: 'mapa' }, h('div', { class: 'mapa-c ' + meta.materia, html: t.mapa.centro }), t.mapa.ramos.map((r, k) => h('div', { class: 'mapa-r c' + (k % 6) }, h('b', { html: r.titulo }), h('ul', null, r.itens.map(x => h('li', { html: x }))))))) : null,
     h('h2', null, 'Aulas'),

@@ -1,1088 +1,1088 @@
 {
- "id": "ce17",
- "materia": "ce",
- "titulo": "Instalações elétricas e SPDA",
- "resumo": [
-  "<b>Tomadas (NBR 5410:2004, 9.5.2.2)</b>: cozinha, copa, área de serviço e lavanderia têm 1 tomada a cada 3,5 m de perímetro ou fração, com 600 VA nas 3 primeiras e 100 VA nas demais. Sala e dormitório: 1 a cada 5 m de perímetro ou fração, 100 VA cada. Banheiro: pelo menos 1 junto ao lavatório. Varanda: pelo menos 1. Demais cômodos (hall, corredor, depósito): até 6 m², 1 tomada; acima, 1 a cada 5 m de perímetro ou fração; 100 VA cada.",
-  "<b>Iluminação (NBR 5410:2004, 9.5.2.1)</b>: pelo menos 1 ponto de luz no teto por cômodo; até 6 m², 100 VA; acima disso, 100 VA nos primeiros 6 m² + 60 VA a cada 4 m² inteiros.",
-  "<b>Potências</b>: S (VA) = V × I; P (W) = S × FP; S² = P² + Q². Triângulo 3-4-5: P = 4, Q = 3, S = 5, FP = 0,8. Corrente monofásica: I = P ÷ (V × FP); trifásica: I = P ÷ (√3 × V × FP).",
-  "<b>Esquemas de aterramento</b>: 1ª letra = fonte (T aterrada, I isolada); 2ª = massas (T eletrodo próprio, N ligadas ao neutro); 3ª = S separado, C combinado (PEN). TN-C-S: PEN no começo, separado depois, e nunca volta a juntar.",
-  "<b>Cores (NBR 5410:2004, 6.1.5.3)</b>: neutro azul-claro; condutor de proteção (PE) verde-amarelo ou verde; fase em qualquer outra cor. <b>PE</b>: igual à fase até 16 mm²; 16 mm² de 16 a 35 mm²; metade da fase acima de 35 mm².",
-  "<b>Eletroduto</b>: taxa máxima de ocupação de 53% com 1 condutor, 31% com 2 e 40% com 3 ou mais. Seção mínima em cobre: 1,5 mm² para iluminação e 2,5 mm² para força (tomadas).",
-  "<b>Comandos</b>: interruptor simples comanda de 1 ponto; dois paralelos (three-way) de 2 pontos, com 2 condutores entre eles; de 3 pontos em diante, intermediários (four-way) entre os dois paralelos: nº de intermediários = pontos − 2.",
-  "<b>Proteção</b>: disjuntor termomagnético (térmico = sobrecarga; magnético = curto-circuito); DR de 30 mA protege pessoas e é obrigatório em banheiros, cozinhas, áreas de serviço, lavanderias, garagens e áreas externas; DPS protege contra surtos.",
-  "<b>SPDA (NBR 5419:2015)</b>: captação, descidas e aterramento; captores posicionados por ângulo de proteção (Franklin), esfera rolante ou malhas (gaiola de Faraday). Esfera de 20, 30, 45 e 60 m e malha de 5 × 5, 10 × 10, 15 × 15 e 20 × 20 m nas classes I a IV.",
-  "<b>Luminotécnica e demanda</b>: fluxo luminoso em lúmens (lm); iluminância em lux (lm/m²); eficiência luminosa em lm/W; método dos lúmens: Φ = E × A ÷ (u × d). Fator de demanda = demanda máxima ÷ potência instalada (menor que 1)."
- ],
- "normas": [
-  "NBR 5410:2004 (versão corrigida de 2008) – Instalações elétricas de baixa tensão (vigente; há projeto de revisão em andamento na ABNT)",
-  "NBR 5419:2015, partes 1 a 4 – Proteção contra descargas atmosféricas (edição citada no edital; os valores das aulas são dela)",
-  "NBR ISO/CIE 8995-1:2013 – Iluminação de ambientes de trabalho"
- ],
- "licoes": [
-  {
-   "id": "ce17-l1",
-   "titulo": "Quantas tomadas? A conta que mais cai",
-   "min": 5,
-   "telas": [
+  "id": "ce17",
+  "materia": "ce",
+  "titulo": "Instalações elétricas e SPDA",
+  "resumo": [
+    "<b>Tomadas (NBR 5410:2004, 9.5.2.2)</b>: cozinha, copa, área de serviço e lavanderia têm 1 tomada a cada 3,5 m de perímetro ou fração, com 600 VA nas 3 primeiras e 100 VA nas demais. Sala e dormitório: 1 a cada 5 m de perímetro ou fração, 100 VA cada. Banheiro: pelo menos 1 junto ao lavatório. Varanda: pelo menos 1. Demais cômodos (hall, corredor, depósito): até 6 m², 1 tomada; acima, 1 a cada 5 m de perímetro ou fração; 100 VA cada.",
+    "<b>Iluminação (NBR 5410:2004, 9.5.2.1)</b>: pelo menos 1 ponto de luz no teto por cômodo; até 6 m², 100 VA; acima disso, 100 VA nos primeiros 6 m² + 60 VA a cada 4 m² inteiros.",
+    "<b>Potências</b>: S (VA) = V × I; P (W) = S × FP; S² = P² + Q². Triângulo 3-4-5: P = 4, Q = 3, S = 5, FP = 0,8. Corrente monofásica: I = P ÷ (V × FP); trifásica: I = P ÷ (√3 × V × FP).",
+    "<b>Esquemas de aterramento</b>: 1ª letra = fonte (T aterrada, I isolada); 2ª = massas (T eletrodo próprio, N ligadas ao neutro); 3ª = S separado, C combinado (PEN). TN-C-S: PEN no começo, separado depois, e nunca volta a juntar.",
+    "<b>Cores (NBR 5410:2004, 6.1.5.3)</b>: neutro azul-claro; condutor de proteção (PE) verde-amarelo ou verde; fase em qualquer outra cor. <b>PE</b>: igual à fase até 16 mm²; 16 mm² de 16 a 35 mm²; metade da fase acima de 35 mm².",
+    "<b>Eletroduto</b>: taxa máxima de ocupação de 53% com 1 condutor, 31% com 2 e 40% com 3 ou mais. Seção mínima em cobre: 1,5 mm² para iluminação e 2,5 mm² para força (tomadas).",
+    "<b>Comandos</b>: interruptor simples comanda de 1 ponto; dois paralelos (three-way) de 2 pontos, com 2 condutores entre eles; de 3 pontos em diante, intermediários (four-way) entre os dois paralelos: nº de intermediários = pontos − 2.",
+    "<b>Proteção</b>: disjuntor termomagnético (térmico = sobrecarga; magnético = curto-circuito); DR de 30 mA protege pessoas e é obrigatório em banheiros, cozinhas, áreas de serviço, lavanderias, garagens e áreas externas; DPS protege contra surtos.",
+    "<b>SPDA (NBR 5419:2026, mesmos valores da edição de 2015)</b>: captação, descidas e aterramento; captores posicionados por ângulo de proteção (Franklin), esfera rolante ou malhas (gaiola de Faraday). Esfera de 20, 30, 45 e 60 m e malha de 5 × 5, 10 × 10, 15 × 15 e 20 × 20 m nas classes I a IV.",
+    "<b>Luminotécnica e demanda</b>: fluxo luminoso em lúmens (lm); iluminância em lux (lm/m²); eficiência luminosa em lm/W; método dos lúmens: Φ = E × A ÷ (u × d). Fator de demanda = demanda máxima ÷ potência instalada (menor que 1)."
+  ],
+  "normas": [
+    "NBR 5410:2004 (versão corrigida de 2008) – Instalações elétricas de baixa tensão (vigente)",
+    "NBR 5419:2026, partes 1 a 4 – Proteção contra descargas atmosféricas (vigente; publicada em março de 2026, alinhada à IEC 62305:2024, substitui a de 2015; projetos protocolados até 180 dias após a publicação ainda podem seguir a de 2015). Raio da esfera, malha e espaçamento das descidas não mudaram.",
+    "NBR ISO/CIE 8995-1:2013 – Iluminação de ambientes de trabalho"
+  ],
+  "licoes": [
     {
-     "t": "conceito",
-     "titulo": "A cozinha de 3 m × 4 m",
-     "html": "<p>Seis provas da VUNESP deram as medidas de um cômodo e perguntaram o <b>número mínimo de tomadas</b> ou a <b>potência</b>. O segredo: a norma conta pelo <b>perímetro</b>, não pela área.</p><svg viewBox=\"0 0 320 150\"><rect x=\"60\" y=\"20\" width=\"160\" height=\"100\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"118\" y=\"14\" font-size=\"12\" fill=\"currentColor\">4 m</text><text x=\"228\" y=\"74\" font-size=\"12\" fill=\"currentColor\">3 m</text><text x=\"100\" y=\"74\" font-size=\"13\" fill=\"currentColor\">cozinha</text><text x=\"10\" y=\"145\" font-size=\"12\" fill=\"currentColor\">Perímetro = 4 + 3 + 4 + 3 = 14 m</text><circle cx=\"100\" cy=\"20\" r=\"4\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"180\" cy=\"20\" r=\"4\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"220\" cy=\"70\" r=\"4\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"140\" cy=\"120\" r=\"4\" fill=\"currentColor\" stroke=\"currentColor\"/></svg><p>Perímetro = soma das 4 paredes. Depois você divide pelo \"passo\" do cômodo e <b>arredonda para cima</b> (a norma diz \"ou fração\").</p>"
+      "id": "ce17-l1",
+      "titulo": "Quantas tomadas? A conta que mais cai",
+      "min": 5,
+      "telas": [
+        {
+          "t": "conceito",
+          "titulo": "A cozinha de 3 m × 4 m",
+          "html": "<p>Seis provas da VUNESP deram as medidas de um cômodo e perguntaram o <b>número mínimo de tomadas</b> ou a <b>potência</b>. O segredo: a norma conta pelo <b>perímetro</b>, não pela área.</p><svg viewBox=\"0 0 320 150\"><rect x=\"60\" y=\"20\" width=\"160\" height=\"100\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"118\" y=\"14\" font-size=\"12\" fill=\"currentColor\">4 m</text><text x=\"228\" y=\"74\" font-size=\"12\" fill=\"currentColor\">3 m</text><text x=\"100\" y=\"74\" font-size=\"13\" fill=\"currentColor\">cozinha</text><text x=\"10\" y=\"145\" font-size=\"12\" fill=\"currentColor\">Perímetro = 4 + 3 + 4 + 3 = 14 m</text><circle cx=\"100\" cy=\"20\" r=\"4\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"180\" cy=\"20\" r=\"4\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"220\" cy=\"70\" r=\"4\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"140\" cy=\"120\" r=\"4\" fill=\"currentColor\" stroke=\"currentColor\"/></svg><p>Perímetro = soma das 4 paredes. Depois você divide pelo \"passo\" do cômodo e <b>arredonda para cima</b> (a norma diz \"ou fração\").</p>"
+        },
+        {
+          "t": "conceito",
+          "titulo": "A tabela que você vai decorar",
+          "html": "<table><thead><tr><th>Cômodo</th><th>Quantas</th><th>Potência</th></tr></thead><tbody><tr><td>Cozinha, copa, área de serviço, lavanderia</td><td>1 a cada 3,5 m de perímetro (ou fração)</td><td>600 VA nas 3 primeiras, 100 VA nas demais</td></tr><tr><td>Banheiro</td><td>pelo menos 1, junto ao lavatório</td><td>600 VA</td></tr><tr><td>Sala e dormitório</td><td>1 a cada 5 m de perímetro (ou fração)</td><td>100 VA cada</td></tr><tr><td>Varanda</td><td>pelo menos 1</td><td>100 VA</td></tr><tr><td>Demais cômodos (hall, corredor, depósito)</td><td>até 6 m²: 1; acima: 1 a cada 5 m de perímetro (ou fração)</td><td>100 VA</td></tr></tbody></table><p>Exceção: se o conjunto de áreas molhadas da casa somar mais de 6 tomadas, a norma admite 600 VA só nas 2 primeiras de cada cômodo.</p><p>Fonte: NBR 5410:2004, item 9.5.2.2. Molhado = passo curto (3,5 m) e tomada \"forte\" (600 VA). Seco = passo longo (5 m) e 100 VA.</p>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Uma sala mede 4 m × 4 m. Qual o número mínimo de tomadas de uso geral?",
+          "alternativas": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "correta": 1,
+          "explicacao": "Perímetro = 4 + 4 + 4 + 4 = 16 m. Sala: 1 tomada a cada 5 m. 16 ÷ 5 = 3,2; a fração conta, então são 4 tomadas. Quem marca 3 arredondou para baixo; quem marca 5 usou o passo da cozinha (16 ÷ 3,5 = 4,6)."
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Tomadas e potência da cozinha",
+          "enunciado": "Cozinha de 3 m × 4 m. Determine o número mínimo de tomadas de uso geral e a potência mínima total.",
+          "passos": [
+            "Perímetro = 3 + 4 + 3 + 4 = <b>14 m</b>. A norma conta pelo contorno das paredes.",
+            "Cozinha: 1 tomada a cada 3,5 m. 14 ÷ 3,5 = <b>4 tomadas</b> (divisão exata, sem fração).",
+            "Potência: as 3 primeiras valem 600 VA cada: 3 × 600 = <b>1.800 VA</b>.",
+            "A 4ª tomada vale 100 VA. Total = 1.800 + 100 = <b>1.900 VA</b>."
+          ],
+          "resposta": "4 tomadas e 1.900 VA. Checagem: se você tivesse posto 600 VA em todas, daria 2.400 VA, que é o distrator clássico."
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Área de serviço de 2,5 m × 2 m. Qual a potência mínima total das tomadas de uso geral?",
+          "alternativas": [
+            "300 VA",
+            "1.300 VA",
+            "1.800 VA",
+            "1.900 VA"
+          ],
+          "correta": 2,
+          "explicacao": "Perímetro = 2,5 + 2 + 2,5 + 2 = 9 m. 9 ÷ 3,5 = 2,57, então 3 tomadas. As 3 primeiras valem 600 VA: 3 × 600 = 1.800 VA. Quem marca 300 VA usou 100 VA por tomada (regra da sala)."
+        },
+        {
+          "t": "dica",
+          "titulo": "Como a VUNESP monta os distratores",
+          "html": "<ul><li>Troca <b>3,5 m por 5 m</b>: faça a conta da cozinha com o passo da sala e você \"acha\" uma alternativa.</li><li>Troca <b>600 VA por 100 VA</b>, ou põe 600 VA em todas as tomadas.</li><li>Arredonda para baixo: 3,2 vira 3. Errado: a fração conta, vira 4.</li><li>Usa a <b>área</b> no lugar do perímetro.</li></ul><div class=\"callout\">Ordem certa: perímetro → divide pelo passo → arredonda para cima → atribui VA.</div>"
+        },
+        {
+          "t": "conceito",
+          "titulo": "E a iluminação?",
+          "html": "<p>Cada cômodo tem pelo menos <b>1 ponto de luz no teto</b>, com interruptor (NBR 5410:2004, 9.5.2.1). A carga mínima usa a <b>área</b>:</p><table><thead><tr><th>Área</th><th>Carga mínima</th></tr></thead><tbody><tr><td>até 6 m²</td><td>100 VA</td></tr><tr><td>acima de 6 m²</td><td>100 VA + 60 VA a cada 4 m² <b>inteiros</b> a mais</td></tr></tbody></table><p>Aqui a fração <b>não</b> conta: 10 m² → 6 + 4 → 160 VA; 12 m² → sobram 6 m², só 1 bloco inteiro de 4 → 160 VA.</p><div class=\"callout\">Tomada: perímetro e fração conta. Luz: área e só blocos inteiros.</div>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Um dormitório tem 14 m². Qual a carga mínima de iluminação?",
+          "alternativas": [
+            "160 VA",
+            "200 VA",
+            "220 VA",
+            "280 VA"
+          ],
+          "correta": 2,
+          "explicacao": "14 − 6 = 8 m² a mais = 2 blocos inteiros de 4 m². Carga = 100 + 2 × 60 = 220 VA. Quem marca 160 VA contou só 1 bloco; quem marca 280 VA contou 3 blocos, arredondando para cima como se fosse tomada."
+        }
+      ]
     },
     {
-     "t": "conceito",
-     "titulo": "A tabela que você vai decorar",
-     "html": "<table><thead><tr><th>Cômodo</th><th>Quantas</th><th>Potência</th></tr></thead><tbody><tr><td>Cozinha, copa, área de serviço, lavanderia</td><td>1 a cada 3,5 m de perímetro (ou fração)</td><td>600 VA nas 3 primeiras, 100 VA nas demais</td></tr><tr><td>Banheiro</td><td>pelo menos 1, junto ao lavatório</td><td>600 VA</td></tr><tr><td>Sala e dormitório</td><td>1 a cada 5 m de perímetro (ou fração)</td><td>100 VA cada</td></tr><tr><td>Varanda</td><td>pelo menos 1</td><td>100 VA</td></tr><tr><td>Demais cômodos (hall, corredor, depósito)</td><td>até 6 m²: 1; acima: 1 a cada 5 m de perímetro (ou fração)</td><td>100 VA</td></tr></tbody></table><p>Exceção: se o conjunto de áreas molhadas da casa somar mais de 6 tomadas, a norma admite 600 VA só nas 2 primeiras de cada cômodo.</p><p>Fonte: NBR 5410:2004, item 9.5.2.2. Molhado = passo curto (3,5 m) e tomada \"forte\" (600 VA). Seco = passo longo (5 m) e 100 VA.</p>"
+      "id": "ce17-l2",
+      "titulo": "Esquemas de aterramento, cores e eletroduto",
+      "min": 5,
+      "telas": [
+        {
+          "t": "conceito",
+          "titulo": "Três letras que valem uma questão",
+          "html": "<p>Duas provas mostraram uma figura e pediram o nome do esquema: TN-S, TN-C, TN-C-S, TT ou IT. Basta ler as letras:</p><table><thead><tr><th>Letra</th><th>Diz o quê</th></tr></thead><tbody><tr><td>1ª: <b>T</b> ou <b>I</b></td><td>fonte aterrada (T) ou isolada / aterrada por impedância (I)</td></tr><tr><td>2ª: <b>T</b> ou <b>N</b></td><td>massas no eletrodo próprio (T) ou ligadas ao neutro da fonte (N)</td></tr><tr><td>3ª: <b>S</b> ou <b>C</b></td><td>neutro e proteção separados (S) ou combinados no PEN (C)</td></tr></tbody></table><p>Mnemônico: <b>S</b> de Separado, <b>C</b> de Combinado, <b>N</b> de Neutro.</p>"
+        },
+        {
+          "t": "conceito",
+          "titulo": "TN-S e TT na figura",
+          "html": "<svg viewBox=\"0 0 320 170\"><text x=\"10\" y=\"14\" font-size=\"13\" fill=\"currentColor\">TN-S</text><rect x=\"10\" y=\"22\" width=\"40\" height=\"50\" stroke=\"currentColor\" fill=\"none\"/><text x=\"16\" y=\"50\" font-size=\"11\" fill=\"currentColor\">fonte</text><line x1=\"50\" y1=\"30\" x2=\"200\" y2=\"30\" stroke=\"currentColor\"/><line x1=\"50\" y1=\"45\" x2=\"200\" y2=\"45\" stroke=\"currentColor\"/><line x1=\"50\" y1=\"60\" x2=\"200\" y2=\"60\" stroke=\"currentColor\" stroke-dasharray=\"5 3\"/><text x=\"205\" y=\"34\" font-size=\"11\" fill=\"currentColor\">fase</text><text x=\"205\" y=\"49\" font-size=\"11\" fill=\"currentColor\">N</text><text x=\"205\" y=\"64\" font-size=\"11\" fill=\"currentColor\">PE</text><rect x=\"240\" y=\"35\" width=\"40\" height=\"30\" stroke=\"currentColor\" fill=\"none\"/><text x=\"244\" y=\"54\" font-size=\"11\" fill=\"currentColor\">massa</text><line x1=\"225\" y1=\"60\" x2=\"240\" y2=\"60\" stroke=\"currentColor\" stroke-dasharray=\"5 3\"/><line x1=\"30\" y1=\"72\" x2=\"30\" y2=\"82\" stroke=\"currentColor\"/><line x1=\"22\" y1=\"82\" x2=\"38\" y2=\"82\" stroke=\"currentColor\"/><text x=\"10\" y=\"98\" font-size=\"11\" fill=\"currentColor\">um só aterramento, na fonte</text><text x=\"10\" y=\"118\" font-size=\"13\" fill=\"currentColor\">TT</text><rect x=\"10\" y=\"124\" width=\"40\" height=\"30\" stroke=\"currentColor\" fill=\"none\"/><text x=\"16\" y=\"143\" font-size=\"11\" fill=\"currentColor\">fonte</text><line x1=\"50\" y1=\"130\" x2=\"200\" y2=\"130\" stroke=\"currentColor\"/><line x1=\"50\" y1=\"145\" x2=\"200\" y2=\"145\" stroke=\"currentColor\"/><text x=\"205\" y=\"134\" font-size=\"11\" fill=\"currentColor\">fase</text><text x=\"205\" y=\"149\" font-size=\"11\" fill=\"currentColor\">N</text><rect x=\"240\" y=\"122\" width=\"40\" height=\"30\" stroke=\"currentColor\" fill=\"none\"/><text x=\"244\" y=\"141\" font-size=\"11\" fill=\"currentColor\">massa</text><line x1=\"30\" y1=\"154\" x2=\"30\" y2=\"162\" stroke=\"currentColor\"/><line x1=\"22\" y1=\"162\" x2=\"38\" y2=\"162\" stroke=\"currentColor\"/><line x1=\"260\" y1=\"152\" x2=\"260\" y2=\"162\" stroke=\"currentColor\"/><line x1=\"252\" y1=\"162\" x2=\"268\" y2=\"162\" stroke=\"currentColor\"/><text x=\"110\" y=\"166\" font-size=\"11\" fill=\"currentColor\">dois eletrodos separados</text></svg><p><b>TN-S</b>: a massa vai a um condutor PE separado, que volta ao aterramento da fonte. <b>TT</b>: a massa tem eletrodo próprio, separado do da fonte. <b>TN-C</b>: um só fio, o PEN, faz neutro e proteção. <b>TN-C-S</b>: começa com PEN e depois separa em N e PE.</p>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Num esquema de prova, um único condutor faz as funções de neutro e de proteção em toda a instalação. Qual é o esquema?",
+          "alternativas": [
+            "TN-S",
+            "TN-C",
+            "TN-C-S",
+            "TT",
+            "IT"
+          ],
+          "correta": 1,
+          "explicacao": "Combinado (C) em toda a instalação = TN-C. TN-S separa tudo. TN-C-S combina só no começo. TT e IT não usam o neutro como proteção."
+        },
+        {
+          "t": "conceito",
+          "titulo": "TT e IT: quando usar",
+          "html": "<ul><li><b>TT</b>: a corrente de falta passa pela terra e fica pequena, então o desligamento depende, na prática, do <b>DR</b>.</li><li><b>IT</b>: fonte isolada ou aterrada por impedância. A 1ª falta não desliga nada; serve onde o desligamento é perigoso, como salas cirúrgicas.</li><li><b>TN-C-S</b>: depois que o PEN se separa em N e PE, eles <b>não podem voltar a se juntar</b>.</li></ul>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "As massas da instalação estão ligadas a um eletrodo independente do eletrodo da fonte. Qual é o esquema?",
+          "alternativas": [
+            "TN-S",
+            "TN-C",
+            "TT",
+            "IT"
+          ],
+          "correta": 2,
+          "explicacao": "Fonte aterrada (T) e massas no próprio eletrodo (T) = TT. Nos esquemas TN, as massas voltam ao aterramento da fonte pelo PE ou pelo PEN. No IT, a fonte é isolada."
+        },
+        {
+          "t": "conceito",
+          "titulo": "Cores e seção do condutor de proteção",
+          "html": "<p>Cores (NBR 5410:2004, 6.1.5.3): <b>neutro azul-claro</b>; <b>PE verde-amarelo</b> (ou verde); fases em qualquer outra cor.</p><table><thead><tr><th>Fase (S)</th><th>PE mínimo</th></tr></thead><tbody><tr><td>S ≤ 16 mm²</td><td>igual a S</td></tr><tr><td>16 &lt; S ≤ 35 mm²</td><td>16 mm²</td></tr><tr><td>S &gt; 35 mm²</td><td>S ÷ 2</td></tr></tbody></table><p>Ex.: fase de 50 mm² → PE de 25 mm².</p>"
+        },
+        {
+          "t": "dica",
+          "titulo": "Eletroduto e BEP",
+          "html": "<p>Taxa máxima de ocupação do eletroduto (área dos cabos ÷ área interna):</p><table><thead><tr><th>Condutores</th><th>Máximo</th></tr></thead><tbody><tr><td>1</td><td>53%</td></tr><tr><td>2</td><td>31%</td></tr><tr><td>3 ou mais</td><td>40%</td></tr></tbody></table><p>A VUNESP cobrou o caso de 3 condutores: <b>40%</b>.</p><p><b>BEP</b> (barramento de equipotencialização principal): ponto onde se juntam o PE, o condutor de aterramento e as tubulações metálicas que entram no prédio.</p>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Um eletroduto vai receber 3 condutores. Qual a taxa máxima de ocupação?",
+          "alternativas": [
+            "31%",
+            "40%",
+            "53%",
+            "60%"
+          ],
+          "correta": 1,
+          "explicacao": "Com 3 ou mais condutores, o limite é 40%. 53% vale para 1 condutor e 31% para 2. A taxa de 60% não existe na regra."
+        }
+      ]
     },
     {
-     "t": "quiz",
-     "pergunta": "Uma sala mede 4 m × 4 m. Qual o número mínimo de tomadas de uso geral?",
-     "alternativas": [
-      "3",
-      "4",
-      "5",
-      "6"
-     ],
-     "correta": 1,
-     "explicacao": "Perímetro = 4 + 4 + 4 + 4 = 16 m. Sala: 1 tomada a cada 5 m. 16 ÷ 5 = 3,2; a fração conta, então são 4 tomadas. Quem marca 3 arredondou para baixo; quem marca 5 usou o passo da cozinha (16 ÷ 3,5 = 4,6)."
+      "id": "ce17-l3",
+      "titulo": "Potência, corrente e interruptores",
+      "min": 5,
+      "telas": [
+        {
+          "t": "conceito",
+          "titulo": "O triângulo de potências",
+          "html": "<p>Um motor \"puxa\" mais VA do que entrega em W. Por quê? Parte da energia vai e volta (reativa).</p><svg viewBox=\"0 0 320 150\"><polygon points=\"40,120 240,120 240,30\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"110\" y=\"138\" font-size=\"12\" fill=\"currentColor\">P = 4 kW (ativa)</text><text x=\"246\" y=\"80\" font-size=\"12\" fill=\"currentColor\">Q = 3 kvar</text><text x=\"60\" y=\"64\" font-size=\"12\" fill=\"currentColor\">S = 5 kVA</text><text x=\"66\" y=\"116\" font-size=\"12\" fill=\"currentColor\">φ</text><text x=\"10\" y=\"20\" font-size=\"12\" fill=\"currentColor\">Triângulo 3-4-5: FP = P ÷ S = 4 ÷ 5 = 0,8</text></svg><ul><li><b>P</b> ativa (W): a que vira trabalho.</li><li><b>Q</b> reativa (var): a que vai e volta.</li><li><b>S</b> aparente (VA): S = V × I.</li></ul><div class=\"formula\">S² = P² + Q²   e   FP = P ÷ S</div>"
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Fator de potência a partir de P e Q",
+          "enunciado": "Uma instalação consome 8 kW de potência ativa e 6 kvar de reativa. Qual o fator de potência?",
+          "passos": [
+            "Monte o triângulo: catetos P = 8 e Q = 6.",
+            "S² = 8² + 6² = 64 + 36 = 100, então <b>S = 10 kVA</b> (triângulo 6-8-10, o 3-4-5 dobrado).",
+            "FP = P ÷ S = 8 ÷ 10 = <b>0,8</b>."
+          ],
+          "resposta": "FP = 0,8. Checagem: P sempre é menor ou igual a S, então FP fica entre 0 e 1. Quem faz 6 ÷ 10 = 0,6 dividiu a reativa."
+        },
+        {
+          "t": "quiz",
+          "pergunta": "P = 6 kW e Q = 8 kvar. Qual o fator de potência?",
+          "alternativas": [
+            "0,6",
+            "0,75",
+            "0,8",
+            "1,33"
+          ],
+          "correta": 0,
+          "explicacao": "S = √(36 + 64) = √100 = 10 kVA. FP = P ÷ S = 6 ÷ 10 = 0,6. O 0,8 sai de dividir a reativa por S; 0,75 é P ÷ Q; 1,33 é Q ÷ P, e FP nunca passa de 1."
+        },
+        {
+          "t": "conceito",
+          "titulo": "Da potência para a corrente",
+          "html": "<div class=\"formula\">Monofásico: I = P ÷ (V × FP)</div><div class=\"formula\">Trifásico: I = P ÷ (√3 × V × FP)</div><p>Se a potência dada é a <b>útil</b> do motor (no eixo), divida antes pelo rendimento η para achar a potência elétrica absorvida.</p><p>Tensões usuais de baixa tensão: <b>127/220 V</b> e <b>220/380 V</b> (fase-neutro / fase-fase). Lei de Ohm: <b>V = R × I</b>.</p>"
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Corrente de projeto de um motor",
+          "enunciado": "Motor monofásico, 220 V, potência útil de 1.760 W, rendimento 0,8 e FP 0,8. Qual a corrente de projeto?",
+          "passos": [
+            "Potência elétrica absorvida = útil ÷ η = 1.760 ÷ 0,8 = <b>2.200 W</b>. O motor perde parte da energia no caminho.",
+            "Potência aparente = P ÷ FP = 2.200 ÷ 0,8 = <b>2.750 VA</b>.",
+            "Corrente = S ÷ V = 2.750 ÷ 220 = <b>12,5 A</b>."
+          ],
+          "resposta": "I = 12,5 A. Checagem: sem rendimento e sem FP daria 1.760 ÷ 220 = 8 A, distrator típico de quem esquece as perdas."
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Um chuveiro de 4.400 W (FP = 1) é ligado em 220 V. Qual a corrente?",
+          "alternativas": [
+            "10 A",
+            "20 A",
+            "25 A",
+            "40 A"
+          ],
+          "correta": 1,
+          "explicacao": "Carga resistiva: FP = 1, então I = P ÷ V = 4.400 ÷ 220 = 20 A. Equipamento com mais de 10 A tem circuito independente (NBR 5410:2004, 9.5.3.1), seja por tomada de uso específico, seja por ligação direta, como no chuveiro."
+        },
+        {
+          "t": "conceito",
+          "titulo": "Acender de dois lugares: o paralelo",
+          "html": "<svg viewBox=\"0 0 320 140\"><text x=\"4\" y=\"30\" font-size=\"11\" fill=\"currentColor\">fase</text><line x1=\"34\" y1=\"26\" x2=\"60\" y2=\"26\" stroke=\"currentColor\"/><rect x=\"60\" y=\"14\" width=\"40\" height=\"40\" stroke=\"currentColor\" fill=\"none\"/><text x=\"64\" y=\"70\" font-size=\"11\" fill=\"currentColor\">paralelo</text><line x1=\"100\" y1=\"22\" x2=\"200\" y2=\"22\" stroke=\"currentColor\"/><line x1=\"100\" y1=\"46\" x2=\"200\" y2=\"46\" stroke=\"currentColor\"/><text x=\"110\" y=\"40\" font-size=\"11\" fill=\"currentColor\">2 condutores</text><rect x=\"200\" y=\"14\" width=\"40\" height=\"40\" stroke=\"currentColor\" fill=\"none\"/><text x=\"204\" y=\"70\" font-size=\"11\" fill=\"currentColor\">paralelo</text><line x1=\"240\" y1=\"34\" x2=\"280\" y2=\"34\" stroke=\"currentColor\"/><circle cx=\"292\" cy=\"34\" r=\"12\" stroke=\"currentColor\" fill=\"none\"/><text x=\"244\" y=\"62\" font-size=\"11\" fill=\"currentColor\">lâmpada</text><line x1=\"292\" y1=\"46\" x2=\"292\" y2=\"100\" stroke=\"currentColor\"/><text x=\"220\" y=\"114\" font-size=\"11\" fill=\"currentColor\">neutro direto</text><text x=\"244\" y=\"28\" font-size=\"11\" fill=\"currentColor\">retorno</text><text x=\"4\" y=\"134\" font-size=\"12\" fill=\"currentColor\">Fase entra num paralelo; retorno sai do outro.</text></svg><ul><li><b>Simples</b>: comanda de 1 ponto.</li><li><b>Paralelo (three-way)</b>: par que comanda de 2 pontos, como escada.</li><li><b>Intermediário (four-way)</b>: vai entre os dois paralelos quando há 3 ou mais pontos.</li></ul><p>Em cada paralelo chegam <b>3 condutores</b>: no 1º, a fase e os 2 de ligação; no 2º, os 2 de ligação e o retorno à lâmpada.</p><div class=\"formula\">intermediários = pontos de comando − 2</div>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Um corredor terá a mesma lâmpada comandada de 4 pontos. Quais interruptores são necessários?",
+          "alternativas": [
+            "4 paralelos",
+            "2 paralelos e 2 intermediários",
+            "1 paralelo e 3 intermediários",
+            "2 simples e 2 paralelos"
+          ],
+          "correta": 1,
+          "explicacao": "Sempre 2 paralelos nas pontas; os demais pontos são intermediários: 4 − 2 = 2. Paralelos só funcionam em par, e interruptor simples não divide comando."
+        }
+      ]
     },
     {
-     "t": "exemplo",
-     "titulo": "Tomadas e potência da cozinha",
-     "enunciado": "Cozinha de 3 m × 4 m. Determine o número mínimo de tomadas de uso geral e a potência mínima total.",
-     "passos": [
-      "Perímetro = 3 + 4 + 3 + 4 = <b>14 m</b>. A norma conta pelo contorno das paredes.",
-      "Cozinha: 1 tomada a cada 3,5 m. 14 ÷ 3,5 = <b>4 tomadas</b> (divisão exata, sem fração).",
-      "Potência: as 3 primeiras valem 600 VA cada: 3 × 600 = <b>1.800 VA</b>.",
-      "A 4ª tomada vale 100 VA. Total = 1.800 + 100 = <b>1.900 VA</b>."
-     ],
-     "resposta": "4 tomadas e 1.900 VA. Checagem: se você tivesse posto 600 VA em todas, daria 2.400 VA, que é o distrator clássico."
-    },
-    {
-     "t": "quiz",
-     "pergunta": "Área de serviço de 2,5 m × 2 m. Qual a potência mínima total das tomadas de uso geral?",
-     "alternativas": [
-      "300 VA",
-      "1.300 VA",
-      "1.800 VA",
-      "1.900 VA"
-     ],
-     "correta": 2,
-     "explicacao": "Perímetro = 2,5 + 2 + 2,5 + 2 = 9 m. 9 ÷ 3,5 = 2,57, então 3 tomadas. As 3 primeiras valem 600 VA: 3 × 600 = 1.800 VA. Quem marca 300 VA usou 100 VA por tomada (regra da sala)."
-    },
-    {
-     "t": "dica",
-     "titulo": "Como a VUNESP monta os distratores",
-     "html": "<ul><li>Troca <b>3,5 m por 5 m</b>: faça a conta da cozinha com o passo da sala e você \"acha\" uma alternativa.</li><li>Troca <b>600 VA por 100 VA</b>, ou põe 600 VA em todas as tomadas.</li><li>Arredonda para baixo: 3,2 vira 3. Errado: a fração conta, vira 4.</li><li>Usa a <b>área</b> no lugar do perímetro.</li></ul><div class=\"callout\">Ordem certa: perímetro → divide pelo passo → arredonda para cima → atribui VA.</div>"
-    },
-    {
-     "t": "conceito",
-     "titulo": "E a iluminação?",
-     "html": "<p>Cada cômodo tem pelo menos <b>1 ponto de luz no teto</b>, com interruptor (NBR 5410:2004, 9.5.2.1). A carga mínima usa a <b>área</b>:</p><table><thead><tr><th>Área</th><th>Carga mínima</th></tr></thead><tbody><tr><td>até 6 m²</td><td>100 VA</td></tr><tr><td>acima de 6 m²</td><td>100 VA + 60 VA a cada 4 m² <b>inteiros</b> a mais</td></tr></tbody></table><p>Aqui a fração <b>não</b> conta: 10 m² → 6 + 4 → 160 VA; 12 m² → sobram 6 m², só 1 bloco inteiro de 4 → 160 VA.</p><div class=\"callout\">Tomada: perímetro e fração conta. Luz: área e só blocos inteiros.</div>"
-    },
-    {
-     "t": "quiz",
-     "pergunta": "Um dormitório tem 14 m². Qual a carga mínima de iluminação?",
-     "alternativas": [
-      "160 VA",
-      "200 VA",
-      "220 VA",
-      "280 VA"
-     ],
-     "correta": 2,
-     "explicacao": "14 − 6 = 8 m² a mais = 2 blocos inteiros de 4 m². Carga = 100 + 2 × 60 = 220 VA. Quem marca 160 VA contou só 1 bloco; quem marca 280 VA contou 3 blocos, arredondando para cima como se fosse tomada."
+      "id": "ce17-l4",
+      "titulo": "Proteção, circuitos e SPDA",
+      "min": 5,
+      "telas": [
+        {
+          "t": "conceito",
+          "titulo": "Quem protege o quê",
+          "html": "<p>Quase não caiu, mas confunde: cada dispositivo vigia uma coisa diferente.</p><table><thead><tr><th>Dispositivo</th><th>Protege contra</th></tr></thead><tbody><tr><td>Disjuntor termomagnético</td><td>sobrecarga (parte térmica) e curto-circuito (parte magnética)</td></tr><tr><td>Fusível</td><td>sobrecorrente; queima e precisa ser trocado</td></tr><tr><td>DR</td><td>fuga de corrente para a terra: choque em pessoas e início de incêndio</td></tr><tr><td>DPS</td><td>surtos de tensão (raio, manobra na rede)</td></tr></tbody></table>"
+        },
+        {
+          "t": "conceito",
+          "titulo": "DR de 30 mA e regras de circuito",
+          "html": "<p>DR de alta sensibilidade (<b>30 mA</b>) é obrigatório (NBR 5410:2004, 5.1.3.2.2) em:</p><ul><li>banheiros (locais com banheira ou chuveiro);</li><li>cozinhas, copas, lavanderias, áreas de serviço e garagens;</li><li>áreas externas e tomadas internas que alimentam equipamentos externos.</li></ul><p>Circuitos: regra geral, iluminação separada de tomadas. Em residências, admite-se circuito comum de luz e tomadas se a corrente de projeto for de até 16 A e se nem toda a iluminação nem todas as tomadas ficarem num só circuito. Tomadas de cozinha, copa, área de serviço e lavanderia: sempre em circuito exclusivo de tomadas. Equipamento acima de 10 A: circuito próprio. Seção mínima em cobre: <b>1,5 mm²</b> luz, <b>2,5 mm²</b> tomadas.</p>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Em qual destes locais a NBR 5410:2004 NÃO exige DR de 30 mA nos circuitos de tomadas?",
+          "alternativas": [
+            "Banheiro",
+            "Cozinha",
+            "Garagem",
+            "Dormitório"
+          ],
+          "correta": 3,
+          "explicacao": "A lista obrigatória reúne locais molhados ou externos: banheiro, cozinha, copa, lavanderia, área de serviço, garagem e área externa. Dormitório não está nessa lista da edição de 2004."
+        },
+        {
+          "t": "conceito",
+          "titulo": "SPDA: o caminho do raio",
+          "html": "<svg viewBox=\"0 0 320 170\"><rect x=\"100\" y=\"40\" width=\"120\" height=\"100\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"12\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"168\" y=\"20\" font-size=\"12\" fill=\"currentColor\">captação</text><line x1=\"100\" y1=\"40\" x2=\"90\" y2=\"40\" stroke=\"currentColor\"/><line x1=\"220\" y1=\"40\" x2=\"230\" y2=\"40\" stroke=\"currentColor\"/><line x1=\"90\" y1=\"40\" x2=\"90\" y2=\"150\" stroke=\"currentColor\" stroke-dasharray=\"5 3\" stroke-width=\"2\"/><line x1=\"230\" y1=\"40\" x2=\"230\" y2=\"150\" stroke=\"currentColor\" stroke-dasharray=\"5 3\" stroke-width=\"2\"/><text x=\"236\" y=\"96\" font-size=\"12\" fill=\"currentColor\">descida</text><ellipse cx=\"160\" cy=\"152\" rx=\"90\" ry=\"10\" stroke=\"currentColor\" fill=\"none\"/><text x=\"60\" y=\"168\" font-size=\"12\" fill=\"currentColor\">aterramento (anel no solo)</text><line x1=\"20\" y1=\"140\" x2=\"300\" y2=\"140\" stroke=\"currentColor\"/></svg><p>O SPDA externo tem 3 subsistemas: <b>captação</b> (recebe o raio), <b>descidas</b> (levam a corrente) e <b>aterramento</b> (dispersa no solo). O SPDA interno faz a <b>equipotencialização</b>. Armaduras de aço contínuas e telhas metálicas podem servir como <b>componentes naturais</b>.</p>"
+        },
+        {
+          "t": "conceito",
+          "titulo": "Onde pôr os captores",
+          "html": "<p>Três métodos (NBR 5419-3:2026, mesmos valores da edição de 2015): <b>ângulo de proteção</b> (Franklin), <b>esfera rolante</b> (eletrogeométrico) e <b>malhas</b> (gaiola de Faraday).</p><table><thead><tr><th>Classe</th><th>Esfera</th><th>Malha</th></tr></thead><tbody><tr><td>I</td><td>20 m</td><td>5 × 5 m</td></tr><tr><td>II</td><td>30 m</td><td>10 × 10 m</td></tr><tr><td>III</td><td>45 m</td><td>15 × 15 m</td></tr><tr><td>IV</td><td>60 m</td><td>20 × 20 m</td></tr></tbody></table><p>Classe I é a mais rigorosa: esfera menor, malha mais fechada.</p>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Pela NBR 5419-3:2026, qual o raio da esfera rolante para a classe III?",
+          "alternativas": [
+            "20 m",
+            "30 m",
+            "45 m",
+            "60 m"
+          ],
+          "correta": 2,
+          "explicacao": "Classes I, II, III e IV: 20, 30, 45 e 60 m. A classe III fica com 45 m. Quem marca 30 ou 60 trocou pela classe vizinha (II ou IV); quem marca 20 pegou a classe I, a mais rigorosa."
+        },
+        {
+          "t": "dica",
+          "titulo": "SPDA: o que a banca pode explorar",
+          "html": "<ul><li>A classe de proteção sai do <b>gerenciamento de risco</b> (NBR 5419-2).</li><li>A norma não exige valor de resistência de aterramento (não há exigência de 10 Ω); o que garante a proteção é o arranjo do eletrodo (anel ou fundação).</li><li>Captor \"ionizante\" não é aceito pela norma.</li><li>A NBR 5419 ganhou nova edição em março de 2026 (alinhada à IEC 62305:2024). Esfera, malha e espaçamento das descidas seguem os mesmos valores da edição de 2015.</li></ul>"
+        },
+        {
+          "t": "dica",
+          "titulo": "O que decorar do tópico",
+          "html": "<ul><li>Tomadas: cozinha 3,5 m e 600 VA × 3, depois 100 VA; sala 5 m e 100 VA; fração conta.</li><li>Luz: 100 VA até 6 m², +60 VA a cada 4 m² inteiros.</li><li>Esquemas: T/I fonte; T/N massas; S separado, C combinado.</li><li>PE verde-amarelo, neutro azul-claro; eletroduto com 3 condutores: 40%.</li><li>FP = P ÷ S; triângulo 3-4-5.</li><li>Intermediários = pontos − 2.</li><li>Esfera 20/30/45/60 m; malha 5/10/15/20 m.</li></ul>"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "ce17-l2",
-   "titulo": "Esquemas de aterramento, cores e eletroduto",
-   "min": 5,
-   "telas": [
+  ],
+  "flashcards": [
     {
-     "t": "conceito",
-     "titulo": "Três letras que valem uma questão",
-     "html": "<p>Duas provas mostraram uma figura e pediram o nome do esquema: TN-S, TN-C, TN-C-S, TT ou IT. Basta ler as letras:</p><table><thead><tr><th>Letra</th><th>Diz o quê</th></tr></thead><tbody><tr><td>1ª: <b>T</b> ou <b>I</b></td><td>fonte aterrada (T) ou isolada / aterrada por impedância (I)</td></tr><tr><td>2ª: <b>T</b> ou <b>N</b></td><td>massas no eletrodo próprio (T) ou ligadas ao neutro da fonte (N)</td></tr><tr><td>3ª: <b>S</b> ou <b>C</b></td><td>neutro e proteção separados (S) ou combinados no PEN (C)</td></tr></tbody></table><p>Mnemônico: <b>S</b> de Separado, <b>C</b> de Combinado, <b>N</b> de Neutro.</p>"
+      "id": "ce17-f1",
+      "frente": "Quantas tomadas de uso geral, no mínimo, numa cozinha?",
+      "verso": "1 a cada 3,5 m de perímetro ou fração (NBR 5410:2004, 9.5.2.2). Acima da bancada da pia, pelo menos 2."
     },
     {
-     "t": "conceito",
-     "titulo": "TN-S e TT na figura",
-     "html": "<svg viewBox=\"0 0 320 170\"><text x=\"10\" y=\"14\" font-size=\"13\" fill=\"currentColor\">TN-S</text><rect x=\"10\" y=\"22\" width=\"40\" height=\"50\" stroke=\"currentColor\" fill=\"none\"/><text x=\"16\" y=\"50\" font-size=\"11\" fill=\"currentColor\">fonte</text><line x1=\"50\" y1=\"30\" x2=\"200\" y2=\"30\" stroke=\"currentColor\"/><line x1=\"50\" y1=\"45\" x2=\"200\" y2=\"45\" stroke=\"currentColor\"/><line x1=\"50\" y1=\"60\" x2=\"200\" y2=\"60\" stroke=\"currentColor\" stroke-dasharray=\"5 3\"/><text x=\"205\" y=\"34\" font-size=\"11\" fill=\"currentColor\">fase</text><text x=\"205\" y=\"49\" font-size=\"11\" fill=\"currentColor\">N</text><text x=\"205\" y=\"64\" font-size=\"11\" fill=\"currentColor\">PE</text><rect x=\"240\" y=\"35\" width=\"40\" height=\"30\" stroke=\"currentColor\" fill=\"none\"/><text x=\"244\" y=\"54\" font-size=\"11\" fill=\"currentColor\">massa</text><line x1=\"225\" y1=\"60\" x2=\"240\" y2=\"60\" stroke=\"currentColor\" stroke-dasharray=\"5 3\"/><line x1=\"30\" y1=\"72\" x2=\"30\" y2=\"82\" stroke=\"currentColor\"/><line x1=\"22\" y1=\"82\" x2=\"38\" y2=\"82\" stroke=\"currentColor\"/><text x=\"10\" y=\"98\" font-size=\"11\" fill=\"currentColor\">um só aterramento, na fonte</text><text x=\"10\" y=\"118\" font-size=\"13\" fill=\"currentColor\">TT</text><rect x=\"10\" y=\"124\" width=\"40\" height=\"30\" stroke=\"currentColor\" fill=\"none\"/><text x=\"16\" y=\"143\" font-size=\"11\" fill=\"currentColor\">fonte</text><line x1=\"50\" y1=\"130\" x2=\"200\" y2=\"130\" stroke=\"currentColor\"/><line x1=\"50\" y1=\"145\" x2=\"200\" y2=\"145\" stroke=\"currentColor\"/><text x=\"205\" y=\"134\" font-size=\"11\" fill=\"currentColor\">fase</text><text x=\"205\" y=\"149\" font-size=\"11\" fill=\"currentColor\">N</text><rect x=\"240\" y=\"122\" width=\"40\" height=\"30\" stroke=\"currentColor\" fill=\"none\"/><text x=\"244\" y=\"141\" font-size=\"11\" fill=\"currentColor\">massa</text><line x1=\"30\" y1=\"154\" x2=\"30\" y2=\"162\" stroke=\"currentColor\"/><line x1=\"22\" y1=\"162\" x2=\"38\" y2=\"162\" stroke=\"currentColor\"/><line x1=\"260\" y1=\"152\" x2=\"260\" y2=\"162\" stroke=\"currentColor\"/><line x1=\"252\" y1=\"162\" x2=\"268\" y2=\"162\" stroke=\"currentColor\"/><text x=\"110\" y=\"166\" font-size=\"11\" fill=\"currentColor\">dois eletrodos separados</text></svg><p><b>TN-S</b>: a massa vai a um condutor PE separado, que volta ao aterramento da fonte. <b>TT</b>: a massa tem eletrodo próprio, separado do da fonte. <b>TN-C</b>: um só fio, o PEN, faz neutro e proteção. <b>TN-C-S</b>: começa com PEN e depois separa em N e PE.</p>"
+      "id": "ce17-f2",
+      "frente": "Quantas tomadas de uso geral, no mínimo, em sala e dormitório?",
+      "verso": "1 a cada 5 m de perímetro ou fração, espaçadas o mais uniformemente possível."
     },
     {
-     "t": "quiz",
-     "pergunta": "Num esquema de prova, um único condutor faz as funções de neutro e de proteção em toda a instalação. Qual é o esquema?",
-     "alternativas": [
-      "TN-S",
-      "TN-C",
-      "TN-C-S",
-      "TT",
-      "IT"
-     ],
-     "correta": 1,
-     "explicacao": "Combinado (C) em toda a instalação = TN-C. TN-S separa tudo. TN-C-S combina só no começo. TT e IT não usam o neutro como proteção."
+      "id": "ce17-f3",
+      "frente": "Qual a potência mínima das tomadas de cozinha, área de serviço, lavanderia e banheiro?",
+      "verso": "600 VA por tomada até 3 tomadas e 100 VA para cada tomada excedente, cada cômodo considerado separadamente. Se o conjunto dessas áreas somar mais de 6 tomadas, admite-se 600 VA só nas 2 primeiras de cada cômodo."
     },
     {
-     "t": "conceito",
-     "titulo": "TT e IT: quando usar",
-     "html": "<ul><li><b>TT</b>: a corrente de falta passa pela terra e fica pequena, então o desligamento depende, na prática, do <b>DR</b>.</li><li><b>IT</b>: fonte isolada ou aterrada por impedância. A 1ª falta não desliga nada; serve onde o desligamento é perigoso, como salas cirúrgicas.</li><li><b>TN-C-S</b>: depois que o PEN se separa em N e PE, eles <b>não podem voltar a se juntar</b>.</li></ul>"
+      "id": "ce17-f4",
+      "frente": "Qual a potência mínima de cada tomada de uso geral em sala e dormitório?",
+      "verso": "100 VA por tomada."
     },
     {
-     "t": "quiz",
-     "pergunta": "As massas da instalação estão ligadas a um eletrodo independente do eletrodo da fonte. Qual é o esquema?",
-     "alternativas": [
-      "TN-S",
-      "TN-C",
-      "TT",
-      "IT"
-     ],
-     "correta": 2,
-     "explicacao": "Fonte aterrada (T) e massas no próprio eletrodo (T) = TT. Nos esquemas TN, as massas voltam ao aterramento da fonte pelo PE ou pelo PEN. No IT, a fonte é isolada."
+      "id": "ce17-f5",
+      "frente": "Quantas tomadas, no mínimo, num banheiro?",
+      "verso": "Pelo menos 1, junto ao lavatório."
     },
     {
-     "t": "conceito",
-     "titulo": "Cores e seção do condutor de proteção",
-     "html": "<p>Cores (NBR 5410:2004, 6.1.5.3): <b>neutro azul-claro</b>; <b>PE verde-amarelo</b> (ou verde); fases em qualquer outra cor.</p><table><thead><tr><th>Fase (S)</th><th>PE mínimo</th></tr></thead><tbody><tr><td>S ≤ 16 mm²</td><td>igual a S</td></tr><tr><td>16 &lt; S ≤ 35 mm²</td><td>16 mm²</td></tr><tr><td>S &gt; 35 mm²</td><td>S ÷ 2</td></tr></tbody></table><p>Ex.: fase de 50 mm² → PE de 25 mm².</p>"
+      "id": "ce17-f6",
+      "frente": "Como se calcula a carga mínima de iluminação de um cômodo?",
+      "verso": "Até 6 m²: 100 VA. Acima: 100 VA nos primeiros 6 m² + 60 VA para cada 4 m² inteiros a mais."
     },
     {
-     "t": "dica",
-     "titulo": "Eletroduto e BEP",
-     "html": "<p>Taxa máxima de ocupação do eletroduto (área dos cabos ÷ área interna):</p><table><thead><tr><th>Condutores</th><th>Máximo</th></tr></thead><tbody><tr><td>1</td><td>53%</td></tr><tr><td>2</td><td>31%</td></tr><tr><td>3 ou mais</td><td>40%</td></tr></tbody></table><p>A VUNESP cobrou o caso de 3 condutores: <b>40%</b>.</p><p><b>BEP</b> (barramento de equipotencialização principal): ponto onde se juntam o PE, o condutor de aterramento e as tubulações metálicas que entram no prédio.</p>"
+      "id": "ce17-f7",
+      "frente": "Na previsão de tomadas, conta-se a fração do perímetro?",
+      "verso": "Sim. 16 m de perímetro numa sala: 16 ÷ 5 = 3,2, então 4 tomadas. Na iluminação, só contam blocos inteiros de 4 m²."
     },
     {
-     "t": "quiz",
-     "pergunta": "Um eletroduto vai receber 3 condutores. Qual a taxa máxima de ocupação?",
-     "alternativas": [
-      "31%",
-      "40%",
-      "53%",
-      "60%"
-     ],
-     "correta": 1,
-     "explicacao": "Com 3 ou mais condutores, o limite é 40%. 53% vale para 1 condutor e 31% para 2. A taxa de 60% não existe na regra."
+      "id": "ce17-f8",
+      "frente": "O que é TUE e qual potência se atribui a ela?",
+      "verso": "Tomada de uso específico, para equipamento fixo (ar-condicionado, forno, máquina de lavar). Recebe a potência nominal do equipamento. Chuveiro e aquecedor de água não usam tomada: a ligação é direta (NBR 5410:2004, 9.5.2.3)."
+    },
+    {
+      "id": "ce17-f9",
+      "frente": "O que significam as letras do esquema TN-C-S?",
+      "verso": "T: fonte aterrada. N: massas ligadas ao neutro da fonte. C-S: neutro e proteção combinados (PEN) no início e separados depois."
+    },
+    {
+      "id": "ce17-f10",
+      "frente": "O que caracteriza o esquema TT?",
+      "verso": "Fonte aterrada e massas ligadas a um eletrodo próprio, independente do da fonte. O desligamento na falta depende, na prática, do DR."
+    },
+    {
+      "id": "ce17-f11",
+      "frente": "O que caracteriza o esquema IT?",
+      "verso": "Fonte isolada da terra ou aterrada por impedância. A primeira falta não desliga a instalação (usado, por exemplo, em salas cirúrgicas)."
+    },
+    {
+      "id": "ce17-f12",
+      "frente": "Qual a cor do condutor de proteção (PE)? E do neutro?",
+      "verso": "PE: verde-amarelo (ou verde). Neutro: azul-claro (NBR 5410:2004, 6.1.5.3)."
+    },
+    {
+      "id": "ce17-f13",
+      "frente": "Seção mínima do PE para fase de 10 mm², de 25 mm² e de 70 mm²?",
+      "verso": "10 mm² (igual à fase até 16), 16 mm² (fase de 16 a 35) e 35 mm² (metade da fase acima de 35)."
+    },
+    {
+      "id": "ce17-f14",
+      "frente": "Taxa máxima de ocupação de eletroduto com 1, 2 e 3 ou mais condutores?",
+      "verso": "53%, 31% e 40%."
+    },
+    {
+      "id": "ce17-f15",
+      "frente": "Seção mínima de condutor de cobre em circuito de iluminação e de tomadas?",
+      "verso": "1,5 mm² para iluminação e 2,5 mm² para força (tomadas)."
+    },
+    {
+      "id": "ce17-f16",
+      "frente": "Como achar o fator de potência sabendo P e Q?",
+      "verso": "S = √(P² + Q²) e FP = P ÷ S. Ex.: P = 4 kW, Q = 3 kvar → S = 5 kVA → FP = 0,8."
+    },
+    {
+      "id": "ce17-f17",
+      "frente": "Fórmula da corrente num circuito trifásico?",
+      "verso": "I = P ÷ (√3 × V × FP), com V de linha (fase-fase). Monofásico: I = P ÷ (V × FP)."
+    },
+    {
+      "id": "ce17-f18",
+      "frente": "Quantos intermediários para comandar uma lâmpada de 5 pontos?",
+      "verso": "3 intermediários (5 − 2) entre 2 paralelos (three-way)."
+    },
+    {
+      "id": "ce17-f19",
+      "frente": "Quantos condutores correm entre dois interruptores paralelos (three-way)?",
+      "verso": "2 condutores de ligação. Cada paralelo tem 3 terminais: no 1º chegam a fase e os 2 de ligação; no 2º, os 2 de ligação e o retorno à lâmpada."
+    },
+    {
+      "id": "ce17-f20",
+      "frente": "Onde o DR de 30 mA é obrigatório pela NBR 5410:2004?",
+      "verso": "Banheiros, cozinhas, copas, lavanderias, áreas de serviço, garagens, áreas externas e tomadas internas que alimentam equipamentos externos."
+    },
+    {
+      "id": "ce17-f21",
+      "frente": "Diferença entre disjuntor termomagnético, DR e DPS?",
+      "verso": "Disjuntor: sobrecarga e curto-circuito. DR: corrente de fuga (choque). DPS: surtos de tensão."
+    },
+    {
+      "id": "ce17-f22",
+      "frente": "Quais os três subsistemas do SPDA externo?",
+      "verso": "Captação, descidas e aterramento."
+    },
+    {
+      "id": "ce17-f23",
+      "frente": "Raio da esfera rolante e malha de captação nas classes I a IV (NBR 5419-3:2026)?",
+      "verso": "Esfera: 20, 30, 45 e 60 m. Malha: 5 × 5, 10 × 10, 15 × 15 e 20 × 20 m."
+    },
+    {
+      "id": "ce17-f24",
+      "frente": "Fórmula do método dos lúmens?",
+      "verso": "Φ total = E × A ÷ (u × d): iluminância (lux) × área, dividido pelo fator de utilização e pelo fator de manutenção (depreciação)."
+    },
+    {
+      "id": "ce17-f25",
+      "frente": "Seção mínima do condutor de aterramento de cobre enterrado (NBR 5410:2004, Tabela 52)?",
+      "verso": "Protegido contra corrosão e danos mecânicos: 2,5 mm² (aço 10 mm²). Protegido só contra corrosão: 16 mm² (aço 16 mm²). Sem proteção contra corrosão: 50 mm² (aço 80 mm²)."
+    },
+    {
+      "id": "ce17-f26",
+      "frente": "Queda de tensão máxima nos circuitos terminais (NBR 5410:2004, 6.2.7)?",
+      "verso": "4% nos circuitos terminais. No total: 5% a partir do ponto de entrega em baixa tensão; 7% quando há transformador próprio."
+    },
+    {
+      "id": "ce17-f27",
+      "frente": "O neutro de um circuito monofásico pode ter seção menor que a fase?",
+      "verso": "Não. Em circuito monofásico o neutro tem a mesma seção da fase. A redução só é admitida em circuito trifásico com fase acima de 25 mm² (cobre) e pouca harmônica."
+    },
+    {
+      "id": "ce17-f28",
+      "frente": "Curvas B, C e D de disjuntores: qual dispara mais cedo e para que carga serve cada uma?",
+      "verso": "B dispara com a menor sobrecorrente (cargas resistivas). C fica no meio (uso geral). D tolera a maior corrente de partida (motores, transformadores)."
+    },
+    {
+      "id": "ce17-f29",
+      "frente": "Espaçamento médio entre descidas do SPDA nas classes I a IV (NBR 5419-3:2026)?",
+      "verso": "10, 10, 15 e 20 m."
+    },
+    {
+      "id": "ce17-f30",
+      "frente": "Tomadas mínimas em hall, corredor ou depósito (demais cômodos)?",
+      "verso": "Até 6 m²: 1 tomada (até 2,25 m², pode ficar fora, junto à porta). Acima de 6 m²: 1 a cada 5 m de perímetro ou fração. 100 VA cada."
     }
-   ]
-  },
-  {
-   "id": "ce17-l3",
-   "titulo": "Potência, corrente e interruptores",
-   "min": 5,
-   "telas": [
+  ],
+  "questoes": [
     {
-     "t": "conceito",
-     "titulo": "O triângulo de potências",
-     "html": "<p>Um motor \"puxa\" mais VA do que entrega em W. Por quê? Parte da energia vai e volta (reativa).</p><svg viewBox=\"0 0 320 150\"><polygon points=\"40,120 240,120 240,30\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"110\" y=\"138\" font-size=\"12\" fill=\"currentColor\">P = 4 kW (ativa)</text><text x=\"246\" y=\"80\" font-size=\"12\" fill=\"currentColor\">Q = 3 kvar</text><text x=\"60\" y=\"64\" font-size=\"12\" fill=\"currentColor\">S = 5 kVA</text><text x=\"66\" y=\"116\" font-size=\"12\" fill=\"currentColor\">φ</text><text x=\"10\" y=\"20\" font-size=\"12\" fill=\"currentColor\">Triângulo 3-4-5: FP = P ÷ S = 4 ÷ 5 = 0,8</text></svg><ul><li><b>P</b> ativa (W): a que vira trabalho.</li><li><b>Q</b> reativa (var): a que vai e volta.</li><li><b>S</b> aparente (VA): S = V × I.</li></ul><div class=\"formula\">S² = P² + Q²   e   FP = P ÷ S</div>"
+      "id": "ce17-q1",
+      "sub": "TUG: número mínimo na cozinha",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Uma cozinha residencial retangular mede 2,5 m × 4,0 m. De acordo com a NBR 5410:2004, o número mínimo de tomadas de uso geral nesse cômodo é",
+      "alternativas": [
+        "2.",
+        "3.",
+        "4.",
+        "5.",
+        "6."
+      ],
+      "correta": 2,
+      "explicacao": "Em cozinhas, copas, áreas de serviço e lavanderias, a NBR 5410:2004 exige no mínimo 1 tomada para cada 3,5 m de perímetro <b>ou fração</b>.<br>1) Perímetro: 2 × (2,5 + 4,0) = 13 m.<br>2) 13 ÷ 3,5 ≈ 3,7; como a fração também conta, arredonda-se para cima: 4 tomadas.<br>Distratores: 3 sai de arredondar 3,7 para baixo ou de usar a regra de sala (13 ÷ 5 = 2,6, que vira 3); 2 aplica a regra de 5 m e ainda arredonda para baixo; 5 soma indevidamente uma tomada extra pela bancada da pia (as 2 tomadas exigidas acima da bancada fazem parte do total, não se somam a ele); 6 não corresponde a nenhum critério da norma.",
+      "fonte": "NBR 5410:2004, item 9.5.2.2.1"
     },
     {
-     "t": "exemplo",
-     "titulo": "Fator de potência a partir de P e Q",
-     "enunciado": "Uma instalação consome 8 kW de potência ativa e 6 kvar de reativa. Qual o fator de potência?",
-     "passos": [
-      "Monte o triângulo: catetos P = 8 e Q = 6.",
-      "S² = 8² + 6² = 64 + 36 = 100, então <b>S = 10 kVA</b> (triângulo 6-8-10, o 3-4-5 dobrado).",
-      "FP = P ÷ S = 8 ÷ 10 = <b>0,8</b>."
-     ],
-     "resposta": "FP = 0,8. Checagem: P sempre é menor ou igual a S, então FP fica entre 0 e 1. Quem faz 6 ÷ 10 = 0,6 dividiu a reativa."
+      "id": "ce17-q2",
+      "sub": "TUG: potência mínima na cozinha",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Uma cozinha de 3,0 m × 4,5 m terá o número mínimo de tomadas de uso geral exigido pela NBR 5410:2004. A potência mínima total a ser prevista para essas tomadas é de",
+      "alternativas": [
+        "500 VA.",
+        "1.800 VA.",
+        "1.900 VA.",
+        "2.000 VA.",
+        "3.000 VA."
+      ],
+      "correta": 3,
+      "explicacao": "1) Perímetro: 2 × (3,0 + 4,5) = 15 m.<br>2) Número de tomadas: 15 ÷ 3,5 ≈ 4,3 → 5 tomadas (fração conta como mais uma).<br>3) Potência: em cozinhas, áreas de serviço e banheiros, 600 VA para cada uma das 3 primeiras tomadas e 100 VA para cada excedente: 3 × 600 + 2 × 100 = 2.000 VA.<br>Distratores: 3.000 VA atribui 600 VA às 5 tomadas; 500 VA usa 100 VA para todas, como em sala; 1.900 VA arredonda 4,3 para baixo (4 tomadas); 1.800 VA considera só as 3 primeiras tomadas e esquece as excedentes.",
+      "fonte": "NBR 5410:2004, itens 9.5.2.2.1 e 9.5.2.2.2"
     },
     {
-     "t": "quiz",
-     "pergunta": "P = 6 kW e Q = 8 kvar. Qual o fator de potência?",
-     "alternativas": [
-      "0,6",
-      "0,75",
-      "0,8",
-      "1,33"
-     ],
-     "correta": 0,
-     "explicacao": "S = √(36 + 64) = √100 = 10 kVA. FP = P ÷ S = 6 ÷ 10 = 0,6. O 0,8 sai de dividir a reativa por S; 0,75 é P ÷ Q; 1,33 é Q ÷ P, e FP nunca passa de 1."
+      "id": "ce17-q3",
+      "sub": "TUG: sala (número e potência)",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Uma sala de estar mede 4,5 m × 5,5 m. Segundo os critérios mínimos da NBR 5410:2004, a potência total a ser prevista para as tomadas de uso geral dessa sala é de",
+      "alternativas": [
+        "400 VA.",
+        "500 VA.",
+        "600 VA.",
+        "1.900 VA.",
+        "2.400 VA."
+      ],
+      "correta": 0,
+      "explicacao": "Em salas e dormitórios: 1 tomada para cada 5 m de perímetro ou fração, com no mínimo 100 VA por tomada.<br>1) Perímetro: 2 × (4,5 + 5,5) = 20 m.<br>2) 20 ÷ 5 = 4 tomadas (divisão exata, não há fração).<br>3) 4 × 100 = 400 VA.<br>Distratores: 500 VA acrescenta uma tomada a mais mesmo sem fração; 600 VA usa a regra de cozinha (20 ÷ 3,5 ≈ 5,7 → 6 tomadas) com 100 VA cada; 1.900 VA aplica a regra de potência de cozinha (3 × 600 + 1 × 100); 2.400 VA atribui 600 VA a cada uma das 4 tomadas.",
+      "fonte": "NBR 5410:2004, itens 9.5.2.2.1 e 9.5.2.2.2"
     },
     {
-     "t": "conceito",
-     "titulo": "Da potência para a corrente",
-     "html": "<div class=\"formula\">Monofásico: I = P ÷ (V × FP)</div><div class=\"formula\">Trifásico: I = P ÷ (√3 × V × FP)</div><p>Se a potência dada é a <b>útil</b> do motor (no eixo), divida antes pelo rendimento η para achar a potência elétrica absorvida.</p><p>Tensões usuais de baixa tensão: <b>127/220 V</b> e <b>220/380 V</b> (fase-neutro / fase-fase). Lei de Ohm: <b>V = R × I</b>.</p>"
+      "id": "ce17-q4",
+      "sub": "previsão de carga: iluminação + TUG",
+      "dif": 3,
+      "calc": "mental",
+      "enunciado": "Um dormitório retangular mede 3,0 m × 4,0 m. Aplicando os critérios mínimos da NBR 5410:2004 para iluminação e para tomadas de uso geral, a carga total prevista para o cômodo é de",
+      "alternativas": [
+        "360 VA.",
+        "400 VA.",
+        "460 VA.",
+        "520 VA.",
+        "1.960 VA."
+      ],
+      "correta": 2,
+      "explicacao": "1) Área: 3 × 4 = 12 m². Iluminação: 100 VA para os primeiros 6 m² + 60 VA para cada aumento de 4 m² <b>inteiros</b>. Sobram 6 m², que contêm um só bloco inteiro de 4 m²: 100 + 60 = 160 VA.<br>2) Perímetro: 2 × (3 + 4) = 14 m. Tomadas: 14 ÷ 5 = 2,8 → 3 tomadas (fração conta) × 100 VA = 300 VA.<br>3) Total: 160 + 300 = 460 VA.<br>Distratores: 520 VA arredonda 6 ÷ 4 = 1,5 para 2 blocos na iluminação (a regra só conta 4 m² inteiros); 400 VA esquece o acréscimo de 60 VA; 360 VA arredonda as tomadas para baixo (2 tomadas); 1.960 VA aplica ao dormitório a regra de 600 VA das áreas molhadas.",
+      "fonte": "NBR 5410:2004, itens 9.5.2.1.2, 9.5.2.2.1 e 9.5.2.2.2"
     },
     {
-     "t": "exemplo",
-     "titulo": "Corrente de projeto de um motor",
-     "enunciado": "Motor monofásico, 220 V, potência útil de 1.760 W, rendimento 0,8 e FP 0,8. Qual a corrente de projeto?",
-     "passos": [
-      "Potência elétrica absorvida = útil ÷ η = 1.760 ÷ 0,8 = <b>2.200 W</b>. O motor perde parte da energia no caminho.",
-      "Potência aparente = P ÷ FP = 2.200 ÷ 0,8 = <b>2.750 VA</b>.",
-      "Corrente = S ÷ V = 2.750 ÷ 220 = <b>12,5 A</b>."
-     ],
-     "resposta": "I = 12,5 A. Checagem: sem rendimento e sem FP daria 1.760 ÷ 220 = 8 A, distrator típico de quem esquece as perdas."
+      "id": "ce17-q5",
+      "sub": "carga mínima de iluminação",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Para uma sala de 4,0 m × 5,0 m, a carga mínima de iluminação a ser prevista, segundo a NBR 5410:2004, é de",
+      "alternativas": [
+        "160 VA.",
+        "220 VA.",
+        "280 VA.",
+        "340 VA.",
+        "400 VA."
+      ],
+      "correta": 2,
+      "explicacao": "Regra: área até 6 m² → 100 VA; acima de 6 m² → 100 VA para os primeiros 6 m² + 60 VA para cada aumento de 4 m² inteiros.<br>1) Área: 4 × 5 = 20 m².<br>2) Excedente: 20 − 6 = 14 m². Blocos inteiros de 4 m²: 14 ÷ 4 = 3,5 → 3.<br>3) Carga: 100 + 3 × 60 = 280 VA.<br>Distratores: 340 VA arredonda 3,5 para 4 (a norma só conta aumentos inteiros); 400 VA divide a área total (20 m²) por 4, esquecendo de descontar os 6 m² iniciais; 220 VA usa blocos de 6 m² no excedente; 160 VA conta um único acréscimo de 60 VA, como se a sala tivesse até 10 m².",
+      "fonte": "NBR 5410:2004, item 9.5.2.1.2"
     },
     {
-     "t": "quiz",
-     "pergunta": "Um chuveiro de 4.400 W (FP = 1) é ligado em 220 V. Qual a corrente?",
-     "alternativas": [
-      "10 A",
-      "20 A",
-      "25 A",
-      "40 A"
-     ],
-     "correta": 1,
-     "explicacao": "Carga resistiva: FP = 1, então I = P ÷ V = 4.400 ÷ 220 = 20 A. Equipamento com mais de 10 A tem circuito independente (NBR 5410:2004, 9.5.3.1), seja por tomada de uso específico, seja por ligação direta, como no chuveiro."
+      "id": "ce17-q6",
+      "sub": "corrente do circuito de TUG",
+      "dif": 3,
+      "calc": "papel",
+      "enunciado": "Uma área de serviço de 2,0 m × 3,5 m terá apenas as tomadas de uso geral mínimas exigidas pela NBR 5410:2004, todas em um único circuito monofásico de 127 V. Considerando fator de potência unitário, a corrente de projeto desse circuito é de, aproximadamente,",
+      "alternativas": [
+        "3,1 A.",
+        "8,6 A.",
+        "14,2 A.",
+        "15,0 A.",
+        "18,9 A."
+      ],
+      "correta": 3,
+      "explicacao": "1) Perímetro: 2 × (2,0 + 3,5) = 11 m.<br>2) Tomadas (área de serviço: 1 a cada 3,5 m ou fração): 11 ÷ 3,5 ≈ 3,1 → 4 tomadas.<br>3) Potência: 3 × 600 + 1 × 100 = 1.900 VA.<br>4) Corrente: I = S ÷ V = 1.900 ÷ 127 ≈ 15,0 A (confira: 127 × 15 = 1.905).<br>Distratores: 14,2 A usa só 3 tomadas (1.800 VA), arredondando 3,1 para baixo; 18,9 A atribui 600 VA às 4 tomadas (2.400 VA); 3,1 A usa 100 VA por tomada (400 VA); 8,6 A divide a potência correta por 220 V em vez de 127 V.",
+      "fonte": "NBR 5410:2004, itens 9.5.2.2.1 e 9.5.2.2.2"
     },
     {
-     "t": "conceito",
-     "titulo": "Acender de dois lugares: o paralelo",
-     "html": "<svg viewBox=\"0 0 320 140\"><text x=\"4\" y=\"30\" font-size=\"11\" fill=\"currentColor\">fase</text><line x1=\"34\" y1=\"26\" x2=\"60\" y2=\"26\" stroke=\"currentColor\"/><rect x=\"60\" y=\"14\" width=\"40\" height=\"40\" stroke=\"currentColor\" fill=\"none\"/><text x=\"64\" y=\"70\" font-size=\"11\" fill=\"currentColor\">paralelo</text><line x1=\"100\" y1=\"22\" x2=\"200\" y2=\"22\" stroke=\"currentColor\"/><line x1=\"100\" y1=\"46\" x2=\"200\" y2=\"46\" stroke=\"currentColor\"/><text x=\"110\" y=\"40\" font-size=\"11\" fill=\"currentColor\">2 condutores</text><rect x=\"200\" y=\"14\" width=\"40\" height=\"40\" stroke=\"currentColor\" fill=\"none\"/><text x=\"204\" y=\"70\" font-size=\"11\" fill=\"currentColor\">paralelo</text><line x1=\"240\" y1=\"34\" x2=\"280\" y2=\"34\" stroke=\"currentColor\"/><circle cx=\"292\" cy=\"34\" r=\"12\" stroke=\"currentColor\" fill=\"none\"/><text x=\"244\" y=\"62\" font-size=\"11\" fill=\"currentColor\">lâmpada</text><line x1=\"292\" y1=\"46\" x2=\"292\" y2=\"100\" stroke=\"currentColor\"/><text x=\"220\" y=\"114\" font-size=\"11\" fill=\"currentColor\">neutro direto</text><text x=\"244\" y=\"28\" font-size=\"11\" fill=\"currentColor\">retorno</text><text x=\"4\" y=\"134\" font-size=\"12\" fill=\"currentColor\">Fase entra num paralelo; retorno sai do outro.</text></svg><ul><li><b>Simples</b>: comanda de 1 ponto.</li><li><b>Paralelo (three-way)</b>: par que comanda de 2 pontos, como escada.</li><li><b>Intermediário (four-way)</b>: vai entre os dois paralelos quando há 3 ou mais pontos.</li></ul><p>Em cada paralelo chegam <b>3 condutores</b>: no 1º, a fase e os 2 de ligação; no 2º, os 2 de ligação e o retorno à lâmpada.</p><div class=\"formula\">intermediários = pontos de comando − 2</div>"
+      "id": "ce17-q7",
+      "sub": "fator de potência (triângulo de potências)",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Uma instalação industrial absorve potência ativa de 12 kW e potência reativa de 9 kvar. O fator de potência dessa instalação é",
+      "alternativas": [
+        "0,43.",
+        "0,57.",
+        "0,60.",
+        "0,75.",
+        "0,80."
+      ],
+      "correta": 4,
+      "explicacao": "No triângulo de potências, a aparente é a hipotenusa: S² = P² + Q².<br>1) S = √(12² + 9²) = √(144 + 81) = √225 = 15 kVA (triângulo 3-4-5 multiplicado por 3).<br>2) FP = P ÷ S = 12 ÷ 15 = 0,80.<br>Distratores: 0,75 divide Q por P (isso é a tangente do ângulo, não o cosseno); 0,60 divide Q por S (é o seno, ligado à parcela reativa); 0,43 divide Q pela soma P + Q (9 ÷ 21), mistura de dois erros; 0,57 soma P e Q como se fossem grandezas em fase (12 ÷ 21), erro de quem esquece que S é soma vetorial."
     },
     {
-     "t": "quiz",
-     "pergunta": "Um corredor terá a mesma lâmpada comandada de 4 pontos. Quais interruptores são necessários?",
-     "alternativas": [
-      "4 paralelos",
-      "2 paralelos e 2 intermediários",
-      "1 paralelo e 3 intermediários",
-      "2 simples e 2 paralelos"
-     ],
-     "correta": 1,
-     "explicacao": "Sempre 2 paralelos nas pontas; os demais pontos são intermediários: 4 − 2 = 2. Paralelos só funcionam em par, e interruptor simples não divide comando."
+      "id": "ce17-q8",
+      "sub": "corrente de projeto de motor trifásico",
+      "dif": 3,
+      "calc": "papel",
+      "enunciado": "Um motor trifásico de potência útil (no eixo) de 11,88 kW é alimentado em 380 V (tensão de linha), com fator de potência 0,8 e rendimento 0,9. Adotando √3 × 380 ≈ 660, a corrente de projeto do circuito do motor é de, aproximadamente,",
+      "alternativas": [
+        "18,0 A.",
+        "20,0 A.",
+        "22,5 A.",
+        "25,0 A.",
+        "43,4 A."
+      ],
+      "correta": 3,
+      "explicacao": "1) Potência elétrica absorvida: a potência útil é a do eixo; a rede fornece P = 11.880 ÷ 0,9 = 13.200 W.<br>2) Corrente trifásica: I = P ÷ (√3 × V × FP) = 13.200 ÷ (660 × 0,8) = 13.200 ÷ 528 = 25 A.<br>Distratores: 22,5 A esquece o rendimento (11.880 ÷ 528); 20 A esquece o fator de potência (13.200 ÷ 660); 18 A esquece rendimento e fator de potência (11.880 ÷ 660); 43,4 A usa a fórmula monofásica, sem o √3 (13.200 ÷ 304). Lembre: o rendimento sempre aumenta a corrente, porque a rede precisa entregar mais do que o eixo devolve."
+    },
+    {
+      "id": "ce17-q9",
+      "sub": "lei de Ohm e potência (P = V²/R)",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Um chuveiro de 5.400 W/220 V é ligado por engano em uma rede de 127 V. Considerando que a resistência do aparelho não se altera e que (127/220)² ≈ 1/3, a potência dissipada passa a ser de, aproximadamente,",
+      "alternativas": [
+        "1.800 W.",
+        "3.100 W.",
+        "5.400 W.",
+        "9.350 W.",
+        "16.200 W."
+      ],
+      "correta": 0,
+      "explicacao": "Com resistência constante, a potência vale P = V² ÷ R, ou seja, varia com o <b>quadrado</b> da tensão.<br>1) Razão de potências: P<sub>127</sub> ÷ P<sub>220</sub> = (127 ÷ 220)² ≈ 1/3.<br>2) P<sub>127</sub> ≈ 5.400 ÷ 3 = 1.800 W. Por isso o chuveiro esquenta pouco.<br>Distratores: 3.100 W supõe variação linear com a tensão (5.400 × 127 ÷ 220); 5.400 W acha que a potência é fixa, como se fosse característica do aparelho e não da tensão aplicada; 9.350 W inverte a razão linear; 16.200 W multiplica por 3 em vez de dividir, confundindo o sentido da variação."
+    },
+    {
+      "id": "ce17-q10",
+      "sub": "esquema de aterramento TN-S",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Em uma edificação alimentada por fonte com ponto diretamente aterrado, o neutro e o condutor de proteção seguem separados desde a fonte até os pontos de utilização, e as massas estão ligadas ao condutor de proteção. Esse esquema de aterramento é o",
+      "alternativas": [
+        "TN-C.",
+        "TN-C-S.",
+        "TT.",
+        "IT.",
+        "TN-S."
+      ],
+      "correta": 4,
+      "explicacao": "Leitura das letras (NBR 5410:2004): a 1ª letra indica a alimentação (T = ponto diretamente aterrado); a 2ª, as massas (N = ligadas ao ponto aterrado da fonte, por meio do condutor de proteção); as letras seguintes dizem se neutro e proteção são combinados (C, condutor PEN) ou separados (S).<br>Fonte aterrada + massas no PE que vem da fonte + N e PE separados em toda a instalação = TN-S.<br>Distratores: TN-C teria um único condutor PEN em toda a instalação; TN-C-S teria PEN em uma parte e separação depois; TT exigiria eletrodo próprio para as massas, independente do da fonte; IT teria alimentação isolada da terra ou aterrada por impedância.",
+      "fonte": "NBR 5410:2004 (esquemas de aterramento)"
+    },
+    {
+      "id": "ce17-q11",
+      "sub": "esquemas de aterramento: significado das letras",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Na designação dos esquemas de aterramento da NBR 5410:2004, a segunda letra T do esquema TT indica que",
+      "alternativas": [
+        "a alimentação tem um ponto diretamente aterrado.",
+        "as massas estão ligadas ao ponto aterrado da fonte.",
+        "o neutro e a proteção são condutores separados.",
+        "as massas são aterradas em eletrodo próprio.",
+        "a alimentação é isolada da terra por impedância."
+      ],
+      "correta": 3,
+      "explicacao": "A segunda letra descreve a situação das <b>massas</b> em relação à terra: T = massas ligadas diretamente à terra, em eletrodo independente do eletrodo de aterramento da alimentação; N = massas ligadas ao ponto aterrado da fonte (via PE ou PEN).<br>Distratores: \"ponto diretamente aterrado\" é o significado da <b>primeira</b> letra T; \"massas ligadas ao ponto aterrado da fonte\" é a letra N (esquemas TN); \"neutro e proteção separados\" é a letra S, que só aparece nos esquemas TN; \"alimentação isolada ou aterrada por impedância\" é a letra I, primeira letra do esquema IT.",
+      "fonte": "NBR 5410:2004 (esquemas de aterramento)"
+    },
+    {
+      "id": "ce17-q12",
+      "sub": "esquemas TN-C, TT e TN-C-S",
+      "dif": 3,
+      "calc": "mental",
+      "enunciado": "Sobre esquemas de aterramento (NBR 5410:2004), considere: I. No TN-C, as funções de neutro e de proteção são combinadas em um único condutor em toda a instalação. II. No TT, o seccionamento automático na primeira falta é obtido, na prática, com dispositivo DR. III. No TN-C-S, após a separação, neutro e proteção podem voltar a ser reunidos. Está correto o que se afirma em",
+      "alternativas": [
+        "I, apenas.",
+        "I e II, apenas.",
+        "I e III, apenas.",
+        "II e III, apenas.",
+        "I, II e III."
+      ],
+      "correta": 1,
+      "explicacao": "I. Correta: no TN-C o condutor PEN acumula neutro e proteção em toda a instalação.<br>II. Correta: no TT a corrente de falta volta pela terra, passando por dois eletrodos (o das massas e o da fonte); a resistência desse caminho limita a corrente, que muitas vezes não basta para o disjuntor atuar a tempo. Por isso a proteção por seccionamento automático é feita, na prática, com DR.<br>III. Errada: no TN-C-S, depois que o PEN se divide em N e PE, eles não podem ser reunidos de novo; reunir faria a corrente de retorno circular pelo condutor de proteção e pelas massas.<br>Quem marca \"I, II e III\" cai justamente nessa pegadinha; quem marca \"I, apenas\" ignora o papel do DR no TT.",
+      "fonte": "NBR 5410:2004 (esquemas de aterramento)"
+    },
+    {
+      "id": "ce17-q13",
+      "sub": "identificação por cores (PE)",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Segundo a NBR 5410:2004, quando identificado por cor, o condutor de proteção (PE) de uma instalação deve ser",
+      "alternativas": [
+        "azul-claro em toda a sua extensão.",
+        "azul-claro com anilhas verde-amarelas.",
+        "preto, branco ou vermelho.",
+        "de cor livre, a critério do projetista.",
+        "verde-amarelo ou verde."
+      ],
+      "correta": 4,
+      "explicacao": "A NBR 5410:2004 reserva cores para condutores com funções definidas:<br>• condutor de proteção (PE): dupla coloração verde-amarela ou verde;<br>• neutro: azul-claro;<br>• PEN (neutro e proteção combinados): azul-claro com anilhas verde-amarelas nos pontos visíveis;<br>• fases: qualquer cor, <b>exceto</b> essas reservadas.<br>Distratores: \"azul-claro\" é a cor do neutro; \"azul-claro com anilhas verde-amarelas\" é a do PEN; \"preto, branco ou vermelho\" são cores usuais de fase; \"cor livre\" está errada porque as cores do PE e do neutro são exclusivas e obrigatórias quando a identificação é feita por cor.",
+      "fonte": "NBR 5410:2004, item 6.1.5.3"
+    },
+    {
+      "id": "ce17-q14",
+      "sub": "taxa de ocupação de eletroduto",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Um eletroduto tem área interna útil de 500 mm² e receberá quatro condutores isolados. Pela NBR 5410:2004, a soma máxima das áreas das seções externas desses condutores é de",
+      "alternativas": [
+        "155 mm².",
+        "200 mm².",
+        "250 mm².",
+        "265 mm².",
+        "300 mm²."
+      ],
+      "correta": 1,
+      "explicacao": "A NBR 5410:2004 limita a taxa de ocupação do eletroduto (área total dos condutores, com isolação, ÷ área útil do tubo):<br>• 53% para 1 condutor;<br>• 31% para 2 condutores;<br>• 40% para 3 ou mais condutores.<br>Com quatro condutores, vale 40%: 0,40 × 500 = 200 mm².<br>Distratores: 265 mm² aplica 53% (um condutor); 155 mm² aplica 31% (dois condutores); 250 mm² usa 50%, valor intuitivo mas sem base na norma; 300 mm² usa 60%, como se a taxa fosse a sobra livre do tubo. Pegadinha: a taxa de 2 condutores (31%) é a menor das três; não suponha que a taxa cresce ou decresce com o número de cabos.",
+      "fonte": "NBR 5410:2004, item 6.2.11.1.6"
+    },
+    {
+      "id": "ce17-q15",
+      "sub": "seções mínimas dos condutores",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Em instalação fixa com cabos isolados de cobre, as seções mínimas exigidas pela NBR 5410:2004 para os condutores de fase dos circuitos de iluminação e dos circuitos de força (tomadas) são, respectivamente,",
+      "alternativas": [
+        "1,0 mm² e 1,5 mm².",
+        "1,5 mm² e 2,5 mm².",
+        "1,5 mm² e 4,0 mm².",
+        "2,5 mm² e 2,5 mm².",
+        "2,5 mm² e 4,0 mm²."
+      ],
+      "correta": 1,
+      "explicacao": "A NBR 5410:2004 fixa seções mínimas de condutores de cobre por tipo de circuito: 1,5 mm² para iluminação e 2,5 mm² para circuitos de força, categoria em que entram as tomadas.<br>Atenção: a seção mínima é só um piso. A seção final também precisa atender à capacidade de condução de corrente, à queda de tensão e à proteção contra sobrecorrentes; muitas vezes esses critérios exigem bitola maior (por exemplo, o circuito de um chuveiro).<br>Distratores: 1,0 mm² e 1,5 mm² subestimam ambos os pisos (valores menores que 1,5 mm² só são admitidos em circuitos de sinalização e controle); 4,0 mm² não é mínimo normativo, é bitola comum para chuveiros por causa da corrente; 2,5 mm² para iluminação atende ao circuito, mas não é o <b>mínimo</b> pedido.",
+      "fonte": "NBR 5410:2004, Tabela 47"
+    },
+    {
+      "id": "ce17-q16",
+      "sub": "seção do condutor de proteção (PE)",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Um circuito trifásico tem condutores de fase de cobre com seção de 50 mm². Pelo critério simplificado da NBR 5410:2004, com o condutor de proteção do mesmo material das fases, a seção mínima do PE é de",
+      "alternativas": [
+        "10 mm².",
+        "16 mm².",
+        "25 mm².",
+        "35 mm².",
+        "50 mm²."
+      ],
+      "correta": 2,
+      "explicacao": "Tabela da NBR 5410:2004 para a seção mínima do condutor de proteção (mesmo material da fase):<br>• fase S ≤ 16 mm² → PE = S;<br>• 16 mm² &lt; S ≤ 35 mm² → PE = 16 mm²;<br>• S &gt; 35 mm² → PE = S/2.<br>Como 50 mm² &gt; 35 mm², o PE mínimo é 50 ÷ 2 = 25 mm².<br>Distratores: 50 mm² aplica a primeira faixa (PE igual à fase), válida só até 16 mm²; 16 mm² aplica a faixa intermediária, que vai só até 35 mm²; 35 mm² usa o limite da faixa como se fosse resultado; 10 mm² não corresponde a nenhuma faixa da tabela para esse caso.",
+      "fonte": "NBR 5410:2004, Tabela 58"
+    },
+    {
+      "id": "ce17-q17",
+      "sub": "interruptor paralelo (three-way)",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Uma lâmpada de corredor é comandada de dois pontos por interruptores paralelos (three-way). Sem considerar o condutor de proteção, o trecho que liga diretamente um interruptor ao outro deve conter",
+      "alternativas": [
+        "1 condutor: o retorno.",
+        "2 condutores: fase e neutro.",
+        "2 condutores: dois retornos.",
+        "3 condutores: fase, neutro e retorno.",
+        "4 condutores: fase, neutro e dois retornos."
+      ],
+      "correta": 2,
+      "explicacao": "Funcionamento do paralelo: a fase chega ao borne comum do primeiro interruptor; do segundo interruptor sai o retorno para a lâmpada; o neutro vai direto à lâmpada. Entre os dois interruptores passam <b>dois condutores de retorno</b>, ligando os bornes laterais de um aos do outro. Cada interruptor escolhe um desses dois caminhos; a lâmpada acende quando os dois escolhem o mesmo.<br>Distratores: \"1 retorno\" descreve o interruptor simples; \"fase e neutro\" confunde o trecho entre interruptores com a alimentação do ponto de luz (o neutro não passa pelo interruptor); \"fase, neutro e retorno\" é o que chega à caixa da lâmpada, não o trecho entre interruptores; \"4 condutores\" soma tudo sem analisar o circuito."
+    },
+    {
+      "id": "ce17-q18",
+      "sub": "divisão da instalação em circuitos",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Na divisão em circuitos de uma residência, a prática que atende à NBR 5410:2004 é",
+      "alternativas": [
+        "juntar iluminação e tomadas da cozinha no mesmo circuito.",
+        "ligar a torneira elétrica no circuito das tomadas gerais.",
+        "pôr o ar-condicionado de 15 A no circuito do dormitório.",
+        "atender as tomadas da casa inteira com um só circuito.",
+        "ligar o chuveiro de 5.400 W em circuito exclusivo."
+      ],
+      "correta": 4,
+      "explicacao": "A NBR 5410:2004 exige que todo equipamento com corrente nominal superior a 10 A tenha circuito independente (9.5.3.1) e que as tomadas de cozinha, copa, área de serviço e lavanderia fiquem em circuitos exclusivos de tomadas (9.5.3.2).<br>O chuveiro de 5.400 W em 220 V puxa cerca de 24,5 A (5.400 ÷ 220), bem acima de 10 A, então precisa de circuito próprio.<br>Distratores: juntar iluminação e tomadas da cozinha viola o 9.5.3.2 (em outros cômodos de residência a norma até admite circuito comum de luz e tomadas, com corrente de até 16 A); a torneira elétrica (alguns milhares de watts) também passa de 10 A e exige circuito próprio; o ar-condicionado de 15 A, pelo mesmo motivo; um só circuito para todas as tomadas concentra carga demais num único condutor e faz qualquer defeito desligar a casa inteira, contrariando a lógica de dividir a instalação em circuitos.",
+      "fonte": "NBR 5410:2004, itens 9.5.3.1 a 9.5.3.3"
+    },
+    {
+      "id": "ce17-q19",
+      "sub": "DR: casos obrigatórios (exceção)",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Na fiscalização da reforma elétrica de uma creche municipal, o fiscal confere quais circuitos receberam dispositivo DR de alta sensibilidade (30 mA). Pela NBR 5410:2004, esse dispositivo NÃO é exigido, como regra, no circuito que atende",
+      "alternativas": [
+        "o chuveiro elétrico do vestiário usado pelos funcionários.",
+        "as tomadas do pátio externo de recreação.",
+        "as tomadas da sala de atividades, área interna seca.",
+        "as tomadas da cozinha onde se preparam as refeições.",
+        "as tomadas da lavanderia onde se lavam os uniformes."
+      ],
+      "correta": 2,
+      "explicacao": "A NBR 5410:2004 (5.1.3.2.2) exige proteção complementar por DR de alta sensibilidade (corrente diferencial-residual nominal de até 30 mA) nos circuitos que atendem: 1) locais com banheira ou chuveiro; 2) tomadas em áreas externas; 3) tomadas internas que possam alimentar equipamentos no exterior; 4) cozinhas, copas, lavanderias, áreas de serviço, garagens e demais áreas internas molhadas ou sujeitas a lavagem, em edificações residenciais ou não. A sala de atividades é área interna seca, fora dessa lista: o DR ali é recomendável, mas não obrigatório. O erro de quem marca o chuveiro, o pátio, a cozinha ou a lavanderia é achar que a regra vale só para residências ou só para o banheiro; a norma estende a exigência a edificações não residenciais, como a creche. Repare no comando negativo: a banca costuma esconder o 'NÃO' no meio do enunciado.",
+      "fonte": "ABNT NBR 5410:2004, 5.1.3.2.2"
+    },
+    {
+      "id": "ce17-q20",
+      "sub": "DR: princípio de funcionamento",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "O almoxarifado da Prefeitura recebeu interruptores diferenciais-residuais (DR) puros, sem proteção contra sobrecorrente incorporada. Esses dispositivos atuam quando detectam",
+      "alternativas": [
+        "corrente acima da nominal durante tempo prolongado.",
+        "curto-circuito franco entre fase e neutro.",
+        "sobretensão transitória vinda de uma descarga.",
+        "diferença entre as correntes de ida e de retorno.",
+        "queda de tensão acima de 4% no circuito."
+      ],
+      "correta": 3,
+      "explicacao": "O DR soma vetorialmente as correntes de todos os condutores vivos do circuito (fases e neutro) que passam pelo seu núcleo. Sem fuga, o que vai volta e a soma é zero. Se parte da corrente escapa para a terra (por uma pessoa ou por isolação danificada), aparece a corrente diferencial-residual e o dispositivo desliga. Por isso ele protege pessoas contra choque e a instalação contra fugas.<br>Os distratores descrevem outros dispositivos: sobrecarga prolongada é papel do disparador térmico do disjuntor; curto entre fase e neutro não gera diferença entre ida e volta, logo o DR puro não o percebe (quem atua é o disparador magnético ou o fusível); sobretensão transitória é papel do DPS; queda de tensão não é grandeza de proteção, é critério de dimensionamento do condutor. Por isso o DR puro sempre trabalha em série com um disjuntor.",
+      "fonte": "ABNT NBR 5410:2004, 5.1.3.2"
+    },
+    {
+      "id": "ce17-q21",
+      "sub": "disjuntor termomagnético e fusível",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Ao vistoriar o quadro de distribuição de uma escola municipal, o engenheiro explica ao diretor como funcionam os dispositivos de proteção ali instalados. Assinale a afirmação correta.",
+      "alternativas": [
+        "O disparador térmico do disjuntor atua de imediato no curto-circuito.",
+        "O fusível, depois de atuar, pode ser rearmado como o disjuntor.",
+        "O disparador magnético atua quase de imediato no curto-circuito.",
+        "O DPS protege os condutores do circuito contra sobrecarga.",
+        "O DR puro substitui o disjuntor na proteção contra curto-circuito."
+      ],
+      "correta": 2,
+      "explicacao": "O disjuntor termomagnético tem dois disparadores:<br>1) <b>térmico</b> (lâmina bimetálica): aquece com a corrente e desliga em sobrecargas moderadas e prolongadas, com retardo, que é inverso à intensidade;<br>2) <b>magnético</b> (bobina): com correntes muito altas, típicas de curto-circuito, atrai o mecanismo e desliga quase instantaneamente.<br>Os distratores invertem papéis: atribuir o curto ao térmico troca os disparadores; o fusível atua por fusão do elo e precisa ser substituído, não rearmado; o DPS limita sobretensões transitórias (surtos), não sobrecorrentes; e o DR puro só enxerga corrente de fuga à terra, por isso precisa de disjuntor ou fusível em série para sobrecarga e curto.",
+      "fonte": "ABNT NBR 5410:2004 (proteção contra sobrecorrentes)"
+    },
+    {
+      "id": "ce17-q22",
+      "sub": "DPS: classe na entrada de edificação com SPDA",
+      "dif": 3,
+      "calc": "mental",
+      "enunciado": "O novo paço municipal terá SPDA externo. No quadro geral, junto à entrada da linha de energia e ao BEP, o projeto deve prever, para proteção contra surtos,",
+      "alternativas": [
+        "DPS classe III, por ser o de maior capacidade de descarga.",
+        "DPS classe I, ensaiado para parcela da corrente do raio.",
+        "DPS classe II, pois a classe I só se usa junto ao equipamento.",
+        "nenhum DPS, pois o SPDA externo já protege os circuitos internos.",
+        "DR de 30 mA, que cumpre o papel do DPS na entrada."
+      ],
+      "correta": 1,
+      "explicacao": "Quando a edificação tem SPDA, uma parcela da corrente do raio pode entrar nas linhas de energia pela equipotencialização. Por isso, no ponto de entrada (quadro geral, junto ao BEP) usa-se DPS <b>classe I</b>, ensaiado com corrente de impulso que simula parcela da descarga direta. A coordenação típica é: classe I na entrada, classe II nos quadros de distribuição e classe III junto aos equipamentos sensíveis.<br>Erros nos distratores: a classe III é a de menor capacidade, para proteção fina perto da carga (a numeração inverte a intuição); dizer que a classe I fica junto ao equipamento troca as pontas da cadeia; o SPDA externo protege a estrutura contra danos físicos, mas não impede surtos nas linhas, que são tratados pelas MPS da NBR 5419-4; o DR detecta fuga à terra e não limita sobretensões.",
+      "fonte": "ABNT NBR 5410:2004, 6.3.5; ABNT NBR 5419-4"
+    },
+    {
+      "id": "ce17-q23",
+      "sub": "esquema IT (exceção: continuidade)",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "No centro cirúrgico do hospital municipal, a alimentação de equipamentos de suporte à vida não pode ser desligada na primeira falta à terra; basta sinalizá-la. O esquema de aterramento indicado para esses circuitos é o",
+      "alternativas": [
+        "TN-C, com neutro e proteção em um só condutor.",
+        "TN-S, com neutro e proteção separados.",
+        "TT, com massas em eletrodo próprio.",
+        "TN-C-S, com o PEN separado no quadro.",
+        "IT, com fonte isolada da terra."
+      ],
+      "correta": 4,
+      "explicacao": "No esquema <b>IT</b> a alimentação é isolada da terra (ou aterrada por impedância elevada) e as massas são aterradas. Na primeira falta fase-massa quase não há caminho de retorno, a corrente é mínima e a tensão de contato fica baixa; por isso a norma admite não seccionar, exigindo um dispositivo supervisor de isolamento que sinalize a falta para correção. É a solução para locais em que a continuidade é vital, como salas cirúrgicas (IT médico, detalhado na NBR 13534, que trata das instalações elétricas em estabelecimentos assistenciais de saúde).<br>Nos demais esquemas a primeira falta deve provocar desligamento automático: no TN (C, S ou C-S) a falta vira um curto pela fonte e o disjuntor atua; no TT a corrente passa pela terra e, na prática, quem desliga é o DR. Quem escolhe TN-S por ser o 'mais seguro' esquece que a exigência aqui é não desligar.",
+      "fonte": "ABNT NBR 5410:2004 (esquemas de aterramento: IT); ABNT NBR 13534 (IT médico)"
+    },
+    {
+      "id": "ce17-q24",
+      "sub": "eficiência energética: troca por LED",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Um programa municipal de eficiência energética troca 200 luminárias de 40 W de uma escola por luminárias LED de 20 W com o mesmo fluxo luminoso. Elas funcionam 10 h por dia, 25 dias por mês, e a tarifa é de R$ 0,80 por kWh. A economia mensal estimada na conta de energia é de",
+      "alternativas": [
+        "R$ 1.600,00.",
+        "R$ 32,00.",
+        "R$ 2.400,00.",
+        "R$ 80,00.",
+        "R$ 800,00."
+      ],
+      "correta": 4,
+      "explicacao": "Passos:<br>1) Potência economizada por luminária: 40 − 20 = 20 W.<br>2) Potência economizada total: 200 × 20 W = 4.000 W = 4 kW.<br>3) Horas no mês: 10 h × 25 dias = 250 h.<br>4) Energia economizada: 4 kW × 250 h = 1.000 kWh.<br>5) Valor: 1.000 kWh × R$ 0,80 = <b>R$ 800,00</b>.<br>Distratores: R$ 1.600 é o custo de todo o consumo antigo (usa 40 W em vez da diferença); R$ 2.400 soma as potências (60 W) em vez de subtrair; R$ 32 é a economia de um único dia (4 kW × 10 h × 0,80); R$ 80 esquece as 10 horas diárias e multiplica só pelos 25 dias. Lembre: energia (kWh) = potência (kW) × tempo (h); é a energia, não a potência, que se paga na conta.",
+      "fonte": "Conceito de energia elétrica: E = P × t"
+    },
+    {
+      "id": "ce17-q25",
+      "sub": "equipotencialização principal (BEP)",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Em vistoria a uma escola municipal, o fiscal verifica que a tubulação metálica de água que entra no prédio não está ligada a nenhum condutor. Segundo a NBR 5410:2004, essa tubulação deve",
+      "alternativas": [
+        "ficar isolada, para não conduzir nenhuma corrente de falta.",
+        "ser ligada ao BEP, na equipotencialização principal.",
+        "ser ligada só se a edificação possuir SPDA.",
+        "ser ligada ao condutor neutro do quadro geral.",
+        "servir como único eletrodo de aterramento."
+      ],
+      "correta": 1,
+      "explicacao": "A equipotencialização principal reúne no <b>BEP</b> (barramento de equipotencialização principal), em cada edificação, o condutor de aterramento, os condutores de proteção e os elementos condutivos que entram no prédio, como tubulações metálicas de água, gás e esgoto, além das armaduras acessíveis. Assim todas as partes metálicas ficam no mesmo potencial e uma falta não cria diferença de tensão perigosa entre, por exemplo, uma torneira e a carcaça de um equipamento.<br>Erros nos distratores: deixá-la isolada é justamente o que cria a diferença de potencial; a equipotencialização é exigida pela NBR 5410 com ou sem SPDA; ligar ao neutro mistura função de condução de corrente de serviço com proteção; e canalizações de água não podem ser usadas como eletrodo de aterramento, pois podem ser trocadas por trechos plásticos e perder a continuidade.",
+      "fonte": "ABNT NBR 5410:2004, 6.4.2.1 (equipotencialização principal)"
+    },
+    {
+      "id": "ce17-q26",
+      "sub": "eletroduto: taxa de ocupação com 2 condutores",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "No projeto de iluminação de uma praça, um trecho de eletroduto com área interna útil de 400 mm² vai conter apenas 2 condutores isolados. Pela taxa máxima de ocupação da NBR 5410:2004, a soma das áreas externas desses dois condutores pode ser, no máximo, de",
+      "alternativas": [
+        "124 mm².",
+        "160 mm².",
+        "212 mm².",
+        "62 mm².",
+        "248 mm²."
+      ],
+      "correta": 0,
+      "explicacao": "A NBR 5410:2004 limita a taxa de ocupação do eletroduto (soma das áreas das seções transversais dos condutores, com isolação, sobre a área útil interna) a: 53% com 1 condutor, <b>31% com 2 condutores</b> e 40% com 3 ou mais.<br>Conta: 0,31 × 400 = <b>124 mm²</b>.<br>Distratores: 160 mm² aplica os 40%, o valor mais conhecido, mas que vale a partir de 3 condutores (é a exceção que derruba quem decorou só um número); 212 mm² aplica os 53% de um condutor; 62 mm² é a área de cada condutor, não a soma pedida; 248 mm² aplica os 31% duas vezes, uma por condutor. Repare que com 2 condutores a taxa é a menor das três: dois cabos redondos lado a lado travam com facilidade na enfiação.",
+      "fonte": "ABNT NBR 5410:2004, 6.2.11.1.6"
+    },
+    {
+      "id": "ce17-q27",
+      "sub": "padrão de entrada e fornecimento",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "A Prefeitura vai pedir ligação nova de energia para um centro comunitário. O padrão de entrada (caixa de medição, ramal, aterramento do padrão) e a categoria de fornecimento são definidos",
+      "alternativas": [
+        "pelo código de obras do município, conforme a área construída.",
+        "pela NBR 5410, que padroniza a entrada de todas as distribuidoras.",
+        "pelo Corpo de Bombeiros, no projeto de segurança contra incêndio.",
+        "pela norma da distribuidora, conforme a carga e a demanda.",
+        "pelo instalador, que escolhe livremente mono, bi ou trifásico."
+      ],
+      "correta": 3,
+      "explicacao": "O padrão de entrada é o ponto de conexão entre a rede da concessionária e a instalação do consumidor. Suas características (tipo de poste ou pontalete, caixa de medição, disjuntor geral, aterramento) e a categoria de fornecimento (monofásico, bifásico ou trifásico) são fixadas pelas <b>normas técnicas da distribuidora local</b>, que enquadram o consumidor pela carga instalada e pela demanda prevista. A NBR 5410 rege a instalação a partir do ponto de entrega, para dentro, e não padroniza a entrada das concessionárias. O código de obras e o Corpo de Bombeiros tratam de edificação e de segurança contra incêndio, não do fornecimento de energia. E o instalador não escolhe a categoria livremente: ela decorre da carga, pois a distribuidora limita a potência atendida em cada categoria.",
+      "fonte": "Normas técnicas de fornecimento da distribuidora local; ABNT NBR 5410:2004 (campo de aplicação)"
+    },
+    {
+      "id": "ce17-q28",
+      "sub": "interruptores paralelo e intermediário",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "O corredor de uma escola municipal terá um grupo de lâmpadas comandado de 4 pontos diferentes, um em cada acesso. Os interruptores necessários são",
+      "alternativas": [
+        "4 paralelos, sem intermediários.",
+        "1 paralelo e 3 intermediários.",
+        "2 paralelos e 2 intermediários.",
+        "2 simples e 2 paralelos.",
+        "2 paralelos e 3 intermediários."
+      ],
+      "correta": 2,
+      "explicacao": "Regra de comandos:<br>1) 1 ponto: interruptor simples.<br>2) 2 pontos: 2 interruptores paralelos (three-way), ligados entre si por 2 condutores de retorno.<br>3) 3 pontos ou mais: os 2 das pontas continuam paralelos e, entre eles, entram intermediários (four-way). Número de intermediários = pontos − 2.<br>Para 4 pontos: 2 paralelos + (4 − 2) = <b>2 intermediários</b>.<br>Distratores: 4 paralelos ignora que o paralelo só tem 3 terminais e não consegue inverter o par de retornos no meio do caminho; 1 paralelo e 3 intermediários esquece que as duas pontas precisam ser paralelos; simples não participa de comando múltiplo, pois só abre ou fecha um condutor; 3 intermediários resultaria em 5 pontos de comando.",
+      "fonte": "Prática de instalações (esquemas de comando de iluminação)"
+    },
+    {
+      "id": "ce17-q29",
+      "sub": "método dos lúmens",
+      "dif": 3,
+      "calc": "papel",
+      "enunciado": "Uma sala de aula de 8 m × 10 m de uma escola municipal deve ter iluminância média de projeto de 500 lux. Pelo método dos lúmens, adotou-se fator de utilização 0,5 e fator de depreciação (manutenção) 0,8. Usando luminárias de 5.000 lm cada, o número mínimo de luminárias é",
+      "alternativas": [
+        "8.",
+        "10.",
+        "16.",
+        "20.",
+        "4."
+      ],
+      "correta": 3,
+      "explicacao": "Método dos lúmens: Φ = E × A ÷ (u × d).<br>1) Área: A = 8 × 10 = 80 m².<br>2) Fluxo útil desejado: E × A = 500 lux × 80 m² = 40.000 lm (lux = lm/m²).<br>3) Fator total: u × d = 0,5 × 0,8 = 0,4.<br>4) Fluxo a instalar: Φ = 40.000 ÷ 0,4 = 100.000 lm.<br>5) Luminárias: 100.000 ÷ 5.000 = <b>20</b>.<br>Distratores: 8 ignora os dois fatores (40.000 ÷ 5.000); 10 aplica só a depreciação (40.000 ÷ 0,8 = 50.000 lm); 16 aplica só o fator de utilização (40.000 ÷ 0,5 = 80.000 lm); 4 multiplica pelos fatores em vez de dividir (40.000 × 0,4 = 16.000 lm, arredondando 3,2 para cima). Os fatores são perdas (menores que 1), então o fluxo instalado tem de ser MAIOR que o fluxo útil: dividir aumenta o resultado.",
+      "fonte": "Método dos lúmens (luminotécnica); iluminâncias de referência na ABNT NBR ISO/CIE 8995-1:2013"
+    },
+    {
+      "id": "ce17-q30",
+      "sub": "temperatura de cor e IRC",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "O memorial da reforma de uma unidade de saúde especifica lâmpadas LED de 4.000 K e IRC mínimo de 80. Sobre esses parâmetros, é correto afirmar que",
+      "alternativas": [
+        "4.000 K indica luz mais amarelada que a de 2.700 K.",
+        "IRC 80 indica que 80% do fluxo atinge o plano de trabalho.",
+        "4.000 K é a temperatura de operação da superfície da lâmpada.",
+        "quanto maior o IRC, mais fiel a reprodução das cores.",
+        "temperatura de cor e IRC medem a mesma propriedade da luz."
+      ],
+      "correta": 3,
+      "explicacao": "O <b>IRC</b> (índice de reprodução de cor) vai de 0 a 100 e mede quão fielmente a luz reproduz as cores dos objetos em comparação com uma fonte de referência; em unidade de saúde, onde se observa a cor da pele, ele importa.<br>A <b>temperatura de cor</b>, em kelvin, descreve a aparência da luz: valores baixos (2.700 K a 3.000 K) dão luz amarelada, 'quente'; 4.000 K é branco neutro; acima de 5.000 K, branco azulado, 'frio'.<br>Distratores: o primeiro inverte a escala; o segundo confunde IRC com fator de utilização; o terceiro toma a temperatura de cor como temperatura física da lâmpada (um LED de 4.000 K opera morno, longe disso); o último confunde as duas grandezas: a temperatura de cor descreve a aparência (tom) da luz, e o IRC, a fidelidade das cores; uma lâmpada pode ter 4.000 K com IRC alto ou baixo.",
+      "fonte": "Conceitos de luminotécnica; ABNT NBR ISO/CIE 8995-1:2013"
+    },
+    {
+      "id": "ce17-q31",
+      "sub": "demanda e fator de demanda",
+      "dif": 3,
+      "calc": "mental",
+      "enunciado": "Para dimensionar a entrada de energia de um centro comunitário municipal, o projetista considera potência instalada de 60 kW, fator de demanda de 0,7 e fator de potência médio de 0,84. A demanda prevista, em potência aparente, é de",
+      "alternativas": [
+        "42,0 kVA.",
+        "50,0 kVA.",
+        "35,3 kVA.",
+        "71,4 kVA.",
+        "85,7 kVA."
+      ],
+      "correta": 1,
+      "explicacao": "Passos:<br>1) Fator de demanda = demanda máxima ÷ potência instalada. Logo, demanda ativa = 0,7 × 60 kW = 42 kW (nem todas as cargas funcionam ao mesmo tempo).<br>2) Potência aparente: S = P ÷ FP = 42 ÷ 0,84 = <b>50 kVA</b> (confira: 50 × 0,84 = 42).<br>Distratores: 42,0 kVA para no passo 1 e chama de kVA o valor em kW; 35,3 kVA multiplica pelo fator de potência em vez de dividir (42 × 0,84); 71,4 kVA esquece o fator de demanda (60 ÷ 0,84); 85,7 kVA divide pelo fator de demanda em vez de multiplicar (60 ÷ 0,7). Lembre: o fator de demanda é menor que 1 e reduz a potência; o fator de potência também é menor que 1, mas a potência aparente é sempre maior ou igual à ativa, então ali se divide.",
+      "fonte": "Definições de fator de demanda e de fator de potência (S = P ÷ FP)"
+    },
+    {
+      "id": "ce17-q32",
+      "sub": "SPDA: componentes naturais",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Na fiscalização da obra de um ginásio municipal em concreto armado, o projeto de SPDA usa as armaduras dos pilares, com continuidade elétrica garantida, como condutores de descida. Pela NBR 5419-3, essa solução",
+      "alternativas": [
+        "é proibida, pois as descidas devem ser cabos externos de cobre.",
+        "é admitida apenas em estruturas enquadradas na classe IV.",
+        "é admitida, como componente natural do subsistema de descida.",
+        "é admitida e dispensa o subsistema de aterramento.",
+        "é admitida só se as armaduras servirem também como captores."
+      ],
+      "correta": 2,
+      "explicacao": "A NBR 5419-3 divide o SPDA externo em três subsistemas: captação, descida e aterramento. Ela admite <b>componentes naturais</b>, isto é, partes condutoras da própria construção que cumprem a função de um subsistema, como armaduras de aço de pilares e vigas eletricamente contínuas, estruturas e coberturas metálicas. Usar as armaduras como descidas é solução comum e bem-vista, pois distribui a corrente do raio por muitos caminhos internos.<br>Erros nos distratores: não há proibição nem exigência de cabo externo de cobre; a solução não depende da classe de proteção; usar descida natural não elimina o aterramento, que continua necessário para dispersar a corrente no solo (em geral também usando as armaduras da fundação); e o uso como descida não obriga a usar as armaduras como captação.",
+      "fonte": "ABNT NBR 5419-3 (componentes naturais do SPDA externo)"
+    },
+    {
+      "id": "ce17-q33",
+      "sub": "SPDA: esfera rolante por classe",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Ao conferir o projeto de SPDA de um paço municipal enquadrado na classe III, pelo método da esfera rolante (eletrogeométrico), o fiscal deve verificar que o raio da esfera adotado é de",
+      "alternativas": [
+        "20 m.",
+        "30 m.",
+        "15 m.",
+        "60 m.",
+        "45 m."
+      ],
+      "correta": 4,
+      "explicacao": "Pela NBR 5419-3:2026 (mesmos valores da edição de 2015), o raio da esfera rolante cresce à medida que a exigência de proteção diminui: classe I, 20 m; classe II, 30 m; <b>classe III, 45 m</b>; classe IV, 60 m. Uma esfera menor 'encosta' em mais pontos da estrutura e obriga a pôr mais captores, por isso corresponde à proteção mais rigorosa.<br>Distratores: 20 m e 30 m são as classes I e II; 60 m é a classe IV; 15 m é a malha de captação da classe III (15 m × 15 m), valor vizinho que a banca usa para confundir métodos. Mnemônico das esferas: 20, 30, 45, 60. Das malhas: 5, 10, 15, 20.",
+      "fonte": "ABNT NBR 5419-3:2026, tabela de raio da esfera rolante e de malha por classe de SPDA"
+    },
+    {
+      "id": "ce17-q34",
+      "sub": "SPDA: método das malhas (comprimento de captação)",
+      "dif": 3,
+      "calc": "papel",
+      "enunciado": "A cobertura plana retangular de um galpão de obras da Prefeitura mede 30 m × 45 m e receberá SPDA classe II pelo método das malhas (gaiola de Faraday). Os condutores de captação ficam paralelos aos lados, igualmente espaçados em cada direção, incluindo os condutores do perímetro, com o menor número de condutores que respeite a malha máxima da classe. O comprimento total de condutores de captação na cobertura é",
+      "alternativas": [
+        "255 m.",
+        "285 m.",
+        "360 m.",
+        "615 m.",
+        "150 m."
+      ],
+      "correta": 2,
+      "explicacao": "Classe II: malha máxima de 10 m × 10 m (NBR 5419-3:2026).<br>1) Condutores paralelos ao lado de 45 m, distribuídos ao longo dos 30 m: 30 ÷ 10 = 3 vãos → 3 + 1 = 4 condutores × 45 m = 180 m.<br>2) Condutores paralelos ao lado de 30 m, distribuídos ao longo dos 45 m: 45 ÷ 10 = 4,5 → 5 vãos (de 9 m) → 5 + 1 = 6 condutores × 30 m = 180 m.<br>3) Total: 180 + 180 = <b>360 m</b>.<br>Distratores: 285 m esquece de somar o condutor final de cada direção (3 × 45 + 5 × 30); 255 m usa a malha de 15 m da classe III (3 × 45 + 4 × 30); 615 m usa a malha de 5 m da classe I (7 × 45 + 10 × 30); 150 m considera só o perímetro. Atenção ao arredondamento: 4,5 vãos vira 5, porque a malha não pode exceder 10 m.",
+      "fonte": "ABNT NBR 5419-3:2026, tabela de malha de captação por classe de SPDA"
+    },
+    {
+      "id": "ce17-q35",
+      "sub": "NBR 5419: partes (risco e MPS)",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Ao analisar o projeto de proteção contra descargas atmosféricas de um centro de monitoramento municipal, o fiscal precisa conferir a análise de risco e as medidas de proteção contra surtos (MPS) dos sistemas eletrônicos. Na NBR 5419, esses assuntos estão, respectivamente, nas partes",
+      "alternativas": [
+        "1 e 3.",
+        "3 e 4.",
+        "2 e 3.",
+        "2 e 4.",
+        "1 e 4."
+      ],
+      "correta": 3,
+      "explicacao": "A NBR 5419 (edições de 2015 e de 2026) tem quatro partes:<br>1) <b>Parte 1</b>: princípios gerais (parâmetros do raio, tipos de dano e de perda).<br>2) <b>Parte 2</b>: gerenciamento de risco: calcula o risco, decide se a estrutura precisa de proteção e indica a classe do SPDA.<br>3) <b>Parte 3</b>: danos físicos a estruturas e perigos à vida: é o SPDA propriamente dito (captação, descidas, aterramento, equipotencialização).<br>4) <b>Parte 4</b>: sistemas elétricos e eletrônicos internos: as MPS, com DPS coordenados, blindagem e zonas de proteção.<br>Resposta: partes 2 e 4. Distratores trocam o risco pelos princípios gerais (parte 1) ou as MPS pelo SPDA (parte 3), confusões comuns porque o SPDA é o assunto mais lembrado.",
+      "fonte": "ABNT NBR 5419-1, -2, -3 e -4"
+    },
+    {
+      "id": "ce17-q36",
+      "sub": "SPDA: captor radioativo em vistoria",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Em vistoria a um prédio público antigo, a fiscalização encontra no topo um para-raios radioativo, instalado décadas atrás, ainda ligado a uma única descida. A providência correta é",
+      "alternativas": [
+        "mantê-lo, pois seu raio de proteção supera o de um captor Franklin.",
+        "mantê-lo, desde que se meça o aterramento e se acrescente uma descida.",
+        "trocá-lo por captor ionizante não radioativo de mesmo raio.",
+        "mantê-lo e apenas pintar a haste contra corrosão.",
+        "retirá-lo via CNEN e refazer o SPDA pelos métodos da NBR 5419."
+      ],
+      "correta": 4,
+      "explicacao": "Os para-raios radioativos tiveram o licenciamento suspenso pela CNEN (Comissão Nacional de Energia Nuclear) em 1989; os existentes devem ser retirados e encaminhados conforme orientação da CNEN, pois contêm fonte radioativa. A NBR 5419 só reconhece o posicionamento de captores pelos métodos do ângulo de proteção (Franklin), da esfera rolante e das malhas, e não admite que dispositivos ionizantes ou 'ativos' tenham raio de proteção ampliado.<br>Erros nos distratores: o suposto raio maior é justamente a alegação comercial que a norma não aceita; medir o aterramento e somar descida não regulariza o captor; trocá-lo por ionizante não radioativo repete o problema; pintar a haste trata só corrosão. O SPDA deve ser reprojetado, inclusive com a classe definida pelo gerenciamento de risco.",
+      "fonte": "ABNT NBR 5419-3; CNEN, Resolução 4/1989"
+    },
+    {
+      "id": "ce17-q37",
+      "sub": "seção mínima do condutor de aterramento enterrado",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Na reforma elétrica de uma escola municipal, o condutor de aterramento de cobre que liga o BEP ao eletrodo será enterrado diretamente no solo, sem proteção contra corrosão. Pela NBR 5410:2004, a seção mínima desse condutor é de",
+      "alternativas": [
+        "2,5 mm².",
+        "10 mm².",
+        "16 mm².",
+        "25 mm².",
+        "50 mm²."
+      ],
+      "correta": 4,
+      "explicacao": "A NBR 5410:2004 (Tabela 52) fixa a seção mínima do condutor de aterramento enterrado no solo conforme a proteção que ele tem:<br>• protegido contra corrosão e contra danos mecânicos: cobre 2,5 mm², aço 10 mm²;<br>• protegido contra corrosão, mas não contra danos mecânicos: cobre 16 mm², aço 16 mm²;<br>• <b>sem proteção contra corrosão: cobre 50 mm²</b> (solos ácidos ou alcalinos), aço 80 mm².<br>Distratores: 2,5 mm² e 16 mm² valem para o cobre protegido contra corrosão; 10 mm² é o aço protegido; 25 mm² não aparece na Tabela 52 da NBR 5410:2004. Quanto menos protegido, mais grosso o condutor, para compensar a corrosão.",
+      "fonte": "ABNT NBR 5410:2004, Tabela 52"
     }
-   ]
-  },
-  {
-   "id": "ce17-l4",
-   "titulo": "Proteção, circuitos e SPDA",
-   "min": 5,
-   "telas": [
-    {
-     "t": "conceito",
-     "titulo": "Quem protege o quê",
-     "html": "<p>Quase não caiu, mas confunde: cada dispositivo vigia uma coisa diferente.</p><table><thead><tr><th>Dispositivo</th><th>Protege contra</th></tr></thead><tbody><tr><td>Disjuntor termomagnético</td><td>sobrecarga (parte térmica) e curto-circuito (parte magnética)</td></tr><tr><td>Fusível</td><td>sobrecorrente; queima e precisa ser trocado</td></tr><tr><td>DR</td><td>fuga de corrente para a terra: choque em pessoas e início de incêndio</td></tr><tr><td>DPS</td><td>surtos de tensão (raio, manobra na rede)</td></tr></tbody></table>"
-    },
-    {
-     "t": "conceito",
-     "titulo": "DR de 30 mA e regras de circuito",
-     "html": "<p>DR de alta sensibilidade (<b>30 mA</b>) é obrigatório (NBR 5410:2004, 5.1.3.2.2) em:</p><ul><li>banheiros (locais com banheira ou chuveiro);</li><li>cozinhas, copas, lavanderias, áreas de serviço e garagens;</li><li>áreas externas e tomadas internas que alimentam equipamentos externos.</li></ul><p>Circuitos: regra geral, iluminação separada de tomadas. Em residências, admite-se circuito comum de luz e tomadas se a corrente de projeto for de até 16 A e se nem toda a iluminação nem todas as tomadas ficarem num só circuito. Tomadas de cozinha, copa, área de serviço e lavanderia: sempre em circuito exclusivo de tomadas. Equipamento acima de 10 A: circuito próprio. Seção mínima em cobre: <b>1,5 mm²</b> luz, <b>2,5 mm²</b> tomadas.</p>"
-    },
-    {
-     "t": "quiz",
-     "pergunta": "Em qual destes locais a NBR 5410:2004 NÃO exige DR de 30 mA nos circuitos de tomadas?",
-     "alternativas": [
-      "Banheiro",
-      "Cozinha",
-      "Garagem",
-      "Dormitório"
-     ],
-     "correta": 3,
-     "explicacao": "A lista obrigatória reúne locais molhados ou externos: banheiro, cozinha, copa, lavanderia, área de serviço, garagem e área externa. Dormitório não está nessa lista da edição de 2004."
-    },
-    {
-     "t": "conceito",
-     "titulo": "SPDA: o caminho do raio",
-     "html": "<svg viewBox=\"0 0 320 170\"><rect x=\"100\" y=\"40\" width=\"120\" height=\"100\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"12\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"168\" y=\"20\" font-size=\"12\" fill=\"currentColor\">captação</text><line x1=\"100\" y1=\"40\" x2=\"90\" y2=\"40\" stroke=\"currentColor\"/><line x1=\"220\" y1=\"40\" x2=\"230\" y2=\"40\" stroke=\"currentColor\"/><line x1=\"90\" y1=\"40\" x2=\"90\" y2=\"150\" stroke=\"currentColor\" stroke-dasharray=\"5 3\" stroke-width=\"2\"/><line x1=\"230\" y1=\"40\" x2=\"230\" y2=\"150\" stroke=\"currentColor\" stroke-dasharray=\"5 3\" stroke-width=\"2\"/><text x=\"236\" y=\"96\" font-size=\"12\" fill=\"currentColor\">descida</text><ellipse cx=\"160\" cy=\"152\" rx=\"90\" ry=\"10\" stroke=\"currentColor\" fill=\"none\"/><text x=\"60\" y=\"168\" font-size=\"12\" fill=\"currentColor\">aterramento (anel no solo)</text><line x1=\"20\" y1=\"140\" x2=\"300\" y2=\"140\" stroke=\"currentColor\"/></svg><p>O SPDA externo tem 3 subsistemas: <b>captação</b> (recebe o raio), <b>descidas</b> (levam a corrente) e <b>aterramento</b> (dispersa no solo). O SPDA interno faz a <b>equipotencialização</b>. Armaduras de aço contínuas e telhas metálicas podem servir como <b>componentes naturais</b>.</p>"
-    },
-    {
-     "t": "conceito",
-     "titulo": "Onde pôr os captores",
-     "html": "<p>Três métodos (NBR 5419-3:2015): <b>ângulo de proteção</b> (Franklin), <b>esfera rolante</b> (eletrogeométrico) e <b>malhas</b> (gaiola de Faraday).</p><table><thead><tr><th>Classe</th><th>Esfera</th><th>Malha</th></tr></thead><tbody><tr><td>I</td><td>20 m</td><td>5 × 5 m</td></tr><tr><td>II</td><td>30 m</td><td>10 × 10 m</td></tr><tr><td>III</td><td>45 m</td><td>15 × 15 m</td></tr><tr><td>IV</td><td>60 m</td><td>20 × 20 m</td></tr></tbody></table><p>Classe I é a mais rigorosa: esfera menor, malha mais fechada.</p>"
-    },
-    {
-     "t": "quiz",
-     "pergunta": "Pela NBR 5419-3:2015, qual o raio da esfera rolante para a classe III?",
-     "alternativas": [
-      "20 m",
-      "30 m",
-      "45 m",
-      "60 m"
-     ],
-     "correta": 2,
-     "explicacao": "Classes I, II, III e IV: 20, 30, 45 e 60 m. A classe III fica com 45 m. Quem marca 30 ou 60 trocou pela classe vizinha (II ou IV); quem marca 20 pegou a classe I, a mais rigorosa."
-    },
-    {
-     "t": "dica",
-     "titulo": "SPDA: o que a banca pode explorar",
-     "html": "<ul><li>A classe de proteção sai do <b>gerenciamento de risco</b> (NBR 5419-2).</li><li>A norma não exige um valor de resistência de aterramento; recomenda valor baixo, se possível da ordem de 10 Ω, mas o que garante a proteção é o arranjo do eletrodo (anel ou fundação).</li><li>Captor \"ionizante\" não é aceito pela norma.</li><li>Os valores desta aula são da edição de 2015, a citada no edital.</li></ul>"
-    },
-    {
-     "t": "dica",
-     "titulo": "O que decorar do tópico",
-     "html": "<ul><li>Tomadas: cozinha 3,5 m e 600 VA × 3, depois 100 VA; sala 5 m e 100 VA; fração conta.</li><li>Luz: 100 VA até 6 m², +60 VA a cada 4 m² inteiros.</li><li>Esquemas: T/I fonte; T/N massas; S separado, C combinado.</li><li>PE verde-amarelo, neutro azul-claro; eletroduto com 3 condutores: 40%.</li><li>FP = P ÷ S; triângulo 3-4-5.</li><li>Intermediários = pontos − 2.</li><li>Esfera 20/30/45/60 m; malha 5/10/15/20 m.</li></ul>"
-    }
-   ]
-  }
- ],
- "flashcards": [
-  {
-   "id": "ce17-f1",
-   "frente": "Quantas tomadas de uso geral, no mínimo, numa cozinha?",
-   "verso": "1 a cada 3,5 m de perímetro ou fração (NBR 5410:2004, 9.5.2.2). Acima da bancada da pia, pelo menos 2."
-  },
-  {
-   "id": "ce17-f2",
-   "frente": "Quantas tomadas de uso geral, no mínimo, em sala e dormitório?",
-   "verso": "1 a cada 5 m de perímetro ou fração, espaçadas o mais uniformemente possível."
-  },
-  {
-   "id": "ce17-f3",
-   "frente": "Qual a potência mínima das tomadas de cozinha, área de serviço, lavanderia e banheiro?",
-   "verso": "600 VA por tomada até 3 tomadas e 100 VA para cada tomada excedente, cada cômodo considerado separadamente. Se o conjunto dessas áreas somar mais de 6 tomadas, admite-se 600 VA só nas 2 primeiras de cada cômodo."
-  },
-  {
-   "id": "ce17-f4",
-   "frente": "Qual a potência mínima de cada tomada de uso geral em sala e dormitório?",
-   "verso": "100 VA por tomada."
-  },
-  {
-   "id": "ce17-f5",
-   "frente": "Quantas tomadas, no mínimo, num banheiro?",
-   "verso": "Pelo menos 1, junto ao lavatório."
-  },
-  {
-   "id": "ce17-f6",
-   "frente": "Como se calcula a carga mínima de iluminação de um cômodo?",
-   "verso": "Até 6 m²: 100 VA. Acima: 100 VA nos primeiros 6 m² + 60 VA para cada 4 m² inteiros a mais."
-  },
-  {
-   "id": "ce17-f7",
-   "frente": "Na previsão de tomadas, conta-se a fração do perímetro?",
-   "verso": "Sim. 16 m de perímetro numa sala: 16 ÷ 5 = 3,2, então 4 tomadas. Na iluminação, só contam blocos inteiros de 4 m²."
-  },
-  {
-   "id": "ce17-f8",
-   "frente": "O que é TUE e qual potência se atribui a ela?",
-   "verso": "Tomada de uso específico, para equipamento fixo (chuveiro, ar-condicionado). Recebe a potência nominal do equipamento."
-  },
-  {
-   "id": "ce17-f9",
-   "frente": "O que significam as letras do esquema TN-C-S?",
-   "verso": "T: fonte aterrada. N: massas ligadas ao neutro da fonte. C-S: neutro e proteção combinados (PEN) no início e separados depois."
-  },
-  {
-   "id": "ce17-f10",
-   "frente": "O que caracteriza o esquema TT?",
-   "verso": "Fonte aterrada e massas ligadas a um eletrodo próprio, independente do da fonte. O desligamento na falta depende, na prática, do DR."
-  },
-  {
-   "id": "ce17-f11",
-   "frente": "O que caracteriza o esquema IT?",
-   "verso": "Fonte isolada da terra ou aterrada por impedância. A primeira falta não desliga a instalação (usado, por exemplo, em salas cirúrgicas)."
-  },
-  {
-   "id": "ce17-f12",
-   "frente": "Qual a cor do condutor de proteção (PE)? E do neutro?",
-   "verso": "PE: verde-amarelo (ou verde). Neutro: azul-claro (NBR 5410:2004, 6.1.5.3)."
-  },
-  {
-   "id": "ce17-f13",
-   "frente": "Seção mínima do PE para fase de 10 mm², de 25 mm² e de 70 mm²?",
-   "verso": "10 mm² (igual à fase até 16), 16 mm² (fase de 16 a 35) e 35 mm² (metade da fase acima de 35)."
-  },
-  {
-   "id": "ce17-f14",
-   "frente": "Taxa máxima de ocupação de eletroduto com 1, 2 e 3 ou mais condutores?",
-   "verso": "53%, 31% e 40%."
-  },
-  {
-   "id": "ce17-f15",
-   "frente": "Seção mínima de condutor de cobre em circuito de iluminação e de tomadas?",
-   "verso": "1,5 mm² para iluminação e 2,5 mm² para força (tomadas)."
-  },
-  {
-   "id": "ce17-f16",
-   "frente": "Como achar o fator de potência sabendo P e Q?",
-   "verso": "S = √(P² + Q²) e FP = P ÷ S. Ex.: P = 4 kW, Q = 3 kvar → S = 5 kVA → FP = 0,8."
-  },
-  {
-   "id": "ce17-f17",
-   "frente": "Fórmula da corrente num circuito trifásico?",
-   "verso": "I = P ÷ (√3 × V × FP), com V de linha (fase-fase). Monofásico: I = P ÷ (V × FP)."
-  },
-  {
-   "id": "ce17-f18",
-   "frente": "Quantos intermediários para comandar uma lâmpada de 5 pontos?",
-   "verso": "3 intermediários (5 − 2) entre 2 paralelos (three-way)."
-  },
-  {
-   "id": "ce17-f19",
-   "frente": "Quantos condutores correm entre dois interruptores paralelos (three-way)?",
-   "verso": "2 condutores de ligação. Cada paralelo tem 3 terminais: no 1º chegam a fase e os 2 de ligação; no 2º, os 2 de ligação e o retorno à lâmpada."
-  },
-  {
-   "id": "ce17-f20",
-   "frente": "Onde o DR de 30 mA é obrigatório pela NBR 5410:2004?",
-   "verso": "Banheiros, cozinhas, copas, lavanderias, áreas de serviço, garagens, áreas externas e tomadas internas que alimentam equipamentos externos."
-  },
-  {
-   "id": "ce17-f21",
-   "frente": "Diferença entre disjuntor termomagnético, DR e DPS?",
-   "verso": "Disjuntor: sobrecarga e curto-circuito. DR: corrente de fuga (choque). DPS: surtos de tensão."
-  },
-  {
-   "id": "ce17-f22",
-   "frente": "Quais os três subsistemas do SPDA externo?",
-   "verso": "Captação, descidas e aterramento."
-  },
-  {
-   "id": "ce17-f23",
-   "frente": "Raio da esfera rolante e malha de captação nas classes I a IV (NBR 5419-3:2015)?",
-   "verso": "Esfera: 20, 30, 45 e 60 m. Malha: 5 × 5, 10 × 10, 15 × 15 e 20 × 20 m."
-  },
-  {
-   "id": "ce17-f24",
-   "frente": "Fórmula do método dos lúmens?",
-   "verso": "Φ total = E × A ÷ (u × d): iluminância (lux) × área, dividido pelo fator de utilização e pelo fator de manutenção (depreciação)."
-  },
-  {
-   "id": "ce17-f25",
-   "frente": "Seção mínima do condutor de aterramento de cobre enterrado (NBR 5410:2004, Tabela 52)?",
-   "verso": "Protegido contra corrosão e danos mecânicos: 2,5 mm². Protegido só contra corrosão: 16 mm². Sem proteção contra corrosão: 25 mm² (aço: 50 mm²)."
-  },
-  {
-   "id": "ce17-f26",
-   "frente": "Queda de tensão máxima nos circuitos terminais (NBR 5410:2004, 6.2.7)?",
-   "verso": "4% nos circuitos terminais. No total: 5% a partir do ponto de entrega em baixa tensão; 7% quando há transformador próprio."
-  },
-  {
-   "id": "ce17-f27",
-   "frente": "O neutro de um circuito monofásico pode ter seção menor que a fase?",
-   "verso": "Não. Em circuito monofásico o neutro tem a mesma seção da fase. A redução só é admitida em circuito trifásico com fase acima de 25 mm² (cobre) e pouca harmônica."
-  },
-  {
-   "id": "ce17-f28",
-   "frente": "Faixas de disparo magnético das curvas B, C e D de disjuntores?",
-   "verso": "B: 3 a 5 × In (cargas resistivas). C: 5 a 10 × In (uso geral, motores pequenos). D: 10 a 20 × In (grandes correntes de partida)."
-  },
-  {
-   "id": "ce17-f29",
-   "frente": "Espaçamento médio entre descidas do SPDA nas classes I a IV (NBR 5419-3:2015)?",
-   "verso": "10, 10, 15 e 20 m."
-  },
-  {
-   "id": "ce17-f30",
-   "frente": "Tomadas mínimas em hall, corredor ou depósito (demais cômodos)?",
-   "verso": "Até 6 m²: 1 tomada (até 2,25 m², pode ficar fora, junto à porta). Acima de 6 m²: 1 a cada 5 m de perímetro ou fração. 100 VA cada."
-  }
- ],
- "questoes": [
-  {
-   "id": "ce17-q1",
-   "sub": "TUG: número mínimo na cozinha",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "Uma cozinha residencial retangular mede 2,5 m × 4,0 m. De acordo com a NBR 5410:2004, o número mínimo de tomadas de uso geral nesse cômodo é",
-   "alternativas": [
-    "2.",
-    "3.",
-    "4.",
-    "5.",
-    "6."
-   ],
-   "correta": 2,
-   "explicacao": "Em cozinhas, copas, áreas de serviço e lavanderias, a NBR 5410:2004 exige no mínimo 1 tomada para cada 3,5 m de perímetro <b>ou fração</b>.<br>1) Perímetro: 2 × (2,5 + 4,0) = 13 m.<br>2) 13 ÷ 3,5 ≈ 3,7; como a fração também conta, arredonda-se para cima: 4 tomadas.<br>Distratores: 3 sai de arredondar 3,7 para baixo ou de usar a regra de sala (13 ÷ 5 = 2,6, que vira 3); 2 aplica a regra de 5 m e ainda arredonda para baixo; 5 soma indevidamente uma tomada extra pela bancada da pia (as 2 tomadas exigidas acima da bancada fazem parte do total, não se somam a ele); 6 não corresponde a nenhum critério da norma.",
-   "fonte": "NBR 5410:2004, item 9.5.2.2.1"
-  },
-  {
-   "id": "ce17-q2",
-   "sub": "TUG: potência mínima na cozinha",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Uma cozinha de 3,0 m × 4,5 m terá o número mínimo de tomadas de uso geral exigido pela NBR 5410:2004. A potência mínima total a ser prevista para essas tomadas é de",
-   "alternativas": [
-    "500 VA.",
-    "1.800 VA.",
-    "1.900 VA.",
-    "2.000 VA.",
-    "3.000 VA."
-   ],
-   "correta": 3,
-   "explicacao": "1) Perímetro: 2 × (3,0 + 4,5) = 15 m.<br>2) Número de tomadas: 15 ÷ 3,5 ≈ 4,3 → 5 tomadas (fração conta como mais uma).<br>3) Potência: em cozinhas, áreas de serviço e banheiros, 600 VA para cada uma das 3 primeiras tomadas e 100 VA para cada excedente: 3 × 600 + 2 × 100 = 2.000 VA.<br>Distratores: 3.000 VA atribui 600 VA às 5 tomadas; 500 VA usa 100 VA para todas, como em sala; 1.900 VA arredonda 4,3 para baixo (4 tomadas); 1.800 VA considera só as 3 primeiras tomadas e esquece as excedentes.",
-   "fonte": "NBR 5410:2004, itens 9.5.2.2.1 e 9.5.2.2.2"
-  },
-  {
-   "id": "ce17-q3",
-   "sub": "TUG: sala (número e potência)",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "Uma sala de estar mede 4,5 m × 5,5 m. Segundo os critérios mínimos da NBR 5410:2004, a potência total a ser prevista para as tomadas de uso geral dessa sala é de",
-   "alternativas": [
-    "400 VA.",
-    "500 VA.",
-    "600 VA.",
-    "1.900 VA.",
-    "2.400 VA."
-   ],
-   "correta": 0,
-   "explicacao": "Em salas e dormitórios: 1 tomada para cada 5 m de perímetro ou fração, com no mínimo 100 VA por tomada.<br>1) Perímetro: 2 × (4,5 + 5,5) = 20 m.<br>2) 20 ÷ 5 = 4 tomadas (divisão exata, não há fração).<br>3) 4 × 100 = 400 VA.<br>Distratores: 500 VA acrescenta uma tomada a mais mesmo sem fração; 600 VA usa a regra de cozinha (20 ÷ 3,5 ≈ 5,7 → 6 tomadas) com 100 VA cada; 1.900 VA aplica a regra de potência de cozinha (3 × 600 + 1 × 100); 2.400 VA atribui 600 VA a cada uma das 4 tomadas.",
-   "fonte": "NBR 5410:2004, itens 9.5.2.2.1 e 9.5.2.2.2"
-  },
-  {
-   "id": "ce17-q4",
-   "sub": "previsão de carga: iluminação + TUG",
-   "dif": 3,
-   "calc": "mental",
-   "enunciado": "Um dormitório retangular mede 3,0 m × 4,0 m. Aplicando os critérios mínimos da NBR 5410:2004 para iluminação e para tomadas de uso geral, a carga total prevista para o cômodo é de",
-   "alternativas": [
-    "360 VA.",
-    "400 VA.",
-    "460 VA.",
-    "520 VA.",
-    "1.960 VA."
-   ],
-   "correta": 2,
-   "explicacao": "1) Área: 3 × 4 = 12 m². Iluminação: 100 VA para os primeiros 6 m² + 60 VA para cada aumento de 4 m² <b>inteiros</b>. Sobram 6 m², que contêm um só bloco inteiro de 4 m²: 100 + 60 = 160 VA.<br>2) Perímetro: 2 × (3 + 4) = 14 m. Tomadas: 14 ÷ 5 = 2,8 → 3 tomadas (fração conta) × 100 VA = 300 VA.<br>3) Total: 160 + 300 = 460 VA.<br>Distratores: 520 VA arredonda 6 ÷ 4 = 1,5 para 2 blocos na iluminação (a regra só conta 4 m² inteiros); 400 VA esquece o acréscimo de 60 VA; 360 VA arredonda as tomadas para baixo (2 tomadas); 1.960 VA aplica ao dormitório a regra de 600 VA das áreas molhadas.",
-   "fonte": "NBR 5410:2004, itens 9.5.2.1.2, 9.5.2.2.1 e 9.5.2.2.2"
-  },
-  {
-   "id": "ce17-q5",
-   "sub": "carga mínima de iluminação",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Para uma sala de 4,0 m × 5,0 m, a carga mínima de iluminação a ser prevista, segundo a NBR 5410:2004, é de",
-   "alternativas": [
-    "160 VA.",
-    "220 VA.",
-    "280 VA.",
-    "340 VA.",
-    "400 VA."
-   ],
-   "correta": 2,
-   "explicacao": "Regra: área até 6 m² → 100 VA; acima de 6 m² → 100 VA para os primeiros 6 m² + 60 VA para cada aumento de 4 m² inteiros.<br>1) Área: 4 × 5 = 20 m².<br>2) Excedente: 20 − 6 = 14 m². Blocos inteiros de 4 m²: 14 ÷ 4 = 3,5 → 3.<br>3) Carga: 100 + 3 × 60 = 280 VA.<br>Distratores: 340 VA arredonda 3,5 para 4 (a norma só conta aumentos inteiros); 400 VA divide a área total (20 m²) por 4, esquecendo de descontar os 6 m² iniciais; 220 VA usa blocos de 6 m² no excedente; 160 VA conta um único acréscimo de 60 VA, como se a sala tivesse até 10 m².",
-   "fonte": "NBR 5410:2004, item 9.5.2.1.2"
-  },
-  {
-   "id": "ce17-q6",
-   "sub": "corrente do circuito de TUG",
-   "dif": 3,
-   "calc": "papel",
-   "enunciado": "Uma área de serviço de 2,0 m × 3,5 m terá apenas as tomadas de uso geral mínimas exigidas pela NBR 5410:2004, todas em um único circuito monofásico de 127 V. Considerando fator de potência unitário, a corrente de projeto desse circuito é de, aproximadamente,",
-   "alternativas": [
-    "3,1 A.",
-    "8,6 A.",
-    "14,2 A.",
-    "15,0 A.",
-    "18,9 A."
-   ],
-   "correta": 3,
-   "explicacao": "1) Perímetro: 2 × (2,0 + 3,5) = 11 m.<br>2) Tomadas (área de serviço: 1 a cada 3,5 m ou fração): 11 ÷ 3,5 ≈ 3,1 → 4 tomadas.<br>3) Potência: 3 × 600 + 1 × 100 = 1.900 VA.<br>4) Corrente: I = S ÷ V = 1.900 ÷ 127 ≈ 15,0 A (confira: 127 × 15 = 1.905).<br>Distratores: 14,2 A usa só 3 tomadas (1.800 VA), arredondando 3,1 para baixo; 18,9 A atribui 600 VA às 4 tomadas (2.400 VA); 3,1 A usa 100 VA por tomada (400 VA); 8,6 A divide a potência correta por 220 V em vez de 127 V.",
-   "fonte": "NBR 5410:2004, itens 9.5.2.2.1 e 9.5.2.2.2"
-  },
-  {
-   "id": "ce17-q7",
-   "sub": "fator de potência (triângulo de potências)",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Uma instalação industrial absorve potência ativa de 12 kW e potência reativa de 9 kvar. O fator de potência dessa instalação é",
-   "alternativas": [
-    "0,43.",
-    "0,57.",
-    "0,60.",
-    "0,75.",
-    "0,80."
-   ],
-   "correta": 4,
-   "explicacao": "No triângulo de potências, a aparente é a hipotenusa: S² = P² + Q².<br>1) S = √(12² + 9²) = √(144 + 81) = √225 = 15 kVA (triângulo 3-4-5 multiplicado por 3).<br>2) FP = P ÷ S = 12 ÷ 15 = 0,80.<br>Distratores: 0,75 divide Q por P (isso é a tangente do ângulo, não o cosseno); 0,60 divide Q por S (é o seno, ligado à parcela reativa); 0,43 divide Q pela soma P + Q (9 ÷ 21), mistura de dois erros; 0,57 soma P e Q como se fossem grandezas em fase (12 ÷ 21), erro de quem esquece que S é soma vetorial."
-  },
-  {
-   "id": "ce17-q8",
-   "sub": "corrente de projeto de motor trifásico",
-   "dif": 3,
-   "calc": "papel",
-   "enunciado": "Um motor trifásico de potência útil (no eixo) de 11,88 kW é alimentado em 380 V (tensão de linha), com fator de potência 0,8 e rendimento 0,9. Adotando √3 × 380 ≈ 660, a corrente de projeto do circuito do motor é de, aproximadamente,",
-   "alternativas": [
-    "18,0 A.",
-    "20,0 A.",
-    "22,5 A.",
-    "25,0 A.",
-    "43,4 A."
-   ],
-   "correta": 3,
-   "explicacao": "1) Potência elétrica absorvida: a potência útil é a do eixo; a rede fornece P = 11.880 ÷ 0,9 = 13.200 W.<br>2) Corrente trifásica: I = P ÷ (√3 × V × FP) = 13.200 ÷ (660 × 0,8) = 13.200 ÷ 528 = 25 A.<br>Distratores: 22,5 A esquece o rendimento (11.880 ÷ 528); 20 A esquece o fator de potência (13.200 ÷ 660); 18 A esquece rendimento e fator de potência (11.880 ÷ 660); 43,4 A usa a fórmula monofásica, sem o √3 (13.200 ÷ 304). Lembre: o rendimento sempre aumenta a corrente, porque a rede precisa entregar mais do que o eixo devolve."
-  },
-  {
-   "id": "ce17-q9",
-   "sub": "lei de Ohm e potência (P = V²/R)",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Um chuveiro de 5.400 W/220 V é ligado por engano em uma rede de 127 V. Considerando que a resistência do aparelho não se altera e que (127/220)² ≈ 1/3, a potência dissipada passa a ser de, aproximadamente,",
-   "alternativas": [
-    "1.800 W.",
-    "3.100 W.",
-    "5.400 W.",
-    "9.350 W.",
-    "16.200 W."
-   ],
-   "correta": 0,
-   "explicacao": "Com resistência constante, a potência vale P = V² ÷ R, ou seja, varia com o <b>quadrado</b> da tensão.<br>1) Razão de potências: P<sub>127</sub> ÷ P<sub>220</sub> = (127 ÷ 220)² ≈ 1/3.<br>2) P<sub>127</sub> ≈ 5.400 ÷ 3 = 1.800 W. Por isso o chuveiro esquenta pouco.<br>Distratores: 3.100 W supõe variação linear com a tensão (5.400 × 127 ÷ 220); 5.400 W acha que a potência é fixa, como se fosse característica do aparelho e não da tensão aplicada; 9.350 W inverte a razão linear; 16.200 W multiplica por 3 em vez de dividir, confundindo o sentido da variação."
-  },
-  {
-   "id": "ce17-q10",
-   "sub": "esquema de aterramento TN-S",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "Em uma edificação alimentada por fonte com ponto diretamente aterrado, o neutro e o condutor de proteção seguem separados desde a fonte até os pontos de utilização, e as massas estão ligadas ao condutor de proteção. Esse esquema de aterramento é o",
-   "alternativas": [
-    "TN-C.",
-    "TN-C-S.",
-    "TT.",
-    "IT.",
-    "TN-S."
-   ],
-   "correta": 4,
-   "explicacao": "Leitura das letras (NBR 5410:2004): a 1ª letra indica a alimentação (T = ponto diretamente aterrado); a 2ª, as massas (N = ligadas ao ponto aterrado da fonte, por meio do condutor de proteção); as letras seguintes dizem se neutro e proteção são combinados (C, condutor PEN) ou separados (S).<br>Fonte aterrada + massas no PE que vem da fonte + N e PE separados em toda a instalação = TN-S.<br>Distratores: TN-C teria um único condutor PEN em toda a instalação; TN-C-S teria PEN em uma parte e separação depois; TT exigiria eletrodo próprio para as massas, independente do da fonte; IT teria alimentação isolada da terra ou aterrada por impedância.",
-   "fonte": "NBR 5410:2004 (esquemas de aterramento)"
-  },
-  {
-   "id": "ce17-q11",
-   "sub": "esquemas de aterramento: significado das letras",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Na designação dos esquemas de aterramento da NBR 5410:2004, a segunda letra T do esquema TT indica que",
-   "alternativas": [
-    "a alimentação tem um ponto diretamente aterrado.",
-    "as massas estão ligadas ao ponto aterrado da fonte.",
-    "o neutro e a proteção são condutores separados.",
-    "as massas são aterradas em eletrodo próprio.",
-    "a alimentação é isolada da terra por impedância."
-   ],
-   "correta": 3,
-   "explicacao": "A segunda letra descreve a situação das <b>massas</b> em relação à terra: T = massas ligadas diretamente à terra, em eletrodo independente do eletrodo de aterramento da alimentação; N = massas ligadas ao ponto aterrado da fonte (via PE ou PEN).<br>Distratores: \"ponto diretamente aterrado\" é o significado da <b>primeira</b> letra T; \"massas ligadas ao ponto aterrado da fonte\" é a letra N (esquemas TN); \"neutro e proteção separados\" é a letra S, que só aparece nos esquemas TN; \"alimentação isolada ou aterrada por impedância\" é a letra I, primeira letra do esquema IT.",
-   "fonte": "NBR 5410:2004 (esquemas de aterramento)"
-  },
-  {
-   "id": "ce17-q12",
-   "sub": "esquemas TN-C, TT e TN-C-S",
-   "dif": 3,
-   "calc": "mental",
-   "enunciado": "Sobre esquemas de aterramento (NBR 5410:2004), considere: I. No TN-C, as funções de neutro e de proteção são combinadas em um único condutor em toda a instalação. II. No TT, o seccionamento automático na primeira falta é obtido, na prática, com dispositivo DR. III. No TN-C-S, após a separação, neutro e proteção podem voltar a ser reunidos. Está correto o que se afirma em",
-   "alternativas": [
-    "I, apenas.",
-    "I e II, apenas.",
-    "I e III, apenas.",
-    "II e III, apenas.",
-    "I, II e III."
-   ],
-   "correta": 1,
-   "explicacao": "I. Correta: no TN-C o condutor PEN acumula neutro e proteção em toda a instalação.<br>II. Correta: no TT a corrente de falta volta pela terra, passando por dois eletrodos (o das massas e o da fonte); a resistência desse caminho limita a corrente, que muitas vezes não basta para o disjuntor atuar a tempo. Por isso a proteção por seccionamento automático é feita, na prática, com DR.<br>III. Errada: no TN-C-S, depois que o PEN se divide em N e PE, eles não podem ser reunidos de novo; reunir faria a corrente de retorno circular pelo condutor de proteção e pelas massas.<br>Quem marca \"I, II e III\" cai justamente nessa pegadinha; quem marca \"I, apenas\" ignora o papel do DR no TT.",
-   "fonte": "NBR 5410:2004 (esquemas de aterramento)"
-  },
-  {
-   "id": "ce17-q13",
-   "sub": "identificação por cores (PE)",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "Segundo a NBR 5410:2004, quando identificado por cor, o condutor de proteção (PE) de uma instalação deve ser",
-   "alternativas": [
-    "azul-claro em toda a sua extensão.",
-    "azul-claro com anilhas verde-amarelas.",
-    "preto, branco ou vermelho.",
-    "de cor livre, a critério do projetista.",
-    "verde-amarelo ou verde."
-   ],
-   "correta": 4,
-   "explicacao": "A NBR 5410:2004 reserva cores para condutores com funções definidas:<br>• condutor de proteção (PE): dupla coloração verde-amarela ou verde;<br>• neutro: azul-claro;<br>• PEN (neutro e proteção combinados): azul-claro com anilhas verde-amarelas nos pontos visíveis;<br>• fases: qualquer cor, <b>exceto</b> essas reservadas.<br>Distratores: \"azul-claro\" é a cor do neutro; \"azul-claro com anilhas verde-amarelas\" é a do PEN; \"preto, branco ou vermelho\" são cores usuais de fase; \"cor livre\" está errada porque as cores do PE e do neutro são exclusivas e obrigatórias quando a identificação é feita por cor.",
-   "fonte": "NBR 5410:2004, item 6.1.5.3"
-  },
-  {
-   "id": "ce17-q14",
-   "sub": "taxa de ocupação de eletroduto",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Um eletroduto tem área interna útil de 500 mm² e receberá quatro condutores isolados. Pela NBR 5410:2004, a soma máxima das áreas das seções externas desses condutores é de",
-   "alternativas": [
-    "155 mm².",
-    "200 mm².",
-    "250 mm².",
-    "265 mm².",
-    "300 mm²."
-   ],
-   "correta": 1,
-   "explicacao": "A NBR 5410:2004 limita a taxa de ocupação do eletroduto (área total dos condutores, com isolação, ÷ área útil do tubo):<br>• 53% para 1 condutor;<br>• 31% para 2 condutores;<br>• 40% para 3 ou mais condutores.<br>Com quatro condutores, vale 40%: 0,40 × 500 = 200 mm².<br>Distratores: 265 mm² aplica 53% (um condutor); 155 mm² aplica 31% (dois condutores); 250 mm² usa 50%, valor intuitivo mas sem base na norma; 300 mm² usa 60%, como se a taxa fosse a sobra livre do tubo. Pegadinha: a taxa de 2 condutores (31%) é a menor das três; não suponha que a taxa cresce ou decresce com o número de cabos.",
-   "fonte": "NBR 5410:2004, item 6.2.11.1.6"
-  },
-  {
-   "id": "ce17-q15",
-   "sub": "seções mínimas dos condutores",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "Em instalação fixa com cabos isolados de cobre, as seções mínimas exigidas pela NBR 5410:2004 para os condutores de fase dos circuitos de iluminação e dos circuitos de força (tomadas) são, respectivamente,",
-   "alternativas": [
-    "1,0 mm² e 1,5 mm².",
-    "1,5 mm² e 2,5 mm².",
-    "1,5 mm² e 4,0 mm².",
-    "2,5 mm² e 2,5 mm².",
-    "2,5 mm² e 4,0 mm²."
-   ],
-   "correta": 1,
-   "explicacao": "A NBR 5410:2004 fixa seções mínimas de condutores de cobre por tipo de circuito: 1,5 mm² para iluminação e 2,5 mm² para circuitos de força, categoria em que entram as tomadas.<br>Atenção: a seção mínima é só um piso. A seção final também precisa atender à capacidade de condução de corrente, à queda de tensão e à proteção contra sobrecorrentes; muitas vezes esses critérios exigem bitola maior (por exemplo, o circuito de um chuveiro).<br>Distratores: 1,0 mm² e 1,5 mm² subestimam ambos os pisos (valores menores que 1,5 mm² só são admitidos em circuitos de sinalização e controle); 4,0 mm² não é mínimo normativo, é bitola comum para chuveiros por causa da corrente; 2,5 mm² para iluminação atende ao circuito, mas não é o <b>mínimo</b> pedido.",
-   "fonte": "NBR 5410:2004, Tabela 47"
-  },
-  {
-   "id": "ce17-q16",
-   "sub": "seção do condutor de proteção (PE)",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Um circuito trifásico tem condutores de fase de cobre com seção de 50 mm². Pelo critério simplificado da NBR 5410:2004, com o condutor de proteção do mesmo material das fases, a seção mínima do PE é de",
-   "alternativas": [
-    "10 mm².",
-    "16 mm².",
-    "25 mm².",
-    "35 mm².",
-    "50 mm²."
-   ],
-   "correta": 2,
-   "explicacao": "Tabela da NBR 5410:2004 para a seção mínima do condutor de proteção (mesmo material da fase):<br>• fase S ≤ 16 mm² → PE = S;<br>• 16 mm² &lt; S ≤ 35 mm² → PE = 16 mm²;<br>• S &gt; 35 mm² → PE = S/2.<br>Como 50 mm² &gt; 35 mm², o PE mínimo é 50 ÷ 2 = 25 mm².<br>Distratores: 50 mm² aplica a primeira faixa (PE igual à fase), válida só até 16 mm²; 16 mm² aplica a faixa intermediária, que vai só até 35 mm²; 35 mm² usa o limite da faixa como se fosse resultado; 10 mm² não corresponde a nenhuma faixa da tabela para esse caso.",
-   "fonte": "NBR 5410:2004, Tabela 58"
-  },
-  {
-   "id": "ce17-q17",
-   "sub": "interruptor paralelo (three-way)",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Uma lâmpada de corredor é comandada de dois pontos por interruptores paralelos (three-way). Sem considerar o condutor de proteção, o trecho que liga diretamente um interruptor ao outro deve conter",
-   "alternativas": [
-    "1 condutor: o retorno.",
-    "2 condutores: fase e neutro.",
-    "2 condutores: dois retornos.",
-    "3 condutores: fase, neutro e retorno.",
-    "4 condutores: fase, neutro e dois retornos."
-   ],
-   "correta": 2,
-   "explicacao": "Funcionamento do paralelo: a fase chega ao borne comum do primeiro interruptor; do segundo interruptor sai o retorno para a lâmpada; o neutro vai direto à lâmpada. Entre os dois interruptores passam <b>dois condutores de retorno</b>, ligando os bornes laterais de um aos do outro. Cada interruptor escolhe um desses dois caminhos; a lâmpada acende quando os dois escolhem o mesmo.<br>Distratores: \"1 retorno\" descreve o interruptor simples; \"fase e neutro\" confunde o trecho entre interruptores com a alimentação do ponto de luz (o neutro não passa pelo interruptor); \"fase, neutro e retorno\" é o que chega à caixa da lâmpada, não o trecho entre interruptores; \"4 condutores\" soma tudo sem analisar o circuito."
-  },
-  {
-   "id": "ce17-q18",
-   "sub": "divisão da instalação em circuitos",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Na divisão em circuitos de uma residência, a prática que atende à NBR 5410:2004 é",
-   "alternativas": [
-    "juntar iluminação e tomadas da cozinha no mesmo circuito.",
-    "ligar a torneira elétrica no circuito das tomadas gerais.",
-    "pôr o ar-condicionado de 15 A no circuito do dormitório.",
-    "atender as tomadas da casa inteira com um só circuito.",
-    "ligar o chuveiro de 5.400 W em circuito exclusivo."
-   ],
-   "correta": 4,
-   "explicacao": "A NBR 5410:2004 exige que todo equipamento com corrente nominal superior a 10 A tenha circuito independente (9.5.3.1) e que as tomadas de cozinha, copa, área de serviço e lavanderia fiquem em circuitos exclusivos de tomadas (9.5.3.2).<br>O chuveiro de 5.400 W em 220 V puxa cerca de 24,5 A (5.400 ÷ 220), bem acima de 10 A, então precisa de circuito próprio.<br>Distratores: juntar iluminação e tomadas da cozinha viola o 9.5.3.2 (em outros cômodos de residência a norma até admite circuito comum de luz e tomadas, com corrente de até 16 A); a torneira elétrica (alguns milhares de watts) também passa de 10 A e exige circuito próprio; o ar-condicionado de 15 A, pelo mesmo motivo; um só circuito para todas as tomadas concentra carga demais num único condutor e faz qualquer defeito desligar a casa inteira, contrariando a lógica de dividir a instalação em circuitos.",
-   "fonte": "NBR 5410:2004, itens 9.5.3.1 a 9.5.3.3"
-  },
-  {
-   "id": "ce17-q19",
-   "sub": "DR: casos obrigatórios (exceção)",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Na fiscalização da reforma elétrica de uma creche municipal, o fiscal confere quais circuitos receberam dispositivo DR de alta sensibilidade (30 mA). Pela NBR 5410:2004, esse dispositivo NÃO é exigido, como regra, no circuito que atende",
-   "alternativas": [
-    "o chuveiro elétrico do vestiário usado pelos funcionários.",
-    "as tomadas do pátio externo de recreação.",
-    "as tomadas da sala de atividades, área interna seca.",
-    "as tomadas da cozinha onde se preparam as refeições.",
-    "as tomadas da lavanderia onde se lavam os uniformes."
-   ],
-   "correta": 2,
-   "explicacao": "A NBR 5410:2004 (5.1.3.2.2) exige proteção complementar por DR de alta sensibilidade (corrente diferencial-residual nominal de até 30 mA) nos circuitos que atendem: 1) locais com banheira ou chuveiro; 2) tomadas em áreas externas; 3) tomadas internas que possam alimentar equipamentos no exterior; 4) cozinhas, copas, lavanderias, áreas de serviço, garagens e demais áreas internas molhadas ou sujeitas a lavagem, em edificações residenciais ou não. A sala de atividades é área interna seca, fora dessa lista: o DR ali é recomendável, mas não obrigatório. O erro de quem marca o chuveiro, o pátio, a cozinha ou a lavanderia é achar que a regra vale só para residências ou só para o banheiro; a norma estende a exigência a edificações não residenciais, como a creche. Repare no comando negativo: a banca costuma esconder o 'NÃO' no meio do enunciado.",
-   "fonte": "ABNT NBR 5410:2004, 5.1.3.2.2"
-  },
-  {
-   "id": "ce17-q20",
-   "sub": "DR: princípio de funcionamento",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "O almoxarifado da Prefeitura recebeu interruptores diferenciais-residuais (DR) puros, sem proteção contra sobrecorrente incorporada. Esses dispositivos atuam quando detectam",
-   "alternativas": [
-    "corrente acima da nominal durante tempo prolongado.",
-    "curto-circuito franco entre fase e neutro.",
-    "sobretensão transitória vinda de uma descarga.",
-    "diferença entre as correntes de ida e de retorno.",
-    "queda de tensão acima de 4% no circuito."
-   ],
-   "correta": 3,
-   "explicacao": "O DR soma vetorialmente as correntes de todos os condutores vivos do circuito (fases e neutro) que passam pelo seu núcleo. Sem fuga, o que vai volta e a soma é zero. Se parte da corrente escapa para a terra (por uma pessoa ou por isolação danificada), aparece a corrente diferencial-residual e o dispositivo desliga. Por isso ele protege pessoas contra choque e a instalação contra fugas.<br>Os distratores descrevem outros dispositivos: sobrecarga prolongada é papel do disparador térmico do disjuntor; curto entre fase e neutro não gera diferença entre ida e volta, logo o DR puro não o percebe (quem atua é o disparador magnético ou o fusível); sobretensão transitória é papel do DPS; queda de tensão não é grandeza de proteção, é critério de dimensionamento do condutor. Por isso o DR puro sempre trabalha em série com um disjuntor.",
-   "fonte": "ABNT NBR 5410:2004, 5.1.3.2"
-  },
-  {
-   "id": "ce17-q21",
-   "sub": "disjuntor termomagnético e fusível",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "Ao vistoriar o quadro de distribuição de uma escola municipal, o engenheiro explica ao diretor como funcionam os dispositivos de proteção ali instalados. Assinale a afirmação correta.",
-   "alternativas": [
-    "O disparador térmico do disjuntor atua de imediato no curto-circuito.",
-    "O fusível, depois de atuar, pode ser rearmado como o disjuntor.",
-    "O disparador magnético atua quase de imediato no curto-circuito.",
-    "O DPS protege os condutores do circuito contra sobrecarga.",
-    "O DR puro substitui o disjuntor na proteção contra curto-circuito."
-   ],
-   "correta": 2,
-   "explicacao": "O disjuntor termomagnético tem dois disparadores:<br>1) <b>térmico</b> (lâmina bimetálica): aquece com a corrente e desliga em sobrecargas moderadas e prolongadas, com retardo, que é inverso à intensidade;<br>2) <b>magnético</b> (bobina): com correntes muito altas, típicas de curto-circuito, atrai o mecanismo e desliga quase instantaneamente.<br>Os distratores invertem papéis: atribuir o curto ao térmico troca os disparadores; o fusível atua por fusão do elo e precisa ser substituído, não rearmado; o DPS limita sobretensões transitórias (surtos), não sobrecorrentes; e o DR puro só enxerga corrente de fuga à terra, por isso precisa de disjuntor ou fusível em série para sobrecarga e curto.",
-   "fonte": "ABNT NBR 5410:2004 (proteção contra sobrecorrentes)"
-  },
-  {
-   "id": "ce17-q22",
-   "sub": "DPS: classe na entrada de edificação com SPDA",
-   "dif": 3,
-   "calc": "mental",
-   "enunciado": "O novo paço municipal terá SPDA externo. No quadro geral, junto à entrada da linha de energia e ao BEP, o projeto deve prever, para proteção contra surtos,",
-   "alternativas": [
-    "DPS classe III, por ser o de maior capacidade de descarga.",
-    "DPS classe I, ensaiado para parcela da corrente do raio.",
-    "DPS classe II, pois a classe I só se usa junto ao equipamento.",
-    "nenhum DPS, pois o SPDA externo já protege os circuitos internos.",
-    "DR de 30 mA, que cumpre o papel do DPS na entrada."
-   ],
-   "correta": 1,
-   "explicacao": "Quando a edificação tem SPDA, uma parcela da corrente do raio pode entrar nas linhas de energia pela equipotencialização. Por isso, no ponto de entrada (quadro geral, junto ao BEP) usa-se DPS <b>classe I</b>, ensaiado com corrente de impulso que simula parcela da descarga direta. A coordenação típica é: classe I na entrada, classe II nos quadros de distribuição e classe III junto aos equipamentos sensíveis.<br>Erros nos distratores: a classe III é a de menor capacidade, para proteção fina perto da carga (a numeração inverte a intuição); dizer que a classe I fica junto ao equipamento troca as pontas da cadeia; o SPDA externo protege a estrutura contra danos físicos, mas não impede surtos nas linhas, que são tratados pelas MPS da NBR 5419-4; o DR detecta fuga à terra e não limita sobretensões.",
-   "fonte": "ABNT NBR 5410:2004, 6.3.5; ABNT NBR 5419-4:2015"
-  },
-  {
-   "id": "ce17-q23",
-   "sub": "esquema IT (exceção: continuidade)",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "No centro cirúrgico do hospital municipal, a alimentação de equipamentos de suporte à vida não pode ser desligada na primeira falta à terra; basta sinalizá-la. O esquema de aterramento indicado para esses circuitos é o",
-   "alternativas": [
-    "TN-C, com neutro e proteção em um só condutor.",
-    "TN-S, com neutro e proteção separados.",
-    "TT, com massas em eletrodo próprio.",
-    "TN-C-S, com o PEN separado no quadro.",
-    "IT, com fonte isolada da terra."
-   ],
-   "correta": 4,
-   "explicacao": "No esquema <b>IT</b> a alimentação é isolada da terra (ou aterrada por impedância elevada) e as massas são aterradas. Na primeira falta fase-massa quase não há caminho de retorno, a corrente é mínima e a tensão de contato fica baixa; por isso a norma admite não seccionar, exigindo um dispositivo supervisor de isolamento que sinalize a falta para correção. É a solução para locais em que a continuidade é vital, como salas cirúrgicas (IT médico, detalhado na NBR 13534, que trata das instalações elétricas em estabelecimentos assistenciais de saúde).<br>Nos demais esquemas a primeira falta deve provocar desligamento automático: no TN (C, S ou C-S) a falta vira um curto pela fonte e o disjuntor atua; no TT a corrente passa pela terra e, na prática, quem desliga é o DR. Quem escolhe TN-S por ser o 'mais seguro' esquece que a exigência aqui é não desligar.",
-   "fonte": "ABNT NBR 5410:2004 (esquemas de aterramento: IT); ABNT NBR 13534 (IT médico)"
-  },
-  {
-   "id": "ce17-q24",
-   "sub": "eficiência energética: troca por LED",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Um programa municipal de eficiência energética troca 200 luminárias de 40 W de uma escola por luminárias LED de 20 W com o mesmo fluxo luminoso. Elas funcionam 10 h por dia, 25 dias por mês, e a tarifa é de R$ 0,80 por kWh. A economia mensal estimada na conta de energia é de",
-   "alternativas": [
-    "R$ 1.600,00.",
-    "R$ 32,00.",
-    "R$ 2.400,00.",
-    "R$ 80,00.",
-    "R$ 800,00."
-   ],
-   "correta": 4,
-   "explicacao": "Passos:<br>1) Potência economizada por luminária: 40 − 20 = 20 W.<br>2) Potência economizada total: 200 × 20 W = 4.000 W = 4 kW.<br>3) Horas no mês: 10 h × 25 dias = 250 h.<br>4) Energia economizada: 4 kW × 250 h = 1.000 kWh.<br>5) Valor: 1.000 kWh × R$ 0,80 = <b>R$ 800,00</b>.<br>Distratores: R$ 1.600 é o custo de todo o consumo antigo (usa 40 W em vez da diferença); R$ 2.400 soma as potências (60 W) em vez de subtrair; R$ 32 é a economia de um único dia (4 kW × 10 h × 0,80); R$ 80 esquece as 10 horas diárias e multiplica só pelos 25 dias. Lembre: energia (kWh) = potência (kW) × tempo (h); é a energia, não a potência, que se paga na conta.",
-   "fonte": "Conceito de energia elétrica: E = P × t"
-  },
-  {
-   "id": "ce17-q25",
-   "sub": "equipotencialização principal (BEP)",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Em vistoria a uma escola municipal, o fiscal verifica que a tubulação metálica de água que entra no prédio não está ligada a nenhum condutor. Segundo a NBR 5410:2004, essa tubulação deve",
-   "alternativas": [
-    "ficar isolada, para não conduzir nenhuma corrente de falta.",
-    "ser ligada ao BEP, na equipotencialização principal.",
-    "ser ligada só se a edificação possuir SPDA.",
-    "ser ligada ao condutor neutro do quadro geral.",
-    "servir como único eletrodo de aterramento."
-   ],
-   "correta": 1,
-   "explicacao": "A equipotencialização principal reúne no <b>BEP</b> (barramento de equipotencialização principal), em cada edificação, o condutor de aterramento, os condutores de proteção e os elementos condutivos que entram no prédio, como tubulações metálicas de água, gás e esgoto, além das armaduras acessíveis. Assim todas as partes metálicas ficam no mesmo potencial e uma falta não cria diferença de tensão perigosa entre, por exemplo, uma torneira e a carcaça de um equipamento.<br>Erros nos distratores: deixá-la isolada é justamente o que cria a diferença de potencial; a equipotencialização é exigida pela NBR 5410 com ou sem SPDA; ligar ao neutro mistura função de condução de corrente de serviço com proteção; e canalizações de água não podem ser usadas como eletrodo de aterramento, pois podem ser trocadas por trechos plásticos e perder a continuidade.",
-   "fonte": "ABNT NBR 5410:2004, 6.4.2.1 (equipotencialização principal)"
-  },
-  {
-   "id": "ce17-q26",
-   "sub": "eletroduto: taxa de ocupação com 2 condutores",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "No projeto de iluminação de uma praça, um trecho de eletroduto com área interna útil de 400 mm² vai conter apenas 2 condutores isolados. Pela taxa máxima de ocupação da NBR 5410:2004, a soma das áreas externas desses dois condutores pode ser, no máximo, de",
-   "alternativas": [
-    "124 mm².",
-    "160 mm².",
-    "212 mm².",
-    "62 mm².",
-    "248 mm²."
-   ],
-   "correta": 0,
-   "explicacao": "A NBR 5410:2004 limita a taxa de ocupação do eletroduto (soma das áreas das seções transversais dos condutores, com isolação, sobre a área útil interna) a: 53% com 1 condutor, <b>31% com 2 condutores</b> e 40% com 3 ou mais.<br>Conta: 0,31 × 400 = <b>124 mm²</b>.<br>Distratores: 160 mm² aplica os 40%, o valor mais conhecido, mas que vale a partir de 3 condutores (é a exceção que derruba quem decorou só um número); 212 mm² aplica os 53% de um condutor; 62 mm² é a área de cada condutor, não a soma pedida; 248 mm² aplica os 31% duas vezes, uma por condutor. Repare que com 2 condutores a taxa é a menor das três: dois cabos redondos lado a lado travam com facilidade na enfiação.",
-   "fonte": "ABNT NBR 5410:2004, 6.2.11.1.6"
-  },
-  {
-   "id": "ce17-q27",
-   "sub": "padrão de entrada e fornecimento",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "A Prefeitura vai pedir ligação nova de energia para um centro comunitário. O padrão de entrada (caixa de medição, ramal, aterramento do padrão) e a categoria de fornecimento são definidos",
-   "alternativas": [
-    "pelo código de obras do município, conforme a área construída.",
-    "pela NBR 5410, que padroniza a entrada de todas as distribuidoras.",
-    "pelo Corpo de Bombeiros, no projeto de segurança contra incêndio.",
-    "pela norma da distribuidora, conforme a carga e a demanda.",
-    "pelo instalador, que escolhe livremente mono, bi ou trifásico."
-   ],
-   "correta": 3,
-   "explicacao": "O padrão de entrada é o ponto de conexão entre a rede da concessionária e a instalação do consumidor. Suas características (tipo de poste ou pontalete, caixa de medição, disjuntor geral, aterramento) e a categoria de fornecimento (monofásico, bifásico ou trifásico) são fixadas pelas <b>normas técnicas da distribuidora local</b>, que enquadram o consumidor pela carga instalada e pela demanda prevista. A NBR 5410 rege a instalação a partir do ponto de entrega, para dentro, e não padroniza a entrada das concessionárias. O código de obras e o Corpo de Bombeiros tratam de edificação e de segurança contra incêndio, não do fornecimento de energia. E o instalador não escolhe a categoria livremente: ela decorre da carga, pois a distribuidora limita a potência atendida em cada categoria.",
-   "fonte": "Normas técnicas de fornecimento da distribuidora local; ABNT NBR 5410:2004 (campo de aplicação)"
-  },
-  {
-   "id": "ce17-q28",
-   "sub": "interruptores paralelo e intermediário",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "O corredor de uma escola municipal terá um grupo de lâmpadas comandado de 4 pontos diferentes, um em cada acesso. Os interruptores necessários são",
-   "alternativas": [
-    "4 paralelos, sem intermediários.",
-    "1 paralelo e 3 intermediários.",
-    "2 paralelos e 2 intermediários.",
-    "2 simples e 2 paralelos.",
-    "2 paralelos e 3 intermediários."
-   ],
-   "correta": 2,
-   "explicacao": "Regra de comandos:<br>1) 1 ponto: interruptor simples.<br>2) 2 pontos: 2 interruptores paralelos (three-way), ligados entre si por 2 condutores de retorno.<br>3) 3 pontos ou mais: os 2 das pontas continuam paralelos e, entre eles, entram intermediários (four-way). Número de intermediários = pontos − 2.<br>Para 4 pontos: 2 paralelos + (4 − 2) = <b>2 intermediários</b>.<br>Distratores: 4 paralelos ignora que o paralelo só tem 3 terminais e não consegue inverter o par de retornos no meio do caminho; 1 paralelo e 3 intermediários esquece que as duas pontas precisam ser paralelos; simples não participa de comando múltiplo, pois só abre ou fecha um condutor; 3 intermediários resultaria em 5 pontos de comando.",
-   "fonte": "Prática de instalações (esquemas de comando de iluminação)"
-  },
-  {
-   "id": "ce17-q29",
-   "sub": "método dos lúmens",
-   "dif": 3,
-   "calc": "papel",
-   "enunciado": "Uma sala de aula de 8 m × 10 m de uma escola municipal deve ter iluminância média de projeto de 500 lux. Pelo método dos lúmens, adotou-se fator de utilização 0,5 e fator de depreciação (manutenção) 0,8. Usando luminárias de 5.000 lm cada, o número mínimo de luminárias é",
-   "alternativas": [
-    "8.",
-    "10.",
-    "16.",
-    "20.",
-    "4."
-   ],
-   "correta": 3,
-   "explicacao": "Método dos lúmens: Φ = E × A ÷ (u × d).<br>1) Área: A = 8 × 10 = 80 m².<br>2) Fluxo útil desejado: E × A = 500 lux × 80 m² = 40.000 lm (lux = lm/m²).<br>3) Fator total: u × d = 0,5 × 0,8 = 0,4.<br>4) Fluxo a instalar: Φ = 40.000 ÷ 0,4 = 100.000 lm.<br>5) Luminárias: 100.000 ÷ 5.000 = <b>20</b>.<br>Distratores: 8 ignora os dois fatores (40.000 ÷ 5.000); 10 aplica só a depreciação (40.000 ÷ 0,8 = 50.000 lm); 16 aplica só o fator de utilização (40.000 ÷ 0,5 = 80.000 lm); 4 multiplica pelos fatores em vez de dividir (40.000 × 0,4 = 16.000 lm, arredondando 3,2 para cima). Os fatores são perdas (menores que 1), então o fluxo instalado tem de ser MAIOR que o fluxo útil: dividir aumenta o resultado.",
-   "fonte": "Método dos lúmens (luminotécnica); iluminâncias de referência na ABNT NBR ISO/CIE 8995-1:2013"
-  },
-  {
-   "id": "ce17-q30",
-   "sub": "temperatura de cor e IRC",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "O memorial da reforma de uma unidade de saúde especifica lâmpadas LED de 4.000 K e IRC mínimo de 80. Sobre esses parâmetros, é correto afirmar que",
-   "alternativas": [
-    "4.000 K indica luz mais amarelada que a de 2.700 K.",
-    "IRC 80 indica que 80% do fluxo atinge o plano de trabalho.",
-    "4.000 K é a temperatura de operação da superfície da lâmpada.",
-    "quanto maior o IRC, mais fiel a reprodução das cores.",
-    "temperatura de cor e IRC medem a mesma propriedade da luz."
-   ],
-   "correta": 3,
-   "explicacao": "O <b>IRC</b> (índice de reprodução de cor) vai de 0 a 100 e mede quão fielmente a luz reproduz as cores dos objetos em comparação com uma fonte de referência; em unidade de saúde, onde se observa a cor da pele, ele importa.<br>A <b>temperatura de cor</b>, em kelvin, descreve a aparência da luz: valores baixos (2.700 K a 3.000 K) dão luz amarelada, 'quente'; 4.000 K é branco neutro; acima de 5.000 K, branco azulado, 'frio'.<br>Distratores: o primeiro inverte a escala; o segundo confunde IRC com fator de utilização; o terceiro toma a temperatura de cor como temperatura física da lâmpada (um LED de 4.000 K opera morno, longe disso); o último confunde as duas grandezas: a temperatura de cor descreve a aparência (tom) da luz, e o IRC, a fidelidade das cores; uma lâmpada pode ter 4.000 K com IRC alto ou baixo.",
-   "fonte": "Conceitos de luminotécnica; ABNT NBR ISO/CIE 8995-1:2013"
-  },
-  {
-   "id": "ce17-q31",
-   "sub": "demanda e fator de demanda",
-   "dif": 3,
-   "calc": "mental",
-   "enunciado": "Para dimensionar a entrada de energia de um centro comunitário municipal, o projetista considera potência instalada de 60 kW, fator de demanda de 0,7 e fator de potência médio de 0,84. A demanda prevista, em potência aparente, é de",
-   "alternativas": [
-    "42,0 kVA.",
-    "50,0 kVA.",
-    "35,3 kVA.",
-    "71,4 kVA.",
-    "85,7 kVA."
-   ],
-   "correta": 1,
-   "explicacao": "Passos:<br>1) Fator de demanda = demanda máxima ÷ potência instalada. Logo, demanda ativa = 0,7 × 60 kW = 42 kW (nem todas as cargas funcionam ao mesmo tempo).<br>2) Potência aparente: S = P ÷ FP = 42 ÷ 0,84 = <b>50 kVA</b> (confira: 50 × 0,84 = 42).<br>Distratores: 42,0 kVA para no passo 1 e chama de kVA o valor em kW; 35,3 kVA multiplica pelo fator de potência em vez de dividir (42 × 0,84); 71,4 kVA esquece o fator de demanda (60 ÷ 0,84); 85,7 kVA divide pelo fator de demanda em vez de multiplicar (60 ÷ 0,7). Lembre: o fator de demanda é menor que 1 e reduz a potência; o fator de potência também é menor que 1, mas a potência aparente é sempre maior ou igual à ativa, então ali se divide.",
-   "fonte": "Definições de fator de demanda e de fator de potência (S = P ÷ FP)"
-  },
-  {
-   "id": "ce17-q32",
-   "sub": "SPDA: componentes naturais",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Na fiscalização da obra de um ginásio municipal em concreto armado, o projeto de SPDA usa as armaduras dos pilares, com continuidade elétrica garantida, como condutores de descida. Pela NBR 5419-3:2015, essa solução",
-   "alternativas": [
-    "é proibida, pois as descidas devem ser cabos externos de cobre.",
-    "é admitida apenas em estruturas enquadradas na classe IV.",
-    "é admitida, como componente natural do subsistema de descida.",
-    "é admitida e dispensa o subsistema de aterramento.",
-    "é admitida só se as armaduras servirem também como captores."
-   ],
-   "correta": 2,
-   "explicacao": "A NBR 5419-3:2015 divide o SPDA externo em três subsistemas: captação, descida e aterramento. Ela admite <b>componentes naturais</b>, isto é, partes condutoras da própria construção que cumprem a função de um subsistema, como armaduras de aço de pilares e vigas eletricamente contínuas, estruturas e coberturas metálicas. Usar as armaduras como descidas é solução comum e bem-vista, pois distribui a corrente do raio por muitos caminhos internos.<br>Erros nos distratores: não há proibição nem exigência de cabo externo de cobre; a solução não depende da classe de proteção; usar descida natural não elimina o aterramento, que continua necessário para dispersar a corrente no solo (em geral também usando as armaduras da fundação); e o uso como descida não obriga a usar as armaduras como captação.",
-   "fonte": "ABNT NBR 5419-3:2015 (componentes naturais do SPDA externo)"
-  },
-  {
-   "id": "ce17-q33",
-   "sub": "SPDA: esfera rolante por classe",
-   "dif": 1,
-   "calc": "mental",
-   "enunciado": "Ao conferir o projeto de SPDA de um paço municipal enquadrado na classe III, pelo método da esfera rolante (eletrogeométrico), o fiscal deve verificar que o raio da esfera adotado é de",
-   "alternativas": [
-    "20 m.",
-    "30 m.",
-    "15 m.",
-    "60 m.",
-    "45 m."
-   ],
-   "correta": 4,
-   "explicacao": "Pela NBR 5419-3:2015, o raio da esfera rolante cresce à medida que a exigência de proteção diminui: classe I, 20 m; classe II, 30 m; <b>classe III, 45 m</b>; classe IV, 60 m. Uma esfera menor 'encosta' em mais pontos da estrutura e obriga a pôr mais captores, por isso corresponde à proteção mais rigorosa.<br>Distratores: 20 m e 30 m são as classes I e II; 60 m é a classe IV; 15 m é a malha de captação da classe III (15 m × 15 m), valor vizinho que a banca usa para confundir métodos. Mnemônico das esferas: 20, 30, 45, 60. Das malhas: 5, 10, 15, 20.",
-   "fonte": "ABNT NBR 5419-3:2015, tabela de raio da esfera rolante e de malha por classe de SPDA"
-  },
-  {
-   "id": "ce17-q34",
-   "sub": "SPDA: método das malhas (comprimento de captação)",
-   "dif": 3,
-   "calc": "papel",
-   "enunciado": "A cobertura plana retangular de um galpão de obras da Prefeitura mede 30 m × 45 m e receberá SPDA classe II pelo método das malhas (gaiola de Faraday). Os condutores de captação ficam paralelos aos lados, igualmente espaçados em cada direção, incluindo os condutores do perímetro, com o menor número de condutores que respeite a malha máxima da classe. O comprimento total de condutores de captação na cobertura é",
-   "alternativas": [
-    "255 m.",
-    "285 m.",
-    "360 m.",
-    "615 m.",
-    "150 m."
-   ],
-   "correta": 2,
-   "explicacao": "Classe II: malha máxima de 10 m × 10 m (NBR 5419-3:2015).<br>1) Condutores paralelos ao lado de 45 m, distribuídos ao longo dos 30 m: 30 ÷ 10 = 3 vãos → 3 + 1 = 4 condutores × 45 m = 180 m.<br>2) Condutores paralelos ao lado de 30 m, distribuídos ao longo dos 45 m: 45 ÷ 10 = 4,5 → 5 vãos (de 9 m) → 5 + 1 = 6 condutores × 30 m = 180 m.<br>3) Total: 180 + 180 = <b>360 m</b>.<br>Distratores: 285 m esquece de somar o condutor final de cada direção (3 × 45 + 5 × 30); 255 m usa a malha de 15 m da classe III (3 × 45 + 4 × 30); 615 m usa a malha de 5 m da classe I (7 × 45 + 10 × 30); 150 m considera só o perímetro. Atenção ao arredondamento: 4,5 vãos vira 5, porque a malha não pode exceder 10 m.",
-   "fonte": "ABNT NBR 5419-3:2015, tabela de malha de captação por classe de SPDA"
-  },
-  {
-   "id": "ce17-q35",
-   "sub": "NBR 5419:2015: partes (risco e MPS)",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Ao analisar o projeto de proteção contra descargas atmosféricas de um centro de monitoramento municipal, o fiscal precisa conferir a análise de risco e as medidas de proteção contra surtos (MPS) dos sistemas eletrônicos. Na NBR 5419:2015, esses assuntos estão, respectivamente, nas partes",
-   "alternativas": [
-    "1 e 3.",
-    "3 e 4.",
-    "2 e 3.",
-    "2 e 4.",
-    "1 e 4."
-   ],
-   "correta": 3,
-   "explicacao": "A NBR 5419:2015 tem quatro partes:<br>1) <b>Parte 1</b>: princípios gerais (parâmetros do raio, tipos de dano e de perda).<br>2) <b>Parte 2</b>: gerenciamento de risco: calcula o risco, decide se a estrutura precisa de proteção e indica a classe do SPDA.<br>3) <b>Parte 3</b>: danos físicos a estruturas e perigos à vida: é o SPDA propriamente dito (captação, descidas, aterramento, equipotencialização).<br>4) <b>Parte 4</b>: sistemas elétricos e eletrônicos internos: as MPS, com DPS coordenados, blindagem e zonas de proteção.<br>Resposta: partes 2 e 4. Distratores trocam o risco pelos princípios gerais (parte 1) ou as MPS pelo SPDA (parte 3), confusões comuns porque o SPDA é o assunto mais lembrado.",
-   "fonte": "ABNT NBR 5419-1, -2, -3 e -4:2015"
-  },
-  {
-   "id": "ce17-q36",
-   "sub": "SPDA: captor radioativo em vistoria",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Em vistoria a um prédio público antigo, a fiscalização encontra no topo um para-raios radioativo, instalado décadas atrás, ainda ligado a uma única descida. A providência correta é",
-   "alternativas": [
-    "mantê-lo, pois seu raio de proteção supera o de um captor Franklin.",
-    "mantê-lo, desde que se meça o aterramento e se acrescente uma descida.",
-    "trocá-lo por captor ionizante não radioativo de mesmo raio.",
-    "mantê-lo e apenas pintar a haste contra corrosão.",
-    "retirá-lo via CNEN e refazer o SPDA pelos métodos da NBR 5419."
-   ],
-   "correta": 4,
-   "explicacao": "Os para-raios radioativos tiveram o licenciamento suspenso pela CNEN (Comissão Nacional de Energia Nuclear) em 1989; os existentes devem ser retirados e encaminhados conforme orientação da CNEN, pois contêm fonte radioativa. A NBR 5419 só reconhece o posicionamento de captores pelos métodos do ângulo de proteção (Franklin), da esfera rolante e das malhas, e não admite que dispositivos ionizantes ou 'ativos' tenham raio de proteção ampliado.<br>Erros nos distratores: o suposto raio maior é justamente a alegação comercial que a norma não aceita; medir o aterramento e somar descida não regulariza o captor; trocá-lo por ionizante não radioativo repete o problema; pintar a haste trata só corrosão. O SPDA deve ser reprojetado, inclusive com a classe definida pelo gerenciamento de risco.",
-   "fonte": "ABNT NBR 5419-3:2015; CNEN, Resolução 4/1989"
-  },
-  {
-   "id": "ce17-q37",
-   "sub": "seção mínima do condutor de aterramento enterrado",
-   "dif": 2,
-   "calc": "mental",
-   "enunciado": "Na reforma elétrica de uma escola municipal, o condutor de aterramento de cobre que liga o BEP ao eletrodo será enterrado diretamente no solo, sem proteção contra corrosão. Pela NBR 5410:2004, a seção mínima desse condutor é de",
-   "alternativas": [
-    "2,5 mm².",
-    "10 mm².",
-    "16 mm².",
-    "25 mm².",
-    "50 mm²."
-   ],
-   "correta": 3,
-   "explicacao": "A NBR 5410:2004 (Tabela 52) fixa a seção mínima do condutor de aterramento enterrado conforme a proteção que ele tem:<br>• protegido contra corrosão e contra danos mecânicos: cobre 2,5 mm², aço 10 mm²;<br>• protegido contra corrosão, mas não contra danos mecânicos: cobre 16 mm², aço 16 mm²;<br>• <b>sem proteção contra corrosão: cobre 25 mm²</b>, aço 50 mm².<br>Distratores: 2,5 mm² e 16 mm² valem para condutor de cobre protegido; 10 mm² e 50 mm² são valores do aço. Quanto menos protegido, mais grosso o condutor, para compensar a corrosão.",
-   "fonte": "ABNT NBR 5410:2004, Tabela 52"
-  }
- ]
+  ]
 }

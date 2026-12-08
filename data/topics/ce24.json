@@ -10,13 +10,13 @@
   "<b>Seleção</b>: window (esquerda → direita, só o inteiro), crossing (direita → esquerda, o que toca), fence (o que a linha cruza). <b>Teclas</b>: F3 OSNAP, F7 GRID, F8 ORTHO, F9 SNAP, F10 POLAR, F11 OTRACK.",
   "<b>LTSCALE</b>: escala global dos tracejados. <b>POLYGON</b>: polígono regular inscrito ou circunscrito. <b>VPORTS</b>: várias janelas de vista. Layers: desligar, congelar (não processa) e bloquear (visível, não editável).",
   "<b>BIM</b>: objetos paramétricos com informação; mudanças se propagam a todas as vistas; IFC é o formato aberto. Lei 14.133/2021, art. 19, § 3º: BIM preferencial em obras de engenharia e arquitetura.",
-  "<b>Etapas</b> (NBR 16636-2:2017): levantamento → programa de necessidades → viabilidade → estudo preliminar → <b>anteprojeto</b> (partido definido e pré-dimensionado) → projeto legal → projeto básico (opcional; base da licitação de obra pública) → executivo.",
+  "<b>Etapas</b> (NBR 16636-2:2017): levantamento → programa de necessidades → viabilidade → estudo preliminar → <b>anteprojeto</b> (partido definido e pré-dimensionado) → projeto legal → executivo (mesma sequência na NBR 6492:2021, itens 5.1 a 5.7). Na obra pública, a Lei 14.133/2021 (art. 6º) usa anteprojeto → projeto básico → projeto executivo.",
   "<b>Desenho</b>: A0 = 841 × 1189 mm e cada formato é metade do anterior; cópias dobradas até A4 com carimbo visível no canto inferior direito; plano de corte da planta a cerca de 1,50 m; escala 1:50 → 1 cm = 50 cm."
  ],
  "normas": [
   "ABNT NBR 6492:2021 – Documentação técnica para projetos arquitetônicos e urbanísticos – Requisitos (2ª edição)",
   "ABNT NBR 16636-1 e 16636-2:2017 – Elaboração e desenvolvimento de serviços técnicos especializados de projetos arquitetônicos e urbanísticos",
-  "ABNT NBR 16752:2020 – Desenho técnico – Requisitos para apresentação em folhas de desenho (substitui as NBR 10068, 10582 e 13142: formatos, leiaute, legenda e dobramento)",
+  "ABNT NBR 16752:2020 – Desenho técnico – Requisitos para apresentação em folhas de desenho (substitui as NBR 10068 e 10582: formatos, leiaute e legenda)",
   "ABNT NBR 16861:2020 – Desenho técnico – Requisitos para representação de linhas e escrita (substitui as NBR 8402 e 8403)",
   "ABNT NBR 17006:2021 – Desenho técnico – Requisitos para representação dos métodos de projeção (substitui a NBR 10067)",
   "ABNT NBR 17067:2022 – Desenho técnico – Requisitos para as especificidades das representações ortográficas (substitui a NBR 12298)",
@@ -245,12 +245,12 @@
     {
      "t": "conceito",
      "titulo": "Anteprojeto ou estudo preliminar?",
-     "html": "<p>Uma questão da VUNESP deu a definição e pediu o nome da etapa. Quem não sabe a ordem chuta.</p><svg viewBox=\"0 0 320 90\"><rect x=\"6\" y=\"20\" width=\"36\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"24\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">LV</text><line x1=\"42\" y1=\"34\" x2=\"50\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"50\" y=\"20\" width=\"36\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"68\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">PN</text><line x1=\"86\" y1=\"34\" x2=\"94\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"94\" y=\"20\" width=\"36\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"112\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">EV</text><line x1=\"130\" y1=\"34\" x2=\"138\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"138\" y=\"20\" width=\"36\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"156\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">EP</text><line x1=\"174\" y1=\"34\" x2=\"182\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"182\" y=\"20\" width=\"36\" height=\"28\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"218\" y1=\"34\" x2=\"226\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"226\" y=\"20\" width=\"36\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"244\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">PL</text><line x1=\"262\" y1=\"34\" x2=\"270\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"270\" y=\"20\" width=\"36\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"288\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">PE</text><text x=\"156\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">AP = anteprojeto (o mais cobrado)</text><text x=\"160\" y=\"14\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">levantamento → … → executivo</text></svg><p>Ordem pela NBR 16636-2:2017: <b>levantamento → programa de necessidades → estudo de viabilidade → estudo preliminar → anteprojeto → projeto legal → projeto básico (opcional) → projeto executivo</b>.</p>"
+     "html": "<p>Uma questão da VUNESP deu a definição e pediu o nome da etapa. Quem não sabe a ordem chuta.</p><svg viewBox=\"0 0 320 90\"><rect x=\"6\" y=\"20\" width=\"36\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"24\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">LV</text><line x1=\"42\" y1=\"34\" x2=\"50\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"50\" y=\"20\" width=\"36\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"68\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">PN</text><line x1=\"86\" y1=\"34\" x2=\"94\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"94\" y=\"20\" width=\"36\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"112\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">EV</text><line x1=\"130\" y1=\"34\" x2=\"138\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"138\" y=\"20\" width=\"36\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"156\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">EP</text><line x1=\"174\" y1=\"34\" x2=\"182\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"182\" y=\"20\" width=\"36\" height=\"28\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"218\" y1=\"34\" x2=\"226\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"226\" y=\"20\" width=\"36\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"244\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">PL</text><line x1=\"262\" y1=\"34\" x2=\"270\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"270\" y=\"20\" width=\"36\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"288\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">PE</text><text x=\"156\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">AP = anteprojeto (o mais cobrado)</text><text x=\"160\" y=\"14\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">levantamento → … → executivo</text></svg><p>Ordem pela NBR 16636-2:2017: <b>levantamento → programa de necessidades → estudo de viabilidade → estudo preliminar → anteprojeto → projeto legal → projeto executivo</b>. A NBR 6492:2021 (itens 5.1 a 5.7) traz a mesma sequência.</p>"
     },
     {
      "t": "conceito",
      "titulo": "O que cada etapa entrega",
-     "html": "<table><tbody><tr><td><b>Programa de necessidades</b></td><td>ambientes, áreas, usuários, exigências</td></tr><tr><td><b>Estudo preliminar</b></td><td>concepção inicial: funções, formas, dimensões; pode ter várias versões</td></tr><tr><td><b>Anteprojeto</b></td><td>define e desenvolve o partido, pré-dimensiona os elementos e dá as definições gerais dos complementares, para aprovação do cliente</td></tr><tr><td><b>Projeto básico</b></td><td>opcional na norma; é a peça que a Lei 14.133/2021 exige para licitar a obra</td></tr><tr><td><b>Executivo</b></td><td>tudo para construir: detalhes, cotas, especificações</td></tr></tbody></table><p>Fonte: NBR 16636-2:2017.</p>"
+     "html": "<table><tbody><tr><td><b>Programa de necessidades</b></td><td>ambientes, áreas, usuários, exigências</td></tr><tr><td><b>Estudo preliminar</b></td><td>concepção inicial: funções, formas, dimensões; pode ter várias versões</td></tr><tr><td><b>Anteprojeto</b></td><td>define e desenvolve o partido, pré-dimensiona os elementos e dá as definições gerais dos complementares, para aprovação do cliente</td></tr><tr><td><b>Projeto legal</b></td><td>projeto para licenciamentos: o que vai para aprovação nos órgãos oficiais (prefeitura)</td></tr><tr><td><b>Executivo</b></td><td>tudo para construir: detalhes, cotas, especificações</td></tr></tbody></table><p>Fonte: NBR 16636-2:2017; NBR 6492:2021, seção 5. Na obra pública, a Lei 14.133/2021 (art. 6º) fala em anteprojeto, projeto básico e projeto executivo.</p>"
     },
     {
      "t": "quiz",
@@ -268,7 +268,7 @@
     {
      "t": "conceito",
      "titulo": "Folhas da série A e escala",
-     "html": "<svg viewBox=\"0 0 320 170\"><rect x=\"40\" y=\"10\" width=\"238\" height=\"150\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"159\" y1=\"10\" x2=\"159\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"159\" y1=\"85\" x2=\"278\" y2=\"85\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"218\" y1=\"85\" x2=\"218\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"218\" y1=\"122\" x2=\"278\" y2=\"122\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"100\" y=\"90\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">A1</text><text x=\"218\" y=\"52\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">A2</text><text x=\"188\" y=\"127\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">A3</text><text x=\"248\" y=\"108\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">A4</text><text x=\"248\" y=\"145\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">A4</text></svg><p><b>A0 = 841 × 1189 mm</b> (cerca de 1 m²). Cada formato é a <b>metade</b> do anterior: A1 594 × 841; A2 420 × 594; A3 297 × 420; A4 210 × 297.</p><p>No uso usual de projetos vão do A0 ao A4 (NBR 16752:2020); a cópia é dobrada até o tamanho A4, com o carimbo visível no canto inferior direito.</p>"
+     "html": "<svg viewBox=\"0 0 320 170\"><rect x=\"40\" y=\"10\" width=\"238\" height=\"150\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"159\" y1=\"10\" x2=\"159\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"159\" y1=\"85\" x2=\"278\" y2=\"85\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"218\" y1=\"85\" x2=\"218\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"218\" y1=\"122\" x2=\"278\" y2=\"122\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"100\" y=\"90\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">A1</text><text x=\"218\" y=\"52\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">A2</text><text x=\"188\" y=\"127\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">A3</text><text x=\"248\" y=\"108\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">A4</text><text x=\"248\" y=\"145\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">A4</text></svg><p><b>A0 = 841 × 1189 mm</b> (cerca de 1 m²). Cada formato é a <b>metade</b> do anterior: A1 594 × 841; A2 420 × 594; A3 297 × 420; A4 210 × 297.</p><p>Em projetos de arquitetura usa-se a série A, do A0 (máximo) ao A4 (mínimo) (NBR 6492:2021, item 4.3); a cópia é dobrada até o tamanho A4, com o carimbo visível no canto inferior direito (itens 4.4 e 4.5).</p>"
     },
     {
      "t": "exemplo",
@@ -296,12 +296,12 @@
     {
      "t": "conceito",
      "titulo": "Linhas e o corte da planta baixa",
-     "html": "<table><tbody><tr><td>contínua larga</td><td>contorno de elemento cortado</td></tr><tr><td>contínua estreita</td><td>cotas, hachuras</td></tr><tr><td>tracejada</td><td>arestas não visíveis</td></tr><tr><td>traço e ponto estreita</td><td>eixos e simetria</td></tr></tbody></table><p>A planta baixa é um corte horizontal; a altura recomendada do plano é de cerca de <b>1,50 m</b> (NBR 6492). Beirais e marquises, acima do plano, aparecem só em projeção, com linha interrompida estreita.</p>"
+     "html": "<table><tbody><tr><td>contínua larga</td><td>contorno de elemento cortado</td></tr><tr><td>contínua estreita</td><td>cotas, hachuras</td></tr><tr><td>tracejada</td><td>arestas não visíveis</td></tr><tr><td>traço e ponto estreita</td><td>eixos e simetria</td></tr><tr><td>traço e dois pontos estreita</td><td>projeção de balanço, marquise e beiral</td></tr></tbody></table><p>A planta baixa é um corte horizontal; a altura recomendada do plano é de cerca de <b>1,50 m</b> (NBR 6492). Beirais, marquises e pavimentos em balanço, acima do plano, aparecem só em projeção, com linha <b>traço e dois pontos estreita</b> (NBR 6492:2021, Tabela A.1). A tracejada fica para arestas não visíveis.</p>"
     },
     {
      "t": "dica",
      "titulo": "O que decorar",
-     "html": "<ul><li>Comando pela função: ARRAY (cópias ordenadas), FILLET (arredonda), CHAMFER (chanfra), STRETCH (estica com crossing), EXPLODE (fragmenta), OFFSET (paralela), MIRROR (espelha).</li><li><code>@dx,dy</code> relativa; <code>@d&lt;ângulo</code> polar; 0° à direita, anti-horário.</li><li>FENCE, VPORTS, LTSCALE, POLYGON já caíram.</li><li>Anteprojeto: partido definido e pré-dimensionado.</li><li>A0 = 841 × 1189 mm; planta a 1,50 m.</li></ul><div class=\"callout\">A VUNESP não cita o número da NBR. Normas antigas mudaram: NBR 10068, 10582 e 13142 → 16752 (folhas, legenda e dobramento), 8402 e 8403 → 16861 (escrita e linhas), 10067 → 17006 (projeções), 12298 → 17067 (cortes), 10126 → 17068 (cotas).</div>"
+     "html": "<ul><li>Comando pela função: ARRAY (cópias ordenadas), FILLET (arredonda), CHAMFER (chanfra), STRETCH (estica com crossing), EXPLODE (fragmenta), OFFSET (paralela), MIRROR (espelha).</li><li><code>@dx,dy</code> relativa; <code>@d&lt;ângulo</code> polar; 0° à direita, anti-horário.</li><li>FENCE, VPORTS, LTSCALE, POLYGON já caíram.</li><li>Anteprojeto: partido definido e pré-dimensionado.</li><li>A0 = 841 × 1189 mm; planta a 1,50 m.</li></ul><div class=\"callout\">A VUNESP não cita o número da NBR. Normas antigas mudaram: NBR 10068 e 10582 → 16752 (folhas e legenda), 8402 e 8403 → 16861 (escrita e linhas), 10067 → 17006 (projeções), 12298 → 17067 (cortes), 10126 → 17068 (cotas).</div>"
     }
    ]
   }
@@ -415,7 +415,7 @@
   {
    "id": "ce24-f22",
    "frente": "Ordem das etapas do projeto arquitetônico?",
-   "verso": "Levantamento, programa de necessidades, estudo de viabilidade, estudo preliminar, anteprojeto, projeto legal, projeto básico (opcional), projeto executivo (NBR 16636-2:2017)."
+   "verso": "Levantamento, programa de necessidades, estudo de viabilidade, estudo preliminar, anteprojeto, projeto legal, projeto executivo (NBR 16636-2:2017; mesma sequência na NBR 6492:2021)."
   },
   {
    "id": "ce24-f23",
@@ -426,6 +426,11 @@
    "id": "ce24-f24",
    "frente": "Escala 1:50: 6 m de parede medem quanto no papel?",
    "verso": "600 cm ÷ 50 = 12 cm."
+  },
+  {
+   "id": "ce24-f25",
+   "frente": "Linha da NBR 6492:2021 para a projeção de balanço, marquise e beiral na planta?",
+   "verso": "Traço e dois pontos estreita (Tabela A.1). A tracejada estreita é para arestas não visíveis."
   }
  ],
  "questoes": [
@@ -580,7 +585,7 @@
    ],
    "correta": 3,
    "explicacao": "Cada passo na série A divide a área por 2. Passo 1: A1 = 2 folhas A2. Passo 2: cada A2 = 2 folhas A3, então A1 = 4 folhas A3. Passo 3: cada A3 = 2 folhas A4, então A1 = 8 folhas A4. Em fórmula: são 3 passos, e 2³ = 8. Os distratores: 3 conta os passos sem elevar 2 ao expoente; 6 soma 2 + 2 + 2 em vez de multiplicar; 4 para no A3; 16 parte do A0 (A0 tem 16 folhas A4). Para conferir: o A0 mede 841 mm × 1189 mm, com cerca de 1 m², e o A4 mede 210 mm × 297 mm, cerca de 1/16 de m²; o A1, metade do A0, tem cerca de 0,5 m², ou seja, 8 folhas A4.",
-   "fonte": "ISO 216 e NBR 16752:2020 (formatos da série A)"
+   "fonte": "ISO 216 (dimensões da série A); NBR 6492:2021, item 4.3 (série A, do A0 ao A4)"
   },
   {
    "id": "ce24-q10",
@@ -596,8 +601,8 @@
     "resultem no formato A5, com o carimbo no canto superior"
    ],
    "correta": 1,
-   "explicacao": "As normas de apresentação de folhas (NBR 16752:2020, que substituiu a antiga NBR 13142 de dobramento) e a NBR 6492:2021 mandam dobrar as cópias até obter o formato A4 ao final, deixando uma aba à esquerda para fixação em pastas e mantendo o carimbo (legenda) totalmente visível. O carimbo fica no canto inferior direito da folha, justamente para aparecer na frente da folha dobrada. Os distratores trocam um detalhe de cada vez: A3 e A5 erram o formato final (o A4 é o formato de arquivo); carimbo dobrado para dentro impediria identificar a prancha sem abri-la; aba à direita inverte o lado de fixação, que é o esquerdo.",
-   "fonte": "NBR 16752:2020 (antiga NBR 13142, dobramento); NBR 6492:2021"
+   "explicacao": "A NBR 6492:2021 (itens 4.4 e 4.5) manda dobrar as cópias até obter o formato A4 ao final, deixando uma aba à esquerda para fixação em pastas e mantendo o carimbo (legenda) totalmente visível. O carimbo fica no canto inferior direito da folha, justamente para aparecer na frente da folha dobrada. Os distratores trocam um detalhe de cada vez: A3 e A5 erram o formato final (o A4 é o formato de arquivo); carimbo dobrado para dentro impediria identificar a prancha sem abri-la; aba à direita inverte o lado de fixação, que é o esquerdo.",
+   "fonte": "NBR 6492:2021, itens 4.4 (dobramento) e 4.5 (carimbo)"
   },
   {
    "id": "ce24-q12",
@@ -614,7 +619,7 @@
    ],
    "correta": 0,
    "explicacao": "A NBR 6492:2021 define a planta de situação como o desenho que situa a área de intervenção em relação aos terrenos vizinhos, à quadra e aos logradouros: é a visão \"de longe\", do lote dentro do quarteirão. O distrator principal é a planta de implantação, que olha para dentro do lote: localiza e dimensiona a edificação no terreno, com recuos, projeção da cobertura e áreas permeáveis. A planta de cobertura mostra telhados, caimentos e calhas; a planta de pavimento é a vista superior resultante de um plano secante horizontal; levantamento é uma etapa do projeto (coleta de dados do terreno), não um tipo de planta definido para essa finalidade. Mnemônico: situação = situa o lote na cidade; implantação = implanta o prédio no lote.",
-   "fonte": "NBR 6492:2021 (termos e definições)"
+   "fonte": "NBR 6492:2021, item 3.19 (planta de situação)"
   },
   {
    "id": "ce24-q13",
@@ -630,8 +635,8 @@
     "1:2.500"
    ],
    "correta": 2,
-   "explicacao": "Escala é a relação entre a medida no desenho e a medida real, sempre na mesma unidade. Passo 1: converta a medida real para centímetros: 15 m = 1.500 cm. Passo 2: divida o real pelo desenho: 1.500 ÷ 6 = 250. Passo 3: escala 1:250, usada em plantas de situação. Conferência: em 1:250, 1 cm no papel vale 2,5 m; 6 cm valem 15 m. Os distratores: 1:25 converte metros em decímetros (150 ÷ 6); 1:2.500 converte metros em milímetros e não converte o desenho (15.000 ÷ 6); 1:200 e 1:500 são escalas usuais vizinhas escolhidas por aproximação, sem fazer a conta.",
-   "fonte": "Cálculo de escala (conteúdo consagrado)"
+   "explicacao": "Escala é a relação entre a medida no desenho e a medida real, sempre na mesma unidade. Passo 1: converta a medida real para centímetros: 15 m = 1.500 cm. Passo 2: divida o real pelo desenho: 1.500 ÷ 6 = 250. Passo 3: escala 1:250, que consta entre as escalas usuais da NBR 6492:2021 (Anexo A, A.3.1). Conferência: em 1:250, 1 cm no papel vale 2,5 m; 6 cm valem 15 m. Os distratores: 1:25 converte metros em decímetros (150 ÷ 6); 1:2.500 converte metros em milímetros e não converte o desenho (15.000 ÷ 6); 1:200 e 1:500 são escalas usuais vizinhas escolhidas por aproximação, sem fazer a conta.",
+   "fonte": "Cálculo de escala; NBR 6492:2021, A.3.1 (escalas usuais)"
   },
   {
    "id": "ce24-q14",
@@ -648,7 +653,7 @@
    ],
    "correta": 3,
    "explicacao": "A NBR 6492 recomenda que o plano secante horizontal da planta fique a cerca de 1,50 m do piso; outra altura pode ser adotada, desde que informada. Nessa altura o corte atravessa portas e a maioria das janelas, mostrando os vãos, enquanto peitoris aparecem abaixo do plano. Os distratores são alturas de outros elementos da obra que o candidato confunde: 0,90 m e 1,00 m lembram altura de peitoril, bancada ou guarda-corpo; 1,20 m é uma altura intermediária sem respaldo na norma; 2,10 m é a altura usual de porta, e um corte nessa altura deixaria de mostrar as janelas como vãos.",
-   "fonte": "NBR 6492 (representação de projetos de arquitetura)"
+   "fonte": "NBR 6492:2021, item 4.1.2, nota"
   },
   {
    "id": "ce24-q15",
@@ -664,8 +669,8 @@
     "NBR 6492:2021"
    ],
    "correta": 1,
-   "explicacao": "A NBR 16861:2020 reúne as regras de linhas e de escrita em desenho técnico e substituiu a NBR 8403:1984. Os distratores são as outras normas do mesmo pacote de revisão: a NBR 16752:2020 trata das folhas de desenho (formatos, leiaute) e substituiu a NBR 10582; a NBR 17006:2021 trata dos métodos de projeção (vistas) e substituiu a NBR 10067; a NBR 17068:2022 trata da indicação de dimensões e tolerâncias (cotagem) e substituiu a NBR 10126. A NBR 6492:2021 é a norma de documentação técnica de projetos arquitetônicos; ela traz uma tabela de linhas para arquitetura, mas não substituiu a norma geral de linhas. Associação rápida: 16752 folha, 16861 linha, 17006 projeção, 17068 cota.",
-   "fonte": "Boufleur (UFRN), Normas ABNT/NBR de Desenho Técnico: atualização 2020-22"
+   "explicacao": "A NBR 16861:2020 reúne as regras de linhas e de escrita em desenho técnico e substituiu a NBR 8403:1984 (e também a NBR 8402, de escrita). Os distratores são as outras normas do mesmo pacote de revisão: a NBR 16752:2020 trata das folhas de desenho (formatos, leiaute) e substituiu as NBR 10068 e 10582; a NBR 17006:2021 trata dos métodos de projeção (vistas) e substituiu a NBR 10067; a NBR 17068:2022 trata da indicação de dimensões e tolerâncias (cotagem) e substituiu a NBR 10126. A NBR 6492:2021 é a norma de documentação técnica de projetos arquitetônicos; ela traz uma tabela de linhas para arquitetura, mas não substituiu a norma geral de linhas. Associação rápida: 16752 folha, 16861 linha, 17006 projeção, 17068 cota.",
+   "fonte": "Catálogo Target/ABNT (NBR 8403 e 8402 substituídas pela NBR 16861 em 01/2021); Boufleur (UFRN), Normas ABNT/NBR de Desenho Técnico"
   },
   {
    "id": "ce24-q16",
@@ -698,8 +703,8 @@
     "projeto legal, estudo preliminar, anteprojeto, projeto executivo"
    ],
    "correta": 2,
-   "explicacao": "A NBR 16636-2:2017 ordena as etapas: levantamento (LV), programa de necessidades (PN), estudo de viabilidade (EV), estudo preliminar (EP), anteprojeto (AP), projeto legal (PL), projeto básico (PB, opcional) e projeto para execução (PE). A lógica: o estudo preliminar é a concepção inicial; o anteprojeto define e pré-dimensiona o partido e serve de base para a documentação dos órgãos oficiais; o projeto legal é o que vai para aprovação na prefeitura; e o executivo, com todos os detalhes, cotas e especificações, vem por último. Os distratores invertem pares vizinhos: anteprojeto antes do estudo preliminar; projeto legal antes do anteprojeto (sem partido definido, não há o que aprovar); executivo antes do legal; e legal no início, como se a aprovação dispensasse projeto.",
-   "fonte": "NBR 16636-2:2017 (etapas do projeto arquitetônico)"
+   "explicacao": "A NBR 16636-2:2017 ordena as etapas: levantamento (LV), programa de necessidades (PN), estudo de viabilidade (EV), estudo preliminar (EP), anteprojeto (AP), projeto legal (PL) e projeto executivo (PE). A NBR 6492:2021 (itens 5.1 a 5.7) traz a mesma sequência. A lógica: o estudo preliminar é a concepção inicial; o anteprojeto define e pré-dimensiona o partido e serve de base para a documentação dos órgãos oficiais; o projeto legal é o que vai para aprovação na prefeitura; e o executivo, com todos os detalhes, cotas e especificações, vem por último. Os distratores invertem pares vizinhos: anteprojeto antes do estudo preliminar; projeto legal antes do anteprojeto (sem partido definido, não há o que aprovar); executivo antes do legal; e legal no início, como se a aprovação dispensasse projeto.",
+   "fonte": "NBR 16636-2:2017 (etapas do projeto arquitetônico); NBR 6492:2021, itens 5.1 a 5.7"
   },
   {
    "id": "ce24-q18",
@@ -886,7 +891,7 @@
    ],
    "correta": 4,
    "explicacao": "A NBR 6492:2021 define a planta de implantação como o desenho que localiza e dimensiona a edificação dentro do lote: recuos, projeção da cobertura, acessos e áreas permeáveis. É a peça que o fiscal usa para conferir recuos e permeabilidade.<br>Distratores: a planta de situação mostra o terreno em relação aos lotes vizinhos, à quadra e aos logradouros (onde fica o lote na cidade), e não o detalhe da edificação dentro dele; a planta de cobertura trata dos planos do telhado, caimentos e calhas, sem os recuos e as áreas permeáveis; a planta do pavimento é a vista superior resultante do plano secante horizontal, focada nos ambientes internos; a fachada é projeção vertical de um lado externo. Para lembrar: situação = lote na quadra; implantação = prédio no lote.",
-   "fonte": "NBR 6492:2021 (termos e definições)"
+   "fonte": "NBR 6492:2021, item 3.17 (planta de implantação)"
   },
   {
    "id": "ce24-q31",
@@ -937,7 +942,7 @@
    ],
    "correta": 2,
    "explicacao": "Na convenção usual do mercado, o modelo BIM em 3D (geometria paramétrica com informações) ganha dimensões extras conforme os dados associados: 4D acrescenta o tempo (cronograma, simulação da sequência construtiva) e 5D acrescenta o custo (quantitativos e orçamento). Dimensões além dessas (6D, 7D) não têm uso uniforme na literatura, sendo associadas a sustentabilidade, operação e manutenção.<br>Distratores: 3D é só o modelo geométrico, sem a variável tempo; 5D é custo, o vizinho que mais confunde; 6D e 7D não se referem ao cronograma. Mnemônico: 4D = quando; 5D = quanto custa.",
-   "fonte": "Convenção de mercado para BIM; Decreto 10.306/2020, art. 3º (conceito de BIM)"
+   "fonte": "Convenção de mercado para BIM; Decreto 10.306/2020, art. 3º, II (conceito de BIM)"
   },
   {
    "id": "ce24-q34",
@@ -954,7 +959,7 @@
    ],
    "correta": 2,
    "explicacao": "Leitura da convenção usual do desenho de armação:<br>• N3 = posição (número que identifica a barra no quadro de ferros);<br>• 12 = quantidade de barras;<br>• φ10 = diâmetro de 10 mm;<br>• c/15 = espaçamento de 15 cm entre barras;<br>• C = 320 = comprimento de cada barra, 320 cm.<br>Conta: 12 × 3,20 m = 38,4 m.<br>Distratores: 3,2 m é o comprimento de uma barra só; 48 m toma o espaçamento (15) como quantidade; 32 m toma o diâmetro (10) como quantidade; 1,8 m multiplica a quantidade pelo espaçamento (12 × 15 cm), que é a largura da faixa armada, e não o comprimento de aço. No quadro de ferros, esse comprimento total por diâmetro é multiplicado pela massa linear para obter o peso de aço.",
-   "fonte": "ABNT NBR 7191 – execução de desenhos para obras de concreto simples ou armado (convenção usual)"
+   "fonte": "Convenção usual de desenho de armação (quadro de ferros)"
   },
   {
    "id": "ce24-q35",
@@ -1006,6 +1011,23 @@
    "correta": 0,
    "explicacao": "Fence (cerca) seleciona todos os objetos que a linha traçada cruza. Distratores: Window seleciona só o que está inteiro dentro de um retângulo; Crossing seleciona o que está dentro ou toca um retângulo; WPolygon usa um polígono e pega só o que está inteiro dentro dele; All seleciona o desenho inteiro.",
    "fonte": "AutoCAD – métodos de seleção de objetos"
+  },
+  {
+   "id": "ce24-q39",
+   "sub": "Tipos de linha – NBR 6492:2021",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na planta do pavimento térreo de uma escola municipal, a marquise da entrada e os beirais da cobertura ficam acima do plano de corte. Segundo a NBR 6492:2021, a projeção desses elementos deve ser representada com linha",
+   "alternativas": [
+    "contínua larga.",
+    "tracejada estreita.",
+    "traço e ponto estreita.",
+    "traço e dois pontos estreita.",
+    "traço e ponto extralarga."
+   ],
+   "correta": 3,
+   "explicacao": "A Tabela A.1 do Anexo A da NBR 6492:2021 atribui à linha traço e dois pontos estreita as projeções de pavimentos em balanço, marquises e beirais. A mesma linha serve para contornos de peças adjacentes, posição-limite de peças móveis e detalhes situados antes do plano de corte: tudo o que não é cortado nem está à vista abaixo do plano, mas precisa aparecer como referência.<br>Distratores: a tracejada estreita é o erro mais comum, porque muitos escritórios a usam para beirais, mas na tabela ela é a linha das arestas e contornos não visíveis; a traço e ponto estreita marca linhas de centro, de simetria e trajetórias; a traço e ponto extralarga marca as extremidades e as mudanças de direção do plano de corte; a contínua larga é o contorno visível de elemento cortado quando se usa hachura. Para lembrar: dois pontos = coisa que está \"fora\" do desenho (acima do corte ou ao lado da peça).",
+   "fonte": "NBR 6492:2021, Anexo A, Tabela A.1"
   }
  ]
 }
