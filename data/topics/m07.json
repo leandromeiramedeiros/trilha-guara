@@ -24,7 +24,12 @@
     {
      "t": "conceito",
      "titulo": "180 paletes: quantas fileiras?",
-     "html": "<p>Um pátio guarda <b>180 paletes</b> em <b>x fileiras</b>, cada fileira com <b>x + 3</b> paletes. Quantas fileiras?</p><svg viewBox=\"0 0 320 125\"><rect x=\"110\" y=\"30\" width=\"160\" height=\"81\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"110\" y1=\"57\" x2=\"270\" y2=\"57\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><line x1=\"110\" y1=\"84\" x2=\"270\" y2=\"84\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"190\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">x + 3 paletes por fileira</text><text x=\"102\" y=\"75\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">x fileiras</text><text x=\"190\" y=\"75\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">total: 180</text></svg><p>Total = fileiras × paletes por fileira:</p><div class=\"formula\">x · (x + 3) = 180</div><p>Abrindo a conta aparece x²: é uma <b>equação do 2º grau</b>. Mas não precisa de fórmula. A pergunta real é: <b>quais dois números, com diferença 3, multiplicados dão 180?</b></p><div class=\"callout\">A VUNESP cobra o 2º grau assim: dentro de um problema e com números inteiros.</div>"
+     "html": "<p>Um pátio guarda <b>180 paletes</b> em <b>x fileiras</b>, cada fileira com <b>x + 3</b> paletes. Quantas fileiras?</p><svg viewBox=\"0 0 320 125\"><rect x=\"110\" y=\"30\" width=\"160\" height=\"81\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"110\" y1=\"57\" x2=\"270\" y2=\"57\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><line x1=\"110\" y1=\"84\" x2=\"270\" y2=\"84\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"190\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">x + 3 paletes por fileira</text><text x=\"102\" y=\"75\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">x fileiras</text><text x=\"190\" y=\"75\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">total: 180</text></svg><p>Total = fileiras × paletes por fileira:</p><div class=\"formula\">x · (x + 3) = 180</div><p>Abrindo a conta aparece x²: é uma <b>equação do 2º grau</b>. Mas não precisa de fórmula. A pergunta real é: <b>quais dois números, com diferença 3, multiplicados dão 180?</b></p><div class=\"callout\">A VUNESP cobra o 2º grau assim: dentro de um problema e com números inteiros.</div>",
+     "pontos": [
+      "x · (x + 3) = 180 é 2º grau, mas resolve sem fórmula",
+      "Procure dois números com <b>diferença 3</b> e <b>produto 180</b>",
+      "VUNESP: 2º grau dentro de problema, com números inteiros"
+     ]
     },
     {
      "t": "exemplo",
@@ -37,7 +42,8 @@
       "Teste 12 e 15 (diferença 3): 12 × 15 = 12 × 10 + 12 × 5 = 120 + 60 = <b>180</b>. Fechou.",
       "O menor é x: <b>12 fileiras</b>. A pergunta é quantos por fileira: x + 3 = <b>15</b>."
      ],
-     "resposta": "<b>15 paletes por fileira</b>, em 12 fileiras. Checagem: 12 × 15 = 180. A equação também aceita x = −15, mas número de fileiras não é negativo."
+     "resposta": "<b>15 paletes por fileira</b>, em 12 fileiras. Checagem: 12 × 15 = 180. A equação também aceita x = −15, mas número de fileiras não é negativo.",
+     "fig": "<svg viewBox=\"0 0 320 130\"><line x1=\"40\" y1=\"60\" x2=\"280\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"60\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"260\" cy=\"60\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><path d=\"M60 50 Q160 0 260 50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"46\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">diferença 3</text><text x=\"60\" y=\"80\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">x = 12</text><text x=\"127\" y=\"80\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">13</text><text x=\"193\" y=\"80\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">14</text><text x=\"260\" y=\"80\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">x + 3 = 15</text><text x=\"127\" y=\"98\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">13² = 169</text><text x=\"193\" y=\"98\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">14² = 196</text><text x=\"160\" y=\"122\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">12 × 15 = 180</text></svg>"
     },
     {
      "t": "quiz",
@@ -54,7 +60,14 @@
     {
      "t": "conceito",
      "titulo": "Como achar o par em segundos",
-     "html": "<p>Em <code>x · (x + k) = N</code>, os dois números ficam <b>em volta da raiz quadrada de N</b>: um pouco abaixo, outro um pouco acima.</p><ol><li>Veja entre quais quadrados N está.</li><li>Teste o par vizinho com a diferença pedida.</li><li>Confirme multiplicando.</li></ol><table><thead><tr><th>n</th><th>n²</th><th>n</th><th>n²</th></tr></thead><tbody><tr><td>11</td><td>121</td><td>16</td><td>256</td></tr><tr><td>12</td><td>144</td><td>17</td><td>289</td></tr><tr><td>13</td><td>169</td><td>18</td><td>324</td></tr><tr><td>14</td><td>196</td><td>19</td><td>361</td></tr><tr><td>15</td><td>225</td><td>20</td><td>400</td></tr></tbody></table><p>Ex.: produto 306, diferença 1. Como 306 está entre 289 e 324, o par é <b>17 × 18</b>.</p>"
+     "html": "<p>Em <code>x · (x + k) = N</code>, os dois números ficam <b>em volta da raiz quadrada de N</b>: um pouco abaixo, outro um pouco acima.</p><ol><li>Veja entre quais quadrados N está.</li><li>Teste o par vizinho com a diferença pedida.</li><li>Confirme multiplicando.</li></ol><table><thead><tr><th>n</th><th>n²</th><th>n</th><th>n²</th></tr></thead><tbody><tr><td>11</td><td>121</td><td>16</td><td>256</td></tr><tr><td>12</td><td>144</td><td>17</td><td>289</td></tr><tr><td>13</td><td>169</td><td>18</td><td>324</td></tr><tr><td>14</td><td>196</td><td>19</td><td>361</td></tr><tr><td>15</td><td>225</td><td>20</td><td>400</td></tr></tbody></table><p>Ex.: produto 306, diferença 1. Como 306 está entre 289 e 324, o par é <b>17 × 18</b>.</p>",
+     "pontos": [
+      "Os dois números ficam em volta da <b>raiz de N</b>",
+      "Veja entre quais quadrados N está; teste o par vizinho",
+      "Confirme multiplicando",
+      "306 está entre 289 e 324 → <b>17 × 18</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 120\"><line x1=\"40\" y1=\"50\" x2=\"280\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"50\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"260\" cy=\"50\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"157\" cy=\"50\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"60\" y=\"36\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">289</text><text x=\"157\" y=\"36\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">306</text><text x=\"260\" y=\"36\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">324</text><text x=\"60\" y=\"74\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">17 × 17</text><text x=\"260\" y=\"74\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">18 × 18</text><text x=\"160\" y=\"108\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">produto 306 → par 17 × 18</text></svg>"
     },
     {
      "t": "exemplo",
@@ -84,7 +97,13 @@
     {
      "t": "dica",
      "titulo": "Como a VUNESP cobra: o x não é a resposta",
-     "html": "<p>Nas provas analisadas, depois de achar o x vem uma <b>segunda conta</b>:</p><ul><li>da área para o <b>perímetro</b>: some os dois lados e <b>dobre</b>;</li><li>das prateleiras para a <b>massa total</b>: total de itens × massa de cada um, convertendo g para kg;</li><li>do x para o <b>outro número</b> (x + k) ou para a diferença entre os dois.</li></ul><p>Valores do meio do caminho, como o próprio x, costumam aparecer entre as alternativas.</p><div class=\"callout\"><b>Hábito que vale ponto:</b> antes de marcar, releia a última linha do enunciado.</div><p>E não gaste tempo com fórmula: os produtos da banca são montados para fatorar de cabeça.</p>"
+     "html": "<p>Nas provas analisadas, depois de achar o x vem uma <b>segunda conta</b>:</p><ul><li>da área para o <b>perímetro</b>: some os dois lados e <b>dobre</b>;</li><li>das prateleiras para a <b>massa total</b>: total de itens × massa de cada um, convertendo g para kg;</li><li>do x para o <b>outro número</b> (x + k) ou para a diferença entre os dois.</li></ul><p>Valores do meio do caminho, como o próprio x, costumam aparecer entre as alternativas.</p><div class=\"callout\"><b>Hábito que vale ponto:</b> antes de marcar, releia a última linha do enunciado.</div><p>E não gaste tempo com fórmula: os produtos da banca são montados para fatorar de cabeça.</p>",
+     "pontos": [
+      "Achado o x, vem a <b>segunda conta</b>: o x não é a resposta",
+      "Área → perímetro: some os dois lados e <b>dobre</b>",
+      "Massa total: itens × massa de cada, g → kg",
+      "Antes de marcar, releia a última linha"
+     ]
     }
    ]
   },
@@ -96,7 +115,13 @@
     {
      "t": "conceito",
      "titulo": "Cada um com cada outro",
-     "html": "<p>Cada um de <b>4 fiscais</b> envia um relatório a <b>cada um dos outros</b>. Quantos relatórios?</p><svg viewBox=\"0 0 320 135\"><line x1=\"110\" y1=\"28\" x2=\"210\" y2=\"28\" stroke=\"currentColor\"/><line x1=\"110\" y1=\"28\" x2=\"110\" y2=\"98\" stroke=\"currentColor\"/><line x1=\"110\" y1=\"28\" x2=\"210\" y2=\"98\" stroke=\"currentColor\"/><line x1=\"210\" y1=\"28\" x2=\"110\" y2=\"98\" stroke=\"currentColor\"/><line x1=\"210\" y1=\"28\" x2=\"210\" y2=\"98\" stroke=\"currentColor\"/><line x1=\"110\" y1=\"98\" x2=\"210\" y2=\"98\" stroke=\"currentColor\"/><circle cx=\"110\" cy=\"28\" r=\"10\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"210\" cy=\"28\" r=\"10\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"110\" cy=\"98\" r=\"10\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"210\" cy=\"98\" r=\"10\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"160\" y=\"127\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">6 ligações × 2 sentidos = 12 relatórios</text></svg><p>Cada um envia para os outros 3: <b>4 × 3 = 12</b>. Com n pessoas:</p><div class=\"formula\">total = n · (n − 1)</div><p>A prova dá o total e pede o n. Como n e n − 1 são vizinhos, procure <b>dois números consecutivos</b> com aquele produto.</p><div class=\"callout\">Aperto de mão ou jogo único: cada par conta <b>uma vez só</b>. Aí divida por 2.</div>"
+     "html": "<p>Cada um de <b>4 fiscais</b> envia um relatório a <b>cada um dos outros</b>. Quantos relatórios?</p><svg viewBox=\"0 0 320 135\"><line x1=\"110\" y1=\"28\" x2=\"210\" y2=\"28\" stroke=\"currentColor\"/><line x1=\"110\" y1=\"28\" x2=\"110\" y2=\"98\" stroke=\"currentColor\"/><line x1=\"110\" y1=\"28\" x2=\"210\" y2=\"98\" stroke=\"currentColor\"/><line x1=\"210\" y1=\"28\" x2=\"110\" y2=\"98\" stroke=\"currentColor\"/><line x1=\"210\" y1=\"28\" x2=\"210\" y2=\"98\" stroke=\"currentColor\"/><line x1=\"110\" y1=\"98\" x2=\"210\" y2=\"98\" stroke=\"currentColor\"/><circle cx=\"110\" cy=\"28\" r=\"10\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"210\" cy=\"28\" r=\"10\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"110\" cy=\"98\" r=\"10\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"210\" cy=\"98\" r=\"10\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"160\" y=\"127\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">6 ligações × 2 sentidos = 12 relatórios</text></svg><p>Cada um envia para os outros 3: <b>4 × 3 = 12</b>. Com n pessoas:</p><div class=\"formula\">total = n · (n − 1)</div><p>A prova dá o total e pede o n. Como n e n − 1 são vizinhos, procure <b>dois números consecutivos</b> com aquele produto.</p><div class=\"callout\">Aperto de mão ou jogo único: cada par conta <b>uma vez só</b>. Aí divida por 2.</div>",
+     "pontos": [
+      "Cada um com cada outro: <b>n · (n − 1)</b>",
+      "4 fiscais: 4 × 3 = 12 relatórios",
+      "Dado o total, procure dois <b>consecutivos</b>",
+      "Aperto de mão / jogo único: divida por 2"
+     ]
     },
     {
      "t": "exemplo",
@@ -109,7 +134,8 @@
       "Agora a segunda pergunta: com 2 a mais são 14 fiscais, e cada um envia para os outros 13.",
       "14 × 13 = 14 × 10 + 14 × 3 = 140 + 42 = <b>182</b>."
      ],
-     "resposta": "<b>182 mensagens</b>. Checagem: 12 × 11 = 132. Armadilhas: responder 12 (o n, que é só o meio do caminho) ou fazer 13 × 12 = 156 (somou 1 em vez de 2)."
+     "resposta": "<b>182 mensagens</b>. Checagem: 12 × 11 = 132. Armadilhas: responder 12 (o n, que é só o meio do caminho) ou fazer 13 × 12 = 156 (somou 1 em vez de 2).",
+     "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"10\" y=\"15\" width=\"140\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"180\" y=\"15\" width=\"130\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"180\" y=\"95\" width=\"130\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"10\" y=\"95\" width=\"140\" height=\"40\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"80\" y=\"40\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">12 × 11 = 132</text><text x=\"245\" y=\"40\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">n = 12 fiscais</text><text x=\"245\" y=\"120\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">14 fiscais</text><text x=\"80\" y=\"120\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">14 × 13 = 182</text><path d=\"M152 35 L176 35 M170 30 L176 35 L170 40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M245 57 L245 91 M240 85 L245 91 L250 85\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M178 115 L154 115 M160 110 L154 115 L160 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"255\" y=\"79\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">+ 2</text></svg>"
     },
     {
      "t": "quiz",
@@ -126,7 +152,13 @@
     {
      "t": "conceito",
      "titulo": "Soma conhecida, produto conhecido",
-     "html": "<p>Outro molde da banca: <b>30 pessoas</b> entre engenheiros e técnicos; cada engenheiro conversa com cada técnico; <b>144 conversas</b>.</p><p>Conversas = engenheiros × técnicos. Você procura dois números com <b>soma 30</b> e <b>produto 144</b>. Percorra os pares que somam 30:</p><table><thead><tr><th>par (soma 30)</th><th>produto</th></tr></thead><tbody><tr><td>10 e 20</td><td>200</td></tr><tr><td>8 e 22</td><td>176</td></tr><tr><td><b>6 e 24</b></td><td><b>144</b></td></tr></tbody></table><p>Quanto mais afastados os dois números, <b>menor</b> o produto. Isso mostra para que lado andar.</p>"
+     "html": "<p>Outro molde da banca: <b>30 pessoas</b> entre engenheiros e técnicos; cada engenheiro conversa com cada técnico; <b>144 conversas</b>.</p><p>Conversas = engenheiros × técnicos. Você procura dois números com <b>soma 30</b> e <b>produto 144</b>. Percorra os pares que somam 30:</p><table><thead><tr><th>par (soma 30)</th><th>produto</th></tr></thead><tbody><tr><td>10 e 20</td><td>200</td></tr><tr><td>8 e 22</td><td>176</td></tr><tr><td><b>6 e 24</b></td><td><b>144</b></td></tr></tbody></table><p>Quanto mais afastados os dois números, <b>menor</b> o produto. Isso mostra para que lado andar.</p>",
+     "pontos": [
+      "Soma 30 e produto 144 → <b>6 e 24</b>",
+      "Conversas = engenheiros × técnicos",
+      "Mais afastados os números → <b>menor</b> o produto"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 136\"><text x=\"110\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">pares com soma 30</text><rect x=\"20\" y=\"28\" width=\"180\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"20\" y=\"28\" width=\"60\" height=\"22\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"208\" y=\"44\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">10 × 20 = 200</text><rect x=\"20\" y=\"58\" width=\"180\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"20\" y=\"58\" width=\"48\" height=\"22\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"208\" y=\"74\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">8 × 22 = 176</text><rect x=\"20\" y=\"88\" width=\"180\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"20\" y=\"88\" width=\"36\" height=\"22\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"208\" y=\"104\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">6 × 24 = 144</text><text x=\"160\" y=\"128\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">mais afastados → menor produto</text></svg>"
     },
     {
      "t": "quiz",
@@ -143,7 +175,13 @@
     {
      "t": "conceito",
      "titulo": "A raiz que não serve",
-     "html": "<p>Uma equação do 2º grau costuma dar <b>duas respostas</b> (raízes). O problema aceita só uma.</p><table><thead><tr><th>Saiu</th><th>O que fazer</th></tr></thead><tbody><tr><td>uma raiz negativa</td><td>descarte: quantidade e medida não são negativas</td></tr><tr><td>duas raízes positivas</td><td>volte ao enunciado: uma frase decide</td></tr></tbody></table><p>Frases que decidem: \"mais de 100 no total\", \"um grupo menor que o outro\".</p><div class=\"callout\">Pegadinha real da VUNESP (provas de 2024 e 2026): a equação tinha duas raízes positivas e só uma frase do enunciado eliminava uma delas.</div>"
+     "html": "<p>Uma equação do 2º grau costuma dar <b>duas respostas</b> (raízes). O problema aceita só uma.</p><table><thead><tr><th>Saiu</th><th>O que fazer</th></tr></thead><tbody><tr><td>uma raiz negativa</td><td>descarte: quantidade e medida não são negativas</td></tr><tr><td>duas raízes positivas</td><td>volte ao enunciado: uma frase decide</td></tr></tbody></table><p>Frases que decidem: \"mais de 100 no total\", \"um grupo menor que o outro\".</p><div class=\"callout\">Pegadinha real da VUNESP (provas de 2024 e 2026): a equação tinha duas raízes positivas e só uma frase do enunciado eliminava uma delas.</div>",
+     "pontos": [
+      "Raiz negativa: <b>descarte</b> (quantidade e medida)",
+      "Duas positivas: volte ao enunciado, uma frase decide",
+      "Ex.: \"mais de 100 no total\", \"um grupo menor\""
+     ],
+     "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"100\" y=\"10\" width=\"120\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"31\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">2 raízes</text><path d=\"M120 42 L84 74\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"80,78 90,75 85,69\" fill=\"currentColor\" stroke=\"currentColor\"/><path d=\"M200 42 L236 74\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"240,78 230,75 235,69\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"10\" y=\"82\" width=\"140\" height=\"56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"170\" y=\"82\" width=\"140\" height=\"56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"80\" y=\"104\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">uma negativa</text><text x=\"80\" y=\"126\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">→ descarte</text><text x=\"240\" y=\"104\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">duas positivas</text><text x=\"240\" y=\"126\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">→ enunciado decide</text></svg>"
     },
     {
      "t": "exemplo",
@@ -157,12 +195,19 @@
       "Teste as duas. Com x = 4: 4 × 10 = 40 peças. Com x = 10: 10 × 16 = 160 peças.",
       "O enunciado diz mais de 100 peças: fica <b>x = 10</b>, total 160."
      ],
-     "resposta": "<b>160 peças</b>. Checagem na outra arrumação: 10 − 2 = 8 pilhas de 20 = 160. Com x = 4 seriam só 40 peças, o que contraria o enunciado."
+     "resposta": "<b>160 peças</b>. Checagem na outra arrumação: 10 − 2 = 8 pilhas de 20 = 160. Com x = 4 seriam só 40 peças, o que contraria o enunciado.",
+     "fig": "<svg viewBox=\"0 0 320 140\"><rect x=\"90\" y=\"30\" width=\"50\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"90\" y=\"76\" width=\"200\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"215\" y1=\"20\" x2=\"215\" y2=\"112\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"82\" y=\"48\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">x = 4</text><text x=\"82\" y=\"94\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">x = 10</text><text x=\"146\" y=\"48\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">40 peças</text><text x=\"98\" y=\"94\" text-anchor=\"start\" font-size=\"14\" fill=\"currentColor\">160 peças</text><text x=\"215\" y=\"128\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">mais de 100</text></svg>"
     },
     {
      "t": "dica",
      "titulo": "Como a VUNESP cobra: a segunda pergunta",
-     "html": "<ul><li><b>\"E se fossem 2 a mais?\"</b> Ache o n, some 2 e refaça a conta inteira: (n + 2) × (n + 1).</li><li><b>Soma + produto:</b> a pergunta costuma ser a <b>diferença</b> entre os dois grupos, não um deles.</li><li><b>Duas raízes positivas:</b> teste as duas no enunciado antes de marcar.</li></ul><div class=\"callout\">Em prova de 2026, todas as alternativas eram múltiplos do mesmo número. Eliminar \"no olho\" não funcionava: só acertava quem fechava a conta.</div><p>Desconfie quando o primeiro número que você achou já está entre as alternativas.</p>"
+     "html": "<ul><li><b>\"E se fossem 2 a mais?\"</b> Ache o n, some 2 e refaça a conta inteira: (n + 2) × (n + 1).</li><li><b>Soma + produto:</b> a pergunta costuma ser a <b>diferença</b> entre os dois grupos, não um deles.</li><li><b>Duas raízes positivas:</b> teste as duas no enunciado antes de marcar.</li></ul><div class=\"callout\">Em prova de 2026, todas as alternativas eram múltiplos do mesmo número. Eliminar \"no olho\" não funcionava: só acertava quem fechava a conta.</div><p>Desconfie quando o primeiro número que você achou já está entre as alternativas.</p>",
+     "pontos": [
+      "\"E se fossem 2 a mais?\" → (n + 2) × (n + 1)",
+      "Soma + produto: pedem a <b>diferença</b> entre os grupos",
+      "Duas raízes positivas: teste as duas no enunciado",
+      "Seu 1º número está nas alternativas? Desconfie"
+     ]
     }
    ]
   },
@@ -174,12 +219,25 @@
     {
      "t": "conceito",
      "titulo": "Arrume antes de resolver",
-     "html": "<p><b>x² + 10 = 7x</b>. Quanto vale o b? Quem responde 7 errou o sinal.</p><p>Primeiro <b>arrume</b>: tudo de um lado, zero do outro, na ordem x², x, número.</p><div class=\"formula\">a·x² + b·x + c = 0 (a ≠ 0)</div><p>Passando 7x para a esquerda: <b>x² − 7x + 10 = 0</b>.</p><table><thead><tr><th>letra</th><th>acompanha</th><th>aqui vale</th></tr></thead><tbody><tr><td>a</td><td>x²</td><td>1</td></tr><tr><td>b</td><td>x</td><td>−7</td></tr><tr><td>c</td><td>nada (número sozinho)</td><td>10</td></tr></tbody></table><p>O sinal faz parte do valor.</p>"
+     "html": "<p><b>x² + 10 = 7x</b>. Quanto vale o b? Quem responde 7 errou o sinal.</p><p>Primeiro <b>arrume</b>: tudo de um lado, zero do outro, na ordem x², x, número.</p><div class=\"formula\">a·x² + b·x + c = 0 (a ≠ 0)</div><p>Passando 7x para a esquerda: <b>x² − 7x + 10 = 0</b>.</p><table><thead><tr><th>letra</th><th>acompanha</th><th>aqui vale</th></tr></thead><tbody><tr><td>a</td><td>x²</td><td>1</td></tr><tr><td>b</td><td>x</td><td>−7</td></tr><tr><td>c</td><td>nada (número sozinho)</td><td>10</td></tr></tbody></table><p>O sinal faz parte do valor.</p>",
+     "pontos": [
+      "Arrume: tudo de um lado, <b>zero</b> do outro",
+      "Ordem: ax² + bx + c = 0, com a ≠ 0",
+      "x² + 10 = 7x → x² − 7x + 10 = 0: <b>b = −7</b>",
+      "O sinal faz parte do valor"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 130\"><text x=\"160\" y=\"32\" text-anchor=\"middle\" font-size=\"16\" fill=\"currentColor\">x² + 10 = 7x</text><path d=\"M160 44 L160 78 M154 71 L160 78 L166 71\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"172\" y=\"66\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">7x vira −7x</text><text x=\"160\" y=\"100\" text-anchor=\"middle\" font-size=\"16\" fill=\"currentColor\">x² − 7x + 10 = 0</text><text x=\"160\" y=\"124\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">b = −7 (quem diz 7 errou)</text></svg>"
     },
     {
      "t": "conceito",
      "titulo": "Soma e produto das raízes",
-     "html": "<p>Com a equação arrumada, as duas raízes obedecem a:</p><div class=\"formula\">soma = −b ÷ a | produto = c ÷ a</div><p>Com a = 1 é só ler: a soma é o <b>b com sinal trocado</b>; o produto é o <b>c</b>. Se a ≠ 1, divida a equação toda por a antes.</p><table><thead><tr><th>produto</th><th>raízes</th></tr></thead><tbody><tr><td>positivo</td><td>mesmo sinal: o sinal da soma</td></tr><tr><td>negativo</td><td>sinais contrários</td></tr></tbody></table><p>Comece pelo produto: liste os pares que multiplicam c e veja qual deles dá a soma.</p>"
+     "html": "<p>Com a equação arrumada, as duas raízes obedecem a:</p><div class=\"formula\">soma = −b ÷ a | produto = c ÷ a</div><p>Com a = 1 é só ler: a soma é o <b>b com sinal trocado</b>; o produto é o <b>c</b>. Se a ≠ 1, divida a equação toda por a antes.</p><table><thead><tr><th>produto</th><th>raízes</th></tr></thead><tbody><tr><td>positivo</td><td>mesmo sinal: o sinal da soma</td></tr><tr><td>negativo</td><td>sinais contrários</td></tr></tbody></table><p>Comece pelo produto: liste os pares que multiplicam c e veja qual deles dá a soma.</p>",
+     "pontos": [
+      "Soma = <b>−b ÷ a</b>; produto = <b>c ÷ a</b>",
+      "a = 1: soma é o b com sinal trocado; produto é o c",
+      "a ≠ 1: divida a equação toda por a antes",
+      "Produto negativo → sinais contrários; positivo → sinal da soma"
+     ]
     },
     {
      "t": "exemplo",
@@ -216,12 +274,18 @@
       "Dois números que multiplicam 72 e ficam a 1 de distância: 8 e 9. Para a soma dar −1, o maior fica negativo: <b>8 e −9</b>.",
       "Número natural não é negativo: descarte −9. Fica <b>x = 8</b>."
      ],
-     "resposta": "<b>8</b>. Checagem: 8 + 64 = 72. Atalho: x² + x é o mesmo que x · (x + 1), dois consecutivos com produto 72, ou seja, 8 × 9."
+     "resposta": "<b>8</b>. Checagem: 8 + 64 = 72. Atalho: x² + x é o mesmo que x · (x + 1), dois consecutivos com produto 72, ou seja, 8 × 9.",
+     "fig": "<svg viewBox=\"0 0 320 110\"><line x1=\"20\" y1=\"50\" x2=\"300\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"50\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"32\" y1=\"42\" x2=\"48\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"32\" y1=\"58\" x2=\"48\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"167\" y1=\"44\" x2=\"167\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"280\" cy=\"50\" r=\"6\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"40\" y=\"74\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">−9</text><text x=\"167\" y=\"74\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">0</text><text x=\"280\" y=\"74\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">8</text><text x=\"48\" y=\"30\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">descartada</text><text x=\"280\" y=\"30\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">x = 8</text><text x=\"160\" y=\"100\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">8 + 64 = 72</text></svg>"
     },
     {
      "t": "conceito",
      "titulo": "Calçada em volta: some 2x",
-     "html": "<p>Um piso de <b>6 m por 4 m</b> ganha em volta uma calçada de largura <b>x</b>. Quanto mede o conjunto?</p><svg viewBox=\"0 0 320 145\"><rect x=\"60\" y=\"24\" width=\"200\" height=\"110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"90\" y=\"54\" width=\"140\" height=\"50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"16\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">6 + 2x</text><text x=\"266\" y=\"83\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">4 + 2x</text><text x=\"160\" y=\"83\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">piso: 6 m por 4 m</text><text x=\"75\" y=\"83\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">x</text><text x=\"245\" y=\"83\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">x</text><text x=\"160\" y=\"44\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">x</text><text x=\"160\" y=\"124\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">x</text></svg><p>A calçada aparece <b>dos dois lados</b> de cada dimensão:</p><div class=\"formula\">área total = (6 + 2x) · (4 + 2x)</div><div class=\"callout\">Pegadinha real da VUNESP: em faixa que contorna o retângulo inteiro, só acertava quem somava <b>duas vezes</b> a largura (+ 2x em cada dimensão). Se a faixa ocupa só um lado de cada dimensão, aí é + x.</div>"
+     "html": "<p>Um piso de <b>6 m por 4 m</b> ganha em volta uma calçada de largura <b>x</b>. Quanto mede o conjunto?</p><svg viewBox=\"0 0 320 145\"><rect x=\"60\" y=\"24\" width=\"200\" height=\"110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"90\" y=\"54\" width=\"140\" height=\"50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"16\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">6 + 2x</text><text x=\"266\" y=\"83\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">4 + 2x</text><text x=\"160\" y=\"83\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">piso: 6 m por 4 m</text><text x=\"75\" y=\"83\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">x</text><text x=\"245\" y=\"83\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">x</text><text x=\"160\" y=\"44\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">x</text><text x=\"160\" y=\"124\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">x</text></svg><p>A calçada aparece <b>dos dois lados</b> de cada dimensão:</p><div class=\"formula\">área total = (6 + 2x) · (4 + 2x)</div><div class=\"callout\">Pegadinha real da VUNESP: em faixa que contorna o retângulo inteiro, só acertava quem somava <b>duas vezes</b> a largura (+ 2x em cada dimensão). Se a faixa ocupa só um lado de cada dimensão, aí é + x.</div>",
+     "pontos": [
+      "Faixa em volta: cada dimensão ganha <b>+ 2x</b>",
+      "Piso 6 m × 4 m → área (6 + 2x) · (4 + 2x)",
+      "Faixa só num lado de cada dimensão: + x"
+     ]
     },
     {
      "t": "quiz",
@@ -238,7 +302,12 @@
     {
      "t": "dica",
      "titulo": "Atalho: teste as alternativas",
-     "html": "<p>Na prova, a resposta está na folha. Se montar a equação for trabalhoso, <b>teste as alternativas</b> no enunciado.</p><p>Ex.: triângulo retângulo com catetos <b>x</b> e <b>x + 7</b> e hipotenusa <b>x + 8</b>. Alternativas para x: 3, 5 e 8.</p><svg viewBox=\"0 0 320 135\"><polygon points=\"80,108 250,108 80,32\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"80\" y=\"96\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\"/><text x=\"72\" y=\"75\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">x</text><text x=\"165\" y=\"126\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">x + 7</text><text x=\"176\" y=\"62\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">x + 8</text></svg><ul><li>x = 3 → lados 3, 10 e 11: 9 + 100 = 109, mas 11² = 121. Não serve.</li><li>x = 5 → lados 5, 12 e 13: 25 + 144 = 169 = 13². <b>Fechou.</b></li></ul><p>Funciona em Pitágoras com x, em calçada e em despesa dividida. Pitágoras: cateto² + cateto² = hipotenusa².</p>"
+     "html": "<p>Na prova, a resposta está na folha. Se montar a equação for trabalhoso, <b>teste as alternativas</b> no enunciado.</p><p>Ex.: triângulo retângulo com catetos <b>x</b> e <b>x + 7</b> e hipotenusa <b>x + 8</b>. Alternativas para x: 3, 5 e 8.</p><svg viewBox=\"0 0 320 135\"><polygon points=\"80,108 250,108 80,32\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"80\" y=\"96\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\"/><text x=\"72\" y=\"75\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">x</text><text x=\"165\" y=\"126\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">x + 7</text><text x=\"176\" y=\"62\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">x + 8</text></svg><ul><li>x = 3 → lados 3, 10 e 11: 9 + 100 = 109, mas 11² = 121. Não serve.</li><li>x = 5 → lados 5, 12 e 13: 25 + 144 = 169 = 13². <b>Fechou.</b></li></ul><p>Funciona em Pitágoras com x, em calçada e em despesa dividida. Pitágoras: cateto² + cateto² = hipotenusa².</p>",
+     "pontos": [
+      "Resposta está na folha: <b>teste as alternativas</b>",
+      "Pitágoras: cateto² + cateto² = hipotenusa²",
+      "x = 5 → 5, 12 e 13: 25 + 144 = 169 = 13²"
+     ]
     }
    ]
   },
@@ -250,7 +319,14 @@
     {
      "t": "conceito",
      "titulo": "Cortou o x? Perdeu uma raiz",
-     "html": "<p><b>x² = 5x</b>. Quem \"corta\" o x dos dois lados acha só x = 5 e perde a raiz <b>x = 0</b>.</p><p><b>Incompleta</b>: falta o termo em x ou o número sozinho. Sai sem fórmula:</p><table><thead><tr><th>forma</th><th>como resolver</th><th>raízes</th></tr></thead><tbody><tr><td>ax² + bx = 0</td><td>x em evidência: x · (ax + b) = 0</td><td>0 e −b/a</td></tr><tr><td>ax² + c = 0</td><td>isole x² = −c/a e tire a raiz</td><td>duas opostas (±) se −c/a > 0; nenhuma real se −c/a < 0</td></tr></tbody></table><p>Ex.: x² − 5x = 0 → x · (x − 5) = 0 → x = 0 ou x = 5.</p>"
+     "html": "<p><b>x² = 5x</b>. Quem \"corta\" o x dos dois lados acha só x = 5 e perde a raiz <b>x = 0</b>.</p><p><b>Incompleta</b>: falta o termo em x ou o número sozinho. Sai sem fórmula:</p><table><thead><tr><th>forma</th><th>como resolver</th><th>raízes</th></tr></thead><tbody><tr><td>ax² + bx = 0</td><td>x em evidência: x · (ax + b) = 0</td><td>0 e −b/a</td></tr><tr><td>ax² + c = 0</td><td>isole x² = −c/a e tire a raiz</td><td>duas opostas (±) se −c/a > 0; nenhuma real se −c/a < 0</td></tr></tbody></table><p>Ex.: x² − 5x = 0 → x · (x − 5) = 0 → x = 0 ou x = 5.</p>",
+     "pontos": [
+      "Nunca corte o x: perde a raiz <b>0</b>",
+      "ax² + bx = 0 → x em evidência: raízes 0 e −b/a",
+      "ax² + c = 0 → x² = −c/a: ± ou nenhuma real",
+      "x² − 5x = 0 → x = 0 ou x = 5"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 140\"><text x=\"160\" y=\"28\" text-anchor=\"middle\" font-size=\"15\" fill=\"currentColor\">x · (x − 5) = 0</text><path d=\"M140 38 L84 70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"80,72 90,71 86,64\" fill=\"currentColor\" stroke=\"currentColor\"/><path d=\"M180 38 L236 70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"240,72 230,71 234,64\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"40\" y=\"76\" width=\"80\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"200\" y=\"76\" width=\"80\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"80\" y=\"95\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">x = 0</text><text x=\"240\" y=\"95\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">x = 5</text><text x=\"80\" y=\"120\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">cortou o x?</text><text x=\"80\" y=\"135\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">perde esta raiz</text></svg>"
     },
     {
      "t": "exemplo",
@@ -262,7 +338,8 @@
       "Que números ao quadrado dão 25? <b>5 e −5</b>, pois (−5) × (−5) também é 25.",
       "Lado é medida: descarte −5. Fica <b>x = 5</b>."
      ],
-     "resposta": "<b>5 m</b>. Checagem: 5 × 5 = 25 m² por sala; 3 × 25 = 75 m²."
+     "resposta": "<b>5 m</b>. Checagem: 5 × 5 = 25 m² por sala; 3 × 25 = 75 m².",
+     "fig": "<svg viewBox=\"0 0 320 125\"><rect x=\"25\" y=\"20\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"125\" y=\"20\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"225\" y=\"20\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"60\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">25 m²</text><text x=\"160\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">25 m²</text><text x=\"260\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">25 m²</text><text x=\"60\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">5</text><text x=\"19\" y=\"60\" text-anchor=\"end\" font-size=\"12\" fill=\"currentColor\">5</text><text x=\"160\" y=\"114\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">3 × 25 = 75 m²</text></svg>"
     },
     {
      "t": "quiz",
@@ -279,7 +356,13 @@
     {
      "t": "conceito",
      "titulo": "Bhaskara: o plano B que nunca falha",
-     "html": "<p>Não achou o par de cabeça? A fórmula resolve <b>qualquer</b> equação arrumada como ax² + bx + c = 0. São dois passos:</p><div class=\"formula\">Δ = b² − 4·a·c</div><div class=\"formula\">x = (−b ± √Δ) ÷ (2·a)</div><p>O <b>Δ</b> (delta, o discriminante) avisa quantas raízes reais existem:</p><table><thead><tr><th>Δ</th><th>raízes reais</th></tr></thead><tbody><tr><td>positivo</td><td>duas diferentes</td></tr><tr><td>zero</td><td>duas iguais (um valor só)</td></tr><tr><td>negativo</td><td>nenhuma</td></tr></tbody></table>"
+     "html": "<p>Não achou o par de cabeça? A fórmula resolve <b>qualquer</b> equação arrumada como ax² + bx + c = 0. São dois passos:</p><div class=\"formula\">Δ = b² − 4·a·c</div><div class=\"formula\">x = (−b ± √Δ) ÷ (2·a)</div><p>O <b>Δ</b> (delta, o discriminante) avisa quantas raízes reais existem:</p><table><thead><tr><th>Δ</th><th>raízes reais</th></tr></thead><tbody><tr><td>positivo</td><td>duas diferentes</td></tr><tr><td>zero</td><td>duas iguais (um valor só)</td></tr><tr><td>negativo</td><td>nenhuma</td></tr></tbody></table>",
+     "pontos": [
+      "Δ = <b>b² − 4ac</b>",
+      "x = (−b ± √Δ) ÷ (2a)",
+      "Δ > 0: duas diferentes; Δ = 0: iguais; Δ < 0: nenhuma"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 125\"><text x=\"160\" y=\"16\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">raízes reais conforme o Δ</text><path d=\"M20 50 L298 50 M290 44 L298 50 L290 56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"50\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"80\" y=\"40\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">Δ &lt; 0</text><text x=\"160\" y=\"36\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">Δ = 0</text><text x=\"245\" y=\"40\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">Δ &gt; 0</text><text x=\"80\" y=\"76\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">nenhuma</text><text x=\"160\" y=\"76\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">duas</text><text x=\"160\" y=\"92\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">iguais</text><text x=\"245\" y=\"76\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">duas</text><text x=\"245\" y=\"92\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">diferentes</text></svg>"
     },
     {
      "t": "exemplo",
@@ -293,7 +376,8 @@
       "Com o sinal de mais: (7 + 5) ÷ 4 = 12 ÷ 4 = <b>3</b>.",
       "Com o sinal de menos: (7 − 5) ÷ 4 = 2 ÷ 4 = <b>1/2</b>."
      ],
-     "resposta": "<b>x = 3 ou x = 1/2</b>. Checagem com x = 3: 2 × 9 − 7 × 3 + 3 = 18 − 21 + 3 = 0. Com raiz fracionária o par é difícil de adivinhar: aí Bhaskara compensa."
+     "resposta": "<b>x = 3 ou x = 1/2</b>. Checagem com x = 3: 2 × 9 − 7 × 3 + 3 = 18 − 21 + 3 = 0. Com raiz fracionária o par é difícil de adivinhar: aí Bhaskara compensa.",
+     "fig": "<svg viewBox=\"0 0 320 160\"><text x=\"160\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">Δ = 49 − 24 = 25</text><text x=\"160\" y=\"52\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">√25 = 5</text><text x=\"160\" y=\"82\" text-anchor=\"middle\" font-size=\"15\" fill=\"currentColor\">x = (7 ± 5) ÷ 4</text><path d=\"M145 92 L94 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"90,122 100,121 96,114\" fill=\"currentColor\" stroke=\"currentColor\"/><path d=\"M175 92 L226 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"230,122 220,121 224,114\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"85\" y=\"142\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">(7 + 5) ÷ 4 = 3</text><text x=\"235\" y=\"142\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">(7 − 5) ÷ 4 = 1/2</text></svg>"
     },
     {
      "t": "quiz",
@@ -318,12 +402,19 @@
       "Dois números com diferença 2 e produto 120: 10 × 12. O maior é x: <b>12 amigos</b> no início.",
       "Foram 12 − 2 = 10 amigos. Cada um pagou 600 ÷ 10 = <b>60</b>."
      ],
-     "resposta": "<b>60 reais</b>. Checagem: com 12 amigos, cada um pagaria 600 ÷ 12 = 50; com 10, paga 60; a diferença é 10. Na prova, testar as alternativas costuma ser mais rápido que montar essa equação."
+     "resposta": "<b>60 reais</b>. Checagem: com 12 amigos, cada um pagaria 600 ÷ 12 = 50; com 10, paga 60; a diferença é 10. Na prova, testar as alternativas costuma ser mais rápido que montar essa equação.",
+     "fig": "<svg viewBox=\"0 0 320 135\"><rect x=\"10\" y=\"15\" width=\"300\" height=\"36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"10\" y=\"65\" width=\"300\" height=\"36\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"38\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">antes: 12 amigos × 50 = 600</text><text x=\"160\" y=\"88\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">foram: 10 amigos × 60 = 600</text><text x=\"160\" y=\"124\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">diferença: 10 reais a mais</text></svg>"
     },
     {
      "t": "dica",
      "titulo": "O que decorar",
-     "html": "<ul><li><b>Arrume</b>: tudo de um lado, zero do outro.</li><li><b>Fatore</b>: x · (x + k) = N → dois números em volta da raiz de N.</li><li><b>Cada um com cada outro</b>: n · (n − 1).</li><li><b>Soma</b> = −b ÷ a; <b>produto</b> = c ÷ a.</li><li><b>Incompleta</b>: sem número → x em evidência (raiz 0); sem x → isole x² (±).</li><li><b>Bhaskara</b>: Δ = b² − 4ac; x = (−b ± √Δ) ÷ (2a).</li><li><b>Faixa em volta</b>: + 2x em cada dimensão.</li></ul><div class=\"callout\"><b>Roteiro de prova em 4 verbos:</b> arrumar, fatorar, descartar a raiz que não serve, reler o que foi pedido.</div>"
+     "html": "<ul><li><b>Arrume</b>: tudo de um lado, zero do outro.</li><li><b>Fatore</b>: x · (x + k) = N → dois números em volta da raiz de N.</li><li><b>Cada um com cada outro</b>: n · (n − 1).</li><li><b>Soma</b> = −b ÷ a; <b>produto</b> = c ÷ a.</li><li><b>Incompleta</b>: sem número → x em evidência (raiz 0); sem x → isole x² (±).</li><li><b>Bhaskara</b>: Δ = b² − 4ac; x = (−b ± √Δ) ÷ (2a).</li><li><b>Faixa em volta</b>: + 2x em cada dimensão.</li></ul><div class=\"callout\"><b>Roteiro de prova em 4 verbos:</b> arrumar, fatorar, descartar a raiz que não serve, reler o que foi pedido.</div>",
+     "pontos": [
+      "Roteiro: arrumar, fatorar, descartar, reler o pedido",
+      "Soma = −b ÷ a; produto = c ÷ a",
+      "Cada um com cada outro: n · (n − 1)",
+      "Faixa em volta: + 2x em cada dimensão"
+     ]
     }
    ]
   }
@@ -1041,5 +1132,54 @@
    "correta": 2,
    "explicacao": "1) Com n secretarias, cada uma envia n − 1 relatórios: total n(n − 1) = 240 (aqui o envio tem sentido, então A para B e B para A contam separado). 2) Dois consecutivos de produto 240: 16 × 15. Logo n = 16. 3) Com 2 a mais, n = 18: 18 × 17 = 306 relatórios. 4) A mais: 306 − 240 = 66. Erros que levam aos distratores: 306 é o novo total, não o acréscimo pedido; 272 é 17 × 16, de quem soma só 1 secretaria; 32 é 272 − 240, o acréscimo com 1 secretaria a mais; 34 conta só os relatórios enviados pelas 2 novas secretarias (2 × 17), esquecendo os que as antigas passam a enviar a elas. Conferência pelo raciocínio direto: as 2 novas enviam 17 cada (34) e as 16 antigas enviam 2 a mais cada (32); 34 + 32 = 66."
   }
- ]
+ ],
+ "mapa": {
+  "centro": "Equações do 2º grau",
+  "ramos": [
+   {
+    "titulo": "Arrumar e ler a, b, c",
+    "itens": [
+     "ax² + bx + c = 0, com a ≠ 0",
+     "x² + 10 = 7x → x² − 7x + 10 = 0: b = −7",
+     "O sinal faz parte do coeficiente"
+    ]
+   },
+   {
+    "titulo": "Fatorar de cabeça",
+    "itens": [
+     "x · (x + k) = N: diferença k, produto N",
+     "Par em volta da raiz de N: 180 → 12 × 15",
+     "Cada um com cada outro: n · (n − 1), consecutivos",
+     "Aperto de mão: n · (n − 1) ÷ 2"
+    ]
+   },
+   {
+    "titulo": "Soma e produto",
+    "itens": [
+     "Soma = −b/a; produto = c/a",
+     "a = 1: soma é o b com sinal trocado",
+     "Produto negativo: raízes de sinais contrários",
+     "a ≠ 1: divida tudo por a antes"
+    ]
+   },
+   {
+    "titulo": "Incompletas e Bhaskara",
+    "itens": [
+     "ax² + bx = 0: raízes 0 e −b/a (não corte o x)",
+     "ax² + c = 0: x² = −c/a; negativo → sem raiz real",
+     "Δ = b² − 4ac; x = (−b ± √Δ) ÷ (2a)",
+     "Δ > 0 duas; Δ = 0 iguais; Δ < 0 nenhuma"
+    ]
+   },
+   {
+    "titulo": "Pegadinhas da VUNESP",
+    "itens": [
+     "Raiz negativa não serve para medida ou quantidade",
+     "Duas positivas: uma frase do enunciado decide",
+     "Faixa em volta: + 2x em cada dimensão",
+     "O x não é a resposta: perímetro, total, diferença"
+    ]
+   }
+  ]
+ }
 }

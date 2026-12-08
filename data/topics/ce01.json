@@ -29,7 +29,13 @@
     {
      "t": "conceito",
      "titulo": "45 operários, 1 bebedouro: pode?",
-     "html": "<p>Não pode. A NR-18 dimensiona a área de vivência por <b>grupo de trabalhadores ou fração</b>. Sobrou gente fora do grupo completo? Entra mais uma unidade.</p><table><thead><tr><th>Item</th><th>1 para cada</th><th>NR-18</th></tr></thead><tbody><tr><td>Chuveiro</td><td><b>10</b></td><td>18.5.3</td></tr><tr><td>Conjunto sanitário (lavatório + bacia + mictório)</td><td><b>20</b></td><td>18.5.3</td></tr><tr><td>Bebedouro</td><td><b>25</b></td><td>18.5.6</td></tr></tbody></table><div class=\"callout\"><b>\"Ou fração\"</b> = arredonde sempre para cima. Com 45 trabalhadores, 1 bebedouro atende só 25: são 2.</div>"
+     "html": "<p>Não pode. A NR-18 dimensiona a área de vivência por <b>grupo de trabalhadores ou fração</b>. Sobrou gente fora do grupo completo? Entra mais uma unidade.</p><table><thead><tr><th>Item</th><th>1 para cada</th><th>NR-18</th></tr></thead><tbody><tr><td>Chuveiro</td><td><b>10</b></td><td>18.5.3</td></tr><tr><td>Conjunto sanitário (lavatório + bacia + mictório)</td><td><b>20</b></td><td>18.5.3</td></tr><tr><td>Bebedouro</td><td><b>25</b></td><td>18.5.6</td></tr></tbody></table><div class=\"callout\"><b>\"Ou fração\"</b> = arredonde sempre para cima. Com 45 trabalhadores, 1 bebedouro atende só 25: são 2.</div>",
+     "pontos": [
+      "Chuveiro <b>1/10</b>, sanitário <b>1/20</b>, bebedouro <b>1/25</b>",
+      "\"Ou fração\" = arredonde sempre <b>para cima</b>",
+      "45 trabalhadores: <b>2</b> bebedouros, não 1"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 150\"><text x=\"160\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 unidade para cada N trabalhadores</text><text x=\"4\" y=\"45\" font-size=\"13\" fill=\"currentColor\">Chuveiro</text><rect x=\"76\" y=\"30\" width=\"80\" height=\"20\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"162\" y=\"45\" font-size=\"13\" fill=\"currentColor\">10</text><text x=\"4\" y=\"75\" font-size=\"13\" fill=\"currentColor\">Sanitário</text><rect x=\"76\" y=\"60\" width=\"160\" height=\"20\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"242\" y=\"75\" font-size=\"13\" fill=\"currentColor\">20</text><text x=\"4\" y=\"105\" font-size=\"13\" fill=\"currentColor\">Bebedouro</text><rect x=\"76\" y=\"90\" width=\"200\" height=\"20\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"282\" y=\"105\" font-size=\"13\" fill=\"currentColor\">25</text><text x=\"160\" y=\"138\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">ou fração = arredonde para cima</text></svg>"
     },
     {
      "t": "exemplo",
@@ -40,7 +46,8 @@
       "<b>Chuveiros</b>, 1 para cada 10: 45 ÷ 10 dá 4 grupos e sobram 5 pessoas. Mais um: <b>5 chuveiros</b>.",
       "<b>Bebedouros</b>, 1 para cada 25: 45 ÷ 25 dá 1 grupo e sobram 20 pessoas. Mais um: <b>2 bebedouros</b>."
      ],
-     "resposta": "<b>3 conjuntos sanitários, 5 chuveiros e 2 bebedouros.</b> Checagem: 2 conjuntos atenderiam só 40 pessoas; faltariam 5."
+     "resposta": "<b>3 conjuntos sanitários, 5 chuveiros e 2 bebedouros.</b> Checagem: 2 conjuntos atenderiam só 40 pessoas; faltariam 5.",
+     "fig": "<svg viewBox=\"0 0 320 150\"><text x=\"10\" y=\"14\" font-size=\"12\" fill=\"currentColor\">Sanitário, 1 p/ 20: 3 conjuntos</text><rect x=\"10\" y=\"20\" width=\"270\" height=\"18\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M130 20V38M250 20V38\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><rect x=\"250\" y=\"20\" width=\"30\" height=\"18\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"10\" y=\"56\" font-size=\"12\" fill=\"currentColor\">Chuveiro, 1 p/ 10: 5 chuveiros</text><rect x=\"10\" y=\"62\" width=\"270\" height=\"18\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M70 62V80M130 62V80M190 62V80M250 62V80\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><rect x=\"250\" y=\"62\" width=\"30\" height=\"18\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"10\" y=\"98\" font-size=\"12\" fill=\"currentColor\">Bebedouro, 1 p/ 25: 2 bebedouros</text><rect x=\"10\" y=\"104\" width=\"270\" height=\"18\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M160 104V122\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><rect x=\"160\" y=\"104\" width=\"120\" height=\"18\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"160\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">45 trabalhadores; trecho cheio = fração</text></svg>"
     },
     {
      "t": "quiz",
@@ -57,7 +64,12 @@
     {
      "t": "conceito",
      "titulo": "Até onde o trabalhador pode andar",
-     "html": "<p>A NR-18 também limita o <b>deslocamento</b> a partir do posto de trabalho.</p><svg viewBox=\"0 0 320 112\"><text x=\"4\" y=\"14\" font-size=\"12\" fill=\"currentColor\">Posto de trabalho até o sanitário</text><line x1=\"4\" y1=\"26\" x2=\"304\" y2=\"26\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"/><text x=\"304\" y=\"44\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">máx. 150 m</text><text x=\"4\" y=\"66\" font-size=\"12\" fill=\"currentColor\">Posto de trabalho até a água</text><line x1=\"4\" y1=\"80\" x2=\"204\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"/><line x1=\"204\" y1=\"82\" x2=\"204\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"/><text x=\"204\" y=\"98\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">máx. 100 m na horizontal</text><text x=\"212\" y=\"68\" font-size=\"13\" fill=\"currentColor\">15 m na vertical</text></svg><ul><li><b>Sanitário</b>: no máximo 150 m (item 18.5.5).</li><li><b>Água</b>: no máximo 100 m no plano horizontal e 15 m no vertical (item 18.5.6.1).</li></ul><p>Não dá para pôr bebedouro nesse limite? A empresa leva água potável ao posto em recipiente portátil hermético (item 18.5.6.2).</p>"
+     "html": "<p>A NR-18 também limita o <b>deslocamento</b> a partir do posto de trabalho.</p><svg viewBox=\"0 0 320 112\"><text x=\"4\" y=\"14\" font-size=\"12\" fill=\"currentColor\">Posto de trabalho até o sanitário</text><line x1=\"4\" y1=\"26\" x2=\"304\" y2=\"26\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"/><text x=\"304\" y=\"44\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">máx. 150 m</text><text x=\"4\" y=\"66\" font-size=\"12\" fill=\"currentColor\">Posto de trabalho até a água</text><line x1=\"4\" y1=\"80\" x2=\"204\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"/><line x1=\"204\" y1=\"82\" x2=\"204\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"/><text x=\"204\" y=\"98\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">máx. 100 m na horizontal</text><text x=\"212\" y=\"68\" font-size=\"13\" fill=\"currentColor\">15 m na vertical</text></svg><ul><li><b>Sanitário</b>: no máximo 150 m (item 18.5.5).</li><li><b>Água</b>: no máximo 100 m no plano horizontal e 15 m no vertical (item 18.5.6.1).</li></ul><p>Não dá para pôr bebedouro nesse limite? A empresa leva água potável ao posto em recipiente portátil hermético (item 18.5.6.2).</p>",
+     "pontos": [
+      "Sanitário: no máximo <b>150 m</b> do posto",
+      "Água: máx. <b>100 m</b> na horizontal e <b>15 m</b> na vertical",
+      "Sem bebedouro no limite: recipiente portátil hermético"
+     ]
     },
     {
      "t": "quiz",
@@ -74,7 +86,14 @@
     {
      "t": "conceito",
      "titulo": "Frente de trabalho não é canteiro",
-     "html": "<p><b>Canteiro</b>: área de trabalho <b>fixa</b> e temporária. <b>Frente de trabalho</b>: área <b>móvel</b> e temporária, como a equipe de recapeamento que avança pela rua.</p><table><thead><tr><th></th><th>Canteiro (18.5.3)</th><th>Frente (18.5.7)</th></tr></thead><tbody><tr><td>Sanitário</td><td>lavatório + bacia + mictório, 1 para 20</td><td>bacia + lavatório, 1 para 20; pode ser banheiro químico</td></tr><tr><td>Chuveiro</td><td>1 para 10</td><td>não consta do item</td></tr><tr><td>Refeição</td><td>local para refeição</td><td>local protegido das intempéries</td></tr></tbody></table><p>Na frente, vale convênio formal com estabelecimento próximo (18.5.7.1).</p>"
+     "html": "<p><b>Canteiro</b>: área de trabalho <b>fixa</b> e temporária. <b>Frente de trabalho</b>: área <b>móvel</b> e temporária, como a equipe de recapeamento que avança pela rua.</p><table><thead><tr><th></th><th>Canteiro (18.5.3)</th><th>Frente (18.5.7)</th></tr></thead><tbody><tr><td>Sanitário</td><td>lavatório + bacia + mictório, 1 para 20</td><td>bacia + lavatório, 1 para 20; pode ser banheiro químico</td></tr><tr><td>Chuveiro</td><td>1 para 10</td><td>não consta do item</td></tr><tr><td>Refeição</td><td>local para refeição</td><td>local protegido das intempéries</td></tr></tbody></table><p>Na frente, vale convênio formal com estabelecimento próximo (18.5.7.1).</p>",
+     "pontos": [
+      "Canteiro = <b>fixo</b>; frente = <b>móvel</b>; ambos temporários",
+      "Frente: bacia + lavatório <b>1 p/ 20</b>; banheiro químico vale",
+      "Frente: refeição em local protegido das intempéries",
+      "Frente admite convênio com estabelecimento próximo"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 140\"><rect x=\"20\" y=\"30\" width=\"110\" height=\"60\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"75\" y=\"64\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">CANTEIRO</text><text x=\"75\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">fixo e temporário</text><text x=\"75\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">sanitário + chuveiro</text><line x1=\"180\" y1=\"90\" x2=\"310\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"190\" y=\"60\" width=\"50\" height=\"30\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M248 75H284\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"284,69 296,75 284,81\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\"/><text x=\"245\" y=\"44\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">FRENTE</text><text x=\"245\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">móvel e temporária</text><text x=\"245\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">banheiro químico vale</text></svg>"
     },
     {
      "t": "quiz",
@@ -91,7 +110,12 @@
     {
      "t": "dica",
      "titulo": "Como a VUNESP cobra",
-     "html": "<p>Molde: <i>\"Segundo a NR-18, ... deve ser, no máximo (ou no mínimo), de\"</i>. Um número por questão, e os distratores são vizinhos da própria norma.</p><ul><li><b>Três B em ordem crescente</b>: <b>B</b>anho 10, <b>B</b>anheiro 20, <b>B</b>ebedouro 25.</li><li><b>Distâncias</b>: 150 m até o sanitário; 100 m e 15 m até a água.</li><li><b>Mínimo × máximo</b>: quantidade de aparelhos é mínima; deslocamento é máximo.</li></ul><div class=\"callout\">Já caiu: bebedouros para N trabalhadores, os 150 m até o sanitário e o grupo de 20 por sanitário na frente de trabalho.</div>"
+     "html": "<p>Molde: <i>\"Segundo a NR-18, ... deve ser, no máximo (ou no mínimo), de\"</i>. Um número por questão, e os distratores são vizinhos da própria norma.</p><ul><li><b>Três B em ordem crescente</b>: <b>B</b>anho 10, <b>B</b>anheiro 20, <b>B</b>ebedouro 25.</li><li><b>Distâncias</b>: 150 m até o sanitário; 100 m e 15 m até a água.</li><li><b>Mínimo × máximo</b>: quantidade de aparelhos é mínima; deslocamento é máximo.</li></ul><div class=\"callout\">Já caiu: bebedouros para N trabalhadores, os 150 m até o sanitário e o grupo de 20 por sanitário na frente de trabalho.</div>",
+     "pontos": [
+      "<b>B</b>anho 10, <b>B</b>anheiro 20, <b>B</b>ebedouro 25",
+      "<b>150 m</b> até o sanitário; <b>100 m</b> e <b>15 m</b> até a água",
+      "Aparelhos: <b>mínimo</b>; deslocamento: <b>máximo</b>"
+     ]
     }
    ]
   },
@@ -103,7 +127,12 @@
     {
      "t": "conceito",
      "titulo": "Tapume: 2 m ou 2,20 m?",
-     "html": "<p>Quem estudou por apostila antiga marca 2,20 m e erra. Na NR-18 vigente (item 18.16.18), o tapume é obrigatório em toda atividade da construção, com <b>altura mínima de 2 m</b>, para impedir o acesso de pessoas estranhas.</p><svg viewBox=\"0 0 320 120\"><line x1=\"10\" y1=\"96\" x2=\"310\" y2=\"96\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"30\" y=\"36\" width=\"200\" height=\"60\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"70\" y1=\"36\" x2=\"70\" y2=\"96\" stroke=\"currentColor\" fill=\"none\"/><line x1=\"110\" y1=\"36\" x2=\"110\" y2=\"96\" stroke=\"currentColor\" fill=\"none\"/><line x1=\"150\" y1=\"36\" x2=\"150\" y2=\"96\" stroke=\"currentColor\" fill=\"none\"/><line x1=\"190\" y1=\"36\" x2=\"190\" y2=\"96\" stroke=\"currentColor\" fill=\"none\"/><line x1=\"246\" y1=\"36\" x2=\"246\" y2=\"96\" stroke=\"currentColor\" fill=\"none\"/><line x1=\"240\" y1=\"36\" x2=\"252\" y2=\"36\" stroke=\"currentColor\" fill=\"none\"/><line x1=\"240\" y1=\"96\" x2=\"252\" y2=\"96\" stroke=\"currentColor\" fill=\"none\"/><text x=\"256\" y=\"70\" font-size=\"13\" fill=\"currentColor\">mín. 2 m</text><text x=\"130\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">tapume</text><text x=\"130\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">comprimento da frente</text></svg><table><thead><tr><th></th><th>Redação antiga</th><th>Vigente</th></tr></thead><tbody><tr><td>Altura mínima do tapume</td><td>2,20 m</td><td><b>2 m</b></td></tr></tbody></table>"
+     "html": "<p>Quem estudou por apostila antiga marca 2,20 m e erra. Na NR-18 vigente (item 18.16.18), o tapume é obrigatório em toda atividade da construção, com <b>altura mínima de 2 m</b>, para impedir o acesso de pessoas estranhas.</p><svg viewBox=\"0 0 320 120\"><line x1=\"10\" y1=\"96\" x2=\"310\" y2=\"96\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"30\" y=\"36\" width=\"200\" height=\"60\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"70\" y1=\"36\" x2=\"70\" y2=\"96\" stroke=\"currentColor\" fill=\"none\"/><line x1=\"110\" y1=\"36\" x2=\"110\" y2=\"96\" stroke=\"currentColor\" fill=\"none\"/><line x1=\"150\" y1=\"36\" x2=\"150\" y2=\"96\" stroke=\"currentColor\" fill=\"none\"/><line x1=\"190\" y1=\"36\" x2=\"190\" y2=\"96\" stroke=\"currentColor\" fill=\"none\"/><line x1=\"246\" y1=\"36\" x2=\"246\" y2=\"96\" stroke=\"currentColor\" fill=\"none\"/><line x1=\"240\" y1=\"36\" x2=\"252\" y2=\"36\" stroke=\"currentColor\" fill=\"none\"/><line x1=\"240\" y1=\"96\" x2=\"252\" y2=\"96\" stroke=\"currentColor\" fill=\"none\"/><text x=\"256\" y=\"70\" font-size=\"13\" fill=\"currentColor\">mín. 2 m</text><text x=\"130\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">tapume</text><text x=\"130\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">comprimento da frente</text></svg><table><thead><tr><th></th><th>Redação antiga</th><th>Vigente</th></tr></thead><tbody><tr><td>Altura mínima do tapume</td><td>2,20 m</td><td><b>2 m</b></td></tr></tbody></table>",
+     "pontos": [
+      "Tapume: obrigatório, mínimo <b>2 m</b> (NR-18 vigente)",
+      "2,20 m é da redação antiga: distrator",
+      "Serve para impedir o acesso de pessoas estranhas"
+     ]
     },
     {
      "t": "exemplo",
@@ -114,7 +143,8 @@
       "Comprimento a fechar: a frente do terreno, <b>35 m</b>.",
       "Área = comprimento × altura = 35 × 2 = <b>70 m²</b>."
      ],
-     "resposta": "<b>70 m²</b>. Quem usa a altura antiga de 2,20 m chega a 77 m², que costuma estar entre as alternativas."
+     "resposta": "<b>70 m²</b>. Quem usa a altura antiga de 2,20 m chega a 77 m², que costuma estar entre as alternativas.",
+     "fig": "<svg viewBox=\"0 0 320 120\"><text x=\"160\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">tapume na altura mínima</text><rect x=\"20\" y=\"40\" width=\"262.5\" height=\"15\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"288\" y=\"52\" font-size=\"13\" fill=\"currentColor\">2 m</text><path d=\"M20 64V72M282.5 64V72M20 68H282.5\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"151\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">35 m de frente</text><text x=\"160\" y=\"110\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">Área = 35 × 2 = 70 m²</text></svg>"
     },
     {
      "t": "quiz",
@@ -131,7 +161,12 @@
     {
      "t": "conceito",
      "titulo": "Galeria sobre o passeio",
-     "html": "<p>Obra <b>no alinhamento do logradouro</b> com <b>mais de 2 pavimentos</b> a partir do nível do meio-fio: galeria sobre o passeio ou outra proteção para pedestres e trabalhadores, conforme projeto de profissional legalmente habilitado (NR-18, item 18.16.19).</p><svg viewBox=\"0 0 320 150\"><rect x=\"20\" y=\"12\" width=\"90\" height=\"108\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"20\" y1=\"48\" x2=\"110\" y2=\"48\" stroke=\"currentColor\" fill=\"none\"/><line x1=\"20\" y1=\"84\" x2=\"110\" y2=\"84\" stroke=\"currentColor\" fill=\"none\"/><text x=\"65\" y=\"36\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">obra</text><line x1=\"0\" y1=\"120\" x2=\"200\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"200,120 200,128 320,128\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"110\" y1=\"84\" x2=\"190\" y2=\"84\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"/><line x1=\"190\" y1=\"84\" x2=\"190\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"190\" y1=\"84\" x2=\"204\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"150\" cy=\"98\" r=\"4\" stroke=\"currentColor\" fill=\"currentColor\"/><line x1=\"150\" y1=\"102\" x2=\"150\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"150\" y=\"76\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">galeria</text><text x=\"150\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">passeio</text><text x=\"262\" y=\"144\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">rua</text><text x=\"118\" y=\"26\" font-size=\"12\" fill=\"currentColor\">mais de 2 pavimentos,</text><text x=\"118\" y=\"42\" font-size=\"12\" fill=\"currentColor\">no alinhamento</text></svg><div class=\"callout\">A redação antiga fixava altura interna livre de 3,00 m. O texto vigente <b>não traz esse número</b>. Serviço sobre o passeio segue o código de obras municipal e a legislação de trânsito (item 18.16.20).</div>"
+     "html": "<p>Obra <b>no alinhamento do logradouro</b> com <b>mais de 2 pavimentos</b> a partir do nível do meio-fio: galeria sobre o passeio ou outra proteção para pedestres e trabalhadores, conforme projeto de profissional legalmente habilitado (NR-18, item 18.16.19).</p><svg viewBox=\"0 0 320 150\"><rect x=\"20\" y=\"12\" width=\"90\" height=\"108\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"20\" y1=\"48\" x2=\"110\" y2=\"48\" stroke=\"currentColor\" fill=\"none\"/><line x1=\"20\" y1=\"84\" x2=\"110\" y2=\"84\" stroke=\"currentColor\" fill=\"none\"/><text x=\"65\" y=\"36\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">obra</text><line x1=\"0\" y1=\"120\" x2=\"200\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"200,120 200,128 320,128\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"110\" y1=\"84\" x2=\"190\" y2=\"84\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"/><line x1=\"190\" y1=\"84\" x2=\"190\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"190\" y1=\"84\" x2=\"204\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"150\" cy=\"98\" r=\"4\" stroke=\"currentColor\" fill=\"currentColor\"/><line x1=\"150\" y1=\"102\" x2=\"150\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"150\" y=\"76\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">galeria</text><text x=\"150\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">passeio</text><text x=\"262\" y=\"144\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">rua</text><text x=\"118\" y=\"26\" font-size=\"12\" fill=\"currentColor\">mais de 2 pavimentos,</text><text x=\"118\" y=\"42\" font-size=\"12\" fill=\"currentColor\">no alinhamento</text></svg><div class=\"callout\">A redação antiga fixava altura interna livre de 3,00 m. O texto vigente <b>não traz esse número</b>. Serviço sobre o passeio segue o código de obras municipal e a legislação de trânsito (item 18.16.20).</div>",
+     "pontos": [
+      "Galeria: obra no alinhamento com <b>mais de 2 pavimentos</b>",
+      "Pavimentos contados a partir do nível do meio-fio",
+      "Altura de 3,00 m é da redação antiga: não vale"
+     ]
     },
     {
      "t": "quiz",
@@ -148,7 +183,14 @@
     {
      "t": "conceito",
      "titulo": "O que entra na área de vivência",
-     "html": "<p>NR-18, item 18.5.1: <b>instalação sanitária, vestiário, local para refeição</b> e, se houver trabalhador alojado, <b>alojamento</b>. O detalhe do dimensionamento vem da NR-24.</p><table><thead><tr><th>Alojamento (NR-24, 24.7)</th><th>Valor</th></tr></thead><tbody><tr><td>Trabalhadores por quarto</td><td>máx. <b>8</b></td></tr><tr><td>Área por cama simples</td><td>mín. <b>3,00 m²</b></td></tr><tr><td>Área por beliche</td><td>mín. <b>4,50 m²</b></td></tr><tr><td>Camas na mesma vertical</td><td>máx. 2</td></tr><tr><td>Sanitário com chuveiro</td><td>1 para 10 alojados</td></tr></tbody></table><p>As áreas já incluem circulação e armário.</p>"
+     "html": "<p>NR-18, item 18.5.1: <b>instalação sanitária, vestiário, local para refeição</b> e, se houver trabalhador alojado, <b>alojamento</b>. O detalhe do dimensionamento vem da NR-24.</p><table><thead><tr><th>Alojamento (NR-24, 24.7)</th><th>Valor</th></tr></thead><tbody><tr><td>Trabalhadores por quarto</td><td>máx. <b>8</b></td></tr><tr><td>Área por cama simples</td><td>mín. <b>3,00 m²</b></td></tr><tr><td>Área por beliche</td><td>mín. <b>4,50 m²</b></td></tr><tr><td>Camas na mesma vertical</td><td>máx. 2</td></tr><tr><td>Sanitário com chuveiro</td><td>1 para 10 alojados</td></tr></tbody></table><p>As áreas já incluem circulação e armário.</p>",
+     "pontos": [
+      "Vivência: sanitário, vestiário, refeição (+ alojamento)",
+      "Alojamento: máx. <b>8</b> por quarto, máx. 2 camas na vertical",
+      "<b>3,00 m²</b> por cama simples; <b>4,50 m²</b> por beliche",
+      "Sanitário com chuveiro: 1 para 10 alojados"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 146\"><text x=\"4\" y=\"35\" font-size=\"12\" fill=\"currentColor\">cama simples</text><rect x=\"92\" y=\"20\" width=\"90\" height=\"20\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"188\" y=\"35\" font-size=\"13\" fill=\"currentColor\">3,00 m²</text><text x=\"4\" y=\"69\" font-size=\"12\" fill=\"currentColor\">beliche</text><rect x=\"92\" y=\"54\" width=\"135\" height=\"20\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"233\" y=\"69\" font-size=\"13\" fill=\"currentColor\">4,50 m²</text><text x=\"160\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">máx. 8 por quarto</text><text x=\"160\" y=\"116\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">máx. 2 camas na vertical</text><text x=\"160\" y=\"138\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">áreas incluem circulação e armário</text></svg>"
     },
     {
      "t": "quiz",
@@ -165,7 +207,12 @@
     {
      "t": "dica",
      "titulo": "Olho na versão e na fonte do número",
-     "html": "<ul><li><b>NR-18 vigente</b>: tapume de 2 m. Os 2,20 m do tapume e os 3,00 m da galeria são da redação antiga e seguem aparecendo como distrator.</li><li><b>Lei municipal</b>: se o enunciado citar o código de obras do município, responda com o valor da lei local, não com o da NR-18.</li><li><b>Conta de área</b>: tapume = comprimento × altura mínima. Some todas as testadas antes de multiplicar.</li></ul><div class=\"callout\">Uma questão de tapume e galeria foi anulada em prova de 2024. Sinal de alerta: confira sempre qual norma o enunciado cita.</div>"
+     "html": "<ul><li><b>NR-18 vigente</b>: tapume de 2 m. Os 2,20 m do tapume e os 3,00 m da galeria são da redação antiga e seguem aparecendo como distrator.</li><li><b>Lei municipal</b>: se o enunciado citar o código de obras do município, responda com o valor da lei local, não com o da NR-18.</li><li><b>Conta de área</b>: tapume = comprimento × altura mínima. Some todas as testadas antes de multiplicar.</li></ul><div class=\"callout\">Uma questão de tapume e galeria foi anulada em prova de 2024. Sinal de alerta: confira sempre qual norma o enunciado cita.</div>",
+     "pontos": [
+      "Tapume 2,20 m e galeria 3,00 m: redação antiga",
+      "Enunciado cita lei municipal? Use o valor dela",
+      "Tapume: some as testadas × altura mínima"
+     ]
     }
    ]
   },
@@ -177,12 +224,24 @@
     {
      "t": "conceito",
      "titulo": "A obra que nasceu torta",
-     "html": "<p>Erro de locação não aparece no dia: aparece quando a parede não fecha com o vizinho. <b>Locar</b> é transferir a planta para o terreno: recuos, eixos de pilares, fundações e paredes.</p><svg viewBox=\"0 0 320 170\"><rect x=\"30\" y=\"24\" width=\"260\" height=\"126\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"/><rect x=\"72\" y=\"52\" width=\"176\" height=\"70\" stroke=\"currentColor\" stroke-width=\"1\" fill=\"none\"/><line x1=\"130\" y1=\"24\" x2=\"130\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"1\" fill=\"none\"/><line x1=\"30\" y1=\"86\" x2=\"290\" y2=\"86\" stroke=\"currentColor\" stroke-width=\"1\" fill=\"none\"/><circle cx=\"130\" cy=\"86\" r=\"5\" stroke=\"currentColor\" fill=\"currentColor\"/><circle cx=\"130\" cy=\"24\" r=\"3\" stroke=\"currentColor\" fill=\"currentColor\"/><circle cx=\"130\" cy=\"150\" r=\"3\" stroke=\"currentColor\" fill=\"currentColor\"/><circle cx=\"30\" cy=\"86\" r=\"3\" stroke=\"currentColor\" fill=\"currentColor\"/><circle cx=\"290\" cy=\"86\" r=\"3\" stroke=\"currentColor\" fill=\"currentColor\"/><text x=\"160\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">gabarito (tabeira)</text><text x=\"190\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">futura construção</text><text x=\"140\" y=\"78\" font-size=\"12\" fill=\"currentColor\">centro do pilar</text><text x=\"160\" y=\"166\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">prego + linha em cada eixo</text></svg><table><thead><tr><th>Cavaletes</th><th>Tabeira (tábua corrida)</th></tr></thead><tbody><tr><td>Isolados; obra pequena, poucos elementos; saem do lugar com facilidade</td><td>Gabarito contínuo em volta da obra, nivelado e em esquadro; obra com muitos elementos</td></tr></tbody></table>"
+     "html": "<p>Erro de locação não aparece no dia: aparece quando a parede não fecha com o vizinho. <b>Locar</b> é transferir a planta para o terreno: recuos, eixos de pilares, fundações e paredes.</p><svg viewBox=\"0 0 320 170\"><rect x=\"30\" y=\"24\" width=\"260\" height=\"126\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"/><rect x=\"72\" y=\"52\" width=\"176\" height=\"70\" stroke=\"currentColor\" stroke-width=\"1\" fill=\"none\"/><line x1=\"130\" y1=\"24\" x2=\"130\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"1\" fill=\"none\"/><line x1=\"30\" y1=\"86\" x2=\"290\" y2=\"86\" stroke=\"currentColor\" stroke-width=\"1\" fill=\"none\"/><circle cx=\"130\" cy=\"86\" r=\"5\" stroke=\"currentColor\" fill=\"currentColor\"/><circle cx=\"130\" cy=\"24\" r=\"3\" stroke=\"currentColor\" fill=\"currentColor\"/><circle cx=\"130\" cy=\"150\" r=\"3\" stroke=\"currentColor\" fill=\"currentColor\"/><circle cx=\"30\" cy=\"86\" r=\"3\" stroke=\"currentColor\" fill=\"currentColor\"/><circle cx=\"290\" cy=\"86\" r=\"3\" stroke=\"currentColor\" fill=\"currentColor\"/><text x=\"160\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">gabarito (tabeira)</text><text x=\"190\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">futura construção</text><text x=\"140\" y=\"78\" font-size=\"12\" fill=\"currentColor\">centro do pilar</text><text x=\"160\" y=\"166\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">prego + linha em cada eixo</text></svg><table><thead><tr><th>Cavaletes</th><th>Tabeira (tábua corrida)</th></tr></thead><tbody><tr><td>Isolados; obra pequena, poucos elementos; saem do lugar com facilidade</td><td>Gabarito contínuo em volta da obra, nivelado e em esquadro; obra com muitos elementos</td></tr></tbody></table>",
+     "pontos": [
+      "Locar = transferir a planta para o terreno",
+      "Cavaletes: obra pequena; saem do lugar com facilidade",
+      "Tabeira: gabarito contínuo, para muitos elementos"
+     ]
     },
     {
      "t": "conceito",
      "titulo": "Do gabarito ao piquete",
-     "html": "<ol><li><b>Referências</b>: alinhamento predial e divisas dão a posição; o <b>RN</b> (referência de nível) dá a altura.</li><li><b>Gabarito</b> nivelado e em esquadro, afastado da futura construção para não atrapalhar a escavação.</li><li><b>Eixos</b> marcados com pregos na tábua, medidos com trena metálica.</li><li><b>Duas linhas</b> esticadas: o cruzamento é o centro do pilar ou da estaca.</li><li><b>Prumo</b> desce o ponto até o chão, onde se crava o <b>piquete</b>.</li></ol><div class=\"callout\">Obra grande ou terreno irregular: a locação é feita com instrumentos topográficos, como teodolito e nível ou estação total.</div>"
+     "html": "<ol><li><b>Referências</b>: alinhamento predial e divisas dão a posição; o <b>RN</b> (referência de nível) dá a altura.</li><li><b>Gabarito</b> nivelado e em esquadro, afastado da futura construção para não atrapalhar a escavação.</li><li><b>Eixos</b> marcados com pregos na tábua, medidos com trena metálica.</li><li><b>Duas linhas</b> esticadas: o cruzamento é o centro do pilar ou da estaca.</li><li><b>Prumo</b> desce o ponto até o chão, onde se crava o <b>piquete</b>.</li></ol><div class=\"callout\">Obra grande ou terreno irregular: a locação é feita com instrumentos topográficos, como teodolito e nível ou estação total.</div>",
+     "pontos": [
+      "Posição: alinhamento e divisas; altura: <b>RN</b>",
+      "Gabarito nivelado, em esquadro, afastado da obra",
+      "Cruzamento de duas linhas = centro do pilar ou estaca",
+      "Prumo desce o ponto; no chão crava-se o piquete"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 160\"><line x1=\"10\" y1=\"140\" x2=\"310\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"30\" y1=\"60\" x2=\"30\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"2.5\" fill=\"none\"/><line x1=\"290\" y1=\"60\" x2=\"290\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"2.5\" fill=\"none\"/><line x1=\"30\" y1=\"60\" x2=\"290\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><circle cx=\"30\" cy=\"60\" r=\"3\" stroke=\"currentColor\" fill=\"currentColor\"/><circle cx=\"290\" cy=\"60\" r=\"3\" stroke=\"currentColor\" fill=\"currentColor\"/><line x1=\"160\" y1=\"60\" x2=\"160\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><polygon points=\"154,118 166,118 160,130\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\"/><rect x=\"156\" y=\"134\" width=\"8\" height=\"12\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"30\" y=\"50\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">prego</text><text x=\"110\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">linha esticada</text><text x=\"290\" y=\"50\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">gabarito</text><text x=\"172\" y=\"98\" font-size=\"12\" fill=\"currentColor\">prumo</text><text x=\"172\" y=\"156\" font-size=\"12\" fill=\"currentColor\">piquete</text></svg>"
     },
     {
      "t": "exemplo",
@@ -211,12 +270,25 @@
     {
      "t": "conceito",
      "titulo": "Três tipos de canteiro",
-     "html": "<table><thead><tr><th>Tipo</th><th>Como é</th><th>Onde</th></tr></thead><tbody><tr><td><b>Restrito</b></td><td>obra ocupa todo ou quase todo o terreno</td><td>centros urbanos</td></tr><tr><td><b>Amplo</b></td><td>obra ocupa pequena parte; sobram espaço e acessos</td><td>indústrias, conjuntos habitacionais</td></tr><tr><td><b>Longo e estreito</b></td><td>limitado em uma dimensão; poucos acessos</td><td>rodovias, ferrovias, redes de gás</td></tr></tbody></table><p>Em todos, separe as <b>áreas de vivência</b> das <b>áreas operacionais</b>: escritório, almoxarifado, estoques e centrais de armação, fôrmas e argamassa. O arranjo muda a cada fase da obra e busca o menor transporte de material.</p>"
+     "html": "<table><thead><tr><th>Tipo</th><th>Como é</th><th>Onde</th></tr></thead><tbody><tr><td><b>Restrito</b></td><td>obra ocupa todo ou quase todo o terreno</td><td>centros urbanos</td></tr><tr><td><b>Amplo</b></td><td>obra ocupa pequena parte; sobram espaço e acessos</td><td>indústrias, conjuntos habitacionais</td></tr><tr><td><b>Longo e estreito</b></td><td>limitado em uma dimensão; poucos acessos</td><td>rodovias, ferrovias, redes de gás</td></tr></tbody></table><p>Em todos, separe as <b>áreas de vivência</b> das <b>áreas operacionais</b>: escritório, almoxarifado, estoques e centrais de armação, fôrmas e argamassa. O arranjo muda a cada fase da obra e busca o menor transporte de material.</p>",
+     "pontos": [
+      "Restrito: obra ocupa quase todo o terreno (cidade)",
+      "Amplo: sobra espaço; longo e estreito: rodovias, redes",
+      "Separe áreas de vivência das áreas operacionais"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 140\"><rect x=\"10\" y=\"20\" width=\"90\" height=\"70\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"16\" y=\"26\" width=\"78\" height=\"58\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><rect x=\"115\" y=\"20\" width=\"90\" height=\"70\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"125\" y=\"30\" width=\"24\" height=\"18\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><rect x=\"222\" y=\"48\" width=\"92\" height=\"14\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"55\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Restrito</text><text x=\"160\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Amplo</text><text x=\"262\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Longo e estreito</text><text x=\"55\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">centro urbano</text><text x=\"160\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">indústrias</text><text x=\"262\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">rodovias</text></svg>"
     },
     {
      "t": "conceito",
      "titulo": "Guardar material sem perder material",
-     "html": "<table><thead><tr><th>Material</th><th>Como estocar</th></tr></thead><tbody><tr><td>Cimento em sacos</td><td>local seco, sobre estrado, pilhas de no máximo <b>10 sacos</b>, a pelo menos 30 cm do chão e das paredes (item 4.3)</td></tr><tr><td>Areia e brita</td><td>baias separadas, isoladas do solo</td></tr><tr><td>Aço</td><td>separado por tipo e bitola, identificado</td></tr><tr><td>Madeira reaproveitada</td><td>empilhar só depois de retirar ou rebater os pregos</td></tr><tr><td>Inflamáveis e tóxicos</td><td>local isolado e sinalizado, acesso só a autorizados</td></tr></tbody></table><p>Regra geral da NR-18 (item 18.16.4): estoque não pode atrapalhar circulação, extintores nem saídas de emergência. As regras do cimento seguem a especificação DNIT 050/2004-EM.</p>"
+     "html": "<table><thead><tr><th>Material</th><th>Como estocar</th></tr></thead><tbody><tr><td>Cimento em sacos</td><td>local seco, sobre estrado, pilhas de no máximo <b>10 sacos</b>, a pelo menos 30 cm do chão e das paredes (item 4.3)</td></tr><tr><td>Areia e brita</td><td>baias separadas, isoladas do solo</td></tr><tr><td>Aço</td><td>separado por tipo e bitola, identificado</td></tr><tr><td>Madeira reaproveitada</td><td>empilhar só depois de retirar ou rebater os pregos</td></tr><tr><td>Inflamáveis e tóxicos</td><td>local isolado e sinalizado, acesso só a autorizados</td></tr></tbody></table><p>Regra geral da NR-18 (item 18.16.4): estoque não pode atrapalhar circulação, extintores nem saídas de emergência. As regras do cimento seguem a especificação DNIT 050/2004-EM.</p>",
+     "pontos": [
+      "Cimento: local seco, estrado, pilha máx. <b>10 sacos</b>",
+      "Sacos a <b>30 cm</b> do chão e das paredes",
+      "Aço por tipo e bitola; inflamáveis em local isolado",
+      "Estoque não bloqueia circulação, extintor nem saída"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 150\"><line x1=\"10\" y1=\"140\" x2=\"310\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"270\" y1=\"30\" x2=\"270\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"2.5\" fill=\"none\"/><rect x=\"120\" y=\"30\" width=\"120\" height=\"80\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M120 38H240M120 46H240M120 54H240M120 62H240M120 70H240M120 78H240M120 86H240M120 94H240M120 102H240\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><rect x=\"120\" y=\"110\" width=\"120\" height=\"6\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><path d=\"M130 116V140M230 116V140\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M100 110V140M96 110H104M96 140H104\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"90\" y=\"130\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">30 cm</text><path d=\"M240 24H270M240 20V28M270 20V28\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"255\" y=\"14\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">30 cm</text><text x=\"114\" y=\"60\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">máx. 10 sacos</text><text x=\"114\" y=\"78\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">sobre estrado</text><text x=\"276\" y=\"90\" font-size=\"12\" fill=\"currentColor\">parede</text></svg>"
     },
     {
      "t": "quiz",
@@ -233,7 +305,13 @@
     {
      "t": "dica",
      "titulo": "O que decorar",
-     "html": "<ul><li><b>Banho 10, Banheiro 20, Bebedouro 25</b>, sempre \"ou fração\": arredonde para cima.</li><li><b>150 m</b> até o sanitário; <b>100 m e 15 m</b> até a água.</li><li><b>Tapume: 2 m</b> (2,20 m é a redação antiga). Área = comprimento × altura.</li><li><b>Galeria</b>: mais de 2 pavimentos, no alinhamento.</li><li><b>Alojamento</b>: 8 por quarto; 3,00 m² por cama; 4,50 m² por beliche.</li><li><b>Cimento</b>: 10 sacos, estrado, longe da parede.</li><li><b>Esquadro</b>: 3-4-5 e diagonais iguais.</li></ul><div class=\"callout\">Prioridade: os números da NR-18 caíram em 5 provas; locação e arranjo do canteiro ainda não caíram, mas estão no edital.</div>"
+     "html": "<ul><li><b>Banho 10, Banheiro 20, Bebedouro 25</b>, sempre \"ou fração\": arredonde para cima.</li><li><b>150 m</b> até o sanitário; <b>100 m e 15 m</b> até a água.</li><li><b>Tapume: 2 m</b> (2,20 m é a redação antiga). Área = comprimento × altura.</li><li><b>Galeria</b>: mais de 2 pavimentos, no alinhamento.</li><li><b>Alojamento</b>: 8 por quarto; 3,00 m² por cama; 4,50 m² por beliche.</li><li><b>Cimento</b>: 10 sacos, estrado, longe da parede.</li><li><b>Esquadro</b>: 3-4-5 e diagonais iguais.</li></ul><div class=\"callout\">Prioridade: os números da NR-18 caíram em 5 provas; locação e arranjo do canteiro ainda não caíram, mas estão no edital.</div>",
+     "pontos": [
+      "Banho 10, Banheiro 20, Bebedouro 25: arredonde p/ cima",
+      "Tapume <b>2 m</b>; galeria: mais de 2 pavimentos",
+      "Alojamento: 8/quarto; 3,00 m² cama; 4,50 m² beliche",
+      "Cimento: 10 sacos; esquadro <b>3-4-5</b> e diagonais iguais"
+     ]
     }
    ]
   }
@@ -739,5 +817,57 @@
    "explicacao": "O guarda-corpo é proteção coletiva contra queda de pessoas e de materiais. Pela NR-18 vigente (item 18.9.4.2), ele tem <b>travessão superior a 1,20 m</b>, <b>travessão intermediário a 0,70 m</b> e <b>rodapé com altura mínima de 0,15 m</b>.<br>A pegadinha está na opção 1,20 m, 0,70 m e 0,20 m: ela repete a redação <b>antiga</b> da NR-18, que pedia rodapé de 0,20 m. As demais combinam valores que não pertencem à regra (1,10 m e 1,00 m para o travessão superior, 0,50 m e 0,60 m para o intermediário). Dica: o travessão intermediário fica pouco acima da metade da altura do superior, e o rodapé segura ferramentas e materiais no nível do piso.",
    "fonte": "NR-18, item 18.9.4.2"
   }
- ]
+ ],
+ "mapa": {
+  "centro": "Canteiro de obras e locação",
+  "ramos": [
+   {
+    "titulo": "Área de vivência (NR-18)",
+    "itens": [
+     "Chuveiro 1/10, sanitário 1/20, bebedouro 1/25",
+     "Ou fração: sempre arredondar para cima",
+     "Sanitário, vestiário, refeição; alojamento se houver"
+    ]
+   },
+   {
+    "titulo": "Distâncias e água",
+    "itens": [
+     "Até o sanitário: 150 m",
+     "Até a água: 100 m horizontal e 15 m vertical",
+     "Copo coletivo é vedado"
+    ]
+   },
+   {
+    "titulo": "Frente de trabalho",
+    "itens": [
+     "Área móvel e temporária; canteiro é fixo",
+     "Bacia + lavatório 1/20; banheiro químico vale",
+     "Refeição em local protegido das intempéries"
+    ]
+   },
+   {
+    "titulo": "Tapume e galeria",
+    "itens": [
+     "Tapume mínimo 2 m (2,20 m é redação antiga)",
+     "Área = soma das testadas × 2 m",
+     "Galeria: mais de 2 pavimentos, no alinhamento"
+    ]
+   },
+   {
+    "titulo": "Alojamento (NR-24)",
+    "itens": [
+     "Máx. 8 por quarto; máx. 2 camas na vertical",
+     "3,00 m² por cama simples; 4,50 m² por beliche"
+    ]
+   },
+   {
+    "titulo": "Locação e estoque",
+    "itens": [
+     "Tabeira: muitos elementos; cavaletes: obra pequena",
+     "Esquadro 3-4-5 e diagonais iguais; níveis do RN",
+     "Cimento: estrado, pilha de 10, 30 cm de chão/parede"
+    ]
+   }
+  ]
+ }
 }

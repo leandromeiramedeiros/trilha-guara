@@ -24,7 +24,13 @@
     {
      "t": "conceito",
      "titulo": "F5 ou Shift+F5: onde a apresentação começa?",
-     "html": "<p>Você está editando o <b>slide 4</b>. A VUNESP pergunta qual slide aparece depois de uma tecla. Errar aqui é perder ponto fácil.</p><svg viewBox='0 0 320 120'><rect x='10' y='30' width='50' height='36' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/><rect x='70' y='30' width='50' height='36' rx='4' fill='none' stroke='currentColor' stroke-width='1.5' stroke-dasharray='4 3'/><rect x='130' y='30' width='50' height='36' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/><rect x='190' y='30' width='50' height='36' rx='4' fill='none' stroke='currentColor' stroke-width='3'/><rect x='250' y='30' width='50' height='36' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='35' y='53' text-anchor='middle' font-size='14' fill='currentColor'>1</text><text x='95' y='53' text-anchor='middle' font-size='12' fill='currentColor'>2 oculto</text><text x='155' y='53' text-anchor='middle' font-size='14' fill='currentColor'>3</text><text x='215' y='53' text-anchor='middle' font-size='14' fill='currentColor'>4</text><text x='275' y='53' text-anchor='middle' font-size='14' fill='currentColor'>5</text><text x='35' y='20' text-anchor='middle' font-size='12' fill='currentColor'>F5</text><text x='215' y='20' text-anchor='middle' font-size='12' fill='currentColor'>Shift+F5</text><text x='215' y='88' text-anchor='middle' font-size='12' fill='currentColor'>você está aqui</text><text x='95' y='88' text-anchor='middle' font-size='12' fill='currentColor'>pulado</text></svg><table><tbody><tr><td><code>F5</code></td><td>do primeiro slide não oculto</td></tr><tr><td><code>Shift+F5</code></td><td>do slide atual</td></tr><tr><td><code>Esc</code></td><td>sai e volta à edição no slide em que parou</td></tr></tbody></table><div class='callout'>Slide oculto é pulado na apresentação, mas não é apagado.</div>"
+     "html": "<p>Você está editando o <b>slide 4</b>. A VUNESP pergunta qual slide aparece depois de uma tecla. Errar aqui é perder ponto fácil.</p><svg viewBox='0 0 320 120'><rect x='10' y='30' width='50' height='36' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/><rect x='70' y='30' width='50' height='36' rx='4' fill='none' stroke='currentColor' stroke-width='1.5' stroke-dasharray='4 3'/><rect x='130' y='30' width='50' height='36' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/><rect x='190' y='30' width='50' height='36' rx='4' fill='none' stroke='currentColor' stroke-width='3'/><rect x='250' y='30' width='50' height='36' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='35' y='53' text-anchor='middle' font-size='14' fill='currentColor'>1</text><text x='95' y='53' text-anchor='middle' font-size='12' fill='currentColor'>2 oculto</text><text x='155' y='53' text-anchor='middle' font-size='14' fill='currentColor'>3</text><text x='215' y='53' text-anchor='middle' font-size='14' fill='currentColor'>4</text><text x='275' y='53' text-anchor='middle' font-size='14' fill='currentColor'>5</text><text x='35' y='20' text-anchor='middle' font-size='12' fill='currentColor'>F5</text><text x='215' y='20' text-anchor='middle' font-size='12' fill='currentColor'>Shift+F5</text><text x='215' y='88' text-anchor='middle' font-size='12' fill='currentColor'>você está aqui</text><text x='95' y='88' text-anchor='middle' font-size='12' fill='currentColor'>pulado</text></svg><table><tbody><tr><td><code>F5</code></td><td>do primeiro slide não oculto</td></tr><tr><td><code>Shift+F5</code></td><td>do slide atual</td></tr><tr><td><code>Esc</code></td><td>sai e volta à edição no slide em que parou</td></tr></tbody></table><div class='callout'>Slide oculto é pulado na apresentação, mas não é apagado.</div>",
+     "pontos": [
+      "<b>F5</b>: começa do primeiro slide não oculto",
+      "<b>Shift+F5</b>: começa do slide atual",
+      "<b>Esc</b>: volta à edição no slide em que parou",
+      "Slide oculto é pulado, mas não é apagado"
+     ]
     },
     {
      "t": "quiz",
@@ -41,7 +47,14 @@
     {
      "t": "conceito",
      "titulo": "Teclas durante a apresentação",
-     "html": "<table><thead><tr><th>Tecla</th><th>Efeito</th></tr></thead><tbody><tr><td><code>Enter</code>, <code>N</code>, espaço, seta → ou ↓, <code>Page Down</code></td><td>avança</td></tr><tr><td><code>P</code>, <code>Backspace</code>, seta ← ou ↑, <code>Page Up</code></td><td>volta</td></tr><tr><td>número + <code>Enter</code></td><td>vai direto ao slide</td></tr><tr><td><code>B</code> ou ponto</td><td>tela <b>preta</b></td></tr><tr><td><code>W</code> ou vírgula</td><td>tela <b>branca</b></td></tr><tr><td><code>H</code></td><td>mostra o próximo slide oculto</td></tr><tr><td><code>Esc</code></td><td>encerra</td></tr><tr><td><code>F1</code></td><td>lista de atalhos</td></tr></tbody></table><p><code>Alt+F5</code> abre o <b>Modo do Apresentador</b>: você vê as anotações e o próximo slide; a plateia só vê o slide.</p>"
+     "html": "<table><thead><tr><th>Tecla</th><th>Efeito</th></tr></thead><tbody><tr><td><code>Enter</code>, <code>N</code>, espaço, seta → ou ↓, <code>Page Down</code></td><td>avança</td></tr><tr><td><code>P</code>, <code>Backspace</code>, seta ← ou ↑, <code>Page Up</code></td><td>volta</td></tr><tr><td>número + <code>Enter</code></td><td>vai direto ao slide</td></tr><tr><td><code>B</code> ou ponto</td><td>tela <b>preta</b></td></tr><tr><td><code>W</code> ou vírgula</td><td>tela <b>branca</b></td></tr><tr><td><code>H</code></td><td>mostra o próximo slide oculto</td></tr><tr><td><code>Esc</code></td><td>encerra</td></tr><tr><td><code>F1</code></td><td>lista de atalhos</td></tr></tbody></table><p><code>Alt+F5</code> abre o <b>Modo do Apresentador</b>: você vê as anotações e o próximo slide; a plateia só vê o slide.</p>",
+     "pontos": [
+      "Avança: <b>Enter</b>, N, espaço, → ↓, Page Down",
+      "Volta: <b>P</b>, Backspace, ← ↑, Page Up",
+      "<b>B</b>/ponto = tela preta; <b>W</b>/vírgula = branca",
+      "<b>Alt+F5</b>: Modo do Apresentador (vê anotações)"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 180\"><rect x=\"125\" y=\"15\" width=\"70\" height=\"44\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M200 37 L245 37\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"245,31 257,37 245,43\" fill=\"currentColor\"/><text x=\"290\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">avança</text><path d=\"M120 37 L75 37\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"75,31 63,37 75,43\" fill=\"currentColor\"/><text x=\"32\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">volta</text><text x=\"250\" y=\"82\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Enter, N, espaço</text><text x=\"250\" y=\"100\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">seta → ↓, Page Down</text><text x=\"70\" y=\"82\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">P, Backspace</text><text x=\"70\" y=\"100\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">seta ← ↑, Page Up</text><text x=\"160\" y=\"140\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">B ou ponto = tela preta</text><text x=\"160\" y=\"165\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">W ou vírgula = tela branca</text></svg>"
     },
     {
      "t": "quiz",
@@ -58,7 +71,12 @@
     {
      "t": "conceito",
      "titulo": "Último slide exibido não é o último slide",
-     "html": "<p>Botões de ação: <b>Inserir &gt; Formas &gt; Botões de Ação</b>. Ao desenhar, abre a caixa <b>Configurar Ação</b>, com as abas <b>Clicar com o Mouse</b> e <b>Passar o Mouse</b>.</p><svg viewBox='0 0 320 110'><rect x='10' y='40' width='50' height='34' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/><rect x='135' y='40' width='50' height='34' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/><rect x='260' y='40' width='50' height='34' rx='4' fill='none' stroke='currentColor' stroke-width='3'/><text x='35' y='62' text-anchor='middle' font-size='13' fill='currentColor'>2</text><text x='160' y='62' text-anchor='middle' font-size='13' fill='currentColor'>7</text><text x='285' y='62' text-anchor='middle' font-size='13' fill='currentColor'>10</text><path d='M60 50 Q98 20 135 50' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='98' y='22' text-anchor='middle' font-size='11' fill='currentColor'>link</text><path d='M135 66 Q98 98 60 66' fill='none' stroke='currentColor' stroke-width='1.5' stroke-dasharray='4 3'/><text x='98' y='104' text-anchor='middle' font-size='11' fill='currentColor'>último exibido</text><text x='285' y='30' text-anchor='middle' font-size='11' fill='currentColor'>último slide</text></svg><p>Hiperlink para: próximo, anterior, primeiro, último, <b>último slide exibido</b>, encerrar apresentação, um slide, URL, outro arquivo.</p>"
+     "html": "<p>Botões de ação: <b>Inserir &gt; Formas &gt; Botões de Ação</b>. Ao desenhar, abre a caixa <b>Configurar Ação</b>, com as abas <b>Clicar com o Mouse</b> e <b>Passar o Mouse</b>.</p><svg viewBox='0 0 320 110'><rect x='10' y='40' width='50' height='34' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/><rect x='135' y='40' width='50' height='34' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/><rect x='260' y='40' width='50' height='34' rx='4' fill='none' stroke='currentColor' stroke-width='3'/><text x='35' y='62' text-anchor='middle' font-size='13' fill='currentColor'>2</text><text x='160' y='62' text-anchor='middle' font-size='13' fill='currentColor'>7</text><text x='285' y='62' text-anchor='middle' font-size='13' fill='currentColor'>10</text><path d='M60 50 Q98 20 135 50' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='98' y='22' text-anchor='middle' font-size='11' fill='currentColor'>link</text><path d='M135 66 Q98 98 60 66' fill='none' stroke='currentColor' stroke-width='1.5' stroke-dasharray='4 3'/><text x='98' y='104' text-anchor='middle' font-size='11' fill='currentColor'>último exibido</text><text x='285' y='30' text-anchor='middle' font-size='11' fill='currentColor'>último slide</text></svg><p>Hiperlink para: próximo, anterior, primeiro, último, <b>último slide exibido</b>, encerrar apresentação, um slide, URL, outro arquivo.</p>",
+     "pontos": [
+      "Botões: <b>Inserir &gt; Formas &gt; Botões de Ação</b>",
+      "Configurar Ação: Clicar com o Mouse / Passar o Mouse",
+      "<b>Último slide exibido</b> = o visto antes, não o último"
+     ]
     },
     {
      "t": "quiz",
@@ -75,7 +93,13 @@
     {
      "t": "dica",
      "titulo": "Como a VUNESP cobra",
-     "html": "<ul><li>Sequência narrada: slide atual + oculto + F5 ou Shift+F5 + Enter + Esc. Desenhe a fila de slides de cabeça e risque o oculto.</li><li><code>F5</code> ignora onde você está: começa do primeiro slide não oculto.</li><li>Depois do <code>Esc</code>, a edição volta no slide em que a apresentação parou.</li><li>Distrator preferido: ler <b>Último Slide Exibido</b> como \"último slide da apresentação\".</li><li>Arquivo <code>.ppsx</code> abre direto no modo de apresentação.</li></ul>"
+     "html": "<ul><li>Sequência narrada: slide atual + oculto + F5 ou Shift+F5 + Enter + Esc. Desenhe a fila de slides de cabeça e risque o oculto.</li><li><code>F5</code> ignora onde você está: começa do primeiro slide não oculto.</li><li>Depois do <code>Esc</code>, a edição volta no slide em que a apresentação parou.</li><li>Distrator preferido: ler <b>Último Slide Exibido</b> como \"último slide da apresentação\".</li><li>Arquivo <code>.ppsx</code> abre direto no modo de apresentação.</li></ul>",
+     "pontos": [
+      "Desenhe a fila de slides e risque o oculto",
+      "<b>F5</b> ignora onde você está",
+      "Após <b>Esc</b>: edição no slide em que parou",
+      "<b>.ppsx</b> abre direto na apresentação"
+     ]
     }
    ]
   },
@@ -87,7 +111,12 @@
     {
      "t": "conceito",
      "titulo": "Brasão em 40 slides, colocando uma vez só",
-     "html": "<p>A prefeitura quer o brasão em todos os slides do relatório da obra. Colar em cada um é trabalho dobrado. O caminho é <b>Exibir &gt; Slide Mestre</b>.</p><svg viewBox='0 0 320 120'><rect x='110' y='6' width='100' height='34' rx='4' fill='none' stroke='currentColor' stroke-width='3'/><text x='160' y='28' text-anchor='middle' font-size='13' fill='currentColor'>Slide Mestre</text><line x1='160' y1='40' x2='60' y2='70' stroke='currentColor' stroke-width='1.5'/><line x1='160' y1='40' x2='160' y2='70' stroke='currentColor' stroke-width='1.5'/><line x1='160' y1='40' x2='260' y2='70' stroke='currentColor' stroke-width='1.5'/><rect x='20' y='70' width='80' height='30' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/><rect x='120' y='70' width='80' height='30' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/><rect x='220' y='70' width='80' height='30' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='60' y='90' text-anchor='middle' font-size='12' fill='currentColor'>layout título</text><text x='160' y='90' text-anchor='middle' font-size='12' fill='currentColor'>layout conteúdo</text><text x='260' y='90' text-anchor='middle' font-size='12' fill='currentColor'>outros layouts</text><text x='160' y='116' text-anchor='middle' font-size='11' fill='currentColor'>todos os slides herdam do mestre</text></svg><p>Também existem <b>Folheto Mestre</b> e <b>Anotações Mestras</b>, para o que se imprime.</p>"
+     "html": "<p>A prefeitura quer o brasão em todos os slides do relatório da obra. Colar em cada um é trabalho dobrado. O caminho é <b>Exibir &gt; Slide Mestre</b>.</p><svg viewBox='0 0 320 120'><rect x='110' y='6' width='100' height='34' rx='4' fill='none' stroke='currentColor' stroke-width='3'/><text x='160' y='28' text-anchor='middle' font-size='13' fill='currentColor'>Slide Mestre</text><line x1='160' y1='40' x2='60' y2='70' stroke='currentColor' stroke-width='1.5'/><line x1='160' y1='40' x2='160' y2='70' stroke='currentColor' stroke-width='1.5'/><line x1='160' y1='40' x2='260' y2='70' stroke='currentColor' stroke-width='1.5'/><rect x='20' y='70' width='80' height='30' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/><rect x='120' y='70' width='80' height='30' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/><rect x='220' y='70' width='80' height='30' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='60' y='90' text-anchor='middle' font-size='12' fill='currentColor'>layout título</text><text x='160' y='90' text-anchor='middle' font-size='12' fill='currentColor'>layout conteúdo</text><text x='260' y='90' text-anchor='middle' font-size='12' fill='currentColor'>outros layouts</text><text x='160' y='116' text-anchor='middle' font-size='11' fill='currentColor'>todos os slides herdam do mestre</text></svg><p>Também existem <b>Folheto Mestre</b> e <b>Anotações Mestras</b>, para o que se imprime.</p>",
+     "pontos": [
+      "Logo em todos os slides: <b>Exibir &gt; Slide Mestre</b>",
+      "Insere uma vez: todos os slides herdam do mestre",
+      "Há também Folheto Mestre e Anotações Mestras"
+     ]
     },
     {
      "t": "quiz",
@@ -104,7 +133,14 @@
     {
      "t": "conceito",
      "titulo": "Animação mexe no objeto; transição troca o slide",
-     "html": "<table><thead><tr><th></th><th>Transição</th><th>Animação</th></tr></thead><tbody><tr><td>Age em</td><td>troca de slide</td><td>objeto no slide</td></tr><tr><td>Guia</td><td>Transições</td><td>Animações</td></tr><tr><td>Ajustes</td><td>som, duração, Aplicar a Todos, avançar ao clicar ou após um tempo</td><td>entrada, ênfase, saída, trajetória; duração e atraso</td></tr></tbody></table><p>Iniciar da animação: <b>Ao Clicar</b>, <b>Com o Anterior</b> ou <b>Após o Anterior</b>.</p><div class='callout'>Duas animações na mesma forma: use <b>Adicionar Animação</b>. Escolher outro efeito na galeria troca o efeito atual.</div>"
+     "html": "<table><thead><tr><th></th><th>Transição</th><th>Animação</th></tr></thead><tbody><tr><td>Age em</td><td>troca de slide</td><td>objeto no slide</td></tr><tr><td>Guia</td><td>Transições</td><td>Animações</td></tr><tr><td>Ajustes</td><td>som, duração, Aplicar a Todos, avançar ao clicar ou após um tempo</td><td>entrada, ênfase, saída, trajetória; duração e atraso</td></tr></tbody></table><p>Iniciar da animação: <b>Ao Clicar</b>, <b>Com o Anterior</b> ou <b>Após o Anterior</b>.</p><div class='callout'>Duas animações na mesma forma: use <b>Adicionar Animação</b>. Escolher outro efeito na galeria troca o efeito atual.</div>",
+     "pontos": [
+      "<b>Transição</b> = troca de slide (guia Transições)",
+      "<b>Animação</b> = objeto no slide (guia Animações)",
+      "Iniciar: Ao Clicar, Com o Anterior, Após o Anterior",
+      "Duas animações na forma: <b>Adicionar Animação</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 150\"><text x=\"70\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">animação = objeto</text><rect x=\"15\" y=\"30\" width=\"110\" height=\"70\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"30\" y=\"55\" width=\"24\" height=\"24\" fill=\"currentColor\"/><path d=\"M62 67 L100 67\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><polygon points=\"100,62 110,67 100,72\" fill=\"currentColor\"/><path d=\"M132 65 L180 65\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><polygon points=\"180,58 192,65 180,72\" fill=\"currentColor\"/><rect x=\"197\" y=\"30\" width=\"110\" height=\"70\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"125\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">transição = troca de slide</text><text x=\"160\" y=\"143\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">guia Transições</text></svg>"
     },
     {
      "t": "quiz",
@@ -121,12 +157,24 @@
     {
      "t": "conceito",
      "titulo": "O que fica em cada guia",
-     "html": "<table><thead><tr><th>Guia</th><th>O que a banca pede</th></tr></thead><tbody><tr><td>Página Inicial</td><td>Novo Slide, Layout, Seção, Fonte, Organizar</td></tr><tr><td>Inserir</td><td>Imagens, Formas (botões de ação), SmartArt, Gráfico, Tabela, Caixa de Texto, Cabeçalho e Rodapé, Número do Slide, Vídeo, Áudio</td></tr><tr><td>Design</td><td>Temas, Variantes, Tamanho do Slide</td></tr><tr><td>Apresentação de Slides</td><td>Do Começo, Ocultar Slide, Testar Intervalos, Modo do Apresentador</td></tr><tr><td>Revisão</td><td>Ortografia, Comentários</td></tr><tr><td>Exibir</td><td>modos de exibição, Slide Mestre, Régua, Linhas de Grade, Guias</td></tr></tbody></table>"
+     "html": "<table><thead><tr><th>Guia</th><th>O que a banca pede</th></tr></thead><tbody><tr><td>Página Inicial</td><td>Novo Slide, Layout, Seção, Fonte, Organizar</td></tr><tr><td>Inserir</td><td>Imagens, Formas (botões de ação), SmartArt, Gráfico, Tabela, Caixa de Texto, Cabeçalho e Rodapé, Número do Slide, Vídeo, Áudio</td></tr><tr><td>Design</td><td>Temas, Variantes, Tamanho do Slide</td></tr><tr><td>Apresentação de Slides</td><td>Do Começo, Ocultar Slide, Testar Intervalos, Modo do Apresentador</td></tr><tr><td>Revisão</td><td>Ortografia, Comentários</td></tr><tr><td>Exibir</td><td>modos de exibição, Slide Mestre, Régua, Linhas de Grade, Guias</td></tr></tbody></table>",
+     "pontos": [
+      "<b>Exibir</b>: modos, Slide Mestre, Régua, Grade, Guias",
+      "<b>Design</b>: Temas, Variantes, Tamanho do Slide",
+      "<b>Apresentação</b>: Ocultar Slide, Testar Intervalos",
+      "<b>Inserir</b>: Imagens, Formas (botões de ação), Gráfico"
+     ]
     },
     {
      "t": "conceito",
      "titulo": "Modos de exibição e arquivos",
-     "html": "<table><tbody><tr><td>Normal</td><td>edição, com painel de anotações embaixo</td></tr><tr><td>Estrutura de Tópicos</td><td>só o texto dos slides</td></tr><tr><td>Classificação de Slides</td><td>miniaturas para reordenar</td></tr><tr><td>Anotações</td><td>slide em cima, anotações embaixo</td></tr><tr><td>Leitura</td><td>apresentação dentro da janela</td></tr></tbody></table><table><tbody><tr><td><code>.pptx</code></td><td>apresentação</td></tr><tr><td><code>.ppsx</code></td><td>abre direto na apresentação</td></tr><tr><td><code>.potx</code></td><td>modelo</td></tr><tr><td><code>.pptm</code></td><td>com macros</td></tr></tbody></table>"
+     "html": "<table><tbody><tr><td>Normal</td><td>edição, com painel de anotações embaixo</td></tr><tr><td>Estrutura de Tópicos</td><td>só o texto dos slides</td></tr><tr><td>Classificação de Slides</td><td>miniaturas para reordenar</td></tr><tr><td>Anotações</td><td>slide em cima, anotações embaixo</td></tr><tr><td>Leitura</td><td>apresentação dentro da janela</td></tr></tbody></table><table><tbody><tr><td><code>.pptx</code></td><td>apresentação</td></tr><tr><td><code>.ppsx</code></td><td>abre direto na apresentação</td></tr><tr><td><code>.potx</code></td><td>modelo</td></tr><tr><td><code>.pptm</code></td><td>com macros</td></tr></tbody></table>",
+     "pontos": [
+      "Classificação de Slides: miniaturas para reordenar",
+      "Estrutura de Tópicos: só o texto dos slides",
+      "<b>.ppsx</b> abre direto na apresentação; .potx = modelo",
+      "<b>.pptm</b> = com macros; .pptx = apresentação"
+     ]
     },
     {
      "t": "quiz",
@@ -143,7 +191,13 @@
     {
      "t": "dica",
      "titulo": "O que decorar",
-     "html": "<ul><li><code>F5</code> do início; <code>Shift+F5</code> do atual; <code>Alt+F5</code> apresentador; <code>Esc</code> sai.</li><li><b>Último slide exibido</b> = o visto antes.</li><li>Logo em todos os slides = <b>Slide Mestre</b> (Exibir).</li><li>Objeto = <b>animação</b>; troca de slide = <b>transição</b>.</li><li><code>Ctrl+M</code> novo slide; <code>Ctrl+D</code> duplica.</li><li>Colunas = em pé; barras = deitadas.</li><li><code>.ppsx</code> abre já apresentando.</li></ul>"
+     "html": "<ul><li><code>F5</code> do início; <code>Shift+F5</code> do atual; <code>Alt+F5</code> apresentador; <code>Esc</code> sai.</li><li><b>Último slide exibido</b> = o visto antes.</li><li>Logo em todos os slides = <b>Slide Mestre</b> (Exibir).</li><li>Objeto = <b>animação</b>; troca de slide = <b>transição</b>.</li><li><code>Ctrl+M</code> novo slide; <code>Ctrl+D</code> duplica.</li><li>Colunas = em pé; barras = deitadas.</li><li><code>.ppsx</code> abre já apresentando.</li></ul>",
+     "pontos": [
+      "F5 início; Shift+F5 atual; Alt+F5 apresentador",
+      "<b>Ctrl+M</b> novo slide; <b>Ctrl+D</b> duplica",
+      "Colunas = em pé; barras = deitadas",
+      "Logo em todos os slides = <b>Slide Mestre</b>"
+     ]
     }
    ]
   }
@@ -550,5 +604,62 @@
    "explicacao": "<b>Layout</b> é a disposição dos espaços reservados de um slide (título, caixas de conteúdo, imagens). Para trocar o layout de um slide existente, usa-se <b>Página Inicial &gt; Slides &gt; Layout</b>, que muda só o(s) slide(s) selecionado(s). Distratores: <b>Design &gt; Temas</b> troca o conjunto de cores, fontes e efeitos de toda a apresentação; <b>Design &gt; Formatar Plano de Fundo</b> muda só o fundo (cor, gradiente, imagem), sem mexer na disposição dos espaços reservados; <b>Exibir &gt; Slide Mestre</b> edita o modelo dos layouts, afetando todos os slides que os usam; <b>Inserir &gt; Novo Slide</b> (<code>Ctrl+M</code>) cria outro slide, deixando o slide pronto como estava.",
    "fonte": "Microsoft Support, What is a slide master?"
   }
- ]
+ ],
+ "mapa": {
+  "centro": "PowerPoint 2016",
+  "ramos": [
+   {
+    "titulo": "Iniciar a apresentação",
+    "itens": [
+     "F5: do primeiro slide não oculto",
+     "Shift+F5: do slide atual",
+     "Alt+F5: Modo do Apresentador",
+     "Esc: volta à edição no slide em que parou"
+    ]
+   },
+   {
+    "titulo": "Teclas durante a apresentação",
+    "itens": [
+     "Avança: Enter, N, espaço, Page Down",
+     "Volta: P, Backspace, Page Up",
+     "B ou ponto = tela preta; W ou vírgula = branca",
+     "Número + Enter vai ao slide; H = próximo oculto"
+    ]
+   },
+   {
+    "titulo": "Oculto e botões de ação",
+    "itens": [
+     "Slide oculto é pulado, mas fica no arquivo",
+     "Último slide exibido = o visto imediatamente antes",
+     "Botões: Inserir > Formas > Botões de Ação"
+    ]
+   },
+   {
+    "titulo": "Slide Mestre e efeitos",
+    "itens": [
+     "Logo em todos os slides = Exibir > Slide Mestre",
+     "Transição = troca de slide; animação = objeto",
+     "Iniciar: Ao Clicar, Com o Anterior, Após o Anterior",
+     "Duas animações na forma: Adicionar Animação"
+    ]
+   },
+   {
+    "titulo": "Criar e inserir",
+    "itens": [
+     "Ctrl+M novo slide; Ctrl+D duplica",
+     "PNG (mesmo de gráfico) entra por Imagens",
+     "Colunas = em pé; barras = deitadas",
+     "Shift+F9 linhas de grade; Alt+F9 guias"
+    ]
+   },
+   {
+    "titulo": "Arquivos e modos de exibição",
+    "itens": [
+     ".ppsx abre direto na apresentação",
+     ".pptx apresentação; .potx modelo; .pptm macros",
+     "Classificação de Slides: miniaturas para reordenar"
+    ]
+   }
+  ]
+ }
 }

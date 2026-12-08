@@ -24,7 +24,14 @@
     {
      "t": "conceito",
      "titulo": "Cinco buscas quase iguais. Qual funciona?",
-     "html": "<p>Você precisa do <b>PDF</b> do edital de drenagem, e só serve o que está no <b>site da prefeitura</b>. A VUNESP mostra cinco buscas parecidas; uma só está certa.</p><table><thead><tr><th>Operador</th><th>O que faz</th></tr></thead><tbody><tr><td><code>\"muro de arrimo\"</code></td><td>frase exata</td></tr><tr><td><code>-gabião</code></td><td>exclui a palavra</td></tr><tr><td><code>site:sp.gov.br</code></td><td>só esse site ou domínio</td></tr><tr><td><code>filetype:pdf</code></td><td>só esse tipo de arquivo</td></tr><tr><td><code>ponte OR viaduto</code></td><td>qualquer um dos dois</td></tr></tbody></table><div class=\"callout\">Nada de espaço depois dos dois-pontos. O menos fica colado na palavra e <b>fora</b> das aspas.</div>"
+     "html": "<p>Você precisa do <b>PDF</b> do edital de drenagem, e só serve o que está no <b>site da prefeitura</b>. A VUNESP mostra cinco buscas parecidas; uma só está certa.</p><table><thead><tr><th>Operador</th><th>O que faz</th></tr></thead><tbody><tr><td><code>\"muro de arrimo\"</code></td><td>frase exata</td></tr><tr><td><code>-gabião</code></td><td>exclui a palavra</td></tr><tr><td><code>site:sp.gov.br</code></td><td>só esse site ou domínio</td></tr><tr><td><code>filetype:pdf</code></td><td>só esse tipo de arquivo</td></tr><tr><td><code>ponte OR viaduto</code></td><td>qualquer um dos dois</td></tr></tbody></table><div class=\"callout\">Nada de espaço depois dos dois-pontos. O menos fica colado na palavra e <b>fora</b> das aspas.</div>",
+     "pontos": [
+      "<b>\"frase exata\"</b> entre aspas; <b>-palavra</b> exclui",
+      "Menos colado na palavra e <b>fora</b> das aspas",
+      "<b>site:</b> limita ao site; <b>filetype:</b> ao tipo de arquivo",
+      "Sem espaço após os dois-pontos; <b>OR</b> = qualquer um"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 150\"><text x=\"8\" y=\"18\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">Sem espaço após os dois-pontos</text><path d=\"M8 35 l4 4 l8 -9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"30\" y=\"40\" font-size=\"13\" fill=\"currentColor\">site:sp.gov.br</text><path d=\"M8 52 l10 10 M18 52 l-10 10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"30\" y=\"62\" font-size=\"13\" fill=\"currentColor\">site: sp.gov.br</text><line x1=\"4\" y1=\"76\" x2=\"316\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"8\" y=\"96\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">Menos colado e fora das aspas</text><path d=\"M8 113 l4 4 l8 -9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"30\" y=\"118\" font-size=\"13\" fill=\"currentColor\">\"muro de arrimo\" -gabião</text><path d=\"M8 130 l10 10 M18 130 l-10 10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"30\" y=\"140\" font-size=\"13\" fill=\"currentColor\">\"muro de arrimo -gabião\"</text></svg>"
     },
     {
      "t": "quiz",
@@ -41,7 +48,13 @@
     {
      "t": "conceito",
      "titulo": "Navegação anônima: o que some e o que fica",
-     "html": "<p>Atalho no Chrome e no Edge (InPrivate): <code>Ctrl+Shift+N</code>. Ao fechar as janelas anônimas, o navegador apaga o rastro <b>local</b>, o do seu computador.</p><svg viewBox=\"0 0 320 150\"><rect x=\"4\" y=\"4\" width=\"152\" height=\"142\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"164\" y=\"4\" width=\"152\" height=\"142\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"80\" y=\"26\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">NÃO GUARDA</text><line x1=\"14\" y1=\"36\" x2=\"146\" y2=\"36\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"16\" y=\"60\" font-size=\"12\" fill=\"currentColor\">histórico</text><text x=\"16\" y=\"84\" font-size=\"12\" fill=\"currentColor\">cookies</text><text x=\"16\" y=\"108\" font-size=\"12\" fill=\"currentColor\">dados de sites</text><text x=\"16\" y=\"132\" font-size=\"12\" fill=\"currentColor\">formulários</text><text x=\"240\" y=\"26\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">CONTINUA</text><line x1=\"174\" y1=\"36\" x2=\"306\" y2=\"36\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"176\" y=\"60\" font-size=\"12\" fill=\"currentColor\">arquivos baixados</text><text x=\"176\" y=\"84\" font-size=\"12\" fill=\"currentColor\">favoritos salvos</text><text x=\"176\" y=\"108\" font-size=\"12\" fill=\"currentColor\">sites veem você</text><text x=\"176\" y=\"132\" font-size=\"12\" fill=\"currentColor\">rede e provedor veem</text></svg><div class=\"callout\">Anônima não é VPN: os sites, a rede do trabalho e o provedor continuam vendo o que você acessa.</div>"
+     "html": "<p>Atalho no Chrome e no Edge (InPrivate): <code>Ctrl+Shift+N</code>. Ao fechar as janelas anônimas, o navegador apaga o rastro <b>local</b>, o do seu computador.</p><svg viewBox=\"0 0 320 150\"><rect x=\"4\" y=\"4\" width=\"152\" height=\"142\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"164\" y=\"4\" width=\"152\" height=\"142\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"80\" y=\"26\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">NÃO GUARDA</text><line x1=\"14\" y1=\"36\" x2=\"146\" y2=\"36\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"16\" y=\"60\" font-size=\"12\" fill=\"currentColor\">histórico</text><text x=\"16\" y=\"84\" font-size=\"12\" fill=\"currentColor\">cookies</text><text x=\"16\" y=\"108\" font-size=\"12\" fill=\"currentColor\">dados de sites</text><text x=\"16\" y=\"132\" font-size=\"12\" fill=\"currentColor\">formulários</text><text x=\"240\" y=\"26\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">CONTINUA</text><line x1=\"174\" y1=\"36\" x2=\"306\" y2=\"36\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"176\" y=\"60\" font-size=\"12\" fill=\"currentColor\">arquivos baixados</text><text x=\"176\" y=\"84\" font-size=\"12\" fill=\"currentColor\">favoritos salvos</text><text x=\"176\" y=\"108\" font-size=\"12\" fill=\"currentColor\">sites veem você</text><text x=\"176\" y=\"132\" font-size=\"12\" fill=\"currentColor\">rede e provedor veem</text></svg><div class=\"callout\">Anônima não é VPN: os sites, a rede do trabalho e o provedor continuam vendo o que você acessa.</div>",
+     "pontos": [
+      "Anônima: <b>Ctrl+Shift+N</b> (Chrome; InPrivate no Edge)",
+      "Some: histórico, cookies, dados de sites, formulários",
+      "Fica: <b>arquivos baixados</b> e <b>favoritos</b>",
+      "Não é VPN: sites, rede e provedor continuam vendo"
+     ]
     },
     {
      "t": "quiz",
@@ -59,7 +72,14 @@
     {
      "t": "conceito",
      "titulo": "Atalhos do Chrome que caem",
-     "html": "<table><thead><tr><th>Atalho</th><th>Faz</th></tr></thead><tbody><tr><td><code>Ctrl+T</code></td><td>nova guia</td></tr><tr><td><code>Ctrl+W</code></td><td>fecha a guia</td></tr><tr><td><code>Ctrl+Shift+T</code></td><td>reabre a guia fechada</td></tr><tr><td><code>Ctrl+N</code></td><td>nova janela</td></tr><tr><td><code>Ctrl+Shift+N</code></td><td>janela anônima</td></tr><tr><td><code>Ctrl+H</code></td><td>histórico</td></tr><tr><td><code>Ctrl+J</code></td><td>downloads</td></tr><tr><td><code>Ctrl+D</code></td><td>salva nos favoritos</td></tr><tr><td><code>Ctrl+L</code></td><td>barra de endereço</td></tr><tr><td><code>Ctrl+9</code></td><td>última guia</td></tr><tr><td><code>Ctrl+F5</code></td><td>recarrega ignorando o cache</td></tr><tr><td><code>Ctrl</code> + <code>+</code> / <code>-</code> / <code>0</code></td><td>aumenta, diminui, volta o zoom a 100%</td></tr></tbody></table><p><b>H</b> de Histórico. <b>D</b> de a<b>D</b>icionar favorito. <b>L</b> de Link, o endereço. <b>T</b> de Tab, guia em inglês. Sobrou o <b>J</b>: downloads.</p>"
+     "html": "<table><thead><tr><th>Atalho</th><th>Faz</th></tr></thead><tbody><tr><td><code>Ctrl+T</code></td><td>nova guia</td></tr><tr><td><code>Ctrl+W</code></td><td>fecha a guia</td></tr><tr><td><code>Ctrl+Shift+T</code></td><td>reabre a guia fechada</td></tr><tr><td><code>Ctrl+N</code></td><td>nova janela</td></tr><tr><td><code>Ctrl+Shift+N</code></td><td>janela anônima</td></tr><tr><td><code>Ctrl+H</code></td><td>histórico</td></tr><tr><td><code>Ctrl+J</code></td><td>downloads</td></tr><tr><td><code>Ctrl+D</code></td><td>salva nos favoritos</td></tr><tr><td><code>Ctrl+L</code></td><td>barra de endereço</td></tr><tr><td><code>Ctrl+9</code></td><td>última guia</td></tr><tr><td><code>Ctrl+F5</code></td><td>recarrega ignorando o cache</td></tr><tr><td><code>Ctrl</code> + <code>+</code> / <code>-</code> / <code>0</code></td><td>aumenta, diminui, volta o zoom a 100%</td></tr></tbody></table><p><b>H</b> de Histórico. <b>D</b> de a<b>D</b>icionar favorito. <b>L</b> de Link, o endereço. <b>T</b> de Tab, guia em inglês. Sobrou o <b>J</b>: downloads.</p>",
+     "pontos": [
+      "<b>Ctrl+T</b> nova guia; <b>Ctrl+W</b> fecha; <b>Ctrl+Shift+T</b> reabre",
+      "<b>H</b> histórico, <b>J</b> downloads, <b>D</b> favorito, <b>L</b> endereço",
+      "<b>Ctrl+9</b> = última guia; <b>Ctrl+F5</b> ignora o cache",
+      "<b>Ctrl+0</b> volta o zoom a 100%"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 192\"><rect x=\"8\" y=\"6\" width=\"36\" height=\"30\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"26\" y=\"27\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"currentColor\">T</text><text x=\"56\" y=\"26\" font-size=\"13\" fill=\"currentColor\">Tab, guia: Ctrl+T nova guia</text><rect x=\"8\" y=\"44\" width=\"36\" height=\"30\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"26\" y=\"65\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"currentColor\">H</text><text x=\"56\" y=\"64\" font-size=\"13\" fill=\"currentColor\">Histórico</text><rect x=\"8\" y=\"82\" width=\"36\" height=\"30\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"26\" y=\"103\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"currentColor\">D</text><text x=\"56\" y=\"102\" font-size=\"13\" fill=\"currentColor\">aDicionar favorito</text><rect x=\"8\" y=\"120\" width=\"36\" height=\"30\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"26\" y=\"141\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"currentColor\">L</text><text x=\"56\" y=\"140\" font-size=\"13\" fill=\"currentColor\">Link, o endereço</text><rect x=\"8\" y=\"158\" width=\"36\" height=\"30\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"26\" y=\"179\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"currentColor\">J</text><text x=\"56\" y=\"178\" font-size=\"13\" fill=\"currentColor\">sobrou o J: downloads</text></svg>"
     },
     {
      "t": "quiz",
@@ -76,12 +96,24 @@
     {
      "t": "conceito",
      "titulo": "Histórico, favoritos e pop-up",
-     "html": "<table><thead><tr><th>Recurso</th><th>Guarda o quê</th><th>Atalho</th></tr></thead><tbody><tr><td>Histórico</td><td>toda página aberta, favorita ou não</td><td><code>Ctrl+H</code></td></tr><tr><td>Favoritos</td><td>só o que você salvou</td><td><code>Ctrl+D</code></td></tr><tr><td>Downloads</td><td>lista de arquivos baixados</td><td><code>Ctrl+J</code></td></tr></tbody></table><p>O histórico se forma sozinho; só não entra o que foi visto em janela anônima.</p><p><b>Pop-up</b>: o Chrome bloqueia por padrão e mostra o ícone <b>Pop-up bloqueado</b> na barra de endereço. Clique nele para liberar aquele site.</p>"
+     "html": "<table><thead><tr><th>Recurso</th><th>Guarda o quê</th><th>Atalho</th></tr></thead><tbody><tr><td>Histórico</td><td>toda página aberta, favorita ou não</td><td><code>Ctrl+H</code></td></tr><tr><td>Favoritos</td><td>só o que você salvou</td><td><code>Ctrl+D</code></td></tr><tr><td>Downloads</td><td>lista de arquivos baixados</td><td><code>Ctrl+J</code></td></tr></tbody></table><p>O histórico se forma sozinho; só não entra o que foi visto em janela anônima.</p><p><b>Pop-up</b>: o Chrome bloqueia por padrão e mostra o ícone <b>Pop-up bloqueado</b> na barra de endereço. Clique nele para liberar aquele site.</p>",
+     "pontos": [
+      "Histórico: <b>toda</b> página aberta, favorita ou não",
+      "Favoritos: só o que você salvou (<b>Ctrl+D</b>)",
+      "Janela anônima não entra no histórico",
+      "Pop-up: bloqueado por padrão; ícone na barra de endereço"
+     ]
     },
     {
      "t": "dica",
      "titulo": "Como a VUNESP cobra Internet",
-     "html": "<ul><li><b>Busca</b>: cinco strings vizinhas. Erradas clássicas: parênteses, <code>+</code>, <code>NOT</code>, <code>&lt;&gt;</code>, <code>paginas:</code>, <code>type:</code>, <code>*.pdf</code>, menos dentro das aspas, cada palavra em aspas separadas.</li><li><b>Anônima vendida como VPN</b>: \"oculta o IP\", \"o provedor não rastreia\", \"protege em Wi-Fi aberto\", \"muda a localização\". Tudo falso.</li><li><b>Histórico x favoritos</b>: página visitada e não salva está no histórico, não nos favoritos.</li><li><b>Atalhos com função trocada</b> entre L, J, D, T e H.</li></ul><div class=\"callout\">O enunciado diz \"em sua configuração padrão\": responda pelo comportamento padrão do navegador.</div>"
+     "html": "<ul><li><b>Busca</b>: cinco strings vizinhas. Erradas clássicas: parênteses, <code>+</code>, <code>NOT</code>, <code>&lt;&gt;</code>, <code>paginas:</code>, <code>type:</code>, <code>*.pdf</code>, menos dentro das aspas, cada palavra em aspas separadas.</li><li><b>Anônima vendida como VPN</b>: \"oculta o IP\", \"o provedor não rastreia\", \"protege em Wi-Fi aberto\", \"muda a localização\". Tudo falso.</li><li><b>Histórico x favoritos</b>: página visitada e não salva está no histórico, não nos favoritos.</li><li><b>Atalhos com função trocada</b> entre L, J, D, T e H.</li></ul><div class=\"callout\">O enunciado diz \"em sua configuração padrão\": responda pelo comportamento padrão do navegador.</div>",
+     "pontos": [
+      "Busca errada: parênteses, <b>+</b>, <b>NOT</b>, <b>paginas:</b>, <b>type:</b>",
+      "Anônima não oculta o IP nem esconde do provedor",
+      "Visitada e não salva: no histórico, não nos favoritos",
+      "\"Configuração padrão\": responda pelo padrão do navegador"
+     ]
     }
    ]
   },
@@ -93,7 +125,13 @@
     {
      "t": "conceito",
      "titulo": "Para, Cc, Cco: quem sabe de quem?",
-     "html": "<p>Você envia a medição da obra com este cabeçalho. Quem fica sabendo que Carla recebeu?</p><svg viewBox=\"0 0 320 132\"><rect x=\"4\" y=\"4\" width=\"128\" height=\"124\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"14\" y=\"28\" font-size=\"13\" fill=\"currentColor\">De: Você</text><text x=\"14\" y=\"56\" font-size=\"13\" fill=\"currentColor\">Para: Ana</text><text x=\"14\" y=\"84\" font-size=\"13\" fill=\"currentColor\">Cc: Bruno</text><line x1=\"4\" y1=\"94\" x2=\"132\" y2=\"94\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"14\" y=\"116\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">Cco: Carla</text><text x=\"144\" y=\"28\" font-size=\"12\" fill=\"currentColor\">Ana vê: Ana e Bruno</text><text x=\"144\" y=\"56\" font-size=\"12\" fill=\"currentColor\">Bruno vê: Ana e Bruno</text><text x=\"144\" y=\"84\" font-size=\"12\" fill=\"currentColor\">Carla vê: Ana e Bruno</text><text x=\"144\" y=\"116\" font-size=\"12\" font-weight=\"bold\" fill=\"currentColor\">Carla: só você vê</text></svg><p><b>Cc</b> é cópia à vista de todos. <b>Cco</b> é cópia oculta: só o remetente sabe quem está lá. Com duas pessoas em Cco, uma não vê a outra.</p><p>No Outlook 2016, o campo aparece pela guia <b>Opções</b>, botão <b>Cco</b>.</p>"
+     "html": "<p>Você envia a medição da obra com este cabeçalho. Quem fica sabendo que Carla recebeu?</p><svg viewBox=\"0 0 320 132\"><rect x=\"4\" y=\"4\" width=\"128\" height=\"124\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"14\" y=\"28\" font-size=\"13\" fill=\"currentColor\">De: Você</text><text x=\"14\" y=\"56\" font-size=\"13\" fill=\"currentColor\">Para: Ana</text><text x=\"14\" y=\"84\" font-size=\"13\" fill=\"currentColor\">Cc: Bruno</text><line x1=\"4\" y1=\"94\" x2=\"132\" y2=\"94\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"14\" y=\"116\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">Cco: Carla</text><text x=\"144\" y=\"28\" font-size=\"12\" fill=\"currentColor\">Ana vê: Ana e Bruno</text><text x=\"144\" y=\"56\" font-size=\"12\" fill=\"currentColor\">Bruno vê: Ana e Bruno</text><text x=\"144\" y=\"84\" font-size=\"12\" fill=\"currentColor\">Carla vê: Ana e Bruno</text><text x=\"144\" y=\"116\" font-size=\"12\" font-weight=\"bold\" fill=\"currentColor\">Carla: só você vê</text></svg><p><b>Cc</b> é cópia à vista de todos. <b>Cco</b> é cópia oculta: só o remetente sabe quem está lá. Com duas pessoas em Cco, uma não vê a outra.</p><p>No Outlook 2016, o campo aparece pela guia <b>Opções</b>, botão <b>Cco</b>.</p>",
+     "pontos": [
+      "<b>Para</b> e <b>Cc</b>: à vista de todos",
+      "<b>Cco</b>: só o remetente sabe quem está lá",
+      "Cco vê Para e Cc; dois em Cco não se veem",
+      "Outlook 2016: guia <b>Opções</b>, botão <b>Cco</b>"
+     ]
     },
     {
      "t": "quiz",
@@ -111,7 +149,14 @@
     {
      "t": "conceito",
      "titulo": "Responder, Responder a todos, Encaminhar",
-     "html": "<table><thead><tr><th>Botão</th><th>Vai para</th><th>Anexos</th></tr></thead><tbody><tr><td>Responder</td><td>só o remetente</td><td>não vão</td></tr><tr><td>Responder a todos</td><td>remetente + Para + Cc</td><td>não vão</td></tr><tr><td>Encaminhar</td><td>quem você digitar</td><td>vão junto</td></tr></tbody></table><p>Quem estava em <b>Cco</b> não recebe o \"Responder a todos\" dos outros.</p><div class=\"callout\">O anexo vai para <b>todos</b> os destinatários da mesma mensagem. Quer mandar o arquivo só para um deles? São <b>duas mensagens</b>.</div>"
+     "html": "<table><thead><tr><th>Botão</th><th>Vai para</th><th>Anexos</th></tr></thead><tbody><tr><td>Responder</td><td>só o remetente</td><td>não vão</td></tr><tr><td>Responder a todos</td><td>remetente + Para + Cc</td><td>não vão</td></tr><tr><td>Encaminhar</td><td>quem você digitar</td><td>vão junto</td></tr></tbody></table><p>Quem estava em <b>Cco</b> não recebe o \"Responder a todos\" dos outros.</p><div class=\"callout\">O anexo vai para <b>todos</b> os destinatários da mesma mensagem. Quer mandar o arquivo só para um deles? São <b>duas mensagens</b>.</div>",
+     "pontos": [
+      "Responder: só o remetente, <b>sem</b> anexo",
+      "Responder a todos: remetente + Para + Cc, <b>sem</b> anexo",
+      "Encaminhar: você digita; anexos <b>vão junto</b>",
+      "Anexo só para um: <b>duas mensagens</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 170\"><rect x=\"4\" y=\"8\" width=\"72\" height=\"30\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"40\" y=\"28\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">remetente</text><rect x=\"84\" y=\"8\" width=\"72\" height=\"30\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"120\" y=\"28\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Para</text><rect x=\"164\" y=\"8\" width=\"72\" height=\"30\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"200\" y=\"28\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Cc</text><rect x=\"244\" y=\"8\" width=\"72\" height=\"30\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"280\" y=\"28\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Cco</text><path d=\"M8 46 v8 h64 v-8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"40\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Responder</text><text x=\"280\" y=\"112\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">não recebe</text><path d=\"M8 86 v8 h224 v-8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"120\" y=\"112\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Responder a todos</text><text x=\"8\" y=\"140\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">Respostas: sem anexo</text><text x=\"8\" y=\"162\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">Encaminhar: anexos vão junto</text></svg>"
     },
     {
      "t": "quiz",
@@ -128,7 +173,14 @@
     {
      "t": "conceito",
      "titulo": "Em que pasta a mensagem está?",
-     "html": "<table><thead><tr><th>Situação</th><th>Pasta</th></tr></thead><tbody><tr><td>chegou</td><td>Caixa de Entrada</td></tr><tr><td>escrita, ainda não enviada</td><td><b>Rascunhos</b></td></tr><tr><td>mandei enviar, ainda não saiu (Outlook)</td><td>Caixa de Saída</td></tr><tr><td>já saiu</td><td>Itens Enviados</td></tr><tr><td>suspeita de propaganda ou golpe</td><td>Lixo Eletrônico (Spam)</td></tr><tr><td>apagada</td><td>Itens Excluídos (Lixeira)</td></tr></tbody></table><p>No Gmail: a Lixeira guarda a mensagem por 30 dias, e a mensagem marcada com estrela aparece em <b>Com estrela</b>.</p>"
+     "html": "<table><thead><tr><th>Situação</th><th>Pasta</th></tr></thead><tbody><tr><td>chegou</td><td>Caixa de Entrada</td></tr><tr><td>escrita, ainda não enviada</td><td><b>Rascunhos</b></td></tr><tr><td>mandei enviar, ainda não saiu (Outlook)</td><td>Caixa de Saída</td></tr><tr><td>já saiu</td><td>Itens Enviados</td></tr><tr><td>suspeita de propaganda ou golpe</td><td>Lixo Eletrônico (Spam)</td></tr><tr><td>apagada</td><td>Itens Excluídos (Lixeira)</td></tr></tbody></table><p>No Gmail: a Lixeira guarda a mensagem por 30 dias, e a mensagem marcada com estrela aparece em <b>Com estrela</b>.</p>",
+     "pontos": [
+      "Escrita e não enviada: <b>Rascunhos</b>",
+      "Mandou e não saiu: <b>Caixa de Saída</b> (Outlook)",
+      "Já saiu: <b>Itens Enviados</b>; apagada: <b>Itens Excluídos</b>",
+      "Gmail: Lixeira por <b>30 dias</b>; estrela em <b>Com estrela</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 140\"><rect x=\"4\" y=\"10\" width=\"88\" height=\"50\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"48\" y=\"40\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">Rascunhos</text><path d=\"M96 35 H110 M105 30 L111 35 L105 40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"116\" y=\"10\" width=\"88\" height=\"50\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"32\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">Caixa de</text><text x=\"160\" y=\"50\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">Saída</text><path d=\"M208 35 H222 M217 30 L223 35 L217 40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"228\" y=\"10\" width=\"88\" height=\"50\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"272\" y=\"32\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">Itens</text><text x=\"272\" y=\"50\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">Enviados</text><text x=\"48\" y=\"80\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">não enviada</text><text x=\"160\" y=\"80\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">não saiu</text><text x=\"272\" y=\"80\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">já saiu</text><text x=\"8\" y=\"110\" font-size=\"13\" fill=\"currentColor\">apagada: Itens Excluídos</text><text x=\"8\" y=\"130\" font-size=\"13\" fill=\"currentColor\">Gmail: Lixeira guarda 30 dias</text></svg>"
     },
     {
      "t": "quiz",
@@ -146,12 +198,24 @@
     {
      "t": "conceito",
      "titulo": "URL e HTTPS",
-     "html": "<svg viewBox=\"0 0 320 128\"><text x=\"160\" y=\"16\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">https://www.exemplo.sp.gov.br/obras/edital.pdf</text><rect x=\"4\" y=\"26\" width=\"312\" height=\"30\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"12\" y=\"46\" font-size=\"12\" font-weight=\"bold\" fill=\"currentColor\">https://</text><text x=\"176\" y=\"46\" font-size=\"11\" fill=\"currentColor\">protocolo (S de seguro)</text><rect x=\"4\" y=\"60\" width=\"312\" height=\"30\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"12\" y=\"80\" font-size=\"12\" font-weight=\"bold\" fill=\"currentColor\">www.exemplo.sp.gov.br</text><text x=\"176\" y=\"80\" font-size=\"11\" fill=\"currentColor\">domínio: dono do site</text><rect x=\"4\" y=\"94\" width=\"312\" height=\"30\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"12\" y=\"114\" font-size=\"12\" font-weight=\"bold\" fill=\"currentColor\">/obras/edital.pdf</text><text x=\"176\" y=\"114\" font-size=\"11\" fill=\"currentColor\">caminho até o arquivo</text></svg><p><b>HTTPS</b> usa certificado para <b>criptografar</b> a conexão entre o navegador e o site. Protege o caminho, não garante que o dono do site é honesto: confira o <b>domínio</b>.</p><p>Finais: <code>.gov.br</code> governo, <code>.com.br</code> comércio, <code>.org.br</code> entidades sem fins lucrativos.</p><div class=\"callout\"><b>Phishing</b>: e-mail ou site falso que imita um confiável para roubar dados.</div>"
+     "html": "<svg viewBox=\"0 0 320 128\"><text x=\"160\" y=\"16\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">https://www.exemplo.sp.gov.br/obras/edital.pdf</text><rect x=\"4\" y=\"26\" width=\"312\" height=\"30\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"12\" y=\"46\" font-size=\"12\" font-weight=\"bold\" fill=\"currentColor\">https://</text><text x=\"176\" y=\"46\" font-size=\"11\" fill=\"currentColor\">protocolo (S de seguro)</text><rect x=\"4\" y=\"60\" width=\"312\" height=\"30\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"12\" y=\"80\" font-size=\"12\" font-weight=\"bold\" fill=\"currentColor\">www.exemplo.sp.gov.br</text><text x=\"176\" y=\"80\" font-size=\"11\" fill=\"currentColor\">domínio: dono do site</text><rect x=\"4\" y=\"94\" width=\"312\" height=\"30\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"12\" y=\"114\" font-size=\"12\" font-weight=\"bold\" fill=\"currentColor\">/obras/edital.pdf</text><text x=\"176\" y=\"114\" font-size=\"11\" fill=\"currentColor\">caminho até o arquivo</text></svg><p><b>HTTPS</b> usa certificado para <b>criptografar</b> a conexão entre o navegador e o site. Protege o caminho, não garante que o dono do site é honesto: confira o <b>domínio</b>.</p><p>Finais: <code>.gov.br</code> governo, <code>.com.br</code> comércio, <code>.org.br</code> entidades sem fins lucrativos.</p><div class=\"callout\"><b>Phishing</b>: e-mail ou site falso que imita um confiável para roubar dados.</div>",
+     "pontos": [
+      "URL = protocolo + domínio + caminho",
+      "<b>HTTPS</b> criptografa; não prova que o site é honesto",
+      "Confira o <b>domínio</b>: .gov.br governo, .com.br comércio",
+      "<b>Phishing</b>: e-mail ou site falso para roubar dados"
+     ]
     },
     {
      "t": "dica",
      "titulo": "Pegadinhas de e-mail e o que decorar",
-     "html": "<ul><li><b>Cco invertido</b>: a banca troca quem enxerga quem e põe na alternativa um nome que nem está no cabeçalho. Regra: Cco vê Para e Cc; só o remetente vê o Cco.</li><li><b>Pasta vizinha</b>: não enviada é Rascunhos, não Caixa de Saída. Estrela do Gmail é \"Com estrela\", não Favoritos.</li><li><b>Anexo</b>: Responder não leva, Encaminhar leva; arquivo só para um, duas mensagens.</li><li><b>Busca</b>: aspas, menos, <code>site:</code>, <code>filetype:</code>.</li><li><b>Anônima</b>: some histórico, cookies e formulários; ficam downloads e favoritos; não é VPN.</li><li><b>Chrome</b>: Ctrl + T, W, H, J, D, L e 9.</li></ul>"
+     "html": "<ul><li><b>Cco invertido</b>: a banca troca quem enxerga quem e põe na alternativa um nome que nem está no cabeçalho. Regra: Cco vê Para e Cc; só o remetente vê o Cco.</li><li><b>Pasta vizinha</b>: não enviada é Rascunhos, não Caixa de Saída. Estrela do Gmail é \"Com estrela\", não Favoritos.</li><li><b>Anexo</b>: Responder não leva, Encaminhar leva; arquivo só para um, duas mensagens.</li><li><b>Busca</b>: aspas, menos, <code>site:</code>, <code>filetype:</code>.</li><li><b>Anônima</b>: some histórico, cookies e formulários; ficam downloads e favoritos; não é VPN.</li><li><b>Chrome</b>: Ctrl + T, W, H, J, D, L e 9.</li></ul>",
+     "pontos": [
+      "Cco vê Para e Cc; só o remetente vê o Cco",
+      "Não enviada = Rascunhos; estrela = \"Com estrela\"",
+      "Responder não leva anexo; Encaminhar leva",
+      "Anônima: ficam downloads e favoritos; não é VPN"
+     ]
     }
    ]
   }
@@ -570,5 +634,64 @@
    "explicacao": "Primeiro isole o endereço do servidor: o trecho entre https:// e a primeira barra. Depois, leia-o da direita para a esquerda.<br>1. O endereço do servidor é <code>guaratingueta.sp.gov.br.atualiza-dados.com</code>.<br>2. Quem manda nesse endereço é o domínio final, <code>atualiza-dados.com</code>; o trecho \"guaratingueta.sp.gov.br\" à esquerda é só um subdomínio escolhido pelo golpista para enganar.<br>3. Pedido de senha por link, em nome de órgão conhecido, é o padrão do phishing: mensagem ou site falso que imita entidade confiável para roubar dados.<br>Erros dos distratores: HTTPS só criptografa a conexão e não prova quem é o dono do site; conter \"gov.br\" no meio do endereço não basta; o nome exibido do remetente pode ser falsificado; e o golpe dispensa anexo, bastando o link.",
    "fonte": "Cartilha de Segurança para Internet (cartilha.cert.br) – phishing"
   }
- ]
+ ],
+ "mapa": {
+  "centro": "E-mail e Internet",
+  "ramos": [
+   {
+    "titulo": "Busca no Google",
+    "itens": [
+     "\"frase exata\" entre aspas; -palavra exclui",
+     "Menos colado na palavra e fora das aspas",
+     "site: e filetype: sem espaço após os dois-pontos",
+     "OR em maiúsculas: qualquer um dos termos"
+    ]
+   },
+   {
+    "titulo": "Navegação anônima",
+    "itens": [
+     "Ctrl+Shift+N (Chrome e Edge); Firefox Ctrl+Shift+P",
+     "Some: histórico, cookies, dados de sites, formulários",
+     "Ficam: arquivos baixados e favoritos",
+     "Não é VPN: sites, rede e provedor veem"
+    ]
+   },
+   {
+    "titulo": "Atalhos do Chrome",
+    "itens": [
+     "Ctrl+T nova guia, Ctrl+W fecha, Ctrl+Shift+T reabre",
+     "H histórico, J downloads, D favorito, L endereço",
+     "Ctrl+9 = última guia, não a 9ª",
+     "Ctrl+P: imprimir ou Salvar como PDF"
+    ]
+   },
+   {
+    "titulo": "Para, Cc, Cco e respostas",
+    "itens": [
+     "Cco vê Para e Cc; só o remetente vê o Cco",
+     "Responder a todos: remetente + Para + Cc",
+     "Respostas sem anexo; Encaminhar leva os anexos",
+     "Anexo só para um: duas mensagens"
+    ]
+   },
+   {
+    "titulo": "Pastas e anexos",
+    "itens": [
+     "Não enviada: Rascunhos; não saiu: Caixa de Saída",
+     "Gmail: 25 MB; acima vira link do Google Drive",
+     "Outlook 2016: 20 MB; .exe e .bat barrados",
+     "Estrela do Gmail: Com estrela; Lixeira 30 dias"
+    ]
+   },
+   {
+    "titulo": "URL, HTTPS e protocolos",
+    "itens": [
+     "URL = protocolo + domínio + caminho",
+     "HTTPS criptografa, não prova que o site é honesto",
+     "Domínio real é o final: leia da direita",
+     "SMTP envia; POP baixa; IMAP sincroniza"
+    ]
+   }
+  ]
+ }
 }

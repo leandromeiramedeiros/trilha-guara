@@ -33,12 +33,24 @@
     {
      "t": "conceito",
      "titulo": "Água de chuva na descarga: pH até quanto?",
-     "html": "<p>Um prédio capta a chuva do telhado e usa na descarga do vaso. A VUNESP pergunta: qual faixa de pH essa água precisa ter? Quem chuta \"6 a 8\" perde o ponto.</p><svg viewBox=\"0 0 320 150\"><polyline points=\"10,60 60,20 110,60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"110\" y1=\"60\" x2=\"128\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"125\" y1=\"60\" x2=\"125\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"105\" y=\"100\" width=\"40\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"125\" y=\"145\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">descarte inicial</text><line x1=\"145\" y1=\"110\" x2=\"185\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"185\" y=\"85\" width=\"50\" height=\"45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"210\" y=\"145\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">cisterna</text><line x1=\"235\" y1=\"100\" x2=\"265\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"265,95 275,100 265,105\" fill=\"currentColor\"/><text x=\"278\" y=\"96\" font-size=\"12\" fill=\"currentColor\">vaso,</text><text x=\"278\" y=\"110\" font-size=\"12\" fill=\"currentColor\">rega</text><text x=\"60\" y=\"14\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">telhado</text><text x=\"132\" y=\"54\" font-size=\"12\" fill=\"currentColor\">calha</text></svg><p>Água de chuva de cobertura: <b>NBR 15527:2019</b>. Água cinza e outras fontes não potáveis: <b>NBR 16783:2019</b>. Nas duas, <b>pH de 6,0 a 9,0</b>.</p>"
+     "html": "<p>Um prédio capta a chuva do telhado e usa na descarga do vaso. A VUNESP pergunta: qual faixa de pH essa água precisa ter? Quem chuta \"6 a 8\" perde o ponto.</p><svg viewBox=\"0 0 320 150\"><polyline points=\"10,60 60,20 110,60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"110\" y1=\"60\" x2=\"128\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"125\" y1=\"60\" x2=\"125\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"105\" y=\"100\" width=\"40\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"125\" y=\"145\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">descarte inicial</text><line x1=\"145\" y1=\"110\" x2=\"185\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"185\" y=\"85\" width=\"50\" height=\"45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"210\" y=\"145\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">cisterna</text><line x1=\"235\" y1=\"100\" x2=\"265\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"265,95 275,100 265,105\" fill=\"currentColor\"/><text x=\"278\" y=\"96\" font-size=\"12\" fill=\"currentColor\">vaso,</text><text x=\"278\" y=\"110\" font-size=\"12\" fill=\"currentColor\">rega</text><text x=\"60\" y=\"14\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">telhado</text><text x=\"132\" y=\"54\" font-size=\"12\" fill=\"currentColor\">calha</text></svg><p>Água de chuva de cobertura: <b>NBR 15527:2019</b>. Água cinza e outras fontes não potáveis: <b>NBR 16783:2019</b>. Nas duas, <b>pH de 6,0 a 9,0</b>.</p>",
+     "pontos": [
+      "Chuva de telhado: <b>NBR 15527:2019</b>",
+      "Água cinza e outras não potáveis: <b>NBR 16783:2019</b>",
+      "Nas duas: <b>pH de 6,0 a 9,0</b> (não \"6 a 8\")"
+     ]
     },
     {
      "t": "conceito",
      "titulo": "A tabela de qualidade",
-     "html": "<table><thead><tr><th>Parâmetro</th><th>Chuva (15527)</th><th>Outras (16783)</th></tr></thead><tbody><tr><td>pH</td><td>6,0 a 9,0</td><td>6,0 a 9,0</td></tr><tr><td>Turbidez</td><td>&lt; 5,0 uT</td><td>≤ 5 uT</td></tr><tr><td><i>E. coli</i></td><td>&lt; 200 NMP/100 mL</td><td>≤ 200 NMP/100 mL</td></tr><tr><td>Extras</td><td>—</td><td>DBO, cloro residual, condutividade</td></tr></tbody></table><div class=\"callout\">Ausência de <i>E. coli</i> na amostra dispensa a contagem. Os parâmetros são analisados periodicamente.</div>"
+     "html": "<table><thead><tr><th>Parâmetro</th><th>Chuva (15527)</th><th>Outras (16783)</th></tr></thead><tbody><tr><td>pH</td><td>6,0 a 9,0</td><td>6,0 a 9,0</td></tr><tr><td>Turbidez</td><td>&lt; 5,0 uT</td><td>≤ 5 uT</td></tr><tr><td><i>E. coli</i></td><td>&lt; 200 NMP/100 mL</td><td>≤ 200 NMP/100 mL</td></tr><tr><td>Extras</td><td>—</td><td>DBO, cloro residual, condutividade</td></tr></tbody></table><div class=\"callout\">Ausência de <i>E. coli</i> na amostra dispensa a contagem. Os parâmetros são analisados periodicamente.</div>",
+     "pontos": [
+      "pH <b>6,0 a 9,0</b> nas duas normas",
+      "Turbidez &lt; <b>5,0 uT</b>; <i>E. coli</i> &lt; <b>200 NMP/100 mL</b>",
+      "A 16783 soma DBO, cloro residual e condutividade",
+      "Sem <i>E. coli</i> na amostra: dispensa a contagem"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 130\"><text x=\"160\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">pH aceito nas duas normas</text><path d=\"M20 70 L100 70 M220 70 L300 70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"100\" y=\"55\" width=\"120\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"75\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">faixa ok</text><line x1=\"100\" y1=\"48\" x2=\"100\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"220\" y1=\"48\" x2=\"220\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"100\" y=\"106\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">6,0</text><text x=\"220\" y=\"106\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">9,0</text><text x=\"160\" y=\"124\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">15527 (chuva) = 16783 (outras)</text></svg>"
     },
     {
      "t": "quiz",
@@ -62,12 +74,18 @@
       "<b>Atalho de unidade.</b> 1 mm de chuva sobre 1 m² = 1 m² × 0,001 m = 0,001 m³ = <b>1 L</b>.",
       "<b>Conta.</b> 2 mm × 400 m² = <b>800 L</b>."
      ],
-     "resposta": "<b>800 L</b> (0,8 m³) por evento de chuva. Checagem: 1 L por mm por m², logo 2 × 400 = 800."
+     "resposta": "<b>800 L</b> (0,8 m³) por evento de chuva. Checagem: 1 L por mm por m², logo 2 × 400 = 800.",
+     "fig": "<svg viewBox=\"0 0 320 145\"><text x=\"85\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">2 mm de chuva</text><rect x=\"20\" y=\"28\" width=\"130\" height=\"6\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"20\" y=\"40\" width=\"130\" height=\"70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"85\" y=\"80\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">400 m²</text><line x1=\"155\" y1=\"75\" x2=\"192\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"190,69 200,75 190,81\" fill=\"currentColor\"/><rect x=\"205\" y=\"40\" width=\"100\" height=\"70\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"255\" y=\"72\" text-anchor=\"middle\" font-size=\"15\" fill=\"currentColor\">800 L</text><text x=\"255\" y=\"94\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">descarte</text><text x=\"160\" y=\"135\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">1 mm × 1 m² = 1 L</text></svg>"
     },
     {
      "t": "conceito",
      "titulo": "Potável em cima, sempre",
-     "html": "<svg viewBox=\"0 0 320 200\"><line x1=\"10\" y1=\"20\" x2=\"310\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"14\" y=\"14\" font-size=\"12\" fill=\"currentColor\">nível do terreno</text><circle cx=\"90\" cy=\"50\" r=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"108\" y=\"54\" font-size=\"12\" fill=\"currentColor\">água potável (em cima)</text><circle cx=\"90\" cy=\"110\" r=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"108\" y=\"114\" font-size=\"12\" fill=\"currentColor\">água não potável</text><circle cx=\"90\" cy=\"170\" r=\"10\" fill=\"currentColor\"/><text x=\"108\" y=\"174\" font-size=\"12\" fill=\"currentColor\">esgoto (embaixo)</text><line x1=\"60\" y1=\"60\" x2=\"60\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"54\" y1=\"60\" x2=\"66\" y2=\"60\" stroke=\"currentColor\"/><line x1=\"54\" y1=\"100\" x2=\"66\" y2=\"100\" stroke=\"currentColor\"/><text x=\"10\" y=\"84\" font-size=\"12\" fill=\"currentColor\">30 cm</text></svg><ul><li>Tubulações enterradas: no mínimo <b>30 cm na horizontal e 30 cm na vertical</b>.</li><li>Reservatório de chuva ao lado do potável: no mínimo <b>60 cm</b>. Um sobre o outro: o <b>potável em cima</b>.</li></ul><p>Tubos: NBR 16783:2019 (itens 5.4.5.5 e 5.4.5.6). Reservatórios: NBR 15527:2019.</p>"
+     "html": "<svg viewBox=\"0 0 320 200\"><line x1=\"10\" y1=\"20\" x2=\"310\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"14\" y=\"14\" font-size=\"12\" fill=\"currentColor\">nível do terreno</text><circle cx=\"90\" cy=\"50\" r=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"108\" y=\"54\" font-size=\"12\" fill=\"currentColor\">água potável (em cima)</text><circle cx=\"90\" cy=\"110\" r=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"108\" y=\"114\" font-size=\"12\" fill=\"currentColor\">água não potável</text><circle cx=\"90\" cy=\"170\" r=\"10\" fill=\"currentColor\"/><text x=\"108\" y=\"174\" font-size=\"12\" fill=\"currentColor\">esgoto (embaixo)</text><line x1=\"60\" y1=\"60\" x2=\"60\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"54\" y1=\"60\" x2=\"66\" y2=\"60\" stroke=\"currentColor\"/><line x1=\"54\" y1=\"100\" x2=\"66\" y2=\"100\" stroke=\"currentColor\"/><text x=\"10\" y=\"84\" font-size=\"12\" fill=\"currentColor\">30 cm</text></svg><ul><li>Tubulações enterradas: no mínimo <b>30 cm na horizontal e 30 cm na vertical</b>.</li><li>Reservatório de chuva ao lado do potável: no mínimo <b>60 cm</b>. Um sobre o outro: o <b>potável em cima</b>.</li></ul><p>Tubos: NBR 16783:2019 (itens 5.4.5.5 e 5.4.5.6). Reservatórios: NBR 15527:2019.</p>",
+     "pontos": [
+      "Tubos enterrados: <b>30 cm</b> na horizontal e <b>30 cm</b> na vertical",
+      "Reservatórios lado a lado: mínimo <b>60 cm</b>",
+      "De cima para baixo: potável, não potável, esgoto"
+     ]
     },
     {
      "t": "quiz",
@@ -84,12 +102,23 @@
     {
      "t": "conceito",
      "titulo": "De onde vem cada água",
-     "html": "<table><thead><tr><th>Água</th><th>Origem</th></tr></thead><tbody><tr><td>Chuva</td><td>cobertura não transitada (telhado)</td></tr><tr><td>Pluvial</td><td>superfície transitada (pátio)</td></tr><tr><td>Cinza clara</td><td>chuveiro, lavatório, tanque, máquina de lavar roupa</td></tr><tr><td>Cinza escura</td><td>pia de cozinha, lava-louça</td></tr><tr><td>Negra</td><td>vaso sanitário e mictório</td></tr></tbody></table><p>Toda tubulação não potável leva <b>cor diferenciada e aviso</b> \"água não potável\". Ducha higiênica nunca recebe água não potável.</p>"
+     "html": "<table><thead><tr><th>Água</th><th>Origem</th></tr></thead><tbody><tr><td>Chuva</td><td>cobertura não transitada (telhado)</td></tr><tr><td>Pluvial</td><td>superfície transitada (pátio)</td></tr><tr><td>Cinza clara</td><td>chuveiro, lavatório, tanque, máquina de lavar roupa</td></tr><tr><td>Cinza escura</td><td>pia de cozinha, lava-louça</td></tr><tr><td>Negra</td><td>vaso sanitário e mictório</td></tr></tbody></table><p>Toda tubulação não potável leva <b>cor diferenciada e aviso</b> \"água não potável\". Ducha higiênica nunca recebe água não potável.</p>",
+     "pontos": [
+      "Chuva = telhado; pluvial = superfície transitada (pátio)",
+      "Cinza clara: chuveiro, lavatório, tanque, máquina de lavar",
+      "Cinza escura: pia e lava-louça; negra: vaso e mictório",
+      "Tubo não potável: cor e aviso; ducha higiênica nunca"
+     ]
     },
     {
      "t": "dica",
      "titulo": "Como a VUNESP cobra",
-     "html": "<ul><li>É o molde que mais cai no tópico: 7 das 16 questões.</li><li><b>pH de 6,0 a 9,0</b>: pede a faixa ou só o máximo, 9,0.</li><li><b>Turbidez de 5,0 uT</b>: vem junto com o pH máximo.</li><li><b>30 cm e 30 cm</b>: tubulações enterradas (horizontal e vertical).</li><li><b>60 cm</b>: reservatórios lado a lado.</li></ul><div class=\"callout\">Distrator clássico: trocar 30 cm por 60 cm ou colocar o potável embaixo. Grave: tubo 30, caixa 60, potável em cima.</div>"
+     "html": "<ul><li>É o molde que mais cai no tópico: 7 das 16 questões.</li><li><b>pH de 6,0 a 9,0</b>: pede a faixa ou só o máximo, 9,0.</li><li><b>Turbidez de 5,0 uT</b>: vem junto com o pH máximo.</li><li><b>30 cm e 30 cm</b>: tubulações enterradas (horizontal e vertical).</li><li><b>60 cm</b>: reservatórios lado a lado.</li></ul><div class=\"callout\">Distrator clássico: trocar 30 cm por 60 cm ou colocar o potável embaixo. Grave: tubo 30, caixa 60, potável em cima.</div>",
+     "pontos": [
+      "pH <b>6,0 a 9,0</b>: pedem a faixa ou só o máximo, 9,0",
+      "Turbidez <b>5,0 uT</b> vem junto com o pH máximo",
+      "Grave: <b>tubo 30, caixa 60, potável em cima</b>"
+     ]
     }
    ]
   },
@@ -101,12 +130,23 @@
     {
      "t": "conceito",
      "titulo": "Telha de amianto vai em qual caçamba?",
-     "html": "<p>Na reforma de um galpão saem blocos quebrados, madeira, placas de gesso e telhas de fibrocimento com amianto. Cada um vai para uma caçamba diferente. A VUNESP dá o resíduo e pede a classe, ou dá a definição e pede a letra.</p><svg viewBox=\"0 0 320 135\"><polygon points=\"5,40 75,40 65,90 15,90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"40\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">A</text><text x=\"40\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">bloco,</text><text x=\"40\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">concreto</text><polygon points=\"83,40 153,40 143,90 93,90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"118\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">B</text><text x=\"118\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">madeira,</text><text x=\"118\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">gesso, vidro</text><polygon points=\"161,40 231,40 221,90 171,90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"196\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">C</text><text x=\"196\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">sem tecnologia</text><text x=\"196\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">viável</text><polygon points=\"239,40 309,40 299,90 249,90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"274\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">D</text><text x=\"274\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">amianto,</text><text x=\"274\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">tinta</text><text x=\"160\" y=\"24\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Uma caçamba por classe (CONAMA 307/2002)</text></svg><p>Regra: <b>Resolução CONAMA 307/2002, art. 3º</b>, com as alterações posteriores.</p>"
+     "html": "<p>Na reforma de um galpão saem blocos quebrados, madeira, placas de gesso e telhas de fibrocimento com amianto. Cada um vai para uma caçamba diferente. A VUNESP dá o resíduo e pede a classe, ou dá a definição e pede a letra.</p><svg viewBox=\"0 0 320 135\"><polygon points=\"5,40 75,40 65,90 15,90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"40\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">A</text><text x=\"40\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">bloco,</text><text x=\"40\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">concreto</text><polygon points=\"83,40 153,40 143,90 93,90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"118\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">B</text><text x=\"118\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">madeira,</text><text x=\"118\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">gesso, vidro</text><polygon points=\"161,40 231,40 221,90 171,90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"196\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">C</text><text x=\"196\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">sem tecnologia</text><text x=\"196\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">viável</text><polygon points=\"239,40 309,40 299,90 249,90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"274\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">D</text><text x=\"274\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">amianto,</text><text x=\"274\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">tinta</text><text x=\"160\" y=\"24\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Uma caçamba por classe (CONAMA 307/2002)</text></svg><p>Regra: <b>Resolução CONAMA 307/2002, art. 3º</b>, com as alterações posteriores.</p>",
+     "pontos": [
+      "Resíduo de obra: <b>CONAMA 307/2002, art. 3º</b>",
+      "Uma caçamba por classe: A, B, C, D",
+      "Telha com amianto: classe <b>D</b>"
+     ]
     },
     {
      "t": "conceito",
      "titulo": "As quatro classes",
-     "html": "<table><thead><tr><th>Classe</th><th>Definição</th><th>Exemplos</th></tr></thead><tbody><tr><td><b>A</b></td><td>reciclável como <b>agregado</b></td><td>tijolo, bloco, telha cerâmica, argamassa, concreto, solo de terraplenagem</td></tr><tr><td><b>B</b></td><td>reciclável para <b>outras destinações</b></td><td>plástico, papel, metal, vidro, madeira, gesso</td></tr><tr><td><b>C</b></td><td><b>sem tecnologia</b> viável de reciclagem</td><td>(o que não tem reciclagem viável)</td></tr><tr><td><b>D</b></td><td><b>perigoso</b></td><td>tinta, solvente, óleo, amianto</td></tr></tbody></table><div class=\"callout\">A = Agregado. D = Danoso.</div>"
+     "html": "<table><thead><tr><th>Classe</th><th>Definição</th><th>Exemplos</th></tr></thead><tbody><tr><td><b>A</b></td><td>reciclável como <b>agregado</b></td><td>tijolo, bloco, telha cerâmica, argamassa, concreto, solo de terraplenagem</td></tr><tr><td><b>B</b></td><td>reciclável para <b>outras destinações</b></td><td>plástico, papel, metal, vidro, madeira, gesso</td></tr><tr><td><b>C</b></td><td><b>sem tecnologia</b> viável de reciclagem</td><td>(o que não tem reciclagem viável)</td></tr><tr><td><b>D</b></td><td><b>perigoso</b></td><td>tinta, solvente, óleo, amianto</td></tr></tbody></table><div class=\"callout\">A = Agregado. D = Danoso.</div>",
+     "pontos": [
+      "<b>A</b> = agregado: tijolo, bloco, telha cerâmica, concreto",
+      "<b>B</b> = outras destinações: plástico, papel, metal, vidro, gesso",
+      "<b>C</b> = sem tecnologia viável de reciclagem",
+      "<b>D</b> = perigoso (Danoso): tinta, solvente, óleo, amianto"
+     ]
     },
     {
      "t": "quiz",
@@ -123,7 +163,14 @@
     {
      "t": "conceito",
      "titulo": "Para onde vai cada classe",
-     "html": "<table><thead><tr><th>Classe</th><th>Destino (art. 10)</th></tr></thead><tbody><tr><td>A</td><td>reutilizar ou reciclar como agregado, ou aterro de resíduos classe A de reservação para usos futuros</td></tr><tr><td>B</td><td>reutilizar, reciclar ou armazenamento temporário</td></tr><tr><td>C e D</td><td>armazenar, transportar e destinar conforme normas técnicas específicas</td></tr></tbody></table><div class=\"callout\"><b>Proibido</b> (art. 4º, § 1º): aterro de resíduos sólidos urbanos, bota-fora, encosta, corpo d'água, lote vago e área protegida por lei.</div>"
+     "html": "<table><thead><tr><th>Classe</th><th>Destino (art. 10)</th></tr></thead><tbody><tr><td>A</td><td>reutilizar ou reciclar como agregado, ou aterro de resíduos classe A de reservação para usos futuros</td></tr><tr><td>B</td><td>reutilizar, reciclar ou armazenamento temporário</td></tr><tr><td>C e D</td><td>armazenar, transportar e destinar conforme normas técnicas específicas</td></tr></tbody></table><div class=\"callout\"><b>Proibido</b> (art. 4º, § 1º): aterro de resíduos sólidos urbanos, bota-fora, encosta, corpo d'água, lote vago e área protegida por lei.</div>",
+     "pontos": [
+      "A: reciclar como agregado ou aterro classe A (reservação)",
+      "B: reutilizar, reciclar ou armazenamento temporário",
+      "C e D: conforme normas técnicas específicas",
+      "<b>Proibido</b>: aterro urbano, bota-fora, encosta, lote vago"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 175\"><rect x=\"10\" y=\"22\" width=\"86\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"53\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Classe A</text><path d=\"M96 37 L112 37 L112 22 L122 22 M112 37 L112 58 L122 58\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"122,17 130,22 122,27\" fill=\"currentColor\"/><polygon points=\"122,53 130,58 122,63\" fill=\"currentColor\"/><rect x=\"132\" y=\"8\" width=\"178\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"221\" y=\"27\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">reciclar como agregado</text><rect x=\"132\" y=\"44\" width=\"178\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"221\" y=\"63\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">aterro classe A</text><rect x=\"10\" y=\"88\" width=\"300\" height=\"80\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"108\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">PROIBIDO (art. 4º, § 1º)</text><text x=\"160\" y=\"130\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">aterro urbano, bota-fora, encosta,</text><text x=\"160\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">corpo d'água, lote vago, área protegida</text></svg>"
     },
     {
      "t": "quiz",
@@ -140,7 +187,14 @@
     {
      "t": "conceito",
      "titulo": "Quem faz o quê",
-     "html": "<table><thead><tr><th>Quem</th><th>Faz</th></tr></thead><tbody><tr><td>Município</td><td>Plano Municipal de Gestão de RCC (art. 5º)</td></tr><tr><td>Grande gerador</td><td>Plano de Gerenciamento de RCC, apresentado com o projeto da obra (art. 8º)</td></tr><tr><td>Todo gerador</td><td>prioriza a não geração; depois redução, reutilização, reciclagem, tratamento e disposição dos rejeitos (art. 4º)</td></tr></tbody></table><p>Normas: <b>NBR 15112</b> (transbordo e triagem), <b>15113</b> (aterro classe A), <b>15114</b> (reciclagem), <b>15115 e 15116</b> (agregado reciclado).</p>"
+     "html": "<table><thead><tr><th>Quem</th><th>Faz</th></tr></thead><tbody><tr><td>Município</td><td>Plano Municipal de Gestão de RCC (art. 5º)</td></tr><tr><td>Grande gerador</td><td>Plano de Gerenciamento de RCC, apresentado com o projeto da obra (art. 8º)</td></tr><tr><td>Todo gerador</td><td>prioriza a não geração; depois redução, reutilização, reciclagem, tratamento e disposição dos rejeitos (art. 4º)</td></tr></tbody></table><p>Normas: <b>NBR 15112</b> (transbordo e triagem), <b>15113</b> (aterro classe A), <b>15114</b> (reciclagem), <b>15115 e 15116</b> (agregado reciclado).</p>",
+     "pontos": [
+      "Município: Plano Municipal de <b>Gestão</b> de RCC (art. 5º)",
+      "Grande gerador: Plano de <b>Gerenciamento</b>, com o projeto",
+      "Todo gerador: prioriza a não geração",
+      "NBR 15113: aterro classe A; NBR 15114: reciclagem"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 120\"><rect x=\"10\" y=\"10\" width=\"145\" height=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"165\" y=\"10\" width=\"145\" height=\"100\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"82\" y=\"34\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">Município</text><text x=\"82\" y=\"62\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Plano Municipal</text><text x=\"82\" y=\"80\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">de GESTÃO</text><text x=\"82\" y=\"98\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">(art. 5º)</text><text x=\"237\" y=\"34\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">Grande gerador</text><text x=\"237\" y=\"62\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Plano de</text><text x=\"237\" y=\"80\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">GERENCIAMENTO</text><text x=\"237\" y=\"98\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">(art. 8º)</text></svg>"
     },
     {
      "t": "quiz",
@@ -157,7 +211,14 @@
     {
      "t": "dica",
      "titulo": "Pegadinhas das classes",
-     "html": "<ul><li><b>Gesso</b> era classe C até 2011. Desde a Resolução CONAMA 431/2011 é <b>classe B</b>. Questão antiga com gesso em C segue o texto revogado.</li><li><b>Embalagem vazia de tinta imobiliária</b> (só filme seco) é <b>B</b> (Res. 469/2015). Tinta líquida é D.</li><li><b>Amianto</b> é <b>D</b> (Res. 348/2004).</li><li>Distrator comum: a letra certa com a definição de outra classe. Confira o par.</li><li>Aterro de RCC classe A (NBR 15113): já caiu o volume a partir do qual se exige monitoramento de água subterrânea, <b>10.000 m³</b>.</li></ul>"
+     "html": "<ul><li><b>Gesso</b> era classe C até 2011. Desde a Resolução CONAMA 431/2011 é <b>classe B</b>. Questão antiga com gesso em C segue o texto revogado.</li><li><b>Embalagem vazia de tinta imobiliária</b> (só filme seco) é <b>B</b> (Res. 469/2015). Tinta líquida é D.</li><li><b>Amianto</b> é <b>D</b> (Res. 348/2004).</li><li>Distrator comum: a letra certa com a definição de outra classe. Confira o par.</li><li>Aterro de RCC classe A (NBR 15113): já caiu o volume a partir do qual se exige monitoramento de água subterrânea, <b>10.000 m³</b>.</li></ul>",
+     "pontos": [
+      "<b>Gesso</b>: classe <b>B</b> desde 2011 (era C)",
+      "Embalagem vazia de tinta imobiliária: <b>B</b>; tinta líquida: <b>D</b>",
+      "<b>Amianto</b>: classe <b>D</b> (Res. 348/2004)",
+      "Aterro classe A: monitora água subterrânea a partir de <b>10.000 m³</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 140\"><line x1=\"15\" y1=\"50\" x2=\"305\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"50\" r=\"5\" fill=\"currentColor\"/><circle cx=\"183\" cy=\"50\" r=\"5\" fill=\"currentColor\"/><circle cx=\"270\" cy=\"50\" r=\"5\" fill=\"currentColor\"/><text x=\"30\" y=\"36\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">2004</text><text x=\"183\" y=\"36\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">2011</text><text x=\"270\" y=\"36\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">2015</text><text x=\"32\" y=\"76\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">amianto</text><text x=\"32\" y=\"94\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">→ D</text><text x=\"183\" y=\"76\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">gesso</text><text x=\"183\" y=\"94\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">C → B</text><text x=\"270\" y=\"76\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">embalagem</text><text x=\"270\" y=\"94\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">de tinta → B</text><text x=\"160\" y=\"128\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">gesso em C = texto revogado</text></svg>"
     }
    ]
   },
@@ -169,12 +230,24 @@
     {
      "t": "conceito",
      "titulo": "Afeta o feto: qual é o termo?",
-     "html": "<p>A VUNESP dá a definição e pede o nome. Os quatro termos vêm da NBR 10004:</p><table><thead><tr><th>Termo</th><th>Efeito</th></tr></thead><tbody><tr><td><b>Carcinogênico</b></td><td>causa câncer ou aumenta sua frequência</td></tr><tr><td><b>Mutagênico</b></td><td>danifica o material genético (DNA)</td></tr><tr><td><b>Teratogênico</b></td><td>altera embrião ou feto</td></tr><tr><td><b>Ecotóxico</b></td><td>traz risco ao meio ambiente</td></tr></tbody></table><div class=\"callout\"><b>Teras</b>, em grego, é monstro: malformação. <b>Muta</b> é mudar o gene. <b>Eco</b> é ambiente.</div>"
+     "html": "<p>A VUNESP dá a definição e pede o nome. Os quatro termos vêm da NBR 10004:</p><table><thead><tr><th>Termo</th><th>Efeito</th></tr></thead><tbody><tr><td><b>Carcinogênico</b></td><td>causa câncer ou aumenta sua frequência</td></tr><tr><td><b>Mutagênico</b></td><td>danifica o material genético (DNA)</td></tr><tr><td><b>Teratogênico</b></td><td>altera embrião ou feto</td></tr><tr><td><b>Ecotóxico</b></td><td>traz risco ao meio ambiente</td></tr></tbody></table><div class=\"callout\"><b>Teras</b>, em grego, é monstro: malformação. <b>Muta</b> é mudar o gene. <b>Eco</b> é ambiente.</div>",
+     "pontos": [
+      "<b>Teratogênico</b>: altera embrião ou feto (teras = monstro)",
+      "<b>Mutagênico</b>: danifica o material genético (DNA)",
+      "<b>Carcinogênico</b>: câncer; <b>ecotóxico</b>: risco ao ambiente"
+     ]
     },
     {
      "t": "conceito",
      "titulo": "As classes da NBR 10004:2004",
-     "html": "<table><thead><tr><th>Classe</th><th>O que é</th></tr></thead><tbody><tr><td><b>I</b></td><td>perigoso</td></tr><tr><td><b>II A</b></td><td>não perigoso e <b>não inerte</b> (pode ser biodegradável, combustível, solúvel)</td></tr><tr><td><b>II B</b></td><td>não perigoso e <b>inerte</b>: no ensaio de solubilização, os constituintes não passam dos padrões de potabilidade da água (salvo exceções listadas na norma)</td></tr></tbody></table><p>Perigo da Classe I: <b>CRIT-P</b>, ou seja, Corrosividade, Reatividade, Inflamabilidade, Toxicidade, Patogenicidade.</p>"
+     "html": "<table><thead><tr><th>Classe</th><th>O que é</th></tr></thead><tbody><tr><td><b>I</b></td><td>perigoso</td></tr><tr><td><b>II A</b></td><td>não perigoso e <b>não inerte</b> (pode ser biodegradável, combustível, solúvel)</td></tr><tr><td><b>II B</b></td><td>não perigoso e <b>inerte</b>: no ensaio de solubilização, os constituintes não passam dos padrões de potabilidade da água (salvo exceções listadas na norma)</td></tr></tbody></table><p>Perigo da Classe I: <b>CRIT-P</b>, ou seja, Corrosividade, Reatividade, Inflamabilidade, Toxicidade, Patogenicidade.</p>",
+     "pontos": [
+      "<b>I</b> = perigoso; <b>II A</b> = não inerte; <b>II B</b> = inerte",
+      "Perigo da Classe I: <b>CRIT-P</b>",
+      "CRIT-P: Corrosiv., Reativ., Inflamab., Toxic., Patogenic.",
+      "II B: solubilizado não passa do padrão de potabilidade"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 150\"><text x=\"160\" y=\"16\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">resíduo (NBR 10004:2004)</text><path d=\"M160 22 L65 40 M160 22 L230 40 M230 84 L190 100 M230 84 L277 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"10\" y=\"40\" width=\"110\" height=\"44\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"65\" y=\"58\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Classe I</text><text x=\"65\" y=\"76\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">perigoso</text><rect x=\"170\" y=\"40\" width=\"120\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"230\" y=\"58\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Classe II</text><text x=\"230\" y=\"76\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">não perigoso</text><rect x=\"150\" y=\"100\" width=\"80\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"190\" y=\"117\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">II A</text><text x=\"190\" y=\"135\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">não inerte</text><rect x=\"240\" y=\"100\" width=\"74\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"277\" y=\"117\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">II B</text><text x=\"277\" y=\"135\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">inerte</text><text x=\"65\" y=\"108\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">CRIT-P</text></svg>"
     },
     {
      "t": "quiz",
@@ -192,7 +265,12 @@
     {
      "t": "conceito",
      "titulo": "A escada da PNRS",
-     "html": "<p>Lei 12.305/2010, art. 9º: siga a ordem de cima para baixo.</p><svg viewBox=\"0 0 320 200\"><rect x=\"10\" y=\"8\" width=\"300\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">1 Não geração</text><rect x=\"25\" y=\"39\" width=\"270\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"57\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">2 Redução</text><rect x=\"40\" y=\"70\" width=\"240\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">3 Reutilização</text><rect x=\"55\" y=\"101\" width=\"210\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"119\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">4 Reciclagem</text><rect x=\"70\" y=\"132\" width=\"180\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">5 Tratamento</text><rect x=\"85\" y=\"163\" width=\"150\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"181\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">6 Disposição (rejeitos)</text></svg><p><b>Destinação</b> inclui reutilização, reciclagem, compostagem e aproveitamento energético. <b>Disposição</b> é pôr <b>rejeito</b> em aterro (art. 3º). Logística reversa obrigatória (art. 33): agrotóxicos, pilhas e baterias, pneus, óleos lubrificantes, lâmpadas e eletroeletrônicos.</p>"
+     "html": "<p>Lei 12.305/2010, art. 9º: siga a ordem de cima para baixo.</p><svg viewBox=\"0 0 320 200\"><rect x=\"10\" y=\"8\" width=\"300\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">1 Não geração</text><rect x=\"25\" y=\"39\" width=\"270\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"57\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">2 Redução</text><rect x=\"40\" y=\"70\" width=\"240\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">3 Reutilização</text><rect x=\"55\" y=\"101\" width=\"210\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"119\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">4 Reciclagem</text><rect x=\"70\" y=\"132\" width=\"180\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">5 Tratamento</text><rect x=\"85\" y=\"163\" width=\"150\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"181\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">6 Disposição (rejeitos)</text></svg><p><b>Destinação</b> inclui reutilização, reciclagem, compostagem e aproveitamento energético. <b>Disposição</b> é pôr <b>rejeito</b> em aterro (art. 3º). Logística reversa obrigatória (art. 33): agrotóxicos, pilhas e baterias, pneus, óleos lubrificantes, lâmpadas e eletroeletrônicos.</p>",
+     "pontos": [
+      "Não gerar → reduzir → reutilizar → reciclar → tratar → dispor",
+      "Disposição final: só <b>rejeito</b>, em aterro",
+      "Reversa: agrotóxico, pilha, pneu, óleo, lâmpada, eletroeletrônico"
+     ]
     },
     {
      "t": "quiz",
@@ -209,7 +287,12 @@
     {
      "t": "conceito",
      "titulo": "Lixão, aterro controlado e aterro sanitário",
-     "html": "<svg viewBox=\"0 0 320 190\"><polyline points=\"10,40 40,150 140,150 170,40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><line x1=\"10\" y1=\"40\" x2=\"170\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"5\"/><line x1=\"45\" y1=\"140\" x2=\"135\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"90\" y1=\"20\" x2=\"90\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"3 3\"/><text x=\"180\" y=\"44\" font-size=\"12\" fill=\"currentColor\">1 cobertura diária</text><text x=\"98\" y=\"18\" font-size=\"12\" fill=\"currentColor\">2 dreno de gases</text><text x=\"180\" y=\"96\" font-size=\"12\" fill=\"currentColor\">3 manta na base</text><text x=\"180\" y=\"110\" font-size=\"12\" fill=\"currentColor\">(impermeabiliza)</text><text x=\"180\" y=\"150\" font-size=\"12\" fill=\"currentColor\">4 dreno de chorume</text><text x=\"180\" y=\"164\" font-size=\"12\" fill=\"currentColor\">→ tratamento</text><text x=\"90\" y=\"95\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">resíduos</text></svg><ul><li><b>Lixão</b>: despejo a céu aberto, proibido (Lei 12.305/2010, art. 47).</li><li><b>Aterro controlado</b>: cobre com terra, sem impermeabilização nem tratamento de chorume.</li><li><b>Aterro sanitário</b>: tem os 4 itens do desenho.</li></ul>"
+     "html": "<svg viewBox=\"0 0 320 190\"><polyline points=\"10,40 40,150 140,150 170,40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><line x1=\"10\" y1=\"40\" x2=\"170\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"5\"/><line x1=\"45\" y1=\"140\" x2=\"135\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"90\" y1=\"20\" x2=\"90\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"3 3\"/><text x=\"180\" y=\"44\" font-size=\"12\" fill=\"currentColor\">1 cobertura diária</text><text x=\"98\" y=\"18\" font-size=\"12\" fill=\"currentColor\">2 dreno de gases</text><text x=\"180\" y=\"96\" font-size=\"12\" fill=\"currentColor\">3 manta na base</text><text x=\"180\" y=\"110\" font-size=\"12\" fill=\"currentColor\">(impermeabiliza)</text><text x=\"180\" y=\"150\" font-size=\"12\" fill=\"currentColor\">4 dreno de chorume</text><text x=\"180\" y=\"164\" font-size=\"12\" fill=\"currentColor\">→ tratamento</text><text x=\"90\" y=\"95\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">resíduos</text></svg><ul><li><b>Lixão</b>: despejo a céu aberto, proibido (Lei 12.305/2010, art. 47).</li><li><b>Aterro controlado</b>: cobre com terra, sem impermeabilização nem tratamento de chorume.</li><li><b>Aterro sanitário</b>: tem os 4 itens do desenho.</li></ul>",
+     "pontos": [
+      "<b>Lixão</b>: céu aberto, proibido (Lei 12.305/2010, art. 47)",
+      "<b>Controlado</b>: só cobre com terra",
+      "<b>Sanitário</b>: manta, chorume tratado, dreno de gás, cobertura"
+     ]
     },
     {
      "t": "quiz",
@@ -226,7 +309,13 @@
     {
      "t": "dica",
      "titulo": "Cores da coleta seletiva e outras pegadinhas",
-     "html": "<table><thead><tr><th>Cor</th><th>Resíduo</th></tr></thead><tbody><tr><td>Azul</td><td>papel e papelão</td></tr><tr><td>Vermelho</td><td>plástico</td></tr><tr><td>Verde</td><td>vidro</td></tr><tr><td>Amarelo</td><td>metal</td></tr><tr><td>Preto</td><td>madeira</td></tr><tr><td>Laranja</td><td>perigosos</td></tr><tr><td>Marrom</td><td>orgânicos</td></tr><tr><td>Cinza</td><td>não reciclável</td></tr></tbody></table><p>CONAMA 275/2001. Branco: serviço de saúde; roxo: radioativo.</p><div class=\"callout\">A ABNT publicou em 2024 a nova NBR 10004, em duas partes. As provas já aplicadas usam as classes I, II A e II B da edição de 2004. Na edição de 2024 ficaram só Classe 1 (perigoso) e Classe 2 (não perigoso).</div>"
+     "html": "<table><thead><tr><th>Cor</th><th>Resíduo</th></tr></thead><tbody><tr><td>Azul</td><td>papel e papelão</td></tr><tr><td>Vermelho</td><td>plástico</td></tr><tr><td>Verde</td><td>vidro</td></tr><tr><td>Amarelo</td><td>metal</td></tr><tr><td>Preto</td><td>madeira</td></tr><tr><td>Laranja</td><td>perigosos</td></tr><tr><td>Marrom</td><td>orgânicos</td></tr><tr><td>Cinza</td><td>não reciclável</td></tr></tbody></table><p>CONAMA 275/2001. Branco: serviço de saúde; roxo: radioativo.</p><div class=\"callout\">A ABNT publicou em 2024 a nova NBR 10004, em duas partes. As provas já aplicadas usam as classes I, II A e II B da edição de 2004. Na edição de 2024 ficaram só Classe 1 (perigoso) e Classe 2 (não perigoso).</div>",
+     "pontos": [
+      "Azul papel; vermelho plástico; verde vidro; amarelo metal",
+      "Preto madeira; laranja perigoso; marrom orgânico",
+      "Cinza não reciclável; branco saúde; roxo radioativo",
+      "NBR 10004 de 2024: só Classe 1 e 2; provas usam a de 2004"
+     ]
     }
    ]
   },
@@ -238,12 +327,25 @@
     {
      "t": "conceito",
      "titulo": "Placa solar sem bateria: e quando falta luz?",
-     "html": "<p>Uma casa tem placas fotovoltaicas ligadas à rede, sem bateria. Faltou energia na rua. A casa fica sem luz? Fica: o sistema <b>on-grid</b> se desliga por segurança, para não energizar a rede onde o eletricista trabalha.</p><p>Este bloco (eficiência, energia, selos) ainda não caiu nas provas analisadas da VUNESP. Estude o conceito e guarde poucos números.</p>"
+     "html": "<p>Uma casa tem placas fotovoltaicas ligadas à rede, sem bateria. Faltou energia na rua. A casa fica sem luz? Fica: o sistema <b>on-grid</b> se desliga por segurança, para não energizar a rede onde o eletricista trabalha.</p><p>Este bloco (eficiência, energia, selos) ainda não caiu nas provas analisadas da VUNESP. Estude o conceito e guarde poucos números.</p>",
+     "pontos": [
+      "<b>On-grid</b> sem bateria: faltou rede, o sistema desliga",
+      "Motivo: não energizar a rede onde o eletricista trabalha",
+      "Bloco ainda não caiu na VUNESP: guarde poucos números"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 125\"><rect x=\"10\" y=\"30\" width=\"80\" height=\"36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"50\" y=\"53\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">placas</text><line x1=\"90\" y1=\"48\" x2=\"120\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M97 38 L113 58 M113 38 L97 58\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"120\" y=\"30\" width=\"80\" height=\"36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"53\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">casa</text><line x1=\"200\" y1=\"48\" x2=\"232\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"232\" y=\"30\" width=\"78\" height=\"36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/><text x=\"271\" y=\"53\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">rede</text><path d=\"M207 38 L223 58 M223 38 L207 58\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"94\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">faltou rede: on-grid desliga</text><text x=\"160\" y=\"114\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">casa sem luz (segurança)</text></svg>"
     },
     {
      "t": "conceito",
      "titulo": "Projetar com o clima",
-     "html": "<table><thead><tr><th>Estratégia</th><th>Ideia</th></tr></thead><tbody><tr><td>Orientação solar</td><td>no Sudeste, a fachada norte pega sol quase o ano todo; a oeste, o sol forte da tarde</td></tr><tr><td>Ventilação cruzada</td><td>aberturas em paredes opostas: o ar entra por uma e sai pela outra</td></tr><tr><td>Sombreamento</td><td>beiral, brise, vegetação</td></tr><tr><td>Inércia térmica</td><td>parede pesada atrasa e amortece o calor</td></tr><tr><td>Iluminação natural</td><td>janela e abertura zenital</td></tr></tbody></table><p>A <b>NBR 15220-3</b> divide o Brasil em zonas bioclimáticas e indica estratégias para cada uma.</p>"
+     "html": "<table><thead><tr><th>Estratégia</th><th>Ideia</th></tr></thead><tbody><tr><td>Orientação solar</td><td>no Sudeste, a fachada norte pega sol quase o ano todo; a oeste, o sol forte da tarde</td></tr><tr><td>Ventilação cruzada</td><td>aberturas em paredes opostas: o ar entra por uma e sai pela outra</td></tr><tr><td>Sombreamento</td><td>beiral, brise, vegetação</td></tr><tr><td>Inércia térmica</td><td>parede pesada atrasa e amortece o calor</td></tr><tr><td>Iluminação natural</td><td>janela e abertura zenital</td></tr></tbody></table><p>A <b>NBR 15220-3</b> divide o Brasil em zonas bioclimáticas e indica estratégias para cada uma.</p>",
+     "pontos": [
+      "<b>Ventilação cruzada</b>: aberturas em paredes opostas",
+      "Sombreamento: beiral, brise, vegetação",
+      "<b>Inércia térmica</b>: parede pesada atrasa e amortece o calor",
+      "Zonas bioclimáticas: <b>NBR 15220-3</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 150\"><path d=\"M60 55 L60 20 L260 20 L260 55 M260 85 L260 120 L60 120 L60 85\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"8\" y1=\"70\" x2=\"298\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><polygon points=\"298,64 310,70 298,76\" fill=\"currentColor\"/><text x=\"30\" y=\"58\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">entra</text><text x=\"290\" y=\"58\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">sai</text><text x=\"160\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">ventilação cruzada</text><text x=\"160\" y=\"142\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">aberturas em paredes opostas</text></svg>"
     },
     {
      "t": "quiz",
@@ -260,12 +362,23 @@
     {
      "t": "conceito",
      "titulo": "Fotovoltaica e a Lei 14.300/2022",
-     "html": "<ul><li><b>On-grid</b>: módulos → inversor (corrente contínua em alternada) → rede, com medidor bidirecional. A sobra vira crédito.</li><li><b>Off-grid</b>: acrescenta baterias e controlador de carga; não depende da rede.</li></ul><table><tbody><tr><td>Microgeração</td><td>até 75 kW</td></tr><tr><td>Minigeração</td><td>acima de 75 kW</td></tr><tr><td>Validade do crédito</td><td>60 meses</td></tr></tbody></table><p>Fonte: Lei 14.300/2022, arts. 1º e 13.</p>"
+     "html": "<ul><li><b>On-grid</b>: módulos → inversor (corrente contínua em alternada) → rede, com medidor bidirecional. A sobra vira crédito.</li><li><b>Off-grid</b>: acrescenta baterias e controlador de carga; não depende da rede.</li></ul><table><tbody><tr><td>Microgeração</td><td>até 75 kW</td></tr><tr><td>Minigeração</td><td>acima de 75 kW</td></tr><tr><td>Validade do crédito</td><td>60 meses</td></tr></tbody></table><p>Fonte: Lei 14.300/2022, arts. 1º e 13.</p>",
+     "pontos": [
+      "On-grid: módulos → inversor (CC em CA) → rede; sobra = crédito",
+      "Off-grid: baterias e controlador de carga",
+      "Micro até <b>75 kW</b>; mini acima; crédito vale <b>60 meses</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 135\"><text x=\"160\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Lei 14.300/2022</text><rect x=\"20\" y=\"36\" width=\"140\" height=\"32\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"160\" y=\"36\" width=\"140\" height=\"32\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"90\" y=\"57\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">microgeração</text><text x=\"230\" y=\"57\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">minigeração</text><text x=\"90\" y=\"88\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">até 75 kW</text><text x=\"230\" y=\"88\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">acima de 75 kW</text><text x=\"160\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">crédito expira em 60 meses</text></svg>"
     },
     {
      "t": "conceito",
      "titulo": "Aquecimento solar de água",
-     "html": "<svg viewBox=\"0 0 320 190\"><polygon points=\"20,170 90,100 120,120 50,190\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"10\" y=\"92\" font-size=\"12\" fill=\"currentColor\">coletor solar</text><rect x=\"190\" y=\"20\" width=\"110\" height=\"45\" rx=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"245\" y=\"47\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">reserv. térmico</text><polyline points=\"105,110 160,30 190,30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"150\" y=\"22\" font-size=\"12\" fill=\"currentColor\">quente sobe</text><polyline points=\"190,58 175,58 85,180\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/><text x=\"150\" y=\"150\" font-size=\"12\" fill=\"currentColor\">fria desce</text><text x=\"200\" y=\"90\" font-size=\"12\" fill=\"currentColor\">reservatório</text><text x=\"200\" y=\"104\" font-size=\"12\" fill=\"currentColor\">ACIMA do coletor</text><text x=\"200\" y=\"118\" font-size=\"12\" fill=\"currentColor\">e sem bomba</text></svg><ul><li><b>Termossifão</b>: a água quente, mais leve, sobe sozinha. O reservatório térmico fica <b>acima</b> do coletor. Sem bomba.</li><li><b>Circulação forçada</b>: bomba, quando o reservatório não pode ficar acima.</li></ul>"
+     "html": "<svg viewBox=\"0 0 320 190\"><polygon points=\"20,170 90,100 120,120 50,190\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"10\" y=\"92\" font-size=\"12\" fill=\"currentColor\">coletor solar</text><rect x=\"190\" y=\"20\" width=\"110\" height=\"45\" rx=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"245\" y=\"47\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">reserv. térmico</text><polyline points=\"105,110 160,30 190,30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"150\" y=\"22\" font-size=\"12\" fill=\"currentColor\">quente sobe</text><polyline points=\"190,58 175,58 85,180\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/><text x=\"150\" y=\"150\" font-size=\"12\" fill=\"currentColor\">fria desce</text><text x=\"200\" y=\"90\" font-size=\"12\" fill=\"currentColor\">reservatório</text><text x=\"200\" y=\"104\" font-size=\"12\" fill=\"currentColor\">ACIMA do coletor</text><text x=\"200\" y=\"118\" font-size=\"12\" fill=\"currentColor\">e sem bomba</text></svg><ul><li><b>Termossifão</b>: a água quente, mais leve, sobe sozinha. O reservatório térmico fica <b>acima</b> do coletor. Sem bomba.</li><li><b>Circulação forçada</b>: bomba, quando o reservatório não pode ficar acima.</li></ul>",
+     "pontos": [
+      "<b>Termossifão</b>: água quente sobe sozinha, sem bomba",
+      "Reservatório térmico <b>acima</b> do coletor",
+      "Reservatório abaixo: <b>circulação forçada</b>, com bomba"
+     ]
     },
     {
      "t": "quiz",
@@ -282,12 +395,23 @@
     {
      "t": "conceito",
      "titulo": "Etiquetas, selos e equipamentos",
-     "html": "<table><thead><tr><th>Nome</th><th>O que é</th></tr></thead><tbody><tr><td>PBE Edifica</td><td>etiqueta de eficiência energética do Inmetro, por níveis de letra; A é o mais eficiente</td></tr><tr><td>LEED</td><td>certificação americana</td></tr><tr><td>AQUA-HQE</td><td>certificação de origem francesa</td></tr><tr><td>Selo Casa Azul</td><td>selo da Caixa para habitação</td></tr><tr><td>EDGE</td><td>certificação do IFC (Banco Mundial)</td></tr></tbody></table><p>Equipamentos: LED, sensor de presença, ar-condicionado inverter, arejador, descarga de duplo acionamento e medição individualizada de água.</p>"
+     "html": "<table><thead><tr><th>Nome</th><th>O que é</th></tr></thead><tbody><tr><td>PBE Edifica</td><td>etiqueta de eficiência energética do Inmetro, por níveis de letra; A é o mais eficiente</td></tr><tr><td>LEED</td><td>certificação americana</td></tr><tr><td>AQUA-HQE</td><td>certificação de origem francesa</td></tr><tr><td>Selo Casa Azul</td><td>selo da Caixa para habitação</td></tr><tr><td>EDGE</td><td>certificação do IFC (Banco Mundial)</td></tr></tbody></table><p>Equipamentos: LED, sensor de presença, ar-condicionado inverter, arejador, descarga de duplo acionamento e medição individualizada de água.</p>",
+     "pontos": [
+      "PBE Edifica (Inmetro): nível <b>A</b> é o mais eficiente",
+      "LEED: americano; AQUA-HQE: francês; EDGE: IFC",
+      "Selo Casa Azul: da Caixa, para habitação"
+     ]
     },
     {
      "t": "dica",
      "titulo": "O que decorar do tópico",
-     "html": "<ul><li><b>pH 6,0 a 9,0</b> e <b>turbidez 5,0 uT</b> (NBR 15527 e 16783).</li><li><b>30 cm</b> entre tubulações enterradas; <b>60 cm</b> entre reservatórios; potável em cima.</li><li>Descarte inicial: <b>2 mm</b>; 1 mm × 1 m² = 1 L.</li><li>CONAMA 307: A agregado; B outras reciclagens, com gesso; C sem tecnologia; D perigoso, com amianto.</li><li>NBR 15113: <b>10.000 m³</b> e monitoramento de água subterrânea.</li><li>Teratogênico = feto; mutagênico = gene.</li><li>PNRS: não gerar, reduzir, reutilizar, reciclar, tratar, dispor rejeito.</li></ul>"
+     "html": "<ul><li><b>pH 6,0 a 9,0</b> e <b>turbidez 5,0 uT</b> (NBR 15527 e 16783).</li><li><b>30 cm</b> entre tubulações enterradas; <b>60 cm</b> entre reservatórios; potável em cima.</li><li>Descarte inicial: <b>2 mm</b>; 1 mm × 1 m² = 1 L.</li><li>CONAMA 307: A agregado; B outras reciclagens, com gesso; C sem tecnologia; D perigoso, com amianto.</li><li>NBR 15113: <b>10.000 m³</b> e monitoramento de água subterrânea.</li><li>Teratogênico = feto; mutagênico = gene.</li><li>PNRS: não gerar, reduzir, reutilizar, reciclar, tratar, dispor rejeito.</li></ul>",
+     "pontos": [
+      "pH <b>6,0 a 9,0</b>; turbidez <b>5,0 uT</b>; descarte <b>2 mm</b>",
+      "Tubo <b>30 cm</b>; caixa <b>60 cm</b>; potável em cima",
+      "Gesso B; amianto D; aterro classe A: <b>10.000 m³</b>",
+      "Teratogênico = feto; mutagênico = gene"
+     ]
     }
    ]
   }
@@ -993,5 +1117,60 @@
    "explicacao": "Os quatro itens descritos são os componentes do <b>aterro sanitário</b>, a forma de disposição final ambientalmente adequada dos rejeitos:<br>• impermeabilização da base: protege solo e lençol freático;<br>• drenagem e tratamento do chorume: o líquido escuro da decomposição;<br>• drenagem de gases: principalmente metano, que pode ser queimado ou aproveitado como biogás;<br>• cobertura diária: reduz odor, vetores e entrada de chuva.<br>O <b>aterro controlado</b> só cobre o lixo com terra, sem impermeabilizar nem tratar chorume. O <b>lixão</b> é despejo a céu aberto, proibido pela Lei 12.305/2010, art. 47. O aterro classe A recebe só RCC classe A e inertes, e a ATT apenas separa resíduos, sem disposição final.",
    "fonte": "Lei 12.305/2010, arts. 3º, VIII, e 47; conceito de aterro sanitário (saneamento)"
   }
- ]
+ ],
+ "mapa": {
+  "centro": "Sustentabilidade, água e resíduos",
+  "ramos": [
+   {
+    "titulo": "Água não potável (15527 e 16783)",
+    "itens": [
+     "pH de 6,0 a 9,0 nas duas normas",
+     "Turbidez < 5,0 uT; E. coli < 200 NMP/100 mL",
+     "Descarte inicial 2 mm; 1 mm × 1 m² = 1 L"
+    ]
+   },
+   {
+    "titulo": "Potável × não potável",
+    "itens": [
+     "Tubos enterrados: 30 cm na horizontal e 30 cm na vertical",
+     "Reservatórios lado a lado: mínimo 60 cm",
+     "Potável sempre em cima (pegadinha: inverter)"
+    ]
+   },
+   {
+    "titulo": "RCC: CONAMA 307/2002",
+    "itens": [
+     "A agregado; B outras; C sem tecnologia; D perigoso",
+     "Gesso é B desde 2011; amianto é D",
+     "Proibido: aterro urbano, bota-fora, encosta, lote vago",
+     "Município: Gestão; grande gerador: Gerenciamento"
+    ]
+   },
+   {
+    "titulo": "NBR 10004:2004",
+    "itens": [
+     "I perigoso; II A não inerte; II B inerte",
+     "Perigo: CRIT-P",
+     "Teratogênico = feto; mutagênico = material genético",
+     "Edição 2024: só Classe 1 e Classe 2"
+    ]
+   },
+   {
+    "titulo": "PNRS: Lei 12.305/2010",
+    "itens": [
+     "Não gerar, reduzir, reutilizar, reciclar, tratar, dispor",
+     "Disposição final só de rejeitos",
+     "Sanitário trata chorume e gases; lixão é proibido"
+    ]
+   },
+   {
+    "titulo": "Energia",
+    "itens": [
+     "Microgeração até 75 kW; créditos expiram em 60 meses",
+     "Termossifão: reservatório acima do coletor, sem bomba",
+     "On-grid desliga quando falta energia na rede"
+    ]
+   }
+  ]
+ }
 }

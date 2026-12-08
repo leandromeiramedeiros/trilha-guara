@@ -24,7 +24,14 @@
     {
      "t": "conceito",
      "titulo": "Duas frases, duas equações",
-     "html": "<p>Um evento vendeu <b>50 ingressos</b>, meias a 10 reais e inteiras a 20 reais, e arrecadou <b>700 reais</b>. Quantos de cada?</p><p>Uma frase só não resolve. As duas juntas, sim: isso é um <b>sistema</b>.</p><table><thead><tr><th>frase do enunciado</th><th>equação</th></tr></thead><tbody><tr><td>50 ingressos ao todo</td><td>x + y = 50</td></tr><tr><td>arrecadou 700 reais</td><td>10x + 20y = 700</td></tr></tbody></table><p>x = meias; y = inteiras. Uma linha conta <b>unidades</b>, a outra conta <b>reais</b>. É o molde de sistema que a VUNESP mais repete.</p>"
+     "html": "<p>Um evento vendeu <b>50 ingressos</b>, meias a 10 reais e inteiras a 20 reais, e arrecadou <b>700 reais</b>. Quantos de cada?</p><p>Uma frase só não resolve. As duas juntas, sim: isso é um <b>sistema</b>.</p><table><thead><tr><th>frase do enunciado</th><th>equação</th></tr></thead><tbody><tr><td>50 ingressos ao todo</td><td>x + y = 50</td></tr><tr><td>arrecadou 700 reais</td><td>10x + 20y = 700</td></tr></tbody></table><p>x = meias; y = inteiras. Uma linha conta <b>unidades</b>, a outra conta <b>reais</b>. É o molde de sistema que a VUNESP mais repete.</p>",
+     "pontos": [
+      "Cada frase com um <b>total</b> vira uma equação",
+      "Unidades: <b>x + y = 50</b>",
+      "Valor: <b>10x + 20y = 700</b>",
+      "Molde dos <b>dois tipos</b>: o que a VUNESP mais repete"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 110\"><text x=\"80\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">50 ingressos ao todo</text><path d=\"M160 26 H188\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"188,21 196,26 188,31\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"258\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">x + y = 50</text><text x=\"258\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">conta unidades</text><text x=\"80\" y=\"80\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">arrecadou 700 reais</text><path d=\"M160 76 H188\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"188,71 196,76 188,81\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"258\" y=\"80\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">10x + 20y = 700</text><text x=\"258\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">conta reais</text></svg>"
     },
     {
      "t": "exemplo",
@@ -38,7 +45,8 @@
       "Substitua na outra: (50 − y) + 2y = 70 → 50 + y = 70 → <b>y = 20</b>.",
       "Volte para o x: x = 50 − 20 = <b>30</b>."
      ],
-     "resposta": "<b>30 meias e 20 inteiras.</b> Checagem nas duas frases: 30 + 20 = 50 ingressos; 30 × 10 + 20 × 20 = 300 + 400 = 700 reais."
+     "resposta": "<b>30 meias e 20 inteiras.</b> Checagem nas duas frases: 30 + 20 = 50 ingressos; 30 × 10 + 20 × 20 = 300 + 400 = 700 reais.",
+     "fig": "<svg viewBox=\"0 0 320 150\"><text x=\"160\" y=\"16\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">ingressos: 50</text><rect x=\"10\" y=\"26\" width=\"180\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"190\" y=\"26\" width=\"120\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"100\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">30 meias</text><text x=\"250\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">20 inteiras</text><text x=\"160\" y=\"82\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">reais: 700</text><rect x=\"10\" y=\"90\" width=\"129\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"139\" y=\"90\" width=\"171\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"74\" y=\"110\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">300 reais</text><text x=\"224\" y=\"110\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">400 reais</text><text x=\"160\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">30 × 10 = 300 e 20 × 20 = 400</text></svg>"
     },
     {
      "t": "quiz",
@@ -55,7 +63,12 @@
     {
      "t": "conceito",
      "titulo": "Atalho: finja que é tudo do mais barato",
-     "html": "<p>Dá para resolver sem letras. Suponha que os 50 ingressos fossem todos de R$ 10.</p><svg viewBox=\"0 0 320 92\"><text x=\"160\" y=\"16\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">arrecadado: 700</text><rect x=\"10\" y=\"26\" width=\"214\" height=\"30\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"224\" y=\"26\" width=\"86\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"117\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">50 × 10 = 500</text><text x=\"267\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">faltam 200</text><text x=\"160\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">200 ÷ 10 por troca = 20 trocas</text></svg><ul><li>Tudo barato: 50 × 10 = <b>500</b>.</li><li>Faltam: 700 − 500 = <b>200</b>.</li><li>Cada troca de um ingresso de 10 por um de 20 acrescenta <b>10</b>.</li><li>Trocas: 200 ÷ 10 = <b>20</b> ingressos de R$ 20.</li></ul><div class=\"callout\">A conta entrega a quantidade do tipo <b>mais caro</b>. O outro é o resto: 50 − 20 = 30.</div>"
+     "html": "<p>Dá para resolver sem letras. Suponha que os 50 ingressos fossem todos de R$ 10.</p><svg viewBox=\"0 0 320 92\"><text x=\"160\" y=\"16\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">arrecadado: 700</text><rect x=\"10\" y=\"26\" width=\"214\" height=\"30\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"224\" y=\"26\" width=\"86\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"117\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">50 × 10 = 500</text><text x=\"267\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">faltam 200</text><text x=\"160\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">200 ÷ 10 por troca = 20 trocas</text></svg><ul><li>Tudo barato: 50 × 10 = <b>500</b>.</li><li>Faltam: 700 − 500 = <b>200</b>.</li><li>Cada troca de um ingresso de 10 por um de 20 acrescenta <b>10</b>.</li><li>Trocas: 200 ÷ 10 = <b>20</b> ingressos de R$ 20.</li></ul><div class=\"callout\">A conta entrega a quantidade do tipo <b>mais caro</b>. O outro é o resto: 50 − 20 = 30.</div>",
+     "pontos": [
+      "Finja tudo do <b>mais barato</b>: 50 × 10 = 500",
+      "Falta ÷ diferença unitária: 200 ÷ 10 = <b>20</b>",
+      "A conta dá o tipo <b>mais caro</b>; o outro é o resto (30)"
+     ]
     },
     {
      "t": "exemplo",
@@ -69,7 +82,8 @@
       "O resto é de R$ 20: 30 − 8 = <b>22</b> cédulas.",
       "Agora a pergunta: quantas de 20 a mais? 22 − 8 = <b>14</b>."
      ],
-     "resposta": "<b>14 cédulas a mais.</b> Checagem: 22 × 20 + 8 × 50 = 440 + 400 = 840. O 8 e o 22 são valores do meio do caminho; a pergunta pedia a diferença."
+     "resposta": "<b>14 cédulas a mais.</b> Checagem: 22 × 20 + 8 × 50 = 440 + 400 = 840. O 8 e o 22 são valores do meio do caminho; a pergunta pedia a diferença.",
+     "fig": "<svg viewBox=\"0 0 320 122\"><text x=\"160\" y=\"16\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">30 cédulas</text><rect x=\"10\" y=\"26\" width=\"220\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"230\" y=\"26\" width=\"80\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"120\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">22 de R$ 20</text><text x=\"270\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">8 de R$ 50</text><rect x=\"10\" y=\"66\" width=\"80\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"90\" y=\"66\" width=\"140\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"50\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">8</text><text x=\"160\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">14 a mais</text><text x=\"160\" y=\"116\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">22 − 8 = 14</text></svg>"
     },
     {
      "t": "quiz",
@@ -86,7 +100,12 @@
     {
      "t": "dica",
      "titulo": "Como a VUNESP cobra: a última linha",
-     "html": "<p>No molde dos dois tipos, a banca raramente pergunta \"quantos de cada\". A última linha costuma pedir a <b>diferença entre as quantidades</b> ou outra conta feita com elas.</p><ul><li>As alternativas erradas são os valores do meio do caminho: o x, o y, o total.</li><li>Achou um número que já está nas alternativas? Desconfie e <b>releia a última linha</b>.</li><li>Antes de marcar, teste os dois valores nas <b>duas</b> equações.</li></ul><div class=\"callout\">Ingressos: 30 e 20. Se a pergunta é a diferença, a resposta é 10, e o 30 e o 20 estarão lá como armadilha.</div>"
+     "html": "<p>No molde dos dois tipos, a banca raramente pergunta \"quantos de cada\". A última linha costuma pedir a <b>diferença entre as quantidades</b> ou outra conta feita com elas.</p><ul><li>As alternativas erradas são os valores do meio do caminho: o x, o y, o total.</li><li>Achou um número que já está nas alternativas? Desconfie e <b>releia a última linha</b>.</li><li>Antes de marcar, teste os dois valores nas <b>duas</b> equações.</li></ul><div class=\"callout\">Ingressos: 30 e 20. Se a pergunta é a diferença, a resposta é 10, e o 30 e o 20 estarão lá como armadilha.</div>",
+     "pontos": [
+      "A banca pede a <b>diferença</b> ou outra conta, não x e y",
+      "x, y e o total são <b>armadilhas</b> nas alternativas",
+      "Releia a última linha; teste nas <b>duas</b> equações"
+     ]
     }
    ]
   },
@@ -98,12 +117,23 @@
     {
      "t": "conceito",
      "titulo": "Soma 100, diferença 20: e o maior?",
-     "html": "<p>Dois lotes somam <b>100 m</b> de frente. Um tem <b>20 m a mais</b> que o outro. Quanto mede cada um?</p><svg viewBox=\"0 0 320 104\"><text x=\"8\" y=\"31\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">maior</text><rect x=\"70\" y=\"12\" width=\"150\" height=\"28\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"220\" y=\"12\" width=\"75\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"145\" y=\"31\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">?</text><text x=\"257\" y=\"31\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+20</text><text x=\"8\" y=\"71\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">menor</text><rect x=\"70\" y=\"52\" width=\"150\" height=\"28\" fill=\"none\" stroke=\"currentColor\"/><text x=\"145\" y=\"71\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">?</text><text x=\"160\" y=\"98\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">juntos: 100 m</text></svg><p>Tire os 20 m que sobram: ficam 80 m em duas partes iguais. Menor = 80 ÷ 2 = <b>40 m</b>. Maior = 40 + 20 = <b>60 m</b>.</p><div class=\"callout\">Quem para no 80 erra. A VUNESP já colocou \"soma menos diferença, sem dividir por 2\" entre as alternativas.</div>"
+     "html": "<p>Dois lotes somam <b>100 m</b> de frente. Um tem <b>20 m a mais</b> que o outro. Quanto mede cada um?</p><svg viewBox=\"0 0 320 104\"><text x=\"8\" y=\"31\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">maior</text><rect x=\"70\" y=\"12\" width=\"150\" height=\"28\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"220\" y=\"12\" width=\"75\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"145\" y=\"31\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">?</text><text x=\"257\" y=\"31\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+20</text><text x=\"8\" y=\"71\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">menor</text><rect x=\"70\" y=\"52\" width=\"150\" height=\"28\" fill=\"none\" stroke=\"currentColor\"/><text x=\"145\" y=\"71\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">?</text><text x=\"160\" y=\"98\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">juntos: 100 m</text></svg><p>Tire os 20 m que sobram: ficam 80 m em duas partes iguais. Menor = 80 ÷ 2 = <b>40 m</b>. Maior = 40 + 20 = <b>60 m</b>.</p><div class=\"callout\">Quem para no 80 erra. A VUNESP já colocou \"soma menos diferença, sem dividir por 2\" entre as alternativas.</div>",
+     "pontos": [
+      "Tire a diferença: 100 − 20 = 80",
+      "Divida por 2: menor = <b>40 m</b>; maior = <b>60 m</b>",
+      "Pegadinha: parar no <b>80</b> (sem ÷ 2)"
+     ]
     },
     {
      "t": "conceito",
      "titulo": "Método da adição: some as duas linhas",
-     "html": "<p>Em letras: x é o maior, y é o menor.</p><table><tbody><tr><td>x + y = 100</td><td>soma</td></tr><tr><td>x − y = 20</td><td>diferença</td></tr><tr><td><b>2x = 120</b></td><td>somando as linhas, +y e −y se cancelam</td></tr></tbody></table><p>x = 120 ÷ 2 = <b>60</b> e y = 100 − 60 = <b>40</b>.</p><div class=\"formula\">maior = (soma + diferença) ÷ 2</div><div class=\"formula\">menor = (soma − diferença) ÷ 2</div>"
+     "html": "<p>Em letras: x é o maior, y é o menor.</p><table><tbody><tr><td>x + y = 100</td><td>soma</td></tr><tr><td>x − y = 20</td><td>diferença</td></tr><tr><td><b>2x = 120</b></td><td>somando as linhas, +y e −y se cancelam</td></tr></tbody></table><p>x = 120 ÷ 2 = <b>60</b> e y = 100 − 60 = <b>40</b>.</p><div class=\"formula\">maior = (soma + diferença) ÷ 2</div><div class=\"formula\">menor = (soma − diferença) ÷ 2</div>",
+     "pontos": [
+      "Some as linhas: +y e −y se cancelam → 2x = 120",
+      "maior = <b>(soma + diferença) ÷ 2</b>",
+      "menor = <b>(soma − diferença) ÷ 2</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 112\"><text x=\"110\" y=\"30\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">x</text><text x=\"150\" y=\"30\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">+ y</text><text x=\"210\" y=\"30\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">= 100</text><text x=\"110\" y=\"60\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">x</text><text x=\"150\" y=\"60\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">− y</text><text x=\"210\" y=\"60\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">= 20</text><rect x=\"132\" y=\"12\" width=\"36\" height=\"56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"280\" y=\"45\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">se cancelam</text><path d=\"M90 76 H240\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">2x</text><text x=\"210\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">= 120</text></svg>"
     },
     {
      "t": "quiz",
@@ -127,12 +157,19 @@
       "Ache o Bruno pela soma: B = 180 − 100 = <b>80</b>.",
       "Agora a pergunta de verdade: Bruno sobre Ana. 80 ÷ 100 = 0,80 = <b>80%</b>."
      ],
-     "resposta": "<b>80%.</b> Checagem: 100 + 80 = 180 e 100 − 80 = 20. Os valores 100 e 80 são só o meio do caminho; a pergunta era o percentual."
+     "resposta": "<b>80%.</b> Checagem: 100 + 80 = 180 e 100 − 80 = 20. Os valores 100 e 80 são só o meio do caminho; a pergunta era o percentual.",
+     "fig": "<svg viewBox=\"0 0 320 110\"><text x=\"8\" y=\"30\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">Ana</text><rect x=\"60\" y=\"10\" width=\"250\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"185\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">100</text><text x=\"8\" y=\"70\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">Bruno</text><rect x=\"60\" y=\"50\" width=\"200\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"70\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">80</text><rect x=\"260\" y=\"50\" width=\"50\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"285\" y=\"70\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">20</text><text x=\"160\" y=\"102\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">80 ÷ 100 = 80%</text></svg>"
     },
     {
      "t": "conceito",
      "titulo": "Nada cancela? Multiplique uma linha",
-     "html": "<p>Quando somar não elimina nenhuma letra, iguale o número de uma delas.</p><table><tbody><tr><td>x + y = 10</td><td>linha 1</td></tr><tr><td>3x + 2y = 26</td><td>linha 2</td></tr><tr><td>2x + 2y = 20</td><td>linha 1 vezes 2</td></tr><tr><td><b>x = 6</b></td><td>linha 2 menos a linha de cima</td></tr></tbody></table><p>Depois: y = 10 − 6 = <b>4</b>.</p><ul><li>Sinais <b>opostos</b> (+2y e −2y): some as linhas.</li><li>Sinais <b>iguais</b>: subtraia uma da outra.</li></ul><div class=\"callout\">Multiplique <b>todos</b> os termos da linha, inclusive o número depois do igual.</div>"
+     "html": "<p>Quando somar não elimina nenhuma letra, iguale o número de uma delas.</p><table><tbody><tr><td>x + y = 10</td><td>linha 1</td></tr><tr><td>3x + 2y = 26</td><td>linha 2</td></tr><tr><td>2x + 2y = 20</td><td>linha 1 vezes 2</td></tr><tr><td><b>x = 6</b></td><td>linha 2 menos a linha de cima</td></tr></tbody></table><p>Depois: y = 10 − 6 = <b>4</b>.</p><ul><li>Sinais <b>opostos</b> (+2y e −2y): some as linhas.</li><li>Sinais <b>iguais</b>: subtraia uma da outra.</li></ul><div class=\"callout\">Multiplique <b>todos</b> os termos da linha, inclusive o número depois do igual.</div>",
+     "pontos": [
+      "Nada cancela? Multiplique uma linha para igualar uma letra",
+      "Sinais <b>opostos</b>: some; sinais <b>iguais</b>: subtraia",
+      "Multiplique <b>todos</b> os termos, inclusive após o ="
+     ],
+     "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"40\" y=\"8\" width=\"240\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">iguale o número de uma letra</text><path d=\"M80 38 V62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"75,62 85,62 80,69\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M240 38 V62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"235,62 245,62 240,69\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"10\" y=\"70\" width=\"140\" height=\"46\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"80\" y=\"89\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">sinais opostos</text><text x=\"80\" y=\"107\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">some as linhas</text><rect x=\"170\" y=\"70\" width=\"140\" height=\"46\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"240\" y=\"89\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">sinais iguais</text><text x=\"240\" y=\"107\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">subtraia</text><text x=\"160\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">multiplique todos os termos</text></svg>"
     },
     {
      "t": "exemplo",
@@ -163,7 +200,12 @@
     {
      "t": "dica",
      "titulo": "Como a VUNESP cobra soma e diferença",
-     "html": "<p>Três armadilhas da banca neste molde:</p><ol><li><b>Esquecer o ÷ 2</b>: marcar soma − diferença.</li><li><b>Responder o outro</b>: pedem o menor e você marca o maior.</li><li><b>Parar antes da segunda pergunta</b>: achados os dois valores, a banca pede o percentual de um sobre o outro, ou quanto um deve perder para chegar a certa fração do outro.</li></ol><div class=\"callout\">Para <b>igualar</b> os dois, o maior cede <b>metade da diferença</b>. Com 60 e 40: cede 10 e ficam 50 e 50.</div><p>Checagem: maior + menor tem de dar a soma do enunciado.</p>"
+     "html": "<p>Três armadilhas da banca neste molde:</p><ol><li><b>Esquecer o ÷ 2</b>: marcar soma − diferença.</li><li><b>Responder o outro</b>: pedem o menor e você marca o maior.</li><li><b>Parar antes da segunda pergunta</b>: achados os dois valores, a banca pede o percentual de um sobre o outro, ou quanto um deve perder para chegar a certa fração do outro.</li></ol><div class=\"callout\">Para <b>igualar</b> os dois, o maior cede <b>metade da diferença</b>. Com 60 e 40: cede 10 e ficam 50 e 50.</div><p>Checagem: maior + menor tem de dar a soma do enunciado.</p>",
+     "pontos": [
+      "Esquecer o <b>÷ 2</b>: marcar soma − diferença",
+      "Responder o <b>outro</b>: pedem o menor, marca o maior",
+      "Igualar: o maior cede <b>metade da diferença</b> (60 e 40 → 50)"
+     ]
     }
    ]
   },
@@ -175,7 +217,13 @@
     {
      "t": "conceito",
      "titulo": "1 min 30 s não é 1,30",
-     "html": "<p>Um fiscal conferiu <b>40 documentos</b> em <b>30 min</b>. Cada simples leva <b>30 s</b>; cada completo, <b>1 min 30 s</b>. Quantos eram completos?</p><p>Quem escreve <code>30x + 1,30y = 30</code> errou duas vezes: misturou segundo com minuto e leu 1 min 30 s como 1,30.</p><table><thead><tr><th>dado</th><th>em segundos</th></tr></thead><tbody><tr><td>30 s</td><td>30</td></tr><tr><td>1 min 30 s</td><td>60 + 30 = 90</td></tr><tr><td>30 min</td><td>30 × 60 = 1.800</td></tr></tbody></table><div class=\"callout\">Antes de montar o sistema, ponha <b>tudo na menor unidade</b>.</div>"
+     "html": "<p>Um fiscal conferiu <b>40 documentos</b> em <b>30 min</b>. Cada simples leva <b>30 s</b>; cada completo, <b>1 min 30 s</b>. Quantos eram completos?</p><p>Quem escreve <code>30x + 1,30y = 30</code> errou duas vezes: misturou segundo com minuto e leu 1 min 30 s como 1,30.</p><table><thead><tr><th>dado</th><th>em segundos</th></tr></thead><tbody><tr><td>30 s</td><td>30</td></tr><tr><td>1 min 30 s</td><td>60 + 30 = 90</td></tr><tr><td>30 min</td><td>30 × 60 = 1.800</td></tr></tbody></table><div class=\"callout\">Antes de montar o sistema, ponha <b>tudo na menor unidade</b>.</div>",
+     "pontos": [
+      "1 min 30 s = 60 + 30 = <b>90 s</b>, nunca 1,30",
+      "30 min = 30 × 60 = <b>1.800 s</b>",
+      "Antes de montar: tudo na <b>menor unidade</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 120\"><path d=\"M22 40 V34 H198 V40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"26\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">1 min</text><path d=\"M202 40 V34 H288 V40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"245\" y=\"26\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">30 s</text><path d=\"M20 50 H290\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M20 44 V56 M110 44 V56 M200 44 V56 M290 44 V56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">30 s</text><text x=\"200\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">60 s</text><text x=\"290\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">90 s</text><text x=\"160\" y=\"106\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">1 min 30 s = 90 s, não 1,30</text></svg>"
     },
     {
      "t": "exemplo",
@@ -188,7 +236,8 @@
       "As duas linhas têm um x (sinais iguais): subtraia a de unidades. 3y − y = 2y e 60 − 40 = 20. Então 2y = 20 → <b>y = 10</b>.",
       "Os simples: x = 40 − 10 = <b>30</b>."
      ],
-     "resposta": "<b>10 documentos completos.</b> Checagem: 30 × 30 s = 900 s e 10 × 90 s = 900 s; soma 1.800 s, que são 30 min."
+     "resposta": "<b>10 documentos completos.</b> Checagem: 30 × 30 s = 900 s e 10 × 90 s = 900 s; soma 1.800 s, que são 30 min.",
+     "fig": "<svg viewBox=\"0 0 320 100\"><text x=\"160\" y=\"16\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">1.800 s = 30 min</text><rect x=\"10\" y=\"26\" width=\"150\" height=\"44\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"85\" y=\"43\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">30 simples</text><text x=\"85\" y=\"61\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">30 × 30 s = 900</text><rect x=\"160\" y=\"26\" width=\"150\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"235\" y=\"43\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">10 completos</text><text x=\"235\" y=\"61\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">10 × 90 s = 900</text><text x=\"160\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">900 + 900 = 1.800</text></svg>"
     },
     {
      "t": "quiz",
@@ -205,7 +254,13 @@
     {
      "t": "conceito",
      "titulo": "O mesmo molde, quatro disfarces",
-     "html": "<p>É sempre o molde dos dois tipos. Muda só o que cada linha conta.</p><table><thead><tr><th>problema</th><th>linha 1 conta</th><th>linha 2 conta</th></tr></thead><tbody><tr><td>carros e motos</td><td>veículos</td><td>rodas (4 e 2)</td></tr><tr><td>acertos e erros</td><td>questões</td><td>pontos</td></tr><tr><td>mistura de preços</td><td>quilos</td><td>reais</td></tr><tr><td>dois tempos</td><td>tarefas</td><td>segundos</td></tr></tbody></table><p>Exemplo: 20 veículos e 56 rodas → <code>c + m = 20</code> e <code>4c + 2m = 56</code>. Tudo moto daria 40 rodas; faltam 16; cada carro acrescenta 2: <b>8 carros</b>.</p>"
+     "html": "<p>É sempre o molde dos dois tipos. Muda só o que cada linha conta.</p><table><thead><tr><th>problema</th><th>linha 1 conta</th><th>linha 2 conta</th></tr></thead><tbody><tr><td>carros e motos</td><td>veículos</td><td>rodas (4 e 2)</td></tr><tr><td>acertos e erros</td><td>questões</td><td>pontos</td></tr><tr><td>mistura de preços</td><td>quilos</td><td>reais</td></tr><tr><td>dois tempos</td><td>tarefas</td><td>segundos</td></tr></tbody></table><p>Exemplo: 20 veículos e 56 rodas → <code>c + m = 20</code> e <code>4c + 2m = 56</code>. Tudo moto daria 40 rodas; faltam 16; cada carro acrescenta 2: <b>8 carros</b>.</p>",
+     "pontos": [
+      "Sempre o molde dos <b>dois tipos</b>; só muda o que se conta",
+      "Carros e motos: <b>c + m = 20</b> e <b>4c + 2m = 56</b>",
+      "Tudo moto: 40 rodas; faltam 16; ÷ 2 = <b>8 carros</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 92\"><text x=\"160\" y=\"16\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">rodas: 56</text><rect x=\"10\" y=\"26\" width=\"214\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"224\" y=\"26\" width=\"86\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"117\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">tudo moto: 40</text><text x=\"267\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">faltam 16</text><text x=\"160\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">16 ÷ 2 por carro = 8 carros</text></svg>"
     },
     {
      "t": "quiz",
@@ -230,7 +285,8 @@
       "Agora há +2e e −2e (sinais opostos): some as linhas. 2a + 5a = 7a e 40 + 65 = 105. Então 7a = 105 → <b>a = 15</b>.",
       "Erros: e = 20 − 15 = <b>5</b>."
      ],
-     "resposta": "<b>5 erros.</b> Checagem: 15 × 5 = 75; 5 × 2 = 10; 75 − 10 = 65. Pelo atalho: tudo certo daria 100; ele perdeu 35; cada erro custa 5 + 2 = 7; 35 ÷ 7 = 5."
+     "resposta": "<b>5 erros.</b> Checagem: 15 × 5 = 75; 5 × 2 = 10; 75 − 10 = 65. Pelo atalho: tudo certo daria 100; ele perdeu 35; cada erro custa 5 + 2 = 7; 35 ÷ 7 = 5.",
+     "fig": "<svg viewBox=\"0 0 320 110\"><text x=\"160\" y=\"16\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">tudo certo: 100</text><rect x=\"10\" y=\"26\" width=\"195\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"205\" y=\"26\" width=\"105\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"107\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">fez 65</text><text x=\"257\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">perdeu 35</text><text x=\"160\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">cada erro custa 5 + 2 = 7</text><text x=\"160\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">35 ÷ 7 = 5 erros</text></svg>"
     },
     {
      "t": "quiz",
@@ -247,7 +303,12 @@
     {
      "t": "dica",
      "titulo": "Como a VUNESP cobra: tempo e pontos",
-     "html": "<ul><li><b>Minutos e segundos no mesmo enunciado</b>: converta tudo para segundos antes de montar. Só volte para horas e minutos no fim.</li><li><b>Tempo decimal não é relógio</b>: 1,5 min é 1 min 30 s. A banca já pôs a leitura errada entre as alternativas.</li><li><b>Erro que tira pontos</b>: na equação, sinal de menos. No atalho, cada erro custa o que deixou de ganhar mais o que perdeu.</li><li><b>Placar com dois valores de pontuação</b> (versão difícil): mesma montagem, com mais frases. Traduza uma frase por vez.</li></ul>"
+     "html": "<ul><li><b>Minutos e segundos no mesmo enunciado</b>: converta tudo para segundos antes de montar. Só volte para horas e minutos no fim.</li><li><b>Tempo decimal não é relógio</b>: 1,5 min é 1 min 30 s. A banca já pôs a leitura errada entre as alternativas.</li><li><b>Erro que tira pontos</b>: na equação, sinal de menos. No atalho, cada erro custa o que deixou de ganhar mais o que perdeu.</li><li><b>Placar com dois valores de pontuação</b> (versão difícil): mesma montagem, com mais frases. Traduza uma frase por vez.</li></ul>",
+     "pontos": [
+      "Min e s juntos: tudo em <b>segundos</b>; volte só no fim",
+      "<b>1,5 min = 1 min 30 s</b> (tempo decimal não é relógio)",
+      "Erro que tira pontos: <b>sinal de menos</b>"
+     ]
     }
    ]
   },
@@ -259,7 +320,12 @@
     {
      "t": "conceito",
      "titulo": "Três letras? Fique com uma só",
-     "html": "<p>Três setores têm, juntos, <b>65 funcionários</b>. B tem <b>5 a mais</b> que A. C tem o <b>dobro</b> de A.</p><p>Parece sistema de três incógnitas, mas duas frases já escrevem B e C usando A.</p><svg viewBox=\"0 0 320 112\"><text x=\"14\" y=\"27\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">A</text><rect x=\"40\" y=\"8\" width=\"80\" height=\"28\" fill=\"none\" stroke=\"currentColor\"/><text x=\"14\" y=\"63\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">B</text><rect x=\"40\" y=\"44\" width=\"80\" height=\"28\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"120\" y=\"44\" width=\"34\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"137\" y=\"63\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+5</text><text x=\"14\" y=\"99\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">C</text><rect x=\"40\" y=\"80\" width=\"80\" height=\"28\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"120\" y=\"80\" width=\"80\" height=\"28\" fill=\"none\" stroke=\"currentColor\"/><text x=\"262\" y=\"63\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">soma: 65</text></svg><div class=\"formula\">A + (A + 5) + 2A = 65</div><p>4A + 5 = 65 → 4A = 60 → <b>A = 15</b>. Então B = 20 e C = 30.</p>"
+     "html": "<p>Três setores têm, juntos, <b>65 funcionários</b>. B tem <b>5 a mais</b> que A. C tem o <b>dobro</b> de A.</p><p>Parece sistema de três incógnitas, mas duas frases já escrevem B e C usando A.</p><svg viewBox=\"0 0 320 112\"><text x=\"14\" y=\"27\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">A</text><rect x=\"40\" y=\"8\" width=\"80\" height=\"28\" fill=\"none\" stroke=\"currentColor\"/><text x=\"14\" y=\"63\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">B</text><rect x=\"40\" y=\"44\" width=\"80\" height=\"28\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"120\" y=\"44\" width=\"34\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"137\" y=\"63\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+5</text><text x=\"14\" y=\"99\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">C</text><rect x=\"40\" y=\"80\" width=\"80\" height=\"28\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"120\" y=\"80\" width=\"80\" height=\"28\" fill=\"none\" stroke=\"currentColor\"/><text x=\"262\" y=\"63\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">soma: 65</text></svg><div class=\"formula\">A + (A + 5) + 2A = 65</div><p>4A + 5 = 65 → 4A = 60 → <b>A = 15</b>. Então B = 20 e C = 30.</p>",
+     "pontos": [
+      "Escreva tudo em função de <b>uma</b> letra",
+      "A + (A + 5) + 2A = 65 → 4A = 60",
+      "<b>A = 15</b>, B = 20, C = 30"
+     ]
     },
     {
      "t": "exemplo",
@@ -273,7 +339,8 @@
       "Sobrou um sistema de duas linhas com um x em cada: subtraia. 5z − 2z = 3z e 25 − 16 = 9. Então 3z = 9 → <b>z = 3</b>.",
       "Volte: y = 3 + 4 = <b>7</b> e x = 16 − 2 × 3 = <b>10</b>."
      ],
-     "resposta": "<b>10 perguntas de 1 ponto.</b> Checagem: 10 + 7 + 3 = 20 perguntas; 10 × 1 + 7 × 2 + 3 × 3 = 10 + 14 + 9 = 33 pontos."
+     "resposta": "<b>10 perguntas de 1 ponto.</b> Checagem: 10 + 7 + 3 = 20 perguntas; 10 × 1 + 7 × 2 + 3 × 3 = 10 + 14 + 9 = 33 pontos.",
+     "fig": "<svg viewBox=\"0 0 320 130\"><text x=\"14\" y=\"27\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">x</text><rect x=\"30\" y=\"8\" width=\"200\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"130\" y=\"27\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">10</text><text x=\"14\" y=\"63\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">y</text><rect x=\"30\" y=\"44\" width=\"140\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"100\" y=\"63\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">7</text><text x=\"180\" y=\"63\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">y = z + 4</text><text x=\"14\" y=\"99\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">z</text><rect x=\"30\" y=\"80\" width=\"60\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"60\" y=\"99\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">3</text><text x=\"160\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">10 + 7 + 3 = 20 perguntas</text></svg>"
     },
     {
      "t": "quiz",
@@ -290,7 +357,13 @@
     {
      "t": "conceito",
      "titulo": "A pergunta final quase nunca é o x",
-     "html": "<p>Na VUNESP, achar x e y é o meio do caminho. Veja o que a última linha costuma pedir:</p><table><thead><tr><th>a prova pede</th><th>você faz</th></tr></thead><tbody><tr><td>diferença entre as quantidades</td><td>maior − menor</td></tr><tr><td>total dos dois</td><td>x + y</td></tr><tr><td>o dobro de um deles</td><td>2 vezes o valor</td></tr><tr><td>percentual de um sobre o outro</td><td>parte ÷ base × 100 (a base vem depois de \"de\" ou \"em relação a\")</td></tr><tr><td>algarismo das unidades</td><td>último dígito</td></tr></tbody></table><div class=\"callout\">Pedem x + y? Tente somar as equações: <code>2x + 3y = 31</code> mais <code>3x + 2y = 29</code> dá 5x + 5y = 60, logo <b>x + y = 12</b>.</div>"
+     "html": "<p>Na VUNESP, achar x e y é o meio do caminho. Veja o que a última linha costuma pedir:</p><table><thead><tr><th>a prova pede</th><th>você faz</th></tr></thead><tbody><tr><td>diferença entre as quantidades</td><td>maior − menor</td></tr><tr><td>total dos dois</td><td>x + y</td></tr><tr><td>o dobro de um deles</td><td>2 vezes o valor</td></tr><tr><td>percentual de um sobre o outro</td><td>parte ÷ base × 100 (a base vem depois de \"de\" ou \"em relação a\")</td></tr><tr><td>algarismo das unidades</td><td>último dígito</td></tr></tbody></table><div class=\"callout\">Pedem x + y? Tente somar as equações: <code>2x + 3y = 31</code> mais <code>3x + 2y = 29</code> dá 5x + 5y = 60, logo <b>x + y = 12</b>.</div>",
+     "pontos": [
+      "Achar x e y é o <b>meio do caminho</b>",
+      "Pedem diferença, total, dobro, % ou algarismo",
+      "%: parte ÷ base × 100 (base vem depois de \"de\")",
+      "Pedem x + y? <b>Some as equações</b>"
+     ]
     },
     {
      "t": "exemplo",
@@ -303,7 +376,8 @@
       "Maior (botas) = (110 + 50) ÷ 2 = <b>80</b>. Menor (luvas) = 110 − 80 = <b>30</b>.",
       "Responda o que foi pedido: capacete + luvas = 40 + 30 = <b>70</b>."
      ],
-     "resposta": "<b>R$ 70.</b> Checagem: 40 + 30 + 80 = 150; 2 × 40 + 30 + 80 = 190; 80 − 30 = 50."
+     "resposta": "<b>R$ 70.</b> Checagem: 40 + 30 + 80 = 150; 2 × 40 + 30 + 80 = 190; 80 − 30 = 50.",
+     "fig": "<svg viewBox=\"0 0 320 120\"><rect x=\"50\" y=\"10\" width=\"180\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M98 10 V40 M134 10 V40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"74\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">c</text><text x=\"116\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">l</text><text x=\"182\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">b</text><text x=\"268\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">150</text><rect x=\"50\" y=\"54\" width=\"228\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M98 54 V84 M146 54 V84 M182 54 V84\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"74\" y=\"74\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">c</text><text x=\"122\" y=\"74\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">c</text><text x=\"164\" y=\"74\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">l</text><text x=\"230\" y=\"74\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">b</text><text x=\"300\" y=\"74\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">190</text><text x=\"160\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">190 − 150 = 40: o capacete</text></svg>"
     },
     {
      "t": "quiz",
@@ -320,7 +394,13 @@
     {
      "t": "dica",
      "titulo": "O que decorar",
-     "html": "<ul><li><b>Dois tipos</b>: uma linha conta unidades, a outra conta valor.</li><li><b>Substituição</b>: isole e troque. <b>Adição</b>: iguale uma letra; sinais opostos, some; sinais iguais, subtraia.</li><li><b>Soma e diferença</b>: maior = (S + D) ÷ 2; menor = (S − D) ÷ 2.</li><li><b>Atalho</b>: tudo do mais barato; o que falta ÷ diferença unitária = quantidade do mais caro.</li><li><b>Tempo</b>: tudo em segundos antes de montar.</li><li><b>Três letras</b>: escreva tudo em função de uma.</li><li><b>Fim</b>: releia a última linha e teste os valores nas duas equações.</li></ul>"
+     "html": "<ul><li><b>Dois tipos</b>: uma linha conta unidades, a outra conta valor.</li><li><b>Substituição</b>: isole e troque. <b>Adição</b>: iguale uma letra; sinais opostos, some; sinais iguais, subtraia.</li><li><b>Soma e diferença</b>: maior = (S + D) ÷ 2; menor = (S − D) ÷ 2.</li><li><b>Atalho</b>: tudo do mais barato; o que falta ÷ diferença unitária = quantidade do mais caro.</li><li><b>Tempo</b>: tudo em segundos antes de montar.</li><li><b>Três letras</b>: escreva tudo em função de uma.</li><li><b>Fim</b>: releia a última linha e teste os valores nas duas equações.</li></ul>",
+     "pontos": [
+      "Dois tipos: uma linha conta unidades, outra o valor",
+      "Adição: opostos, some; iguais, subtraia",
+      "Maior = (S + D) ÷ 2; menor = (S − D) ÷ 2",
+      "Tempo em segundos; três letras em função de uma"
+     ]
     }
    ]
   }
@@ -1038,5 +1118,58 @@
    "correta": 3,
    "explicacao": "<b>1.</b> Seja a e b a produção diária de cada frente: 3a + 2b = 1.300 e 2a + 4b = 1.400.<br><b>2.</b> Simplifique a segunda dividindo por 2: a + 2b = 700, então a = 700 − 2b.<br><b>3.</b> Substitua na primeira: 3(700 − 2b) + 2b = 1.300, então 2.100 − 4b = 1.300 e b = 200 m² por dia; a = 700 − 400 = 300 m² por dia.<br><b>4.</b> Juntas: 300 + 200 = 500 m² por dia; em 5 dias: 5 × 500 = <b>2.500 m²</b>.<br><b>Conferência:</b> 900 + 400 = 1.300; 600 + 800 = 1.400.<br>De onde vêm os erros: 500 m² é a produção de um dia só (parar antes da última linha); 1.500 m² e 1.000 m² são as frentes A e B isoladas em 5 dias; 2.700 m² é somar as produções das duas semanas, que não correspondem a 5 dias de trabalho conjunto."
   }
- ]
+ ],
+ "mapa": {
+  "centro": "Sistemas de equações",
+  "ramos": [
+   {
+    "titulo": "Montagem: dois tipos",
+    "itens": [
+     "Linha 1: x + y = total de unidades",
+     "Linha 2: p₁x + p₂y = total de valor",
+     "Cada frase com um total vira uma equação"
+    ]
+   },
+   {
+    "titulo": "Substituição e adição",
+    "itens": [
+     "Substituição: isole (x = 50 − y) e troque",
+     "Sinais opostos: some; sinais iguais: subtraia",
+     "Multiplicou? Todos os termos, até depois do ="
+    ]
+   },
+   {
+    "titulo": "Soma e diferença",
+    "itens": [
+     "maior = (S + D) ÷ 2; menor = (S − D) ÷ 2",
+     "Pegadinha: S − D sem dividir por 2",
+     "Igualar: o maior cede metade da diferença"
+    ]
+   },
+   {
+    "titulo": "Atalho da suposição",
+    "itens": [
+     "Finja que é tudo do mais barato",
+     "Falta ÷ diferença unitária = qtd. do mais caro",
+     "Erro que tira pontos custa 5 + 2 = 7"
+    ]
+   },
+   {
+    "titulo": "Unidades e três letras",
+    "itens": [
+     "Tudo na menor unidade: 1 min 30 s = 90 s",
+     "1,5 min = 1 min 30 s; nunca 1,30 min",
+     "3 letras: escreva tudo em função de uma"
+    ]
+   },
+   {
+    "titulo": "Pergunta final",
+    "itens": [
+     "Pedem diferença, soma, % ou algarismo",
+     "x e y nas alternativas são armadilha",
+     "Teste os valores nas duas equações"
+    ]
+   }
+  ]
+ }
 }

@@ -24,12 +24,24 @@
     {
      "t": "conceito",
      "titulo": "O erro que derruba: marcar o próprio MDC",
-     "html": "<p>Almoxarifado da obra: <b>36 capacetes</b> e <b>60 pares de luvas</b>. Monte o <b>maior número de kits iguais</b>, sem sobrar nada. Quantos itens tem cada kit?</p><svg viewBox=\"0 0 320 96\"><rect x=\"8\" y=\"8\" width=\"150\" height=\"80\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"83\" y=\"30\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">1 kit</text><text x=\"83\" y=\"52\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">3 capacetes</text><text x=\"83\" y=\"72\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">5 pares de luvas</text><text x=\"240\" y=\"40\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">× 12 kits</text><text x=\"240\" y=\"62\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">= 36 capacetes</text><text x=\"240\" y=\"80\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">e 60 pares de luvas</text></svg><p>O candidato acha 12 e marca 12. Errou: 12 é o <b>número de kits</b>. Cada kit leva 3 capacetes + 5 pares de luvas = <b>8 itens</b>.</p><div class=\"callout\"><b>Frase-gatilho:</b> \"maior número de grupos iguais, sem sobra\" → <b>MDC</b>, o maior número que divide todos ao mesmo tempo.</div>"
+     "html": "<p>Almoxarifado da obra: <b>36 capacetes</b> e <b>60 pares de luvas</b>. Monte o <b>maior número de kits iguais</b>, sem sobrar nada. Quantos itens tem cada kit?</p><svg viewBox=\"0 0 320 96\"><rect x=\"8\" y=\"8\" width=\"150\" height=\"80\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"83\" y=\"30\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">1 kit</text><text x=\"83\" y=\"52\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">3 capacetes</text><text x=\"83\" y=\"72\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">5 pares de luvas</text><text x=\"240\" y=\"40\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">× 12 kits</text><text x=\"240\" y=\"62\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">= 36 capacetes</text><text x=\"240\" y=\"80\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">e 60 pares de luvas</text></svg><p>O candidato acha 12 e marca 12. Errou: 12 é o <b>número de kits</b>. Cada kit leva 3 capacetes + 5 pares de luvas = <b>8 itens</b>.</p><div class=\"callout\"><b>Frase-gatilho:</b> \"maior número de grupos iguais, sem sobra\" → <b>MDC</b>, o maior número que divide todos ao mesmo tempo.</div>",
+     "pontos": [
+      "Maior nº de grupos iguais, sem sobra → <b>MDC</b>",
+      "36 e 60 → MDC <b>12</b> = número de kits",
+      "Cada kit: 3 + 5 = <b>8 itens</b> (é a resposta)"
+     ]
     },
     {
      "t": "conceito",
      "titulo": "Como achar o MDC: só divida quando todos dividem",
-     "html": "<p>Escreva os números lado a lado. Divida pelos números <b>primos</b> (2, 3, 5, 7…), mas só quando o primo divide <b>todos</b>. Não dá mais? Pare.</p><table><thead><tr><th>capacetes</th><th>luvas</th><th>dividi por</th></tr></thead><tbody><tr><td>36</td><td>60</td><td>2</td></tr><tr><td>18</td><td>30</td><td>2</td></tr><tr><td>9</td><td>15</td><td>3</td></tr><tr><td>3</td><td>5</td><td>nada divide os dois: pare</td></tr></tbody></table><p><b>MDC</b> = 2 × 2 × 3 = <b>12</b> (multiplique a coluna da direita).</p><div class=\"callout\">Bônus: a última linha, <b>3 e 5</b>, já é o que vai em cada kit.</div>"
+     "html": "<p>Escreva os números lado a lado. Divida pelos números <b>primos</b> (2, 3, 5, 7…), mas só quando o primo divide <b>todos</b>. Não dá mais? Pare.</p><table><thead><tr><th>capacetes</th><th>luvas</th><th>dividi por</th></tr></thead><tbody><tr><td>36</td><td>60</td><td>2</td></tr><tr><td>18</td><td>30</td><td>2</td></tr><tr><td>9</td><td>15</td><td>3</td></tr><tr><td>3</td><td>5</td><td>nada divide os dois: pare</td></tr></tbody></table><p><b>MDC</b> = 2 × 2 × 3 = <b>12</b> (multiplique a coluna da direita).</p><div class=\"callout\">Bônus: a última linha, <b>3 e 5</b>, já é o que vai em cada kit.</div>",
+     "pontos": [
+      "Divida pelo primo só se ele dividir <b>todos</b>",
+      "Nenhum primo divide todos? <b>Pare</b>",
+      "MDC = 2 × 2 × 3 = <b>12</b> (multiplique divisores)",
+      "Última linha (3 e 5) = o que vai em cada kit"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 170\"><text x=\"50\" y=\"16\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">capacetes</text><text x=\"115\" y=\"16\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">luvas</text><line x1=\"150\" y1=\"6\" x2=\"150\" y2=\"128\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"50\" y=\"40\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">36</text><text x=\"115\" y=\"40\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">60</text><text x=\"162\" y=\"40\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"start\">÷ 2</text><text x=\"50\" y=\"66\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">18</text><text x=\"115\" y=\"66\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">30</text><text x=\"162\" y=\"66\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"start\">÷ 2</text><text x=\"50\" y=\"92\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">9</text><text x=\"115\" y=\"92\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">15</text><text x=\"162\" y=\"92\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"start\">÷ 3</text><rect x=\"24\" y=\"103\" width=\"118\" height=\"24\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"50\" y=\"120\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">3</text><text x=\"115\" y=\"120\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">5</text><text x=\"162\" y=\"120\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"start\">pare: cada kit</text><text x=\"160\" y=\"156\" font-size=\"15\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">MDC = 2 × 2 × 3 = 12</text></svg>"
     },
     {
      "t": "exemplo",
@@ -61,7 +73,14 @@
     {
      "t": "conceito",
      "titulo": "Primos e testes rápidos: qual divisor tentar",
-     "html": "<p><b>Primo</b> é o número que só se divide por 1 e por ele mesmo: 2, 3, 5, 7, 11, 13… O 1 não é primo. O 2 é o único primo par.</p><p>Para saber se a divisão é exata sem fazer a conta:</p><table><thead><tr><th>divide por</th><th>quando</th></tr></thead><tbody><tr><td>2</td><td>termina em 0, 2, 4, 6 ou 8</td></tr><tr><td>3</td><td>a soma dos algarismos divide por 3</td></tr><tr><td>5</td><td>termina em 0 ou 5</td></tr><tr><td>9</td><td>a soma dos algarismos divide por 9</td></tr><tr><td>10</td><td>termina em 0</td></tr></tbody></table><p>Exemplo: 84 → 8 + 4 = 12, e 12 divide por 3. Então 84 divide por 3.</p>"
+     "html": "<p><b>Primo</b> é o número que só se divide por 1 e por ele mesmo: 2, 3, 5, 7, 11, 13… O 1 não é primo. O 2 é o único primo par.</p><p>Para saber se a divisão é exata sem fazer a conta:</p><table><thead><tr><th>divide por</th><th>quando</th></tr></thead><tbody><tr><td>2</td><td>termina em 0, 2, 4, 6 ou 8</td></tr><tr><td>3</td><td>a soma dos algarismos divide por 3</td></tr><tr><td>5</td><td>termina em 0 ou 5</td></tr><tr><td>9</td><td>a soma dos algarismos divide por 9</td></tr><tr><td>10</td><td>termina em 0</td></tr></tbody></table><p>Exemplo: 84 → 8 + 4 = 12, e 12 divide por 3. Então 84 divide por 3.</p>",
+     "pontos": [
+      "Primo: só divide por 1 e por ele mesmo",
+      "1 não é primo; <b>2</b> é o único primo par",
+      "Por 3 ou 9: some os algarismos",
+      "Por 2: final par; por 5: final 0 ou 5; por 10: 0"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 110\"><rect x=\"8\" y=\"30\" width=\"60\" height=\"36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"38\" y=\"54\" font-size=\"15\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">84</text><path d=\"M70 48 L88.0 48.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"96,48 88.0,52.0 88.0,44.0\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"98\" y=\"30\" width=\"92\" height=\"36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"144\" y=\"54\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">8 + 4 = 12</text><path d=\"M192 48 L210.0 48.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"218,48 210.0,52.0 210.0,44.0\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"220\" y=\"30\" width=\"92\" height=\"36\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"266\" y=\"54\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">12 ÷ 3 ok</text><text x=\"38\" y=\"20\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">número</text><text x=\"144\" y=\"20\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">soma algarismos</text><text x=\"266\" y=\"20\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">divide por 3?</text><text x=\"160\" y=\"96\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">então 84 divide por 3</text></svg>"
     },
     {
      "t": "exemplo",
@@ -92,7 +111,13 @@
     {
      "t": "dica",
      "titulo": "Como a VUNESP cobra o MDC de grupos",
-     "html": "<ul><li><b>O MDC costuma vir entre as alternativas</b>, mas raramente é a resposta. A pergunta costuma ser: itens por kit, pessoas por grupo ou a diferença entre dois tipos dentro do kit.</li><li><b>Releia a última linha</b> antes de marcar. Desconfie quando o primeiro número que você achou já está nas alternativas.</li><li><b>Disfarces:</b> as quantidades podem vir numa tabela ou como fração de um total. Ache as quantidades primeiro; depois, o MDC.</li></ul><div class=\"callout\">Roteiro: MDC = número de grupos → divida cada quantidade pelo MDC → responda o que foi pedido.</div>"
+     "html": "<ul><li><b>O MDC costuma vir entre as alternativas</b>, mas raramente é a resposta. A pergunta costuma ser: itens por kit, pessoas por grupo ou a diferença entre dois tipos dentro do kit.</li><li><b>Releia a última linha</b> antes de marcar. Desconfie quando o primeiro número que você achou já está nas alternativas.</li><li><b>Disfarces:</b> as quantidades podem vir numa tabela ou como fração de um total. Ache as quantidades primeiro; depois, o MDC.</li></ul><div class=\"callout\">Roteiro: MDC = número de grupos → divida cada quantidade pelo MDC → responda o que foi pedido.</div>",
+     "pontos": [
+      "O MDC vem nas alternativas, mas raramente é a resposta",
+      "Releia a última linha antes de marcar",
+      "Roteiro: MDC = nº de grupos → quantidade ÷ MDC",
+      "Tabela ou fração do total: ache as quantidades antes"
+     ]
     }
    ]
   },
@@ -104,12 +129,24 @@
     {
      "t": "conceito",
      "titulo": "Quando as duas luzes piscam juntas de novo?",
-     "html": "<p>Uma luz de sinalização da obra pisca a cada <b>4 s</b>; outra, a cada <b>6 s</b>. Piscaram juntas agora. Quando piscam juntas de novo?</p><svg viewBox=\"0 0 320 112\"><text x=\"20\" y=\"16\" font-size=\"12\" fill=\"currentColor\">Luz A: a cada 4 s</text><line x1=\"20\" y1=\"30\" x2=\"300\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"20\" cy=\"30\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"113\" cy=\"30\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"207\" cy=\"30\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"300\" cy=\"30\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"20\" y=\"48\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">0</text><text x=\"113\" y=\"48\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">4</text><text x=\"207\" y=\"48\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">8</text><text x=\"300\" y=\"48\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">12</text><text x=\"20\" y=\"66\" font-size=\"12\" fill=\"currentColor\">Luz B: a cada 6 s</text><line x1=\"20\" y1=\"80\" x2=\"300\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"20\" cy=\"80\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"160\" cy=\"80\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"300\" cy=\"80\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"20\" y=\"98\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">0</text><text x=\"160\" y=\"98\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">6</text><text x=\"300\" y=\"98\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">12</text><line x1=\"300\" y1=\"20\" x2=\"300\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"292\" y=\"110\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\" font-weight=\"bold\">juntas no 12</text></svg><p>Só no <b>12</b>: é o menor número que está na tabuada do 4 <b>e</b> na do 6. Esse é o <b>MMC</b>, o mínimo múltiplo comum.</p><div class=\"callout\"><b>Frase-gatilho:</b> \"a cada… e a cada…; quando coincidem de novo?\" → <b>MMC</b>.</div>"
+     "html": "<p>Uma luz de sinalização da obra pisca a cada <b>4 s</b>; outra, a cada <b>6 s</b>. Piscaram juntas agora. Quando piscam juntas de novo?</p><svg viewBox=\"0 0 320 112\"><text x=\"20\" y=\"16\" font-size=\"12\" fill=\"currentColor\">Luz A: a cada 4 s</text><line x1=\"20\" y1=\"30\" x2=\"300\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"20\" cy=\"30\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"113\" cy=\"30\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"207\" cy=\"30\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"300\" cy=\"30\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"20\" y=\"48\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">0</text><text x=\"113\" y=\"48\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">4</text><text x=\"207\" y=\"48\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">8</text><text x=\"300\" y=\"48\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">12</text><text x=\"20\" y=\"66\" font-size=\"12\" fill=\"currentColor\">Luz B: a cada 6 s</text><line x1=\"20\" y1=\"80\" x2=\"300\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"20\" cy=\"80\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"160\" cy=\"80\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"300\" cy=\"80\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"20\" y=\"98\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">0</text><text x=\"160\" y=\"98\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">6</text><text x=\"300\" y=\"98\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">12</text><line x1=\"300\" y1=\"20\" x2=\"300\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"292\" y=\"110\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\" font-weight=\"bold\">juntas no 12</text></svg><p>Só no <b>12</b>: é o menor número que está na tabuada do 4 <b>e</b> na do 6. Esse é o <b>MMC</b>, o mínimo múltiplo comum.</p><div class=\"callout\"><b>Frase-gatilho:</b> \"a cada… e a cada…; quando coincidem de novo?\" → <b>MMC</b>.</div>",
+     "pontos": [
+      "4 s e 6 s: juntas de novo no <b>12</b>",
+      "Menor nº na tabuada de todos = <b>MMC</b>",
+      "\"A cada… e a cada…; coincidem?\" → <b>MMC</b>"
+     ]
     },
     {
      "t": "conceito",
      "titulo": "Como achar o MMC: dois jeitos",
-     "html": "<p><b>De cabeça:</b> percorra a tabuada do <b>maior</b> até achar um número que os outros também dividem. Para 6 e 8: 8 não, 16 não, <b>24</b> sim.</p><p><b>No papel:</b> divida por primos enquanto <b>pelo menos um</b> dividir; quem não divide é só copiado. Vá até tudo virar 1.</p><table><thead><tr><th>1º número</th><th>2º número</th><th>dividi por</th></tr></thead><tbody><tr><td>6</td><td>8</td><td>2</td></tr><tr><td>3</td><td>4</td><td>2</td></tr><tr><td>3</td><td>2</td><td>2</td></tr><tr><td>3</td><td>1</td><td>3</td></tr><tr><td>1</td><td>1</td><td>fim</td></tr></tbody></table><p><b>MMC</b> = 2 × 2 × 2 × 3 = <b>24</b>.</p>"
+     "html": "<p><b>De cabeça:</b> percorra a tabuada do <b>maior</b> até achar um número que os outros também dividem. Para 6 e 8: 8 não, 16 não, <b>24</b> sim.</p><p><b>No papel:</b> divida por primos enquanto <b>pelo menos um</b> dividir; quem não divide é só copiado. Vá até tudo virar 1.</p><table><thead><tr><th>1º número</th><th>2º número</th><th>dividi por</th></tr></thead><tbody><tr><td>6</td><td>8</td><td>2</td></tr><tr><td>3</td><td>4</td><td>2</td></tr><tr><td>3</td><td>2</td><td>2</td></tr><tr><td>3</td><td>1</td><td>3</td></tr><tr><td>1</td><td>1</td><td>fim</td></tr></tbody></table><p><b>MMC</b> = 2 × 2 × 2 × 3 = <b>24</b>.</p>",
+     "pontos": [
+      "De cabeça: tabuada do <b>maior</b> até os outros dividirem",
+      "6 e 8: 8 não, 16 não, <b>24</b> sim",
+      "No papel: divida se <b>pelo menos um</b> dividir",
+      "Vá até tudo virar 1: 2 × 2 × 2 × 3 = 24"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 130\"><text x=\"160\" y=\"18\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">tabuada do 8: o 6 divide?</text><rect x=\"20\" y=\"34\" width=\"80\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"60\" y=\"60\" font-size=\"16\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">8</text><rect x=\"120\" y=\"34\" width=\"80\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"60\" font-size=\"16\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">16</text><rect x=\"220\" y=\"34\" width=\"80\" height=\"40\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"260\" y=\"60\" font-size=\"16\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">24</text><text x=\"60\" y=\"94\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">não</text><text x=\"160\" y=\"94\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">não</text><text x=\"260\" y=\"94\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">sim</text><text x=\"160\" y=\"122\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">MMC de 6 e 8 = 24</text></svg>"
     },
     {
      "t": "exemplo",
@@ -121,7 +158,8 @@
       "Próximo da tabuada: 48. 48 ÷ 12 = 4 e 48 ÷ 16 = 3, os dois exatos. <b>MMC = 48 minutos</b>.",
       "Some ao horário em duas etapas: 7h30 + 30 min = 8h00; dos 48 min ainda faltam 18. Então 8h00 + 18 min = <b>8h18</b>."
      ],
-     "resposta": "<b>8h18</b>. Checagem: em 48 min o primeiro caminhão fez 4 ciclos, o segundo fez 3 e o terceiro fez 2, todos inteiros. O 48 sozinho não é a resposta: a pergunta pede o horário."
+     "resposta": "<b>8h18</b>. Checagem: em 48 min o primeiro caminhão fez 4 ciclos, o segundo fez 3 e o terceiro fez 2, todos inteiros. O 48 sozinho não é a resposta: a pergunta pede o horário.",
+     "fig": "<svg viewBox=\"0 0 320 110\"><text x=\"160\" y=\"16\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">MMC = 48 min</text><line x1=\"30\" y1=\"56\" x2=\"290\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"56\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"193\" cy=\"56\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"290\" cy=\"56\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"111.5\" y=\"46\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">+30 min</text><text x=\"241.5\" y=\"46\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">+18 min</text><text x=\"30\" y=\"80\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">7h30</text><text x=\"193\" y=\"80\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">8h00</text><text x=\"286\" y=\"80\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">8h18</text></svg>"
     },
     {
      "t": "quiz",
@@ -138,7 +176,14 @@
     {
      "t": "conceito",
      "titulo": "MMC ou MDC? A frase entrega",
-     "html": "<table><thead><tr><th></th><th>MMC</th><th>MDC</th></tr></thead><tbody><tr><td>ideia</td><td>repetir até coincidir</td><td>repartir sem sobra</td></tr><tr><td>frase</td><td>\"a cada…\", \"juntos de novo\"</td><td>\"maior número de grupos iguais\", \"maior tamanho possível\"</td></tr><tr><td>cenário</td><td>ônibus, plantões, luzes, remédios, engrenagens</td><td>kits, equipes, cortar barras, ladrilhos</td></tr><tr><td>tamanho</td><td>igual ou maior que o maior número</td><td>igual ou menor que o menor número</td></tr></tbody></table><p>Teste de sanidade com 12 e 18: o MDC é <b>6</b> (ele cabe nos dois) e o MMC é <b>36</b> (os dois cabem nele). Resposta fora desse tamanho? Você trocou as ferramentas.</p>"
+     "html": "<table><thead><tr><th></th><th>MMC</th><th>MDC</th></tr></thead><tbody><tr><td>ideia</td><td>repetir até coincidir</td><td>repartir sem sobra</td></tr><tr><td>frase</td><td>\"a cada…\", \"juntos de novo\"</td><td>\"maior número de grupos iguais\", \"maior tamanho possível\"</td></tr><tr><td>cenário</td><td>ônibus, plantões, luzes, remédios, engrenagens</td><td>kits, equipes, cortar barras, ladrilhos</td></tr><tr><td>tamanho</td><td>igual ou maior que o maior número</td><td>igual ou menor que o menor número</td></tr></tbody></table><p>Teste de sanidade com 12 e 18: o MDC é <b>6</b> (ele cabe nos dois) e o MMC é <b>36</b> (os dois cabem nele). Resposta fora desse tamanho? Você trocou as ferramentas.</p>",
+     "pontos": [
+      "MMC = repetir até coincidir; MDC = repartir",
+      "MMC ≥ maior número; MDC ≤ menor número",
+      "12 e 18: MDC <b>6</b> e MMC <b>36</b>",
+      "Resposta fora desse tamanho? Trocou as ferramentas"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 120\"><line x1=\"20\" y1=\"60\" x2=\"305\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"65\" cy=\"60\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"60\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"155\" cy=\"60\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"290\" cy=\"60\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"65\" y=\"44\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">MDC 6</text><text x=\"110\" y=\"44\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">12</text><text x=\"155\" y=\"44\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">18</text><text x=\"312\" y=\"44\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"end\" font-weight=\"bold\">MMC 36</text><text x=\"22\" y=\"84\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"start\">cabe nos dois</text><text x=\"312\" y=\"84\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">os dois cabem nele</text><text x=\"160\" y=\"110\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">MDC ≤ menor   •   MMC ≥ maior</text></svg>"
     },
     {
      "t": "exemplo",
@@ -149,7 +194,8 @@
       "A semana tem 7 dias, e a cada 7 dias o dia da semana se repete. Tire o 7 de dentro do 12: 12 − 7 = <b>5 dias</b> de sobra.",
       "Conte 5 dias depois de segunda: terça (1), quarta (2), quinta (3), sexta (4), <b>sábado</b> (5)."
      ],
-     "resposta": "<b>Sábado</b>, 12 dias depois. Checagem: 7 dias depois é segunda de novo; mais 5 dias, sábado. Erro comum: contar a própria segunda como dia 1 e parar na sexta."
+     "resposta": "<b>Sábado</b>, 12 dias depois. Checagem: 7 dias depois é segunda de novo; mais 5 dias, sábado. Erro comum: contar a própria segunda como dia 1 e parar na sexta.",
+     "fig": "<svg viewBox=\"0 0 320 120\"><text x=\"160\" y=\"16\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">MMC = 12 dias</text><rect x=\"20\" y=\"36\" width=\"161\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"181\" y=\"36\" width=\"115\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"100.5\" y=\"54\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">7 dias</text><text x=\"238.5\" y=\"54\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">5 dias</text><text x=\"20\" y=\"82\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"start\">segunda</text><text x=\"181\" y=\"82\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">segunda</text><text x=\"300\" y=\"82\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"end\" font-weight=\"bold\">sábado</text><text x=\"160\" y=\"108\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">só a sobra de 5 dias conta</text></svg>"
     },
     {
      "t": "quiz",
@@ -166,7 +212,13 @@
     {
      "t": "dica",
      "titulo": "Como a VUNESP cobra o MMC",
-     "html": "<ul><li><b>A resposta é um horário ou um dia</b>, não o MMC. Some o MMC ao instante inicial.</li><li><b>Passou de 60 minutos?</b> Converta: 72 min = 1 h 12 min.</li><li><b>Dia da semana:</b> tire os múltiplos de 7 e conte só a sobra.</li><li><b>Ciclo com pausa:</b> ciclo = trabalho + pausa. Se a pergunta for sobre o início da pausa, liste os instantes de cada um e ache o primeiro em comum.</li><li><b>Datas (nível difícil):</b> conte os dias atravessando os meses, lembrando quantos dias cada mês tem.</li></ul>"
+     "html": "<ul><li><b>A resposta é um horário ou um dia</b>, não o MMC. Some o MMC ao instante inicial.</li><li><b>Passou de 60 minutos?</b> Converta: 72 min = 1 h 12 min.</li><li><b>Dia da semana:</b> tire os múltiplos de 7 e conte só a sobra.</li><li><b>Ciclo com pausa:</b> ciclo = trabalho + pausa. Se a pergunta for sobre o início da pausa, liste os instantes de cada um e ache o primeiro em comum.</li><li><b>Datas (nível difícil):</b> conte os dias atravessando os meses, lembrando quantos dias cada mês tem.</li></ul>",
+     "pontos": [
+      "Resposta é horário ou dia: some o MMC ao início",
+      "Passou de 60 min: 72 min = <b>1 h 12 min</b>",
+      "Dia da semana: tire múltiplos de 7, conte a sobra",
+      "Ciclo com pausa = <b>trabalho + pausa</b>"
+     ]
     }
    ]
   },
@@ -178,7 +230,12 @@
     {
      "t": "conceito",
      "titulo": "Duas barras, pedaços iguais, sem perda",
-     "html": "<p>Uma barra de <b>180 cm</b> e outra de <b>300 cm</b>. Corte tudo em pedaços <b>iguais, do maior tamanho possível</b>, sem sobra.</p><svg viewBox=\"0 0 320 104\"><text x=\"10\" y=\"14\" font-size=\"12\" fill=\"currentColor\">180 cm: 3 pedaços</text><rect x=\"10\" y=\"20\" width=\"180\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"70\" y1=\"20\" x2=\"70\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"20\" x2=\"130\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"10\" y=\"58\" font-size=\"12\" fill=\"currentColor\">300 cm: 5 pedaços</text><rect x=\"10\" y=\"64\" width=\"300\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"70\" y1=\"64\" x2=\"70\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"64\" x2=\"130\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"190\" y1=\"64\" x2=\"190\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"250\" y1=\"64\" x2=\"250\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"40\" y=\"98\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">60 cm</text><text x=\"100\" y=\"98\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">60 cm</text><text x=\"160\" y=\"98\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">60 cm</text></svg><p>O tamanho do pedaço tem de dividir 180 e 300: é o <b>MDC = 60 cm</b>. São 3 + 5 = <b>8 pedaços</b>.</p><div class=\"callout\"><b>Frase-gatilho:</b> \"pedaços iguais do maior tamanho possível\" → <b>MDC</b>. E a pergunta costuma ser <b>quantos pedaços</b>.</div>"
+     "html": "<p>Uma barra de <b>180 cm</b> e outra de <b>300 cm</b>. Corte tudo em pedaços <b>iguais, do maior tamanho possível</b>, sem sobra.</p><svg viewBox=\"0 0 320 104\"><text x=\"10\" y=\"14\" font-size=\"12\" fill=\"currentColor\">180 cm: 3 pedaços</text><rect x=\"10\" y=\"20\" width=\"180\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"70\" y1=\"20\" x2=\"70\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"20\" x2=\"130\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"10\" y=\"58\" font-size=\"12\" fill=\"currentColor\">300 cm: 5 pedaços</text><rect x=\"10\" y=\"64\" width=\"300\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"70\" y1=\"64\" x2=\"70\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"64\" x2=\"130\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"190\" y1=\"64\" x2=\"190\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"250\" y1=\"64\" x2=\"250\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"40\" y=\"98\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">60 cm</text><text x=\"100\" y=\"98\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">60 cm</text><text x=\"160\" y=\"98\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">60 cm</text></svg><p>O tamanho do pedaço tem de dividir 180 e 300: é o <b>MDC = 60 cm</b>. São 3 + 5 = <b>8 pedaços</b>.</p><div class=\"callout\"><b>Frase-gatilho:</b> \"pedaços iguais do maior tamanho possível\" → <b>MDC</b>. E a pergunta costuma ser <b>quantos pedaços</b>.</div>",
+     "pontos": [
+      "Pedaços iguais do maior tamanho → <b>MDC</b>",
+      "180 e 300 cm → pedaço de <b>60 cm</b>",
+      "Barra soma: 3 + 5 = <b>8 pedaços</b>"
+     ]
     },
     {
      "t": "exemplo",
@@ -192,7 +249,8 @@
       "Conte os pedaços de cada rolo: 240 ÷ 120 = 2 e 360 ÷ 120 = 3.",
       "Barras e cabos: some. 2 + 3 = <b>5 pedaços</b>."
      ],
-     "resposta": "<b>5 pedaços</b> de 120 m. Checagem: 5 × 120 = 600, que é 240 + 360. O 120 é o tamanho do pedaço, não a quantidade pedida."
+     "resposta": "<b>5 pedaços</b> de 120 m. Checagem: 5 × 120 = 600, que é 240 + 360. O 120 é o tamanho do pedaço, não a quantidade pedida.",
+     "fig": "<svg viewBox=\"0 0 320 130\"><text x=\"16\" y=\"14\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"start\">240 m: 2 pedaços</text><rect x=\"16\" y=\"20\" width=\"192\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"112\" y1=\"20\" x2=\"112\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"16\" y=\"58\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"start\">360 m: 3 pedaços</text><rect x=\"16\" y=\"64\" width=\"288\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"112\" y1=\"64\" x2=\"112\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"208\" y1=\"64\" x2=\"208\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"64\" y=\"100\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">120 m</text><text x=\"160\" y=\"100\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">120 m</text><text x=\"256\" y=\"100\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">120 m</text><text x=\"160\" y=\"124\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">2 + 3 = 5 pedaços</text></svg>"
     },
     {
      "t": "quiz",
@@ -209,7 +267,13 @@
     {
      "t": "conceito",
      "titulo": "Ladrilho quadrado: o maior que cabe sem cortar",
-     "html": "<p>Piso de <b>2,40 m × 4,00 m</b>, ladrilhos <b>quadrados</b>, inteiros, do <b>maior tamanho possível</b>.</p><ol><li>Passe para centímetros: 240 e 400.</li><li>Lado do ladrilho = <b>MDC</b> = 80 cm.</li><li>Conte por lado: 240 ÷ 80 = 3 e 400 ÷ 80 = 5.</li><li>Multiplique: 3 × 5 = <b>15 ladrilhos</b>.</li></ol><svg viewBox=\"0 0 320 150\"><text x=\"170\" y=\"14\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">400 cm = 5 × 80 cm</text><rect x=\"70\" y=\"22\" width=\"200\" height=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"110\" y1=\"22\" x2=\"110\" y2=\"142\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"150\" y1=\"22\" x2=\"150\" y2=\"142\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"190\" y1=\"22\" x2=\"190\" y2=\"142\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"230\" y1=\"22\" x2=\"230\" y2=\"142\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"70\" y1=\"62\" x2=\"270\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"70\" y1=\"102\" x2=\"270\" y2=\"102\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"34\" y=\"78\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">240 cm</text><text x=\"34\" y=\"94\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">= 3 × 80</text><text x=\"90\" y=\"46\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">80</text></svg><div class=\"callout\">Barra: <b>some</b> os pedaços. Piso: <b>multiplique</b> fileiras por colunas.</div>"
+     "html": "<p>Piso de <b>2,40 m × 4,00 m</b>, ladrilhos <b>quadrados</b>, inteiros, do <b>maior tamanho possível</b>.</p><ol><li>Passe para centímetros: 240 e 400.</li><li>Lado do ladrilho = <b>MDC</b> = 80 cm.</li><li>Conte por lado: 240 ÷ 80 = 3 e 400 ÷ 80 = 5.</li><li>Multiplique: 3 × 5 = <b>15 ladrilhos</b>.</li></ol><svg viewBox=\"0 0 320 150\"><text x=\"170\" y=\"14\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">400 cm = 5 × 80 cm</text><rect x=\"70\" y=\"22\" width=\"200\" height=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"110\" y1=\"22\" x2=\"110\" y2=\"142\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"150\" y1=\"22\" x2=\"150\" y2=\"142\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"190\" y1=\"22\" x2=\"190\" y2=\"142\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"230\" y1=\"22\" x2=\"230\" y2=\"142\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"70\" y1=\"62\" x2=\"270\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"70\" y1=\"102\" x2=\"270\" y2=\"102\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"34\" y=\"78\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">240 cm</text><text x=\"34\" y=\"94\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">= 3 × 80</text><text x=\"90\" y=\"46\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">80</text></svg><div class=\"callout\">Barra: <b>some</b> os pedaços. Piso: <b>multiplique</b> fileiras por colunas.</div>",
+     "pontos": [
+      "Passe para centímetros: 240 e 400",
+      "Lado do ladrilho = MDC = <b>80 cm</b>",
+      "Piso multiplica: 3 × 5 = <b>15 ladrilhos</b>",
+      "Barra: <b>some</b>. Piso: <b>multiplique</b>"
+     ]
     },
     {
      "t": "exemplo",
@@ -223,7 +287,8 @@
       "Segunda sala: 120 ÷ 120 = 1 e 480 ÷ 120 = 4. 1 × 4 = <b>4</b>.",
       "Some as duas salas: 6 + 4 = <b>10 ladrilhos</b>."
      ],
-     "resposta": "<b>10 ladrilhos</b> de 120 cm de lado: 6 na primeira sala e 4 na segunda. O 120 é o lado do ladrilho; a pergunta pede a quantidade."
+     "resposta": "<b>10 ladrilhos</b> de 120 cm de lado: 6 na primeira sala e 4 na segunda. O 120 é o lado do ladrilho; a pergunta pede a quantidade.",
+     "fig": "<svg viewBox=\"0 0 320 200\"><rect x=\"40\" y=\"40\" width=\"60\" height=\"90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"70\" y1=\"40\" x2=\"70\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"40\" y1=\"70\" x2=\"100\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"40\" y1=\"100\" x2=\"100\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"200\" y=\"20\" width=\"30\" height=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"200\" y1=\"50\" x2=\"230\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"200\" y1=\"80\" x2=\"230\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"200\" y1=\"110\" x2=\"230\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"70\" y=\"148\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">2 × 3 = 6</text><text x=\"215\" y=\"160\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">1 × 4 = 4</text><text x=\"70\" y=\"26\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">240 × 360 cm</text><text x=\"262\" y=\"84\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">120 ×</text><text x=\"262\" y=\"100\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">480 cm</text><text x=\"160\" y=\"190\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">6 + 4 = 10 ladrilhos</text></svg>"
     },
     {
      "t": "quiz",
@@ -240,12 +305,25 @@
     {
      "t": "conceito",
      "titulo": "Números grandes? Algoritmo de Euclides",
-     "html": "<p>Atalho para o MDC de <b>dois</b> números, sem fatorar. Divida o maior pelo menor e olhe o <b>resto</b>. Depois divida o divisor pelo resto. Repita até o resto dar <b>zero</b>.</p><table><thead><tr><th>divisão</th><th>resto</th></tr></thead><tbody><tr><td>84 ÷ 60</td><td>24</td></tr><tr><td>60 ÷ 24</td><td>12</td></tr><tr><td>24 ÷ 12</td><td>0: fim</td></tr></tbody></table><p>O último divisor é o MDC: <b>12</b>.</p><div class=\"callout\">Resto zero logo na primeira divisão? O menor número já é o MDC.</div>"
+     "html": "<p>Atalho para o MDC de <b>dois</b> números, sem fatorar. Divida o maior pelo menor e olhe o <b>resto</b>. Depois divida o divisor pelo resto. Repita até o resto dar <b>zero</b>.</p><table><thead><tr><th>divisão</th><th>resto</th></tr></thead><tbody><tr><td>84 ÷ 60</td><td>24</td></tr><tr><td>60 ÷ 24</td><td>12</td></tr><tr><td>24 ÷ 12</td><td>0: fim</td></tr></tbody></table><p>O último divisor é o MDC: <b>12</b>.</p><div class=\"callout\">Resto zero logo na primeira divisão? O menor número já é o MDC.</div>",
+     "pontos": [
+      "Euclides: divida o maior pelo menor",
+      "Depois o divisor pelo resto, até <b>resto 0</b>",
+      "Último divisor = MDC: 84 e 60 → <b>12</b>",
+      "Resto 0 logo de cara: o menor já é o MDC"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 170\"><text x=\"70\" y=\"30\" font-size=\"15\" fill=\"currentColor\" text-anchor=\"middle\">84 ÷ 60</text><path d=\"M112 25 L172.0 25.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"180,25 172.0,29.0 172.0,21.0\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"240\" y=\"30\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">resto 24</text><text x=\"70\" y=\"74\" font-size=\"15\" fill=\"currentColor\" text-anchor=\"middle\">60 ÷ 24</text><path d=\"M112 69 L172.0 69.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"180,69 172.0,73.0 172.0,65.0\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"240\" y=\"74\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">resto 12</text><text x=\"70\" y=\"118\" font-size=\"15\" fill=\"currentColor\" text-anchor=\"middle\">24 ÷ 12</text><path d=\"M112 113 L172.0 113.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"180,113 172.0,117.0 172.0,109.0\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"240\" y=\"118\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">resto 0</text><path d=\"M205 38 L107.9 56.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"100,58 107.1,52.6 108.6,60.4\" fill=\"currentColor\" stroke=\"currentColor\"/><path d=\"M205 82 L107.9 100.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"100,102 107.1,96.6 108.6,104.4\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"50\" y=\"132\" width=\"220\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"152\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">MDC = 12 (último divisor)</text></svg>"
     },
     {
      "t": "dica",
      "titulo": "Como a VUNESP cobra o MDC em medidas",
-     "html": "<ul><li><b>Converta antes:</b> medida com vírgula vira centímetro (3,60 m = 360 cm). O MDC trabalha com números inteiros.</li><li><b>O MDC é o tamanho</b> do pedaço ou o lado do ladrilho. A pergunta quase sempre é a <b>quantidade</b>.</li><li><b>Barras e cordas:</b> some os pedaços de cada uma.</li><li><b>Pisos:</b> multiplique as peças do comprimento pelas da largura. Duas salas: MDC das quatro medidas e some as peças das duas.</li></ul><div class=\"callout\">\"Menor número de pedaços\" também é MDC: pedaço maior, menos pedaços.</div>"
+     "html": "<ul><li><b>Converta antes:</b> medida com vírgula vira centímetro (3,60 m = 360 cm). O MDC trabalha com números inteiros.</li><li><b>O MDC é o tamanho</b> do pedaço ou o lado do ladrilho. A pergunta quase sempre é a <b>quantidade</b>.</li><li><b>Barras e cordas:</b> some os pedaços de cada uma.</li><li><b>Pisos:</b> multiplique as peças do comprimento pelas da largura. Duas salas: MDC das quatro medidas e some as peças das duas.</li></ul><div class=\"callout\">\"Menor número de pedaços\" também é MDC: pedaço maior, menos pedaços.</div>",
+     "pontos": [
+      "Converta antes: 3,60 m = <b>360 cm</b>",
+      "MDC = tamanho; a pergunta é a <b>quantidade</b>",
+      "Barras: some. Pisos: multiplique",
+      "\"Menor número de pedaços\" também é MDC"
+     ]
     }
    ]
   },
@@ -257,7 +335,13 @@
     {
      "t": "conceito",
      "titulo": "Sempre sobra 1: e agora?",
-     "html": "<p>Um lote de tubos, arrumado de <b>4 em 4</b>, de <b>5 em 5</b> ou de <b>6 em 6</b>, sempre <b>sobra 1</b>. São mais de 50 e menos de 100 tubos. Quantos?</p><p>Tire a sobra: sem esse 1, a quantidade divide por 4, 5 e 6. Então é múltiplo do <b>MMC</b>, que é 60.</p><div class=\"formula\">N = múltiplo do MMC + sobra</div><table><thead><tr><th>múltiplo de 60</th><th>+ 1</th><th>está na faixa?</th></tr></thead><tbody><tr><td>60</td><td>61</td><td>sim</td></tr><tr><td>120</td><td>121</td><td>não</td></tr></tbody></table><p>Resposta: <b>61 tubos</b>.</p>"
+     "html": "<p>Um lote de tubos, arrumado de <b>4 em 4</b>, de <b>5 em 5</b> ou de <b>6 em 6</b>, sempre <b>sobra 1</b>. São mais de 50 e menos de 100 tubos. Quantos?</p><p>Tire a sobra: sem esse 1, a quantidade divide por 4, 5 e 6. Então é múltiplo do <b>MMC</b>, que é 60.</p><div class=\"formula\">N = múltiplo do MMC + sobra</div><table><thead><tr><th>múltiplo de 60</th><th>+ 1</th><th>está na faixa?</th></tr></thead><tbody><tr><td>60</td><td>61</td><td>sim</td></tr><tr><td>120</td><td>121</td><td>não</td></tr></tbody></table><p>Resposta: <b>61 tubos</b>.</p>",
+     "pontos": [
+      "Sobra igual: N = múltiplo do MMC + sobra",
+      "4, 5 e 6 → MMC 60 → 60 + 1 = <b>61</b>",
+      "A faixa do enunciado escolhe o múltiplo"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 130\"><text x=\"160\" y=\"16\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">mais de 50 e menos de 100</text><rect x=\"125\" y=\"34\" width=\"105\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"48\" x2=\"305\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"148\" cy=\"48\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"274\" cy=\"48\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"125\" y=\"80\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">50</text><text x=\"230\" y=\"80\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">100</text><text x=\"160\" y=\"80\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">61 sim</text><text x=\"274\" y=\"80\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">121 não</text><text x=\"160\" y=\"116\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">60 + 1 = 61 ou 120 + 1 = 121</text></svg>"
     },
     {
      "t": "exemplo",
@@ -286,7 +370,13 @@
     {
      "t": "conceito",
      "titulo": "Contagem: a dose do instante zero",
-     "html": "<p>Remédio de <b>6 em 6 horas</b>, primeira dose agora. Quantas doses até completar <b>24 horas</b>, contando a última?</p><svg viewBox=\"0 0 320 84\"><text x=\"160\" y=\"16\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">5 doses, 4 intervalos</text><line x1=\"30\" y1=\"40\" x2=\"290\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"40\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"30\" y=\"62\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">0 h</text><circle cx=\"95\" cy=\"40\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"95\" y=\"62\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">6 h</text><circle cx=\"160\" cy=\"40\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"160\" y=\"62\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">12 h</text><circle cx=\"225\" cy=\"40\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"225\" y=\"62\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">18 h</text><circle cx=\"290\" cy=\"40\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"290\" y=\"62\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">24 h</text><text x=\"62\" y=\"34\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">6 h</text><text x=\"127\" y=\"34\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">6 h</text><text x=\"192\" y=\"34\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">6 h</text><text x=\"257\" y=\"34\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">6 h</text><text x=\"30\" y=\"80\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">dose 1</text><text x=\"290\" y=\"80\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">dose 5</text></svg><p>24 ÷ 6 = 4 é o número de <b>intervalos</b>. As doses são <b>5</b>: há uma em cada ponta.</p><div class=\"formula\">ocorrências = tempo total ÷ intervalo + 1</div><div class=\"callout\">É o erro do poste e da cerca: 4 vãos pedem 5 postes. Sem o +1 quando o instante inicial não conta (\"depois das 18h\") ou o contorno é fechado (cerca em volta do terreno: estacas = vãos).</div>"
+     "html": "<p>Remédio de <b>6 em 6 horas</b>, primeira dose agora. Quantas doses até completar <b>24 horas</b>, contando a última?</p><svg viewBox=\"0 0 320 84\"><text x=\"160\" y=\"16\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">5 doses, 4 intervalos</text><line x1=\"30\" y1=\"40\" x2=\"290\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"40\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"30\" y=\"62\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">0 h</text><circle cx=\"95\" cy=\"40\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"95\" y=\"62\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">6 h</text><circle cx=\"160\" cy=\"40\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"160\" y=\"62\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">12 h</text><circle cx=\"225\" cy=\"40\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"225\" y=\"62\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">18 h</text><circle cx=\"290\" cy=\"40\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"290\" y=\"62\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">24 h</text><text x=\"62\" y=\"34\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">6 h</text><text x=\"127\" y=\"34\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">6 h</text><text x=\"192\" y=\"34\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">6 h</text><text x=\"257\" y=\"34\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">6 h</text><text x=\"30\" y=\"80\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">dose 1</text><text x=\"290\" y=\"80\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">dose 5</text></svg><p>24 ÷ 6 = 4 é o número de <b>intervalos</b>. As doses são <b>5</b>: há uma em cada ponta.</p><div class=\"formula\">ocorrências = tempo total ÷ intervalo + 1</div><div class=\"callout\">É o erro do poste e da cerca: 4 vãos pedem 5 postes. Sem o +1 quando o instante inicial não conta (\"depois das 18h\") ou o contorno é fechado (cerca em volta do terreno: estacas = vãos).</div>",
+     "pontos": [
+      "Ocorrências = tempo ÷ intervalo <b>+ 1</b>",
+      "24 h de 6 em 6: 4 intervalos, <b>5 doses</b>",
+      "Sem +1: início não conta ou contorno fechado",
+      "Cerca em volta do terreno: estacas = vãos"
+     ]
     },
     {
      "t": "exemplo",
@@ -298,7 +388,8 @@
       "Remédio B: 24 ÷ 8 = 3 intervalos. Doses = 3 + 1 = <b>4</b> (nas horas 0, 8, 16 e 24).",
       "Some os dois remédios: 5 + 4 = <b>9 doses</b>."
      ],
-     "resposta": "<b>9 doses</b>; a coincidência cai às 8h de terça-feira. Quem esquece a dose do instante zero de cada remédio chega a 7: é o erro que a banca coloca entre as alternativas."
+     "resposta": "<b>9 doses</b>; a coincidência cai às 8h de terça-feira. Quem esquece a dose do instante zero de cada remédio chega a 7: é o erro que a banca coloca entre as alternativas.",
+     "fig": "<svg viewBox=\"0 0 320 140\"><text x=\"20\" y=\"20\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"start\">A, de 6 em 6 h: 5 doses</text><line x1=\"30\" y1=\"36\" x2=\"282\" y2=\"36\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"36\" r=\"4\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"93\" cy=\"36\" r=\"4\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"156\" cy=\"36\" r=\"4\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"219\" cy=\"36\" r=\"4\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"282\" cy=\"36\" r=\"4\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"20\" y=\"68\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"start\">B, de 8 em 8 h: 4 doses</text><line x1=\"30\" y1=\"84\" x2=\"282\" y2=\"84\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"84\" r=\"4\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"114\" cy=\"84\" r=\"4\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"198\" cy=\"84\" r=\"4\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"282\" cy=\"84\" r=\"4\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"282\" y1=\"26\" x2=\"282\" y2=\"94\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"30\" y=\"110\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">0 h</text><text x=\"282\" y=\"110\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">24 h</text><text x=\"160\" y=\"132\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">5 + 4 = 9 doses</text></svg>"
     },
     {
      "t": "quiz",
@@ -315,12 +406,25 @@
     {
      "t": "conceito",
      "titulo": "Fatoração e o atalho MMC × MDC",
-     "html": "<p><b>Fatorar</b> é escrever o número como produto de primos: 12 = 2<sup>2</sup> × 3 e 18 = 2 × 3<sup>2</sup>.</p><table><thead><tr><th></th><th>regra</th><th>com 12 e 18</th></tr></thead><tbody><tr><td>MDC</td><td>só os primos comuns, com o menor expoente</td><td>2 × 3 = 6</td></tr><tr><td>MMC</td><td>todos os primos, com o maior expoente</td><td>2<sup>2</sup> × 3<sup>2</sup> = 36</td></tr></tbody></table><p>Juntos, o MDC e o MMC usam todos os fatores dos dois números. Por isso:</p><div class=\"formula\">MMC × MDC = a × b</div><p>Confira: 36 × 6 = 216 e 12 × 18 = 216. Vale só para <b>dois</b> números.</p>"
+     "html": "<p><b>Fatorar</b> é escrever o número como produto de primos: 12 = 2<sup>2</sup> × 3 e 18 = 2 × 3<sup>2</sup>.</p><table><thead><tr><th></th><th>regra</th><th>com 12 e 18</th></tr></thead><tbody><tr><td>MDC</td><td>só os primos comuns, com o menor expoente</td><td>2 × 3 = 6</td></tr><tr><td>MMC</td><td>todos os primos, com o maior expoente</td><td>2<sup>2</sup> × 3<sup>2</sup> = 36</td></tr></tbody></table><p>Juntos, o MDC e o MMC usam todos os fatores dos dois números. Por isso:</p><div class=\"formula\">MMC × MDC = a × b</div><p>Confira: 36 × 6 = 216 e 12 × 18 = 216. Vale só para <b>dois</b> números.</p>",
+     "pontos": [
+      "MDC: primos comuns, com o <b>menor</b> expoente",
+      "MMC: todos os primos, com o <b>maior</b> expoente",
+      "12 e 18: MDC <b>6</b>, MMC <b>36</b>",
+      "Só dois números: MMC × MDC = a × b (216)"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 200\"><circle cx=\"125\" cy=\"92\" r=\"58\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"195\" cy=\"92\" r=\"58\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"105\" y=\"24\" font-size=\"15\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">12</text><text x=\"215\" y=\"24\" font-size=\"15\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">18</text><text x=\"95\" y=\"97\" font-size=\"16\" fill=\"currentColor\" text-anchor=\"middle\">2</text><text x=\"160\" y=\"97\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">2 × 3</text><text x=\"225\" y=\"97\" font-size=\"16\" fill=\"currentColor\" text-anchor=\"middle\">3</text><text x=\"160\" y=\"172\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">MDC = meio = 2 × 3 = 6</text><text x=\"160\" y=\"192\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">MMC = tudo = 2 × 2 × 3 × 3 = 36</text></svg>"
     },
     {
      "t": "dica",
      "titulo": "O que decorar de MMC e MDC",
-     "html": "<ul><li><b>MDC</b> = repartir sem sobra: maior número de grupos, maior pedaço, maior ladrilho. Divida só quando <b>todos</b> dividem.</li><li><b>MMC</b> = coincidir de novo: \"a cada… juntos novamente\". Tabuada do maior.</li><li><b>Responda o que foi pedido:</b> itens por kit, total de pedaços, horário, dia da semana. O MDC ou o MMC puro costuma ser distrator.</li><li><b>Sobra r:</b> N = múltiplo do MMC + r.</li><li><b>Contagem:</b> tempo ÷ intervalo + 1 (sem o +1 se o início não conta ou o contorno é fechado).</li><li><b>Medidas:</b> converta para centímetros antes.</li><li><b>Dois números:</b> MMC × MDC = a × b.</li></ul><div class=\"callout\">Mnemônico: <b>D</b> de MDC = <b>D</b>ividir em partes. <b>M</b> de MMC = <b>M</b>arcar reencontro.</div>"
+     "html": "<ul><li><b>MDC</b> = repartir sem sobra: maior número de grupos, maior pedaço, maior ladrilho. Divida só quando <b>todos</b> dividem.</li><li><b>MMC</b> = coincidir de novo: \"a cada… juntos novamente\". Tabuada do maior.</li><li><b>Responda o que foi pedido:</b> itens por kit, total de pedaços, horário, dia da semana. O MDC ou o MMC puro costuma ser distrator.</li><li><b>Sobra r:</b> N = múltiplo do MMC + r.</li><li><b>Contagem:</b> tempo ÷ intervalo + 1 (sem o +1 se o início não conta ou o contorno é fechado).</li><li><b>Medidas:</b> converta para centímetros antes.</li><li><b>Dois números:</b> MMC × MDC = a × b.</li></ul><div class=\"callout\">Mnemônico: <b>D</b> de MDC = <b>D</b>ividir em partes. <b>M</b> de MMC = <b>M</b>arcar reencontro.</div>",
+     "pontos": [
+      "<b>D</b> de MDC = Dividir; <b>M</b> de MMC = Marcar reencontro",
+      "MDC ou MMC puro costuma ser distrator",
+      "Sobra r: N = múltiplo do MMC + r",
+      "Contagem: tempo ÷ intervalo + 1; medidas em cm"
+     ]
     }
    ]
   }
@@ -1038,5 +1142,59 @@
    "correta": 3,
    "explicacao": "Os restos são diferentes (5, 9 e 12), mas a falta para completar o pacote é a mesma: 8 − 5 = 12 − 9 = 15 − 12 = 3. Logo, N + 3 é múltiplo de 8, 12 e 15.<br>1) MMC(8, 12, 15) = 2³ × 3 × 5 = 120.<br>2) N + 3 = 120, 240, 360, 480, 600… Entre 400 e 500 para N: N + 3 = 480 → N = 477.<br>3) Conferência: 477 = 8 × 59 + 5 = 12 × 39 + 9 = 15 × 31 + 12.<br>4) Soma dos algarismos: 4 + 7 + 7 = <b>18</b>.<br>Distratores: 12 vem de 480 (esqueceu de subtrair 3); 15 vem de 483 (somou 3) ou de 357 (múltiplo errado, 360 − 3); 21 vem de 597 (600 − 3, fora da faixa); 9 vem de 360 (múltiplo errado e sem ajuste)."
   }
- ]
+ ],
+ "mapa": {
+  "centro": "MMC e MDC",
+  "ramos": [
+   {
+    "titulo": "MDC: repartir sem sobra",
+    "itens": [
+     "Kits, equipes, cortar barras, ladrilhos",
+     "Divida só pelo primo que divide todos",
+     "MDC = nº de kits; resposta: 36 e 60 → 8 itens"
+    ]
+   },
+   {
+    "titulo": "MMC: coincidir de novo",
+    "itens": [
+     "\"A cada… e a cada…; juntos de novo?\"",
+     "Tabuada do maior: 12, 16 e 24 → 48",
+     "Divida enquanto algum dividir, até tudo virar 1"
+    ]
+   },
+   {
+    "titulo": "Medidas: converta para cm",
+    "itens": [
+     "Barras: pedaço = MDC; total = soma",
+     "Piso: lado = MDC; total = produto",
+     "240 × 400 cm → 80 cm → 3 × 5 = 15"
+    ]
+   },
+   {
+    "titulo": "Horário e dia da semana",
+    "itens": [
+     "Some o MMC ao início: 7h30 + 48 min = 8h18",
+     "Dia: tire múltiplos de 7 e conte a sobra",
+     "Ciclo com pausa = trabalho + pausa"
+    ]
+   },
+   {
+    "titulo": "Sobra e contagem",
+    "itens": [
+     "Sobra r: N = múltiplo do MMC + r",
+     "Sobra 1 de 4, 5 e 6 → 61",
+     "Ocorrências = tempo ÷ intervalo + 1",
+     "Sem +1: início não conta ou contorno fechado"
+    ]
+   },
+   {
+    "titulo": "Ferramentas",
+    "itens": [
+     "3 e 9: soma dos algarismos; 5: final 0 ou 5",
+     "Euclides: divisões sucessivas até resto 0",
+     "Dois números: MMC × MDC = a × b"
+    ]
+   }
+  ]
+ }
 }

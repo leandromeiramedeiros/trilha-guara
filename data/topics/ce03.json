@@ -23,12 +23,23 @@
     {
      "t": "conceito",
      "titulo": "Quantos dias dura esta obra?",
-     "html": "<svg viewBox=\"0 0 320 162\"><line x1=\"51.1\" y1=\"74.6\" x2=\"136.3\" y2=\"46\" stroke=\"currentColor\"/><polygon points=\"143.9,43.4 137.6,49.8 135,42.2\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"50.4\" y1=\"87.2\" x2=\"97.4\" y2=\"109.4\" stroke=\"currentColor\"/><polygon points=\"104.6,112.8 95.7,113 99.1,105.7\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"137\" y1=\"120\" x2=\"180\" y2=\"120\" stroke=\"currentColor\"/><polygon points=\"188,120 180,124 180,116\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"176.1\" y1=\"43.4\" x2=\"261.3\" y2=\"72\" stroke=\"currentColor\"/><polygon points=\"268.9,74.6 260,75.8 262.6,68.2\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"220.2\" y1=\"112.4\" x2=\"262.6\" y2=\"91.2\" stroke=\"currentColor\"/><polygon points=\"269.8,87.6 264.4,94.8 260.9,87.6\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"35\" cy=\"80\" r=\"17\" fill=\"none\" stroke=\"currentColor\"/><text x=\"35\" y=\"85\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">A</text><text x=\"35\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2 dias</text><circle cx=\"160\" cy=\"38\" r=\"17\" fill=\"none\" stroke=\"currentColor\"/><text x=\"160\" y=\"43\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">B</text><text x=\"160\" y=\"14\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">6 dias</text><circle cx=\"120\" cy=\"120\" r=\"17\" fill=\"none\" stroke=\"currentColor\"/><text x=\"120\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">C</text><text x=\"120\" y=\"154\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2 dias</text><circle cx=\"205\" cy=\"120\" r=\"17\" fill=\"none\" stroke=\"currentColor\"/><text x=\"205\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">D</text><text x=\"205\" y=\"154\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3 dias</text><circle cx=\"285\" cy=\"80\" r=\"17\" fill=\"none\" stroke=\"currentColor\"/><text x=\"285\" y=\"85\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">E</text><text x=\"285\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2 dias</text></svg><p>A (2 dias) inicia a obra; B (6 dias) e C (2 dias) dependem de A; D (3 dias) depende de C; E (2 dias) depende de B e de D.</p><p>Somar tudo dá 2 + 6 + 2 + 3 + 2 = <b>15 dias</b>. Errado: B e o trecho C-D andam <b>ao mesmo tempo</b>, com equipes diferentes.</p><div class=\"callout\">A soma de todas as durações é o distrator preferido da VUNESP.</div>"
+     "html": "<svg viewBox=\"0 0 320 162\"><line x1=\"51.1\" y1=\"74.6\" x2=\"136.3\" y2=\"46\" stroke=\"currentColor\"/><polygon points=\"143.9,43.4 137.6,49.8 135,42.2\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"50.4\" y1=\"87.2\" x2=\"97.4\" y2=\"109.4\" stroke=\"currentColor\"/><polygon points=\"104.6,112.8 95.7,113 99.1,105.7\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"137\" y1=\"120\" x2=\"180\" y2=\"120\" stroke=\"currentColor\"/><polygon points=\"188,120 180,124 180,116\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"176.1\" y1=\"43.4\" x2=\"261.3\" y2=\"72\" stroke=\"currentColor\"/><polygon points=\"268.9,74.6 260,75.8 262.6,68.2\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"220.2\" y1=\"112.4\" x2=\"262.6\" y2=\"91.2\" stroke=\"currentColor\"/><polygon points=\"269.8,87.6 264.4,94.8 260.9,87.6\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"35\" cy=\"80\" r=\"17\" fill=\"none\" stroke=\"currentColor\"/><text x=\"35\" y=\"85\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">A</text><text x=\"35\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2 dias</text><circle cx=\"160\" cy=\"38\" r=\"17\" fill=\"none\" stroke=\"currentColor\"/><text x=\"160\" y=\"43\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">B</text><text x=\"160\" y=\"14\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">6 dias</text><circle cx=\"120\" cy=\"120\" r=\"17\" fill=\"none\" stroke=\"currentColor\"/><text x=\"120\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">C</text><text x=\"120\" y=\"154\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2 dias</text><circle cx=\"205\" cy=\"120\" r=\"17\" fill=\"none\" stroke=\"currentColor\"/><text x=\"205\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">D</text><text x=\"205\" y=\"154\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3 dias</text><circle cx=\"285\" cy=\"80\" r=\"17\" fill=\"none\" stroke=\"currentColor\"/><text x=\"285\" y=\"85\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">E</text><text x=\"285\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2 dias</text></svg><p>A (2 dias) inicia a obra; B (6 dias) e C (2 dias) dependem de A; D (3 dias) depende de C; E (2 dias) depende de B e de D.</p><p>Somar tudo dá 2 + 6 + 2 + 3 + 2 = <b>15 dias</b>. Errado: B e o trecho C-D andam <b>ao mesmo tempo</b>, com equipes diferentes.</p><div class=\"callout\">A soma de todas as durações é o distrator preferido da VUNESP.</div>",
+     "pontos": [
+      "Soma de todas = <b>15 dias</b>: distrator preferido",
+      "B e o trecho C-D andam <b>ao mesmo tempo</b>",
+      "Prazo nunca é a soma de todas as durações"
+     ]
     },
     {
      "t": "conceito",
      "titulo": "Prazo = caminho mais longo",
-     "html": "<p>Caminho é uma sequência de setas do início ao fim. Liste todos e some cada um:</p><table><thead><tr><th>caminho</th><th>soma</th><th>dias</th></tr></thead><tbody><tr><td><b>A-B-E</b></td><td>2 + 6 + 2</td><td><b>10</b></td></tr><tr><td>A-C-D-E</td><td>2 + 2 + 3 + 2</td><td>9</td></tr></tbody></table><p>E só começa quando <b>B e D</b> acabam, então a obra espera o caminho mais demorado.</p><div class=\"formula\">prazo = maior caminho = 10 dias</div><p>Esse é o <b>caminho crítico</b>: A, B e E não podem atrasar.</p>"
+     "html": "<p>Caminho é uma sequência de setas do início ao fim. Liste todos e some cada um:</p><table><thead><tr><th>caminho</th><th>soma</th><th>dias</th></tr></thead><tbody><tr><td><b>A-B-E</b></td><td>2 + 6 + 2</td><td><b>10</b></td></tr><tr><td>A-C-D-E</td><td>2 + 2 + 3 + 2</td><td>9</td></tr></tbody></table><p>E só começa quando <b>B e D</b> acabam, então a obra espera o caminho mais demorado.</p><div class=\"formula\">prazo = maior caminho = 10 dias</div><p>Esse é o <b>caminho crítico</b>: A, B e E não podem atrasar.</p>",
+     "pontos": [
+      "Prazo = <b>caminho mais longo</b>",
+      "A-B-E = <b>10</b>; A-C-D-E = 9 → prazo <b>10 dias</b>",
+      "Caminho crítico: A, B e E não podem atrasar"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 122\"><text x=\"4\" y=\"37\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" font-weight=\"bold\">A-B-E</text><rect x=\"60\" y=\"22\" width=\"250\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><path d=\"M110,22 V46 M260,22 V46\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"85\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">A 2</text><text x=\"185\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">B 6</text><text x=\"285\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">E 2</text><text x=\"185\" y=\"64\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">10 dias: crítico</text><text x=\"4\" y=\"87\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" font-weight=\"bold\">A-C-D-E</text><rect x=\"60\" y=\"72\" width=\"225\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M110,72 V96 M160,72 V96 M235,72 V96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"85\" y=\"89\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">A 2</text><text x=\"135\" y=\"89\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">C 2</text><text x=\"197\" y=\"89\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">D 3</text><text x=\"260\" y=\"89\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">E 2</text><text x=\"172\" y=\"114\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">9 dias</text></svg>"
     },
     {
      "t": "quiz",
@@ -53,7 +64,8 @@
       "Ramo 2: A-C-E-F = 4 + 5 + 4 + 3 = <b>16 dias</b>.",
       "F só começa quando D e E acabam; vale o maior ramo: <b>16 dias</b>."
      ],
-     "resposta": "<b>Prazo de 16 dias</b>; caminho crítico <b>A-C-E-F</b>, as atividades que não podem atrasar. Conferência: a soma de todas é 21, que seria o distrator; 12 é o caminho mais curto."
+     "resposta": "<b>Prazo de 16 dias</b>; caminho crítico <b>A-C-E-F</b>, as atividades que não podem atrasar. Conferência: a soma de todas é 21, que seria o distrator; 12 é o caminho mais curto.",
+     "fig": "<svg viewBox=\"0 0 320 172\"><path d=\"M45.7,76.2 L94.3,48.8 M90.2,55.7 L94.3,48.8 L86.2,48.8 M45.7,93.8 L94.3,121.2 M86.2,121.2 L94.3,121.2 L90.2,114.3 M128,40 L182,40 M175,44 L182,40 L175,36 M128,130 L182,130 M175,134 L182,130 L175,126 M216.1,48 L273.9,77 M265.9,77.4 L273.9,77 L269.4,70.2 M216.1,122 L273.9,93 M269.4,99.8 L273.9,93 L265.9,92.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"85\" r=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"30\" y=\"90\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">A 4</text><circle cx=\"110\" cy=\"40\" r=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">B 3</text><circle cx=\"200\" cy=\"40\" r=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"200\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">D 2</text><circle cx=\"110\" cy=\"130\" r=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"110\" y=\"135\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">C 5</text><circle cx=\"200\" cy=\"130\" r=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"200\" y=\"135\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">E 4</text><circle cx=\"290\" cy=\"85\" r=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"290\" y=\"90\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">F 3</text><text x=\"155\" y=\"14\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">A-B-D-F = 12 dias</text><text x=\"155\" y=\"166\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">A-C-E-F = 16 dias (crítico)</text></svg>"
     },
     {
      "t": "quiz",
@@ -70,7 +82,13 @@
     {
      "t": "conceito",
      "titulo": "Acelerar a obra: só no caminho crítico",
-     "html": "<svg viewBox=\"0 0 320 162\"><line x1=\"51.1\" y1=\"74.6\" x2=\"136.3\" y2=\"46\" stroke=\"currentColor\"/><polygon points=\"143.9,43.4 137.6,49.8 135,42.2\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"50.4\" y1=\"87.2\" x2=\"97.4\" y2=\"109.4\" stroke=\"currentColor\"/><polygon points=\"104.6,112.8 95.7,113 99.1,105.7\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"137\" y1=\"120\" x2=\"180\" y2=\"120\" stroke=\"currentColor\"/><polygon points=\"188,120 180,124 180,116\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"176.1\" y1=\"43.4\" x2=\"261.3\" y2=\"72\" stroke=\"currentColor\"/><polygon points=\"268.9,74.6 260,75.8 262.6,68.2\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"220.2\" y1=\"112.4\" x2=\"262.6\" y2=\"91.2\" stroke=\"currentColor\"/><polygon points=\"269.8,87.6 264.4,94.8 260.9,87.6\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"35\" cy=\"80\" r=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"35\" y=\"85\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">A</text><text x=\"35\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2 dias</text><circle cx=\"160\" cy=\"38\" r=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"160\" y=\"43\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">B</text><text x=\"160\" y=\"14\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">6 dias</text><circle cx=\"120\" cy=\"120\" r=\"17\" fill=\"none\" stroke=\"currentColor\"/><text x=\"120\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">C</text><text x=\"120\" y=\"154\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2 dias</text><circle cx=\"205\" cy=\"120\" r=\"17\" fill=\"none\" stroke=\"currentColor\"/><text x=\"205\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">D</text><text x=\"205\" y=\"154\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3 dias</text><circle cx=\"285\" cy=\"80\" r=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"285\" y=\"85\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">E</text><text x=\"285\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2 dias</text></svg><p>Na rede da primeira tela, encurtar C ou D <b>não muda nada</b>: eles não estão no caminho crítico (círculos grossos).</p><p>Encurtar B em 1 dia: A-B-E cai para 9, mas A-C-D-E também tem 9. Prazo: <b>9 dias</b>, com <b>dois caminhos críticos</b>.</p><p>Daí em diante, encurtar só B não adianta: é preciso reduzir os dois caminhos juntos, ou uma atividade comum a ambos (A ou E).</p><div class=\"formula\">custo por dia = acréscimo de custo ÷ dias ganhos</div><p>Na aceleração (crashing), comece pela atividade crítica de <b>menor custo por dia</b>.</p>"
+     "html": "<svg viewBox=\"0 0 320 162\"><line x1=\"51.1\" y1=\"74.6\" x2=\"136.3\" y2=\"46\" stroke=\"currentColor\"/><polygon points=\"143.9,43.4 137.6,49.8 135,42.2\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"50.4\" y1=\"87.2\" x2=\"97.4\" y2=\"109.4\" stroke=\"currentColor\"/><polygon points=\"104.6,112.8 95.7,113 99.1,105.7\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"137\" y1=\"120\" x2=\"180\" y2=\"120\" stroke=\"currentColor\"/><polygon points=\"188,120 180,124 180,116\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"176.1\" y1=\"43.4\" x2=\"261.3\" y2=\"72\" stroke=\"currentColor\"/><polygon points=\"268.9,74.6 260,75.8 262.6,68.2\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"220.2\" y1=\"112.4\" x2=\"262.6\" y2=\"91.2\" stroke=\"currentColor\"/><polygon points=\"269.8,87.6 264.4,94.8 260.9,87.6\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"35\" cy=\"80\" r=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"35\" y=\"85\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">A</text><text x=\"35\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2 dias</text><circle cx=\"160\" cy=\"38\" r=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"160\" y=\"43\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">B</text><text x=\"160\" y=\"14\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">6 dias</text><circle cx=\"120\" cy=\"120\" r=\"17\" fill=\"none\" stroke=\"currentColor\"/><text x=\"120\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">C</text><text x=\"120\" y=\"154\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2 dias</text><circle cx=\"205\" cy=\"120\" r=\"17\" fill=\"none\" stroke=\"currentColor\"/><text x=\"205\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">D</text><text x=\"205\" y=\"154\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3 dias</text><circle cx=\"285\" cy=\"80\" r=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"285\" y=\"85\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">E</text><text x=\"285\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2 dias</text></svg><p>Na rede da primeira tela, encurtar C ou D <b>não muda nada</b>: eles não estão no caminho crítico (círculos grossos).</p><p>Encurtar B em 1 dia: A-B-E cai para 9, mas A-C-D-E também tem 9. Prazo: <b>9 dias</b>, com <b>dois caminhos críticos</b>.</p><p>Daí em diante, encurtar só B não adianta: é preciso reduzir os dois caminhos juntos, ou uma atividade comum a ambos (A ou E).</p><div class=\"formula\">custo por dia = acréscimo de custo ÷ dias ganhos</div><p>Na aceleração (crashing), comece pela atividade crítica de <b>menor custo por dia</b>.</p>",
+     "pontos": [
+      "Encurtar C ou D (fora do crítico) não muda o prazo",
+      "B −1 dia → prazo <b>9</b>, com <b>dois</b> caminhos críticos",
+      "Aí encurte os dois caminhos ou A ou E (comuns)",
+      "Crashing: crítica de <b>menor custo por dia</b>"
+     ]
     },
     {
      "t": "quiz",
@@ -87,7 +105,12 @@
     {
      "t": "dica",
      "titulo": "Como a VUNESP cobra a rede",
-     "html": "<ul><li>Atividades por letra, \"seguidas de suas durações\", em figura ou em tabela de precedência.</li><li>Pede o <b>prazo</b> (o mais comum), as atividades que <b>não podem atrasar</b> ou a folga de um caminho.</li><li>Distratores: <b>soma de todas</b> as durações, <b>caminho mais curto</b> e <b>caminho com mais atividades</b>.</li><li>Método: liste todos os caminhos, some cada um, fique com o <b>maior</b>.</li></ul><div class=\"callout\">Ter mais atividades não faz um caminho ser crítico. Só a soma dos dias decide.</div>"
+     "html": "<ul><li>Atividades por letra, \"seguidas de suas durações\", em figura ou em tabela de precedência.</li><li>Pede o <b>prazo</b> (o mais comum), as atividades que <b>não podem atrasar</b> ou a folga de um caminho.</li><li>Distratores: <b>soma de todas</b> as durações, <b>caminho mais curto</b> e <b>caminho com mais atividades</b>.</li><li>Método: liste todos os caminhos, some cada um, fique com o <b>maior</b>.</li></ul><div class=\"callout\">Ter mais atividades não faz um caminho ser crítico. Só a soma dos dias decide.</div>",
+     "pontos": [
+      "Liste os caminhos, some cada um, fique com o <b>maior</b>",
+      "Distratores: soma de todas, mais curto, mais atividades",
+      "Mais atividades ≠ crítico: só a soma dos dias decide"
+     ]
     }
    ]
   },
@@ -99,7 +122,12 @@
     {
      "t": "conceito",
      "titulo": "A atividade C pode atrasar?",
-     "html": "<p>Mesma rede: A-B-E leva 10 dias; A-C-D-E leva 9.</p><svg viewBox=\"0 0 320 120\"><text x=\"5\" y=\"22\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" font-weight=\"bold\">A-B-E</text><rect x=\"60\" y=\"10\" width=\"250\" height=\"18\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"185\" y=\"45\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">10 dias (crítico)</text><text x=\"5\" y=\"82\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" font-weight=\"bold\">A-C-D-E</text><rect x=\"60\" y=\"70\" width=\"225\" height=\"18\" fill=\"none\" stroke=\"currentColor\"/><text x=\"172\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">9 dias</text><rect x=\"285\" y=\"70\" width=\"25\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"3 3\"/><text x=\"298\" y=\"63\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">folga 1</text></svg><p>O caminho de C sobra <b>1 dia</b> antes de alcançar o prazo. Esse é o atraso que ele aguenta.</p><div class=\"formula\">folga do caminho = crítico − caminho</div><p>10 − 9 = <b>1 dia</b>. No caminho crítico a folga é <b>zero</b>.</p><p>Folga total de uma atividade: use o caminho <b>mais longo</b> que passa por ela.</p>"
+     "html": "<p>Mesma rede: A-B-E leva 10 dias; A-C-D-E leva 9.</p><svg viewBox=\"0 0 320 120\"><text x=\"5\" y=\"22\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" font-weight=\"bold\">A-B-E</text><rect x=\"60\" y=\"10\" width=\"250\" height=\"18\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"185\" y=\"45\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">10 dias (crítico)</text><text x=\"5\" y=\"82\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" font-weight=\"bold\">A-C-D-E</text><rect x=\"60\" y=\"70\" width=\"225\" height=\"18\" fill=\"none\" stroke=\"currentColor\"/><text x=\"172\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">9 dias</text><rect x=\"285\" y=\"70\" width=\"25\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"3 3\"/><text x=\"298\" y=\"63\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">folga 1</text></svg><p>O caminho de C sobra <b>1 dia</b> antes de alcançar o prazo. Esse é o atraso que ele aguenta.</p><div class=\"formula\">folga do caminho = crítico − caminho</div><p>10 − 9 = <b>1 dia</b>. No caminho crítico a folga é <b>zero</b>.</p><p>Folga total de uma atividade: use o caminho <b>mais longo</b> que passa por ela.</p>",
+     "pontos": [
+      "Folga do caminho = <b>crítico − caminho</b>",
+      "10 − 9 = <b>1 dia</b>; no caminho crítico, folga <b>zero</b>",
+      "Atividade: use o caminho <b>mais longo</b> que passa nela"
+     ]
     },
     {
      "t": "quiz",
@@ -116,7 +144,13 @@
     {
      "t": "conceito",
      "titulo": "Ida e volta na rede",
-     "html": "<p><b>Ida</b> (datas mais cedo): início cedo = <b>maior</b> término cedo das predecessoras. Término cedo = início cedo + duração.</p><p><b>Volta</b> (datas mais tarde): parte do prazo, de trás para frente. Término tarde = <b>menor</b> início tarde das sucessoras. Início tarde = término tarde − duração.</p><div class=\"formula\">folga total = início tarde − início cedo</div><div class=\"callout\">Ida: pega o maior. Volta: pega o menor.</div>"
+     "html": "<p><b>Ida</b> (datas mais cedo): início cedo = <b>maior</b> término cedo das predecessoras. Término cedo = início cedo + duração.</p><p><b>Volta</b> (datas mais tarde): parte do prazo, de trás para frente. Término tarde = <b>menor</b> início tarde das sucessoras. Início tarde = término tarde − duração.</p><div class=\"formula\">folga total = início tarde − início cedo</div><div class=\"callout\">Ida: pega o maior. Volta: pega o menor.</div>",
+     "pontos": [
+      "Ida: início cedo = <b>maior</b> término das predecessoras",
+      "Volta: término tarde = <b>menor</b> início tarde das sucessoras",
+      "Folga total = início tarde − início cedo"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 130\"><path d=\"M20,42 H296 M286,36 L298,42 L286,48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"160\" y=\"28\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">IDA: pega o MAIOR</text><text x=\"160\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">término das predecessoras</text><path d=\"M300,96 H24 M34,90 L22,96 L34,102\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"160\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">VOLTA: pega o MENOR</text><text x=\"160\" y=\"116\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">início tarde das sucessoras</text></svg>"
     },
     {
      "t": "exemplo",
@@ -130,7 +164,8 @@
       "C precisa acabar até o início tarde de D, 5; então começa até 5 − 2 = 3. A: menor entre 2 (de B) e 3 (de C) = 2; começa em 0.",
       "Folga total = início tarde − início cedo: A 0, B 0, C 3 − 2 = 1, D 5 − 4 = 1, E 0."
      ],
-     "resposta": "<table><thead><tr><th>ativ.</th><th>cedo</th><th>tarde</th><th>folga</th></tr></thead><tbody><tr><td>A</td><td>0 a 2</td><td>0 a 2</td><td>0</td></tr><tr><td>B</td><td>2 a 8</td><td>2 a 8</td><td>0</td></tr><tr><td>C</td><td>2 a 4</td><td>3 a 5</td><td>1</td></tr><tr><td>D</td><td>4 a 7</td><td>5 a 8</td><td>1</td></tr><tr><td>E</td><td>8 a 10</td><td>8 a 10</td><td>0</td></tr></tbody></table>Folga zero em A, B e E: é o caminho crítico. Bate com a conta de caminhos: 10 − 9 = 1."
+     "resposta": "<table><thead><tr><th>ativ.</th><th>cedo</th><th>tarde</th><th>folga</th></tr></thead><tbody><tr><td>A</td><td>0 a 2</td><td>0 a 2</td><td>0</td></tr><tr><td>B</td><td>2 a 8</td><td>2 a 8</td><td>0</td></tr><tr><td>C</td><td>2 a 4</td><td>3 a 5</td><td>1</td></tr><tr><td>D</td><td>4 a 7</td><td>5 a 8</td><td>1</td></tr><tr><td>E</td><td>8 a 10</td><td>8 a 10</td><td>0</td></tr></tbody></table>Folga zero em A, B e E: é o caminho crítico. Bate com a conta de caminhos: 10 − 9 = 1.",
+     "fig": "<svg viewBox=\"0 0 320 170\"><rect x=\"40\" y=\"10\" width=\"50\" height=\"18\" fill=\"currentColor\" stroke=\"currentColor\" fill-opacity=\"0.15\" stroke-width=\"2.5\"/><text x=\"65\" y=\"24\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">A</text><rect x=\"90\" y=\"38\" width=\"150\" height=\"18\" fill=\"currentColor\" stroke=\"currentColor\" fill-opacity=\"0.15\" stroke-width=\"2.5\"/><text x=\"165\" y=\"52\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">B</text><rect x=\"90\" y=\"66\" width=\"50\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"115\" y=\"80\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">C</text><rect x=\"140\" y=\"94\" width=\"75\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"177.5\" y=\"108\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">D</text><rect x=\"240\" y=\"122\" width=\"50\" height=\"18\" fill=\"currentColor\" stroke=\"currentColor\" fill-opacity=\"0.15\" stroke-width=\"2.5\"/><text x=\"265\" y=\"136\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">E</text><path d=\"M140,66 H165 V84 H140 M215,94 H240 V112 H215\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"3 3\"/><text x=\"40\" y=\"162\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">0</text><text x=\"90\" y=\"162\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2</text><text x=\"140\" y=\"162\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">4</text><text x=\"240\" y=\"162\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">8</text><text x=\"290\" y=\"162\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">10</text><text x=\"170\" y=\"80\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">folga 1</text><text x=\"246\" y=\"108\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">folga 1</text></svg>"
     },
     {
      "t": "quiz",
@@ -147,7 +182,14 @@
     {
      "t": "conceito",
      "titulo": "Folga total x folga livre",
-     "html": "<table><thead><tr><th></th><th>não atrasa…</th></tr></thead><tbody><tr><td><b>folga total</b></td><td>a <b>obra</b></td></tr><tr><td><b>folga livre</b></td><td>nenhuma <b>sucessora</b></td></tr></tbody></table><div class=\"formula\">folga livre = menor início cedo das sucessoras − término cedo</div><p>Na rede de 10 dias: C termina cedo em 4, e D começa cedo em 4. Folga livre de C = 4 − 4 = <b>0</b>. Se C atrasar 1 dia, empurra D, mas não a obra (folga total 1).</p><p>D termina em 7; E começa em 8: folga livre de D = <b>1</b>.</p>"
+     "html": "<table><thead><tr><th></th><th>não atrasa…</th></tr></thead><tbody><tr><td><b>folga total</b></td><td>a <b>obra</b></td></tr><tr><td><b>folga livre</b></td><td>nenhuma <b>sucessora</b></td></tr></tbody></table><div class=\"formula\">folga livre = menor início cedo das sucessoras − término cedo</div><p>Na rede de 10 dias: C termina cedo em 4, e D começa cedo em 4. Folga livre de C = 4 − 4 = <b>0</b>. Se C atrasar 1 dia, empurra D, mas não a obra (folga total 1).</p><p>D termina em 7; E começa em 8: folga livre de D = <b>1</b>.</p>",
+     "pontos": [
+      "Folga total: não atrasa a <b>obra</b>",
+      "Folga livre: não atrasa nenhuma <b>sucessora</b>",
+      "Livre = menor início cedo das sucessoras − término cedo",
+      "C: livre <b>0</b> e total 1; D: livre <b>1</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 140\"><rect x=\"40\" y=\"30\" width=\"60\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70\" y=\"44\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">C</text><rect x=\"100\" y=\"60\" width=\"90\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"145\" y=\"74\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">D</text><rect x=\"220\" y=\"90\" width=\"60\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"250\" y=\"104\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">E</text><text x=\"108\" y=\"43\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">folga livre C = 0</text><path d=\"M190,82 V114 M220,108 V114 M190,114 H220\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"3 3\"/><text x=\"205\" y=\"132\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">folga livre D = 1</text><text x=\"100\" y=\"18\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">4</text><text x=\"190\" y=\"18\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">7</text><text x=\"220\" y=\"18\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">8</text><text x=\"280\" y=\"18\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">10</text></svg>"
     },
     {
      "t": "quiz",
@@ -164,7 +206,13 @@
     {
      "t": "dica",
      "titulo": "Folga na prova",
-     "html": "<ul><li>Folga de um caminho dado: <b>duração crítica − duração do caminho</b>. É o jeito mais rápido.</li><li>Atividade crítica: folga total <b>zero</b>.</li><li>Folga livre é sempre <b>menor ou igual</b> à folga total.</li><li>Na ida, pegue o <b>maior</b>; na volta, o <b>menor</b>.</li></ul><div class=\"callout\">Atividade com folga pode atrasar até a folga sem mudar o prazo. Passou disso, o caminho dela vira o crítico.</div>"
+     "html": "<ul><li>Folga de um caminho dado: <b>duração crítica − duração do caminho</b>. É o jeito mais rápido.</li><li>Atividade crítica: folga total <b>zero</b>.</li><li>Folga livre é sempre <b>menor ou igual</b> à folga total.</li><li>Na ida, pegue o <b>maior</b>; na volta, o <b>menor</b>.</li></ul><div class=\"callout\">Atividade com folga pode atrasar até a folga sem mudar o prazo. Passou disso, o caminho dela vira o crítico.</div>",
+     "pontos": [
+      "Folga do caminho = duração crítica − duração do caminho",
+      "Atividade crítica: folga total <b>zero</b>",
+      "Folga livre ≤ folga total",
+      "Atrasou além da folga: o caminho dela vira crítico"
+     ]
     }
    ]
   },
@@ -176,7 +224,13 @@
     {
      "t": "conceito",
      "titulo": "Quanto a obra mediu até o mês 2?",
-     "html": "<p>Obra de <b>R$ 400.000</b>. O <b>peso</b> é a fatia do custo total de cada serviço. Os percentuais dos meses dizem quanto <b>do serviço</b> foi feito naquele mês.</p><table><thead><tr><th>serviço</th><th>peso</th><th>M1</th><th>M2</th><th>M3</th><th>M4</th></tr></thead><tbody><tr><td>Fundação</td><td>20%</td><td>100%</td><td></td><td></td><td></td></tr><tr><td>Estrutura</td><td>40%</td><td>25%</td><td>50%</td><td>25%</td><td></td></tr><tr><td>Acabamento</td><td>40%</td><td></td><td>25%</td><td>25%</td><td>50%</td></tr></tbody></table><p>Quanto foi medido até o fim do mês 2?</p><div class=\"callout\">Não some as porcentagens da tabela direto: cada uma é do <b>serviço</b>, não da obra.</div>"
+     "html": "<p>Obra de <b>R$ 400.000</b>. O <b>peso</b> é a fatia do custo total de cada serviço. Os percentuais dos meses dizem quanto <b>do serviço</b> foi feito naquele mês.</p><table><thead><tr><th>serviço</th><th>peso</th><th>M1</th><th>M2</th><th>M3</th><th>M4</th></tr></thead><tbody><tr><td>Fundação</td><td>20%</td><td>100%</td><td></td><td></td><td></td></tr><tr><td>Estrutura</td><td>40%</td><td>25%</td><td>50%</td><td>25%</td><td></td></tr><tr><td>Acabamento</td><td>40%</td><td></td><td>25%</td><td>25%</td><td>50%</td></tr></tbody></table><p>Quanto foi medido até o fim do mês 2?</p><div class=\"callout\">Não some as porcentagens da tabela direto: cada uma é do <b>serviço</b>, não da obra.</div>",
+     "pontos": [
+      "Peso = fatia do custo total de cada serviço",
+      "% do mês é <b>do serviço</b>, não da obra",
+      "Não some as porcentagens da tabela direto"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 112\"><text x=\"40\" y=\"30\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Fundação</text><text x=\"130\" y=\"30\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Estrutura</text><text x=\"250\" y=\"30\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Acabamento</text><rect x=\"10\" y=\"38\" width=\"300\" height=\"34\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M70,38 V72 M190,38 V72\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"40\" y=\"61\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">20%</text><text x=\"130\" y=\"61\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">40%</text><text x=\"250\" y=\"61\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">40%</text><text x=\"160\" y=\"98\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">peso = fatia de R$ 400.000</text></svg>"
     },
     {
      "t": "exemplo",
@@ -189,7 +243,8 @@
       "Acumulado até o mês 2: 30% + 30% = <b>60%</b>.",
       "Em reais: 60% de 400.000 = <b>240.000</b>."
      ],
-     "resposta": "<b>R$ 240.000</b> medidos até o mês 2 (60%). Meses 3 e 4 dão 20% cada: acumulados 80% e 100%. Conferência: a última coluna acumulada tem de fechar em 100%. Distrator: só o mês 2, 30% = R$ 120.000."
+     "resposta": "<b>R$ 240.000</b> medidos até o mês 2 (60%). Meses 3 e 4 dão 20% cada: acumulados 80% e 100%. Conferência: a última coluna acumulada tem de fechar em 100%. Distrator: só o mês 2, 30% = R$ 120.000.",
+     "fig": "<svg viewBox=\"0 0 320 196\"><path d=\"M10,170 H310\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"38\" y=\"134\" width=\"44\" height=\"36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"60\" y=\"128\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">30%</text><text x=\"60\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">M1</text><rect x=\"108\" y=\"98\" width=\"44\" height=\"72\" fill=\"currentColor\" stroke=\"currentColor\" fill-opacity=\"0.3\" stroke-width=\"1.5\"/><text x=\"130\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">60%</text><text x=\"130\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">M2</text><rect x=\"178\" y=\"74\" width=\"44\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"200\" y=\"68\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">80%</text><text x=\"200\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">M3</text><rect x=\"248\" y=\"50\" width=\"44\" height=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"270\" y=\"44\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">100%</text><text x=\"270\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">M4</text><text x=\"10\" y=\"20\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\" font-weight=\"bold\">acumulado até M2: R$ 240.000</text></svg>"
     },
     {
      "t": "quiz",
@@ -206,12 +261,23 @@
     {
      "t": "dica",
      "titulo": "Como a VUNESP cobra o cronograma",
-     "html": "<ul><li>Tabela serviço × mês com percentuais e coluna de <b>peso</b>.</li><li>Pede o <b>acumulado até o mês N</b>, em % ou em reais, ou o valor da <b>primeira medição</b>.</li><li>Resposta = soma de (% executado × peso), mês a mês, <b>até a data</b>.</li><li>Distrator: usar <b>só o mês pedido</b> em vez do acumulado.</li></ul><div class=\"callout\">\"Até o mês 3\" = meses 1 + 2 + 3. \"No mês 3\" = só o mês 3.</div>"
+     "html": "<ul><li>Tabela serviço × mês com percentuais e coluna de <b>peso</b>.</li><li>Pede o <b>acumulado até o mês N</b>, em % ou em reais, ou o valor da <b>primeira medição</b>.</li><li>Resposta = soma de (% executado × peso), mês a mês, <b>até a data</b>.</li><li>Distrator: usar <b>só o mês pedido</b> em vez do acumulado.</li></ul><div class=\"callout\">\"Até o mês 3\" = meses 1 + 2 + 3. \"No mês 3\" = só o mês 3.</div>",
+     "pontos": [
+      "Resposta = soma de (% executado × peso) <b>até a data</b>",
+      "\"Até o mês 3\" = meses 1 + 2 + 3",
+      "\"No mês 3\" = só o mês 3: é o distrator"
+     ]
     },
     {
      "t": "conceito",
      "titulo": "De onde vem o cronograma",
-     "html": "<ol><li><b>EAP</b> (estrutura analítica do projeto): quebra a obra em serviços.</li><li><b>Gantt</b> (cronograma de barras): cada serviço vira uma barra no tempo.</li><li><b>Físico-financeiro</b>: põe nas barras o percentual por mês e o peso (custo); dá o desembolso mensal e o acumulado.</li></ol><div class=\"formula\">peso = custo do serviço ÷ custo total</div><p>A <b>medição</b> de cada mês paga o que foi executado: % da obra no mês × valor da obra.</p>"
+     "html": "<ol><li><b>EAP</b> (estrutura analítica do projeto): quebra a obra em serviços.</li><li><b>Gantt</b> (cronograma de barras): cada serviço vira uma barra no tempo.</li><li><b>Físico-financeiro</b>: põe nas barras o percentual por mês e o peso (custo); dá o desembolso mensal e o acumulado.</li></ol><div class=\"formula\">peso = custo do serviço ÷ custo total</div><p>A <b>medição</b> de cada mês paga o que foi executado: % da obra no mês × valor da obra.</p>",
+     "pontos": [
+      "<b>EAP</b> → <b>Gantt</b> → <b>físico-financeiro</b>",
+      "Peso = custo do serviço ÷ custo total",
+      "Medição = % da obra no mês × valor da obra"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 110\"><rect x=\"5\" y=\"30\" width=\"80\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"115\" y=\"30\" width=\"80\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"225\" y=\"30\" width=\"90\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"45\" y=\"57\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">EAP</text><text x=\"155\" y=\"57\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Gantt</text><text x=\"270\" y=\"48\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Físico-</text><text x=\"270\" y=\"66\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">financeiro</text><path d=\"M88,52 H110 M104,47 L111,52 L104,57 M198,52 H220 M214,47 L221,52 L214,57\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"45\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">serviços</text><text x=\"155\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">barras</text><text x=\"270\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">% × peso</text></svg>"
     },
     {
      "t": "quiz",
@@ -228,7 +294,12 @@
     {
      "t": "conceito",
      "titulo": "Curva S: previsto x realizado",
-     "html": "<svg viewBox=\"0 0 320 170\"><line x1=\"40\" y1=\"140\" x2=\"305\" y2=\"140\" stroke=\"currentColor\"/><line x1=\"40\" y1=\"140\" x2=\"40\" y2=\"12\" stroke=\"currentColor\"/><text x=\"172\" y=\"162\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">tempo</text><text x=\"14\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">% acum.</text><path d=\"M40,138 C120,136 140,30 300,22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><path d=\"M40,138 C120,137 150,70 210,62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"262\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">previsto</text><text x=\"232\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">realizado</text><text x=\"232\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(atrasado)</text></svg><p>Plote o <b>acumulado</b> mês a mês. Começa devagar (canteiro), acelera no meio e desacelera no acabamento: forma de <b>S</b>.</p><p>Controle: realizado <b>abaixo</b> do previsto = obra <b>atrasada</b>.</p><p>O <b>histograma de mão de obra</b> mostra, em barras, quantos operários por período. Usar as folgas para tirar picos e vales é o <b>nivelamento de recursos</b>.</p>"
+     "html": "<svg viewBox=\"0 0 320 170\"><line x1=\"40\" y1=\"140\" x2=\"305\" y2=\"140\" stroke=\"currentColor\"/><line x1=\"40\" y1=\"140\" x2=\"40\" y2=\"12\" stroke=\"currentColor\"/><text x=\"172\" y=\"162\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">tempo</text><text x=\"14\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">% acum.</text><path d=\"M40,138 C120,136 140,30 300,22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><path d=\"M40,138 C120,137 150,70 210,62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"262\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">previsto</text><text x=\"232\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">realizado</text><text x=\"232\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(atrasado)</text></svg><p>Plote o <b>acumulado</b> mês a mês. Começa devagar (canteiro), acelera no meio e desacelera no acabamento: forma de <b>S</b>.</p><p>Controle: realizado <b>abaixo</b> do previsto = obra <b>atrasada</b>.</p><p>O <b>histograma de mão de obra</b> mostra, em barras, quantos operários por período. Usar as folgas para tirar picos e vales é o <b>nivelamento de recursos</b>.</p>",
+     "pontos": [
+      "Curva S = avanço <b>acumulado</b>: lento, rápido, lento",
+      "Realizado <b>abaixo</b> do previsto = obra <b>atrasada</b>",
+      "Histograma + folgas = <b>nivelamento de recursos</b>"
+     ]
     },
     {
      "t": "quiz",
@@ -252,12 +323,24 @@
     {
      "t": "conceito",
      "titulo": "Onde está o dinheiro da obra?",
-     "html": "<svg viewBox=\"0 0 320 160\"><line x1=\"20\" y1=\"130\" x2=\"310\" y2=\"130\" stroke=\"currentColor\"/><rect x=\"28\" y=\"30\" width=\"20\" height=\"100\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"56\" y=\"70\" width=\"20\" height=\"60\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"84\" y=\"114\" width=\"20\" height=\"16\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"112\" y=\"116\" width=\"20\" height=\"14\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"140\" y=\"127\" width=\"20\" height=\"3\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"168\" y=\"128\" width=\"20\" height=\"2\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"196\" y=\"128\" width=\"20\" height=\"2\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"224\" y=\"128.8\" width=\"20\" height=\"1.2\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"252\" y=\"129\" width=\"20\" height=\"1\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"280\" y=\"129.2\" width=\"20\" height=\"0.8\" fill=\"none\" stroke=\"currentColor\"/><text x=\"56\" y=\"148\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">A</text><text x=\"140\" y=\"148\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">B</text><text x=\"238\" y=\"148\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">C</text><text x=\"200\" y=\"40\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">poucos itens,</text><text x=\"200\" y=\"56\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">muito dinheiro</text></svg><p>Numa obra com 10 insumos, aço e concreto sozinhos somam 80% do custo. Os outros 8 juntos, só 20%.</p><p>É o <b>princípio de Pareto</b>: <b>poucos itens concentram a maior parte do custo</b>. A <b>Curva ABC</b> mostra quais são, para negociar e controlar primeiro o que pesa mais.</p>"
+     "html": "<svg viewBox=\"0 0 320 160\"><line x1=\"20\" y1=\"130\" x2=\"310\" y2=\"130\" stroke=\"currentColor\"/><rect x=\"28\" y=\"30\" width=\"20\" height=\"100\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"56\" y=\"70\" width=\"20\" height=\"60\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"84\" y=\"114\" width=\"20\" height=\"16\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"112\" y=\"116\" width=\"20\" height=\"14\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"140\" y=\"127\" width=\"20\" height=\"3\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"168\" y=\"128\" width=\"20\" height=\"2\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"196\" y=\"128\" width=\"20\" height=\"2\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"224\" y=\"128.8\" width=\"20\" height=\"1.2\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"252\" y=\"129\" width=\"20\" height=\"1\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"280\" y=\"129.2\" width=\"20\" height=\"0.8\" fill=\"none\" stroke=\"currentColor\"/><text x=\"56\" y=\"148\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">A</text><text x=\"140\" y=\"148\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">B</text><text x=\"238\" y=\"148\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">C</text><text x=\"200\" y=\"40\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">poucos itens,</text><text x=\"200\" y=\"56\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">muito dinheiro</text></svg><p>Numa obra com 10 insumos, aço e concreto sozinhos somam 80% do custo. Os outros 8 juntos, só 20%.</p><p>É o <b>princípio de Pareto</b>: <b>poucos itens concentram a maior parte do custo</b>. A <b>Curva ABC</b> mostra quais são, para negociar e controlar primeiro o que pesa mais.</p>",
+     "pontos": [
+      "Pareto: <b>poucos itens</b>, maior parte do custo",
+      "Aço + concreto = <b>80%</b>; os outros 8 itens, 20%",
+      "Curva ABC: controle primeiro o que pesa mais"
+     ]
     },
     {
      "t": "conceito",
      "titulo": "Como montar a Curva ABC",
-     "html": "<ol><li>Calcule o custo de cada insumo (ou serviço).</li><li>Ordene do <b>maior para o menor</b>.</li><li>Some os percentuais <b>acumulados</b>.</li><li>Corte em faixas.</li></ol><table><thead><tr><th>insumo</th><th>custo</th><th>acum.</th><th>classe</th></tr></thead><tbody><tr><td>Aço</td><td>50%</td><td>50%</td><td><b>A</b></td></tr><tr><td>Concreto</td><td>30%</td><td>80%</td><td><b>A</b></td></tr><tr><td>Esquadrias</td><td>8%</td><td>88%</td><td>B</td></tr><tr><td>Cerâmica</td><td>7%</td><td>95%</td><td>B</td></tr><tr><td>outros 6 itens</td><td>5%</td><td>100%</td><td>C</td></tr></tbody></table><p>Faixas típicas, que variam conforme o autor: A ≈ 20% dos itens e 80% do custo; B ≈ 15% do custo; C = o resto, muitos itens baratos.</p>"
+     "html": "<ol><li>Calcule o custo de cada insumo (ou serviço).</li><li>Ordene do <b>maior para o menor</b>.</li><li>Some os percentuais <b>acumulados</b>.</li><li>Corte em faixas.</li></ol><table><thead><tr><th>insumo</th><th>custo</th><th>acum.</th><th>classe</th></tr></thead><tbody><tr><td>Aço</td><td>50%</td><td>50%</td><td><b>A</b></td></tr><tr><td>Concreto</td><td>30%</td><td>80%</td><td><b>A</b></td></tr><tr><td>Esquadrias</td><td>8%</td><td>88%</td><td>B</td></tr><tr><td>Cerâmica</td><td>7%</td><td>95%</td><td>B</td></tr><tr><td>outros 6 itens</td><td>5%</td><td>100%</td><td>C</td></tr></tbody></table><p>Faixas típicas, que variam conforme o autor: A ≈ 20% dos itens e 80% do custo; B ≈ 15% do custo; C = o resto, muitos itens baratos.</p>",
+     "pontos": [
+      "Ordene do <b>maior</b> para o menor custo e acumule",
+      "Classe A ≈ 20% dos itens e <b>80%</b> do custo",
+      "B ≈ 15% do custo; C = muitos itens baratos",
+      "Faixas variam conforme o autor"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 150\"><text x=\"10\" y=\"18\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" font-weight=\"bold\">% do custo</text><rect x=\"10\" y=\"26\" width=\"300\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M250,26 V56 M295,26 V56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"130\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">A 80% (aço + concreto)</text><text x=\"272\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">B 15%</text><text x=\"10\" y=\"88\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" font-weight=\"bold\">% dos itens</text><rect x=\"10\" y=\"96\" width=\"300\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M70,96 V126 M130,96 V126\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"40\" y=\"116\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">A</text><text x=\"100\" y=\"116\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">B</text><text x=\"220\" y=\"116\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">C: muitos itens baratos</text><text x=\"302\" y=\"72\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">C 5%</text></svg>"
     },
     {
      "t": "quiz",
@@ -274,7 +357,13 @@
     {
      "t": "conceito",
      "titulo": "PERT com três estimativas",
-     "html": "<p>Quando a duração é incerta, estime três valores: <b>otimista</b> (a), <b>mais provável</b> (m) e <b>pessimista</b> (b).</p><div class=\"formula\">tempo esperado = (a + 4m + b) ÷ 6</div><div class=\"formula\">desvio-padrão = (b − a) ÷ 6; variância = desvio²</div><p>Ex.: a = 4, m = 7, b = 16 dias. (4 + 28 + 16) ÷ 6 = 48 ÷ 6 = <b>8 dias</b>. Desvio = 12 ÷ 6 = 2; variância = <b>4</b>.</p><p>Variância do caminho crítico = <b>soma</b> das variâncias das atividades dele.</p>"
+     "html": "<p>Quando a duração é incerta, estime três valores: <b>otimista</b> (a), <b>mais provável</b> (m) e <b>pessimista</b> (b).</p><div class=\"formula\">tempo esperado = (a + 4m + b) ÷ 6</div><div class=\"formula\">desvio-padrão = (b − a) ÷ 6; variância = desvio²</div><p>Ex.: a = 4, m = 7, b = 16 dias. (4 + 28 + 16) ÷ 6 = 48 ÷ 6 = <b>8 dias</b>. Desvio = 12 ÷ 6 = 2; variância = <b>4</b>.</p><p>Variância do caminho crítico = <b>soma</b> das variâncias das atividades dele.</p>",
+     "pontos": [
+      "Tempo esperado = (a + 4m + b) ÷ 6",
+      "Desvio = (b − a) ÷ 6; variância = desvio<sup>2</sup>",
+      "Variância do caminho = <b>soma</b> das variâncias"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 110\"><path d=\"M90,55 H300\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M90,47 V63 M142.5,47 V63 M300,47 V63\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"160,58 154,70 166,70\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"90\" y=\"38\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">a = 4</text><text x=\"142.5\" y=\"38\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">m = 7</text><text x=\"296\" y=\"38\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">b = 16</text><text x=\"160\" y=\"90\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">esperado = 8</text></svg>"
     },
     {
      "t": "quiz",
@@ -291,7 +380,13 @@
     {
      "t": "conceito",
      "titulo": "Valor agregado: atraso e custo numa conta",
-     "html": "<table><thead><tr><th>sigla</th><th>significa</th></tr></thead><tbody><tr><td><b>VP</b></td><td>valor planejado até a data</td></tr><tr><td><b>VA</b></td><td>valor agregado: o executado, pelo orçamento</td></tr><tr><td><b>CR</b></td><td>custo real gasto</td></tr></tbody></table><div class=\"formula\">IDP = VA ÷ VP  |  IDC = VA ÷ CR</div><p>Menor que 1 é ruim: IDP &lt; 1, <b>atrasada</b>; IDC &lt; 1, <b>gastando mais</b> que o orçado. Ex.: VP 100, VA 80, CR 100: IDP = IDC = 0,8.</p>"
+     "html": "<table><thead><tr><th>sigla</th><th>significa</th></tr></thead><tbody><tr><td><b>VP</b></td><td>valor planejado até a data</td></tr><tr><td><b>VA</b></td><td>valor agregado: o executado, pelo orçamento</td></tr><tr><td><b>CR</b></td><td>custo real gasto</td></tr></tbody></table><div class=\"formula\">IDP = VA ÷ VP  |  IDC = VA ÷ CR</div><p>Menor que 1 é ruim: IDP &lt; 1, <b>atrasada</b>; IDC &lt; 1, <b>gastando mais</b> que o orçado. Ex.: VP 100, VA 80, CR 100: IDP = IDC = 0,8.</p>",
+     "pontos": [
+      "IDP = VA ÷ VP (prazo)",
+      "IDC = VA ÷ CR (custo)",
+      "Menor que 1: <b>atrasada</b> ou <b>gastando mais</b> que o orçado"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 150\"><text x=\"30\" y=\"26\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\" font-weight=\"bold\">VP</text><rect x=\"40\" y=\"12\" width=\"200\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"248\" y=\"27\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">100</text><text x=\"30\" y=\"58\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\" font-weight=\"bold\">VA</text><rect x=\"40\" y=\"44\" width=\"160\" height=\"20\" fill=\"currentColor\" stroke=\"currentColor\" fill-opacity=\"0.3\" stroke-width=\"2\"/><text x=\"208\" y=\"59\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\" font-weight=\"bold\">80</text><text x=\"30\" y=\"90\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\" font-weight=\"bold\">CR</text><rect x=\"40\" y=\"76\" width=\"200\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"248\" y=\"91\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">100</text><text x=\"160\" y=\"122\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">IDP = 80 ÷ 100 = 0,8</text><text x=\"160\" y=\"140\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">IDC = 80 ÷ 100 = 0,8</text></svg>"
     },
     {
      "t": "quiz",
@@ -308,7 +403,13 @@
     {
      "t": "dica",
      "titulo": "O que decorar",
-     "html": "<ul><li><b>Prazo</b> = caminho mais longo; nunca a soma de todas.</li><li><b>Caminho crítico</b>: folga zero; são as atividades que não podem atrasar.</li><li><b>Folga do caminho</b> = crítico − caminho. Folga total = início tarde − início cedo.</li><li><b>Cronograma</b>: % da obra = soma de (% do serviço × peso); \"até o mês N\" é acumulado.</li><li><b>Curva ABC</b>: poucos itens, maior parte do custo.</li><li><b>PERT</b>: (a + 4m + b) ÷ 6.</li><li><b>IDP</b> = VA ÷ VP; <b>IDC</b> = VA ÷ CR; menor que 1 é ruim.</li></ul>"
+     "html": "<ul><li><b>Prazo</b> = caminho mais longo; nunca a soma de todas.</li><li><b>Caminho crítico</b>: folga zero; são as atividades que não podem atrasar.</li><li><b>Folga do caminho</b> = crítico − caminho. Folga total = início tarde − início cedo.</li><li><b>Cronograma</b>: % da obra = soma de (% do serviço × peso); \"até o mês N\" é acumulado.</li><li><b>Curva ABC</b>: poucos itens, maior parte do custo.</li><li><b>PERT</b>: (a + 4m + b) ÷ 6.</li><li><b>IDP</b> = VA ÷ VP; <b>IDC</b> = VA ÷ CR; menor que 1 é ruim.</li></ul>",
+     "pontos": [
+      "Prazo = caminho mais longo; nunca a soma de todas",
+      "Folga total = início tarde − início cedo",
+      "PERT: (a + 4m + b) ÷ 6",
+      "IDP = VA ÷ VP; IDC = VA ÷ CR; menor que 1 é ruim"
+     ]
     }
    ]
   }
@@ -1018,5 +1119,60 @@
    "correta": 3,
    "explicacao": "A curva S soma, mês a mês, o avanço físico (ou o desembolso) da obra. A inclinação da curva em cada trecho é o avanço daquele mês.<br>1) No início, a obra mobiliza canteiro e faz serviços preliminares e fundações: pouco avanço por mês, curva quase plana.<br>2) No meio, estrutura, alvenaria e instalações correm em paralelo: avanço mensal máximo, curva íngreme.<br>3) No fim, restam acabamentos, limpeza e entrega: o ritmo cai e a curva volta a achatar até 100%.<br>Erros que levam aos distratores: parcelas iguais gerariam uma reta, não um S; avanço mensal sempre crescente daria uma curva só côncava para cima, sem o achatamento final; caminho crítico e curva ABC não definem a forma da curva. No controle, a curva realizada abaixo da prevista indica atraso."
   }
- ]
+ ],
+ "mapa": {
+  "centro": "Cronograma, Curva ABC e PERT-CPM",
+  "ramos": [
+   {
+    "titulo": "Prazo e caminho crítico",
+    "itens": [
+     "Prazo = caminho mais longo, nunca a soma de todas",
+     "Crítico: folga total zero, não pode atrasar",
+     "Distratores: soma, caminho curto, mais atividades",
+     "Acelerar: crítica de menor custo por dia"
+    ]
+   },
+   {
+    "titulo": "Folgas e datas",
+    "itens": [
+     "Folga do caminho = crítico − caminho",
+     "Folga total = início tarde − início cedo",
+     "Ida pega o maior; volta pega o menor",
+     "Folga livre ≤ folga total"
+    ]
+   },
+   {
+    "titulo": "Cronograma físico-financeiro",
+    "itens": [
+     "% da obra no mês = soma de (% serviço × peso)",
+     "\"Até o mês N\" = acumulado; só o mês N é distrator",
+     "Curva S: realizado abaixo do previsto = atraso"
+    ]
+   },
+   {
+    "titulo": "Curva ABC",
+    "itens": [
+     "Poucos itens (A) concentram a maior parte do custo",
+     "A ≈ 20% dos itens e 80% do custo",
+     "Nada a ver com caminho crítico ou folga"
+    ]
+   },
+   {
+    "titulo": "PERT probabilístico",
+    "itens": [
+     "Tempo esperado = (a + 4m + b) ÷ 6",
+     "Desvio = (b − a) ÷ 6; variância = desvio²",
+     "Variância do caminho = soma das variâncias"
+    ]
+   },
+   {
+    "titulo": "Valor agregado e tipos de rede",
+    "itens": [
+     "IDP = VA ÷ VP; IDC = VA ÷ CR; menor que 1 é ruim",
+     "ADM: atividade na seta; fantasma sem duração",
+     "PDM: atividade no nó; relações TI, II, TT e IT"
+    ]
+   }
+  ]
+ }
 }

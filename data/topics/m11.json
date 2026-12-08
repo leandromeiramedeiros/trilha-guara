@@ -1,1045 +1,1189 @@
 {
-  "id": "m11",
-  "materia": "mat",
-  "titulo": "Geometria plana: áreas, Pitágoras e Tales",
-  "resumo": [
-    "<b>Pitágoras</b> (só no triângulo retângulo): hipotenusa² = cateto² + cateto². A hipotenusa fica de frente para o ângulo reto e é o maior lado. Para achar um cateto, <b>subtraia</b>: cateto² = hipotenusa² − outro cateto².",
-    "<b>Ternos pitagóricos</b>: 3-4-5, 5-12-13, 8-15-17, 7-24-25 e 20-21-29, e todos os múltiplos (30-40-50, 15-20-25, 25-60-65). Divida os lados pelo fator comum, reconheça o terno e multiplique de volta.",
-    "<b>Retângulo</b>: perímetro = 2 × (c + l), área = c × l. Metade do perímetro é c + l. Perímetro não vira área direto: primeiro ache os lados. Perímetro serve para cercar (m); área, para pavimentar (m²).",
-    "<b>Faixa ao redor</b> (calçada, moldura, recuo): cada dimensão de fora = a de dentro + <b>2 ×</b> a largura da faixa. Área só da faixa = área de fora − área de dentro.",
-    "<b>Áreas</b>: triângulo = base × altura ÷ 2; paralelogramo = base × altura; trapézio = (base maior + base menor) × altura ÷ 2; losango = diagonal maior × diagonal menor ÷ 2. No trapézio retângulo, o lado inclinado sai por Pitágoras (catetos: altura e diferença das bases).",
-    "<b>Círculo</b>: comprimento C = 2 × π × r; área A = π × r²; raio = metade do diâmetro. Dado o comprimento, o caminho é C → r → A. Use o π que o enunciado mandar (3 ou 3,14).",
-    "<b>Figuras compostas</b> (terreno em L, canto removido): complete o retângulo e subtraia, ou corte em pedaços e some. Quantidade de pisos = área do chão ÷ área da peça, na mesma unidade. Custo = área × preço por m²; cerca = perímetro × preço por metro.",
-    "<b>Tales</b>: retas paralelas cortam duas transversais em trechos proporcionais. Monte a proporção com os trechos que ficam entre as mesmas paralelas. <b>Sombras</b> no mesmo instante: altura ÷ sombra é igual para todos os objetos.",
-    "<b>Semelhança</b>: mesmos ângulos, lados proporcionais (razão k). Lados e perímetro multiplicam por k; a área multiplica por <b>k²</b>. Dobrar os lados quadruplica a área; lado + 10% dá área + 21%; lado + 20% dá área + 44%.",
-    "<b>Ângulos</b>: complementares somam 90°; suplementares somam 180°; opostos pelo vértice são iguais. Paralelas cortadas por transversal: correspondentes e alternos iguais, colaterais somam 180°. Triângulo: 180° (equilátero: três de 60°). Polígono de n lados: (n − 2) × 180°."
-  ],
-  "normas": [],
-  "licoes": [
+ "id": "m11",
+ "materia": "mat",
+ "titulo": "Geometria plana: áreas, Pitágoras e Tales",
+ "resumo": [
+  "<b>Pitágoras</b> (só no triângulo retângulo): hipotenusa² = cateto² + cateto². A hipotenusa fica de frente para o ângulo reto e é o maior lado. Para achar um cateto, <b>subtraia</b>: cateto² = hipotenusa² − outro cateto².",
+  "<b>Ternos pitagóricos</b>: 3-4-5, 5-12-13, 8-15-17, 7-24-25 e 20-21-29, e todos os múltiplos (30-40-50, 15-20-25, 25-60-65). Divida os lados pelo fator comum, reconheça o terno e multiplique de volta.",
+  "<b>Retângulo</b>: perímetro = 2 × (c + l), área = c × l. Metade do perímetro é c + l. Perímetro não vira área direto: primeiro ache os lados. Perímetro serve para cercar (m); área, para pavimentar (m²).",
+  "<b>Faixa ao redor</b> (calçada, moldura, recuo): cada dimensão de fora = a de dentro + <b>2 ×</b> a largura da faixa. Área só da faixa = área de fora − área de dentro.",
+  "<b>Áreas</b>: triângulo = base × altura ÷ 2; paralelogramo = base × altura; trapézio = (base maior + base menor) × altura ÷ 2; losango = diagonal maior × diagonal menor ÷ 2. No trapézio retângulo, o lado inclinado sai por Pitágoras (catetos: altura e diferença das bases).",
+  "<b>Círculo</b>: comprimento C = 2 × π × r; área A = π × r²; raio = metade do diâmetro. Dado o comprimento, o caminho é C → r → A. Use o π que o enunciado mandar (3 ou 3,14).",
+  "<b>Figuras compostas</b> (terreno em L, canto removido): complete o retângulo e subtraia, ou corte em pedaços e some. Quantidade de pisos = área do chão ÷ área da peça, na mesma unidade. Custo = área × preço por m²; cerca = perímetro × preço por metro.",
+  "<b>Tales</b>: retas paralelas cortam duas transversais em trechos proporcionais. Monte a proporção com os trechos que ficam entre as mesmas paralelas. <b>Sombras</b> no mesmo instante: altura ÷ sombra é igual para todos os objetos.",
+  "<b>Semelhança</b>: mesmos ângulos, lados proporcionais (razão k). Lados e perímetro multiplicam por k; a área multiplica por <b>k²</b>. Dobrar os lados quadruplica a área; lado + 10% dá área + 21%; lado + 20% dá área + 44%.",
+  "<b>Ângulos</b>: complementares somam 90°; suplementares somam 180°; opostos pelo vértice são iguais. Paralelas cortadas por transversal: correspondentes e alternos iguais, colaterais somam 180°. Triângulo: 180° (equilátero: três de 60°). Polígono de n lados: (n − 2) × 180°."
+ ],
+ "normas": [],
+ "licoes": [
+  {
+   "id": "m11-l1",
+   "titulo": "Pitágoras: os ternos que a VUNESP usa",
+   "min": 5,
+   "telas": [
     {
-      "id": "m11-l1",
-      "titulo": "Pitágoras: os ternos que a VUNESP usa",
-      "min": 5,
-      "telas": [
-        {
-          "t": "conceito",
-          "titulo": "Diagonal do terreno: 70 ou 50?",
-          "html": "<p>Terreno retangular de <b>30 m por 40 m</b>. Quanto mede a cerca na diagonal?</p><svg viewBox=\"0 0 320 150\"><rect x=\"60\" y=\"20\" width=\"200\" height=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"60\" y1=\"120\" x2=\"260\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"160\" y=\"139\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">40 m</text><text x=\"266\" y=\"75\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">30 m</text><text x=\"146\" y=\"62\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">?</text></svg><p>Quem soma responde 70. Errado: a diagonal é um atalho, tem de ser menor que 30 + 40.</p><p>Os lados formam ângulo reto, então vale o <b>teorema de Pitágoras</b>:</p><div class=\"formula\">hipotenusa² = cateto² + cateto²</div><p>30² + 40² = 900 + 1.600 = 2.500, e √2.500 = <b>50 m</b>. <b>Hipotenusa</b> é o lado de frente para o ângulo reto, sempre o maior.</p>"
-        },
-        {
-          "t": "conceito",
-          "titulo": "Ternos: a conta já vem pronta",
-          "html": "<p>A VUNESP escolhe lados que dão raiz exata. São os <b>ternos pitagóricos</b>. Decore cinco:</p><table><thead><tr><th>cateto</th><th>cateto</th><th>hipotenusa</th></tr></thead><tbody><tr><td>3</td><td>4</td><td>5</td></tr><tr><td>5</td><td>12</td><td>13</td></tr><tr><td>8</td><td>15</td><td>17</td></tr><tr><td>7</td><td>24</td><td>25</td></tr><tr><td>20</td><td>21</td><td>29</td></tr></tbody></table><p><b>Múltiplos também valem</b>: 3-4-5 vezes 10 dá 30-40-50.</p><div class=\"callout\"><b>Atalho:</b> divida os lados pelo fator comum, reconheça o terno e multiplique de volta. Catetos 60 e 25: ÷ 5 dá 12 e 5; terno 5-12-13; 13 × 5 = <b>65</b>.</div>"
-        },
-        {
-          "t": "exemplo",
-          "titulo": "Leste e norte: distância em linha reta",
-          "enunciado": "Um topógrafo sai de um marco, caminha a 2 m/s durante 30 s para o leste e, em seguida, anda 25 m para o norte. A que distância, em linha reta, ele está do marco?",
-          "passos": [
-            "Ache o trecho para o leste: distância = velocidade × tempo = 2 × 30 = <b>60 m</b>.",
-            "Leste e norte formam <b>ângulo reto</b>. Os dois trechos são os catetos; a linha reta até o marco é a hipotenusa.",
-            "Tire o fator comum dos catetos: 60 ÷ 5 = 12 e 25 ÷ 5 = 5. Sobram <b>12 e 5</b>.",
-            "Reconheça o terno 5-12-13: no triângulo reduzido, a hipotenusa vale <b>13</b>.",
-            "Multiplique de volta pelo fator: 13 × 5 = <b>65</b>."
-          ],
-          "resposta": "<b>65 m</b>. Checagem: 60² + 25² = 3.600 + 625 = 4.225 = 65². Quem soma os trechos marca 85 m, que é o caminho andado, não a linha reta."
-        },
-        {
-          "t": "quiz",
-          "pergunta": "Um cabo de aço liga o topo de um poste de 15 m a um ponto do chão que fica a 20 m da base do poste. Qual é o comprimento do cabo?",
-          "alternativas": [
-            "5 m",
-            "25 m",
-            "35 m",
-            "625 m"
-          ],
-          "correta": 1,
-          "explicacao": "Poste e chão formam ângulo reto; o cabo é a hipotenusa. Divida por 5: 15 e 20 viram 3 e 4, terno 3-4-5, e 5 × 5 = 25 m. Quem marca 35 somou os catetos; 5 é a diferença 20 − 15; 625 é 15² + 20² sem tirar a raiz."
-        },
-        {
-          "t": "conceito",
-          "titulo": "Quando falta um cateto: subtraia",
-          "html": "<p>Escada de <b>13 m</b>, pé a <b>5 m</b> da parede. Até que altura ela chega?</p><svg viewBox=\"0 0 320 170\"><line x1=\"100\" y1=\"15\" x2=\"100\" y2=\"145\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"60\" y1=\"145\" x2=\"270\" y2=\"145\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"100\" y1=\"35\" x2=\"146\" y2=\"145\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"100\" y=\"133\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"92\" y=\"95\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">?</text><text x=\"134\" y=\"85\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">13 m</text><text x=\"123\" y=\"163\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">5 m</text><text x=\"60\" y=\"30\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">parede</text></svg><p>A escada é a hipotenusa: está de frente para o ângulo reto. O que falta é um cateto, então a conta é de <b>menos</b>:</p><div class=\"formula\">cateto² = hipotenusa² − outro cateto²</div><p>13² − 5² = 169 − 25 = 144, e √144 = <b>12 m</b>. É o terno 5-12-13 de novo.</p><div class=\"callout\">Antes de calcular, pergunte: <b>quem é a hipotenusa?</b></div>"
-        },
-        {
-          "t": "exemplo",
-          "titulo": "Terreno dividido ao meio e pela diagonal",
-          "enunciado": "Um terreno retangular de 16 m por 15 m foi dividido ao meio por uma cerca paralela ao lado de 15 m, formando dois retângulos iguais. Um deles foi dividido pela diagonal em dois triângulos. Qual é o perímetro de cada triângulo?",
-          "passos": [
-            "A cerca corta ao meio o lado de 16 m: 16 ÷ 2 = 8. Cada retângulo mede <b>8 m por 15 m</b>.",
-            "A diagonal do retângulo forma um triângulo retângulo de catetos <b>8 e 15</b>.",
-            "Terno 8-15-17: a diagonal mede <b>17 m</b> (8² + 15² = 64 + 225 = 289 = 17²).",
-            "Perímetro é a soma dos três lados: 8 + 15 + 17 = <b>40</b>."
-          ],
-          "resposta": "<b>40 m</b>. Atenção: 17 m, que é só a diagonal, costuma aparecer entre as alternativas. Releia o que foi pedido antes de marcar."
-        },
-        {
-          "t": "quiz",
-          "pergunta": "Uma praça tem a forma de triângulo retângulo. O maior lado mede 25 m e um dos outros mede 7 m. Qual é a área da praça?",
-          "alternativas": [
-            "84 m²",
-            "87,5 m²",
-            "168 m²",
-            "175 m²"
-          ],
-          "correta": 0,
-          "explicacao": "O maior lado é a hipotenusa. Terno 7-24-25: o outro cateto mede 24 m. Os catetos são a base e a altura: 7 × 24 ÷ 2 = 84 m². Quem marca 87,5 usou a hipotenusa como altura (7 × 25 ÷ 2); 168 esqueceu de dividir por 2; 175 cometeu os dois erros."
-        },
-        {
-          "t": "dica",
-          "titulo": "Como a VUNESP cobra Pitágoras",
-          "html": "<ul><li><b>O nome não aparece.</b> Pistas: leste e norte, escada na parede, diagonal, cabo esticado, lado inclinado do trapézio.</li><li><b>Hipotenusa no lugar do cateto.</b> Na área do triângulo retângulo entram só os dois catetos, e o produto é dividido por 2.</li><li><b>Parar no meio.</b> Achou o lado? Veja se a pergunta era perímetro ou área.</li><li><b>Quadrado:</b> diagonal = lado × √2. Lado de 10 m: diagonal de 10√2 m, cerca de 14,1 m.</li></ul><div class=\"callout\">A hipotenusa é sempre maior que cada cateto e menor que a soma dos dois. Resposta fora dessa faixa está errada.</div>"
-        }
-      ]
+     "t": "conceito",
+     "titulo": "Diagonal do terreno: 70 ou 50?",
+     "html": "<p>Terreno retangular de <b>30 m por 40 m</b>. Quanto mede a cerca na diagonal?</p><svg viewBox=\"0 0 320 150\"><rect x=\"60\" y=\"20\" width=\"200\" height=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"60\" y1=\"120\" x2=\"260\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"160\" y=\"139\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">40 m</text><text x=\"266\" y=\"75\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">30 m</text><text x=\"146\" y=\"62\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">?</text></svg><p>Quem soma responde 70. Errado: a diagonal é um atalho, tem de ser menor que 30 + 40.</p><p>Os lados formam ângulo reto, então vale o <b>teorema de Pitágoras</b>:</p><div class=\"formula\">hipotenusa² = cateto² + cateto²</div><p>30² + 40² = 900 + 1.600 = 2.500, e √2.500 = <b>50 m</b>. <b>Hipotenusa</b> é o lado de frente para o ângulo reto, sempre o maior.</p>",
+     "pontos": [
+      "Diagonal do 30 × 40: <b>50 m</b>, não 70",
+      "Pitágoras: hipotenusa² = cateto² + cateto²",
+      "Hipotenusa: de frente ao ângulo reto, o maior lado"
+     ]
     },
     {
-      "id": "m11-l2",
-      "titulo": "Retângulo: perímetro, área e faixa ao redor",
-      "min": 5,
-      "telas": [
-        {
-          "t": "conceito",
-          "titulo": "Perímetro não vira área",
-          "html": "<p>Um lote tem <b>perímetro de 100 m</b>, e a frente é 10 m maior que a lateral. Qual é a área? Não existe conta direta: primeiro ache os lados.</p><svg viewBox=\"0 0 320 140\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"128\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">frente = lateral + 10</text><text x=\"62\" y=\"70\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">lateral</text></svg><table><thead><tr><th>Medida</th><th>Conta</th><th>Serve para</th></tr></thead><tbody><tr><td>Perímetro</td><td>2 × (c + l)</td><td>cercar, murar (m)</td></tr><tr><td>Área</td><td>c × l</td><td>gramar, pavimentar (m²)</td></tr></tbody></table><div class=\"callout\">Metade do perímetro = <b>c + l</b>: um comprimento mais uma largura.</div>"
-        },
-        {
-          "t": "exemplo",
-          "titulo": "Do perímetro para a área",
-          "enunciado": "Um lote retangular tem perímetro de 100 m. A frente mede 10 m a mais que a lateral. Qual é a área do lote?",
-          "passos": [
-            "Metade do perímetro é frente + lateral: 100 ÷ 2 = <b>50 m</b>.",
-            "Tire a diferença para sobrarem duas laterais iguais: 50 − 10 = <b>40</b>.",
-            "Divida por 2: lateral = 40 ÷ 2 = <b>20 m</b>.",
-            "Frente = lateral + 10 = <b>30 m</b>.",
-            "Área = frente × lateral = 30 × 20 = <b>600</b>."
-          ],
-          "resposta": "<b>600 m²</b>. Checagem: 2 × (30 + 20) = 100 m. Erro comum: usar 100 como soma dos dois lados, sem dividir o perímetro por 2."
-        },
-        {
-          "t": "quiz",
-          "pergunta": "Uma sala retangular tem área de 96 m², e o comprimento é 4 m maior que a largura. Qual é o perímetro da sala?",
-          "alternativas": [
-            "20 m",
-            "40 m",
-            "48 m",
-            "96 m"
-          ],
-          "correta": 1,
-          "explicacao": "Procure dois números com produto 96 e diferença 4: são 8 e 12 (8 × 12 = 96). Perímetro = 2 × (8 + 12) = 40 m. Quem marca 20 somou os lados e esqueceu de dobrar; 48 é metade da área; 96 repete o dado do enunciado."
-        },
-        {
-          "t": "dica",
-          "titulo": "Faixa ao redor: some dos DOIS lados",
-          "html": "<p>Calçada, moldura ou recuo <b>em volta</b> de um retângulo aparece dos dois lados de cada dimensão.</p><svg viewBox=\"0 0 320 170\"><rect x=\"60\" y=\"10\" width=\"200\" height=\"140\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"90\" y=\"40\" width=\"140\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"160\" y=\"85\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">10 m</text><text x=\"75\" y=\"85\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">2 m</text><text x=\"245\" y=\"85\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">2 m</text><text x=\"160\" y=\"166\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">por fora: 14 m</text></svg><div class=\"formula\">de fora = de dentro + 2 × largura da faixa</div><p>Pátio de 10 m com faixa de 2 m: por fora mede 10 + 2 + 2 = <b>14 m</b>, e não 12.</p><div class=\"callout\">Área só da faixa = área de fora − área de dentro. A VUNESP põe nas alternativas o resultado de quem soma a largura uma vez só.</div>"
-        },
-        {
-          "t": "exemplo",
-          "titulo": "Calçada em volta do gramado",
-          "enunciado": "Um gramado quadrado de 144 m² é contornado por uma calçada de 1,5 m de largura. Qual é a área ocupada só pela calçada?",
-          "passos": [
-            "Lado do gramado = raiz da área: 12 × 12 = 144, então o lado mede <b>12 m</b>.",
-            "A calçada aparece dos dois lados: 2 × 1,5 = <b>3 m</b> a mais.",
-            "Lado do quadrado de fora: 12 + 3 = <b>15 m</b>.",
-            "Área total: 15 × 15 = <b>225 m²</b>.",
-            "Só a calçada: 225 − 144 = <b>81</b>."
-          ],
-          "resposta": "<b>81 m²</b>. Se a pergunta fosse a área total, a resposta seria 225 m². Quem soma 1,5 uma vez só chega a um lado de 13,5 m e erra."
-        },
-        {
-          "t": "quiz",
-          "pergunta": "Dois terrenos retangulares têm a mesma largura, 10 m. O perímetro do maior supera o do menor em 12 m. Qual é a diferença entre as áreas?",
-          "alternativas": [
-            "30 m²",
-            "60 m²",
-            "120 m²",
-            "240 m²"
-          ],
-          "correta": 1,
-          "explicacao": "O perímetro conta o comprimento duas vezes. Então 12 m a mais de perímetro são só 12 ÷ 2 = 6 m a mais de comprimento. Diferença de área: 6 × 10 = 60 m². Quem marca 120 usou os 12 m como diferença de comprimento, e a resposta dobrou. É erro que já rendeu alternativa em prova da VUNESP."
-        },
-        {
-          "t": "conceito",
-          "titulo": "Piso, cerca e custo",
-          "html": "<table><thead><tr><th>Pedido</th><th>Conta</th></tr></thead><tbody><tr><td>Quantos pisos</td><td>área do chão ÷ área de uma peça</td></tr><tr><td>Custo do piso</td><td>área × preço por m²</td></tr><tr><td>Custo da cerca</td><td>perímetro × preço por metro</td></tr></tbody></table><p>Sala de 4 m por 3 m, peça quadrada de 50 cm:</p><ul><li>50 cm = 0,5 m: cabem 2 peças por metro;</li><li>no lado de 4 m cabem 8; no de 3 m cabem 6;</li><li>8 × 6 = <b>48 peças</b>.</li></ul><div class=\"callout\">Contar peças por lado evita decimal. Se for dividir áreas, use a mesma unidade: 1 m² = 10.000 cm².</div>"
-        },
-        {
-          "t": "quiz",
-          "pergunta": "Um piso de 6 m por 4 m será revestido com placas quadradas de 40 cm de lado, sem perdas. Quantas placas são necessárias?",
-          "alternativas": [
-            "15",
-            "25",
-            "60",
-            "150"
-          ],
-          "correta": 3,
-          "explicacao": "Em centímetros: 600 ÷ 40 = 15 placas num lado e 400 ÷ 40 = 10 no outro. Total: 15 × 10 = 150. Quem marca 25 somou 15 + 10; 60 dividiu a área do piso, 24 m², por 0,4 (o lado da placa) em vez de 0,16 m² (a área da placa); 15 é só uma fileira."
-        }
-      ]
+     "t": "conceito",
+     "titulo": "Ternos: a conta já vem pronta",
+     "html": "<p>A VUNESP escolhe lados que dão raiz exata. São os <b>ternos pitagóricos</b>. Decore cinco:</p><table><thead><tr><th>cateto</th><th>cateto</th><th>hipotenusa</th></tr></thead><tbody><tr><td>3</td><td>4</td><td>5</td></tr><tr><td>5</td><td>12</td><td>13</td></tr><tr><td>8</td><td>15</td><td>17</td></tr><tr><td>7</td><td>24</td><td>25</td></tr><tr><td>20</td><td>21</td><td>29</td></tr></tbody></table><p><b>Múltiplos também valem</b>: 3-4-5 vezes 10 dá 30-40-50.</p><div class=\"callout\"><b>Atalho:</b> divida os lados pelo fator comum, reconheça o terno e multiplique de volta. Catetos 60 e 25: ÷ 5 dá 12 e 5; terno 5-12-13; 13 × 5 = <b>65</b>.</div>",
+     "pontos": [
+      "Ternos: <b>3-4-5, 5-12-13, 8-15-17, 7-24-25, 20-21-29</b>",
+      "Múltiplos valem: 3-4-5 × 10 = 30-40-50",
+      "Divida pelo fator comum, ache o terno, multiplique de volta"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 115\"><rect x=\"4\" y=\"35\" width=\"80\" height=\"50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"44\" y=\"65\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">60 e 25</text><line x1=\"84\" y1=\"60\" x2=\"104\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"112,60 104,56 104,64\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"98\" y=\"50\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">÷ 5</text><rect x=\"112\" y=\"35\" width=\"110\" height=\"50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"167\" y=\"56\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">12 e 5</text><text x=\"167\" y=\"74\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">terno 5-12-13</text><line x1=\"222\" y1=\"60\" x2=\"242\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"250,60 242,56 242,64\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"236\" y=\"50\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">× 5</text><rect x=\"250\" y=\"35\" width=\"60\" height=\"50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"280\" y=\"66\" text-anchor=\"middle\" font-size=\"16\" fill=\"currentColor\">65</text><text x=\"44\" y=\"105\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">catetos</text><text x=\"280\" y=\"105\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">hipotenusa</text></svg>"
     },
     {
-      "id": "m11-l3",
-      "titulo": "Triângulo, trapézio, círculo e terreno em L",
-      "min": 5,
-      "telas": [
-        {
-          "t": "conceito",
-          "titulo": "O ÷ 2 que derruba candidato",
-          "html": "<p>Triângulo de base 10 m e altura 6 m. Área 60? Não: <b>30 m²</b>. O triângulo é <b>metade</b> de um retângulo.</p><svg viewBox=\"0 0 320 140\"><rect x=\"60\" y=\"20\" width=\"200\" height=\"90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"6 4\"/><polygon points=\"60,110 260,110 130,20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"130\" y1=\"20\" x2=\"130\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"160\" y=\"128\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">base 10 m</text><text x=\"136\" y=\"70\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">altura 6 m</text></svg><table><thead><tr><th>Figura</th><th>Área</th></tr></thead><tbody><tr><td>Triângulo</td><td>base × altura ÷ 2</td></tr><tr><td>Paralelogramo</td><td>base × altura</td></tr><tr><td>Trapézio</td><td>(base maior + base menor) × altura ÷ 2</td></tr><tr><td>Losango</td><td>diagonal maior × diagonal menor ÷ 2</td></tr></tbody></table><div class=\"callout\"><b>Altura</b> é sempre perpendicular à base. Lado inclinado não é altura.</div>"
-        },
-        {
-          "t": "exemplo",
-          "titulo": "Trapézio: o lado inclinado",
-          "enunciado": "Um terreno tem a forma de trapézio retângulo, com bases de 10 m e 25 m e altura de 8 m (figura fora de escala). Quantos metros de muro são necessários para cercar todo o terreno?<svg viewBox=\"0 0 320 140\"><polygon points=\"60,25 140,25 260,105 60,105\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"140\" y1=\"25\" x2=\"140\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><text x=\"100\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">10 m</text><text x=\"160\" y=\"124\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">25 m</text><text x=\"52\" y=\"70\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">8 m</text><text x=\"212\" y=\"58\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">?</text></svg>",
-          "passos": [
-            "Falta o lado inclinado. Trace a altura a partir da ponta da base menor: aparece um <b>triângulo retângulo</b>.",
-            "Um cateto é a diferença das bases: 25 − 10 = <b>15 m</b>.",
-            "O outro cateto é a altura: <b>8 m</b>.",
-            "Terno 8-15-17: o lado inclinado mede <b>17 m</b>.",
-            "Perímetro: 10 + 25 + 8 + 17 = <b>60</b>."
-          ],
-          "resposta": "<b>60 m</b>. Quem usa a diferença das bases (15 m) como se fosse o lado inclinado chega a 58 m, a alternativa vizinha. O lado inclinado é sempre maior que a altura e maior que a diferença das bases."
-        },
-        {
-          "t": "quiz",
-          "pergunta": "Um canteiro em forma de trapézio tem bases de 8 m e 12 m e altura de 5 m. Qual é a área do canteiro?",
-          "alternativas": [
-            "40 m²",
-            "50 m²",
-            "100 m²",
-            "480 m²"
-          ],
-          "correta": 1,
-          "explicacao": "Some as bases: 8 + 12 = 20. Multiplique pela altura: 20 × 5 = 100. Divida por 2: 50 m². Quem marca 100 esqueceu o ÷ 2; 40 usou só a base menor (8 × 5); 480 multiplicou os três números."
-        },
-        {
-          "t": "conceito",
-          "titulo": "Terreno em L: complete ou corte",
-          "html": "<p>Figura composta não tem fórmula própria. Dois caminhos:</p><svg viewBox=\"0 0 320 160\"><polygon points=\"40,135 240,135 240,65 160,65 160,15 40,15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"160\" y1=\"15\" x2=\"240\" y2=\"15\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"240\" y1=\"15\" x2=\"240\" y2=\"65\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"140\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">20 m</text><text x=\"32\" y=\"80\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">12 m</text><text x=\"200\" y=\"32\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">8 m</text><text x=\"246\" y=\"44\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">5 m</text></svg><ul><li><b>Completar:</b> retângulo cheio menos o canto que falta.</li><li><b>Cortar:</b> dividir em retângulos e somar.</li></ul><p>No desenho: 20 × 12 = 240; o canto mede 8 × 5 = 40. Área = 240 − 40 = <b>200 m²</b>.</p><div class=\"callout\">Medida que não está escrita sai por subtração: 20 − 8 = 12 m e 12 − 5 = 7 m.</div>"
-        },
-        {
-          "t": "exemplo",
-          "titulo": "Terreno poligonal e preço por m²",
-          "enunciado": "Um terreno é formado por um retângulo de 20 m por 10 m e, encostado no lado de 10 m, um triângulo retângulo de catetos 10 m e 6 m (figura fora de escala). O metro quadrado custa R$ 500,00. Qual é o preço do terreno?<svg viewBox=\"0 0 320 140\"><polygon points=\"40,25 200,25 248,105 40,105\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"200\" y1=\"25\" x2=\"200\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><text x=\"120\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">20 m</text><text x=\"32\" y=\"70\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">10 m</text><text x=\"224\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">6 m</text><text x=\"120\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">20 m</text></svg>",
-          "passos": [
-            "Corte a figura em duas conhecidas: um retângulo e um triângulo retângulo.",
-            "Retângulo: 20 × 10 = <b>200 m²</b>.",
-            "Triângulo: os catetos são a base e a altura. 10 × 6 ÷ 2 = <b>30 m²</b>.",
-            "Some as áreas: 200 + 30 = <b>230 m²</b>.",
-            "Preço: 230 × 500. Multiplicar por 500 é multiplicar por 1.000 e dividir por 2: 230.000 ÷ 2 = <b>115.000</b>."
-          ],
-          "resposta": "<b>R$ 115.000,00</b>. Checagem: a figura inteira é um trapézio de bases 20 m e 26 m e altura 10 m: (20 + 26) × 10 ÷ 2 = 230 m². Sem o ÷ 2 no triângulo, a área viraria 260 m²."
-        },
-        {
-          "t": "conceito",
-          "titulo": "Círculo: do contorno para a área",
-          "html": "<svg viewBox=\"0 0 320 150\"><circle cx=\"160\" cy=\"75\" r=\"60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"160\" y1=\"75\" x2=\"220\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"75\" r=\"3\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"190\" y=\"68\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">r</text><text x=\"160\" y=\"148\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">diâmetro = 2 × r</text></svg><div class=\"formula\">comprimento: C = 2 × π × r</div><div class=\"formula\">área: A = π × r²</div><p>O enunciado diz qual π usar (3 ou 3,14). A banca costuma dar o contorno e pedir a área. Caminho: <b>C → r → A</b>.</p><p>Com C = 31,4 m e π = 3,14:</p><ul><li>2 × r = 31,4 ÷ 3,14 = 10, então r = 5 m;</li><li>A = 3,14 × 5² = 3,14 × 25 = <b>78,5 m²</b>.</li></ul>"
-        },
-        {
-          "t": "quiz",
-          "pergunta": "Uma praça circular tem 20 m de diâmetro. Usando π = 3,14, a área da praça é igual a",
-          "alternativas": [
-            "62,8 m²",
-            "314 m²",
-            "628 m²",
-            "1.256 m²"
-          ],
-          "correta": 1,
-          "explicacao": "O raio é metade do diâmetro: 10 m. Área = 3,14 × 10² = 3,14 × 100 = 314 m². Quem marca 1.256 usou o diâmetro como raio (3,14 × 400); 62,8 é o número do comprimento da circunferência (3,14 × 20); 628 é o dobro da área."
-        },
-        {
-          "t": "dica",
-          "titulo": "Como a VUNESP cobra áreas",
-          "html": "<ul><li><b>Figura \"fora de escala\":</b> confie só nos números escritos, nunca no olho.</li><li><b>Terreno torto:</b> corte em retângulo, triângulo e trapézio. Depois vem preço por m² ou comparação entre dois terrenos.</li><li><b>Lado inclinado:</b> Pitágoras, nunca a diferença das bases.</li><li><b>Quadrado com área dada:</b> lado = raiz. 144 → 12; 225 → 15; 400 → 20; 625 → 25.</li><li><b>\"Mais próxima de\":</b> com π = 3,14 a conta não fecha redonda; calcule e escolha a vizinha.</li></ul><div class=\"callout\">Triângulo, trapézio e losango levam ÷ 2. Retângulo e paralelogramo, não.</div>"
-        }
-      ]
+     "t": "exemplo",
+     "titulo": "Leste e norte: distância em linha reta",
+     "enunciado": "Um topógrafo sai de um marco, caminha a 2 m/s durante 30 s para o leste e, em seguida, anda 25 m para o norte. A que distância, em linha reta, ele está do marco?",
+     "passos": [
+      "Ache o trecho para o leste: distância = velocidade × tempo = 2 × 30 = <b>60 m</b>.",
+      "Leste e norte formam <b>ângulo reto</b>. Os dois trechos são os catetos; a linha reta até o marco é a hipotenusa.",
+      "Tire o fator comum dos catetos: 60 ÷ 5 = 12 e 25 ÷ 5 = 5. Sobram <b>12 e 5</b>.",
+      "Reconheça o terno 5-12-13: no triângulo reduzido, a hipotenusa vale <b>13</b>.",
+      "Multiplique de volta pelo fator: 13 × 5 = <b>65</b>."
+     ],
+     "resposta": "<b>65 m</b>. Checagem: 60² + 25² = 3.600 + 625 = 4.225 = 65². Quem soma os trechos marca 85 m, que é o caminho andado, não a linha reta.",
+     "fig": "<svg viewBox=\"0 0 320 160\"><line x1=\"40\" y1=\"130\" x2=\"250\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"250\" y1=\"130\" x2=\"250\" y2=\"43\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"40\" y1=\"130\" x2=\"250\" y2=\"43\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><rect x=\"238\" y=\"118\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"40\" y=\"148\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">marco</text><text x=\"150\" y=\"148\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">60 m (leste)</text><text x=\"256\" y=\"84\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">25 m</text><text x=\"256\" y=\"100\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">norte</text><text x=\"135\" y=\"78\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">?</text></svg>"
     },
     {
-      "id": "m11-l4",
-      "titulo": "Tales, semelhança e ângulos",
-      "min": 5,
-      "telas": [
-        {
-          "t": "conceito",
-          "titulo": "Tales: dobrou de um lado, dobra do outro",
-          "html": "<p>Três ruas paralelas cortam duas avenidas. Numa avenida os trechos medem <b>20 m e 30 m</b>. Na outra, o primeiro mede <b>40 m</b>. E o segundo?</p><svg viewBox=\"0 0 320 160\"><line x1=\"20\" y1=\"30\" x2=\"300\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"70\" x2=\"300\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"130\" x2=\"300\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"96\" y1=\"10\" x2=\"54\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"184\" y1=\"10\" x2=\"296\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"70\" y=\"55\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">20</text><text x=\"56\" y=\"105\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">30</text><text x=\"226\" y=\"55\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">40</text><text x=\"266\" y=\"105\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">x</text></svg><p>Quem soma 10 responde 50. Errado. <b>Teorema de Tales</b>: retas paralelas cortam duas transversais em trechos <b>proporcionais</b>.</p><div class=\"formula\"><span class=\"frac\"><span>20</span><span>30</span></span> = <span class=\"frac\"><span>40</span><span>x</span></span></div><p>De 20 para 40 dobrou; então x = 2 × 30 = <b>60 m</b>.</p>"
-        },
-        {
-          "t": "exemplo",
-          "titulo": "Tales com números que não dobram",
-          "enunciado": "Três ruas paralelas cortam as avenidas A e B. Na avenida A, os trechos entre as ruas medem 24 m e 36 m. Na avenida B, o trecho correspondente ao de 24 m mede 30 m. Quanto mede o outro trecho da avenida B?",
-          "passos": [
-            "Forme os pares que ficam entre as <b>mesmas ruas</b>: 24 com 30, e 36 com x.",
-            "Monte a proporção com A em cima e B embaixo: 24/30 = 36/x.",
-            "Simplifique 24/30 por 6: fica <b>4/5</b>. Cada 4 m em A valem 5 m em B.",
-            "36 são 9 grupos de 4 (36 ÷ 4 = 9). Em B: 9 × 5 = <b>45</b>."
-          ],
-          "resposta": "<b>45 m</b>. Checagem: 36/45 também simplifica para 4/5. O trecho de B tem de ser maior que o de A, como no primeiro par (30 é maior que 24)."
-        },
-        {
-          "t": "quiz",
-          "pergunta": "Três paralelas cortam duas transversais. Na primeira, os trechos medem 10 m e 15 m. Na segunda, os dois trechos juntos medem 50 m. Na segunda transversal, quanto mede o trecho correspondente ao de 15 m?",
-          "alternativas": [
-            "20 m",
-            "25 m",
-            "30 m",
-            "35 m"
-          ],
-          "correta": 2,
-          "explicacao": "Na primeira transversal o total é 10 + 15 = 25 m; na segunda, 50 m: tudo dobra. O trecho de 15 m vira 30 m. Quem marca 20 respondeu o correspondente ao de 10 m; 25 dividiu os 50 m ao meio; 35 fez 50 − 15."
-        },
-        {
-          "t": "conceito",
-          "titulo": "Semelhança: k nos lados, k² na área",
-          "html": "<p>Figuras <b>semelhantes</b> têm os mesmos ângulos e lados proporcionais: uma é a ampliação da outra. O fator de ampliação é a razão <b>k</b>.</p><svg viewBox=\"0 0 320 110\"><rect x=\"60\" y=\"50\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"180\" y=\"10\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"220\" y1=\"10\" x2=\"220\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><line x1=\"180\" y1=\"50\" x2=\"260\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><text x=\"80\" y=\"106\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">lado 1, área 1</text><text x=\"220\" y=\"106\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">lado 2, área 4</text></svg><table><thead><tr><th>Lados</th><th>Perímetro</th><th>Área</th></tr></thead><tbody><tr><td>× 2</td><td>× 2</td><td>× 4</td></tr><tr><td>× 3</td><td>× 3</td><td>× 9</td></tr><tr><td>+ 10% (× 1,1)</td><td>+ 10%</td><td>+ 21% (× 1,21)</td></tr></tbody></table><div class=\"callout\">Comprimentos multiplicam por k. Área multiplica por <b>k²</b>. Dobrar os lados de um piso quadruplica a quantidade de ladrilhos.</div>"
-        },
-        {
-          "t": "exemplo",
-          "titulo": "Sombra e altura",
-          "enunciado": "No mesmo instante, um prédio projeta uma sombra de 10 m e uma pessoa de 1,8 m de altura projeta uma sombra de 1,2 m. Qual é a altura do prédio?<svg viewBox=\"0 0 320 160\"><line x1=\"20\" y1=\"135\" x2=\"300\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"50\" y1=\"25\" x2=\"50\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"4\"/><line x1=\"50\" y1=\"25\" x2=\"123\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"220\" y1=\"105\" x2=\"220\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"4\"/><line x1=\"220\" y1=\"105\" x2=\"240\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"42\" y=\"80\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">?</text><text x=\"88\" y=\"152\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">10 m</text><text x=\"214\" y=\"122\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">1,8 m</text><text x=\"238\" y=\"152\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">1,2 m</text></svg>",
-          "passos": [
-            "Mesmo instante, mesma inclinação do sol: prédio e pessoa formam <b>triângulos semelhantes</b> com as suas sombras.",
-            "Na pessoa, compare altura e sombra: 1,8 ÷ 1,2 = 18 ÷ 12 = <b>1,5</b>. A altura é 1,5 vez a sombra.",
-            "No prédio vale a mesma razão: altura = 1,5 × 10 = <b>15</b>."
-          ],
-          "resposta": "<b>15 m</b>. Checagem: 15 ÷ 10 = 1,5, igual a 1,8 ÷ 1,2. Armadilha: inverter um dos lados da proporção (altura sobre sombra num objeto e sombra sobre altura no outro)."
-        },
-        {
-          "t": "quiz",
-          "pergunta": "O lado de um terreno quadrado foi aumentado em 20%. Em quanto aumentou a área do terreno?",
-          "alternativas": [
-            "20%",
-            "40%",
-            "44%",
-            "144%"
-          ],
-          "correta": 2,
-          "explicacao": "Lado × 1,2 faz a área multiplicar por 1,2 × 1,2 = 1,44: aumento de 44%. Teste com lado 10: área 100; com lado 12: área 144. Quem marca 20% achou que a área cresce como o lado; 40% somou 20% + 20%; 144% confundiu o novo valor com o aumento."
-        },
-        {
-          "t": "conceito",
-          "titulo": "Ângulos: o kit mínimo",
-          "html": "<svg viewBox=\"0 0 320 150\"><line x1=\"20\" y1=\"45\" x2=\"300\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"110\" x2=\"300\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"118\" y1=\"140\" x2=\"208\" y2=\"10\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"202\" y=\"38\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">a</text><text x=\"166\" y=\"38\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">b</text><text x=\"166\" y=\"62\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">a</text><text x=\"157\" y=\"103\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">a</text><text x=\"121\" y=\"103\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">b</text><text x=\"262\" y=\"82\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">a + b = 180°</text></svg><table><thead><tr><th>Situação</th><th>Regra</th></tr></thead><tbody><tr><td>Tipos de ângulo</td><td>agudo: menor que 90°; reto: 90°; obtuso: entre 90° e 180°</td></tr><tr><td>Triângulo pelos lados</td><td>equilátero (3 iguais), isósceles (2 iguais), escaleno (todos diferentes)</td></tr><tr><td>Triângulo pelos ângulos</td><td>acutângulo (3 agudos), retângulo (um reto), obtusângulo (um obtuso)</td></tr><tr><td>Complementares</td><td>somam 90°</td></tr><tr><td>Suplementares</td><td>somam 180°</td></tr><tr><td>Opostos pelo vértice</td><td>iguais</td></tr><tr><td>Paralelas e transversal</td><td>correspondentes e alternos: iguais; colaterais: somam 180°</td></tr><tr><td>Triângulo</td><td>internos somam 180°; equilátero: três de 60°</td></tr><tr><td>Polígono de n lados</td><td>(n − 2) × 180°</td></tr></tbody></table><p>Polígono regular: divida a soma por n. Hexágono: 4 × 180° = 720°, e 720° ÷ 6 = <b>120°</b>.</p>"
-        },
-        {
-          "t": "dica",
-          "titulo": "O que decorar",
-          "html": "<ul><li><b>Ternos:</b> 3-4-5, 5-12-13, 8-15-17, 7-24-25, 20-21-29 e os múltiplos.</li><li><b>Pitágoras:</b> hipotenusa² = soma dos quadrados dos catetos; para achar cateto, subtraia.</li><li><b>Retângulo:</b> metade do perímetro = c + l; faixa ao redor soma 2 × a largura.</li><li><b>÷ 2:</b> triângulo, trapézio e losango.</li><li><b>Círculo:</b> C = 2 × π × r; A = π × r²; raio é metade do diâmetro.</li><li><b>Tales e semelhança:</b> trechos correspondentes em proporção; lados × k, área × k².</li><li><b>Ângulos:</b> triângulo 180°; polígono (n − 2) × 180°.</li></ul><div class=\"callout\">Antes de marcar, releia a última linha: pediu lado, perímetro, área, diferença ou preço?</div>"
-        }
-      ]
+     "t": "quiz",
+     "pergunta": "Um cabo de aço liga o topo de um poste de 15 m a um ponto do chão que fica a 20 m da base do poste. Qual é o comprimento do cabo?",
+     "alternativas": [
+      "5 m",
+      "25 m",
+      "35 m",
+      "625 m"
+     ],
+     "correta": 1,
+     "explicacao": "Poste e chão formam ângulo reto; o cabo é a hipotenusa. Divida por 5: 15 e 20 viram 3 e 4, terno 3-4-5, e 5 × 5 = 25 m. Quem marca 35 somou os catetos; 5 é a diferença 20 − 15; 625 é 15² + 20² sem tirar a raiz."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Quando falta um cateto: subtraia",
+     "html": "<p>Escada de <b>13 m</b>, pé a <b>5 m</b> da parede. Até que altura ela chega?</p><svg viewBox=\"0 0 320 170\"><line x1=\"100\" y1=\"15\" x2=\"100\" y2=\"145\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"60\" y1=\"145\" x2=\"270\" y2=\"145\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"100\" y1=\"35\" x2=\"146\" y2=\"145\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"100\" y=\"133\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"92\" y=\"95\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">?</text><text x=\"134\" y=\"85\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">13 m</text><text x=\"123\" y=\"163\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">5 m</text><text x=\"60\" y=\"30\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">parede</text></svg><p>A escada é a hipotenusa: está de frente para o ângulo reto. O que falta é um cateto, então a conta é de <b>menos</b>:</p><div class=\"formula\">cateto² = hipotenusa² − outro cateto²</div><p>13² − 5² = 169 − 25 = 144, e √144 = <b>12 m</b>. É o terno 5-12-13 de novo.</p><div class=\"callout\">Antes de calcular, pergunte: <b>quem é a hipotenusa?</b></div>",
+     "pontos": [
+      "Falta cateto? <b>Subtraia</b>: hipotenusa² − outro cateto²",
+      "Escada 13 m, pé a 5 m: altura <b>12 m</b>",
+      "Antes da conta: quem é a hipotenusa?"
+     ]
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Terreno dividido ao meio e pela diagonal",
+     "enunciado": "Um terreno retangular de 16 m por 15 m foi dividido ao meio por uma cerca paralela ao lado de 15 m, formando dois retângulos iguais. Um deles foi dividido pela diagonal em dois triângulos. Qual é o perímetro de cada triângulo?",
+     "passos": [
+      "A cerca corta ao meio o lado de 16 m: 16 ÷ 2 = 8. Cada retângulo mede <b>8 m por 15 m</b>.",
+      "A diagonal do retângulo forma um triângulo retângulo de catetos <b>8 e 15</b>.",
+      "Terno 8-15-17: a diagonal mede <b>17 m</b> (8² + 15² = 64 + 225 = 289 = 17²).",
+      "Perímetro é a soma dos três lados: 8 + 15 + 17 = <b>40</b>."
+     ],
+     "resposta": "<b>40 m</b>. Atenção: 17 m, que é só a diagonal, costuma aparecer entre as alternativas. Releia o que foi pedido antes de marcar.",
+     "fig": "<svg viewBox=\"0 0 320 175\"><rect x=\"60\" y=\"25\" width=\"128\" height=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"124\" y1=\"25\" x2=\"124\" y2=\"145\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"60\" y1=\"145\" x2=\"124\" y2=\"25\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"124\" y=\"19\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">16 m</text><text x=\"92\" y=\"162\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">8 m</text><text x=\"156\" y=\"162\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">8 m</text><text x=\"194\" y=\"60\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">15 m</text><text x=\"105\" y=\"125\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">17 m</text><text x=\"196\" y=\"100\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">8 + 15 + 17</text><text x=\"196\" y=\"118\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">= 40 m</text></svg>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma praça tem a forma de triângulo retângulo. O maior lado mede 25 m e um dos outros mede 7 m. Qual é a área da praça?",
+     "alternativas": [
+      "84 m²",
+      "87,5 m²",
+      "168 m²",
+      "175 m²"
+     ],
+     "correta": 0,
+     "explicacao": "O maior lado é a hipotenusa. Terno 7-24-25: o outro cateto mede 24 m. Os catetos são a base e a altura: 7 × 24 ÷ 2 = 84 m². Quem marca 87,5 usou a hipotenusa como altura (7 × 25 ÷ 2); 168 esqueceu de dividir por 2; 175 cometeu os dois erros."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra Pitágoras",
+     "html": "<ul><li><b>O nome não aparece.</b> Pistas: leste e norte, escada na parede, diagonal, cabo esticado, lado inclinado do trapézio.</li><li><b>Hipotenusa no lugar do cateto.</b> Na área do triângulo retângulo entram só os dois catetos, e o produto é dividido por 2.</li><li><b>Parar no meio.</b> Achou o lado? Veja se a pergunta era perímetro ou área.</li><li><b>Quadrado:</b> diagonal = lado × √2. Lado de 10 m: diagonal de 10√2 m, cerca de 14,1 m.</li></ul><div class=\"callout\">A hipotenusa é sempre maior que cada cateto e menor que a soma dos dois. Resposta fora dessa faixa está errada.</div>",
+     "pontos": [
+      "Pistas: leste e norte, escada, diagonal, cabo, lado inclinado",
+      "Área do triângulo retângulo: cateto × cateto ÷ 2",
+      "Diagonal do quadrado = lado × <b>√2</b>",
+      "Hipotenusa: maior que cada cateto, menor que a soma"
+     ]
     }
-  ],
-  "flashcards": [
+   ]
+  },
+  {
+   "id": "m11-l2",
+   "titulo": "Retângulo: perímetro, área e faixa ao redor",
+   "min": 5,
+   "telas": [
     {
-      "id": "m11-f1",
-      "frente": "O que diz o teorema de Pitágoras e em que triângulo ele vale?",
-      "verso": "Só no triângulo retângulo: hipotenusa² = cateto² + cateto². A hipotenusa é o lado de frente para o ângulo reto, o maior dos três."
+     "t": "conceito",
+     "titulo": "Perímetro não vira área",
+     "html": "<p>Um lote tem <b>perímetro de 100 m</b>, e a frente é 10 m maior que a lateral. Qual é a área? Não existe conta direta: primeiro ache os lados.</p><svg viewBox=\"0 0 320 140\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"128\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">frente = lateral + 10</text><text x=\"62\" y=\"70\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">lateral</text></svg><table><thead><tr><th>Medida</th><th>Conta</th><th>Serve para</th></tr></thead><tbody><tr><td>Perímetro</td><td>2 × (c + l)</td><td>cercar, murar (m)</td></tr><tr><td>Área</td><td>c × l</td><td>gramar, pavimentar (m²)</td></tr></tbody></table><div class=\"callout\">Metade do perímetro = <b>c + l</b>: um comprimento mais uma largura.</div>",
+     "pontos": [
+      "Perímetro = <b>2 × (c + l)</b>: cercar (m)",
+      "Área = <b>c × l</b>: pavimentar (m²)",
+      "Metade do perímetro = c + l; ache os lados antes da área"
+     ]
     },
     {
-      "id": "m11-f2",
-      "frente": "Quais são os cinco ternos pitagóricos para decorar?",
-      "verso": "3-4-5, 5-12-13, 8-15-17, 7-24-25 e 20-21-29. Os múltiplos também valem: 30-40-50, 15-20-25, 25-60-65."
+     "t": "exemplo",
+     "titulo": "Do perímetro para a área",
+     "enunciado": "Um lote retangular tem perímetro de 100 m. A frente mede 10 m a mais que a lateral. Qual é a área do lote?",
+     "passos": [
+      "Metade do perímetro é frente + lateral: 100 ÷ 2 = <b>50 m</b>.",
+      "Tire a diferença para sobrarem duas laterais iguais: 50 − 10 = <b>40</b>.",
+      "Divida por 2: lateral = 40 ÷ 2 = <b>20 m</b>.",
+      "Frente = lateral + 10 = <b>30 m</b>.",
+      "Área = frente × lateral = 30 × 20 = <b>600</b>."
+     ],
+     "resposta": "<b>600 m²</b>. Checagem: 2 × (30 + 20) = 100 m. Erro comum: usar 100 como soma dos dois lados, sem dividir o perímetro por 2.",
+     "fig": "<svg viewBox=\"0 0 320 135\"><rect x=\"85\" y=\"10\" width=\"150\" height=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"54\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">30 + 20 = 50 m</text><text x=\"160\" y=\"76\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">30 × 20 = 600 m²</text><text x=\"160\" y=\"128\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">frente 30 m</text><text x=\"79\" y=\"56\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">lateral</text><text x=\"79\" y=\"72\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">20 m</text></svg>"
     },
     {
-      "id": "m11-f3",
-      "frente": "Conheço a hipotenusa e um cateto. Como acho o outro cateto?",
-      "verso": "Subtraindo: cateto² = hipotenusa² − outro cateto². Escada de 13 m com pé a 5 m da parede: 169 − 25 = 144, altura de 12 m."
+     "t": "quiz",
+     "pergunta": "Uma sala retangular tem área de 96 m², e o comprimento é 4 m maior que a largura. Qual é o perímetro da sala?",
+     "alternativas": [
+      "20 m",
+      "40 m",
+      "48 m",
+      "96 m"
+     ],
+     "correta": 1,
+     "explicacao": "Procure dois números com produto 96 e diferença 4: são 8 e 12 (8 × 12 = 96). Perímetro = 2 × (8 + 12) = 40 m. Quem marca 20 somou os lados e esqueceu de dobrar; 48 é metade da área; 96 repete o dado do enunciado."
     },
     {
-      "id": "m11-f4",
-      "frente": "Quanto mede a diagonal de um quadrado de lado L?",
-      "verso": "L × √2 (pouco mais de 1,4 vez o lado). Vem de Pitágoras: L² + L² = 2 × L²."
+     "t": "dica",
+     "titulo": "Faixa ao redor: some dos DOIS lados",
+     "html": "<p>Calçada, moldura ou recuo <b>em volta</b> de um retângulo aparece dos dois lados de cada dimensão.</p><svg viewBox=\"0 0 320 170\"><rect x=\"60\" y=\"10\" width=\"200\" height=\"140\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"90\" y=\"40\" width=\"140\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"160\" y=\"85\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">10 m</text><text x=\"75\" y=\"85\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">2 m</text><text x=\"245\" y=\"85\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">2 m</text><text x=\"160\" y=\"166\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">por fora: 14 m</text></svg><div class=\"formula\">de fora = de dentro + 2 × largura da faixa</div><p>Pátio de 10 m com faixa de 2 m: por fora mede 10 + 2 + 2 = <b>14 m</b>, e não 12.</p><div class=\"callout\">Área só da faixa = área de fora − área de dentro. A VUNESP põe nas alternativas o resultado de quem soma a largura uma vez só.</div>",
+     "pontos": [
+      "Faixa ao redor: fora = dentro + <b>2 ×</b> largura",
+      "Pátio 10 m + faixa 2 m: por fora <b>14 m</b>, não 12",
+      "Área da faixa = área de fora − área de dentro"
+     ]
     },
     {
-      "id": "m11-f5",
-      "frente": "Retângulo: fórmulas de perímetro e de área. Quanto vale metade do perímetro?",
-      "verso": "Perímetro = 2 × (c + l). Área = c × l. Metade do perímetro = c + l, a soma de um comprimento com uma largura."
+     "t": "exemplo",
+     "titulo": "Calçada em volta do gramado",
+     "enunciado": "Um gramado quadrado de 144 m² é contornado por uma calçada de 1,5 m de largura. Qual é a área ocupada só pela calçada?",
+     "passos": [
+      "Lado do gramado = raiz da área: 12 × 12 = 144, então o lado mede <b>12 m</b>.",
+      "A calçada aparece dos dois lados: 2 × 1,5 = <b>3 m</b> a mais.",
+      "Lado do quadrado de fora: 12 + 3 = <b>15 m</b>.",
+      "Área total: 15 × 15 = <b>225 m²</b>.",
+      "Só a calçada: 225 − 144 = <b>81</b>."
+     ],
+     "resposta": "<b>81 m²</b>. Se a pergunta fosse a área total, a resposta seria 225 m². Quem soma 1,5 uma vez só chega a um lado de 13,5 m e erra.",
+     "fig": "<svg viewBox=\"0 0 320 155\"><path d=\"M40 10H160V130H40Z M52 22V118H148V22Z\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"100\" y=\"68\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">12 m</text><text x=\"100\" y=\"86\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">144 m²</text><text x=\"100\" y=\"147\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">15 m</text><text x=\"172\" y=\"40\" text-anchor=\"start\" font-size=\"12\" fill=\"currentColor\">calçada: 1,5 m</text><text x=\"172\" y=\"64\" text-anchor=\"start\" font-size=\"12\" fill=\"currentColor\">fora: 12 + 3 = 15 m</text><text x=\"172\" y=\"88\" text-anchor=\"start\" font-size=\"12\" fill=\"currentColor\">225 − 144 = 81 m²</text></svg>"
     },
     {
-      "id": "m11-f6",
-      "frente": "Calçada de largura x em volta de um retângulo: quanto cresce cada dimensão?",
-      "verso": "Cresce 2 × x, porque a faixa aparece dos dois lados. Área só da faixa = área de fora − área de dentro."
+     "t": "quiz",
+     "pergunta": "Dois terrenos retangulares têm a mesma largura, 10 m. O perímetro do maior supera o do menor em 12 m. Qual é a diferença entre as áreas?",
+     "alternativas": [
+      "30 m²",
+      "60 m²",
+      "120 m²",
+      "240 m²"
+     ],
+     "correta": 1,
+     "explicacao": "O perímetro conta o comprimento duas vezes. Então 12 m a mais de perímetro são só 12 ÷ 2 = 6 m a mais de comprimento. Diferença de área: 6 × 10 = 60 m². Quem marca 120 usou os 12 m como diferença de comprimento, e a resposta dobrou. É erro que já rendeu alternativa em prova da VUNESP."
     },
     {
-      "id": "m11-f7",
-      "frente": "Área do triângulo. E no triângulo retângulo?",
-      "verso": "Base × altura ÷ 2. No triângulo retângulo, os catetos são a base e a altura: cateto × cateto ÷ 2. A hipotenusa não entra."
+     "t": "conceito",
+     "titulo": "Piso, cerca e custo",
+     "html": "<table><thead><tr><th>Pedido</th><th>Conta</th></tr></thead><tbody><tr><td>Quantos pisos</td><td>área do chão ÷ área de uma peça</td></tr><tr><td>Custo do piso</td><td>área × preço por m²</td></tr><tr><td>Custo da cerca</td><td>perímetro × preço por metro</td></tr></tbody></table><p>Sala de 4 m por 3 m, peça quadrada de 50 cm:</p><ul><li>50 cm = 0,5 m: cabem 2 peças por metro;</li><li>no lado de 4 m cabem 8; no de 3 m cabem 6;</li><li>8 × 6 = <b>48 peças</b>.</li></ul><div class=\"callout\">Contar peças por lado evita decimal. Se for dividir áreas, use a mesma unidade: 1 m² = 10.000 cm².</div>",
+     "pontos": [
+      "Pisos = área do chão ÷ área da peça",
+      "Custo do piso = área × preço por m²",
+      "Cerca = perímetro × preço por metro",
+      "Sala 4 × 3, peça 50 cm: 8 × 6 = <b>48 peças</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 155\"><rect x=\"60\" y=\"10\" width=\"160\" height=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M80 10V130M100 10V130M120 10V130M140 10V130M160 10V130M180 10V130M200 10V130M60 30H220M60 50H220M60 70H220M60 90H220M60 110H220\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"140\" y=\"148\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">4 m = 8 peças</text><text x=\"54\" y=\"66\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">3 m</text><text x=\"54\" y=\"82\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">6 peças</text><text x=\"228\" y=\"30\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">peça 50 cm</text><text x=\"228\" y=\"66\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">8 × 6 = 48</text><text x=\"228\" y=\"82\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">peças</text></svg>"
     },
     {
-      "id": "m11-f8",
-      "frente": "Área do trapézio?",
-      "verso": "(base maior + base menor) × altura ÷ 2. Bases 8 m e 12 m, altura 5 m: 20 × 5 ÷ 2 = 50 m²."
-    },
-    {
-      "id": "m11-f9",
-      "frente": "Trapézio retângulo: como achar o lado inclinado?",
-      "verso": "Por Pitágoras. Os catetos são a altura e a diferença das bases. Bases 10 e 25, altura 8: catetos 8 e 15, lado inclinado 17."
-    },
-    {
-      "id": "m11-f10",
-      "frente": "Áreas do paralelogramo e do losango?",
-      "verso": "Paralelogramo: base × altura (sem dividir). Losango: diagonal maior × diagonal menor ÷ 2."
-    },
-    {
-      "id": "m11-f11",
-      "frente": "Círculo: comprimento da circunferência e área?",
-      "verso": "C = 2 × π × r. A = π × r². O raio é metade do diâmetro. Com π = 3,14 e r = 10 m: C = 62,8 m e A = 314 m²."
-    },
-    {
-      "id": "m11-f12",
-      "frente": "O que diz o teorema de Tales?",
-      "verso": "Retas paralelas cortam duas transversais em trechos proporcionais. Trechos 20 e 30 numa transversal e 40 na outra: o que falta mede 60."
-    },
-    {
-      "id": "m11-f13",
-      "frente": "Os lados de uma figura são multiplicados por k. O que acontece com o perímetro e com a área?",
-      "verso": "Perímetro × k. Área × k². Dobrar os lados quadruplica a área; lado + 20% dá área + 44% (1,2 × 1,2 = 1,44)."
-    },
-    {
-      "id": "m11-f14",
-      "frente": "Soma dos ângulos internos do triângulo e de um polígono de n lados?",
-      "verso": "Triângulo: 180°. Polígono: (n − 2) × 180°. Se for regular, cada ângulo é a soma dividida por n: no hexágono, 720° ÷ 6 = 120°."
+     "t": "quiz",
+     "pergunta": "Um piso de 6 m por 4 m será revestido com placas quadradas de 40 cm de lado, sem perdas. Quantas placas são necessárias?",
+     "alternativas": [
+      "15",
+      "25",
+      "60",
+      "150"
+     ],
+     "correta": 3,
+     "explicacao": "Em centímetros: 600 ÷ 40 = 15 placas num lado e 400 ÷ 40 = 10 no outro. Total: 15 × 10 = 150. Quem marca 25 somou 15 + 10; 60 dividiu a área do piso, 24 m², por 0,4 (o lado da placa) em vez de 0,16 m² (a área da placa); 15 é só uma fileira."
     }
-  ],
-  "questoes": [
+   ]
+  },
+  {
+   "id": "m11-l3",
+   "titulo": "Triângulo, trapézio, círculo e terreno em L",
+   "min": 5,
+   "telas": [
     {
-      "id": "m11-q1",
-      "sub": "Pitágoras: escada apoiada",
-      "dif": 1,
-      "calc": "mental",
-      "enunciado": "Um pedreiro apoiou uma escada de 6,5 m de comprimento numa parede vertical, com o pé da escada a 2,5 m da base da parede, num piso horizontal. A altura, em relação ao piso, do ponto da parede onde a escada se apoia é de",
-      "alternativas": [
-        "4,0 m.",
-        "5,0 m.",
-        "6,0 m.",
-        "7,0 m.",
-        "9,0 m."
-      ],
-      "correta": 2,
-      "explicacao": "Parede, piso e escada formam um triângulo retângulo; o ângulo reto fica entre a parede e o piso, então a escada (6,5 m) é a hipotenusa.<br>1) Cateto procurado: h² = 6,5² − 2,5².<br>2) Atalho do terno: multiplique tudo por 2 → 13 e 5. O terno 5-12-13 dá 12; volte dividindo por 2 → h = 6,0 m.<br>3) Conferência: 6² + 2,5² = 36 + 6,25 = 42,25 = 6,5².<br>Distratores: 4,0 m sai de subtrair os comprimentos (6,5 − 2,5) sem Pitágoras; 9,0 m sai de somá-los; 7,0 m é o que se obtém (cerca de 6,96) ao tratar a escada como cateto e somar os quadrados; 5,0 m é chute pelo terno 3-4-5, que não se aplica aqui."
+     "t": "conceito",
+     "titulo": "O ÷ 2 que derruba candidato",
+     "html": "<p>Triângulo de base 10 m e altura 6 m. Área 60? Não: <b>30 m²</b>. O triângulo é <b>metade</b> de um retângulo.</p><svg viewBox=\"0 0 320 140\"><rect x=\"60\" y=\"20\" width=\"200\" height=\"90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"6 4\"/><polygon points=\"60,110 260,110 130,20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"130\" y1=\"20\" x2=\"130\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"160\" y=\"128\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">base 10 m</text><text x=\"136\" y=\"70\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">altura 6 m</text></svg><table><thead><tr><th>Figura</th><th>Área</th></tr></thead><tbody><tr><td>Triângulo</td><td>base × altura ÷ 2</td></tr><tr><td>Paralelogramo</td><td>base × altura</td></tr><tr><td>Trapézio</td><td>(base maior + base menor) × altura ÷ 2</td></tr><tr><td>Losango</td><td>diagonal maior × diagonal menor ÷ 2</td></tr></tbody></table><div class=\"callout\"><b>Altura</b> é sempre perpendicular à base. Lado inclinado não é altura.</div>",
+     "pontos": [
+      "Triângulo, trapézio e losango: <b>÷ 2</b>",
+      "Trapézio: (B + b) × h ÷ 2; losango: D × d ÷ 2",
+      "Base 10, altura 6: <b>30 m²</b>, não 60",
+      "Altura é perpendicular à base; lado inclinado não é"
+     ]
     },
     {
-      "id": "m11-q2",
-      "sub": "Pitágoras: deslocamento",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "Um fiscal da Prefeitura de Guaratinguetá caminhou 4 minutos para o sul, a 1,5 m/s, e depois mais 150 m para o oeste, em linha reta. Ao final, a distância em linha reta entre ele e o ponto de partida era de",
-      "alternativas": [
-        "210 m.",
-        "360 m.",
-        "420 m.",
-        "390 m.",
-        "510 m."
-      ],
-      "correta": 3,
-      "explicacao": "1) Trecho sul: 4 min = 240 s; 240 × 1,5 = 360 m.<br>2) Sul e oeste são perpendiculares: os trechos de 360 m e 150 m são catetos, e a distância ao ponto de partida é a hipotenusa.<br>3) Divida pelo fator comum 30: 360 → 12 e 150 → 5. Terno 5-12-13 → 13 × 30 = 390 m.<br>Conferência: 360² + 150² = 129.600 + 22.500 = 152.100 = 390².<br>Distratores: 510 m é a soma dos trechos (o caminho percorrido, não a distância em linha reta); 210 m é a diferença; 360 m é só o primeiro trecho (parar no valor intermediário); 420 m é um vizinho do resultado, para quem estima sem fechar a conta."
+     "t": "exemplo",
+     "titulo": "Trapézio: o lado inclinado",
+     "enunciado": "Um terreno tem a forma de trapézio retângulo, com bases de 10 m e 25 m e altura de 8 m (figura fora de escala). Quantos metros de muro são necessários para cercar todo o terreno?<svg viewBox=\"0 0 320 140\"><polygon points=\"60,25 140,25 260,105 60,105\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"140\" y1=\"25\" x2=\"140\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><text x=\"100\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">10 m</text><text x=\"160\" y=\"124\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">25 m</text><text x=\"52\" y=\"70\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">8 m</text><text x=\"212\" y=\"58\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">?</text></svg>",
+     "passos": [
+      "Falta o lado inclinado. Trace a altura a partir da ponta da base menor: aparece um <b>triângulo retângulo</b>.",
+      "Um cateto é a diferença das bases: 25 − 10 = <b>15 m</b>.",
+      "O outro cateto é a altura: <b>8 m</b>.",
+      "Terno 8-15-17: o lado inclinado mede <b>17 m</b>.",
+      "Perímetro: 10 + 25 + 8 + 17 = <b>60</b>."
+     ],
+     "resposta": "<b>60 m</b>. Quem usa a diferença das bases (15 m) como se fosse o lado inclinado chega a 58 m, a alternativa vizinha. O lado inclinado é sempre maior que a altura e maior que a diferença das bases."
     },
     {
-      "id": "m11-q3",
-      "sub": "Pitágoras: diagonal do retângulo",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "Um terreno retangular de 80 m por 30 m foi dividido ao meio por uma cerca paralela ao lado de 30 m. Depois, uma das metades foi dividida por outra cerca, colocada ao longo de sua diagonal, formando dois canteiros triangulares. O perímetro de cada canteiro triangular é",
-      "alternativas": [
-        "50 m.",
-        "120 m.",
-        "70 m.",
-        "140 m.",
-        "240 m."
-      ],
-      "correta": 1,
-      "explicacao": "1) A cerca paralela ao lado de 30 m corta o lado de 80 m ao meio: cada metade mede 40 m × 30 m.<br>2) A diagonal da metade é a hipotenusa de catetos 40 e 30. Divida por 10: 4 e 3 → terno 3-4-5 → 5 × 10 = 50 m.<br>3) Cada canteiro triangular tem lados 40, 30 e 50: perímetro = 40 + 30 + 50 = 120 m.<br>Distratores: 50 m é só a diagonal (parou no passo intermediário); 70 m soma apenas os dois catetos; 140 m é o perímetro da metade retangular, 2 × (40 + 30); 240 m soma os perímetros dos dois canteiros."
+     "t": "quiz",
+     "pergunta": "Um canteiro em forma de trapézio tem bases de 8 m e 12 m e altura de 5 m. Qual é a área do canteiro?",
+     "alternativas": [
+      "40 m²",
+      "50 m²",
+      "100 m²",
+      "480 m²"
+     ],
+     "correta": 1,
+     "explicacao": "Some as bases: 8 + 12 = 20. Multiplique pela altura: 20 × 5 = 100. Divida por 2: 50 m². Quem marca 100 esqueceu o ÷ 2; 40 usou só a base menor (8 × 5); 480 multiplicou os três números."
     },
     {
-      "id": "m11-q4",
-      "sub": "Pitágoras: área do triângulo retângulo",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "Uma praça tem a forma de um triângulo retângulo. Seu maior lado mede 65 m e um dos lados que formam o ângulo reto mede 25 m. A área dessa praça é de",
-      "alternativas": [
-        "750 m².",
-        "812,5 m².",
-        "1.500 m².",
-        "1.625 m².",
-        "1.950 m²."
-      ],
-      "correta": 0,
-      "explicacao": "O maior lado do triângulo retângulo é a hipotenusa (65 m); o lado de 25 m é um cateto.<br>1) Outro cateto: divida por 5 → 13 e 5 → terno 5-12-13 → 12 × 5 = 60 m. Conferência: 65² − 25² = 4.225 − 625 = 3.600 = 60².<br>2) Área do triângulo retângulo = cateto × cateto ÷ 2 = 25 × 60 ÷ 2 = 750 m².<br>Distratores: 1.500 m² esquece o ÷ 2; 812,5 m² usa a hipotenusa como se fosse cateto (25 × 65 ÷ 2); 1.625 m² faz o mesmo e ainda esquece o ÷ 2; 1.950 m² multiplica o cateto de 60 pela hipotenusa e divide por 2. A hipotenusa nunca entra na conta da área."
+     "t": "conceito",
+     "titulo": "Terreno em L: complete ou corte",
+     "html": "<p>Figura composta não tem fórmula própria. Dois caminhos:</p><svg viewBox=\"0 0 320 160\"><polygon points=\"40,135 240,135 240,65 160,65 160,15 40,15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"160\" y1=\"15\" x2=\"240\" y2=\"15\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"240\" y1=\"15\" x2=\"240\" y2=\"65\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"140\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">20 m</text><text x=\"32\" y=\"80\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">12 m</text><text x=\"200\" y=\"32\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">8 m</text><text x=\"246\" y=\"44\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">5 m</text></svg><ul><li><b>Completar:</b> retângulo cheio menos o canto que falta.</li><li><b>Cortar:</b> dividir em retângulos e somar.</li></ul><p>No desenho: 20 × 12 = 240; o canto mede 8 × 5 = 40. Área = 240 − 40 = <b>200 m²</b>.</p><div class=\"callout\">Medida que não está escrita sai por subtração: 20 − 8 = 12 m e 12 − 5 = 7 m.</div>",
+     "pontos": [
+      "Terreno em L: retângulo cheio <b>−</b> canto, ou corte e some",
+      "20 × 12 − 8 × 5 = 240 − 40 = <b>200 m²</b>",
+      "Medida não escrita sai por subtração"
+     ]
     },
     {
-      "id": "m11-q5",
-      "sub": "ternos pitagóricos: 8-15-17",
-      "dif": 1,
-      "calc": "mental",
-      "enunciado": "Um portão de madeira retangular tem 1,5 m de largura e 0,8 m de altura. Para reforçá-lo, será pregada uma travessa ligando dois cantos opostos, ao longo da diagonal. O comprimento dessa travessa é",
-      "alternativas": [
-        "1,6 m.",
-        "1,7 m.",
-        "1,9 m.",
-        "2,3 m.",
-        "0,7 m."
-      ],
-      "correta": 1,
-      "explicacao": "A diagonal do retângulo é a hipotenusa de um triângulo retângulo cujos catetos são a largura e a altura.<br>1) Passe para decímetros para enxergar o terno: 15 dm e 8 dm.<br>2) Terno 8-15-17 → diagonal de 17 dm = 1,7 m.<br>3) Conferência: 1,5² + 0,8² = 2,25 + 0,64 = 2,89 = 1,7².<br>Distratores: 2,3 m soma largura e altura (a travessa seria o caminho pelas bordas, não a diagonal); 0,7 m é a diferença; 1,6 m e 1,9 m são vizinhos para quem só estima. Lembre que a diagonal é sempre maior que o maior lado (1,5) e menor que a soma dos dois (2,3)."
+     "t": "exemplo",
+     "titulo": "Terreno poligonal e preço por m²",
+     "enunciado": "Um terreno é formado por um retângulo de 20 m por 10 m e, encostado no lado de 10 m, um triângulo retângulo de catetos 10 m e 6 m (figura fora de escala). O metro quadrado custa R$ 500,00. Qual é o preço do terreno?<svg viewBox=\"0 0 320 140\"><polygon points=\"40,25 200,25 248,105 40,105\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"200\" y1=\"25\" x2=\"200\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><text x=\"120\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">20 m</text><text x=\"32\" y=\"70\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">10 m</text><text x=\"224\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">6 m</text><text x=\"120\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">20 m</text></svg>",
+     "passos": [
+      "Corte a figura em duas conhecidas: um retângulo e um triângulo retângulo.",
+      "Retângulo: 20 × 10 = <b>200 m²</b>.",
+      "Triângulo: os catetos são a base e a altura. 10 × 6 ÷ 2 = <b>30 m²</b>.",
+      "Some as áreas: 200 + 30 = <b>230 m²</b>.",
+      "Preço: 230 × 500. Multiplicar por 500 é multiplicar por 1.000 e dividir por 2: 230.000 ÷ 2 = <b>115.000</b>."
+     ],
+     "resposta": "<b>R$ 115.000,00</b>. Checagem: a figura inteira é um trapézio de bases 20 m e 26 m e altura 10 m: (20 + 26) × 10 ÷ 2 = 230 m². Sem o ÷ 2 no triângulo, a área viraria 260 m²."
     },
     {
-      "id": "m11-q6",
-      "sub": "diagonal do quadrado",
-      "dif": 1,
-      "calc": "mental",
-      "enunciado": "Um eletricista vai passar um cabo em linha reta ligando dois cantos opostos de uma sala quadrada de 6 m de lado. Usando √2 ≈ 1,41, o comprimento aproximado desse cabo é",
-      "alternativas": [
-        "4,23 m.",
-        "7,41 m.",
-        "8,46 m.",
-        "12,00 m.",
-        "16,92 m."
-      ],
-      "correta": 2,
-      "explicacao": "A diagonal do quadrado divide-o em dois triângulos retângulos isósceles de catetos iguais ao lado.<br>1) Pitágoras: d² = 6² + 6² = 2 × 36 → d = 6 × √2.<br>2) Com √2 ≈ 1,41: d ≈ 6 × 1,41 = 8,46 m.<br>Regra para decorar: diagonal do quadrado = lado × √2.<br>Distratores: 12,00 m soma dois lados (caminho pelas paredes); 7,41 m soma lado e √2 em vez de multiplicar; 4,23 m divide o resultado por 2 (metade da diagonal); 16,92 m multiplica por 2 a mais, como se o lado fosse 12 m."
+     "t": "conceito",
+     "titulo": "Círculo: do contorno para a área",
+     "html": "<svg viewBox=\"0 0 320 150\"><circle cx=\"160\" cy=\"75\" r=\"60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"160\" y1=\"75\" x2=\"220\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"75\" r=\"3\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"190\" y=\"68\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">r</text><text x=\"160\" y=\"148\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">diâmetro = 2 × r</text></svg><div class=\"formula\">comprimento: C = 2 × π × r</div><div class=\"formula\">área: A = π × r²</div><p>O enunciado diz qual π usar (3 ou 3,14). A banca costuma dar o contorno e pedir a área. Caminho: <b>C → r → A</b>.</p><p>Com C = 31,4 m e π = 3,14:</p><ul><li>2 × r = 31,4 ÷ 3,14 = 10, então r = 5 m;</li><li>A = 3,14 × 5² = 3,14 × 25 = <b>78,5 m²</b>.</li></ul>",
+     "pontos": [
+      "C = 2 × π × r; A = π × r²",
+      "Dado o contorno: <b>C → r → A</b>",
+      "C = 31,4 e π = 3,14: r = 5 m, A = <b>78,5 m²</b>",
+      "Use o π do enunciado (3 ou 3,14)"
+     ]
     },
     {
-      "id": "m11-q7",
-      "sub": "Pitágoras: distância entre pontos",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "Num mapa com sistema de coordenadas em que cada unidade corresponde a 100 m, uma escola está no ponto (2, 3) e uma unidade de saúde está no ponto (14, 8). A distância em linha reta entre elas é de",
-      "alternativas": [
-        "700 m.",
-        "1.200 m.",
-        "1.700 m.",
-        "16.900 m.",
-        "1.300 m."
-      ],
-      "correta": 4,
-      "explicacao": "A distância entre dois pontos é a hipotenusa de um triângulo retângulo cujos catetos são as diferenças das coordenadas.<br>1) Diferença horizontal: 14 − 2 = 12 unidades. Diferença vertical: 8 − 3 = 5 unidades.<br>2) Terno 5-12-13 → distância de 13 unidades.<br>3) Converter: 13 × 100 m = 1.300 m.<br>Distratores: 1.700 m soma as diferenças (12 + 5), que seria o trajeto andando pelas ruas da malha; 700 m é a diferença 12 − 5; 1.200 m considera só o deslocamento horizontal; 16.900 m esquece de extrair a raiz (12² + 5² = 169) e multiplica 169 por 100."
+     "t": "quiz",
+     "pergunta": "Uma praça circular tem 20 m de diâmetro. Usando π = 3,14, a área da praça é igual a",
+     "alternativas": [
+      "62,8 m²",
+      "314 m²",
+      "628 m²",
+      "1.256 m²"
+     ],
+     "correta": 1,
+     "explicacao": "O raio é metade do diâmetro: 10 m. Área = 3,14 × 10² = 3,14 × 100 = 314 m². Quem marca 1.256 usou o diâmetro como raio (3,14 × 400); 62,8 é o número do comprimento da circunferência (3,14 × 20); 628 é o dobro da área."
     },
     {
-      "id": "m11-q8",
-      "sub": "Tales: paralelas e transversais",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "Três ruas paralelas cortam duas avenidas. Na primeira avenida, os trechos entre as ruas medem 45 m e 30 m. Na segunda avenida, o trecho entre a primeira e a terceira rua mede 100 m. Nessa segunda avenida, o trecho correspondente ao de 45 m mede",
-      "alternativas": [
-        "60 m.",
-        "40 m.",
-        "55 m.",
-        "67,5 m.",
-        "70 m."
-      ],
-      "correta": 0,
-      "explicacao": "Teorema de Tales: um feixe de paralelas determina segmentos proporcionais sobre as transversais, e a proporção vale também com o total.<br>1) Total na primeira avenida: 45 + 30 = 75 m.<br>2) Trecho/total é igual nas duas: 45/75 = x/100.<br>3) Simplifique: 45/75 = 3/5 → x = 3/5 × 100 = 60 m. (O outro trecho mede 40 m, e 40/30 = 60/45 confirma.)<br>Distratores: 40 m é o trecho correspondente ao de 30 m (pareamento trocado); 55 m e 70 m vêm de subtrair (100 − 45 e 100 − 30) em vez de manter a razão; 67,5 m usa a razão invertida 45/30 sobre o próprio 45."
-    },
-    {
-      "id": "m11-q9",
-      "sub": "Tales: sombra e altura",
-      "dif": 1,
-      "calc": "mental",
-      "enunciado": "No mesmo instante de uma manhã ensolarada, a caixa-d'água de um bairro projeta no chão uma sombra de 12 m, e uma estaca vertical de 1,5 m projeta uma sombra de 0,6 m. A altura da caixa-d'água é de",
-      "alternativas": [
-        "4,8 m.",
-        "12,9 m.",
-        "18 m.",
-        "30 m.",
-        "13,5 m."
-      ],
-      "correta": 3,
-      "explicacao": "Como os raios de sol são paralelos, objeto e sombra formam triângulos semelhantes: altura ÷ sombra é a mesma para a estaca e para a caixa-d'água.<br>1) Estaca: 1,5 ÷ 0,6 = 2,5 (a altura é 2,5 vezes a sombra).<br>2) Caixa-d'água: 12 × 2,5 = 30 m.<br>Distratores: 4,8 m inverte a razão (12 × 0,6 ÷ 1,5); 12,9 m soma à sombra a diferença 1,5 − 0,6, raciocínio aditivo em vez de proporcional; 18 m multiplica a sombra pela altura da estaca; 13,5 m apenas soma 12 + 1,5."
-    },
-    {
-      "id": "m11-q10",
-      "sub": "Tales no triângulo",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "Num terreno triangular ABC, uma cerca reta paralela ao lado BC corta o lado AB no ponto D e o lado AC no ponto E. Sabe-se que AD = 24 m, DB = 16 m e AE = 30 m. A medida do lado AC é",
-      "alternativas": [
-        "20 m.",
-        "46 m.",
-        "54 m.",
-        "70 m.",
-        "50 m."
-      ],
-      "correta": 4,
-      "explicacao": "Uma reta paralela a um lado do triângulo divide os outros dois lados na mesma razão (Tales no triângulo).<br>1) AD/DB = AE/EC → 24/16 = 30/EC.<br>2) 24/16 = 3/2, então EC = 30 × 2/3 = 20 m.<br>3) Pergunta-se o lado inteiro: AC = AE + EC = 30 + 20 = 50 m.<br>Distratores: 20 m é só o trecho EC (parou no valor intermediário); 46 m soma AE com DB, misturando lados; 54 m soma AE com AD; 70 m soma AE ao lado AB inteiro (40 m)."
-    },
-    {
-      "id": "m11-q11",
-      "sub": "semelhança: razão entre áreas",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "Para pintar um painel retangular, gastam-se 4,0 L de tinta. Será feito um novo painel, semelhante ao primeiro, com cada lado 1,5 vez maior. Mantida a mesma espessura de pintura, a quantidade de tinta necessária para o novo painel será de",
-      "alternativas": [
-        "6,0 L.",
-        "8,0 L.",
-        "9,0 L.",
-        "12,0 L.",
-        "13,5 L."
-      ],
-      "correta": 2,
-      "explicacao": "A tinta é proporcional à área. Em figuras semelhantes, se os lados são multiplicados por k, a área fica multiplicada por k².<br>1) k = 1,5 → k² = 2,25.<br>2) Tinta: 4,0 × 2,25 = 9,0 L.<br>Conferência com números: um painel 2 m × 1 m (2 m²) vira 3 m × 1,5 m (4,5 m²), e 4,5 ÷ 2 = 2,25.<br>Distratores: 6,0 L multiplica só por 1,5 (tratou a área como o lado); 8,0 L dobra a quantidade; 12,0 L multiplica por 3, somando 1,5 + 1,5 em vez de multiplicar; 13,5 L usa 1,5³, que vale para volume, não para área."
-    },
-    {
-      "id": "m11-q12",
-      "sub": "ângulos complementares e suplementares",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "Na planta de uma obra, o suplemento de um ângulo é igual ao triplo do complemento desse mesmo ângulo. A medida desse ângulo é",
-      "alternativas": [
-        "30°.",
-        "45°.",
-        "22,5°.",
-        "60°.",
-        "67,5°."
-      ],
-      "correta": 1,
-      "explicacao": "Complemento é o que falta para 90°; suplemento é o que falta para 180°.<br>1) Ângulo x: complemento = 90° − x; suplemento = 180° − x.<br>2) Equação: 180 − x = 3 × (90 − x) → 180 − x = 270 − 3x → 2x = 90 → x = 45°.<br>3) Conferência: suplemento 135°, complemento 45°, e 135 = 3 × 45.<br>Teste dos distratores: com 30° o suplemento (150°) é 2,5 vezes o complemento (60°); com 60°, 4 vezes (120° e 30°); com 67,5°, 5 vezes; com 22,5°, cerca de 2,3 vezes. Errar a ordem (achar que o complemento é o triplo do suplemento) leva a contas sem solução entre as opções; confundir os nomes é o erro mais comum."
-    },
-    {
-      "id": "m11-q13",
-      "sub": "paralelas cortadas por transversal",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "Duas ruas paralelas são cortadas por uma avenida. Dois ângulos colaterais internos formados nesse cruzamento medem 3x + 20° e 2x + 10°. O ângulo agudo formado entre a avenida e cada rua mede",
-      "alternativas": [
-        "70°.",
-        "30°.",
-        "60°.",
-        "90°.",
-        "110°."
-      ],
-      "correta": 0,
-      "explicacao": "Com duas paralelas cortadas por uma transversal, ângulos colaterais internos são suplementares (somam 180°); alternos e correspondentes são iguais.<br>1) (3x + 20) + (2x + 10) = 180 → 5x + 30 = 180 → x = 30.<br>2) Os ângulos medem 3 × 30 + 20 = 110° e 2 × 30 + 10 = 70°.<br>3) O agudo é o de 70°.<br>Distratores: 30° é o valor de x, não do ângulo (parar no intermediário); 110° é o ângulo obtuso; 90° supõe cruzamento perpendicular; 60° divide 180° por 3 sem usar as expressões. Igualar as duas expressões (como se fossem alternos) daria x negativo, sinal de que a relação usada está errada."
-    },
-    {
-      "id": "m11-q14",
-      "sub": "ângulos de polígonos regulares justapostos",
-      "dif": 3,
-      "calc": "mental",
-      "enunciado": "Num piso, três peças se encontram num mesmo vértice sem sobrepor nem deixar vão: um octógono regular, um quadrado e uma peça triangular isósceles, cujo ângulo diferente é o que toca esse vértice. Cada um dos dois ângulos iguais da peça triangular mede",
-      "alternativas": [
-        "45°.",
-        "30°.",
-        "67,5°.",
-        "22,5°.",
-        "135°."
-      ],
-      "correta": 3,
-      "explicacao": "Ao redor de um ponto, os ângulos somam 360°.<br>1) Ângulo interno do octógono regular: (8 − 2) × 180° ÷ 8 = 1.080° ÷ 8 = 135°. Quadrado: 90°.<br>2) Ângulo da peça triangular no vértice: 360 − 135 − 90 = 135°.<br>3) Triângulo isósceles: os outros dois ângulos são iguais e somam 180 − 135 = 45°, então cada um mede 22,5°.<br>Distratores: 135° é o ângulo diferente, não os iguais; 45° é a soma dos dois iguais, sem dividir por 2; 67,5° aparece quando se usa 45° (o ângulo externo do octógono, 360° ÷ 8) como se fosse o ângulo diferente: (180 − 45) ÷ 2; 30° supõe, sem base, metade de um ângulo de triângulo equilátero."
-    },
-    {
-      "id": "m11-q15",
-      "sub": "soma dos ângulos internos do polígono",
-      "dif": 1,
-      "calc": "mental",
-      "enunciado": "Um terreno tem a forma de um pentágono convexo. Quatro de seus ângulos internos medem 100°, 110°, 120° e 95°. O quinto ângulo interno mede",
-      "alternativas": [
-        "108°.",
-        "105°.",
-        "125°.",
-        "295°.",
-        "115°."
-      ],
-      "correta": 4,
-      "explicacao": "Soma dos ângulos internos de um polígono convexo de n lados: (n − 2) × 180°. A partir de um vértice, o polígono se divide em n − 2 triângulos.<br>1) Pentágono: (5 − 2) × 180° = 540°.<br>2) Soma dos quatro conhecidos: 100 + 110 + 120 + 95 = 425°.<br>3) Quinto ângulo: 540 − 425 = 115°.<br>Distratores: 108° é o ângulo do pentágono regular, mas este terreno não é regular; 295° usa a soma do hexágono (720°) e nem poderia ser ângulo de polígono convexo; 105° e 125° vêm de erros na soma dos quatro ângulos (435° e 415°)."
-    },
-    {
-      "id": "m11-q16",
-      "sub": "quadrados de área dada e Pitágoras",
-      "dif": 3,
-      "calc": "mental",
-      "enunciado": "Numa praça, dois canteiros quadrados, de áreas 100 m² e 900 m², estão encostados lado a lado sobre a mesma calçada reta. Uma mangueira esticada vai do canto do canteiro menor que fica na calçada, na ponta oposta ao maior, até o canto de cima do canteiro maior, na ponta oposta ao menor. O comprimento da mangueira é",
-      "alternativas": [
-        "31,6 m.",
-        "40 m.",
-        "50 m.",
-        "70 m.",
-        "42,3 m."
-      ],
-      "correta": 2,
-      "explicacao": "1) Lado de cada quadrado = raiz da área: √100 = 10 m e √900 = 30 m.<br>2) A mangueira é a hipotenusa de um triângulo retângulo. Cateto horizontal (ao longo da calçada): 10 + 30 = 40 m. Cateto vertical: o lado do quadrado maior, 30 m.<br>3) Divida por 10: 4 e 3 → terno 3-4-5 → 50 m.<br>Conferência: 40² + 30² = 1.600 + 900 = 2.500 = 50².<br>Distratores: 31,6 m vem de somar as áreas (1.000) e tirar a raiz, misturando área com lado; 40 m é só o cateto horizontal; 70 m soma os catetos (o caminho pela calçada e pelo lado do canteiro); 42,3 m é a diagonal só do quadrado maior (30 × 1,41)."
-    },
-    {
-      "id": "m11-q17",
-      "sub": "retângulo: perímetro, diagonal e área",
-      "dif": 3,
-      "calc": "papel",
-      "enunciado": "Um lote retangular tem perímetro de 46 m, e a distância entre dois de seus cantos opostos é de 17 m. A área desse lote é",
-      "alternativas": [
-        "60 m².",
-        "132,25 m².",
-        "240 m².",
-        "120 m².",
-        "391 m²."
-      ],
-      "correta": 3,
-      "explicacao": "1) Semiperímetro: c + l = 46 ÷ 2 = 23 m.<br>2) A distância entre cantos opostos é a diagonal: c² + l² = 17² = 289.<br>3) Procure dois números de soma 23 que formem terno com 17: 8 e 15 (terno 8-15-17). Conferência: 64 + 225 = 289.<br>4) Área = 8 × 15 = 120 m².<br>Caminho algébrico: (c + l)² = c² + l² + 2cl → 529 = 289 + 2cl → 2cl = 240 → cl = 120.<br>Distratores: 240 m² é 2cl, esquecendo de dividir por 2; 60 m² divide a área por 2 como se fosse triângulo; 132,25 m² supõe um quadrado de lado 11,5 (metade de 23), ignorando a diagonal; 391 m² multiplica o semiperímetro pela diagonal (23 × 17)."
-    },
-    {
-      "id": "m11-q18",
-      "sub": "dois retângulos de mesma largura",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "Dois lotes retangulares têm a mesma frente, de 12 m. O perímetro do lote maior excede o do lote menor em 18 m. A área do lote maior excede a do lote menor em",
-      "alternativas": [
-        "54 m².",
-        "108 m².",
-        "162 m².",
-        "216 m².",
-        "324 m²."
-      ],
-      "correta": 1,
-      "explicacao": "1) No perímetro, cada comprimento é contado duas vezes: 2 × (12 + c). Como as frentes são iguais, a diferença de perímetros vem só dos comprimentos: 2 × (diferença de comprimentos) = 18 → diferença de comprimentos = 9 m.<br>2) As duas áreas têm a mesma frente, então a diferença de áreas é a faixa extra de 12 m × 9 m = 108 m².<br>Exemplo: lotes 12 × 20 (perímetro 64, área 240) e 12 × 29 (perímetro 82, área 348): 82 − 64 = 18 e 348 − 240 = 108.<br>Distratores: 216 m² usa 18 como diferença de comprimentos (esquece que o perímetro conta cada lado duas vezes); 54 m² divide 18 por 4; 162 m² multiplica 18 por 9; 324 m² multiplica 18 por 18."
-    },
-    {
-      "id": "m11-q19",
-      "sub": "retângulo: área → dimensões → perímetro",
-      "dif": 3,
-      "calc": "papel",
-      "enunciado": "Uma sala retangular tem área de 84 m², e seu comprimento é 5 m maior que sua largura. Será instalado rodapé em todo o contorno, exceto no vão de 1 m da porta, ao custo de R$ 12,00 por metro. O gasto com rodapé será de",
-      "alternativas": [
-        "R$ 444,00.",
-        "R$ 228,00.",
-        "R$ 456,00.",
-        "R$ 468,00.",
-        "R$ 1.008,00."
-      ],
-      "correta": 0,
-      "explicacao": "1) Procure dois fatores de 84 com diferença 5: 7 × 12 (12 − 7 = 5). Largura 7 m, comprimento 12 m.<br>2) Perímetro: 2 × (7 + 12) = 38 m.<br>3) Desconta a porta: 38 − 1 = 37 m de rodapé.<br>4) Custo: 37 × 12 = R$ 444,00.<br>Distratores: R$ 456,00 esquece de descontar a porta (38 × 12); R$ 228,00 usa o semiperímetro (19 × 12), esquecendo que o perímetro tem dois comprimentos e duas larguras; R$ 468,00 escolhe o par errado de fatores, 6 × 14 (diferença 8), que dá perímetro 40 e 39 m de rodapé; R$ 1.008,00 multiplica a área pelo preço, confundindo rodapé (contorno, em metros) com piso (superfície, em m²)."
-    },
-    {
-      "id": "m11-q20",
-      "sub": "classificação de triângulos e área",
-      "dif": 3,
-      "calc": "papel",
-      "enunciado": "Um terreno triangular tem lados de 20 m, 21 m e 29 m. A área desse terreno é",
-      "alternativas": [
-        "290 m².",
-        "304,5 m².",
-        "420 m².",
-        "609 m².",
-        "210 m²."
-      ],
-      "correta": 4,
-      "explicacao": "O primeiro passo é classificar o triângulo. Se o quadrado do maior lado for igual à soma dos quadrados dos outros dois, o triângulo é retângulo (recíproca de Pitágoras).<br>1) 20² + 21² = 400 + 441 = 841 e 29² = 841. Logo o triângulo é retângulo, com catetos 20 e 21 e hipotenusa 29 (terno 20-21-29).<br>2) Área = cateto × cateto ÷ 2 = 20 × 21 ÷ 2 = 210 m².<br>Distratores: 420 m² esquece o ÷ 2; 290 m² e 304,5 m² usam a hipotenusa como se fosse um dos lados do ângulo reto (20 × 29 ÷ 2 e 21 × 29 ÷ 2); 609 m² multiplica 21 por 29 sem dividir. Quem não percebe que o triângulo é retângulo não tem altura para usar e acaba multiplicando dois lados quaisquer."
-    },
-    {
-      "id": "m11-q21",
-      "sub": "Tales: paralelas e transversais",
-      "dif": 1,
-      "calc": "mental",
-      "enunciado": "Na fiscalização de uma obra de pavimentação, um engenheiro observa que três ruas paralelas cortam duas avenidas. Na Avenida 1, os trechos entre a primeira e a segunda rua e entre a segunda e a terceira medem 20 m e 30 m. Na Avenida 2, o trecho entre a primeira e a segunda rua mede 36 m. O trecho da Avenida 2 entre a segunda e a terceira rua mede",
-      "alternativas": [
-        "24 m",
-        "26 m",
-        "46 m",
-        "50 m",
-        "54 m"
-      ],
-      "correta": 4,
-      "explicacao": "Pelo teorema de Tales, retas paralelas cortadas por duas transversais determinam segmentos proporcionais.<br>1) Pareie os trechos que ficam entre as mesmas ruas: 20 (Avenida 1) corresponde a 36 (Avenida 2); 30 (Avenida 1) corresponde a x.<br>2) Monte a proporção: 20/30 = 36/x.<br>3) A razão 20/30 = 2/3, então x = 36 × 3/2 = 54 m.<br>Checagem: na Avenida 2 tudo é 1,8 vez a Avenida 1 (36 ÷ 20 = 1,8; 30 × 1,8 = 54).<br>Erros que levam aos distratores: 24 m sai de inverter a razão (36 × 2/3); 46 m sai de somar a diferença (36 + 10), pensando que a proporção é aditiva; 26 m sai de subtrair a diferença (36 − 10); 50 m é a soma dos trechos da Avenida 1, que não foi pedida."
-    },
-    {
-      "id": "m11-q22",
-      "sub": "Tales: sombra e altura",
-      "dif": 1,
-      "calc": "mental",
-      "enunciado": "Às 9 h, um fiscal da prefeitura verifica que uma baliza vertical de 3 m projeta no chão uma sombra de 2 m. No mesmo instante, a sombra da torre da caixa-d'água do bairro mede 12 m. A altura da torre é",
-      "alternativas": [
-        "6 m",
-        "8 m",
-        "13 m",
-        "15 m",
-        "18 m"
-      ],
-      "correta": 4,
-      "explicacao": "No mesmo instante, os raios do sol são paralelos; por isso, a baliza com sua sombra e a torre com sua sombra formam triângulos semelhantes, e a razão altura ÷ sombra é a mesma.<br>1) Razão da baliza: 3 ÷ 2 = 1,5 (cada metro de sombra corresponde a 1,5 m de altura).<br>2) Torre: 12 × 1,5 = 18 m.<br>Checagem: 18 ÷ 12 = 1,5, igual a 3 ÷ 2.<br>Distratores: 8 m vem de inverter a razão (12 × 2/3), o erro mais comum; 13 m e 15 m vêm de somar diferenças (12 + 1, que é a diferença entre 3 e 2, ou 12 + 3, a altura da baliza), tratando a semelhança como soma; 6 m vem de dividir a sombra por 2, a sombra da baliza."
-    },
-    {
-      "id": "m11-q23",
-      "sub": "Tales: base paralela (semelhança)",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "Um terreno municipal tem a forma do triângulo ABC, com lado BC = 30 m. Um muro reto, paralelo a BC, liga o ponto D, sobre AB, ao ponto E, sobre AC. Sabe-se que AD = 12 m e DB = 8 m. O comprimento do muro DE é",
-      "alternativas": [
-        "12 m",
-        "15 m",
-        "18 m",
-        "20 m",
-        "45 m"
-      ],
-      "correta": 2,
-      "explicacao": "Como DE é paralelo a BC, os triângulos ADE e ABC são semelhantes (ângulo A comum e ângulos correspondentes iguais). Para a base paralela, a razão é parte sobre lado inteiro, não parte sobre parte.<br>1) Lado inteiro: AB = AD + DB = 12 + 8 = 20 m.<br>2) Razão de semelhança: AD/AB = 12/20 = 3/5.<br>3) DE = BC × 3/5 = 30 × 3/5 = 18 m.<br>Checagem: DE é menor que BC, como deve ser, porque o muro fica mais perto do vértice A.<br>Distratores: 45 m usa AD/DB = 12/8 (30 × 3/2), razão que só vale para os trechos dos lados, e dá um muro maior que BC; 20 m usa DB/AD (30 × 8/12); 12 m usa DB/AB (30 × 8/20); 15 m supõe que D é o ponto médio de AB."
-    },
-    {
-      "id": "m11-q24",
-      "sub": "semelhança: razão de áreas",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "Dois canteiros triangulares de uma praça são semelhantes. O lado de 4 m do canteiro menor corresponde ao lado de 6 m do maior. Se o canteiro menor recebeu 12 m² de grama, a área de grama necessária para o canteiro maior é",
-      "alternativas": [
-        "8 m²",
-        "14 m²",
-        "18 m²",
-        "27 m²",
-        "40,5 m²"
-      ],
-      "correta": 3,
-      "explicacao": "Em figuras semelhantes, os comprimentos mudam pela razão k e as áreas pela razão k².<br>1) Razão de semelhança: k = 6 ÷ 4 = 1,5.<br>2) Razão das áreas: k² = 1,5 × 1,5 = 2,25.<br>3) Área do maior: 12 × 2,25 = 27 m².<br>Atalho: 2,25 = 9/4, e 12 × 9/4 = 27.<br>Distratores: 18 m² vem de usar a razão linear (12 × 1,5), o erro mais cobrado; 14 m² vem de somar a diferença dos lados (12 + 2); 8 m² vem de inverter a razão (12 ÷ 1,5); 40,5 m² vem de elevar k ao cubo (razão de volumes, não de áreas)."
-    },
-    {
-      "id": "m11-q25",
-      "sub": "ângulos: paralelas e transversal",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "Duas ruas paralelas são cortadas por uma avenida transversal. Dois ângulos alternos internos formados nesse cruzamento medem 3x − 20° e x + 40°. Cada um desses ângulos mede",
-      "alternativas": [
-        "30°",
-        "70°",
-        "80°",
-        "100°",
-        "110°"
-      ],
-      "correta": 1,
-      "explicacao": "Quando duas paralelas são cortadas por uma transversal, os ângulos alternos internos são iguais (os colaterais é que somam 180°).<br>1) Equação: 3x − 20 = x + 40 → 2x = 60 → x = 30.<br>2) Ângulos: 3 × 30 − 20 = 70° e 30 + 40 = 70°.<br>Checagem: as duas expressões dão o mesmo valor, como deve ser.<br>Distratores: 30° é o valor de x, e não do ângulo (parou no intermediário); 110° é o suplemento, o ângulo obtuso do cruzamento; 80° e 100° saem de somar as expressões a 180° como se fossem colaterais (4x + 20 = 180 → x = 40, ângulos de 80° e 100°), regra errada para alternos."
-    },
-    {
-      "id": "m11-q26",
-      "sub": "soma dos ângulos internos do polígono",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "O terreno de uma creche municipal tem a forma de um pentágono convexo, não regular. Quatro de seus ângulos internos medem 90°, 105°, 115° e 130°. O quinto ângulo interno mede",
-      "alternativas": [
-        "72°",
-        "90°",
-        "100°",
-        "108°",
-        "110°"
-      ],
-      "correta": 2,
-      "explicacao": "A soma dos ângulos internos de um polígono convexo de n lados é (n − 2) × 180°.<br>1) Pentágono: n = 5 → (5 − 2) × 180 = 540°.<br>2) Soma dos quatro ângulos conhecidos: 90 + 105 + 115 + 130 = 440°.<br>3) Quinto ângulo: 540 − 440 = 100°.<br>Distratores: 108° é o ângulo interno do pentágono regular (540 ÷ 5), mas o enunciado avisa que o polígono não é regular; 72° é o ângulo externo do pentágono regular (360 ÷ 5); 90° e 110° vêm de errar a soma dos quatro ângulos por 10° (somar 450° ou 430°). Dica: some de dois em dois (90 + 130 = 220; 105 + 115 = 220; 220 + 220 = 440)."
-    },
-    {
-      "id": "m11-q27",
-      "sub": "ângulos de polígonos regulares",
-      "dif": 3,
-      "calc": "mental",
-      "enunciado": "No calçamento de uma praça, em torno de um mesmo ponto, encaixam-se sem sobra e sem sobreposição três peças: um hexágono regular, um quadrado e um polígono regular P. O número de lados de P é",
-      "alternativas": [
-        "12",
-        "10",
-        "8",
-        "6",
-        "5"
-      ],
-      "correta": 0,
-      "explicacao": "Peças que se encaixam em volta de um ponto completam uma volta inteira: 360°.<br>1) Ângulo interno do hexágono regular: (6 − 2) × 180 ÷ 6 = 120°. Do quadrado: 90°.<br>2) Ângulo de P: 360 − 120 − 90 = 150°.<br>3) Ângulo externo de P: 180 − 150 = 30°. Como os ângulos externos de qualquer polígono somam 360°, n = 360 ÷ 30 = 12 lados.<br>Checagem: (12 − 2) × 180 ÷ 12 = 1.800 ÷ 12 = 150°.<br>Distratores: 5 vem de dividir 150 por 30 (misturou ângulo interno e externo); 6 repete o hexágono; 8 é o octógono (ângulo de 135°) e 10 é o decágono (144°), polígonos cujos ângulos ficam perto de 150°, mas não completam a volta."
-    },
-    {
-      "id": "m11-q28",
-      "sub": "área do paralelogramo",
-      "dif": 1,
-      "calc": "mental",
-      "enunciado": "Um estacionamento municipal tem a forma de um paralelogramo. Os lados maiores medem 40 m, os lados menores medem 15 m e a distância entre os lados maiores é de 12 m. A área do estacionamento é",
-      "alternativas": [
-        "110 m²",
-        "180 m²",
-        "240 m²",
-        "300 m²",
-        "480 m²"
-      ],
-      "correta": 4,
-      "explicacao": "Área do paralelogramo = base × altura, em que a altura é a distância perpendicular entre os lados paralelos (não o lado inclinado).<br>1) Base: 40 m. Altura relativa a essa base: 12 m.<br>2) Área: 40 × 12 = 480 m².<br>Checagem: a altura (12 m) é menor que o lado inclinado (15 m), como deve ser.<br>Distratores: 240 m² vem de dividir por 2, como se fosse triângulo; 300 m² vem de usar o lado inclinado como altura e ainda dividir por 2 (40 × 15 ÷ 2); 180 m² vem de multiplicar o lado menor pela altura (15 × 12), mas 12 m é a distância entre os lados de 40 m; 110 m é o perímetro, 2 × (40 + 15), grandeza diferente da pedida."
-    },
-    {
-      "id": "m11-q29",
-      "sub": "losango: diagonais e perímetro",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "Um canteiro em forma de losango tem diagonais de 6 m e 8 m. A prefeitura vai contorná-lo com guia de concreto. O comprimento total de guia necessário é",
-      "alternativas": [
-        "20 m",
-        "24 m",
-        "28 m",
-        "40 m",
-        "48 m"
-      ],
-      "correta": 0,
-      "explicacao": "As diagonais do losango se cortam ao meio e em ângulo reto, formando quatro triângulos retângulos iguais.<br>1) Catetos de cada triângulo: metade de cada diagonal → 3 m e 4 m.<br>2) O lado do losango é a hipotenusa: terno 3-4-5 → lado = 5 m.<br>3) Contorno (perímetro): 4 × 5 = 20 m.<br>Distratores: 24 é a área do losango (6 × 8 ÷ 2), mas a guia mede contorno, não superfície; 40 m vem de usar as diagonais inteiras como catetos (6-8-10, lado 10); 28 m vem de somar as diagonais e dobrar, 2 × (6 + 8), como se fosse retângulo; 48 vem de multiplicar as diagonais sem dividir por 2."
-    },
-    {
-      "id": "m11-q30",
-      "sub": "trapézio isósceles: altura por Pitágoras",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "A seção transversal de um canal de drenagem tem a forma de um trapézio isósceles: fundo de 2 m, largura no topo de 8 m e cada lado inclinado (talude) com 5 m. A área dessa seção é",
-      "alternativas": [
-        "15 m²",
-        "20 m²",
-        "25 m²",
-        "40 m²",
-        "50 m²"
-      ],
-      "correta": 1,
-      "explicacao": "Área do trapézio = (base maior + base menor) × altura ÷ 2. Falta a altura, que sai de Pitágoras.<br>1) No trapézio isósceles, a diferença das bases se divide igualmente entre os dois lados: (8 − 2) ÷ 2 = 3 m de cada lado.<br>2) Triângulo retângulo com hipotenusa 5 (talude) e cateto 3 → outro cateto 4 (terno 3-4-5). Altura = 4 m.<br>3) Área: (8 + 2) × 4 ÷ 2 = 20 m².<br>Distratores: 25 m² usa o talude como altura (lado inclinado não é altura); 15 m² usa o cateto 3 como altura; 40 m² esquece o ÷ 2; 50 m² usa o talude como altura e esquece o ÷ 2. Atenção à exceção: no trapézio retângulo o cateto é a diferença inteira das bases; no isósceles, é metade dela."
-    },
-    {
-      "id": "m11-q31",
-      "sub": "círculo: comprimento → área",
-      "dif": 1,
-      "calc": "mental",
-      "enunciado": "A guia que contorna o canteiro circular de uma rotatória mede 60 m. Considerando π = 3, a área desse canteiro é",
-      "alternativas": [
-        "100 m²",
-        "300 m²",
-        "600 m²",
-        "1.200 m²",
-        "2.700 m²"
-      ],
-      "correta": 1,
-      "explicacao": "A guia é a circunferência (comprimento C = 2 × π × r); o canteiro é o círculo (área A = π × r²).<br>1) Raio: 60 = 2 × 3 × r → 60 = 6r → r = 10 m.<br>2) Área: 3 × 10² = 3 × 100 = 300 m².<br>Distratores: 1.200 m² vem de achar o diâmetro (20 m) e usá-lo como raio (3 × 400); 2.700 m² vem de dividir o comprimento só por 2 (r = 30); 600 m² vem de trocar as fórmulas, usando 2 × π × r²; 100 m² é só r², sem multiplicar por π."
-    },
-    {
-      "id": "m11-q32",
-      "sub": "círculo: coroa circular (faixa ao redor)",
-      "dif": 3,
-      "calc": "papel",
-      "enunciado": "Um chafariz circular de 3 m de raio, na praça central do município, receberá uma calçada de 2 m de largura em toda a sua volta. Considerando π = 3,14, a área da calçada é",
-      "alternativas": [
-        "28,26 m²",
-        "37,68 m²",
-        "50,24 m²",
-        "62,80 m²",
-        "78,50 m²"
-      ],
-      "correta": 2,
-      "explicacao": "A calçada é a região entre dois círculos de mesmo centro: área da calçada = área do círculo externo − área do chafariz.<br>1) Raio externo: 3 + 2 = 5 m.<br>2) Área externa: 3,14 × 5² = 3,14 × 25 = 78,50 m².<br>3) Área do chafariz: 3,14 × 3² = 3,14 × 9 = 28,26 m².<br>4) Calçada: 78,50 − 28,26 = 50,24 m². Atalho: 3,14 × (25 − 9) = 3,14 × 16 = 50,24.<br>Distratores: 78,50 m² é o círculo externo inteiro (esqueceu de descontar o chafariz); 28,26 m² é a área do chafariz; 37,68 m² vem de multiplicar o comprimento da borda do chafariz pela largura (2 × 3,14 × 3 × 2), que ignora que a faixa fica mais longa por fora; 62,80 m² faz o mesmo com a borda externa (2 × 3,14 × 5 × 2)."
-    },
-    {
-      "id": "m11-q33",
-      "sub": "figura composta: retângulo e semicírculo",
-      "dif": 3,
-      "calc": "papel",
-      "enunciado": "Uma praça é formada por um retângulo de 20 m por 10 m e por um semicírculo construído do lado de fora do retângulo, cujo diâmetro é um dos lados de 10 m. A praça será cercada em todo o seu contorno. Considerando π = 3,14, o comprimento da cerca é",
-      "alternativas": [
-        "60,0 m",
-        "65,7 m",
-        "75,7 m",
-        "81,4 m",
-        "91,4 m"
-      ],
-      "correta": 1,
-      "explicacao": "Cerca é contorno: some só as linhas que ficam na borda da figura.<br>1) Lados do retângulo que ficam na borda: 20 + 20 + 10 = 50 m. O outro lado de 10 m virou diâmetro do semicírculo e fica dentro da praça, então não entra.<br>2) Arco do semicírculo: metade da circunferência de raio 5 → π × r = 3,14 × 5 = 15,7 m.<br>3) Cerca: 50 + 15,7 = 65,7 m.<br>Distratores: 60,0 m é o perímetro do retângulo sozinho; 75,7 m soma o perímetro inteiro do retângulo com o arco, cercando também o lado interno; 81,4 m usa a circunferência inteira (31,4 m) no lugar da metade, o mesmo que tomar o diâmetro como raio; 91,4 m junta os dois erros (60 + 31,4)."
-    },
-    {
-      "id": "m11-q34",
-      "sub": "terreno em L: perímetro",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "Um terreno retangular de 30 m por 20 m teve um canto retangular de 10 m por 8 m desapropriado para o alargamento de uma esquina. O perímetro do terreno que restou é",
-      "alternativas": [
-        "64 m",
-        "82 m",
-        "100 m",
-        "118 m",
-        "136 m"
-      ],
-      "correta": 2,
-      "explicacao": "Retirar um canto retangular muda a área, mas não muda o perímetro: os dois lados novos do recorte têm exatamente o mesmo tamanho dos dois trechos de borda que saíram.<br>1) Lados do terreno em L: 30 − 10 = 20; depois 8; depois 10; depois 20 − 8 = 12; e os lados inteiros 20 e 30.<br>2) Soma: 20 + 8 + 10 + 12 + 20 + 30 = 100 m.<br>3) Confere com o retângulo cheio: 2 × (30 + 20) = 100 m.<br>Distratores: 82 m tira do perímetro os dois trechos removidos (10 + 8) e esquece os dois lados novos; 118 m soma os lados novos sem tirar os removidos; 64 m e 136 m subtraem ou somam o perímetro inteiro do canto (36 m). A área, essa sim, diminui: 600 − 80 = 520 m²."
-    },
-    {
-      "id": "m11-q35",
-      "sub": "faixa ao redor: área e custo",
-      "dif": 2,
-      "calc": "papel",
-      "enunciado": "Uma quadra poliesportiva retangular de 40 m por 25 m ganhará uma calçada de 2 m de largura em toda a sua volta, pelo lado de fora. Se o metro quadrado da calçada custa R$ 50,00, o custo total da calçada será de",
-      "alternativas": [
-        "R$ 6.700,00",
-        "R$ 13.000,00",
-        "R$ 13.800,00",
-        "R$ 14.600,00",
-        "R$ 63.800,00"
-      ],
-      "correta": 2,
-      "explicacao": "Área da faixa = área do retângulo externo − área da quadra.<br>1) Dimensões externas: a calçada aparece dos dois lados, então some 2 × 2 = 4 m em cada dimensão → 44 m por 29 m.<br>2) Área externa: 44 × 29 = 1.276 m². Área da quadra: 40 × 25 = 1.000 m².<br>3) Calçada: 1.276 − 1.000 = 276 m².<br>4) Custo: 276 × 50 = R$ 13.800,00.<br>Distratores: R$ 6.700,00 soma a largura só uma vez (42 × 27 − 1.000 = 134 m²); R$ 13.000,00 multiplica o perímetro da quadra (130 m) pela largura e esquece os 4 cantos de 2 × 2; R$ 14.600,00 usa o perímetro externo (146 m) × 2, contando os cantos duas vezes; R$ 63.800,00 cobra a área externa inteira, incluindo a quadra."
-    },
-    {
-      "id": "m11-q36",
-      "sub": "ladrilhar piso: peças e embalagens",
-      "dif": 3,
-      "calc": "papel",
-      "enunciado": "O piso de uma sala de atendimento da prefeitura, de 6 m por 4,5 m, será revestido com placas de 30 cm por 30 cm, vendidas em caixas com 12 placas. Prevendo 10% a mais de placas para perdas, a quantidade mínima de caixas que deve ser comprada é",
-      "alternativas": [
-        "25",
-        "26",
-        "27",
-        "28",
-        "31"
-      ],
-      "correta": 3,
-      "explicacao": "1) Placas por lado (mesma unidade, cm): 600 ÷ 30 = 20 e 450 ÷ 30 = 15 → 20 × 15 = 300 placas. (Pela área: 27 m² ÷ 0,09 m² = 300.)<br>2) Perdas de 10%: 300 × 1,1 = 330 placas.<br>3) Caixas: 330 ÷ 12 = 27,5. Como não se compra meia caixa, arredonda-se para cima: 28 caixas.<br>Distratores: 27 arredonda para baixo e deixa faltar placa; 25 esquece as perdas (300 ÷ 12); 26 soma 10 placas em vez de 10% (310 ÷ 12 ≈ 25,8); 31 aplica os 10% duas vezes (300 × 1,1 × 1,1 = 363; 363 ÷ 12 ≈ 30,25)."
-    },
-    {
-      "id": "m11-q37",
-      "sub": "redução de x% nos lados → área",
-      "dif": 2,
-      "calc": "mental",
-      "enunciado": "Para abrir espaço a um ponto de ônibus, a prefeitura vai reduzir em 20% cada lado de um canteiro quadrado, que continuará quadrado. A área do canteiro diminuirá em",
-      "alternativas": [
-        "20%",
-        "36%",
-        "40%",
-        "44%",
-        "64%"
-      ],
-      "correta": 1,
-      "explicacao": "Quando todos os lados são multiplicados por um fator, a área é multiplicada pelo quadrado desse fator.<br>1) Reduzir 20% é multiplicar o lado por 0,8.<br>2) Área: 0,8 × 0,8 = 0,64 da área original.<br>3) A área passou a ser 64% da original, logo diminuiu 100% − 64% = 36%.<br>Teste com número: lado 10 → área 100; lado 8 → área 64; perdeu 36.<br>Distratores: 20% supõe que a área cai na mesma proporção do lado; 40% soma 20% + 20%; 64% é o quanto a área passou a ser, não o quanto diminuiu (pegadinha \"diminuiu em\" × \"passou a ser\"); 44% é o aumento da área quando o lado cresce 20%, troca entre aumento e redução."
-    },
-    {
-      "id": "m11-q38",
-      "sub": "área multiplicada por k → lado",
-      "dif": 1,
-      "calc": "mental",
-      "enunciado": "Uma praça quadrada tem perímetro de 60 m. Após uma reforma, ela continuou quadrada, mas sua área ficou 4 vezes maior. O lado da praça reformada mede",
-      "alternativas": [
-        "30 m",
-        "45 m",
-        "60 m",
-        "120 m",
-        "240 m"
-      ],
-      "correta": 0,
-      "explicacao": "1) Lado original: 60 ÷ 4 = 15 m; área original 15 × 15 = 225 m².<br>2) Área nova: 4 × 225 = 900 m².<br>3) Lado novo: √900 = 30 m.<br>Atalho: se a área fica k² vezes maior, o lado fica k vezes maior. Área × 4 = 2² → lado × 2 → 15 × 2 = 30 m.<br>Distratores: 60 m multiplica o lado por 4, como se lado e área crescessem na mesma proporção; 45 m multiplica o lado por 3; 120 m é o novo perímetro (4 × 30), não o lado pedido; 240 m multiplica o perímetro por 4."
-    },
-    {
-      "id": "m11-q39",
-      "sub": "Pitágoras: escada apoiada",
-      "dif": 3,
-      "calc": "mental",
-      "enunciado": "Para trocar uma lâmpada, um eletricista da prefeitura apoia uma escada de 2,5 m numa parede vertical, com o topo a 2,4 m do chão plano. A escada escorrega e o topo desce 0,4 m, ainda encostado na parede. O pé da escada se afastou da parede",
-      "alternativas": [
-        "0,4 m",
-        "0,7 m",
-        "0,8 m",
-        "1,1 m",
-        "1,5 m"
-      ],
-      "correta": 2,
-      "explicacao": "A escada (2,5 m) é sempre a hipotenusa; parede e chão são os catetos.<br>1) Antes: catetos 2,4 e x. 2,5² − 2,4² = 6,25 − 5,76 = 0,49 → x = 0,7 m (terno 7-24-25 dividido por 10).<br>2) Depois: topo a 2,4 − 0,4 = 2,0 m. 2,5² − 2,0² = 6,25 − 4 = 2,25 → pé a 1,5 m (terno 3-4-5 multiplicado por 0,5).<br>3) Quanto se afastou: 1,5 − 0,7 = 0,8 m.<br>Distratores: 0,4 m supõe que o pé anda o mesmo que o topo desce (falso: a relação não é linear); 0,7 m é a distância inicial; 1,5 m é a distância final, e não o afastamento; 1,1 m soma 0,7 com 0,4."
-    },
-    {
-      "id": "m11-q40",
-      "sub": "preço por m²: comparação de terrenos",
-      "dif": 2,
-      "calc": "papel",
-      "enunciado": "Dois terrenos estão à venda. Terreno 1: retangular, com 12 m de frente e 30 m de fundo, por R$ 108.000,00. Terreno 2: em forma de trapézio, com frente de 10 m e fundo de 14 m (lados paralelos) e 25 m de distância entre a frente e o fundo, por R$ 99.000,00. Comparando o preço por metro quadrado, o terreno 2 é",
-      "alternativas": [
-        "R$ 30,00 mais caro por m²",
-        "R$ 30,00 mais barato por m²",
-        "R$ 25,00 mais barato por m²",
-        "R$ 135,00 mais barato por m²",
-        "R$ 96,00 mais caro por m²"
-      ],
-      "correta": 0,
-      "explicacao": "Compare o preço por m², e não o preço total.<br>1) Terreno 1: área 12 × 30 = 360 m²; preço por m² = 108.000 ÷ 360 = R$ 300,00.<br>2) Terreno 2: área do trapézio = (10 + 14) × 25 ÷ 2 = 300 m²; preço por m² = 99.000 ÷ 300 = R$ 330,00.<br>3) Diferença: 330 − 300 = R$ 30,00 a mais por m² no terreno 2.<br>Distratores: \"R$ 30,00 mais barato\" inverte a comparação, pois o terreno 2 custa menos no total, mas é menor; \"R$ 25,00 mais barato\" divide a diferença dos preços totais (9.000) pela área do terreno 1; \"R$ 135,00 mais barato\" esquece o ÷ 2 do trapézio (600 m² → R$ 165,00); \"R$ 96,00 mais caro\" usa só a frente como base (10 × 25 = 250 m² → R$ 396,00)."
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra áreas",
+     "html": "<ul><li><b>Figura \"fora de escala\":</b> confie só nos números escritos, nunca no olho.</li><li><b>Terreno torto:</b> corte em retângulo, triângulo e trapézio. Depois vem preço por m² ou comparação entre dois terrenos.</li><li><b>Lado inclinado:</b> Pitágoras, nunca a diferença das bases.</li><li><b>Quadrado com área dada:</b> lado = raiz. 144 → 12; 225 → 15; 400 → 20; 625 → 25.</li><li><b>\"Mais próxima de\":</b> com π = 3,14 a conta não fecha redonda; calcule e escolha a vizinha.</li></ul><div class=\"callout\">Triângulo, trapézio e losango levam ÷ 2. Retângulo e paralelogramo, não.</div>",
+     "pontos": [
+      "Fora de escala: confie só nos números escritos",
+      "Lado inclinado: Pitágoras, nunca a diferença das bases",
+      "Quadrado: lado = √área (144 → 12; 225 → 15)",
+      "<b>÷ 2</b>: triângulo, trapézio, losango; retângulo não"
+     ]
     }
+   ]
+  },
+  {
+   "id": "m11-l4",
+   "titulo": "Tales, semelhança e ângulos",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Tales: dobrou de um lado, dobra do outro",
+     "html": "<p>Três ruas paralelas cortam duas avenidas. Numa avenida os trechos medem <b>20 m e 30 m</b>. Na outra, o primeiro mede <b>40 m</b>. E o segundo?</p><svg viewBox=\"0 0 320 160\"><line x1=\"20\" y1=\"30\" x2=\"300\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"70\" x2=\"300\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"130\" x2=\"300\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"96\" y1=\"10\" x2=\"54\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"184\" y1=\"10\" x2=\"296\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"70\" y=\"55\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">20</text><text x=\"56\" y=\"105\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">30</text><text x=\"226\" y=\"55\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">40</text><text x=\"266\" y=\"105\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">x</text></svg><p>Quem soma 10 responde 50. Errado. <b>Teorema de Tales</b>: retas paralelas cortam duas transversais em trechos <b>proporcionais</b>.</p><div class=\"formula\"><span class=\"frac\"><span>20</span><span>30</span></span> = <span class=\"frac\"><span>40</span><span>x</span></span></div><p>De 20 para 40 dobrou; então x = 2 × 30 = <b>60 m</b>.</p>",
+     "pontos": [
+      "Tales: paralelas cortam trechos <b>proporcionais</b>",
+      "20/30 = 40/x → x = <b>60 m</b>, não 50",
+      "Dobrou de um lado, dobra do outro: não some a diferença"
+     ]
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Tales com números que não dobram",
+     "enunciado": "Três ruas paralelas cortam as avenidas A e B. Na avenida A, os trechos entre as ruas medem 24 m e 36 m. Na avenida B, o trecho correspondente ao de 24 m mede 30 m. Quanto mede o outro trecho da avenida B?",
+     "passos": [
+      "Forme os pares que ficam entre as <b>mesmas ruas</b>: 24 com 30, e 36 com x.",
+      "Monte a proporção com A em cima e B embaixo: 24/30 = 36/x.",
+      "Simplifique 24/30 por 6: fica <b>4/5</b>. Cada 4 m em A valem 5 m em B.",
+      "36 são 9 grupos de 4 (36 ÷ 4 = 9). Em B: 9 × 5 = <b>45</b>."
+     ],
+     "resposta": "<b>45 m</b>. Checagem: 36/45 também simplifica para 4/5. O trecho de B tem de ser maior que o de A, como no primeiro par (30 é maior que 24).",
+     "fig": "<svg viewBox=\"0 0 320 160\"><line x1=\"20\" y1=\"30\" x2=\"300\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"70\" x2=\"300\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"130\" x2=\"300\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"96\" y1=\"10\" x2=\"54\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"184\" y1=\"10\" x2=\"296\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"70\" y=\"55\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">24</text><text x=\"56\" y=\"105\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">36</text><text x=\"226\" y=\"55\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">30</text><text x=\"266\" y=\"105\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">x</text><text x=\"44\" y=\"150\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"302\" y=\"150\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">B</text></svg>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Três paralelas cortam duas transversais. Na primeira, os trechos medem 10 m e 15 m. Na segunda, os dois trechos juntos medem 50 m. Na segunda transversal, quanto mede o trecho correspondente ao de 15 m?",
+     "alternativas": [
+      "20 m",
+      "25 m",
+      "30 m",
+      "35 m"
+     ],
+     "correta": 2,
+     "explicacao": "Na primeira transversal o total é 10 + 15 = 25 m; na segunda, 50 m: tudo dobra. O trecho de 15 m vira 30 m. Quem marca 20 respondeu o correspondente ao de 10 m; 25 dividiu os 50 m ao meio; 35 fez 50 − 15."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Semelhança: k nos lados, k² na área",
+     "html": "<p>Figuras <b>semelhantes</b> têm os mesmos ângulos e lados proporcionais: uma é a ampliação da outra. O fator de ampliação é a razão <b>k</b>.</p><svg viewBox=\"0 0 320 110\"><rect x=\"60\" y=\"50\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"180\" y=\"10\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"220\" y1=\"10\" x2=\"220\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><line x1=\"180\" y1=\"50\" x2=\"260\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><text x=\"80\" y=\"106\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">lado 1, área 1</text><text x=\"220\" y=\"106\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">lado 2, área 4</text></svg><table><thead><tr><th>Lados</th><th>Perímetro</th><th>Área</th></tr></thead><tbody><tr><td>× 2</td><td>× 2</td><td>× 4</td></tr><tr><td>× 3</td><td>× 3</td><td>× 9</td></tr><tr><td>+ 10% (× 1,1)</td><td>+ 10%</td><td>+ 21% (× 1,21)</td></tr></tbody></table><div class=\"callout\">Comprimentos multiplicam por k. Área multiplica por <b>k²</b>. Dobrar os lados de um piso quadruplica a quantidade de ladrilhos.</div>",
+     "pontos": [
+      "Semelhantes: mesmos ângulos, lados proporcionais (k)",
+      "Lados e perímetro × k; área × <b>k²</b>",
+      "Lados × 2 → área × 4; lado + 10% → área + 21%"
+     ]
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Sombra e altura",
+     "enunciado": "No mesmo instante, um prédio projeta uma sombra de 10 m e uma pessoa de 1,8 m de altura projeta uma sombra de 1,2 m. Qual é a altura do prédio?<svg viewBox=\"0 0 320 160\"><line x1=\"20\" y1=\"135\" x2=\"300\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"50\" y1=\"25\" x2=\"50\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"4\"/><line x1=\"50\" y1=\"25\" x2=\"123\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"220\" y1=\"105\" x2=\"220\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"4\"/><line x1=\"220\" y1=\"105\" x2=\"240\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"42\" y=\"80\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">?</text><text x=\"88\" y=\"152\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">10 m</text><text x=\"214\" y=\"122\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">1,8 m</text><text x=\"238\" y=\"152\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">1,2 m</text></svg>",
+     "passos": [
+      "Mesmo instante, mesma inclinação do sol: prédio e pessoa formam <b>triângulos semelhantes</b> com as suas sombras.",
+      "Na pessoa, compare altura e sombra: 1,8 ÷ 1,2 = 18 ÷ 12 = <b>1,5</b>. A altura é 1,5 vez a sombra.",
+      "No prédio vale a mesma razão: altura = 1,5 × 10 = <b>15</b>."
+     ],
+     "resposta": "<b>15 m</b>. Checagem: 15 ÷ 10 = 1,5, igual a 1,8 ÷ 1,2. Armadilha: inverter um dos lados da proporção (altura sobre sombra num objeto e sombra sobre altura no outro)."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "O lado de um terreno quadrado foi aumentado em 20%. Em quanto aumentou a área do terreno?",
+     "alternativas": [
+      "20%",
+      "40%",
+      "44%",
+      "144%"
+     ],
+     "correta": 2,
+     "explicacao": "Lado × 1,2 faz a área multiplicar por 1,2 × 1,2 = 1,44: aumento de 44%. Teste com lado 10: área 100; com lado 12: área 144. Quem marca 20% achou que a área cresce como o lado; 40% somou 20% + 20%; 144% confundiu o novo valor com o aumento."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Ângulos: o kit mínimo",
+     "html": "<svg viewBox=\"0 0 320 150\"><line x1=\"20\" y1=\"45\" x2=\"300\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"110\" x2=\"300\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"118\" y1=\"140\" x2=\"208\" y2=\"10\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"202\" y=\"38\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">a</text><text x=\"166\" y=\"38\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">b</text><text x=\"166\" y=\"62\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">a</text><text x=\"157\" y=\"103\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">a</text><text x=\"121\" y=\"103\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">b</text><text x=\"262\" y=\"82\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">a + b = 180°</text></svg><table><thead><tr><th>Situação</th><th>Regra</th></tr></thead><tbody><tr><td>Tipos de ângulo</td><td>agudo: menor que 90°; reto: 90°; obtuso: entre 90° e 180°</td></tr><tr><td>Triângulo pelos lados</td><td>equilátero (3 iguais), isósceles (2 iguais), escaleno (todos diferentes)</td></tr><tr><td>Triângulo pelos ângulos</td><td>acutângulo (3 agudos), retângulo (um reto), obtusângulo (um obtuso)</td></tr><tr><td>Complementares</td><td>somam 90°</td></tr><tr><td>Suplementares</td><td>somam 180°</td></tr><tr><td>Opostos pelo vértice</td><td>iguais</td></tr><tr><td>Paralelas e transversal</td><td>correspondentes e alternos: iguais; colaterais: somam 180°</td></tr><tr><td>Triângulo</td><td>internos somam 180°; equilátero: três de 60°</td></tr><tr><td>Polígono de n lados</td><td>(n − 2) × 180°</td></tr></tbody></table><p>Polígono regular: divida a soma por n. Hexágono: 4 × 180° = 720°, e 720° ÷ 6 = <b>120°</b>.</p>",
+     "pontos": [
+      "Complementares: 90°; suplementares: 180°",
+      "Opostos pelo vértice, correspondentes, alternos: iguais",
+      "Colaterais somam 180°; triângulo 180°",
+      "Polígono <b>(n − 2) × 180°</b>; hexágono regular: 120°"
+     ]
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar",
+     "html": "<ul><li><b>Ternos:</b> 3-4-5, 5-12-13, 8-15-17, 7-24-25, 20-21-29 e os múltiplos.</li><li><b>Pitágoras:</b> hipotenusa² = soma dos quadrados dos catetos; para achar cateto, subtraia.</li><li><b>Retângulo:</b> metade do perímetro = c + l; faixa ao redor soma 2 × a largura.</li><li><b>÷ 2:</b> triângulo, trapézio e losango.</li><li><b>Círculo:</b> C = 2 × π × r; A = π × r²; raio é metade do diâmetro.</li><li><b>Tales e semelhança:</b> trechos correspondentes em proporção; lados × k, área × k².</li><li><b>Ângulos:</b> triângulo 180°; polígono (n − 2) × 180°.</li></ul><div class=\"callout\">Antes de marcar, releia a última linha: pediu lado, perímetro, área, diferença ou preço?</div>",
+     "pontos": [
+      "Pitágoras: soma os quadrados; para cateto, subtraia",
+      "Faixa: + 2 × largura; ÷ 2 em triângulo, trapézio, losango",
+      "Círculo: C = 2 × π × r, A = π × r²; área × k²",
+      "Releia: pediu lado, perímetro, área ou preço?"
+     ]
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "m11-f1",
+   "frente": "O que diz o teorema de Pitágoras e em que triângulo ele vale?",
+   "verso": "Só no triângulo retângulo: hipotenusa² = cateto² + cateto². A hipotenusa é o lado de frente para o ângulo reto, o maior dos três."
+  },
+  {
+   "id": "m11-f2",
+   "frente": "Quais são os cinco ternos pitagóricos para decorar?",
+   "verso": "3-4-5, 5-12-13, 8-15-17, 7-24-25 e 20-21-29. Os múltiplos também valem: 30-40-50, 15-20-25, 25-60-65."
+  },
+  {
+   "id": "m11-f3",
+   "frente": "Conheço a hipotenusa e um cateto. Como acho o outro cateto?",
+   "verso": "Subtraindo: cateto² = hipotenusa² − outro cateto². Escada de 13 m com pé a 5 m da parede: 169 − 25 = 144, altura de 12 m."
+  },
+  {
+   "id": "m11-f4",
+   "frente": "Quanto mede a diagonal de um quadrado de lado L?",
+   "verso": "L × √2 (pouco mais de 1,4 vez o lado). Vem de Pitágoras: L² + L² = 2 × L²."
+  },
+  {
+   "id": "m11-f5",
+   "frente": "Retângulo: fórmulas de perímetro e de área. Quanto vale metade do perímetro?",
+   "verso": "Perímetro = 2 × (c + l). Área = c × l. Metade do perímetro = c + l, a soma de um comprimento com uma largura."
+  },
+  {
+   "id": "m11-f6",
+   "frente": "Calçada de largura x em volta de um retângulo: quanto cresce cada dimensão?",
+   "verso": "Cresce 2 × x, porque a faixa aparece dos dois lados. Área só da faixa = área de fora − área de dentro."
+  },
+  {
+   "id": "m11-f7",
+   "frente": "Área do triângulo. E no triângulo retângulo?",
+   "verso": "Base × altura ÷ 2. No triângulo retângulo, os catetos são a base e a altura: cateto × cateto ÷ 2. A hipotenusa não entra."
+  },
+  {
+   "id": "m11-f8",
+   "frente": "Área do trapézio?",
+   "verso": "(base maior + base menor) × altura ÷ 2. Bases 8 m e 12 m, altura 5 m: 20 × 5 ÷ 2 = 50 m²."
+  },
+  {
+   "id": "m11-f9",
+   "frente": "Trapézio retângulo: como achar o lado inclinado?",
+   "verso": "Por Pitágoras. Os catetos são a altura e a diferença das bases. Bases 10 e 25, altura 8: catetos 8 e 15, lado inclinado 17."
+  },
+  {
+   "id": "m11-f10",
+   "frente": "Áreas do paralelogramo e do losango?",
+   "verso": "Paralelogramo: base × altura (sem dividir). Losango: diagonal maior × diagonal menor ÷ 2."
+  },
+  {
+   "id": "m11-f11",
+   "frente": "Círculo: comprimento da circunferência e área?",
+   "verso": "C = 2 × π × r. A = π × r². O raio é metade do diâmetro. Com π = 3,14 e r = 10 m: C = 62,8 m e A = 314 m²."
+  },
+  {
+   "id": "m11-f12",
+   "frente": "O que diz o teorema de Tales?",
+   "verso": "Retas paralelas cortam duas transversais em trechos proporcionais. Trechos 20 e 30 numa transversal e 40 na outra: o que falta mede 60."
+  },
+  {
+   "id": "m11-f13",
+   "frente": "Os lados de uma figura são multiplicados por k. O que acontece com o perímetro e com a área?",
+   "verso": "Perímetro × k. Área × k². Dobrar os lados quadruplica a área; lado + 20% dá área + 44% (1,2 × 1,2 = 1,44)."
+  },
+  {
+   "id": "m11-f14",
+   "frente": "Soma dos ângulos internos do triângulo e de um polígono de n lados?",
+   "verso": "Triângulo: 180°. Polígono: (n − 2) × 180°. Se for regular, cada ângulo é a soma dividida por n: no hexágono, 720° ÷ 6 = 120°."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "m11-q1",
+   "sub": "Pitágoras: escada apoiada",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um pedreiro apoiou uma escada de 6,5 m de comprimento numa parede vertical, com o pé da escada a 2,5 m da base da parede, num piso horizontal. A altura, em relação ao piso, do ponto da parede onde a escada se apoia é de",
+   "alternativas": [
+    "4,0 m.",
+    "5,0 m.",
+    "6,0 m.",
+    "7,0 m.",
+    "9,0 m."
+   ],
+   "correta": 2,
+   "explicacao": "Parede, piso e escada formam um triângulo retângulo; o ângulo reto fica entre a parede e o piso, então a escada (6,5 m) é a hipotenusa.<br>1) Cateto procurado: h² = 6,5² − 2,5².<br>2) Atalho do terno: multiplique tudo por 2 → 13 e 5. O terno 5-12-13 dá 12; volte dividindo por 2 → h = 6,0 m.<br>3) Conferência: 6² + 2,5² = 36 + 6,25 = 42,25 = 6,5².<br>Distratores: 4,0 m sai de subtrair os comprimentos (6,5 − 2,5) sem Pitágoras; 9,0 m sai de somá-los; 7,0 m é o que se obtém (cerca de 6,96) ao tratar a escada como cateto e somar os quadrados; 5,0 m é chute pelo terno 3-4-5, que não se aplica aqui."
+  },
+  {
+   "id": "m11-q2",
+   "sub": "Pitágoras: deslocamento",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um fiscal da Prefeitura de Guaratinguetá caminhou 4 minutos para o sul, a 1,5 m/s, e depois mais 150 m para o oeste, em linha reta. Ao final, a distância em linha reta entre ele e o ponto de partida era de",
+   "alternativas": [
+    "210 m.",
+    "360 m.",
+    "420 m.",
+    "390 m.",
+    "510 m."
+   ],
+   "correta": 3,
+   "explicacao": "1) Trecho sul: 4 min = 240 s; 240 × 1,5 = 360 m.<br>2) Sul e oeste são perpendiculares: os trechos de 360 m e 150 m são catetos, e a distância ao ponto de partida é a hipotenusa.<br>3) Divida pelo fator comum 30: 360 → 12 e 150 → 5. Terno 5-12-13 → 13 × 30 = 390 m.<br>Conferência: 360² + 150² = 129.600 + 22.500 = 152.100 = 390².<br>Distratores: 510 m é a soma dos trechos (o caminho percorrido, não a distância em linha reta); 210 m é a diferença; 360 m é só o primeiro trecho (parar no valor intermediário); 420 m é um vizinho do resultado, para quem estima sem fechar a conta."
+  },
+  {
+   "id": "m11-q3",
+   "sub": "Pitágoras: diagonal do retângulo",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um terreno retangular de 80 m por 30 m foi dividido ao meio por uma cerca paralela ao lado de 30 m. Depois, uma das metades foi dividida por outra cerca, colocada ao longo de sua diagonal, formando dois canteiros triangulares. O perímetro de cada canteiro triangular é",
+   "alternativas": [
+    "50 m.",
+    "120 m.",
+    "70 m.",
+    "140 m.",
+    "240 m."
+   ],
+   "correta": 1,
+   "explicacao": "1) A cerca paralela ao lado de 30 m corta o lado de 80 m ao meio: cada metade mede 40 m × 30 m.<br>2) A diagonal da metade é a hipotenusa de catetos 40 e 30. Divida por 10: 4 e 3 → terno 3-4-5 → 5 × 10 = 50 m.<br>3) Cada canteiro triangular tem lados 40, 30 e 50: perímetro = 40 + 30 + 50 = 120 m.<br>Distratores: 50 m é só a diagonal (parou no passo intermediário); 70 m soma apenas os dois catetos; 140 m é o perímetro da metade retangular, 2 × (40 + 30); 240 m soma os perímetros dos dois canteiros."
+  },
+  {
+   "id": "m11-q4",
+   "sub": "Pitágoras: área do triângulo retângulo",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma praça tem a forma de um triângulo retângulo. Seu maior lado mede 65 m e um dos lados que formam o ângulo reto mede 25 m. A área dessa praça é de",
+   "alternativas": [
+    "750 m².",
+    "812,5 m².",
+    "1.500 m².",
+    "1.625 m².",
+    "1.950 m²."
+   ],
+   "correta": 0,
+   "explicacao": "O maior lado do triângulo retângulo é a hipotenusa (65 m); o lado de 25 m é um cateto.<br>1) Outro cateto: divida por 5 → 13 e 5 → terno 5-12-13 → 12 × 5 = 60 m. Conferência: 65² − 25² = 4.225 − 625 = 3.600 = 60².<br>2) Área do triângulo retângulo = cateto × cateto ÷ 2 = 25 × 60 ÷ 2 = 750 m².<br>Distratores: 1.500 m² esquece o ÷ 2; 812,5 m² usa a hipotenusa como se fosse cateto (25 × 65 ÷ 2); 1.625 m² faz o mesmo e ainda esquece o ÷ 2; 1.950 m² multiplica o cateto de 60 pela hipotenusa e divide por 2. A hipotenusa nunca entra na conta da área."
+  },
+  {
+   "id": "m11-q5",
+   "sub": "ternos pitagóricos: 8-15-17",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um portão de madeira retangular tem 1,5 m de largura e 0,8 m de altura. Para reforçá-lo, será pregada uma travessa ligando dois cantos opostos, ao longo da diagonal. O comprimento dessa travessa é",
+   "alternativas": [
+    "1,6 m.",
+    "1,7 m.",
+    "1,9 m.",
+    "2,3 m.",
+    "0,7 m."
+   ],
+   "correta": 1,
+   "explicacao": "A diagonal do retângulo é a hipotenusa de um triângulo retângulo cujos catetos são a largura e a altura.<br>1) Passe para decímetros para enxergar o terno: 15 dm e 8 dm.<br>2) Terno 8-15-17 → diagonal de 17 dm = 1,7 m.<br>3) Conferência: 1,5² + 0,8² = 2,25 + 0,64 = 2,89 = 1,7².<br>Distratores: 2,3 m soma largura e altura (a travessa seria o caminho pelas bordas, não a diagonal); 0,7 m é a diferença; 1,6 m e 1,9 m são vizinhos para quem só estima. Lembre que a diagonal é sempre maior que o maior lado (1,5) e menor que a soma dos dois (2,3)."
+  },
+  {
+   "id": "m11-q6",
+   "sub": "diagonal do quadrado",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um eletricista vai passar um cabo em linha reta ligando dois cantos opostos de uma sala quadrada de 6 m de lado. Usando √2 ≈ 1,41, o comprimento aproximado desse cabo é",
+   "alternativas": [
+    "4,23 m.",
+    "7,41 m.",
+    "8,46 m.",
+    "12,00 m.",
+    "16,92 m."
+   ],
+   "correta": 2,
+   "explicacao": "A diagonal do quadrado divide-o em dois triângulos retângulos isósceles de catetos iguais ao lado.<br>1) Pitágoras: d² = 6² + 6² = 2 × 36 → d = 6 × √2.<br>2) Com √2 ≈ 1,41: d ≈ 6 × 1,41 = 8,46 m.<br>Regra para decorar: diagonal do quadrado = lado × √2.<br>Distratores: 12,00 m soma dois lados (caminho pelas paredes); 7,41 m soma lado e √2 em vez de multiplicar; 4,23 m divide o resultado por 2 (metade da diagonal); 16,92 m multiplica por 2 a mais, como se o lado fosse 12 m."
+  },
+  {
+   "id": "m11-q7",
+   "sub": "Pitágoras: distância entre pontos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Num mapa com sistema de coordenadas em que cada unidade corresponde a 100 m, uma escola está no ponto (2, 3) e uma unidade de saúde está no ponto (14, 8). A distância em linha reta entre elas é de",
+   "alternativas": [
+    "700 m.",
+    "1.200 m.",
+    "1.700 m.",
+    "16.900 m.",
+    "1.300 m."
+   ],
+   "correta": 4,
+   "explicacao": "A distância entre dois pontos é a hipotenusa de um triângulo retângulo cujos catetos são as diferenças das coordenadas.<br>1) Diferença horizontal: 14 − 2 = 12 unidades. Diferença vertical: 8 − 3 = 5 unidades.<br>2) Terno 5-12-13 → distância de 13 unidades.<br>3) Converter: 13 × 100 m = 1.300 m.<br>Distratores: 1.700 m soma as diferenças (12 + 5), que seria o trajeto andando pelas ruas da malha; 700 m é a diferença 12 − 5; 1.200 m considera só o deslocamento horizontal; 16.900 m esquece de extrair a raiz (12² + 5² = 169) e multiplica 169 por 100."
+  },
+  {
+   "id": "m11-q8",
+   "sub": "Tales: paralelas e transversais",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Três ruas paralelas cortam duas avenidas. Na primeira avenida, os trechos entre as ruas medem 45 m e 30 m. Na segunda avenida, o trecho entre a primeira e a terceira rua mede 100 m. Nessa segunda avenida, o trecho correspondente ao de 45 m mede",
+   "alternativas": [
+    "60 m.",
+    "40 m.",
+    "55 m.",
+    "67,5 m.",
+    "70 m."
+   ],
+   "correta": 0,
+   "explicacao": "Teorema de Tales: um feixe de paralelas determina segmentos proporcionais sobre as transversais, e a proporção vale também com o total.<br>1) Total na primeira avenida: 45 + 30 = 75 m.<br>2) Trecho/total é igual nas duas: 45/75 = x/100.<br>3) Simplifique: 45/75 = 3/5 → x = 3/5 × 100 = 60 m. (O outro trecho mede 40 m, e 40/30 = 60/45 confirma.)<br>Distratores: 40 m é o trecho correspondente ao de 30 m (pareamento trocado); 55 m e 70 m vêm de subtrair (100 − 45 e 100 − 30) em vez de manter a razão; 67,5 m usa a razão invertida 45/30 sobre o próprio 45."
+  },
+  {
+   "id": "m11-q9",
+   "sub": "Tales: sombra e altura",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No mesmo instante de uma manhã ensolarada, a caixa-d'água de um bairro projeta no chão uma sombra de 12 m, e uma estaca vertical de 1,5 m projeta uma sombra de 0,6 m. A altura da caixa-d'água é de",
+   "alternativas": [
+    "4,8 m.",
+    "12,9 m.",
+    "18 m.",
+    "30 m.",
+    "13,5 m."
+   ],
+   "correta": 3,
+   "explicacao": "Como os raios de sol são paralelos, objeto e sombra formam triângulos semelhantes: altura ÷ sombra é a mesma para a estaca e para a caixa-d'água.<br>1) Estaca: 1,5 ÷ 0,6 = 2,5 (a altura é 2,5 vezes a sombra).<br>2) Caixa-d'água: 12 × 2,5 = 30 m.<br>Distratores: 4,8 m inverte a razão (12 × 0,6 ÷ 1,5); 12,9 m soma à sombra a diferença 1,5 − 0,6, raciocínio aditivo em vez de proporcional; 18 m multiplica a sombra pela altura da estaca; 13,5 m apenas soma 12 + 1,5."
+  },
+  {
+   "id": "m11-q10",
+   "sub": "Tales no triângulo",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Num terreno triangular ABC, uma cerca reta paralela ao lado BC corta o lado AB no ponto D e o lado AC no ponto E. Sabe-se que AD = 24 m, DB = 16 m e AE = 30 m. A medida do lado AC é",
+   "alternativas": [
+    "20 m.",
+    "46 m.",
+    "54 m.",
+    "70 m.",
+    "50 m."
+   ],
+   "correta": 4,
+   "explicacao": "Uma reta paralela a um lado do triângulo divide os outros dois lados na mesma razão (Tales no triângulo).<br>1) AD/DB = AE/EC → 24/16 = 30/EC.<br>2) 24/16 = 3/2, então EC = 30 × 2/3 = 20 m.<br>3) Pergunta-se o lado inteiro: AC = AE + EC = 30 + 20 = 50 m.<br>Distratores: 20 m é só o trecho EC (parou no valor intermediário); 46 m soma AE com DB, misturando lados; 54 m soma AE com AD; 70 m soma AE ao lado AB inteiro (40 m)."
+  },
+  {
+   "id": "m11-q11",
+   "sub": "semelhança: razão entre áreas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para pintar um painel retangular, gastam-se 4,0 L de tinta. Será feito um novo painel, semelhante ao primeiro, com cada lado 1,5 vez maior. Mantida a mesma espessura de pintura, a quantidade de tinta necessária para o novo painel será de",
+   "alternativas": [
+    "6,0 L.",
+    "8,0 L.",
+    "9,0 L.",
+    "12,0 L.",
+    "13,5 L."
+   ],
+   "correta": 2,
+   "explicacao": "A tinta é proporcional à área. Em figuras semelhantes, se os lados são multiplicados por k, a área fica multiplicada por k².<br>1) k = 1,5 → k² = 2,25.<br>2) Tinta: 4,0 × 2,25 = 9,0 L.<br>Conferência com números: um painel 2 m × 1 m (2 m²) vira 3 m × 1,5 m (4,5 m²), e 4,5 ÷ 2 = 2,25.<br>Distratores: 6,0 L multiplica só por 1,5 (tratou a área como o lado); 8,0 L dobra a quantidade; 12,0 L multiplica por 3, somando 1,5 + 1,5 em vez de multiplicar; 13,5 L usa 1,5³, que vale para volume, não para área."
+  },
+  {
+   "id": "m11-q12",
+   "sub": "ângulos complementares e suplementares",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na planta de uma obra, o suplemento de um ângulo é igual ao triplo do complemento desse mesmo ângulo. A medida desse ângulo é",
+   "alternativas": [
+    "30°.",
+    "45°.",
+    "22,5°.",
+    "60°.",
+    "67,5°."
+   ],
+   "correta": 1,
+   "explicacao": "Complemento é o que falta para 90°; suplemento é o que falta para 180°.<br>1) Ângulo x: complemento = 90° − x; suplemento = 180° − x.<br>2) Equação: 180 − x = 3 × (90 − x) → 180 − x = 270 − 3x → 2x = 90 → x = 45°.<br>3) Conferência: suplemento 135°, complemento 45°, e 135 = 3 × 45.<br>Teste dos distratores: com 30° o suplemento (150°) é 2,5 vezes o complemento (60°); com 60°, 4 vezes (120° e 30°); com 67,5°, 5 vezes; com 22,5°, cerca de 2,3 vezes. Errar a ordem (achar que o complemento é o triplo do suplemento) leva a contas sem solução entre as opções; confundir os nomes é o erro mais comum."
+  },
+  {
+   "id": "m11-q13",
+   "sub": "paralelas cortadas por transversal",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Duas ruas paralelas são cortadas por uma avenida. Dois ângulos colaterais internos formados nesse cruzamento medem 3x + 20° e 2x + 10°. O ângulo agudo formado entre a avenida e cada rua mede",
+   "alternativas": [
+    "70°.",
+    "30°.",
+    "60°.",
+    "90°.",
+    "110°."
+   ],
+   "correta": 0,
+   "explicacao": "Com duas paralelas cortadas por uma transversal, ângulos colaterais internos são suplementares (somam 180°); alternos e correspondentes são iguais.<br>1) (3x + 20) + (2x + 10) = 180 → 5x + 30 = 180 → x = 30.<br>2) Os ângulos medem 3 × 30 + 20 = 110° e 2 × 30 + 10 = 70°.<br>3) O agudo é o de 70°.<br>Distratores: 30° é o valor de x, não do ângulo (parar no intermediário); 110° é o ângulo obtuso; 90° supõe cruzamento perpendicular; 60° divide 180° por 3 sem usar as expressões. Igualar as duas expressões (como se fossem alternos) daria x negativo, sinal de que a relação usada está errada."
+  },
+  {
+   "id": "m11-q14",
+   "sub": "ângulos de polígonos regulares justapostos",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Num piso, três peças se encontram num mesmo vértice sem sobrepor nem deixar vão: um octógono regular, um quadrado e uma peça triangular isósceles, cujo ângulo diferente é o que toca esse vértice. Cada um dos dois ângulos iguais da peça triangular mede",
+   "alternativas": [
+    "45°.",
+    "30°.",
+    "67,5°.",
+    "22,5°.",
+    "135°."
+   ],
+   "correta": 3,
+   "explicacao": "Ao redor de um ponto, os ângulos somam 360°.<br>1) Ângulo interno do octógono regular: (8 − 2) × 180° ÷ 8 = 1.080° ÷ 8 = 135°. Quadrado: 90°.<br>2) Ângulo da peça triangular no vértice: 360 − 135 − 90 = 135°.<br>3) Triângulo isósceles: os outros dois ângulos são iguais e somam 180 − 135 = 45°, então cada um mede 22,5°.<br>Distratores: 135° é o ângulo diferente, não os iguais; 45° é a soma dos dois iguais, sem dividir por 2; 67,5° aparece quando se usa 45° (o ângulo externo do octógono, 360° ÷ 8) como se fosse o ângulo diferente: (180 − 45) ÷ 2; 30° supõe, sem base, metade de um ângulo de triângulo equilátero."
+  },
+  {
+   "id": "m11-q15",
+   "sub": "soma dos ângulos internos do polígono",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um terreno tem a forma de um pentágono convexo. Quatro de seus ângulos internos medem 100°, 110°, 120° e 95°. O quinto ângulo interno mede",
+   "alternativas": [
+    "108°.",
+    "105°.",
+    "125°.",
+    "295°.",
+    "115°."
+   ],
+   "correta": 4,
+   "explicacao": "Soma dos ângulos internos de um polígono convexo de n lados: (n − 2) × 180°. A partir de um vértice, o polígono se divide em n − 2 triângulos.<br>1) Pentágono: (5 − 2) × 180° = 540°.<br>2) Soma dos quatro conhecidos: 100 + 110 + 120 + 95 = 425°.<br>3) Quinto ângulo: 540 − 425 = 115°.<br>Distratores: 108° é o ângulo do pentágono regular, mas este terreno não é regular; 295° usa a soma do hexágono (720°) e nem poderia ser ângulo de polígono convexo; 105° e 125° vêm de erros na soma dos quatro ângulos (435° e 415°)."
+  },
+  {
+   "id": "m11-q16",
+   "sub": "quadrados de área dada e Pitágoras",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Numa praça, dois canteiros quadrados, de áreas 100 m² e 900 m², estão encostados lado a lado sobre a mesma calçada reta. Uma mangueira esticada vai do canto do canteiro menor que fica na calçada, na ponta oposta ao maior, até o canto de cima do canteiro maior, na ponta oposta ao menor. O comprimento da mangueira é",
+   "alternativas": [
+    "31,6 m.",
+    "40 m.",
+    "50 m.",
+    "70 m.",
+    "42,3 m."
+   ],
+   "correta": 2,
+   "explicacao": "1) Lado de cada quadrado = raiz da área: √100 = 10 m e √900 = 30 m.<br>2) A mangueira é a hipotenusa de um triângulo retângulo. Cateto horizontal (ao longo da calçada): 10 + 30 = 40 m. Cateto vertical: o lado do quadrado maior, 30 m.<br>3) Divida por 10: 4 e 3 → terno 3-4-5 → 50 m.<br>Conferência: 40² + 30² = 1.600 + 900 = 2.500 = 50².<br>Distratores: 31,6 m vem de somar as áreas (1.000) e tirar a raiz, misturando área com lado; 40 m é só o cateto horizontal; 70 m soma os catetos (o caminho pela calçada e pelo lado do canteiro); 42,3 m é a diagonal só do quadrado maior (30 × 1,41)."
+  },
+  {
+   "id": "m11-q17",
+   "sub": "retângulo: perímetro, diagonal e área",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um lote retangular tem perímetro de 46 m, e a distância entre dois de seus cantos opostos é de 17 m. A área desse lote é",
+   "alternativas": [
+    "60 m².",
+    "132,25 m².",
+    "240 m².",
+    "120 m².",
+    "391 m²."
+   ],
+   "correta": 3,
+   "explicacao": "1) Semiperímetro: c + l = 46 ÷ 2 = 23 m.<br>2) A distância entre cantos opostos é a diagonal: c² + l² = 17² = 289.<br>3) Procure dois números de soma 23 que formem terno com 17: 8 e 15 (terno 8-15-17). Conferência: 64 + 225 = 289.<br>4) Área = 8 × 15 = 120 m².<br>Caminho algébrico: (c + l)² = c² + l² + 2cl → 529 = 289 + 2cl → 2cl = 240 → cl = 120.<br>Distratores: 240 m² é 2cl, esquecendo de dividir por 2; 60 m² divide a área por 2 como se fosse triângulo; 132,25 m² supõe um quadrado de lado 11,5 (metade de 23), ignorando a diagonal; 391 m² multiplica o semiperímetro pela diagonal (23 × 17)."
+  },
+  {
+   "id": "m11-q18",
+   "sub": "dois retângulos de mesma largura",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Dois lotes retangulares têm a mesma frente, de 12 m. O perímetro do lote maior excede o do lote menor em 18 m. A área do lote maior excede a do lote menor em",
+   "alternativas": [
+    "54 m².",
+    "108 m².",
+    "162 m².",
+    "216 m².",
+    "324 m²."
+   ],
+   "correta": 1,
+   "explicacao": "1) No perímetro, cada comprimento é contado duas vezes: 2 × (12 + c). Como as frentes são iguais, a diferença de perímetros vem só dos comprimentos: 2 × (diferença de comprimentos) = 18 → diferença de comprimentos = 9 m.<br>2) As duas áreas têm a mesma frente, então a diferença de áreas é a faixa extra de 12 m × 9 m = 108 m².<br>Exemplo: lotes 12 × 20 (perímetro 64, área 240) e 12 × 29 (perímetro 82, área 348): 82 − 64 = 18 e 348 − 240 = 108.<br>Distratores: 216 m² usa 18 como diferença de comprimentos (esquece que o perímetro conta cada lado duas vezes); 54 m² divide 18 por 4; 162 m² multiplica 18 por 9; 324 m² multiplica 18 por 18."
+  },
+  {
+   "id": "m11-q19",
+   "sub": "retângulo: área → dimensões → perímetro",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma sala retangular tem área de 84 m², e seu comprimento é 5 m maior que sua largura. Será instalado rodapé em todo o contorno, exceto no vão de 1 m da porta, ao custo de R$ 12,00 por metro. O gasto com rodapé será de",
+   "alternativas": [
+    "R$ 444,00.",
+    "R$ 228,00.",
+    "R$ 456,00.",
+    "R$ 468,00.",
+    "R$ 1.008,00."
+   ],
+   "correta": 0,
+   "explicacao": "1) Procure dois fatores de 84 com diferença 5: 7 × 12 (12 − 7 = 5). Largura 7 m, comprimento 12 m.<br>2) Perímetro: 2 × (7 + 12) = 38 m.<br>3) Desconta a porta: 38 − 1 = 37 m de rodapé.<br>4) Custo: 37 × 12 = R$ 444,00.<br>Distratores: R$ 456,00 esquece de descontar a porta (38 × 12); R$ 228,00 usa o semiperímetro (19 × 12), esquecendo que o perímetro tem dois comprimentos e duas larguras; R$ 468,00 escolhe o par errado de fatores, 6 × 14 (diferença 8), que dá perímetro 40 e 39 m de rodapé; R$ 1.008,00 multiplica a área pelo preço, confundindo rodapé (contorno, em metros) com piso (superfície, em m²)."
+  },
+  {
+   "id": "m11-q20",
+   "sub": "classificação de triângulos e área",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um terreno triangular tem lados de 20 m, 21 m e 29 m. A área desse terreno é",
+   "alternativas": [
+    "290 m².",
+    "304,5 m².",
+    "420 m².",
+    "609 m².",
+    "210 m²."
+   ],
+   "correta": 4,
+   "explicacao": "O primeiro passo é classificar o triângulo. Se o quadrado do maior lado for igual à soma dos quadrados dos outros dois, o triângulo é retângulo (recíproca de Pitágoras).<br>1) 20² + 21² = 400 + 441 = 841 e 29² = 841. Logo o triângulo é retângulo, com catetos 20 e 21 e hipotenusa 29 (terno 20-21-29).<br>2) Área = cateto × cateto ÷ 2 = 20 × 21 ÷ 2 = 210 m².<br>Distratores: 420 m² esquece o ÷ 2; 290 m² e 304,5 m² usam a hipotenusa como se fosse um dos lados do ângulo reto (20 × 29 ÷ 2 e 21 × 29 ÷ 2); 609 m² multiplica 21 por 29 sem dividir. Quem não percebe que o triângulo é retângulo não tem altura para usar e acaba multiplicando dois lados quaisquer."
+  },
+  {
+   "id": "m11-q21",
+   "sub": "Tales: paralelas e transversais",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na fiscalização de uma obra de pavimentação, um engenheiro observa que três ruas paralelas cortam duas avenidas. Na Avenida 1, os trechos entre a primeira e a segunda rua e entre a segunda e a terceira medem 20 m e 30 m. Na Avenida 2, o trecho entre a primeira e a segunda rua mede 36 m. O trecho da Avenida 2 entre a segunda e a terceira rua mede",
+   "alternativas": [
+    "24 m",
+    "26 m",
+    "46 m",
+    "50 m",
+    "54 m"
+   ],
+   "correta": 4,
+   "explicacao": "Pelo teorema de Tales, retas paralelas cortadas por duas transversais determinam segmentos proporcionais.<br>1) Pareie os trechos que ficam entre as mesmas ruas: 20 (Avenida 1) corresponde a 36 (Avenida 2); 30 (Avenida 1) corresponde a x.<br>2) Monte a proporção: 20/30 = 36/x.<br>3) A razão 20/30 = 2/3, então x = 36 × 3/2 = 54 m.<br>Checagem: na Avenida 2 tudo é 1,8 vez a Avenida 1 (36 ÷ 20 = 1,8; 30 × 1,8 = 54).<br>Erros que levam aos distratores: 24 m sai de inverter a razão (36 × 2/3); 46 m sai de somar a diferença (36 + 10), pensando que a proporção é aditiva; 26 m sai de subtrair a diferença (36 − 10); 50 m é a soma dos trechos da Avenida 1, que não foi pedida."
+  },
+  {
+   "id": "m11-q22",
+   "sub": "Tales: sombra e altura",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Às 9 h, um fiscal da prefeitura verifica que uma baliza vertical de 3 m projeta no chão uma sombra de 2 m. No mesmo instante, a sombra da torre da caixa-d'água do bairro mede 12 m. A altura da torre é",
+   "alternativas": [
+    "6 m",
+    "8 m",
+    "13 m",
+    "15 m",
+    "18 m"
+   ],
+   "correta": 4,
+   "explicacao": "No mesmo instante, os raios do sol são paralelos; por isso, a baliza com sua sombra e a torre com sua sombra formam triângulos semelhantes, e a razão altura ÷ sombra é a mesma.<br>1) Razão da baliza: 3 ÷ 2 = 1,5 (cada metro de sombra corresponde a 1,5 m de altura).<br>2) Torre: 12 × 1,5 = 18 m.<br>Checagem: 18 ÷ 12 = 1,5, igual a 3 ÷ 2.<br>Distratores: 8 m vem de inverter a razão (12 × 2/3), o erro mais comum; 13 m e 15 m vêm de somar diferenças (12 + 1, que é a diferença entre 3 e 2, ou 12 + 3, a altura da baliza), tratando a semelhança como soma; 6 m vem de dividir a sombra por 2, a sombra da baliza."
+  },
+  {
+   "id": "m11-q23",
+   "sub": "Tales: base paralela (semelhança)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um terreno municipal tem a forma do triângulo ABC, com lado BC = 30 m. Um muro reto, paralelo a BC, liga o ponto D, sobre AB, ao ponto E, sobre AC. Sabe-se que AD = 12 m e DB = 8 m. O comprimento do muro DE é",
+   "alternativas": [
+    "12 m",
+    "15 m",
+    "18 m",
+    "20 m",
+    "45 m"
+   ],
+   "correta": 2,
+   "explicacao": "Como DE é paralelo a BC, os triângulos ADE e ABC são semelhantes (ângulo A comum e ângulos correspondentes iguais). Para a base paralela, a razão é parte sobre lado inteiro, não parte sobre parte.<br>1) Lado inteiro: AB = AD + DB = 12 + 8 = 20 m.<br>2) Razão de semelhança: AD/AB = 12/20 = 3/5.<br>3) DE = BC × 3/5 = 30 × 3/5 = 18 m.<br>Checagem: DE é menor que BC, como deve ser, porque o muro fica mais perto do vértice A.<br>Distratores: 45 m usa AD/DB = 12/8 (30 × 3/2), razão que só vale para os trechos dos lados, e dá um muro maior que BC; 20 m usa DB/AD (30 × 8/12); 12 m usa DB/AB (30 × 8/20); 15 m supõe que D é o ponto médio de AB."
+  },
+  {
+   "id": "m11-q24",
+   "sub": "semelhança: razão de áreas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Dois canteiros triangulares de uma praça são semelhantes. O lado de 4 m do canteiro menor corresponde ao lado de 6 m do maior. Se o canteiro menor recebeu 12 m² de grama, a área de grama necessária para o canteiro maior é",
+   "alternativas": [
+    "8 m²",
+    "14 m²",
+    "18 m²",
+    "27 m²",
+    "40,5 m²"
+   ],
+   "correta": 3,
+   "explicacao": "Em figuras semelhantes, os comprimentos mudam pela razão k e as áreas pela razão k².<br>1) Razão de semelhança: k = 6 ÷ 4 = 1,5.<br>2) Razão das áreas: k² = 1,5 × 1,5 = 2,25.<br>3) Área do maior: 12 × 2,25 = 27 m².<br>Atalho: 2,25 = 9/4, e 12 × 9/4 = 27.<br>Distratores: 18 m² vem de usar a razão linear (12 × 1,5), o erro mais cobrado; 14 m² vem de somar a diferença dos lados (12 + 2); 8 m² vem de inverter a razão (12 ÷ 1,5); 40,5 m² vem de elevar k ao cubo (razão de volumes, não de áreas)."
+  },
+  {
+   "id": "m11-q25",
+   "sub": "ângulos: paralelas e transversal",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Duas ruas paralelas são cortadas por uma avenida transversal. Dois ângulos alternos internos formados nesse cruzamento medem 3x − 20° e x + 40°. Cada um desses ângulos mede",
+   "alternativas": [
+    "30°",
+    "70°",
+    "80°",
+    "100°",
+    "110°"
+   ],
+   "correta": 1,
+   "explicacao": "Quando duas paralelas são cortadas por uma transversal, os ângulos alternos internos são iguais (os colaterais é que somam 180°).<br>1) Equação: 3x − 20 = x + 40 → 2x = 60 → x = 30.<br>2) Ângulos: 3 × 30 − 20 = 70° e 30 + 40 = 70°.<br>Checagem: as duas expressões dão o mesmo valor, como deve ser.<br>Distratores: 30° é o valor de x, e não do ângulo (parou no intermediário); 110° é o suplemento, o ângulo obtuso do cruzamento; 80° e 100° saem de somar as expressões a 180° como se fossem colaterais (4x + 20 = 180 → x = 40, ângulos de 80° e 100°), regra errada para alternos."
+  },
+  {
+   "id": "m11-q26",
+   "sub": "soma dos ângulos internos do polígono",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O terreno de uma creche municipal tem a forma de um pentágono convexo, não regular. Quatro de seus ângulos internos medem 90°, 105°, 115° e 130°. O quinto ângulo interno mede",
+   "alternativas": [
+    "72°",
+    "90°",
+    "100°",
+    "108°",
+    "110°"
+   ],
+   "correta": 2,
+   "explicacao": "A soma dos ângulos internos de um polígono convexo de n lados é (n − 2) × 180°.<br>1) Pentágono: n = 5 → (5 − 2) × 180 = 540°.<br>2) Soma dos quatro ângulos conhecidos: 90 + 105 + 115 + 130 = 440°.<br>3) Quinto ângulo: 540 − 440 = 100°.<br>Distratores: 108° é o ângulo interno do pentágono regular (540 ÷ 5), mas o enunciado avisa que o polígono não é regular; 72° é o ângulo externo do pentágono regular (360 ÷ 5); 90° e 110° vêm de errar a soma dos quatro ângulos por 10° (somar 450° ou 430°). Dica: some de dois em dois (90 + 130 = 220; 105 + 115 = 220; 220 + 220 = 440)."
+  },
+  {
+   "id": "m11-q27",
+   "sub": "ângulos de polígonos regulares",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "No calçamento de uma praça, em torno de um mesmo ponto, encaixam-se sem sobra e sem sobreposição três peças: um hexágono regular, um quadrado e um polígono regular P. O número de lados de P é",
+   "alternativas": [
+    "12",
+    "10",
+    "8",
+    "6",
+    "5"
+   ],
+   "correta": 0,
+   "explicacao": "Peças que se encaixam em volta de um ponto completam uma volta inteira: 360°.<br>1) Ângulo interno do hexágono regular: (6 − 2) × 180 ÷ 6 = 120°. Do quadrado: 90°.<br>2) Ângulo de P: 360 − 120 − 90 = 150°.<br>3) Ângulo externo de P: 180 − 150 = 30°. Como os ângulos externos de qualquer polígono somam 360°, n = 360 ÷ 30 = 12 lados.<br>Checagem: (12 − 2) × 180 ÷ 12 = 1.800 ÷ 12 = 150°.<br>Distratores: 5 vem de dividir 150 por 30 (misturou ângulo interno e externo); 6 repete o hexágono; 8 é o octógono (ângulo de 135°) e 10 é o decágono (144°), polígonos cujos ângulos ficam perto de 150°, mas não completam a volta."
+  },
+  {
+   "id": "m11-q28",
+   "sub": "área do paralelogramo",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um estacionamento municipal tem a forma de um paralelogramo. Os lados maiores medem 40 m, os lados menores medem 15 m e a distância entre os lados maiores é de 12 m. A área do estacionamento é",
+   "alternativas": [
+    "110 m²",
+    "180 m²",
+    "240 m²",
+    "300 m²",
+    "480 m²"
+   ],
+   "correta": 4,
+   "explicacao": "Área do paralelogramo = base × altura, em que a altura é a distância perpendicular entre os lados paralelos (não o lado inclinado).<br>1) Base: 40 m. Altura relativa a essa base: 12 m.<br>2) Área: 40 × 12 = 480 m².<br>Checagem: a altura (12 m) é menor que o lado inclinado (15 m), como deve ser.<br>Distratores: 240 m² vem de dividir por 2, como se fosse triângulo; 300 m² vem de usar o lado inclinado como altura e ainda dividir por 2 (40 × 15 ÷ 2); 180 m² vem de multiplicar o lado menor pela altura (15 × 12), mas 12 m é a distância entre os lados de 40 m; 110 m é o perímetro, 2 × (40 + 15), grandeza diferente da pedida."
+  },
+  {
+   "id": "m11-q29",
+   "sub": "losango: diagonais e perímetro",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um canteiro em forma de losango tem diagonais de 6 m e 8 m. A prefeitura vai contorná-lo com guia de concreto. O comprimento total de guia necessário é",
+   "alternativas": [
+    "20 m",
+    "24 m",
+    "28 m",
+    "40 m",
+    "48 m"
+   ],
+   "correta": 0,
+   "explicacao": "As diagonais do losango se cortam ao meio e em ângulo reto, formando quatro triângulos retângulos iguais.<br>1) Catetos de cada triângulo: metade de cada diagonal → 3 m e 4 m.<br>2) O lado do losango é a hipotenusa: terno 3-4-5 → lado = 5 m.<br>3) Contorno (perímetro): 4 × 5 = 20 m.<br>Distratores: 24 é a área do losango (6 × 8 ÷ 2), mas a guia mede contorno, não superfície; 40 m vem de usar as diagonais inteiras como catetos (6-8-10, lado 10); 28 m vem de somar as diagonais e dobrar, 2 × (6 + 8), como se fosse retângulo; 48 vem de multiplicar as diagonais sem dividir por 2."
+  },
+  {
+   "id": "m11-q30",
+   "sub": "trapézio isósceles: altura por Pitágoras",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A seção transversal de um canal de drenagem tem a forma de um trapézio isósceles: fundo de 2 m, largura no topo de 8 m e cada lado inclinado (talude) com 5 m. A área dessa seção é",
+   "alternativas": [
+    "15 m²",
+    "20 m²",
+    "25 m²",
+    "40 m²",
+    "50 m²"
+   ],
+   "correta": 1,
+   "explicacao": "Área do trapézio = (base maior + base menor) × altura ÷ 2. Falta a altura, que sai de Pitágoras.<br>1) No trapézio isósceles, a diferença das bases se divide igualmente entre os dois lados: (8 − 2) ÷ 2 = 3 m de cada lado.<br>2) Triângulo retângulo com hipotenusa 5 (talude) e cateto 3 → outro cateto 4 (terno 3-4-5). Altura = 4 m.<br>3) Área: (8 + 2) × 4 ÷ 2 = 20 m².<br>Distratores: 25 m² usa o talude como altura (lado inclinado não é altura); 15 m² usa o cateto 3 como altura; 40 m² esquece o ÷ 2; 50 m² usa o talude como altura e esquece o ÷ 2. Atenção à exceção: no trapézio retângulo o cateto é a diferença inteira das bases; no isósceles, é metade dela."
+  },
+  {
+   "id": "m11-q31",
+   "sub": "círculo: comprimento → área",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "A guia que contorna o canteiro circular de uma rotatória mede 60 m. Considerando π = 3, a área desse canteiro é",
+   "alternativas": [
+    "100 m²",
+    "300 m²",
+    "600 m²",
+    "1.200 m²",
+    "2.700 m²"
+   ],
+   "correta": 1,
+   "explicacao": "A guia é a circunferência (comprimento C = 2 × π × r); o canteiro é o círculo (área A = π × r²).<br>1) Raio: 60 = 2 × 3 × r → 60 = 6r → r = 10 m.<br>2) Área: 3 × 10² = 3 × 100 = 300 m².<br>Distratores: 1.200 m² vem de achar o diâmetro (20 m) e usá-lo como raio (3 × 400); 2.700 m² vem de dividir o comprimento só por 2 (r = 30); 600 m² vem de trocar as fórmulas, usando 2 × π × r²; 100 m² é só r², sem multiplicar por π."
+  },
+  {
+   "id": "m11-q32",
+   "sub": "círculo: coroa circular (faixa ao redor)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um chafariz circular de 3 m de raio, na praça central do município, receberá uma calçada de 2 m de largura em toda a sua volta. Considerando π = 3,14, a área da calçada é",
+   "alternativas": [
+    "28,26 m²",
+    "37,68 m²",
+    "50,24 m²",
+    "62,80 m²",
+    "78,50 m²"
+   ],
+   "correta": 2,
+   "explicacao": "A calçada é a região entre dois círculos de mesmo centro: área da calçada = área do círculo externo − área do chafariz.<br>1) Raio externo: 3 + 2 = 5 m.<br>2) Área externa: 3,14 × 5² = 3,14 × 25 = 78,50 m².<br>3) Área do chafariz: 3,14 × 3² = 3,14 × 9 = 28,26 m².<br>4) Calçada: 78,50 − 28,26 = 50,24 m². Atalho: 3,14 × (25 − 9) = 3,14 × 16 = 50,24.<br>Distratores: 78,50 m² é o círculo externo inteiro (esqueceu de descontar o chafariz); 28,26 m² é a área do chafariz; 37,68 m² vem de multiplicar o comprimento da borda do chafariz pela largura (2 × 3,14 × 3 × 2), que ignora que a faixa fica mais longa por fora; 62,80 m² faz o mesmo com a borda externa (2 × 3,14 × 5 × 2)."
+  },
+  {
+   "id": "m11-q33",
+   "sub": "figura composta: retângulo e semicírculo",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma praça é formada por um retângulo de 20 m por 10 m e por um semicírculo construído do lado de fora do retângulo, cujo diâmetro é um dos lados de 10 m. A praça será cercada em todo o seu contorno. Considerando π = 3,14, o comprimento da cerca é",
+   "alternativas": [
+    "60,0 m",
+    "65,7 m",
+    "75,7 m",
+    "81,4 m",
+    "91,4 m"
+   ],
+   "correta": 1,
+   "explicacao": "Cerca é contorno: some só as linhas que ficam na borda da figura.<br>1) Lados do retângulo que ficam na borda: 20 + 20 + 10 = 50 m. O outro lado de 10 m virou diâmetro do semicírculo e fica dentro da praça, então não entra.<br>2) Arco do semicírculo: metade da circunferência de raio 5 → π × r = 3,14 × 5 = 15,7 m.<br>3) Cerca: 50 + 15,7 = 65,7 m.<br>Distratores: 60,0 m é o perímetro do retângulo sozinho; 75,7 m soma o perímetro inteiro do retângulo com o arco, cercando também o lado interno; 81,4 m usa a circunferência inteira (31,4 m) no lugar da metade, o mesmo que tomar o diâmetro como raio; 91,4 m junta os dois erros (60 + 31,4)."
+  },
+  {
+   "id": "m11-q34",
+   "sub": "terreno em L: perímetro",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um terreno retangular de 30 m por 20 m teve um canto retangular de 10 m por 8 m desapropriado para o alargamento de uma esquina. O perímetro do terreno que restou é",
+   "alternativas": [
+    "64 m",
+    "82 m",
+    "100 m",
+    "118 m",
+    "136 m"
+   ],
+   "correta": 2,
+   "explicacao": "Retirar um canto retangular muda a área, mas não muda o perímetro: os dois lados novos do recorte têm exatamente o mesmo tamanho dos dois trechos de borda que saíram.<br>1) Lados do terreno em L: 30 − 10 = 20; depois 8; depois 10; depois 20 − 8 = 12; e os lados inteiros 20 e 30.<br>2) Soma: 20 + 8 + 10 + 12 + 20 + 30 = 100 m.<br>3) Confere com o retângulo cheio: 2 × (30 + 20) = 100 m.<br>Distratores: 82 m tira do perímetro os dois trechos removidos (10 + 8) e esquece os dois lados novos; 118 m soma os lados novos sem tirar os removidos; 64 m e 136 m subtraem ou somam o perímetro inteiro do canto (36 m). A área, essa sim, diminui: 600 − 80 = 520 m²."
+  },
+  {
+   "id": "m11-q35",
+   "sub": "faixa ao redor: área e custo",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Uma quadra poliesportiva retangular de 40 m por 25 m ganhará uma calçada de 2 m de largura em toda a sua volta, pelo lado de fora. Se o metro quadrado da calçada custa R$ 50,00, o custo total da calçada será de",
+   "alternativas": [
+    "R$ 6.700,00",
+    "R$ 13.000,00",
+    "R$ 13.800,00",
+    "R$ 14.600,00",
+    "R$ 63.800,00"
+   ],
+   "correta": 2,
+   "explicacao": "Área da faixa = área do retângulo externo − área da quadra.<br>1) Dimensões externas: a calçada aparece dos dois lados, então some 2 × 2 = 4 m em cada dimensão → 44 m por 29 m.<br>2) Área externa: 44 × 29 = 1.276 m². Área da quadra: 40 × 25 = 1.000 m².<br>3) Calçada: 1.276 − 1.000 = 276 m².<br>4) Custo: 276 × 50 = R$ 13.800,00.<br>Distratores: R$ 6.700,00 soma a largura só uma vez (42 × 27 − 1.000 = 134 m²); R$ 13.000,00 multiplica o perímetro da quadra (130 m) pela largura e esquece os 4 cantos de 2 × 2; R$ 14.600,00 usa o perímetro externo (146 m) × 2, contando os cantos duas vezes; R$ 63.800,00 cobra a área externa inteira, incluindo a quadra."
+  },
+  {
+   "id": "m11-q36",
+   "sub": "ladrilhar piso: peças e embalagens",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "O piso de uma sala de atendimento da prefeitura, de 6 m por 4,5 m, será revestido com placas de 30 cm por 30 cm, vendidas em caixas com 12 placas. Prevendo 10% a mais de placas para perdas, a quantidade mínima de caixas que deve ser comprada é",
+   "alternativas": [
+    "25",
+    "26",
+    "27",
+    "28",
+    "31"
+   ],
+   "correta": 3,
+   "explicacao": "1) Placas por lado (mesma unidade, cm): 600 ÷ 30 = 20 e 450 ÷ 30 = 15 → 20 × 15 = 300 placas. (Pela área: 27 m² ÷ 0,09 m² = 300.)<br>2) Perdas de 10%: 300 × 1,1 = 330 placas.<br>3) Caixas: 330 ÷ 12 = 27,5. Como não se compra meia caixa, arredonda-se para cima: 28 caixas.<br>Distratores: 27 arredonda para baixo e deixa faltar placa; 25 esquece as perdas (300 ÷ 12); 26 soma 10 placas em vez de 10% (310 ÷ 12 ≈ 25,8); 31 aplica os 10% duas vezes (300 × 1,1 × 1,1 = 363; 363 ÷ 12 ≈ 30,25)."
+  },
+  {
+   "id": "m11-q37",
+   "sub": "redução de x% nos lados → área",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para abrir espaço a um ponto de ônibus, a prefeitura vai reduzir em 20% cada lado de um canteiro quadrado, que continuará quadrado. A área do canteiro diminuirá em",
+   "alternativas": [
+    "20%",
+    "36%",
+    "40%",
+    "44%",
+    "64%"
+   ],
+   "correta": 1,
+   "explicacao": "Quando todos os lados são multiplicados por um fator, a área é multiplicada pelo quadrado desse fator.<br>1) Reduzir 20% é multiplicar o lado por 0,8.<br>2) Área: 0,8 × 0,8 = 0,64 da área original.<br>3) A área passou a ser 64% da original, logo diminuiu 100% − 64% = 36%.<br>Teste com número: lado 10 → área 100; lado 8 → área 64; perdeu 36.<br>Distratores: 20% supõe que a área cai na mesma proporção do lado; 40% soma 20% + 20%; 64% é o quanto a área passou a ser, não o quanto diminuiu (pegadinha \"diminuiu em\" × \"passou a ser\"); 44% é o aumento da área quando o lado cresce 20%, troca entre aumento e redução."
+  },
+  {
+   "id": "m11-q38",
+   "sub": "área multiplicada por k → lado",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma praça quadrada tem perímetro de 60 m. Após uma reforma, ela continuou quadrada, mas sua área ficou 4 vezes maior. O lado da praça reformada mede",
+   "alternativas": [
+    "30 m",
+    "45 m",
+    "60 m",
+    "120 m",
+    "240 m"
+   ],
+   "correta": 0,
+   "explicacao": "1) Lado original: 60 ÷ 4 = 15 m; área original 15 × 15 = 225 m².<br>2) Área nova: 4 × 225 = 900 m².<br>3) Lado novo: √900 = 30 m.<br>Atalho: se a área fica k² vezes maior, o lado fica k vezes maior. Área × 4 = 2² → lado × 2 → 15 × 2 = 30 m.<br>Distratores: 60 m multiplica o lado por 4, como se lado e área crescessem na mesma proporção; 45 m multiplica o lado por 3; 120 m é o novo perímetro (4 × 30), não o lado pedido; 240 m multiplica o perímetro por 4."
+  },
+  {
+   "id": "m11-q39",
+   "sub": "Pitágoras: escada apoiada",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Para trocar uma lâmpada, um eletricista da prefeitura apoia uma escada de 2,5 m numa parede vertical, com o topo a 2,4 m do chão plano. A escada escorrega e o topo desce 0,4 m, ainda encostado na parede. O pé da escada se afastou da parede",
+   "alternativas": [
+    "0,4 m",
+    "0,7 m",
+    "0,8 m",
+    "1,1 m",
+    "1,5 m"
+   ],
+   "correta": 2,
+   "explicacao": "A escada (2,5 m) é sempre a hipotenusa; parede e chão são os catetos.<br>1) Antes: catetos 2,4 e x. 2,5² − 2,4² = 6,25 − 5,76 = 0,49 → x = 0,7 m (terno 7-24-25 dividido por 10).<br>2) Depois: topo a 2,4 − 0,4 = 2,0 m. 2,5² − 2,0² = 6,25 − 4 = 2,25 → pé a 1,5 m (terno 3-4-5 multiplicado por 0,5).<br>3) Quanto se afastou: 1,5 − 0,7 = 0,8 m.<br>Distratores: 0,4 m supõe que o pé anda o mesmo que o topo desce (falso: a relação não é linear); 0,7 m é a distância inicial; 1,5 m é a distância final, e não o afastamento; 1,1 m soma 0,7 com 0,4."
+  },
+  {
+   "id": "m11-q40",
+   "sub": "preço por m²: comparação de terrenos",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Dois terrenos estão à venda. Terreno 1: retangular, com 12 m de frente e 30 m de fundo, por R$ 108.000,00. Terreno 2: em forma de trapézio, com frente de 10 m e fundo de 14 m (lados paralelos) e 25 m de distância entre a frente e o fundo, por R$ 99.000,00. Comparando o preço por metro quadrado, o terreno 2 é",
+   "alternativas": [
+    "R$ 30,00 mais caro por m²",
+    "R$ 30,00 mais barato por m²",
+    "R$ 25,00 mais barato por m²",
+    "R$ 135,00 mais barato por m²",
+    "R$ 96,00 mais caro por m²"
+   ],
+   "correta": 0,
+   "explicacao": "Compare o preço por m², e não o preço total.<br>1) Terreno 1: área 12 × 30 = 360 m²; preço por m² = 108.000 ÷ 360 = R$ 300,00.<br>2) Terreno 2: área do trapézio = (10 + 14) × 25 ÷ 2 = 300 m²; preço por m² = 99.000 ÷ 300 = R$ 330,00.<br>3) Diferença: 330 − 300 = R$ 30,00 a mais por m² no terreno 2.<br>Distratores: \"R$ 30,00 mais barato\" inverte a comparação, pois o terreno 2 custa menos no total, mas é menor; \"R$ 25,00 mais barato\" divide a diferença dos preços totais (9.000) pela área do terreno 1; \"R$ 135,00 mais barato\" esquece o ÷ 2 do trapézio (600 m² → R$ 165,00); \"R$ 96,00 mais caro\" usa só a frente como base (10 × 25 = 250 m² → R$ 396,00)."
+  }
+ ],
+ "mapa": {
+  "centro": "Geometria plana",
+  "ramos": [
+   {
+    "titulo": "Pitágoras",
+    "itens": [
+     "hipotenusa² = cateto² + cateto²; cateto: subtraia",
+     "Ternos 3-4-5, 5-12-13, 8-15-17, 7-24-25, 20-21-29",
+     "Diagonal do quadrado = lado × √2",
+     "Hipotenusa < soma dos catetos: não some os lados"
+    ]
+   },
+   {
+    "titulo": "Retângulo e faixa",
+    "itens": [
+     "Perímetro 2 × (c + l); área c × l",
+     "Metade do perímetro = c + l",
+     "Faixa ao redor: cada dimensão + 2 × largura"
+    ]
+   },
+   {
+    "titulo": "Áreas e terrenos",
+    "itens": [
+     "Triângulo b × h ÷ 2; paralelogramo b × h",
+     "Trapézio (B + b) × h ÷ 2; losango D × d ÷ 2",
+     "Terreno em L: complete e subtraia, ou corte e some",
+     "Pisos = área do chão ÷ área da peça"
+    ]
+   },
+   {
+    "titulo": "Círculo",
+    "itens": [
+     "C = 2 × π × r; A = π × r²",
+     "Raio = metade do diâmetro",
+     "Dado C: C → r → A, com o π do enunciado"
+    ]
+   },
+   {
+    "titulo": "Tales e semelhança",
+    "itens": [
+     "Paralelas: trechos proporcionais nas transversais",
+     "Sombras: altura ÷ sombra igual para todos",
+     "Lados × k; área × k² (lado + 20% → área + 44%)"
+    ]
+   },
+   {
+    "titulo": "Ângulos",
+    "itens": [
+     "Complementares 90°; suplementares 180°",
+     "Paralelas: alternos iguais; colaterais somam 180°",
+     "Triângulo 180°; polígono (n − 2) × 180°"
+    ]
+   }
   ]
+ }
 }

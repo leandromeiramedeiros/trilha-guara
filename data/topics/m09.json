@@ -24,7 +24,12 @@
     {
      "t": "conceito",
      "titulo": "13h52 + 37 min não é 13h89",
-     "html": "<p>Um serviço começa às <b>13h52</b> e dura <b>37 min</b>. Quem soma como número decimal chega a \"13h89\", horário que não existe.</p><p>A hora tem <b>60 minutos</b>, não 100. Use a <b>ponte pela hora cheia</b>: faltam 8 min para as 14h00; dos 37, sobram 29.</p><svg viewBox=\"0 0 320 92\"><line x1=\"16\" y1=\"56\" x2=\"304\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"40\" y1=\"50\" x2=\"40\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"120\" y1=\"50\" x2=\"120\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"280\" y1=\"50\" x2=\"280\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M40 56 Q80 22 120 56\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><path d=\"M120 56 Q200 4 280 56\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"80\" y=\"26\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">+ 8 min</text><text x=\"200\" y=\"18\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">+ 29 min</text><text x=\"40\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">13h52</text><text x=\"120\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">14h00</text><text x=\"280\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">14h29</text></svg><div class=\"formula\">13h52 + 37 min = 14h29</div>"
+     "html": "<p>Um serviço começa às <b>13h52</b> e dura <b>37 min</b>. Quem soma como número decimal chega a \"13h89\", horário que não existe.</p><p>A hora tem <b>60 minutos</b>, não 100. Use a <b>ponte pela hora cheia</b>: faltam 8 min para as 14h00; dos 37, sobram 29.</p><svg viewBox=\"0 0 320 92\"><line x1=\"16\" y1=\"56\" x2=\"304\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"40\" y1=\"50\" x2=\"40\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"120\" y1=\"50\" x2=\"120\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"280\" y1=\"50\" x2=\"280\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M40 56 Q80 22 120 56\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><path d=\"M120 56 Q200 4 280 56\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"80\" y=\"26\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">+ 8 min</text><text x=\"200\" y=\"18\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">+ 29 min</text><text x=\"40\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">13h52</text><text x=\"120\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">14h00</text><text x=\"280\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">14h29</text></svg><div class=\"formula\">13h52 + 37 min = 14h29</div>",
+     "pontos": [
+      "Hora tem <b>60 min</b>, não 100: 13h89 não existe",
+      "Ponte pela hora cheia: 13h52 + 8 min = 14h00",
+      "Dos 37 min sobram 29 → <b>14h29</b>"
+     ]
     },
     {
      "t": "exemplo",
@@ -37,7 +42,8 @@
       "Converta para horas: 120 ÷ 60 = <b>2 h</b> exatas.",
       "Ande no relógio: 8h45 + 2 h = <b>10h45</b>."
      ],
-     "resposta": "<b>10h45</b>. Quem conta 3 intervalos acha 130 min e marca 10h55, o tipo de valor que a banca deixa pronto entre as alternativas."
+     "resposta": "<b>10h45</b>. Quem conta 3 intervalos acha 130 min e marca 10h55, o tipo de valor que a banca deixa pronto entre as alternativas.",
+     "fig": "<svg viewBox=\"0 0 320 124\"><rect x=\"20\" y=\"50\" width=\"93.3\" height=\"26\" stroke=\"currentColor\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke-width=\"2\"/><rect x=\"113.3\" y=\"50\" width=\"23.4\" height=\"26\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><rect x=\"136.7\" y=\"50\" width=\"81.6\" height=\"26\" stroke=\"currentColor\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke-width=\"2\"/><rect x=\"218.3\" y=\"50\" width=\"23.4\" height=\"26\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><rect x=\"241.7\" y=\"50\" width=\"58.3\" height=\"26\" stroke=\"currentColor\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke-width=\"2\"/><text x=\"66.7\" y=\"68\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">40 min</text><text x=\"177.5\" y=\"68\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">35 min</text><text x=\"270.8\" y=\"68\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">25 min</text><text x=\"125\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">pausa 10</text><text x=\"230\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">pausa 10</text><text x=\"20\" y=\"96\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">8h45</text><text x=\"300\" y=\"96\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">10h45</text><text x=\"160\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">100 + 20 = 120 min = 2 h</text><text x=\"160\" y=\"118\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3 etapas: só 2 pausas</text></svg>"
     },
     {
      "t": "quiz",
@@ -54,7 +60,13 @@
     {
      "t": "conceito",
      "titulo": "Duração = fim − início, em três saltos",
-     "html": "<p>Para saber quanto tempo passou das 7h40 às 11h15, ande do início ao fim em <b>três saltos</b>: até a hora cheia, entre horas cheias e a sobra.</p><svg viewBox=\"0 0 320 92\"><line x1=\"12\" y1=\"56\" x2=\"308\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"32\" y1=\"50\" x2=\"32\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"96\" y1=\"50\" x2=\"96\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"228\" y1=\"50\" x2=\"228\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"288\" y1=\"50\" x2=\"288\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M32 56 Q64 26 96 56\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><path d=\"M96 56 Q162 6 228 56\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><path d=\"M228 56 Q258 26 288 56\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"64\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">20 min</text><text x=\"162\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3 h</text><text x=\"258\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">15 min</text><text x=\"32\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">7h40</text><text x=\"96\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">8h00</text><text x=\"228\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">11h00</text><text x=\"288\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">11h15</text></svg><div class=\"formula\">20 min + 3 h + 15 min = 3 h 35 min</div><table><thead><tr><th>unidade</th><th>vale</th></tr></thead><tbody><tr><td>1 h</td><td>60 min</td></tr><tr><td>1 min</td><td>60 s</td></tr><tr><td>1 dia</td><td>24 h</td></tr></tbody></table><div class=\"callout\">Passou da meia-noite? Vá até as 24h e some o que vem depois.</div>"
+     "html": "<p>Para saber quanto tempo passou das 7h40 às 11h15, ande do início ao fim em <b>três saltos</b>: até a hora cheia, entre horas cheias e a sobra.</p><svg viewBox=\"0 0 320 92\"><line x1=\"12\" y1=\"56\" x2=\"308\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"32\" y1=\"50\" x2=\"32\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"96\" y1=\"50\" x2=\"96\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"228\" y1=\"50\" x2=\"228\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"288\" y1=\"50\" x2=\"288\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M32 56 Q64 26 96 56\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><path d=\"M96 56 Q162 6 228 56\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><path d=\"M228 56 Q258 26 288 56\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"64\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">20 min</text><text x=\"162\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3 h</text><text x=\"258\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">15 min</text><text x=\"32\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">7h40</text><text x=\"96\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">8h00</text><text x=\"228\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">11h00</text><text x=\"288\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">11h15</text></svg><div class=\"formula\">20 min + 3 h + 15 min = 3 h 35 min</div><table><thead><tr><th>unidade</th><th>vale</th></tr></thead><tbody><tr><td>1 h</td><td>60 min</td></tr><tr><td>1 min</td><td>60 s</td></tr><tr><td>1 dia</td><td>24 h</td></tr></tbody></table><div class=\"callout\">Passou da meia-noite? Vá até as 24h e some o que vem depois.</div>",
+     "pontos": [
+      "Duração = fim − início, em <b>3 saltos</b>",
+      "Até a hora cheia, entre horas cheias, a sobra",
+      "7h40 → 11h15: 20 min + 3 h + 15 min = <b>3 h 35 min</b>",
+      "Passou da meia-noite? Vá até 24h e some o resto"
+     ]
     },
     {
      "t": "exemplo",
@@ -66,7 +78,8 @@
       "Terceiro salto, a sobra: de 11h00 até 11h13 são <b>13 min</b>.",
       "Some os saltos: 12 min + 1 h + 13 min = <b>1 h 25 min</b>."
      ],
-     "resposta": "<b>1 h 25 min</b>. Checagem de ida: 9h48 + 1 h = 10h48; mais 12 min dá 11h00; mais 13 min dá 11h13. Subtrair como decimal (11,13 − 9,48 = 1,65) leva ao erro."
+     "resposta": "<b>1 h 25 min</b>. Checagem de ida: 9h48 + 1 h = 10h48; mais 12 min dá 11h00; mais 13 min dá 11h13. Subtrair como decimal (11,13 − 9,48 = 1,65) leva ao erro.",
+     "fig": "<svg viewBox=\"0 0 320 120\"><line x1=\"12\" y1=\"60\" x2=\"308\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M25 54 V66 M63 54 V66 M253.6 54 V66 M295 54 V66\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><path d=\"M25 60 Q44 30 63 60\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><path d=\"M63 60 Q158 10 253.6 60\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><path d=\"M253.6 60 Q274 30 295 60\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"44\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">12 min</text><text x=\"158\" y=\"26\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 h</text><text x=\"274\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">13 min</text><text x=\"25\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">9h48</text><text x=\"63\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">10h00</text><text x=\"253.6\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">11h00</text><text x=\"295\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">11h13</text><text x=\"160\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">12 min + 1 h + 13 min = 1 h 25 min</text></svg>"
     },
     {
      "t": "quiz",
@@ -96,7 +109,14 @@
     {
      "t": "dica",
      "titulo": "Como a VUNESP cobra: horários",
-     "html": "<ul><li><b>Intervalos</b>: n etapas seguidas têm n − 1 intervalos. É o erro do \"poste e cerca\": nas provas analisadas, há alternativa pronta para quem conta um a mais ou um a menos.</li><li><b>Remédio e alarme</b>: a dose da hora zero conta. De 8 em 8 h, das 6h às 22h, são 3 doses (6h, 14h e 22h), não 2.</li><li><b>Última linha</b>: pede o horário de término ou a duração? As alternativas vêm por extenso, como \"8 horas e 45 minutos\".</li><li><b>Método</b>: tudo em minutos, conta, e só no fim volte para horas.</li></ul>"
+     "html": "<ul><li><b>Intervalos</b>: n etapas seguidas têm n − 1 intervalos. É o erro do \"poste e cerca\": nas provas analisadas, há alternativa pronta para quem conta um a mais ou um a menos.</li><li><b>Remédio e alarme</b>: a dose da hora zero conta. De 8 em 8 h, das 6h às 22h, são 3 doses (6h, 14h e 22h), não 2.</li><li><b>Última linha</b>: pede o horário de término ou a duração? As alternativas vêm por extenso, como \"8 horas e 45 minutos\".</li><li><b>Método</b>: tudo em minutos, conta, e só no fim volte para horas.</li></ul>",
+     "pontos": [
+      "n etapas seguidas têm <b>n − 1</b> intervalos",
+      "Dose da hora zero conta: 8 em 8 h, 6h a 22h = <b>3 doses</b>",
+      "Tudo em minutos, conta, só no fim volte para horas",
+      "Pedem término ou duração? Leia a última linha"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 124\"><line x1=\"20\" y1=\"64\" x2=\"300\" y2=\"64\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"64\" r=\"6\" stroke=\"currentColor\" fill=\"currentColor\"/><circle cx=\"160\" cy=\"64\" r=\"6\" stroke=\"currentColor\" fill=\"currentColor\"/><circle cx=\"280\" cy=\"64\" r=\"6\" stroke=\"currentColor\" fill=\"currentColor\"/><path d=\"M40 56 Q100 26 160 56\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><path d=\"M160 56 Q220 26 280 56\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"160\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">a dose da hora zero conta</text><text x=\"100\" y=\"36\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">8 h</text><text x=\"220\" y=\"36\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">8 h</text><text x=\"40\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">6h</text><text x=\"160\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">14h</text><text x=\"280\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">22h</text><text x=\"160\" y=\"114\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">3 doses, não 2</text></svg>"
     }
    ]
   },
@@ -108,7 +128,13 @@
     {
      "t": "conceito",
      "titulo": "7,5 h não é 7 h 05 nem 7 h 50",
-     "html": "<p>Sua regra de três deu <b>7,5 h</b>. Nas alternativas: 7 h 05 min, 7 h 30 min e 7 h 50 min. Qual marcar?</p><p>A vírgula conta <b>pedaços de hora</b>, e a hora tem 60 min. Regra: <b>parte decimal × 60</b>.</p><div class=\"formula\">0,5 h × 60 = 30 min → 7 h 30 min</div><svg viewBox=\"0 0 320 84\"><rect x=\"20\" y=\"30\" width=\"280\" height=\"22\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><line x1=\"90\" y1=\"30\" x2=\"90\" y2=\"52\" stroke=\"currentColor\"/><line x1=\"160\" y1=\"30\" x2=\"160\" y2=\"52\" stroke=\"currentColor\"/><line x1=\"230\" y1=\"30\" x2=\"230\" y2=\"52\" stroke=\"currentColor\"/><text x=\"90\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">0,25 h</text><text x=\"160\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">0,5 h</text><text x=\"230\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">0,75 h</text><text x=\"292\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 h</text><text x=\"90\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">15 min</text><text x=\"160\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">30 min</text><text x=\"230\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">45 min</text><text x=\"286\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">60 min</text></svg><table><thead><tr><th>decimal</th><th>minutos</th></tr></thead><tbody><tr><td>0,1 h</td><td>6 min</td></tr><tr><td>0,2 h</td><td>12 min</td></tr><tr><td>0,333… h</td><td>20 min</td></tr><tr><td>0,666… h</td><td>40 min</td></tr></tbody></table>"
+     "html": "<p>Sua regra de três deu <b>7,5 h</b>. Nas alternativas: 7 h 05 min, 7 h 30 min e 7 h 50 min. Qual marcar?</p><p>A vírgula conta <b>pedaços de hora</b>, e a hora tem 60 min. Regra: <b>parte decimal × 60</b>.</p><div class=\"formula\">0,5 h × 60 = 30 min → 7 h 30 min</div><svg viewBox=\"0 0 320 84\"><rect x=\"20\" y=\"30\" width=\"280\" height=\"22\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><line x1=\"90\" y1=\"30\" x2=\"90\" y2=\"52\" stroke=\"currentColor\"/><line x1=\"160\" y1=\"30\" x2=\"160\" y2=\"52\" stroke=\"currentColor\"/><line x1=\"230\" y1=\"30\" x2=\"230\" y2=\"52\" stroke=\"currentColor\"/><text x=\"90\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">0,25 h</text><text x=\"160\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">0,5 h</text><text x=\"230\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">0,75 h</text><text x=\"292\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 h</text><text x=\"90\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">15 min</text><text x=\"160\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">30 min</text><text x=\"230\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">45 min</text><text x=\"286\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">60 min</text></svg><table><thead><tr><th>decimal</th><th>minutos</th></tr></thead><tbody><tr><td>0,1 h</td><td>6 min</td></tr><tr><td>0,2 h</td><td>12 min</td></tr><tr><td>0,333… h</td><td>20 min</td></tr><tr><td>0,666… h</td><td>40 min</td></tr></tbody></table>",
+     "pontos": [
+      "Hora decimal: <b>parte decimal × 60</b>",
+      "7,5 h = <b>7 h 30 min</b> (não 7 h 05 nem 7 h 50)",
+      "0,25 h = 15 min; 0,75 h = 45 min; 0,1 h = 6 min",
+      "0,333… h = 20 min; 0,666… h = 40 min"
+     ]
     },
     {
      "t": "exemplo",
@@ -120,7 +146,8 @@
       "Transforme a fração de hora em minutos: 3/4 × 60 = <b>45 min</b>.",
       "Junte as duas partes: <b>6 h 45 min</b>."
      ],
-     "resposta": "<b>6 h 45 min</b>. Checagem: 54 ÷ 8 = 6,75 h, e 0,75 × 60 = 45 min. Quem lê 6,75 como \"6 h 75 min\" erra."
+     "resposta": "<b>6 h 45 min</b>. Checagem: 54 ÷ 8 = 6,75 h, e 0,75 × 60 = 45 min. Quem lê 6,75 como \"6 h 75 min\" erra.",
+     "fig": "<svg viewBox=\"0 0 320 120\"><rect x=\"20\" y=\"30\" width=\"270\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.15\"/><rect x=\"20\" y=\"30\" width=\"280\" height=\"30\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><path d=\"M60 30 V60 M100 30 V60 M140 30 V60 M180 30 V60 M220 30 V60 M260 30 V60\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"160\" y=\"18\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">54 ÷ 8: 6 h e sobram 6 m²</text><text x=\"40\" y=\"50\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">8 m²</text><text x=\"280\" y=\"50\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">6 m²</text><text x=\"140\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">6 h inteiras = 48 m²</text><text x=\"280\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3/4 h</text><text x=\"160\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3/4 × 60 = 45 min → 6 h 45 min</text></svg>"
     },
     {
      "t": "quiz",
@@ -137,7 +164,13 @@
     {
      "t": "conceito",
      "titulo": "Conta com tempo: tudo na menor unidade",
-     "html": "<p>Dividir 3 h 20 min por 4 \"em pedaços\" confunde. O caminho seguro tem três passos:</p><ol><li><b>Converta</b> tudo para minutos (ou segundos).</li><li><b>Faça a conta</b> com um número só.</li><li><b>Reconverta</b>: divida por 60; o quociente é a unidade maior e o resto é a menor.</li></ol><svg viewBox=\"0 0 320 70\"><rect x=\"6\" y=\"14\" width=\"78\" height=\"30\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"45\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3 h 20 min</text><line x1=\"86\" y1=\"29\" x2=\"98\" y2=\"29\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"97,25 104,29 97,33\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"106\" y=\"14\" width=\"62\" height=\"30\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"137\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">200 min</text><line x1=\"170\" y1=\"29\" x2=\"182\" y2=\"29\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"181,25 188,29 181,33\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"190\" y=\"14\" width=\"40\" height=\"30\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"210\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">÷ 4</text><line x1=\"232\" y1=\"29\" x2=\"244\" y2=\"29\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"243,25 250,29 243,33\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"252\" y=\"14\" width=\"62\" height=\"30\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"283\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">50 min</text><text x=\"45\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">dado</text><text x=\"137\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">em minutos</text><text x=\"210\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">conta</text><text x=\"283\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">resposta</text></svg><div class=\"callout\">Sobrou resto em minutos? Multiplique o resto por 60 e continue a divisão em segundos.</div>"
+     "html": "<p>Dividir 3 h 20 min por 4 \"em pedaços\" confunde. O caminho seguro tem três passos:</p><ol><li><b>Converta</b> tudo para minutos (ou segundos).</li><li><b>Faça a conta</b> com um número só.</li><li><b>Reconverta</b>: divida por 60; o quociente é a unidade maior e o resto é a menor.</li></ol><svg viewBox=\"0 0 320 70\"><rect x=\"6\" y=\"14\" width=\"78\" height=\"30\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"45\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3 h 20 min</text><line x1=\"86\" y1=\"29\" x2=\"98\" y2=\"29\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"97,25 104,29 97,33\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"106\" y=\"14\" width=\"62\" height=\"30\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"137\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">200 min</text><line x1=\"170\" y1=\"29\" x2=\"182\" y2=\"29\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"181,25 188,29 181,33\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"190\" y=\"14\" width=\"40\" height=\"30\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"210\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">÷ 4</text><line x1=\"232\" y1=\"29\" x2=\"244\" y2=\"29\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"243,25 250,29 243,33\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"252\" y=\"14\" width=\"62\" height=\"30\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"283\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">50 min</text><text x=\"45\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">dado</text><text x=\"137\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">em minutos</text><text x=\"210\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">conta</text><text x=\"283\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">resposta</text></svg><div class=\"callout\">Sobrou resto em minutos? Multiplique o resto por 60 e continue a divisão em segundos.</div>",
+     "pontos": [
+      "Converta tudo para minutos (ou segundos)",
+      "Conta com um número só: 200 min ÷ 4 = <b>50 min</b>",
+      "Reconverta: ÷ 60; quociente e resto",
+      "Sobrou resto em minutos? × 60 e divida em segundos"
+     ]
     },
     {
      "t": "exemplo",
@@ -150,7 +183,8 @@
       "Divida o resto: 120 ÷ 4 = <b>30 s</b>.",
       "Junte as duas partes: <b>27 min 30 s</b>."
      ],
-     "resposta": "<b>27 min 30 s</b>. Checagem: 4 × 27 min = 108 min e 4 × 30 s = 2 min; total 110 min. Na conta com vírgula daria 27,5 min, que é 27 min e meio, não 27 min 50 s."
+     "resposta": "<b>27 min 30 s</b>. Checagem: 4 × 27 min = 108 min e 4 × 30 s = 2 min; total 110 min. Na conta com vírgula daria 27,5 min, que é 27 min e meio, não 27 min 50 s.",
+     "fig": "<svg viewBox=\"0 0 320 136\"><rect x=\"20\" y=\"30\" width=\"280\" height=\"28\" stroke=\"currentColor\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke-width=\"2\"/><path d=\"M90 30 V58 M160 30 V58 M230 30 V58\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"160\" y=\"18\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 h 50 min = 110 min</text><text x=\"160\" y=\"80\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">cada caixa: 27 min 30 s</text><text x=\"160\" y=\"104\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">110 ÷ 4 = 27, resto 2 min</text><text x=\"160\" y=\"126\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2 × 60 = 120 s; 120 ÷ 4 = 30 s</text></svg>"
     },
     {
      "t": "quiz",
@@ -179,7 +213,13 @@
     {
      "t": "dica",
      "titulo": "Como a VUNESP cobra: o decimal de tempo",
-     "html": "<p>Nas provas analisadas, ler o <b>decimal como minutos ou segundos</b> tem alternativa pronta: em uma delas, 1,33 min lido como \"1 min 33 s\" levava a 93 s, e o certo eram 80 s.</p><ul><li>As divisões costumam dar dízima em hora: 4,666… h é 4 h 40 min; 8,75 h é 8 h 45 min.</li><li>Atalho: <b>pare no resto</b> e multiplique o resto por 60. Você nem chega a ver a dízima.</li><li>Leia a última linha: a banca às vezes pede <b>quanto tempo a mais</b>, não o novo tempo.</li></ul>"
+     "html": "<p>Nas provas analisadas, ler o <b>decimal como minutos ou segundos</b> tem alternativa pronta: em uma delas, 1,33 min lido como \"1 min 33 s\" levava a 93 s, e o certo eram 80 s.</p><ul><li>As divisões costumam dar dízima em hora: 4,666… h é 4 h 40 min; 8,75 h é 8 h 45 min.</li><li>Atalho: <b>pare no resto</b> e multiplique o resto por 60. Você nem chega a ver a dízima.</li><li>Leia a última linha: a banca às vezes pede <b>quanto tempo a mais</b>, não o novo tempo.</li></ul>",
+     "pontos": [
+      "Decimal lido como minutos tem alternativa pronta",
+      "1,33 min ≠ 1 min 33 s: certo <b>80 s</b>, não 93 s",
+      "4,666… h = 4 h 40 min; 8,75 h = 8 h 45 min",
+      "Pare no resto e × 60; pedem <b>quanto a mais</b>?"
+     ]
     }
    ]
   },
@@ -191,7 +231,12 @@
     {
      "t": "conceito",
      "titulo": "2 m³ são 200 litros? Não: 2.000",
-     "html": "<p>Uma caixa-d'água de <b>2 m³</b> guarda quantos litros? Quem responde 200 perde a questão: são <b>2.000 L</b>.</p><p>Um cubo de 1 m de aresta é a caixa de <b>mil litros</b>. O litro é um cubo de 10 cm de aresta.</p><svg viewBox=\"0 0 320 150\"><rect x=\"18\" y=\"30\" width=\"60\" height=\"60\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><polygon points=\"18,30 32,16 92,16 78,30\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><polygon points=\"78,30 92,16 92,76 78,90\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><rect x=\"138\" y=\"50\" width=\"40\" height=\"40\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><polygon points=\"138,50 148,40 188,40 178,50\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><polygon points=\"178,50 188,40 188,80 178,90\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><rect x=\"252\" y=\"68\" width=\"22\" height=\"22\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><polygon points=\"252,68 258,62 280,62 274,68\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><polygon points=\"274,68 280,62 280,84 274,90\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"55\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 m³</text><text x=\"55\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">= 1.000 L</text><text x=\"55\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">aresta 1 m</text><text x=\"162\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 dm³</text><text x=\"162\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">= 1 L</text><text x=\"162\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">aresta 10 cm</text><text x=\"266\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 cm³</text><text x=\"266\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">= 1 mL</text><text x=\"266\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">aresta 1 cm</text></svg><div class=\"callout\">De m³ para litro: × 1.000. De litro para m³: ÷ 1.000. E 1 L = 1.000 mL.</div>"
+     "html": "<p>Uma caixa-d'água de <b>2 m³</b> guarda quantos litros? Quem responde 200 perde a questão: são <b>2.000 L</b>.</p><p>Um cubo de 1 m de aresta é a caixa de <b>mil litros</b>. O litro é um cubo de 10 cm de aresta.</p><svg viewBox=\"0 0 320 150\"><rect x=\"18\" y=\"30\" width=\"60\" height=\"60\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><polygon points=\"18,30 32,16 92,16 78,30\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><polygon points=\"78,30 92,16 92,76 78,90\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><rect x=\"138\" y=\"50\" width=\"40\" height=\"40\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><polygon points=\"138,50 148,40 188,40 178,50\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><polygon points=\"178,50 188,40 188,80 178,90\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><rect x=\"252\" y=\"68\" width=\"22\" height=\"22\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><polygon points=\"252,68 258,62 280,62 274,68\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><polygon points=\"274,68 280,62 280,84 274,90\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><text x=\"55\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 m³</text><text x=\"55\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">= 1.000 L</text><text x=\"55\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">aresta 1 m</text><text x=\"162\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 dm³</text><text x=\"162\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">= 1 L</text><text x=\"162\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">aresta 10 cm</text><text x=\"266\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 cm³</text><text x=\"266\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">= 1 mL</text><text x=\"266\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">aresta 1 cm</text></svg><div class=\"callout\">De m³ para litro: × 1.000. De litro para m³: ÷ 1.000. E 1 L = 1.000 mL.</div>",
+     "pontos": [
+      "<b>1 m³ = 1.000 L</b>: 2 m³ = 2.000 L, não 200",
+      "1 dm³ = 1 L (cubo de 10 cm); 1 cm³ = 1 mL",
+      "m³ → L: × 1.000; L → m³: ÷ 1.000"
+     ]
     },
     {
      "t": "exemplo",
@@ -202,7 +247,8 @@
       "Passe para litros: 1 m³ = 1.000 L, então 3 m³ = <b>3.000 L</b>. Essa é a capacidade total.",
       "A pergunta é a água que há lá dentro: 2/3 de 3.000. Divida por 3 (dá 1.000) e multiplique por 2: <b>2.000 L</b>."
      ],
-     "resposta": "<b>2.000 L</b>. A capacidade total (3.000 L) é valor intermediário e costuma aparecer entre as alternativas: releia o que a última linha pede."
+     "resposta": "<b>2.000 L</b>. A capacidade total (3.000 L) é valor intermediário e costuma aparecer entre as alternativas: releia o que a última linha pede.",
+     "fig": "<svg viewBox=\"0 0 320 140\"><rect x=\"40\" y=\"65\" width=\"150\" height=\"50\" fill=\"currentColor\" fill-opacity=\"0.15\"/><rect x=\"40\" y=\"40\" width=\"150\" height=\"75\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><polygon points=\"40,40 70,20 220,20 190,40\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><polygon points=\"190,40 220,20 220,95 190,115\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"65\" x2=\"190\" y2=\"65\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"115\" y=\"132\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2 m</text><text x=\"34\" y=\"82\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">1 m</text><text x=\"228\" y=\"26\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">1,5 m</text><text x=\"115\" y=\"95\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">água: 2/3</text><text x=\"272\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3 m³</text><text x=\"272\" y=\"76\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">= 3.000 L</text><text x=\"272\" y=\"100\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">água:</text><text x=\"272\" y=\"116\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2.000 L</text></svg>"
     },
     {
      "t": "quiz",
@@ -219,7 +265,13 @@
     {
      "t": "conceito",
      "titulo": "Vazão: quanto entra por minuto",
-     "html": "<p><b>Vazão</b> é volume por tempo: L/min, m³/h. Para saber em quanto tempo um reservatório enche ou esvazia:</p><div class=\"formula\">tempo = volume ÷ vazão</div><svg viewBox=\"0 0 320 132\"><text x=\"160\" y=\"12\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">entra: vazão (L/min)</text><line x1=\"160\" y1=\"18\" x2=\"160\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"154,38 166,38 160,48\" fill=\"currentColor\" stroke=\"currentColor\"/><polyline points=\"105,34 105,104 215,104 215,34\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><line x1=\"105\" y1=\"62\" x2=\"215\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"160\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">volume (L)</text><text x=\"160\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">tempo (min) = volume ÷ vazão</text></svg><p>As unidades precisam <b>combinar</b>. Para trocar m³/h por L/min, mude uma unidade de cada vez:</p><div class=\"formula\">6 m³/h = 6.000 L em 60 min = 100 L/min</div>"
+     "html": "<p><b>Vazão</b> é volume por tempo: L/min, m³/h. Para saber em quanto tempo um reservatório enche ou esvazia:</p><div class=\"formula\">tempo = volume ÷ vazão</div><svg viewBox=\"0 0 320 132\"><text x=\"160\" y=\"12\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">entra: vazão (L/min)</text><line x1=\"160\" y1=\"18\" x2=\"160\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"154,38 166,38 160,48\" fill=\"currentColor\" stroke=\"currentColor\"/><polyline points=\"105,34 105,104 215,104 215,34\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><line x1=\"105\" y1=\"62\" x2=\"215\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"160\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">volume (L)</text><text x=\"160\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">tempo (min) = volume ÷ vazão</text></svg><p>As unidades precisam <b>combinar</b>. Para trocar m³/h por L/min, mude uma unidade de cada vez:</p><div class=\"formula\">6 m³/h = 6.000 L em 60 min = 100 L/min</div>",
+     "pontos": [
+      "Vazão = volume por tempo (L/min, m³/h)",
+      "<b>tempo = volume ÷ vazão</b>",
+      "Unidades têm de combinar: troque uma de cada vez",
+      "6 m³/h = 6.000 L em 60 min = <b>100 L/min</b>"
+     ]
     },
     {
      "t": "exemplo",
@@ -230,7 +282,8 @@
       "Tempo = volume ÷ vazão = 4.500 ÷ 50. Corte um zero de cada: 450 ÷ 5 = <b>90 min</b>.",
       "Converta para horas e minutos: 90 = 60 + 30, isto é, <b>1 h 30 min</b>."
      ],
-     "resposta": "<b>1 h 30 min</b>. Checagem: 50 L/min × 90 min = 4.500 L. Em hora decimal, 90 min são 1,5 h, e não 1,30 h."
+     "resposta": "<b>1 h 30 min</b>. Checagem: 50 L/min × 90 min = 4.500 L. Em hora decimal, 90 min são 1,5 h, e não 1,30 h.",
+     "fig": "<svg viewBox=\"0 0 320 150\"><line x1=\"160\" y1=\"10\" x2=\"160\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"154,30 166,30 160,40\" stroke=\"currentColor\" fill=\"currentColor\"/><polyline points=\"100,44 100,120 220,120 220,44\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><rect x=\"100\" y=\"64\" width=\"120\" height=\"56\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"172\" y=\"26\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">50 L/min</text><text x=\"160\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">4,5 m³</text><text x=\"160\" y=\"106\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">= 4.500 L</text><text x=\"160\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">4.500 ÷ 50 = 90 min = 1 h 30 min</text></svg>"
     },
     {
      "t": "quiz",
@@ -247,7 +300,14 @@
     {
      "t": "conceito",
      "titulo": "Massa: de mil em mil",
-     "html": "<p>Nas unidades de massa que aparecem em prova, cada salto vale <b>1.000</b>:</p><table><thead><tr><th>de</th><th>para</th><th>conta</th></tr></thead><tbody><tr><td>tonelada (t)</td><td>kg</td><td>× 1.000</td></tr><tr><td>kg</td><td>g</td><td>× 1.000</td></tr><tr><td>g</td><td>mg</td><td>× 1.000</td></tr></tbody></table><p>Voltando, divida por 1.000. Exemplos: 2,4 t = 2.400 kg; 750 g = 0,75 kg; um comprimido de 500 mg tem 0,5 g.</p><p>Por dentro, a massa usa a mesma escada do comprimento, de 10 em 10: kg, hg, dag, g, dg, cg, mg (1 dag = 10 g). A capacidade também: kL, hL, daL, L, dL, cL, mL (1 dL = 100 mL). De kg para g são 3 degraus de uma vez, por isso × 1.000.</p><div class=\"callout\">Regra de bolso: unidade <b>menor</b>, número <b>maior</b>. Passou de kg para g e o número diminuiu? A conta está invertida.</div>"
+     "html": "<p>Nas unidades de massa que aparecem em prova, cada salto vale <b>1.000</b>:</p><table><thead><tr><th>de</th><th>para</th><th>conta</th></tr></thead><tbody><tr><td>tonelada (t)</td><td>kg</td><td>× 1.000</td></tr><tr><td>kg</td><td>g</td><td>× 1.000</td></tr><tr><td>g</td><td>mg</td><td>× 1.000</td></tr></tbody></table><p>Voltando, divida por 1.000. Exemplos: 2,4 t = 2.400 kg; 750 g = 0,75 kg; um comprimido de 500 mg tem 0,5 g.</p><p>Por dentro, a massa usa a mesma escada do comprimento, de 10 em 10: kg, hg, dag, g, dg, cg, mg (1 dag = 10 g). A capacidade também: kL, hL, daL, L, dL, cL, mL (1 dL = 100 mL). De kg para g são 3 degraus de uma vez, por isso × 1.000.</p><div class=\"callout\">Regra de bolso: unidade <b>menor</b>, número <b>maior</b>. Passou de kg para g e o número diminuiu? A conta está invertida.</div>",
+     "pontos": [
+      "t → kg → g → mg: cada salto <b>× 1.000</b>",
+      "2,4 t = 2.400 kg; 750 g = 0,75 kg; 500 mg = 0,5 g",
+      "Por dentro, degraus de 10: kg, hg, dag, g, dg, cg, mg",
+      "Unidade <b>menor</b>, número <b>maior</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 145\"><polyline points=\"20,30 90,30 90,65 160,65 160,100 230,100 230,135 300,135\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"55\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">t</text><text x=\"125\" y=\"59\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">kg</text><text x=\"195\" y=\"94\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">g</text><text x=\"265\" y=\"129\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">mg</text><text x=\"86\" y=\"52\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">× 1.000</text><text x=\"156\" y=\"87\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">× 1.000</text><text x=\"226\" y=\"122\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">× 1.000</text><text x=\"304\" y=\"24\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">desce: × 1.000</text><text x=\"304\" y=\"42\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">sobe: ÷ 1.000</text><text x=\"14\" y=\"110\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">2,4 t = 2.400 kg</text><text x=\"14\" y=\"128\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">750 g = 0,75 kg</text></svg>"
     },
     {
      "t": "quiz",
@@ -271,12 +331,23 @@
     {
      "t": "conceito",
      "titulo": "1 m² não tem 100 cm²",
-     "html": "<p>Quantos cm² cabem em 1 m²? A resposta que derruba candidatos é 100. O certo é <b>10.000</b>.</p><svg viewBox=\"0 0 320 132\"><rect x=\"110\" y=\"24\" width=\"100\" height=\"100\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"160\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 m = 100 cm</text><text x=\"216\" y=\"78\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">100 cm</text><text x=\"160\" y=\"68\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">100 × 100</text><text x=\"160\" y=\"86\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">= 10.000 cm²</text></svg><p>O fator do comprimento (100) entra <b>uma vez para cada dimensão</b>:</p><table><thead><tr><th>grandeza</th><th>1 m vira</th></tr></thead><tbody><tr><td>comprimento</td><td>100 cm</td></tr><tr><td>área</td><td>100 × 100 = 10.000 cm²</td></tr><tr><td>volume</td><td>100 × 100 × 100 = 1.000.000 cm³</td></tr></tbody></table>"
+     "html": "<p>Quantos cm² cabem em 1 m²? A resposta que derruba candidatos é 100. O certo é <b>10.000</b>.</p><svg viewBox=\"0 0 320 132\"><rect x=\"110\" y=\"24\" width=\"100\" height=\"100\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"160\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 m = 100 cm</text><text x=\"216\" y=\"78\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">100 cm</text><text x=\"160\" y=\"68\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">100 × 100</text><text x=\"160\" y=\"86\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">= 10.000 cm²</text></svg><p>O fator do comprimento (100) entra <b>uma vez para cada dimensão</b>:</p><table><thead><tr><th>grandeza</th><th>1 m vira</th></tr></thead><tbody><tr><td>comprimento</td><td>100 cm</td></tr><tr><td>área</td><td>100 × 100 = 10.000 cm²</td></tr><tr><td>volume</td><td>100 × 100 × 100 = 1.000.000 cm³</td></tr></tbody></table>",
+     "pontos": [
+      "1 m² = 100 × 100 = <b>10.000 cm²</b>, não 100",
+      "O fator do comprimento entra uma vez por dimensão",
+      "1 m³ = 100 × 100 × 100 = 1.000.000 cm³"
+     ]
     },
     {
      "t": "conceito",
      "titulo": "A escada das unidades",
-     "html": "<svg viewBox=\"0 0 320 124\"><polyline points=\"20,24 60,24 60,38 100,38 100,52 140,52 140,66 180,66 180,80 220,80 220,94 260,94 260,108 300,108\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"40\" y=\"19\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">km</text><text x=\"80\" y=\"33\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">hm</text><text x=\"120\" y=\"47\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">dam</text><text x=\"160\" y=\"61\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">m</text><text x=\"200\" y=\"75\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">dm</text><text x=\"240\" y=\"89\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">cm</text><text x=\"280\" y=\"103\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">mm</text><text x=\"304\" y=\"24\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">desce: multiplica</text><text x=\"304\" y=\"42\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">sobe: divide</text></svg><p>Cada degrau vale:</p><ul><li><b>10</b> em comprimento (m, cm, mm);</li><li><b>100</b> em área (m², cm²);</li><li><b>1.000</b> em volume (m³, cm³).</li></ul><p><b>Desceu</b> para unidade menor: multiplique. <b>Subiu</b>: divida. De m para mm são 3 degraus de 10: 2,35 m = 2.350 mm.</p><div class=\"callout\">Prefixos em ordem: quilo, hecto, deca, <b>metro</b>, deci, centi, mili.</div>"
+     "html": "<svg viewBox=\"0 0 320 124\"><polyline points=\"20,24 60,24 60,38 100,38 100,52 140,52 140,66 180,66 180,80 220,80 220,94 260,94 260,108 300,108\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"40\" y=\"19\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">km</text><text x=\"80\" y=\"33\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">hm</text><text x=\"120\" y=\"47\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">dam</text><text x=\"160\" y=\"61\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">m</text><text x=\"200\" y=\"75\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">dm</text><text x=\"240\" y=\"89\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">cm</text><text x=\"280\" y=\"103\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">mm</text><text x=\"304\" y=\"24\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">desce: multiplica</text><text x=\"304\" y=\"42\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">sobe: divide</text></svg><p>Cada degrau vale:</p><ul><li><b>10</b> em comprimento (m, cm, mm);</li><li><b>100</b> em área (m², cm²);</li><li><b>1.000</b> em volume (m³, cm³).</li></ul><p><b>Desceu</b> para unidade menor: multiplique. <b>Subiu</b>: divida. De m para mm são 3 degraus de 10: 2,35 m = 2.350 mm.</p><div class=\"callout\">Prefixos em ordem: quilo, hecto, deca, <b>metro</b>, deci, centi, mili.</div>",
+     "pontos": [
+      "Degrau: <b>10</b> comprimento, <b>100</b> área, <b>1.000</b> volume",
+      "Desceu (unidade menor): multiplica; subiu: divide",
+      "quilo, hecto, deca, metro, deci, centi, mili",
+      "2,35 m = 2.350 mm (3 degraus de 10)"
+     ]
     },
     {
      "t": "exemplo",
@@ -304,7 +375,13 @@
     {
      "t": "conceito",
      "titulo": "Hectare e are",
-     "html": "<p>Área de terreno grande vem em <b>hectare (ha)</b>. Um hectare é um quadrado de 100 m de lado:</p><svg viewBox=\"0 0 320 132\"><rect x=\"110\" y=\"24\" width=\"100\" height=\"100\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><rect x=\"110\" y=\"114\" width=\"10\" height=\"10\" stroke=\"currentColor\" fill=\"currentColor\"/><text x=\"160\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">100 m</text><text x=\"216\" y=\"78\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">100 m</text><text x=\"160\" y=\"68\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 ha</text><text x=\"160\" y=\"86\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">= 10.000 m²</text><text x=\"104\" y=\"123\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">1 a = 10 m × 10 m</text></svg><table><thead><tr><th>unidade</th><th>vale</th></tr></thead><tbody><tr><td>1 are (a)</td><td>100 m²</td></tr><tr><td>1 hectare (ha)</td><td>10.000 m² = 100 a</td></tr><tr><td>1 km²</td><td>100 ha</td></tr></tbody></table><div class=\"callout\">De ha para m²: × 10.000 (vírgula 4 casas para a direita). De m² para ha: ÷ 10.000.</div>"
+     "html": "<p>Área de terreno grande vem em <b>hectare (ha)</b>. Um hectare é um quadrado de 100 m de lado:</p><svg viewBox=\"0 0 320 132\"><rect x=\"110\" y=\"24\" width=\"100\" height=\"100\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><rect x=\"110\" y=\"114\" width=\"10\" height=\"10\" stroke=\"currentColor\" fill=\"currentColor\"/><text x=\"160\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">100 m</text><text x=\"216\" y=\"78\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">100 m</text><text x=\"160\" y=\"68\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 ha</text><text x=\"160\" y=\"86\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">= 10.000 m²</text><text x=\"104\" y=\"123\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">1 a = 10 m × 10 m</text></svg><table><thead><tr><th>unidade</th><th>vale</th></tr></thead><tbody><tr><td>1 are (a)</td><td>100 m²</td></tr><tr><td>1 hectare (ha)</td><td>10.000 m² = 100 a</td></tr><tr><td>1 km²</td><td>100 ha</td></tr></tbody></table><div class=\"callout\">De ha para m²: × 10.000 (vírgula 4 casas para a direita). De m² para ha: ÷ 10.000.</div>",
+     "pontos": [
+      "1 ha = quadrado de 100 m = <b>10.000 m²</b>",
+      "1 are = 100 m² (10 m × 10 m); 1 ha = 100 a",
+      "1 km² = 100 ha",
+      "ha → m²: × 10.000 (vírgula 4 casas à direita)"
+     ]
     },
     {
      "t": "quiz",
@@ -327,12 +404,19 @@
       "Monte a conta: 50 × 2,54. Atalho: 100 × 2,54 = <b>254</b> (a vírgula anda duas casas).",
       "Como 50 é metade de 100, tire a metade: 254 ÷ 2 = <b>127</b>."
      ],
-     "resposta": "<b>127 cm</b>. Checagem: 127 ÷ 2,54 = 50. A banca faz o mesmo com unidades de pressão (bar e PSI): dá o fator e você só multiplica ou divide. O erro típico é dividir quando devia multiplicar (50 ÷ 2,54 ≈ 20)."
+     "resposta": "<b>127 cm</b>. Checagem: 127 ÷ 2,54 = 50. A banca faz o mesmo com unidades de pressão (bar e PSI): dá o fator e você só multiplica ou divide. O erro típico é dividir quando devia multiplicar (50 ÷ 2,54 ≈ 20).",
+     "fig": "<svg viewBox=\"0 0 320 128\"><rect x=\"20\" y=\"24\" width=\"127\" height=\"20\" stroke=\"currentColor\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke-width=\"2\"/><line x1=\"20\" y1=\"72\" x2=\"147\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M20 66 V78 M70 66 V78 M120 66 V78 M147 66 V78\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"83.5\" y=\"39\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 pol</text><text x=\"83.5\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2,54 cm</text><text x=\"240\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">50 × 2,54</text><text x=\"240\" y=\"60\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">= 127 cm</text><text x=\"160\" y=\"120\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">cm é menor: o número cresce</text></svg>"
     },
     {
      "t": "dica",
      "titulo": "O que decorar",
-     "html": "<table><thead><tr><th>grandeza</th><th>guarde</th></tr></thead><tbody><tr><td>tempo</td><td>1 h = 60 min = 3.600 s; decimal × 60</td></tr><tr><td>capacidade</td><td>1 m³ = 1.000 L; 1 L = 1 dm³; 1 mL = 1 cm³</td></tr><tr><td>massa</td><td>1 t = 1.000 kg; 1 kg = 1.000 g</td></tr><tr><td>área</td><td>1 m² = 10.000 cm²; 1 ha = 10.000 m²</td></tr><tr><td>degrau</td><td>10 (comprimento), 100 (área), 1.000 (volume)</td></tr><tr><td>quantidade</td><td>1 dúzia = 12</td></tr></tbody></table><p><b>Hábitos que valem ponto:</b></p><ul><li>Iguale as unidades antes de qualquer conta.</li><li>Unidade menor, número maior.</li><li>Embalagem incompleta conta inteira: se a pergunta é quantas comprar, arredonde para cima.</li><li>Releia a última linha antes de marcar.</li></ul>"
+     "html": "<table><thead><tr><th>grandeza</th><th>guarde</th></tr></thead><tbody><tr><td>tempo</td><td>1 h = 60 min = 3.600 s; decimal × 60</td></tr><tr><td>capacidade</td><td>1 m³ = 1.000 L; 1 L = 1 dm³; 1 mL = 1 cm³</td></tr><tr><td>massa</td><td>1 t = 1.000 kg; 1 kg = 1.000 g</td></tr><tr><td>área</td><td>1 m² = 10.000 cm²; 1 ha = 10.000 m²</td></tr><tr><td>degrau</td><td>10 (comprimento), 100 (área), 1.000 (volume)</td></tr><tr><td>quantidade</td><td>1 dúzia = 12</td></tr></tbody></table><p><b>Hábitos que valem ponto:</b></p><ul><li>Iguale as unidades antes de qualquer conta.</li><li>Unidade menor, número maior.</li><li>Embalagem incompleta conta inteira: se a pergunta é quantas comprar, arredonde para cima.</li><li>Releia a última linha antes de marcar.</li></ul>",
+     "pontos": [
+      "1 h = 3.600 s; 1 m³ = 1.000 L; 1 t = 1.000 kg",
+      "1 m² = 10.000 cm²; 1 ha = 10.000 m²; 1 dúzia = 12",
+      "Iguale as unidades antes de qualquer conta",
+      "Quantas comprar? Embalagem incompleta conta: arredonde p/ cima"
+     ]
     }
    ]
   }
@@ -1050,5 +1134,60 @@
    "correta": 2,
    "explicacao": "<b>1.</b> Área em m²: 5,6 ha × 10.000 = 56.000 m².<br><b>2.</b> Ritmo conjunto: 1.200 + 800 = 2.000 m² por hora; por dia: 2.000 × 6 = 12.000 m².<br><b>3.</b> Dias completos: 4 dias fazem 48.000 m² (5 dias passariam de 56.000).<br><b>4.</b> Sobra: 56.000 − 48.000 = 8.000 m².<br><b>5.</b> Último dia: 8.000 ÷ 2.000 = <b>4 h</b>.<br>De onde vêm os erros: 16 h é fazer 56.000 ÷ 12.000 = 4,666… dias e multiplicar a sobra 2/3 por 24 h, esquecendo que o dia de trabalho tem 6 h (2/3 × 6 = 4 h); 40 min é ler 0,666… como fração de hora; 6 h é supor um último dia completo; 2 h 48 min é usar 1 ha = 1.000 m² (5.600 ÷ 2.000 = 2,8 h)."
   }
- ]
+ ],
+ "mapa": {
+  "centro": "Grandezas e medidas",
+  "ramos": [
+   {
+    "titulo": "Tempo é base 60",
+    "itens": [
+     "1 h = 60 min = 3.600 s; 1 dia = 24 h",
+     "13h52 + 37 min = 14h29 (ponte na hora cheia)",
+     "n etapas seguidas → n − 1 intervalos",
+     "Passou da meia-noite: vá até 24h e some"
+    ]
+   },
+   {
+    "titulo": "Hora decimal e divisão",
+    "itens": [
+     "Parte decimal × 60: 7,5 h = 7 h 30 min",
+     "0,25 h = 15 min; 0,1 h = 6 min; 0,333… h = 20 min",
+     "Dividir: menor unidade, resto × 60",
+     "1 h 50 min ÷ 4 = 27 min 30 s"
+    ]
+   },
+   {
+    "titulo": "Capacidade e vazão",
+    "itens": [
+     "1 m³ = 1.000 L; 1 dm³ = 1 L; 1 cm³ = 1 mL",
+     "tempo = volume ÷ vazão",
+     "6 m³/h = 100 L/min (× 1.000 e ÷ 60)"
+    ]
+   },
+   {
+    "titulo": "Massa",
+    "itens": [
+     "1 t = 1.000 kg; 1 kg = 1.000 g; 1 g = 1.000 mg",
+     "Unidade menor, número maior"
+    ]
+   },
+   {
+    "titulo": "Escada das unidades",
+    "itens": [
+     "Degrau: 10 comprimento, 100 área, 1.000 volume",
+     "1 m² = 10.000 cm² (não 100)",
+     "1 m³ = 1.000.000 cm³; desce ×, sobe ÷"
+    ]
+   },
+   {
+    "titulo": "Hectare e fator dado",
+    "itens": [
+     "1 ha = 10.000 m² (100 m × 100 m); 1 are = 100 m²",
+     "1 km² = 100 ha",
+     "Polegada, PSI: o fator vem no enunciado",
+     "1 dúzia = 12"
+    ]
+   }
+  ]
+ }
 }

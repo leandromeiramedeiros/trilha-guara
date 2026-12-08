@@ -24,7 +24,13 @@
     {
      "t": "conceito",
      "titulo": "Cinco nomes quase iguais. Só um é aceito",
-     "html": "<p>Esta é a questão de Windows que a VUNESP mais repete: cinco nomes de pasta, cada um com um símbolo diferente, e só um é válido.</p><table><thead><tr><th>Proibidos (9)</th></tr></thead><tbody><tr><td><code>\\ / : * ? \" &lt; &gt; |</code></td></tr></tbody></table><p><b>Permitidos</b> (mesmo parecendo errado): espaço, acento, <code>@ # [ ] ( ) - _ &amp;</code>.</p><div class=\"callout\">Mnemônico: os proibidos são os que o sistema já usa para outra coisa: barras (caminho), dois-pontos (unidade), <code>* ?</code> (curingas), aspas, <code>&lt; &gt; |</code> (redirecionamento).</div>"
+     "html": "<p>Esta é a questão de Windows que a VUNESP mais repete: cinco nomes de pasta, cada um com um símbolo diferente, e só um é válido.</p><table><thead><tr><th>Proibidos (9)</th></tr></thead><tbody><tr><td><code>\\ / : * ? \" &lt; &gt; |</code></td></tr></tbody></table><p><b>Permitidos</b> (mesmo parecendo errado): espaço, acento, <code>@ # [ ] ( ) - _ &amp;</code>.</p><div class=\"callout\">Mnemônico: os proibidos são os que o sistema já usa para outra coisa: barras (caminho), dois-pontos (unidade), <code>* ?</code> (curingas), aspas, <code>&lt; &gt; |</code> (redirecionamento).</div>",
+     "pontos": [
+      "9 proibidos: <b>\\ / : * ? \" &lt; &gt; |</b>",
+      "Permitidos: espaço, acento, <b>@ # [ ] ( ) - _ &amp;</b>",
+      "Proibidos = sinais que o sistema já usa (caminho, curinga)"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"6\" y=\"10\" width=\"72\" height=\"50\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"86\" y=\"10\" width=\"72\" height=\"50\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"166\" y=\"10\" width=\"72\" height=\"50\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"246\" y=\"10\" width=\"72\" height=\"50\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"42\" y=\"42\" font-size=\"16\" fill=\"currentColor\" text-anchor=\"middle\">\\ / :</text><text x=\"122\" y=\"42\" font-size=\"16\" fill=\"currentColor\" text-anchor=\"middle\">* ?</text><text x=\"202\" y=\"42\" font-size=\"16\" fill=\"currentColor\" text-anchor=\"middle\">&quot;</text><text x=\"282\" y=\"42\" font-size=\"16\" fill=\"currentColor\" text-anchor=\"middle\">&lt; &gt; |</text><text x=\"42\" y=\"78\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">caminho e</text><text x=\"42\" y=\"93\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">unidade</text><text x=\"122\" y=\"78\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">curingas</text><text x=\"202\" y=\"78\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">aspas</text><text x=\"282\" y=\"78\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">redirecio-</text><text x=\"282\" y=\"93\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">namento</text><text x=\"160\" y=\"134\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">permitidos: @ # [ ] ( ) - _ &amp;</text></svg>"
     },
     {
      "t": "quiz",
@@ -42,7 +48,13 @@
     {
      "t": "conceito",
      "titulo": "Atalho é endereço, não é o arquivo",
-     "html": "<svg viewBox=\"0 0 320 130\"><rect x=\"10\" y=\"20\" width=\"90\" height=\"80\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"55\" y=\"50\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Planta.lnk</text><text x=\"55\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">ícone com seta</text><text x=\"55\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">poucos KB</text><line x1=\"104\" y1=\"60\" x2=\"206\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"206,54 218,60 206,66\" fill=\"currentColor\"/><text x=\"160\" y=\"52\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">guarda o caminho</text><rect x=\"222\" y=\"20\" width=\"90\" height=\"80\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"267\" y=\"50\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Planta.dwg</text><text x=\"267\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">o conteúdo</text><text x=\"267\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">fica aqui</text><text x=\"160\" y=\"122\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">apagar o atalho não apaga o original</text></svg><ul><li>O atalho (extensão <code>.lnk</code>) guarda só o <b>caminho</b> do original.</li><li>Apagar o atalho: o original fica intacto.</li><li>Apagar o original: o atalho quebra. Mover o original também pode quebrá-lo; em prova, considere que deixa de funcionar.</li><li>Copiar o atalho para um pen drive e abrir em outro PC: não abre, porque o arquivo não foi junto.</li></ul>"
+     "html": "<svg viewBox=\"0 0 320 130\"><rect x=\"10\" y=\"20\" width=\"90\" height=\"80\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"55\" y=\"50\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Planta.lnk</text><text x=\"55\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">ícone com seta</text><text x=\"55\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">poucos KB</text><line x1=\"104\" y1=\"60\" x2=\"206\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"206,54 218,60 206,66\" fill=\"currentColor\"/><text x=\"160\" y=\"52\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">guarda o caminho</text><rect x=\"222\" y=\"20\" width=\"90\" height=\"80\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"267\" y=\"50\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Planta.dwg</text><text x=\"267\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">o conteúdo</text><text x=\"267\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">fica aqui</text><text x=\"160\" y=\"122\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">apagar o atalho não apaga o original</text></svg><ul><li>O atalho (extensão <code>.lnk</code>) guarda só o <b>caminho</b> do original.</li><li>Apagar o atalho: o original fica intacto.</li><li>Apagar o original: o atalho quebra. Mover o original também pode quebrá-lo; em prova, considere que deixa de funcionar.</li><li>Copiar o atalho para um pen drive e abrir em outro PC: não abre, porque o arquivo não foi junto.</li></ul>",
+     "pontos": [
+      "Atalho (<b>.lnk</b>) guarda só o <b>caminho</b>, não o conteúdo",
+      "Apagar o atalho: o original fica intacto",
+      "Apagar ou mover o original: o atalho quebra",
+      "Atalho no pen drive, em outro PC: não abre"
+     ]
     },
     {
      "t": "quiz",
@@ -59,12 +71,25 @@
     {
      "t": "conceito",
      "titulo": "Arrastar: move ou copia?",
-     "html": "<table><thead><tr><th>Ação</th><th>Resultado</th></tr></thead><tbody><tr><td>arrastar na <b>mesma unidade</b> (C: para C:)</td><td>move</td></tr><tr><td>arrastar para <b>outra unidade</b> (C: para pen drive)</td><td>copia</td></tr><tr><td>arrastar com <code>Ctrl</code></td><td>copia</td></tr><tr><td>arrastar com <code>Shift</code></td><td>move</td></tr><tr><td>arrastar com <code>Alt</code> ou <code>Ctrl+Shift</code></td><td>cria atalho</td></tr></tbody></table><p>Pelo teclado: <code>Ctrl+C</code> copia, <code>Ctrl+X</code> recorta, <code>Ctrl+V</code> cola. O recortado só sai do lugar quando é colado.</p><div class=\"callout\">Ctrl = Cópia. Shift = mudança (move).</div>"
+     "html": "<table><thead><tr><th>Ação</th><th>Resultado</th></tr></thead><tbody><tr><td>arrastar na <b>mesma unidade</b> (C: para C:)</td><td>move</td></tr><tr><td>arrastar para <b>outra unidade</b> (C: para pen drive)</td><td>copia</td></tr><tr><td>arrastar com <code>Ctrl</code></td><td>copia</td></tr><tr><td>arrastar com <code>Shift</code></td><td>move</td></tr><tr><td>arrastar com <code>Alt</code> ou <code>Ctrl+Shift</code></td><td>cria atalho</td></tr></tbody></table><p>Pelo teclado: <code>Ctrl+C</code> copia, <code>Ctrl+X</code> recorta, <code>Ctrl+V</code> cola. O recortado só sai do lugar quando é colado.</p><div class=\"callout\">Ctrl = Cópia. Shift = mudança (move).</div>",
+     "pontos": [
+      "Mesma unidade: <b>move</b>; outra unidade: <b>copia</b>",
+      "<b>Ctrl</b> copia, <b>Shift</b> move, <b>Alt</b> ou Ctrl+Shift: atalho",
+      "Recortado (Ctrl+X) só sai do lugar quando é colado"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 170\"><rect x=\"10\" y=\"50\" width=\"62\" height=\"40\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"41\" y=\"76\" font-size=\"16\" fill=\"currentColor\" text-anchor=\"middle\">C:</text><rect x=\"206\" y=\"6\" width=\"106\" height=\"44\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"259\" y=\"24\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">outra pasta C:</text><text x=\"259\" y=\"42\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">mesma unidade</text><rect x=\"206\" y=\"90\" width=\"106\" height=\"44\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"259\" y=\"108\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">pen drive</text><text x=\"259\" y=\"126\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">outra unidade</text><path d=\"M72 60H130V28H204M196 22L204 28L196 34\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M72 80H130V112H204M196 106L204 112L196 118\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"167\" y=\"21\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">move</text><text x=\"167\" y=\"105\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">copia</text><text x=\"160\" y=\"160\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Ctrl copia · Shift move · Alt atalho</text></svg>"
     },
     {
      "t": "conceito",
      "titulo": "Lixeira: Delete x Shift+Delete",
-     "html": "<table><thead><tr><th>Ação</th><th>Vai para a Lixeira?</th></tr></thead><tbody><tr><td><code>Delete</code> em arquivo do disco local</td><td>sim, dá para <b>Restaurar</b></td></tr><tr><td><code>Shift+Delete</code></td><td>não, exclusão permanente</td></tr><tr><td>apagar do <b>pen drive</b> ou cartão</td><td>não</td></tr></tbody></table><p><b>Restaurar</b> devolve o item à pasta de onde ele saiu. <b>Esvaziar a Lixeira</b> apaga de vez.</p><div class=\"callout\">Salvar Como cria uma cópia com outro nome ou local; o arquivo original continua lá, sem alteração.</div>"
+     "html": "<table><thead><tr><th>Ação</th><th>Vai para a Lixeira?</th></tr></thead><tbody><tr><td><code>Delete</code> em arquivo do disco local</td><td>sim, dá para <b>Restaurar</b></td></tr><tr><td><code>Shift+Delete</code></td><td>não, exclusão permanente</td></tr><tr><td>apagar do <b>pen drive</b> ou cartão</td><td>não</td></tr></tbody></table><p><b>Restaurar</b> devolve o item à pasta de onde ele saiu. <b>Esvaziar a Lixeira</b> apaga de vez.</p><div class=\"callout\">Salvar Como cria uma cópia com outro nome ou local; o arquivo original continua lá, sem alteração.</div>",
+     "pontos": [
+      "<b>Delete</b> (disco local): Lixeira, dá para Restaurar",
+      "<b>Shift+Delete</b>: exclusão permanente",
+      "Pen drive ou cartão: <b>não</b> vai para a Lixeira",
+      "Salvar Como cria cópia; o original fica intacto"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 150\"><text x=\"8\" y=\"30\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"start\">Delete</text><text x=\"8\" y=\"46\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"start\">(disco local)</text><text x=\"8\" y=\"106\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"start\">Shift+Delete</text><text x=\"8\" y=\"132\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"start\">pen drive/cartão</text><path d=\"M104 34H182M175 28L183 34L175 40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M100 102H182M175 96L183 102L175 108\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M120 128H182M175 122L183 128L175 134\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"184\" y=\"14\" width=\"128\" height=\"40\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"248\" y=\"30\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Lixeira</text><text x=\"248\" y=\"47\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">dá para Restaurar</text><path d=\"M248 54V94M242 87L248 95L254 87\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"256\" y=\"78\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"start\">Esvaziar</text><rect x=\"184\" y=\"96\" width=\"128\" height=\"40\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"248\" y=\"121\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">apagado de vez</text></svg>"
     },
     {
      "t": "quiz",
@@ -81,7 +106,13 @@
     {
      "t": "dica",
      "titulo": "Como a VUNESP cobra arquivos",
-     "html": "<ul><li><b>Nome válido</b>: decore os 9 proibidos. Colchete, arroba, espaço e acento são a resposta certa \"que parece errada\".</li><li><b>Estado final</b>: a banca narra ações e pergunta o que existe. Atalho não leva o arquivo; Salvar Como não apaga o original.</li><li><b>Ctrl+X e depois Esc</b>: a banca considera que o recorte foi cancelado e \"Colar\" fica indisponível.</li><li><b>Arrastar</b>: mesma unidade move, outra unidade copia.</li></ul><div class=\"callout\">Distrator preferido: tratar o atalho como se fosse o próprio arquivo.</div>"
+     "html": "<ul><li><b>Nome válido</b>: decore os 9 proibidos. Colchete, arroba, espaço e acento são a resposta certa \"que parece errada\".</li><li><b>Estado final</b>: a banca narra ações e pergunta o que existe. Atalho não leva o arquivo; Salvar Como não apaga o original.</li><li><b>Ctrl+X e depois Esc</b>: a banca considera que o recorte foi cancelado e \"Colar\" fica indisponível.</li><li><b>Arrastar</b>: mesma unidade move, outra unidade copia.</li></ul><div class=\"callout\">Distrator preferido: tratar o atalho como se fosse o próprio arquivo.</div>",
+     "pontos": [
+      "Colchete, arroba, espaço e acento: nome <b>válido</b>",
+      "Atalho não leva o arquivo; Salvar Como não apaga o original",
+      "Ctrl+X e Esc: recorte cancelado, Colar indisponível",
+      "Distrator: tratar o atalho como se fosse o arquivo"
+     ]
     }
    ]
   },
@@ -93,7 +124,12 @@
     {
      "t": "conceito",
      "titulo": "Alt+Tab, Ctrl+Tab ou Shift+Tab?",
-     "html": "<p>A banca põe quatro teclas vizinhas lado a lado. Só uma alterna entre janelas abertas.</p><table><thead><tr><th>Tecla</th><th>Faz</th></tr></thead><tbody><tr><td><code>Alt+Tab</code></td><td>alterna janelas abertas</td></tr><tr><td><code>Ctrl+Tab</code></td><td>avança entre guias</td></tr><tr><td><code>Shift+Tab</code></td><td>volta entre opções</td></tr><tr><td><code>Ctrl+Esc</code></td><td>abre o menu Iniciar</td></tr><tr><td><code>Alt+F4</code></td><td>fecha a janela ativa</td></tr><tr><td><code>F2</code></td><td>renomeia o item</td></tr><tr><td><code>Ctrl+Shift+Esc</code></td><td>Gerenciador de Tarefas</td></tr></tbody></table>"
+     "html": "<p>A banca põe quatro teclas vizinhas lado a lado. Só uma alterna entre janelas abertas.</p><table><thead><tr><th>Tecla</th><th>Faz</th></tr></thead><tbody><tr><td><code>Alt+Tab</code></td><td>alterna janelas abertas</td></tr><tr><td><code>Ctrl+Tab</code></td><td>avança entre guias</td></tr><tr><td><code>Shift+Tab</code></td><td>volta entre opções</td></tr><tr><td><code>Ctrl+Esc</code></td><td>abre o menu Iniciar</td></tr><tr><td><code>Alt+F4</code></td><td>fecha a janela ativa</td></tr><tr><td><code>F2</code></td><td>renomeia o item</td></tr><tr><td><code>Ctrl+Shift+Esc</code></td><td>Gerenciador de Tarefas</td></tr></tbody></table>",
+     "pontos": [
+      "<b>Alt+Tab</b> alterna janelas; Ctrl+Tab avança entre guias",
+      "Shift+Tab volta entre opções; Ctrl+Esc abre o Iniciar",
+      "Alt+F4 fecha; F2 renomeia; Ctrl+Shift+Esc: Gerenciador"
+     ]
     },
     {
      "t": "quiz",
@@ -111,12 +147,24 @@
     {
      "t": "conceito",
      "titulo": "Tecla Windows: uma letra, um destino",
-     "html": "<table><thead><tr><th>Win +</th><th>Abre</th><th>Pista</th></tr></thead><tbody><tr><td><code>E</code></td><td>Explorador de Arquivos</td><td>Explorar</td></tr><tr><td><code>D</code></td><td>mostra a área de trabalho</td><td>Desktop</td></tr><tr><td><code>L</code></td><td>bloqueia o PC</td><td>Lock</td></tr><tr><td><code>I</code></td><td>Configurações</td><td>engrenagem</td></tr><tr><td><code>R</code></td><td>Executar</td><td>Run</td></tr><tr><td><code>V</code></td><td>histórico da área de transferência</td><td>colar (Ctrl+V)</td></tr><tr><td><code>M</code></td><td>minimiza todas</td><td>Minimizar</td></tr><tr><td><code>X</code></td><td>menu Link Rápido</td><td>botão direito no Iniciar</td></tr></tbody></table>"
+     "html": "<table><thead><tr><th>Win +</th><th>Abre</th><th>Pista</th></tr></thead><tbody><tr><td><code>E</code></td><td>Explorador de Arquivos</td><td>Explorar</td></tr><tr><td><code>D</code></td><td>mostra a área de trabalho</td><td>Desktop</td></tr><tr><td><code>L</code></td><td>bloqueia o PC</td><td>Lock</td></tr><tr><td><code>I</code></td><td>Configurações</td><td>engrenagem</td></tr><tr><td><code>R</code></td><td>Executar</td><td>Run</td></tr><tr><td><code>V</code></td><td>histórico da área de transferência</td><td>colar (Ctrl+V)</td></tr><tr><td><code>M</code></td><td>minimiza todas</td><td>Minimizar</td></tr><tr><td><code>X</code></td><td>menu Link Rápido</td><td>botão direito no Iniciar</td></tr></tbody></table>",
+     "pontos": [
+      "Win+<b>E</b> Explorador; Win+<b>D</b> área de trabalho (Desktop)",
+      "Win+<b>L</b> bloqueia (Lock); Win+<b>R</b> Executar (Run)",
+      "Win+<b>I</b> Configurações; Win+<b>V</b> histórico de colar",
+      "Win+<b>M</b> minimiza todas; Win+<b>X</b> menu Link Rápido"
+     ]
     },
     {
      "t": "conceito",
      "titulo": "Explorador: selecionar e pesquisar",
-     "html": "<ul><li><code>Ctrl</code>+clique: itens soltos. <code>Shift</code>+clique: intervalo. <code>Ctrl+A</code>: todos.</li><li><b>Inverter seleção</b>: o que estava marcado desmarca e vice-versa. 12 arquivos, 5 marcados: depois de inverter, ficam <b>7</b>.</li><li>Curingas na pesquisa: <code>?</code> = exatamente 1 caractere; <code>*</code> = qualquer quantidade.</li></ul><table><thead><tr><th>Busca</th><th>Acha</th></tr></thead><tbody><tr><td><code>laje??.pdf</code></td><td>laje01.pdf (2 letras)</td></tr><tr><td><code>laje*.pdf</code></td><td>laje1, laje01, laje-final</td></tr></tbody></table>"
+     "html": "<ul><li><code>Ctrl</code>+clique: itens soltos. <code>Shift</code>+clique: intervalo. <code>Ctrl+A</code>: todos.</li><li><b>Inverter seleção</b>: o que estava marcado desmarca e vice-versa. 12 arquivos, 5 marcados: depois de inverter, ficam <b>7</b>.</li><li>Curingas na pesquisa: <code>?</code> = exatamente 1 caractere; <code>*</code> = qualquer quantidade.</li></ul><table><thead><tr><th>Busca</th><th>Acha</th></tr></thead><tbody><tr><td><code>laje??.pdf</code></td><td>laje01.pdf (2 letras)</td></tr><tr><td><code>laje*.pdf</code></td><td>laje1, laje01, laje-final</td></tr></tbody></table>",
+     "pontos": [
+      "Ctrl+clique: soltos; Shift+clique: intervalo; Ctrl+A: todos",
+      "Inverter = total − marcados: 12 − 5 = <b>7</b>",
+      "<b>?</b> = exatamente 1 caractere; <b>*</b> = qualquer quantidade"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 150\"><text x=\"160\" y=\"22\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">antes: 5 de 12 marcados</text><rect x=\"16\" y=\"30\" width=\"120\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.3\"/><rect x=\"16\" y=\"30\" width=\"288\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M40 30V58M64 30V58M88 30V58M112 30V58M136 30V58M160 30V58M184 30V58M208 30V58M232 30V58M256 30V58M280 30V58\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"86\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">depois de inverter: 7</text><rect x=\"136\" y=\"94\" width=\"168\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.3\"/><rect x=\"16\" y=\"94\" width=\"288\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M40 94V122M64 94V122M88 94V122M112 94V122M136 94V122M160 94V122M184 94V122M208 94V122M232 94V122M256 94V122M280 94V122\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"142\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">12 − 5 = 7</text></svg>"
     },
     {
      "t": "quiz",
@@ -134,7 +182,13 @@
     {
      "t": "conceito",
      "titulo": "O que o Windows 11 trouxe de novo",
-     "html": "<svg viewBox=\"0 0 320 170\"><rect x=\"4\" y=\"4\" width=\"312\" height=\"162\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"14\" y=\"14\" width=\"140\" height=\"110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><rect x=\"160\" y=\"14\" width=\"146\" height=\"52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><rect x=\"160\" y=\"72\" width=\"146\" height=\"52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"84\" y=\"64\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Snap Layouts</text><text x=\"84\" y=\"82\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Win+Z</text><text x=\"233\" y=\"44\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Win+seta: meia tela</text><text x=\"233\" y=\"102\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Win+Tab: Visão de Tarefas</text><line x1=\"4\" y1=\"134\" x2=\"316\" y2=\"134\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"30\" y=\"155\" font-size=\"11\" fill=\"currentColor\">Widgets</text><rect x=\"120\" y=\"140\" width=\"80\" height=\"20\" rx=\"3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"160\" y=\"155\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Iniciar · ícones</text><text x=\"250\" y=\"155\" font-size=\"11\" fill=\"currentColor\">relógio</text></svg><ul><li>Barra de tarefas e Iniciar <b>centralizados</b>.</li><li><code>Win+←/→</code> encaixa a janela na metade da tela; <code>Win+↑</code> maximiza; <code>Win+↓</code> restaura ou minimiza.</li><li><code>Win+Ctrl+D</code> cria uma área de trabalho virtual; <code>Win+Ctrl+←/→</code> alterna entre elas.</li><li><code>Win+A</code> Configurações rápidas (Wi-Fi, volume); <code>Win+N</code> notificações e calendário; <code>Win+W</code> Widgets.</li><li>Menu de contexto enxuto: \"Mostrar mais opções\" ou <code>Shift+F10</code> abre o completo.</li></ul>"
+     "html": "<svg viewBox=\"0 0 320 170\"><rect x=\"4\" y=\"4\" width=\"312\" height=\"162\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"14\" y=\"14\" width=\"140\" height=\"110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><rect x=\"160\" y=\"14\" width=\"146\" height=\"52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><rect x=\"160\" y=\"72\" width=\"146\" height=\"52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"84\" y=\"64\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Snap Layouts</text><text x=\"84\" y=\"82\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Win+Z</text><text x=\"233\" y=\"44\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Win+seta: meia tela</text><text x=\"233\" y=\"102\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Win+Tab: Visão de Tarefas</text><line x1=\"4\" y1=\"134\" x2=\"316\" y2=\"134\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"30\" y=\"155\" font-size=\"11\" fill=\"currentColor\">Widgets</text><rect x=\"120\" y=\"140\" width=\"80\" height=\"20\" rx=\"3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"160\" y=\"155\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Iniciar · ícones</text><text x=\"250\" y=\"155\" font-size=\"11\" fill=\"currentColor\">relógio</text></svg><ul><li>Barra de tarefas e Iniciar <b>centralizados</b>.</li><li><code>Win+←/→</code> encaixa a janela na metade da tela; <code>Win+↑</code> maximiza; <code>Win+↓</code> restaura ou minimiza.</li><li><code>Win+Ctrl+D</code> cria uma área de trabalho virtual; <code>Win+Ctrl+←/→</code> alterna entre elas.</li><li><code>Win+A</code> Configurações rápidas (Wi-Fi, volume); <code>Win+N</code> notificações e calendário; <code>Win+W</code> Widgets.</li><li>Menu de contexto enxuto: \"Mostrar mais opções\" ou <code>Shift+F10</code> abre o completo.</li></ul>",
+     "pontos": [
+      "Barra de tarefas e Iniciar <b>centralizados</b>",
+      "Win+Z Snap Layouts; Win+Tab Visão de Tarefas",
+      "Win+Ctrl+D nova área virtual; Win+Ctrl+←/→ alterna",
+      "Win+A Config. rápidas; Win+N notificações; Win+W Widgets"
+     ]
     },
     {
      "t": "quiz",
@@ -151,12 +205,24 @@
     {
      "t": "conceito",
      "titulo": "Qual aplicativo nativo faz isso?",
-     "html": "<table><thead><tr><th>Tarefa</th><th>Aplicativo</th></tr></thead><tbody><tr><td>recortar a tela, com atraso e anotações</td><td>Ferramenta de Captura</td></tr><tr><td>usar o PC do escritório a partir de casa</td><td>Conexão de Área de Trabalho Remota</td></tr><tr><td>um técnico ajudar vendo sua tela, com código</td><td>Assistência Rápida</td></tr><tr><td>inserir símbolo que não está no teclado</td><td>Mapa de Caracteres</td></tr></tbody></table><div class=\"callout\">A banca descreve a tarefa e põe os outros acessórios como distratores.</div>"
+     "html": "<table><thead><tr><th>Tarefa</th><th>Aplicativo</th></tr></thead><tbody><tr><td>recortar a tela, com atraso e anotações</td><td>Ferramenta de Captura</td></tr><tr><td>usar o PC do escritório a partir de casa</td><td>Conexão de Área de Trabalho Remota</td></tr><tr><td>um técnico ajudar vendo sua tela, com código</td><td>Assistência Rápida</td></tr><tr><td>inserir símbolo que não está no teclado</td><td>Mapa de Caracteres</td></tr></tbody></table><div class=\"callout\">A banca descreve a tarefa e põe os outros acessórios como distratores.</div>",
+     "pontos": [
+      "Recortar com atraso e anotações: <b>Ferramenta de Captura</b>",
+      "Usar o PC do escritório de casa: <b>Área de Trabalho Remota</b>",
+      "Técnico ajuda com código: <b>Assistência Rápida</b>",
+      "Símbolo fora do teclado: <b>Mapa de Caracteres</b>"
+     ]
     },
     {
      "t": "dica",
      "titulo": "O que decorar para a questão de Windows",
-     "html": "<ul><li>Proibidos em nome: <code>\\ / : * ? \" &lt; &gt; |</code></li><li><code>Alt+Tab</code> alterna; <code>F2</code> renomeia; <code>Alt+F4</code> fecha.</li><li>Atalho guarda caminho; apagar atalho não apaga o original.</li><li>Arrastar: mesma unidade move, outra copia; <code>Ctrl</code> copia, <code>Shift</code> move.</li><li><code>Shift+Delete</code> e pen drive: sem Lixeira.</li><li><code>?</code> = 1 caractere; <code>*</code> = vários. Inverter = total − marcados.</li></ul><div class=\"callout\">PrtScn: no Windows 11 atual abre a seleção de recorte. Se o enunciado disser que o recurso foi desativado, PrtScn copia a tela inteira para a área de transferência, sem criar arquivo.</div>"
+     "html": "<ul><li>Proibidos em nome: <code>\\ / : * ? \" &lt; &gt; |</code></li><li><code>Alt+Tab</code> alterna; <code>F2</code> renomeia; <code>Alt+F4</code> fecha.</li><li>Atalho guarda caminho; apagar atalho não apaga o original.</li><li>Arrastar: mesma unidade move, outra copia; <code>Ctrl</code> copia, <code>Shift</code> move.</li><li><code>Shift+Delete</code> e pen drive: sem Lixeira.</li><li><code>?</code> = 1 caractere; <code>*</code> = vários. Inverter = total − marcados.</li></ul><div class=\"callout\">PrtScn: no Windows 11 atual abre a seleção de recorte. Se o enunciado disser que o recurso foi desativado, PrtScn copia a tela inteira para a área de transferência, sem criar arquivo.</div>",
+     "pontos": [
+      "Alt+Tab alterna; F2 renomeia; Alt+F4 fecha",
+      "Shift+Delete e pen drive: sem Lixeira",
+      "? = 1 caractere; * = vários; Inverter = total − marcados",
+      "PrtScn desativado: copia a tela inteira, sem criar arquivo"
+     ]
     }
    ]
   }
@@ -644,5 +710,61 @@
    "correta": 3,
    "explicacao": "O Explorador do Windows usa ordem natural: quando o nome tem números, compara o valor do número, e não caractere por caractere. Passo a passo: 1) valores: 3, 10, 1, 25 e 2; 2) em ordem crescente: 1, 2, 3, 10, 25; 3) o quarto é planta10.pdf. Distratores: planta25.pdf é o quarto de quem ordena caractere por caractere, como num dicionário (planta1, planta10, planta2, planta25, planta3); planta2.pdf é o quarto em ordem decrescente (25, 10, 3, 2, 1); planta3.pdf é o terceiro, de quem errou a contagem; planta1.pdf é o primeiro. Lembre: no Explorador, planta2 vem antes de planta10."
   }
- ]
+ ],
+ "mapa": {
+  "centro": "Windows 11",
+  "ramos": [
+   {
+    "titulo": "Nomes de arquivo",
+    "itens": [
+     "9 proibidos: \\ / : * ? \" < > |",
+     "Permitidos: espaço, acento, @ # [ ] ( ) - _ &",
+     "Não termina em ponto ou espaço; OBRA = obra"
+    ]
+   },
+   {
+    "titulo": "Atalho e arrastar",
+    "itens": [
+     "Atalho .lnk guarda só o caminho",
+     "Apagar o atalho não apaga o original",
+     "Mesma unidade move; outra unidade copia",
+     "Ctrl copia, Shift move, Alt cria atalho"
+    ]
+   },
+   {
+    "titulo": "Lixeira",
+    "itens": [
+     "Delete: vai para a Lixeira, dá para Restaurar",
+     "Shift+Delete: exclui de vez",
+     "Pen drive ou cartão: não passa pela Lixeira"
+    ]
+   },
+   {
+    "titulo": "Atalhos de teclado",
+    "itens": [
+     "Alt+Tab alterna; Alt+F4 fecha; F2 renomeia",
+     "Win+E Explorador; Win+D área de trabalho; Win+L bloqueia",
+     "Ctrl+Shift+Esc: Gerenciador de Tarefas",
+     "Win+V: até 25 itens; ao reiniciar ficam os fixados"
+    ]
+   },
+   {
+    "titulo": "Explorador",
+    "itens": [
+     "? = 1 caractere; * = qualquer quantidade",
+     "Inverter seleção = total − marcados",
+     "Ordem por nome: planta2 antes de planta10"
+    ]
+   },
+   {
+    "titulo": "Novidades e captura",
+    "itens": [
+     "Win+Z Snap; Win+Ctrl+D área virtual; Win+A rápidas",
+     "Shift+F10: menu de contexto completo",
+     "Win+Shift+S: recorta região para a área de transferência",
+     "Win+PrtScn: tela inteira salva em Capturas de Tela"
+    ]
+   }
+  ]
+ }
 }

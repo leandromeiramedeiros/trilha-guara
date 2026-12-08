@@ -42,12 +42,22 @@
     {
      "t": "conceito",
      "titulo": "O chuveiro fraco do último andar",
-     "html": "<p>O molde de cálculo mais repetido deste tópico (5 provas) pede a <b>pressão num ponto</b> da instalação. Comece pelo básico: com a água <b>parada</b>, a pressão é a altura de água acima do ponto.</p><svg viewBox=\"0 0 320 170\"><rect x=\"20\" y=\"10\" width=\"90\" height=\"40\" stroke=\"currentColor\" fill=\"none\" /><line x1=\"20\" y1=\"22\" x2=\"110\" y2=\"22\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"120\" y=\"26\" font-size=\"12\" fill=\"currentColor\" >nível da água</text><line x1=\"65\" y1=\"50\" x2=\"65\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"65\" y1=\"140\" x2=\"200\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"205\" cy=\"140\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"215\" y=\"144\" font-size=\"12\" fill=\"currentColor\" >chuveiro</text><line x1=\"260\" y1=\"22\" x2=\"260\" y2=\"140\" stroke=\"currentColor\" stroke-dasharray=\"2 3\"/><line x1=\"254\" y1=\"22\" x2=\"266\" y2=\"22\" stroke=\"currentColor\" /><line x1=\"254\" y1=\"140\" x2=\"266\" y2=\"140\" stroke=\"currentColor\" /><text x=\"268\" y=\"85\" font-size=\"12\" fill=\"currentColor\" >h</text><text x=\"20\" y=\"165\" font-size=\"12\" fill=\"currentColor\" >Parado: pressão = altura h (em mca)</text></svg><p>Unidade da prova: <b>mca</b> (metro de coluna d'água). Conversão que você vai usar o tempo todo:</p><div class=\"formula\">1 mca = 10 kPa</div><p>Nível 7 m acima do chuveiro → 7 mca = 70 kPa.</p>"
+     "html": "<p>O molde de cálculo mais repetido deste tópico (5 provas) pede a <b>pressão num ponto</b> da instalação. Comece pelo básico: com a água <b>parada</b>, a pressão é a altura de água acima do ponto.</p><svg viewBox=\"0 0 320 170\"><rect x=\"20\" y=\"10\" width=\"90\" height=\"40\" stroke=\"currentColor\" fill=\"none\" /><line x1=\"20\" y1=\"22\" x2=\"110\" y2=\"22\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"120\" y=\"26\" font-size=\"12\" fill=\"currentColor\" >nível da água</text><line x1=\"65\" y1=\"50\" x2=\"65\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"65\" y1=\"140\" x2=\"200\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"205\" cy=\"140\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"215\" y=\"144\" font-size=\"12\" fill=\"currentColor\" >chuveiro</text><line x1=\"260\" y1=\"22\" x2=\"260\" y2=\"140\" stroke=\"currentColor\" stroke-dasharray=\"2 3\"/><line x1=\"254\" y1=\"22\" x2=\"266\" y2=\"22\" stroke=\"currentColor\" /><line x1=\"254\" y1=\"140\" x2=\"266\" y2=\"140\" stroke=\"currentColor\" /><text x=\"268\" y=\"85\" font-size=\"12\" fill=\"currentColor\" >h</text><text x=\"20\" y=\"165\" font-size=\"12\" fill=\"currentColor\" >Parado: pressão = altura h (em mca)</text></svg><p>Unidade da prova: <b>mca</b> (metro de coluna d'água). Conversão que você vai usar o tempo todo:</p><div class=\"formula\">1 mca = 10 kPa</div><p>Nível 7 m acima do chuveiro → 7 mca = 70 kPa.</p>",
+     "pontos": [
+      "Água parada: pressão = altura h acima do ponto",
+      "<b>1 mca = 10 kPa</b>",
+      "Nível 7 m acima → 7 mca = 70 kPa"
+     ]
     },
     {
      "t": "conceito",
      "titulo": "Água correndo perde pressão",
-     "html": "<p>Quando a água corre, ela \"gasta\" pressão no atrito. A banca dá a <b>perda unitária J</b> (metros perdidos por metro de tubo, m/m).</p><svg viewBox=\"0 0 320 120\"><circle cx=\"25\" cy=\"50\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"18\" y=\"35\" font-size=\"12\" fill=\"currentColor\" >A</text><line x1=\"25\" y1=\"50\" x2=\"120\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"120\" y1=\"50\" x2=\"120\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"120\" y1=\"20\" x2=\"220\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"220\" y1=\"20\" x2=\"220\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"220\" y1=\"50\" x2=\"295\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"295\" cy=\"50\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"288\" y=\"35\" font-size=\"12\" fill=\"currentColor\" >B</text><rect x=\"160\" y=\"12\" width=\"16\" height=\"16\" stroke=\"currentColor\" fill=\"none\" /><text x=\"140\" y=\"45\" font-size=\"12\" fill=\"currentColor\" >registro</text><text x=\"20\" y=\"80\" font-size=\"12\" fill=\"currentColor\" >L real = soma dos tubos</text><text x=\"20\" y=\"98\" font-size=\"12\" fill=\"currentColor\" >L equivalente = joelhos + tê + registro</text><text x=\"20\" y=\"116\" font-size=\"12\" fill=\"currentColor\" >perda = J × (L real + L equivalente)</text></svg><p>Cada conexão vale um pedaço de tubo reto: o <b>comprimento equivalente</b>, que o enunciado informa.</p><div class=\"formula\">P jusante = P montante − J × (L real + L equivalente)</div><p>Montante = de onde a água vem. Jusante = para onde ela vai.</p>"
+     "html": "<p>Quando a água corre, ela \"gasta\" pressão no atrito. A banca dá a <b>perda unitária J</b> (metros perdidos por metro de tubo, m/m).</p><svg viewBox=\"0 0 320 120\"><circle cx=\"25\" cy=\"50\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"18\" y=\"35\" font-size=\"12\" fill=\"currentColor\" >A</text><line x1=\"25\" y1=\"50\" x2=\"120\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"120\" y1=\"50\" x2=\"120\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"120\" y1=\"20\" x2=\"220\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"220\" y1=\"20\" x2=\"220\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"220\" y1=\"50\" x2=\"295\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"295\" cy=\"50\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"288\" y=\"35\" font-size=\"12\" fill=\"currentColor\" >B</text><rect x=\"160\" y=\"12\" width=\"16\" height=\"16\" stroke=\"currentColor\" fill=\"none\" /><text x=\"140\" y=\"45\" font-size=\"12\" fill=\"currentColor\" >registro</text><text x=\"20\" y=\"80\" font-size=\"12\" fill=\"currentColor\" >L real = soma dos tubos</text><text x=\"20\" y=\"98\" font-size=\"12\" fill=\"currentColor\" >L equivalente = joelhos + tê + registro</text><text x=\"20\" y=\"116\" font-size=\"12\" fill=\"currentColor\" >perda = J × (L real + L equivalente)</text></svg><p>Cada conexão vale um pedaço de tubo reto: o <b>comprimento equivalente</b>, que o enunciado informa.</p><div class=\"formula\">P jusante = P montante − J × (L real + L equivalente)</div><p>Montante = de onde a água vem. Jusante = para onde ela vai.</p>",
+     "pontos": [
+      "Perda = <b>J × (L real + L equivalente)</b>",
+      "Cada conexão vale um trecho de tubo reto (L equivalente)",
+      "Montante = de onde vem; jusante = para onde vai"
+     ]
     },
     {
      "t": "exemplo",
@@ -59,7 +69,8 @@
       "Perda de carga = J × comprimento total = 0,1 × 20 = <b>2,0 m</b> (ou 2,0 mca).",
       "Pressão na torneira = 8 − 2 = <b>6 mca</b>. Mesmo nível: não há desnível para somar nem subtrair."
      ],
-     "resposta": "<b>6 mca</b> (60 kPa). Checagem: quem esquece as conexões faz 0,1 × 15 = 1,5 e marca 6,5 mca, que costuma estar entre as alternativas."
+     "resposta": "<b>6 mca</b> (60 kPa). Checagem: quem esquece as conexões faz 0,1 × 15 = 1,5 e marca 6,5 mca, que costuma estar entre as alternativas.",
+     "fig": "<svg viewBox=\"0 0 320 160\"><path d=\"M20 50 H120 V100 H220 V50\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"60\" y1=\"50\" x2=\"60\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"50\" r=\"5\" stroke=\"currentColor\" fill=\"none\"/><circle cx=\"120\" cy=\"100\" r=\"5\" stroke=\"currentColor\" fill=\"none\"/><circle cx=\"220\" cy=\"100\" r=\"5\" stroke=\"currentColor\" fill=\"none\"/><text x=\"16\" y=\"40\" font-size=\"13\" fill=\"currentColor\">8 mca</text><text x=\"66\" y=\"36\" font-size=\"13\" fill=\"currentColor\">tê</text><text x=\"230\" y=\"46\" font-size=\"13\" fill=\"currentColor\">torneira</text><text x=\"230\" y=\"64\" font-size=\"13\" fill=\"currentColor\">6 mca</text><text x=\"170\" y=\"80\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">3 joelhos</text><text x=\"160\" y=\"130\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">L = 15 + 3 × 1,0 + 2,0 = 20 m</text><text x=\"160\" y=\"150\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">P = 8 − 0,1 × 20 = 6 mca</text></svg>"
     },
     {
      "t": "quiz",
@@ -76,7 +87,13 @@
     {
      "t": "conceito",
      "titulo": "E quando os pontos não estão no mesmo nível?",
-     "html": "<p>O desnível entra como metros de coluna d'água, antes da perda:</p><table><thead><tr><th>A água...</th><th>Pressão</th></tr></thead><tbody><tr><td><b>desce</b> h metros</td><td>ganha h (some)</td></tr><tr><td><b>sobe</b> h metros</td><td>perde h (subtraia)</td></tr><tr><td>corre por atrito</td><td>sempre perde J × L total</td></tr></tbody></table><div class=\"formula\">P final = P inicial ± desnível − J × L total</div><div class=\"callout\">A perda por atrito nunca vira ganho. Só o desnível pode somar.</div>"
+     "html": "<p>O desnível entra como metros de coluna d'água, antes da perda:</p><table><thead><tr><th>A água...</th><th>Pressão</th></tr></thead><tbody><tr><td><b>desce</b> h metros</td><td>ganha h (some)</td></tr><tr><td><b>sobe</b> h metros</td><td>perde h (subtraia)</td></tr><tr><td>corre por atrito</td><td>sempre perde J × L total</td></tr></tbody></table><div class=\"formula\">P final = P inicial ± desnível − J × L total</div><div class=\"callout\">A perda por atrito nunca vira ganho. Só o desnível pode somar.</div>",
+     "pontos": [
+      "Desce h: <b>soma</b> h; sobe h: <b>subtrai</b> h",
+      "Atrito <b>sempre</b> subtrai J × L total",
+      "P final = P inicial ± desnível − J × L total"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 145\"><line x1=\"55\" y1=\"18\" x2=\"55\" y2=\"84\" stroke=\"currentColor\" stroke-width=\"2.5\"/><polygon points=\"48,82 62,82 55,96\" stroke=\"currentColor\" fill=\"currentColor\"/><line x1=\"160\" y1=\"96\" x2=\"160\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"2.5\"/><polygon points=\"153,32 167,32 160,18\" stroke=\"currentColor\" fill=\"currentColor\"/><rect x=\"222\" y=\"46\" width=\"86\" height=\"24\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"232\" y1=\"58\" x2=\"284\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"282,52 294,58 282,64\" stroke=\"currentColor\" fill=\"currentColor\"/><text x=\"55\" y=\"118\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">desce h</text><text x=\"55\" y=\"138\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">soma + h</text><text x=\"160\" y=\"118\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">sobe h</text><text x=\"160\" y=\"138\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">subtrai − h</text><text x=\"265\" y=\"118\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">atrito</text><text x=\"265\" y=\"138\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">sempre − J × L</text></svg>"
     },
     {
      "t": "exemplo",
@@ -89,7 +106,8 @@
       "Pressão no chuveiro = 7 − 2 = <b>5 mca</b>.",
       "Converta: 5 mca × 10 = <b>50 kPa</b>. Leia a unidade pedida antes de marcar."
      ],
-     "resposta": "<b>50 kPa</b> (5 mca). Checagem: com a água parada seriam 70 kPa; correndo, tem de dar menos."
+     "resposta": "<b>50 kPa</b> (5 mca). Checagem: com a água parada seriam 70 kPa; correndo, tem de dar menos.",
+     "fig": "<svg viewBox=\"0 0 320 160\"><rect x=\"20\" y=\"15\" width=\"70\" height=\"35\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"20\" y1=\"25\" x2=\"90\" y2=\"25\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><path d=\"M55 50 V130 H196\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"202\" cy=\"130\" r=\"5\" stroke=\"currentColor\" fill=\"currentColor\"/><line x1=\"250\" y1=\"25\" x2=\"250\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"244\" y1=\"25\" x2=\"256\" y2=\"25\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"244\" y1=\"130\" x2=\"256\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"258\" y=\"82\" font-size=\"13\" fill=\"currentColor\">7 m</text><text x=\"100\" y=\"22\" font-size=\"12\" fill=\"currentColor\">nível da água</text><text x=\"96\" y=\"110\" font-size=\"13\" fill=\"currentColor\">P = 7 − 2 = 5 mca</text><text x=\"20\" y=\"152\" font-size=\"13\" fill=\"currentColor\">L = 16 + 4 = 20 m</text></svg>"
     },
     {
      "t": "quiz",
@@ -106,7 +124,13 @@
     {
      "t": "dica",
      "titulo": "Como a VUNESP monta essa conta",
-     "html": "<ul><li>Dá a lista de conexões com o comprimento equivalente <b>de cada uma</b>. Multiplique pela quantidade (2 cotovelos = 2 vezes).</li><li>O distrator clássico é a resposta de quem usou só o comprimento real.</li><li>Em rede ou adutora o molde é o mesmo: cota de montante, cota de jusante, perda unitária e, às vezes, uma \"perda acidental\" já em metros, que você soma à perda.</li><li>Confira a unidade pedida: mca ou kPa (multiplique por 10).</li></ul><div class=\"callout\">Roteiro: desnível → comprimento total → perda → subtrai.</div>"
+     "html": "<ul><li>Dá a lista de conexões com o comprimento equivalente <b>de cada uma</b>. Multiplique pela quantidade (2 cotovelos = 2 vezes).</li><li>O distrator clássico é a resposta de quem usou só o comprimento real.</li><li>Em rede ou adutora o molde é o mesmo: cota de montante, cota de jusante, perda unitária e, às vezes, uma \"perda acidental\" já em metros, que você soma à perda.</li><li>Confira a unidade pedida: mca ou kPa (multiplique por 10).</li></ul><div class=\"callout\">Roteiro: desnível → comprimento total → perda → subtrai.</div>",
+     "pontos": [
+      "Multiplique o L equivalente pela quantidade de peças",
+      "Distrator: resposta com só o L real",
+      "Perda acidental (em metros): some à perda",
+      "mca → kPa: multiplique por 10"
+     ]
     }
    ]
   },
@@ -118,7 +142,13 @@
     {
      "t": "conceito",
      "titulo": "Quanto a bomba precisa mandar?",
-     "html": "<p>Molde de 3 provas: a caixa tem tantos m³ e a bomba trabalha tantas horas por dia. Qual é a vazão de recalque?</p><div class=\"formula\">vazão = volume a repor ÷ tempo de funcionamento</div><p>O que derruba é a unidade. Guarde:</p><table><thead><tr><th>De</th><th>Para</th><th>Faça</th></tr></thead><tbody><tr><td>m³</td><td>litros</td><td>× 1.000</td></tr><tr><td>hora</td><td>segundos</td><td>× 3.600</td></tr><tr><td>m³/h</td><td>L/s</td><td>÷ 3,6</td></tr></tbody></table><div class=\"callout\">Atalho: ache em m³/h e divida por 3,6.</div>"
+     "html": "<p>Molde de 3 provas: a caixa tem tantos m³ e a bomba trabalha tantas horas por dia. Qual é a vazão de recalque?</p><div class=\"formula\">vazão = volume a repor ÷ tempo de funcionamento</div><p>O que derruba é a unidade. Guarde:</p><table><thead><tr><th>De</th><th>Para</th><th>Faça</th></tr></thead><tbody><tr><td>m³</td><td>litros</td><td>× 1.000</td></tr><tr><td>hora</td><td>segundos</td><td>× 3.600</td></tr><tr><td>m³/h</td><td>L/s</td><td>÷ 3,6</td></tr></tbody></table><div class=\"callout\">Atalho: ache em m³/h e divida por 3,6.</div>",
+     "pontos": [
+      "Vazão = volume ÷ tempo de funcionamento",
+      "m³/h ÷ <b>3,6</b> = L/s",
+      "m³ × 1.000 = L; hora × 3.600 = s"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 120\"><rect x=\"20\" y=\"20\" width=\"80\" height=\"36\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"60\" y=\"44\" font-size=\"15\" fill=\"currentColor\" text-anchor=\"middle\">m³/h</text><line x1=\"104\" y1=\"38\" x2=\"208\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"206,32 216,38 206,44\" stroke=\"currentColor\" fill=\"currentColor\"/><text x=\"160\" y=\"28\" font-size=\"15\" fill=\"currentColor\" text-anchor=\"middle\">÷ 3,6</text><rect x=\"220\" y=\"20\" width=\"80\" height=\"36\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"260\" y=\"44\" font-size=\"15\" fill=\"currentColor\" text-anchor=\"middle\">L/s</text><line x1=\"20\" y1=\"70\" x2=\"300\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"160\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">m³ × 1.000 = litros</text><text x=\"160\" y=\"112\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">hora × 3.600 = segundos</text></svg>"
     },
     {
      "t": "exemplo",
@@ -146,7 +176,13 @@
     {
      "t": "conceito",
      "titulo": "Velocidade e área do tubo",
-     "html": "<p>Segundo molde: dão a vazão e a velocidade e pedem a <b>área</b> do tubo (ou o contrário).</p><div class=\"formula\">vazão = velocidade × área</div><p>Trabalhe tudo em metro e segundo:</p><ul><li>vazão em <b>m³/s</b> (L/s ÷ 1.000)</li><li>velocidade em <b>m/s</b></li><li>área sai em <b>m²</b></li></ul><div class=\"callout\">Para passar m² para cm², multiplique por <b>10.000</b> (100 × 100), não por 100.</div>"
+     "html": "<p>Segundo molde: dão a vazão e a velocidade e pedem a <b>área</b> do tubo (ou o contrário).</p><div class=\"formula\">vazão = velocidade × área</div><p>Trabalhe tudo em metro e segundo:</p><ul><li>vazão em <b>m³/s</b> (L/s ÷ 1.000)</li><li>velocidade em <b>m/s</b></li><li>área sai em <b>m²</b></li></ul><div class=\"callout\">Para passar m² para cm², multiplique por <b>10.000</b> (100 × 100), não por 100.</div>",
+     "pontos": [
+      "<b>Vazão = velocidade × área</b>",
+      "Use m³/s (L/s ÷ 1.000) e m/s → área em m²",
+      "m² → cm²: × <b>10.000</b>, não × 100"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 140\"><line x1=\"30\" y1=\"40\" x2=\"230\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"90\" x2=\"230\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"2.5\"/><ellipse cx=\"230\" cy=\"65\" rx=\"12\" ry=\"25\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"currentColor\" fill-opacity=\"0.15\"/><line x1=\"60\" y1=\"65\" x2=\"166\" y2=\"65\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"164,59 176,65 164,71\" stroke=\"currentColor\" fill=\"currentColor\"/><text x=\"250\" y=\"70\" font-size=\"13\" fill=\"currentColor\">área (m²)</text><text x=\"110\" y=\"112\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">velocidade (m/s)</text><text x=\"160\" y=\"134\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">vazão = velocidade × área</text></svg>"
     },
     {
      "t": "exemplo",
@@ -162,7 +198,12 @@
     {
      "t": "conceito",
      "titulo": "Duas bombas iguais: série ou paralelo",
-     "html": "<svg viewBox=\"0 0 320 150\"><text x=\"10\" y=\"16\" font-size=\"12\" fill=\"currentColor\" >SÉRIE: uma empurra a outra</text><rect x=\"20\" y=\"28\" width=\"50\" height=\"30\" stroke=\"currentColor\" fill=\"none\" /><text x=\"32\" y=\"48\" font-size=\"12\" fill=\"currentColor\" >B1</text><line x1=\"70\" y1=\"43\" x2=\"110\" y2=\"43\" stroke=\"currentColor\" stroke-width=\"3\"/><rect x=\"110\" y=\"28\" width=\"50\" height=\"30\" stroke=\"currentColor\" fill=\"none\" /><text x=\"122\" y=\"48\" font-size=\"12\" fill=\"currentColor\" >B2</text><line x1=\"160\" y1=\"43\" x2=\"200\" y2=\"43\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"208\" y=\"40\" font-size=\"12\" fill=\"currentColor\" >soma ALTURA</text><text x=\"208\" y=\"56\" font-size=\"12\" fill=\"currentColor\" >mesma vazão</text><text x=\"10\" y=\"86\" font-size=\"12\" fill=\"currentColor\" >PARALELO: lado a lado</text><rect x=\"60\" y=\"96\" width=\"50\" height=\"22\" stroke=\"currentColor\" fill=\"none\" /><text x=\"72\" y=\"112\" font-size=\"12\" fill=\"currentColor\" >B1</text><rect x=\"60\" y=\"124\" width=\"50\" height=\"22\" stroke=\"currentColor\" fill=\"none\" /><text x=\"72\" y=\"140\" font-size=\"12\" fill=\"currentColor\" >B2</text><line x1=\"20\" y1=\"107\" x2=\"60\" y2=\"107\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"20\" y1=\"135\" x2=\"60\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"20\" y1=\"107\" x2=\"20\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"110\" y1=\"107\" x2=\"150\" y2=\"107\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"110\" y1=\"135\" x2=\"150\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"150\" y1=\"107\" x2=\"150\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"150\" y1=\"121\" x2=\"200\" y2=\"121\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"208\" y=\"116\" font-size=\"12\" fill=\"currentColor\" >soma VAZÃO</text><text x=\"208\" y=\"132\" font-size=\"12\" fill=\"currentColor\" >mesma altura</text></svg><p>Com duas bombas <b>iguais</b>, a banca considera:</p><ul><li><b>Série</b>: a altura manométrica dobra, a vazão é a de uma bomba.</li><li><b>Paralelo</b>: a vazão dobra, a altura é a de uma bomba.</li></ul><p>Consequência cobrada: em série, cada bomba vence <b>metade</b> da altura total; em paralelo, cada uma manda <b>metade</b> da vazão total. A potência de cada uma é metade da potência do conjunto.</p>"
+     "html": "<svg viewBox=\"0 0 320 150\"><text x=\"10\" y=\"16\" font-size=\"12\" fill=\"currentColor\" >SÉRIE: uma empurra a outra</text><rect x=\"20\" y=\"28\" width=\"50\" height=\"30\" stroke=\"currentColor\" fill=\"none\" /><text x=\"32\" y=\"48\" font-size=\"12\" fill=\"currentColor\" >B1</text><line x1=\"70\" y1=\"43\" x2=\"110\" y2=\"43\" stroke=\"currentColor\" stroke-width=\"3\"/><rect x=\"110\" y=\"28\" width=\"50\" height=\"30\" stroke=\"currentColor\" fill=\"none\" /><text x=\"122\" y=\"48\" font-size=\"12\" fill=\"currentColor\" >B2</text><line x1=\"160\" y1=\"43\" x2=\"200\" y2=\"43\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"208\" y=\"40\" font-size=\"12\" fill=\"currentColor\" >soma ALTURA</text><text x=\"208\" y=\"56\" font-size=\"12\" fill=\"currentColor\" >mesma vazão</text><text x=\"10\" y=\"86\" font-size=\"12\" fill=\"currentColor\" >PARALELO: lado a lado</text><rect x=\"60\" y=\"96\" width=\"50\" height=\"22\" stroke=\"currentColor\" fill=\"none\" /><text x=\"72\" y=\"112\" font-size=\"12\" fill=\"currentColor\" >B1</text><rect x=\"60\" y=\"124\" width=\"50\" height=\"22\" stroke=\"currentColor\" fill=\"none\" /><text x=\"72\" y=\"140\" font-size=\"12\" fill=\"currentColor\" >B2</text><line x1=\"20\" y1=\"107\" x2=\"60\" y2=\"107\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"20\" y1=\"135\" x2=\"60\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"20\" y1=\"107\" x2=\"20\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"110\" y1=\"107\" x2=\"150\" y2=\"107\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"110\" y1=\"135\" x2=\"150\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"150\" y1=\"107\" x2=\"150\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"150\" y1=\"121\" x2=\"200\" y2=\"121\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"208\" y=\"116\" font-size=\"12\" fill=\"currentColor\" >soma VAZÃO</text><text x=\"208\" y=\"132\" font-size=\"12\" fill=\"currentColor\" >mesma altura</text></svg><p>Com duas bombas <b>iguais</b>, a banca considera:</p><ul><li><b>Série</b>: a altura manométrica dobra, a vazão é a de uma bomba.</li><li><b>Paralelo</b>: a vazão dobra, a altura é a de uma bomba.</li></ul><p>Consequência cobrada: em série, cada bomba vence <b>metade</b> da altura total; em paralelo, cada uma manda <b>metade</b> da vazão total. A potência de cada uma é metade da potência do conjunto.</p>",
+     "pontos": [
+      "Série: <b>soma altura</b>, mesma vazão",
+      "Paralelo: <b>soma vazão</b>, mesma altura",
+      "Cada bomba: metade do total e metade da potência"
+     ]
     },
     {
      "t": "quiz",
@@ -187,7 +228,8 @@
       "Reservatório superior: 40% de 50.000 = <b>20.000 L</b>.",
       "Percentual: 10.000 ÷ 20.000 = <b>50%</b>. A base é o reservatório superior, não o total."
      ],
-     "resposta": "<b>50%</b>. Checagem: sobre o volume total seriam 20% (10.000 ÷ 50.000), que é o distrator de quem usa a base errada."
+     "resposta": "<b>50%</b>. Checagem: sobre o volume total seriam 20% (10.000 ÷ 50.000), que é o distrator de quem usa a base errada.",
+     "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"70\" y=\"20\" width=\"192\" height=\"24\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><rect x=\"262\" y=\"20\" width=\"48\" height=\"24\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><rect x=\"70\" y=\"70\" width=\"48\" height=\"24\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><rect x=\"118\" y=\"70\" width=\"48\" height=\"24\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"10\" y=\"37\" font-size=\"12\" fill=\"currentColor\">total</text><text x=\"166\" y=\"37\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">consumo 40.000</text><text x=\"286\" y=\"37\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">10.000</text><text x=\"10\" y=\"87\" font-size=\"12\" fill=\"currentColor\">superior</text><text x=\"94\" y=\"87\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">10.000</text><text x=\"174\" y=\"87\" font-size=\"12\" fill=\"currentColor\">20.000 L</text><text x=\"160\" y=\"124\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">sombreado = incêndio</text><text x=\"160\" y=\"142\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">50% do superior; 20% do total</text></svg>"
     }
    ]
   },
@@ -199,12 +241,24 @@
     {
      "t": "conceito",
      "titulo": "Treze questões saíram da letra da norma",
-     "html": "<p>A NBR 5626:2020 (água fria e quente) é a norma mais cobrada do tópico. Comece pelas pressões:</p><svg viewBox=\"0 0 320 120\"><line x1=\"15\" y1=\"60\" x2=\"305\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"40\" y1=\"50\" x2=\"40\" y2=\"70\" stroke=\"currentColor\" /><text x=\"26\" y=\"42\" font-size=\"12\" fill=\"currentColor\" >5 kPa</text><text x=\"14\" y=\"88\" font-size=\"12\" fill=\"currentColor\" >mínimo em</text><text x=\"14\" y=\"103\" font-size=\"12\" fill=\"currentColor\" >qualquer ponto</text><line x1=\"120\" y1=\"50\" x2=\"120\" y2=\"70\" stroke=\"currentColor\" /><text x=\"104\" y=\"42\" font-size=\"12\" fill=\"currentColor\" >10 kPa</text><text x=\"104\" y=\"88\" font-size=\"12\" fill=\"currentColor\" >mínimo no</text><text x=\"104\" y=\"103\" font-size=\"12\" fill=\"currentColor\" >ponto de uso</text><line x1=\"270\" y1=\"50\" x2=\"270\" y2=\"70\" stroke=\"currentColor\" /><text x=\"250\" y=\"42\" font-size=\"12\" fill=\"currentColor\" >400 kPa</text><text x=\"222\" y=\"88\" font-size=\"12\" fill=\"currentColor\" >máximo parado</text><text x=\"222\" y=\"103\" font-size=\"12\" fill=\"currentColor\" >(estática)</text><text x=\"150\" y=\"20\" font-size=\"12\" fill=\"currentColor\" font-size=\"11\">com água correndo →</text></svg><ul><li><b>5 kPa</b>: mínima dinâmica em qualquer ponto da rede.</li><li><b>10 kPa</b>: mínima dinâmica no ponto de utilização (texto de 1998; confira na edição de 2020).</li><li><b>400 kPa = 40 mca</b>: máxima estática no ponto de utilização.</li></ul><div class=\"callout\">Dinâmica = água correndo. Estática = água parada.</div>"
+     "html": "<p>A NBR 5626:2020 (água fria e quente) é a norma mais cobrada do tópico. Comece pelas pressões:</p><svg viewBox=\"0 0 320 120\"><line x1=\"15\" y1=\"60\" x2=\"305\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"40\" y1=\"50\" x2=\"40\" y2=\"70\" stroke=\"currentColor\" /><text x=\"26\" y=\"42\" font-size=\"12\" fill=\"currentColor\" >5 kPa</text><text x=\"14\" y=\"88\" font-size=\"12\" fill=\"currentColor\" >mínimo em</text><text x=\"14\" y=\"103\" font-size=\"12\" fill=\"currentColor\" >qualquer ponto</text><line x1=\"120\" y1=\"50\" x2=\"120\" y2=\"70\" stroke=\"currentColor\" /><text x=\"104\" y=\"42\" font-size=\"12\" fill=\"currentColor\" >10 kPa</text><text x=\"104\" y=\"88\" font-size=\"12\" fill=\"currentColor\" >mínimo no</text><text x=\"104\" y=\"103\" font-size=\"12\" fill=\"currentColor\" >ponto de uso</text><line x1=\"270\" y1=\"50\" x2=\"270\" y2=\"70\" stroke=\"currentColor\" /><text x=\"250\" y=\"42\" font-size=\"12\" fill=\"currentColor\" >400 kPa</text><text x=\"222\" y=\"88\" font-size=\"12\" fill=\"currentColor\" >máximo parado</text><text x=\"222\" y=\"103\" font-size=\"12\" fill=\"currentColor\" >(estática)</text><text x=\"150\" y=\"20\" font-size=\"12\" fill=\"currentColor\" font-size=\"11\">com água correndo →</text></svg><ul><li><b>5 kPa</b>: mínima dinâmica em qualquer ponto da rede.</li><li><b>10 kPa</b>: mínima dinâmica no ponto de utilização (texto de 1998; confira na edição de 2020).</li><li><b>400 kPa = 40 mca</b>: máxima estática no ponto de utilização.</li></ul><div class=\"callout\">Dinâmica = água correndo. Estática = água parada.</div>",
+     "pontos": [
+      "<b>5 kPa</b>: mínima dinâmica em qualquer ponto",
+      "<b>10 kPa</b>: mínima no ponto de uso (texto de 1998)",
+      "<b>400 kPa = 40 mca</b>: máxima estática",
+      "Dinâmica = água correndo; estática = parada"
+     ]
     },
     {
      "t": "conceito",
      "titulo": "Velocidade e golpe de aríete",
-     "html": "<p>Fechou a torneira de uma vez, a água em movimento \"bate\" e a pressão sobe num pico: é o <b>golpe de aríete</b> (sobrepressão por transiente).</p><table><thead><tr><th>Limite</th><th>Valor</th></tr></thead><tbody><tr><td>Velocidade máxima da água</td><td><b>3 m/s</b></td></tr><tr><td>Sobrepressão admitida</td><td>até <b>200 kPa</b> (texto de 1998; confira na edição de 2020)</td></tr></tbody></table><p>Limitar a velocidade serve para limitar o pico. Acima de 40 mca de pressão estática, usa-se válvula redutora de pressão ou divide-se o prédio em zonas.</p>"
+     "html": "<p>Fechou a torneira de uma vez, a água em movimento \"bate\" e a pressão sobe num pico: é o <b>golpe de aríete</b> (sobrepressão por transiente).</p><table><thead><tr><th>Limite</th><th>Valor</th></tr></thead><tbody><tr><td>Velocidade máxima da água</td><td><b>3 m/s</b></td></tr><tr><td>Sobrepressão admitida</td><td>até <b>200 kPa</b> (texto de 1998; confira na edição de 2020)</td></tr></tbody></table><p>Limitar a velocidade serve para limitar o pico. Acima de 40 mca de pressão estática, usa-se válvula redutora de pressão ou divide-se o prédio em zonas.</p>",
+     "pontos": [
+      "Velocidade máxima: <b>3 m/s</b>",
+      "Sobrepressão até <b>200 kPa</b> (texto de 1998)",
+      "Acima de 40 mca: válvula redutora ou zonas"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 160\"><line x1=\"30\" y1=\"130\" x2=\"300\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"30\" y1=\"130\" x2=\"30\" y2=\"15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polyline points=\"30,100 140,100 150,35 162,115 174,70 186,104 198,88 210,96 300,96\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"140\" y1=\"126\" x2=\"140\" y2=\"134\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"36\" y=\"24\" font-size=\"12\" fill=\"currentColor\">pressão</text><text x=\"40\" y=\"72\" font-size=\"12\" fill=\"currentColor\">v máx. 3 m/s</text><text x=\"166\" y=\"40\" font-size=\"12\" fill=\"currentColor\">pico = golpe de aríete</text><text x=\"180\" y=\"58\" font-size=\"12\" fill=\"currentColor\">até 200 kPa (1998)</text><text x=\"140\" y=\"150\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">fecha a torneira</text><text x=\"300\" y=\"150\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">tempo</text></svg>"
     },
     {
      "t": "quiz",
@@ -221,7 +275,13 @@
     {
      "t": "conceito",
      "titulo": "Ensaios e prazos",
-     "html": "<table><thead><tr><th>O quê</th><th>Número</th></tr></thead><tbody><tr><td>Ensaio de estanqueidade da tubulação</td><td>pressão de <b>1,5 vez</b> a de trabalho</td></tr><tr><td>Estanqueidade do reservatório</td><td>cheio até o nível máximo, sem vazar por <b>72 h</b></td></tr><tr><td>Repor o consumo diário no reservatório</td><td>em até <b>6 h</b></td></tr></tbody></table><p>Estanqueidade = não vazar. O teste aperta mais do que o uso normal: se aguenta 1,5 vez, aguenta o dia a dia.</p><div class=\"callout\">72 h são 3 dias. 6 h é um quarto do dia.</div>"
+     "html": "<table><thead><tr><th>O quê</th><th>Número</th></tr></thead><tbody><tr><td>Ensaio de estanqueidade da tubulação</td><td>pressão de <b>1,5 vez</b> a de trabalho</td></tr><tr><td>Estanqueidade do reservatório</td><td>cheio até o nível máximo, sem vazar por <b>72 h</b></td></tr><tr><td>Repor o consumo diário no reservatório</td><td>em até <b>6 h</b></td></tr></tbody></table><p>Estanqueidade = não vazar. O teste aperta mais do que o uso normal: se aguenta 1,5 vez, aguenta o dia a dia.</p><div class=\"callout\">72 h são 3 dias. 6 h é um quarto do dia.</div>",
+     "pontos": [
+      "Estanqueidade da tubulação: <b>1,5 vez</b> a de trabalho",
+      "Reservatório cheio sem vazar por <b>72 h</b> (3 dias)",
+      "Repor o consumo diário em até <b>6 h</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 140\"><rect x=\"75\" y=\"16\" width=\"100\" height=\"20\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><rect x=\"75\" y=\"44\" width=\"150\" height=\"20\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"10\" y=\"31\" font-size=\"12\" fill=\"currentColor\">trabalho</text><text x=\"10\" y=\"59\" font-size=\"12\" fill=\"currentColor\">ensaio</text><text x=\"231\" y=\"59\" font-size=\"12\" fill=\"currentColor\">1,5 vez</text><line x1=\"10\" y1=\"78\" x2=\"310\" y2=\"78\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"75\" y=\"88\" width=\"216\" height=\"20\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><rect x=\"75\" y=\"116\" width=\"18\" height=\"20\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"10\" y=\"103\" font-size=\"12\" fill=\"currentColor\">72 h</text><text x=\"10\" y=\"131\" font-size=\"12\" fill=\"currentColor\">6 h</text><text x=\"84\" y=\"103\" font-size=\"12\" fill=\"currentColor\">reservatório estanque</text><text x=\"99\" y=\"131\" font-size=\"12\" fill=\"currentColor\">repor o consumo diário</text></svg>"
     },
     {
      "t": "exemplo",
@@ -231,12 +291,19 @@
       "Regra: o ensaio é feito com 1,5 vez a pressão de trabalho do trecho.",
       "Metade de 300 é 150. Então 1,5 × 300 = 300 + 150 = <b>450 kPa</b>."
      ],
-     "resposta": "<b>450 kPa</b> (45 mca). Distratores típicos: repetir os 300 kPa, usar 1,2 vez (360) ou dobrar (600)."
+     "resposta": "<b>450 kPa</b> (45 mca). Distratores típicos: repetir os 300 kPa, usar 1,2 vez (360) ou dobrar (600).",
+     "fig": "<svg viewBox=\"0 0 320 100\"><rect x=\"70\" y=\"20\" width=\"160\" height=\"24\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><rect x=\"70\" y=\"56\" width=\"240\" height=\"24\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"10\" y=\"37\" font-size=\"12\" fill=\"currentColor\">trabalho</text><text x=\"10\" y=\"73\" font-size=\"12\" fill=\"currentColor\">ensaio</text><text x=\"150\" y=\"37\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">300 kPa</text><text x=\"190\" y=\"73\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">450 kPa = 1,5 × 300</text></svg>"
     },
     {
      "t": "conceito",
      "titulo": "Manutenção: de quanto em quanto tempo",
-     "html": "<p>Periodicidade de manutenção aparece em 9 das 17 provas analisadas. As do sistema de água:</p><table><thead><tr><th>Verificação</th><th>Prazo máximo</th></tr></thead><tbody><tr><td>Limpeza do reservatório</td><td><b>6 meses</b></td></tr><tr><td>Estanqueidade do reservatório</td><td><b>6 meses</b></td></tr><tr><td>Estanqueidade das peças de utilização</td><td><b>6 meses</b></td></tr><tr><td>Dispositivo de proteção contra refluxo</td><td><b>1 ano</b></td></tr></tbody></table><div class=\"callout\">Mnemônico: tudo que é caixa e peça é semestral; só o refluxo é anual.</div>"
+     "html": "<p>Periodicidade de manutenção aparece em 9 das 17 provas analisadas. As do sistema de água:</p><table><thead><tr><th>Verificação</th><th>Prazo máximo</th></tr></thead><tbody><tr><td>Limpeza do reservatório</td><td><b>6 meses</b></td></tr><tr><td>Estanqueidade do reservatório</td><td><b>6 meses</b></td></tr><tr><td>Estanqueidade das peças de utilização</td><td><b>6 meses</b></td></tr><tr><td>Dispositivo de proteção contra refluxo</td><td><b>1 ano</b></td></tr></tbody></table><div class=\"callout\">Mnemônico: tudo que é caixa e peça é semestral; só o refluxo é anual.</div>",
+     "pontos": [
+      "Limpeza e estanqueidade do reservatório: <b>6 meses</b>",
+      "Estanqueidade das peças: <b>6 meses</b>",
+      "Dispositivo contra refluxo: <b>1 ano</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 120\"><line x1=\"20\" y1=\"60\" x2=\"300\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"20\" y1=\"52\" x2=\"20\" y2=\"68\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"60\" r=\"6\" stroke=\"currentColor\" fill=\"currentColor\"/><circle cx=\"300\" cy=\"60\" r=\"6\" stroke=\"currentColor\" fill=\"currentColor\"/><text x=\"160\" y=\"24\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">limpeza e estanqueidade</text><text x=\"160\" y=\"42\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">do reservatório e peças</text><text x=\"306\" y=\"42\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">refluxo</text><text x=\"160\" y=\"88\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">6 meses</text><text x=\"160\" y=\"108\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">semestral</text><text x=\"310\" y=\"88\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"end\">1 ano</text><text x=\"310\" y=\"108\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">anual</text></svg>"
     },
     {
      "t": "quiz",
@@ -253,7 +320,13 @@
     {
      "t": "dica",
      "titulo": "Onde a VUNESP arma a pegadinha",
-     "html": "<ul><li><b>Troca mínimo por máximo</b>: \"a pressão dinâmica no ponto de utilização não deve ser superior a 1 mca\" está errado; 1 mca (10 kPa) é o mínimo.</li><li><b>Troca a unidade</b>: os limites vêm ora em kPa, ora em mca. 400 kPa = 40 mca; 5 kPa = 0,5 mca.</li><li>A sobrepressão admitida era <b>200 kPa (= 20 mca)</b> no texto de 1998; a banca cobra a sobrepressão máxima, então confira o valor na edição de 2020.</li><li><b>Reservatório não deve</b> permitir a entrada de líquidos de qualidade desconhecida. Deve ter tampa presa, permitir inspeção e reparo e resistir à corrosão.</li></ul>"
+     "html": "<ul><li><b>Troca mínimo por máximo</b>: \"a pressão dinâmica no ponto de utilização não deve ser superior a 1 mca\" está errado; 1 mca (10 kPa) é o mínimo.</li><li><b>Troca a unidade</b>: os limites vêm ora em kPa, ora em mca. 400 kPa = 40 mca; 5 kPa = 0,5 mca.</li><li>A sobrepressão admitida era <b>200 kPa (= 20 mca)</b> no texto de 1998; a banca cobra a sobrepressão máxima, então confira o valor na edição de 2020.</li><li><b>Reservatório não deve</b> permitir a entrada de líquidos de qualidade desconhecida. Deve ter tampa presa, permitir inspeção e reparo e resistir à corrosão.</li></ul>",
+     "pontos": [
+      "1 mca (10 kPa) é <b>mínimo</b>, não máximo",
+      "400 kPa = 40 mca; 5 kPa = 0,5 mca",
+      "Sobrepressão: 200 kPa = 20 mca (texto de 1998)",
+      "Reservatório: tampa presa, inspeção, resiste à corrosão"
+     ]
     }
    ]
   },
@@ -265,12 +338,23 @@
     {
      "t": "conceito",
      "titulo": "Por que o banheiro não cheira a esgoto?",
-     "html": "<p>Porque há um <b>desconector</b> (sifão, caixa sifonada): uma curva que fica sempre cheia de água. Essa água parada é o <b>fecho hídrico</b>, que barra os gases.</p><p>Caminho do esgoto (NBR 8160:1999):</p><svg viewBox=\"0 0 320 150\"><rect x=\"5\" y=\"10\" width=\"70\" height=\"26\" stroke=\"currentColor\" fill=\"none\" /><text x=\"12\" y=\"28\" font-size=\"12\" fill=\"currentColor\" >aparelho</text><text x=\"80\" y=\"28\" font-size=\"12\" fill=\"currentColor\" >→</text><rect x=\"98\" y=\"10\" width=\"100\" height=\"26\" stroke=\"currentColor\" fill=\"none\" /><text x=\"104\" y=\"28\" font-size=\"12\" fill=\"currentColor\" >ramal descarga</text><text x=\"203\" y=\"28\" font-size=\"12\" fill=\"currentColor\" >→</text><rect x=\"220\" y=\"10\" width=\"95\" height=\"26\" stroke=\"currentColor\" fill=\"none\" /><text x=\"226\" y=\"28\" font-size=\"12\" fill=\"currentColor\" >caixa sifonada</text><text x=\"262\" y=\"52\" font-size=\"12\" fill=\"currentColor\" >↓</text><rect x=\"220\" y=\"60\" width=\"95\" height=\"26\" stroke=\"currentColor\" fill=\"none\" /><text x=\"226\" y=\"78\" font-size=\"12\" fill=\"currentColor\" >ramal esgoto</text><text x=\"203\" y=\"78\" font-size=\"12\" fill=\"currentColor\" >←</text><rect x=\"98\" y=\"60\" width=\"100\" height=\"26\" stroke=\"currentColor\" fill=\"none\" /><text x=\"108\" y=\"78\" font-size=\"12\" fill=\"currentColor\" >tubo de queda</text><text x=\"80\" y=\"78\" font-size=\"12\" fill=\"currentColor\" >←</text><rect x=\"5\" y=\"60\" width=\"70\" height=\"26\" stroke=\"currentColor\" fill=\"none\" /><text x=\"10\" y=\"78\" font-size=\"12\" fill=\"currentColor\" >subcoletor</text><text x=\"35\" y=\"102\" font-size=\"12\" fill=\"currentColor\" >↓</text><rect x=\"5\" y=\"110\" width=\"120\" height=\"26\" stroke=\"currentColor\" fill=\"none\" /><text x=\"12\" y=\"128\" font-size=\"12\" fill=\"currentColor\" >caixa de inspeção</text><text x=\"130\" y=\"128\" font-size=\"12\" fill=\"currentColor\" >→</text><rect x=\"148\" y=\"110\" width=\"110\" height=\"26\" stroke=\"currentColor\" fill=\"none\" /><text x=\"154\" y=\"128\" font-size=\"12\" fill=\"currentColor\" >coletor predial</text><text x=\"263\" y=\"128\" font-size=\"12\" fill=\"currentColor\" >→ rua</text></svg><p><b>Ramal de descarga</b> sai de um aparelho. <b>Ramal de esgoto</b> junta vários. <b>Tubo de queda</b> é o vertical.</p>"
+     "html": "<p>Porque há um <b>desconector</b> (sifão, caixa sifonada): uma curva que fica sempre cheia de água. Essa água parada é o <b>fecho hídrico</b>, que barra os gases.</p><p>Caminho do esgoto (NBR 8160:1999):</p><svg viewBox=\"0 0 320 150\"><rect x=\"5\" y=\"10\" width=\"70\" height=\"26\" stroke=\"currentColor\" fill=\"none\" /><text x=\"12\" y=\"28\" font-size=\"12\" fill=\"currentColor\" >aparelho</text><text x=\"80\" y=\"28\" font-size=\"12\" fill=\"currentColor\" >→</text><rect x=\"98\" y=\"10\" width=\"100\" height=\"26\" stroke=\"currentColor\" fill=\"none\" /><text x=\"104\" y=\"28\" font-size=\"12\" fill=\"currentColor\" >ramal descarga</text><text x=\"203\" y=\"28\" font-size=\"12\" fill=\"currentColor\" >→</text><rect x=\"220\" y=\"10\" width=\"95\" height=\"26\" stroke=\"currentColor\" fill=\"none\" /><text x=\"226\" y=\"28\" font-size=\"12\" fill=\"currentColor\" >caixa sifonada</text><text x=\"262\" y=\"52\" font-size=\"12\" fill=\"currentColor\" >↓</text><rect x=\"220\" y=\"60\" width=\"95\" height=\"26\" stroke=\"currentColor\" fill=\"none\" /><text x=\"226\" y=\"78\" font-size=\"12\" fill=\"currentColor\" >ramal esgoto</text><text x=\"203\" y=\"78\" font-size=\"12\" fill=\"currentColor\" >←</text><rect x=\"98\" y=\"60\" width=\"100\" height=\"26\" stroke=\"currentColor\" fill=\"none\" /><text x=\"108\" y=\"78\" font-size=\"12\" fill=\"currentColor\" >tubo de queda</text><text x=\"80\" y=\"78\" font-size=\"12\" fill=\"currentColor\" >←</text><rect x=\"5\" y=\"60\" width=\"70\" height=\"26\" stroke=\"currentColor\" fill=\"none\" /><text x=\"10\" y=\"78\" font-size=\"12\" fill=\"currentColor\" >subcoletor</text><text x=\"35\" y=\"102\" font-size=\"12\" fill=\"currentColor\" >↓</text><rect x=\"5\" y=\"110\" width=\"120\" height=\"26\" stroke=\"currentColor\" fill=\"none\" /><text x=\"12\" y=\"128\" font-size=\"12\" fill=\"currentColor\" >caixa de inspeção</text><text x=\"130\" y=\"128\" font-size=\"12\" fill=\"currentColor\" >→</text><rect x=\"148\" y=\"110\" width=\"110\" height=\"26\" stroke=\"currentColor\" fill=\"none\" /><text x=\"154\" y=\"128\" font-size=\"12\" fill=\"currentColor\" >coletor predial</text><text x=\"263\" y=\"128\" font-size=\"12\" fill=\"currentColor\" >→ rua</text></svg><p><b>Ramal de descarga</b> sai de um aparelho. <b>Ramal de esgoto</b> junta vários. <b>Tubo de queda</b> é o vertical.</p>",
+     "pontos": [
+      "Fecho hídrico: água do sifão que <b>barra os gases</b>",
+      "Ramal de descarga: um aparelho; ramal de esgoto: vários",
+      "Tubo de queda = trecho vertical"
+     ]
     },
     {
      "t": "conceito",
      "titulo": "Os números do esgoto que caíram",
-     "html": "<p>A vazão de esgoto é contada em <b>UHC</b> (unidades Hunter de contribuição): cada aparelho vale um número de UHC, e você soma.</p><table><thead><tr><th>Item</th><th>Mínimo</th></tr></thead><tbody><tr><td>Ramal de descarga do lavatório</td><td><b>DN 40</b></td></tr><tr><td>Ramal de descarga da pia de cozinha</td><td><b>DN 50</b></td></tr><tr><td>Caixa sifonada até 6 UHC</td><td><b>DN 100</b></td></tr><tr><td>Caixa sifonada até 15 UHC</td><td><b>DN 150</b></td></tr><tr><td>Declividade, tubo até DN 75</td><td><b>2%</b></td></tr><tr><td>Declividade, tubo DN 100 ou mais</td><td><b>1%</b></td></tr></tbody></table>"
+     "html": "<p>A vazão de esgoto é contada em <b>UHC</b> (unidades Hunter de contribuição): cada aparelho vale um número de UHC, e você soma.</p><table><thead><tr><th>Item</th><th>Mínimo</th></tr></thead><tbody><tr><td>Ramal de descarga do lavatório</td><td><b>DN 40</b></td></tr><tr><td>Ramal de descarga da pia de cozinha</td><td><b>DN 50</b></td></tr><tr><td>Caixa sifonada até 6 UHC</td><td><b>DN 100</b></td></tr><tr><td>Caixa sifonada até 15 UHC</td><td><b>DN 150</b></td></tr><tr><td>Declividade, tubo até DN 75</td><td><b>2%</b></td></tr><tr><td>Declividade, tubo DN 100 ou mais</td><td><b>1%</b></td></tr></tbody></table>",
+     "pontos": [
+      "Lavatório <b>DN 40</b>; pia de cozinha <b>DN 50</b>",
+      "Caixa sifonada: DN 100 até 6 UHC; DN 150 até 15",
+      "Declividade: <b>2%</b> até DN 75; <b>1%</b> de DN 100 em diante"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 130\"><text x=\"20\" y=\"16\" font-size=\"12\" fill=\"currentColor\">caixa sifonada (UHC)</text><rect x=\"20\" y=\"24\" width=\"108\" height=\"22\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><rect x=\"128\" y=\"24\" width=\"162\" height=\"22\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"74\" y=\"40\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">DN 100</text><text x=\"209\" y=\"40\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">DN 150</text><text x=\"128\" y=\"62\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">6 UHC</text><text x=\"290\" y=\"62\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">15 UHC</text><text x=\"20\" y=\"86\" font-size=\"12\" fill=\"currentColor\">até DN 75: 2%</text><line x1=\"20\" y1=\"96\" x2=\"140\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"180\" y=\"86\" font-size=\"12\" fill=\"currentColor\">DN 100 ou mais: 1%</text><line x1=\"180\" y1=\"96\" x2=\"300\" y2=\"108\" stroke=\"currentColor\" stroke-width=\"2.5\"/></svg>"
     },
     {
      "t": "quiz",
@@ -287,12 +371,24 @@
     {
      "t": "conceito",
      "titulo": "Ventilação: o esgoto precisa respirar",
-     "html": "<p>Sem entrada de ar, a descarga de um aparelho suga a água do sifão do vizinho e o fecho hídrico some.</p><ul><li><b>Ventilação primária</b>: o próprio tubo de queda prolongado até acima da cobertura.</li><li><b>Ventilação secundária</b>: colunas e ramais de ventilação.</li></ul><p>Havendo no prédio um tubo ventilador primário DN 100, <b>cada</b> um dos outros tubos de queda dispensa o prolongamento quando atende, ao mesmo tempo, a todas estas condições:</p><ul><li>comprimento de até <b>1/4</b> da altura do prédio;</li><li>no máximo <b>36 UHC</b>;</li><li>coluna de ventilação prolongada ou ligada a outra.</li></ul>"
+     "html": "<p>Sem entrada de ar, a descarga de um aparelho suga a água do sifão do vizinho e o fecho hídrico some.</p><ul><li><b>Ventilação primária</b>: o próprio tubo de queda prolongado até acima da cobertura.</li><li><b>Ventilação secundária</b>: colunas e ramais de ventilação.</li></ul><p>Havendo no prédio um tubo ventilador primário DN 100, <b>cada</b> um dos outros tubos de queda dispensa o prolongamento quando atende, ao mesmo tempo, a todas estas condições:</p><ul><li>comprimento de até <b>1/4</b> da altura do prédio;</li><li>no máximo <b>36 UHC</b>;</li><li>coluna de ventilação prolongada ou ligada a outra.</li></ul>",
+     "pontos": [
+      "Sem ar, a descarga suga o fecho hídrico do vizinho",
+      "Primária: tubo de queda prolongado acima da cobertura",
+      "Dispensa: até <b>1/4</b> da altura e até <b>36 UHC</b>",
+      "Dispensa exige ventilador primário DN 100 no prédio"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 170\"><rect x=\"20\" y=\"40\" width=\"130\" height=\"120\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"60\" y1=\"160\" x2=\"60\" y2=\"12\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"60\" y1=\"130\" x2=\"110\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><line x1=\"110\" y1=\"130\" x2=\"110\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><line x1=\"110\" y1=\"60\" x2=\"60\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><text x=\"160\" y=\"20\" font-size=\"12\" fill=\"currentColor\">primária: tubo de queda</text><text x=\"160\" y=\"36\" font-size=\"12\" fill=\"currentColor\">acima da cobertura</text><text x=\"160\" y=\"100\" font-size=\"12\" fill=\"currentColor\">secundária: colunas</text><text x=\"160\" y=\"116\" font-size=\"12\" fill=\"currentColor\">e ramais (tracejado)</text></svg>"
     },
     {
      "t": "conceito",
      "titulo": "Águas pluviais: a fórmula do telhado",
-     "html": "<p>NBR 10844:1989. Chuva e esgoto <b>não se misturam</b>: água pluvial não vai para a rede de esgoto.</p><div class=\"formula\">Q (L/min) = I (mm/h) × A (m²) ÷ 60</div><p>I é a intensidade da chuva; A é a área de contribuição. O 60 converte hora em minuto: 1 mm de chuva sobre 1 m² é 1 litro.</p><svg viewBox=\"0 0 320 130\"><circle cx=\"70\" cy=\"65\" r=\"50\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><path d=\"M23 48 A50 50 0 0 0 117 48 Z\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"135\" y1=\"15\" x2=\"135\" y2=\"115\" stroke=\"currentColor\" /><line x1=\"129\" y1=\"15\" x2=\"141\" y2=\"15\" stroke=\"currentColor\" /><line x1=\"129\" y1=\"115\" x2=\"141\" y2=\"115\" stroke=\"currentColor\" /><text x=\"145\" y=\"20\" font-size=\"12\" fill=\"currentColor\" >D</text><line x1=\"175\" y1=\"48\" x2=\"175\" y2=\"115\" stroke=\"currentColor\" /><line x1=\"169\" y1=\"48\" x2=\"181\" y2=\"48\" stroke=\"currentColor\" /><line x1=\"169\" y1=\"115\" x2=\"181\" y2=\"115\" stroke=\"currentColor\" /><text x=\"187\" y=\"86\" font-size=\"12\" fill=\"currentColor\" >lâmina = 2/3 de D</text><text x=\"187\" y=\"104\" font-size=\"12\" fill=\"currentColor\" >(1/3 fica com ar)</text></svg><p>O <b>condutor horizontal</b> circular trabalha com lâmina de <b>2/3 do diâmetro</b>.</p>"
+     "html": "<p>NBR 10844:1989. Chuva e esgoto <b>não se misturam</b>: água pluvial não vai para a rede de esgoto.</p><div class=\"formula\">Q (L/min) = I (mm/h) × A (m²) ÷ 60</div><p>I é a intensidade da chuva; A é a área de contribuição. O 60 converte hora em minuto: 1 mm de chuva sobre 1 m² é 1 litro.</p><svg viewBox=\"0 0 320 130\"><circle cx=\"70\" cy=\"65\" r=\"50\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><path d=\"M23 48 A50 50 0 0 0 117 48 Z\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"135\" y1=\"15\" x2=\"135\" y2=\"115\" stroke=\"currentColor\" /><line x1=\"129\" y1=\"15\" x2=\"141\" y2=\"15\" stroke=\"currentColor\" /><line x1=\"129\" y1=\"115\" x2=\"141\" y2=\"115\" stroke=\"currentColor\" /><text x=\"145\" y=\"20\" font-size=\"12\" fill=\"currentColor\" >D</text><line x1=\"175\" y1=\"48\" x2=\"175\" y2=\"115\" stroke=\"currentColor\" /><line x1=\"169\" y1=\"48\" x2=\"181\" y2=\"48\" stroke=\"currentColor\" /><line x1=\"169\" y1=\"115\" x2=\"181\" y2=\"115\" stroke=\"currentColor\" /><text x=\"187\" y=\"86\" font-size=\"12\" fill=\"currentColor\" >lâmina = 2/3 de D</text><text x=\"187\" y=\"104\" font-size=\"12\" fill=\"currentColor\" >(1/3 fica com ar)</text></svg><p>O <b>condutor horizontal</b> circular trabalha com lâmina de <b>2/3 do diâmetro</b>.</p>",
+     "pontos": [
+      "<b>Q (L/min) = I (mm/h) × A (m²) ÷ 60</b>",
+      "Água pluvial <b>não vai</b> para a rede de esgoto",
+      "Condutor horizontal: lâmina de <b>2/3</b> do diâmetro"
+     ]
     },
     {
      "t": "exemplo",
@@ -303,7 +399,8 @@
       "Multiplique intensidade por área: 150 × 120 = <b>18.000</b>. (15 × 12 = 180, mais dois zeros.)",
       "Divida por 60 para ter litros por minuto: 18.000 ÷ 60 = <b>300 L/min</b>."
      ],
-     "resposta": "<b>300 L/min</b>. Checagem: 300 L/min × 60 min = 18.000 L por hora, que é uma lâmina de 150 mm sobre 120 m²."
+     "resposta": "<b>300 L/min</b>. Checagem: 300 L/min × 60 min = 18.000 L por hora, que é uma lâmina de 150 mm sobre 120 m².",
+     "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"20\" y=\"20\" width=\"120\" height=\"100\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"80\" y=\"74\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">120 m²</text><text x=\"80\" y=\"140\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">12 m</text><text x=\"146\" y=\"74\" font-size=\"12\" fill=\"currentColor\">10 m</text><text x=\"186\" y=\"44\" font-size=\"12\" fill=\"currentColor\">I = 150 mm/h</text><text x=\"186\" y=\"74\" font-size=\"12\" fill=\"currentColor\">Q = 150 × 120 ÷ 60</text><text x=\"186\" y=\"98\" font-size=\"12\" fill=\"currentColor\">= 300 L/min</text></svg>"
     },
     {
      "t": "quiz",
@@ -320,7 +417,14 @@
     {
      "t": "conceito",
      "titulo": "Sem rede pública: tanque séptico",
-     "html": "<table><thead><tr><th>Unidade</th><th>O que faz</th></tr></thead><tbody><tr><td><b>Tanque séptico</b></td><td>trata o esgoto por sedimentação, flotação e digestão</td></tr><tr><td><b>Filtro anaeróbio</b></td><td>tratamento complementar do efluente do tanque</td></tr><tr><td><b>Sumidouro</b></td><td>poço que infiltra o efluente no solo</td></tr><tr><td><b>Vala de infiltração</b></td><td>infiltra em valas rasas, quando o lençol é alto</td></tr></tbody></table><p>Norma: NBR 17076:2024, que substituiu a NBR 7229:1993 e a NBR 13969:1997 (a banca ainda pode citar as antigas).</p><div class=\"callout\">O tanque séptico é tratamento primário: retém sólidos sedimentáveis (lodo) e flutuantes (escuma) e digere parte da matéria orgânica. A remoção da matéria orgânica dissolvida é papel do tratamento complementar (filtro anaeróbio).</div>"
+     "html": "<table><thead><tr><th>Unidade</th><th>O que faz</th></tr></thead><tbody><tr><td><b>Tanque séptico</b></td><td>trata o esgoto por sedimentação, flotação e digestão</td></tr><tr><td><b>Filtro anaeróbio</b></td><td>tratamento complementar do efluente do tanque</td></tr><tr><td><b>Sumidouro</b></td><td>poço que infiltra o efluente no solo</td></tr><tr><td><b>Vala de infiltração</b></td><td>infiltra em valas rasas, quando o lençol é alto</td></tr></tbody></table><p>Norma: NBR 17076:2024, que substituiu a NBR 7229:1993 e a NBR 13969:1997 (a banca ainda pode citar as antigas).</p><div class=\"callout\">O tanque séptico é tratamento primário: retém sólidos sedimentáveis (lodo) e flutuantes (escuma) e digere parte da matéria orgânica. A remoção da matéria orgânica dissolvida é papel do tratamento complementar (filtro anaeróbio).</div>",
+     "pontos": [
+      "Tanque séptico: sedimentação, flotação e digestão",
+      "Filtro anaeróbio: tratamento complementar",
+      "Sumidouro ou vala de infiltração: infiltra no solo",
+      "NBR 17076:2024 substituiu a 7229 e a 13969"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 132\"><rect x=\"10\" y=\"8\" width=\"130\" height=\"28\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"75\" y=\"27\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">tanque séptico</text><path d=\"M75 36 V48 M70 43 L75 49 L80 43\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"10\" y=\"52\" width=\"130\" height=\"28\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"75\" y=\"71\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">filtro anaeróbio</text><path d=\"M75 80 V92 M70 87 L75 93 L80 87\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"10\" y=\"96\" width=\"130\" height=\"28\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"75\" y=\"115\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">sumidouro ou vala</text><text x=\"150\" y=\"20\" font-size=\"12\" fill=\"currentColor\">sedimentação, flotação</text><text x=\"150\" y=\"34\" font-size=\"12\" fill=\"currentColor\">e digestão</text><text x=\"150\" y=\"64\" font-size=\"12\" fill=\"currentColor\">tratamento</text><text x=\"150\" y=\"78\" font-size=\"12\" fill=\"currentColor\">complementar</text><text x=\"150\" y=\"108\" font-size=\"12\" fill=\"currentColor\">infiltra no solo</text><text x=\"150\" y=\"122\" font-size=\"12\" fill=\"currentColor\">vala: lençol alto</text></svg>"
     }
    ]
   },
@@ -332,12 +436,24 @@
     {
      "t": "conceito",
      "titulo": "Gás cai em quase toda prova",
-     "html": "<p>Foram 7 questões em 7 provas, sempre um número da norma. A NBR 15526:2012 trata da <b>rede interna</b> (do medidor ou da central até os aparelhos), para GLP ou gás natural.</p><table><thead><tr><th></th><th>GLP</th><th>Gás natural</th></tr></thead><tbody><tr><td>Chega por</td><td>botijão ou central</td><td>rede da rua</td></tr><tr><td>Em relação ao ar</td><td>mais pesado: acumula embaixo</td><td>mais leve: sobe</td></tr></tbody></table><div class=\"callout\">Vazou gás? O perigo é ele se acumular. Por isso a norma insiste em ventilação.</div>"
+     "html": "<p>Foram 7 questões em 7 provas, sempre um número da norma. A NBR 15526:2012 trata da <b>rede interna</b> (do medidor ou da central até os aparelhos), para GLP ou gás natural.</p><table><thead><tr><th></th><th>GLP</th><th>Gás natural</th></tr></thead><tbody><tr><td>Chega por</td><td>botijão ou central</td><td>rede da rua</td></tr><tr><td>Em relação ao ar</td><td>mais pesado: acumula embaixo</td><td>mais leve: sobe</td></tr></tbody></table><div class=\"callout\">Vazou gás? O perigo é ele se acumular. Por isso a norma insiste em ventilação.</div>",
+     "pontos": [
+      "NBR 15526: rede interna, do medidor aos aparelhos",
+      "GLP: mais pesado que o ar, <b>acumula embaixo</b>",
+      "Gás natural: mais leve, <b>sobe</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"15\" y=\"20\" width=\"135\" height=\"110\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><rect x=\"15\" y=\"100\" width=\"135\" height=\"30\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><rect x=\"170\" y=\"20\" width=\"135\" height=\"110\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><rect x=\"170\" y=\"20\" width=\"135\" height=\"30\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><path d=\"M82 40 V80 M75 73 L82 81 L89 73\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M237 110 V60 M230 67 L237 59 L244 67\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"82\" y=\"14\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">GLP</text><text x=\"82\" y=\"120\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">acumula embaixo</text><text x=\"82\" y=\"146\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">mais pesado</text><text x=\"237\" y=\"14\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">gás natural</text><text x=\"237\" y=\"40\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">sobe</text><text x=\"237\" y=\"146\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">mais leve</text></svg>"
     },
     {
      "t": "conceito",
      "titulo": "Duas pressões e uma perda",
-     "html": "<table><thead><tr><th>Limite da NBR 15526</th><th>Valor</th></tr></thead><tbody><tr><td>Pressão máxima de operação da rede interna</td><td><b>150 kPa</b></td></tr><tr><td>Dentro da unidade habitacional</td><td>até <b>7,5 kPa</b></td></tr><tr><td>Perda de carga no trecho que alimenta direto um aparelho</td><td>até <b>10%</b> da pressão de operação</td></tr></tbody></table><p>Repare: 7,5 é 150 dividido por 20. Dentro de casa a pressão é bem menor que na prumada.</p>"
+     "html": "<table><thead><tr><th>Limite da NBR 15526</th><th>Valor</th></tr></thead><tbody><tr><td>Pressão máxima de operação da rede interna</td><td><b>150 kPa</b></td></tr><tr><td>Dentro da unidade habitacional</td><td>até <b>7,5 kPa</b></td></tr><tr><td>Perda de carga no trecho que alimenta direto um aparelho</td><td>até <b>10%</b> da pressão de operação</td></tr></tbody></table><p>Repare: 7,5 é 150 dividido por 20. Dentro de casa a pressão é bem menor que na prumada.</p>",
+     "pontos": [
+      "Rede interna: máximo <b>150 kPa</b>",
+      "Dentro da unidade habitacional: até <b>7,5 kPa</b>",
+      "Perda no trecho do aparelho: até <b>10%</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 120\"><rect x=\"70\" y=\"20\" width=\"240\" height=\"24\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><rect x=\"70\" y=\"60\" width=\"12\" height=\"24\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"10\" y=\"37\" font-size=\"12\" fill=\"currentColor\">rede</text><text x=\"10\" y=\"77\" font-size=\"12\" fill=\"currentColor\">unidade</text><text x=\"190\" y=\"37\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">150 kPa</text><text x=\"90\" y=\"77\" font-size=\"13\" fill=\"currentColor\">7,5 kPa</text><text x=\"160\" y=\"110\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">7,5 = 150 ÷ 20</text></svg>"
     },
     {
      "t": "quiz",
@@ -354,7 +470,11 @@
     {
      "t": "conceito",
      "titulo": "Abrigo de medidores: regra do um décimo",
-     "html": "<p>Molde que caiu duas vezes, com conta: o abrigo de medidores precisa de aberturas para ventilação com área total de, no mínimo:</p><div class=\"formula\">área de ventilação = área da planta do abrigo ÷ 10</div><p>Barra de proporção:</p><svg viewBox=\"0 0 320 50\"><rect x=\"10\" y=\"10\" width=\"300\" height=\"22\" stroke=\"currentColor\" fill=\"none\"/><rect x=\"10\" y=\"10\" width=\"30\" height=\"22\" stroke=\"currentColor\" fill=\"currentColor\"/><text x=\"10\" y=\"46\" font-size=\"12\" fill=\"currentColor\">1/10 ventila</text><text x=\"150\" y=\"46\" font-size=\"12\" fill=\"currentColor\">área da planta do abrigo</text></svg><p>Abrigo de 10 m² → 1,0 m² de aberturas. Basta andar a vírgula uma casa.</p>"
+     "html": "<p>Molde que caiu duas vezes, com conta: o abrigo de medidores precisa de aberturas para ventilação com área total de, no mínimo:</p><div class=\"formula\">área de ventilação = área da planta do abrigo ÷ 10</div><p>Barra de proporção:</p><svg viewBox=\"0 0 320 50\"><rect x=\"10\" y=\"10\" width=\"300\" height=\"22\" stroke=\"currentColor\" fill=\"none\"/><rect x=\"10\" y=\"10\" width=\"30\" height=\"22\" stroke=\"currentColor\" fill=\"currentColor\"/><text x=\"10\" y=\"46\" font-size=\"12\" fill=\"currentColor\">1/10 ventila</text><text x=\"150\" y=\"46\" font-size=\"12\" fill=\"currentColor\">área da planta do abrigo</text></svg><p>Abrigo de 10 m² → 1,0 m² de aberturas. Basta andar a vírgula uma casa.</p>",
+     "pontos": [
+      "Ventilação do abrigo = área da planta <b>÷ 10</b>",
+      "Abrigo de 10 m² → 1,0 m² de aberturas"
+     ]
     },
     {
      "t": "exemplo",
@@ -364,12 +484,18 @@
       "Área da planta: 2 × 3 = <b>6 m²</b>.",
       "Um décimo da área: 6 ÷ 10 = <b>0,6 m²</b>. Vírgula uma casa para a esquerda."
      ],
-     "resposta": "<b>0,6 m²</b>. Distratores típicos: 1/5 da área (1,2 m²) e 1/20 (0,3 m²)."
+     "resposta": "<b>0,6 m²</b>. Distratores típicos: 1/5 da área (1,2 m²) e 1/20 (0,3 m²).",
+     "fig": "<svg viewBox=\"0 0 320 130\"><rect x=\"20\" y=\"20\" width=\"120\" height=\"80\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><rect x=\"20\" y=\"20\" width=\"12\" height=\"80\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"80\" y=\"118\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">3 m</text><text x=\"146\" y=\"64\" font-size=\"12\" fill=\"currentColor\">2 m</text><text x=\"186\" y=\"44\" font-size=\"12\" fill=\"currentColor\">planta: 6 m²</text><text x=\"186\" y=\"68\" font-size=\"12\" fill=\"currentColor\">aberturas: 0,6 m²</text><text x=\"186\" y=\"92\" font-size=\"12\" fill=\"currentColor\">(1/10 da planta)</text></svg>"
     },
     {
      "t": "conceito",
      "titulo": "Ventilação da cozinha e teste de vazamento",
-     "html": "<svg viewBox=\"0 0 320 170\"><line x1=\"60\" y1=\"10\" x2=\"60\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"20\" y1=\"150\" x2=\"300\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"3\"/><rect x=\"54\" y=\"22\" width=\"12\" height=\"22\" stroke=\"currentColor\" fill=\"none\" /><text x=\"75\" y=\"30\" font-size=\"12\" fill=\"currentColor\" >abertura SUPERIOR</text><text x=\"75\" y=\"46\" font-size=\"12\" fill=\"currentColor\" >a 1,5 m do piso ou mais</text><rect x=\"54\" y=\"112\" width=\"12\" height=\"22\" stroke=\"currentColor\" fill=\"none\" /><text x=\"75\" y=\"118\" font-size=\"12\" fill=\"currentColor\" >abertura INFERIOR</text><text x=\"75\" y=\"134\" font-size=\"12\" fill=\"currentColor\" >a 0,8 m do piso ou menos</text><rect x=\"200\" y=\"110\" width=\"60\" height=\"40\" stroke=\"currentColor\" fill=\"none\" /><text x=\"210\" y=\"104\" font-size=\"12\" fill=\"currentColor\" >fogão</text><text x=\"20\" y=\"166\" font-size=\"12\" fill=\"currentColor\" >ar novo entra embaixo, ar viciado sai em cima</text></svg><ul><li>Ambiente do fogão: abertura permanente <b>superior</b> a no mínimo <b>1,5 m</b> do piso e <b>inferior</b> a no máximo <b>0,8 m</b> (NBR 13103, como a banca cobrou em 2023).</li><li>Ensaio de estanqueidade em instalação <b>em uso</b>: no mínimo <b>5 min</b>, depois de estabilizada a pressão.</li></ul>"
+     "html": "<svg viewBox=\"0 0 320 170\"><line x1=\"60\" y1=\"10\" x2=\"60\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"20\" y1=\"150\" x2=\"300\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"3\"/><rect x=\"54\" y=\"22\" width=\"12\" height=\"22\" stroke=\"currentColor\" fill=\"none\" /><text x=\"75\" y=\"30\" font-size=\"12\" fill=\"currentColor\" >abertura SUPERIOR</text><text x=\"75\" y=\"46\" font-size=\"12\" fill=\"currentColor\" >a 1,5 m do piso ou mais</text><rect x=\"54\" y=\"112\" width=\"12\" height=\"22\" stroke=\"currentColor\" fill=\"none\" /><text x=\"75\" y=\"118\" font-size=\"12\" fill=\"currentColor\" >abertura INFERIOR</text><text x=\"75\" y=\"134\" font-size=\"12\" fill=\"currentColor\" >a 0,8 m do piso ou menos</text><rect x=\"200\" y=\"110\" width=\"60\" height=\"40\" stroke=\"currentColor\" fill=\"none\" /><text x=\"210\" y=\"104\" font-size=\"12\" fill=\"currentColor\" >fogão</text><text x=\"20\" y=\"166\" font-size=\"12\" fill=\"currentColor\" >ar novo entra embaixo, ar viciado sai em cima</text></svg><ul><li>Ambiente do fogão: abertura permanente <b>superior</b> a no mínimo <b>1,5 m</b> do piso e <b>inferior</b> a no máximo <b>0,8 m</b> (NBR 13103, como a banca cobrou em 2023).</li><li>Ensaio de estanqueidade em instalação <b>em uso</b>: no mínimo <b>5 min</b>, depois de estabilizada a pressão.</li></ul>",
+     "pontos": [
+      "Abertura superior: a <b>1,5 m</b> do piso ou mais",
+      "Abertura inferior: a <b>0,8 m</b> do piso ou menos",
+      "Estanqueidade em uso: mínimo <b>5 min</b>"
+     ]
     },
     {
      "t": "quiz",
@@ -386,7 +512,13 @@
     {
      "t": "dica",
      "titulo": "Onde o tubo de gás não pode passar",
-     "html": "<p>A NBR 15526 proíbe tubulação de gás em locais onde um vazamento ficaria preso ou encontraria faísca:</p><ul><li>dutos de ventilação, exaustão e chaminés;</li><li>cisternas e reservatórios de água;</li><li>poço ou vazio de elevador;</li><li>compartimento de equipamento elétrico;</li><li>dentro de elementos estruturais (laje, viga, pilar);</li><li>qualquer vazio fechado sem ventilação.</li></ul><div class=\"callout\">Também é proibido usar o tubo de gás como aterramento elétrico. Central de GLP tem norma própria: NBR 13523.</div>"
+     "html": "<p>A NBR 15526 proíbe tubulação de gás em locais onde um vazamento ficaria preso ou encontraria faísca:</p><ul><li>dutos de ventilação, exaustão e chaminés;</li><li>cisternas e reservatórios de água;</li><li>poço ou vazio de elevador;</li><li>compartimento de equipamento elétrico;</li><li>dentro de elementos estruturais (laje, viga, pilar);</li><li>qualquer vazio fechado sem ventilação.</li></ul><div class=\"callout\">Também é proibido usar o tubo de gás como aterramento elétrico. Central de GLP tem norma própria: NBR 13523.</div>",
+     "pontos": [
+      "Proibido: dutos de ventilação, chaminés, poço de elevador",
+      "Proibido: cisternas, laje/viga/pilar, vazio fechado",
+      "Tubo de gás não serve de aterramento elétrico",
+      "Central de GLP: NBR 13523"
+     ]
     }
    ]
   },
@@ -398,12 +530,23 @@
     {
      "t": "conceito",
      "titulo": "Jogar água em fritadeira pegando fogo?",
-     "html": "<p>Nunca. Cada tipo de fogo pede um agente. Antes, o que mantém o fogo aceso, o <b>tetraedro do fogo</b>:</p><svg viewBox=\"0 0 320 150\"><polygon points=\"160,12 60,130 260,130\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"118\" y=\"84\" font-size=\"12\" fill=\"currentColor\" >REAÇÃO EM</text><text x=\"130\" y=\"100\" font-size=\"12\" fill=\"currentColor\" >CADEIA</text><text x=\"66\" y=\"62\" font-size=\"12\" fill=\"currentColor\" >calor</text><text x=\"214\" y=\"62\" font-size=\"12\" fill=\"currentColor\" >comburente</text><text x=\"120\" y=\"146\" font-size=\"12\" fill=\"currentColor\" >combustível</text></svg><p>Tire um dos quatro e o fogo apaga:</p><ul><li>calor → <b>resfriamento</b> (água);</li><li>comburente (oxigênio) → <b>abafamento</b> (espuma, gás carbônico);</li><li>combustível → <b>isolamento</b>;</li><li>reação em cadeia → <b>extinção química</b> (pó).</li></ul>"
+     "html": "<p>Nunca. Cada tipo de fogo pede um agente. Antes, o que mantém o fogo aceso, o <b>tetraedro do fogo</b>:</p><svg viewBox=\"0 0 320 150\"><polygon points=\"160,12 60,130 260,130\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"118\" y=\"84\" font-size=\"12\" fill=\"currentColor\" >REAÇÃO EM</text><text x=\"130\" y=\"100\" font-size=\"12\" fill=\"currentColor\" >CADEIA</text><text x=\"66\" y=\"62\" font-size=\"12\" fill=\"currentColor\" >calor</text><text x=\"214\" y=\"62\" font-size=\"12\" fill=\"currentColor\" >comburente</text><text x=\"120\" y=\"146\" font-size=\"12\" fill=\"currentColor\" >combustível</text></svg><p>Tire um dos quatro e o fogo apaga:</p><ul><li>calor → <b>resfriamento</b> (água);</li><li>comburente (oxigênio) → <b>abafamento</b> (espuma, gás carbônico);</li><li>combustível → <b>isolamento</b>;</li><li>reação em cadeia → <b>extinção química</b> (pó).</li></ul>",
+     "pontos": [
+      "Tetraedro: combustível, comburente, calor, reação em cadeia",
+      "Calor → resfriamento; oxigênio → abafamento",
+      "Combustível → isolamento; reação → extinção química"
+     ]
     },
     {
      "t": "conceito",
      "titulo": "Classes de fogo e o extintor certo",
-     "html": "<table><thead><tr><th>Classe</th><th>O que queima</th><th>Agente</th></tr></thead><tbody><tr><td><b>A</b></td><td>sólidos (papel, madeira, tecido): queima em superfície e profundidade, deixa resíduos</td><td>água, espuma, pó ABC</td></tr><tr><td><b>B</b></td><td>líquidos e gases inflamáveis: queima só na superfície</td><td>espuma, pó, gás carbônico</td></tr><tr><td><b>C</b></td><td>equipamento elétrico energizado</td><td>gás carbônico, pó (não conduzem)</td></tr><tr><td><b>D</b></td><td>metais pirofóricos</td><td>pó especial</td></tr><tr><td><b>K</b></td><td>óleo e gordura de cozinha</td><td>agente que saponifica</td></tr></tbody></table>"
+     "html": "<table><thead><tr><th>Classe</th><th>O que queima</th><th>Agente</th></tr></thead><tbody><tr><td><b>A</b></td><td>sólidos (papel, madeira, tecido): queima em superfície e profundidade, deixa resíduos</td><td>água, espuma, pó ABC</td></tr><tr><td><b>B</b></td><td>líquidos e gases inflamáveis: queima só na superfície</td><td>espuma, pó, gás carbônico</td></tr><tr><td><b>C</b></td><td>equipamento elétrico energizado</td><td>gás carbônico, pó (não conduzem)</td></tr><tr><td><b>D</b></td><td>metais pirofóricos</td><td>pó especial</td></tr><tr><td><b>K</b></td><td>óleo e gordura de cozinha</td><td>agente que saponifica</td></tr></tbody></table>",
+     "pontos": [
+      "A: sólidos, deixam resíduos (água, espuma, pó ABC)",
+      "B: líquidos e gases; C: elétrico energizado",
+      "D: metais pirofóricos (pó especial)",
+      "K: óleo e gordura de cozinha (agente que saponifica)"
+     ]
     },
     {
      "t": "quiz",
@@ -421,12 +564,26 @@
     {
      "t": "conceito",
      "titulo": "Extintores e hidrantes na edificação",
-     "html": "<p>Regras do Corpo de Bombeiros de São Paulo (IT 21 e IT 22, edição vigente):</p><ul><li>Suporte do extintor a no máximo <b>1,6 m</b> do piso; base a no mínimo <b>0,10 m</b>.</li><li>Cada pavimento com no mínimo <b>dois extintores</b>: um para classe A e outro para B e C, ou dois de pó ABC.</li><li>Extintor não fica em escada.</li><li><b>Hidrante</b>: mangueira flexível e válvula angular. <b>Mangotinho</b>: mangueira semirrígida, de abertura rápida.</li><li>A água do combate é a <b>reserva técnica de incêndio</b>, que o consumo normal não pode usar.</li></ul>"
+     "html": "<p>Regras do Corpo de Bombeiros de São Paulo (IT 21 e IT 22, edição vigente):</p><ul><li>Suporte do extintor a no máximo <b>1,6 m</b> do piso; base a no mínimo <b>0,10 m</b>.</li><li>Cada pavimento com no mínimo <b>dois extintores</b>: um para classe A e outro para B e C, ou dois de pó ABC.</li><li>Extintor não fica em escada.</li><li><b>Hidrante</b>: mangueira flexível e válvula angular. <b>Mangotinho</b>: mangueira semirrígida, de abertura rápida.</li><li>A água do combate é a <b>reserva técnica de incêndio</b>, que o consumo normal não pode usar.</li></ul>",
+     "pontos": [
+      "Suporte a no máximo <b>1,6 m</b>; base a no mínimo <b>0,10 m</b>",
+      "Por pavimento: <b>dois extintores</b> (A + BC ou dois ABC)",
+      "Extintor não fica em escada",
+      "Hidrante: mangueira flexível; mangotinho: semirrígida"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 185\"><line x1=\"10\" y1=\"165\" x2=\"310\" y2=\"165\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"55\" y1=\"21\" x2=\"95\" y2=\"21\" stroke=\"currentColor\" stroke-width=\"2.5\"/><rect x=\"60\" y=\"30\" width=\"30\" height=\"126\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"75\" y1=\"21\" x2=\"75\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"99\" y1=\"21\" x2=\"145\" y2=\"21\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><line x1=\"94\" y1=\"156\" x2=\"145\" y2=\"156\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"150\" y=\"26\" font-size=\"12\" fill=\"currentColor\">suporte: máx. 1,6 m</text><text x=\"150\" y=\"160\" font-size=\"12\" fill=\"currentColor\">base: mín. 0,10 m</text><text x=\"98\" y=\"96\" font-size=\"12\" fill=\"currentColor\">extintor</text><text x=\"310\" y=\"182\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">piso</text></svg>"
     },
     {
      "t": "conceito",
      "titulo": "Os números soltos que já caíram",
-     "html": "<table><thead><tr><th>Sistema</th><th>Número</th></tr></thead><tbody><tr><td>Iluminação de emergência: tensão máxima</td><td><b>30 Vcc</b></td></tr><tr><td>Detector pontual de fumaça: área máxima</td><td><b>81 m²</b> (9 × 9)</td></tr><tr><td>Unidade de passagem (saídas)</td><td><b>0,55 m</b></td></tr><tr><td>Acionador manual de alarme: percurso máximo</td><td><b>30 m</b></td></tr></tbody></table><p>Normas: NBR 10898 (30 Vcc), NBR 17240, NBR 9077 e IT 11 do CBPMESP (0,55 m).</p>"
+     "html": "<table><thead><tr><th>Sistema</th><th>Número</th></tr></thead><tbody><tr><td>Iluminação de emergência: tensão máxima</td><td><b>30 Vcc</b></td></tr><tr><td>Detector pontual de fumaça: área máxima</td><td><b>81 m²</b> (9 × 9)</td></tr><tr><td>Unidade de passagem (saídas)</td><td><b>0,55 m</b></td></tr><tr><td>Acionador manual de alarme: percurso máximo</td><td><b>30 m</b></td></tr></tbody></table><p>Normas: NBR 10898 (30 Vcc), NBR 17240, NBR 9077 e IT 11 do CBPMESP (0,55 m).</p>",
+     "pontos": [
+      "Iluminação de emergência: máximo <b>30 Vcc</b>",
+      "Detector pontual de fumaça: <b>81 m²</b> (9 × 9)",
+      "Unidade de passagem: <b>0,55 m</b>",
+      "Acionador manual: percurso máximo de <b>30 m</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"20\" y=\"15\" width=\"110\" height=\"110\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><circle cx=\"75\" cy=\"70\" r=\"7\" stroke=\"currentColor\" fill=\"currentColor\"/><text x=\"75\" y=\"144\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">9 m</text><text x=\"136\" y=\"74\" font-size=\"12\" fill=\"currentColor\">9 m</text><text x=\"170\" y=\"56\" font-size=\"12\" fill=\"currentColor\">detector pontual</text><text x=\"170\" y=\"74\" font-size=\"12\" fill=\"currentColor\">de fumaça:</text><text x=\"170\" y=\"96\" font-size=\"14\" fill=\"currentColor\">até 81 m²</text></svg>"
     },
     {
      "t": "quiz",
@@ -443,12 +600,24 @@
     {
      "t": "conceito",
      "titulo": "Quem manda no Estado de São Paulo",
-     "html": "<ul><li><b>Decreto Estadual 69.118/2024</b>: regulamento de segurança contra incêndio das edificações e áreas de risco. Revogou o Decreto 63.911/2018.</li><li><b>Instruções Técnicas (IT)</b> do Corpo de Bombeiros: detalham cada medida (extintores, hidrantes, saídas, iluminação, alarme).</li><li><b>AVCB</b> (auto de vistoria): emitido <b>após vistoria técnica</b> na edificação.</li><li><b>CLCB</b> (certificado de licença): emitido após a <b>apresentação de documentos</b> comprobatórios.</li></ul><div class=\"callout\">AVCB tem V de vistoria. CLCB é a licença por documentos.</div>"
+     "html": "<ul><li><b>Decreto Estadual 69.118/2024</b>: regulamento de segurança contra incêndio das edificações e áreas de risco. Revogou o Decreto 63.911/2018.</li><li><b>Instruções Técnicas (IT)</b> do Corpo de Bombeiros: detalham cada medida (extintores, hidrantes, saídas, iluminação, alarme).</li><li><b>AVCB</b> (auto de vistoria): emitido <b>após vistoria técnica</b> na edificação.</li><li><b>CLCB</b> (certificado de licença): emitido após a <b>apresentação de documentos</b> comprobatórios.</li></ul><div class=\"callout\">AVCB tem V de vistoria. CLCB é a licença por documentos.</div>",
+     "pontos": [
+      "Decreto 69.118/2024 revogou o 63.911/2018",
+      "<b>AVCB</b>: após vistoria técnica (V de vistoria)",
+      "<b>CLCB</b>: após apresentação de documentos"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 120\"><rect x=\"10\" y=\"15\" width=\"150\" height=\"30\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"85\" y=\"35\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">vistoria técnica</text><line x1=\"160\" y1=\"30\" x2=\"200\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"198,24 210,30 198,36\" stroke=\"currentColor\" fill=\"currentColor\"/><rect x=\"210\" y=\"15\" width=\"100\" height=\"30\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"260\" y=\"35\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">AVCB</text><rect x=\"10\" y=\"65\" width=\"150\" height=\"30\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"85\" y=\"85\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">documentos</text><line x1=\"160\" y1=\"80\" x2=\"200\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"198,74 210,80 198,86\" stroke=\"currentColor\" fill=\"currentColor\"/><rect x=\"210\" y=\"65\" width=\"100\" height=\"30\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"260\" y=\"85\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">CLCB</text><text x=\"160\" y=\"114\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Decreto 69.118/2024</text></svg>"
     },
     {
      "t": "dica",
      "titulo": "O que decorar deste tópico",
-     "html": "<ul><li><b>Conta</b>: P final = P inicial ± desnível − J × (L real + L equivalente). Vazão = volume ÷ tempo; m³/h ÷ 3,6 = L/s. Série soma altura; paralelo soma vazão.</li><li><b>Água</b>: 5 kPa, 400 kPa (40 mca), 3 m/s (10 kPa e 200 kPa: texto de 1998), 1,5 vez, 72 h, 6 h. Semestral, menos refluxo (anual).</li><li><b>Esgoto</b>: DN 40 lavatório, DN 50 pia; caixa sifonada DN 100 até 6 UHC e DN 150 até 15. Pluvial: I × A ÷ 60; lâmina 2/3.</li><li><b>Gás</b>: 150 kPa, 7,5 kPa, 10%, 5 min, abrigo 1/10.</li><li><b>Incêndio</b>: classes A, B, C, D, K; 30 Vcc; 81 m².</li></ul>"
+     "html": "<ul><li><b>Conta</b>: P final = P inicial ± desnível − J × (L real + L equivalente). Vazão = volume ÷ tempo; m³/h ÷ 3,6 = L/s. Série soma altura; paralelo soma vazão.</li><li><b>Água</b>: 5 kPa, 400 kPa (40 mca), 3 m/s (10 kPa e 200 kPa: texto de 1998), 1,5 vez, 72 h, 6 h. Semestral, menos refluxo (anual).</li><li><b>Esgoto</b>: DN 40 lavatório, DN 50 pia; caixa sifonada DN 100 até 6 UHC e DN 150 até 15. Pluvial: I × A ÷ 60; lâmina 2/3.</li><li><b>Gás</b>: 150 kPa, 7,5 kPa, 10%, 5 min, abrigo 1/10.</li><li><b>Incêndio</b>: classes A, B, C, D, K; 30 Vcc; 81 m².</li></ul>",
+     "pontos": [
+      "Água: 5 kPa, 400 kPa, 3 m/s, 1,5 vez, 72 h, 6 h",
+      "Esgoto: caixa DN 100 até 6 UHC, DN 150 até 15",
+      "Gás: 150 kPa, 7,5 kPa, 10%, 5 min, abrigo 1/10",
+      "Incêndio: classes A, B, C, D, K; 30 Vcc; 81 m²"
+     ]
     }
    ]
   }
@@ -1393,5 +1562,54 @@
    "explicacao": "1) Vazão simultânea: 2 × 250 = 500 L/min.<br>2) Volume: 500 L/min × 60 min = 30.000 L.<br>3) Conversão: 30.000 L ÷ 1.000 = 30 m³.<br>Distratores: 15 m³ considera um só hidrante; 3 m³ e 300 m³ erram a conversão de litros para metros cúbicos; 7,5 m³ junta dois erros: um só hidrante e 30 minutos de autonomia. A reserva técnica de incêndio fica normalmente no fundo do reservatório, com as saídas de consumo posicionadas acima dela, para que o uso normal do prédio nunca a consuma.",
    "fonte": "NBR 13714:2000 (reserva técnica de incêndio para hidrantes e mangotinhos); regras de SP nas Instruções Técnicas do CBPMESP"
   }
- ]
+ ],
+ "mapa": {
+  "centro": "Hidrossanitárias, gás e incêndio",
+  "ramos": [
+   {
+    "titulo": "Pressão e recalque",
+    "itens": [
+     "P final = P inicial ± desnível − J × L total",
+     "1 mca = 10 kPa; m³/h ÷ 3,6 = L/s",
+     "Série soma altura; paralelo soma vazão"
+    ]
+   },
+   {
+    "titulo": "Água fria (NBR 5626)",
+    "itens": [
+     "5 kPa mínima; 400 kPa (40 mca) máxima estática",
+     "Velocidade máxima de 3 m/s",
+     "Ensaio 1,5 vez; reservatório 72 h; repor em 6 h",
+     "Manutenção semestral; refluxo anual"
+    ]
+   },
+   {
+    "titulo": "Esgoto e águas pluviais",
+    "itens": [
+     "Lavatório DN 40; pia de cozinha DN 50",
+     "Caixa sifonada DN 100 até 6 UHC; DN 150 até 15",
+     "Declividade 2% até DN 75; 1% a partir de DN 100",
+     "Pluvial: Q = I × A ÷ 60; lâmina 2/3; fora do esgoto"
+    ]
+   },
+   {
+    "titulo": "Gás (NBR 15526)",
+    "itens": [
+     "150 kPa na rede; 7,5 kPa na unidade",
+     "Perda até 10% no trecho do aparelho",
+     "Estanqueidade em uso: mínimo 5 min",
+     "Abrigo: ventilação = 1/10 da planta"
+    ]
+   },
+   {
+    "titulo": "Incêndio",
+    "itens": [
+     "Tetraedro: tire um lado e o fogo apaga",
+     "Classes A, B, C, D e K (K = óleo de cozinha)",
+     "Iluminação 30 Vcc; detector de fumaça 81 m²",
+     "AVCB: vistoria; CLCB: documentos"
+    ]
+   }
+  ]
+ }
 }

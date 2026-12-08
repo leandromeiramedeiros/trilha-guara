@@ -29,12 +29,23 @@
     {
      "t": "conceito",
      "titulo": "A questão que caiu em 7 provas",
-     "html": "<p>A banca dá <b>massa úmida, massa seca, volume e massa específica dos sólidos</b> e pede a <b>porosidade</b>. Quem marca o índice de vazios perde o ponto.</p><svg viewBox=\"0 0 320 200\"><rect x=\"110\" y=\"20\" width=\"100\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"110\" y=\"60\" width=\"100\" height=\"50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"110\" y=\"110\" width=\"100\" height=\"70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n<text x=\"160\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">ar</text><text x=\"160\" y=\"90\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">água</text><text x=\"160\" y=\"150\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">sólidos</text>\n<line x1=\"100\" y1=\"20\" x2=\"100\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"95\" y=\"70\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">Vv (vazios)</text><line x1=\"100\" y1=\"110\" x2=\"100\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"95\" y=\"150\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">Vs</text>\n<line x1=\"220\" y1=\"60\" x2=\"220\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"226\" y=\"90\" font-size=\"13\" fill=\"currentColor\">Mw</text><line x1=\"220\" y1=\"110\" x2=\"220\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"226\" y=\"150\" font-size=\"13\" fill=\"currentColor\">Ms</text>\n<text x=\"160\" y=\"196\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">volume total V = Vv + Vs</text></svg><p>Truque: desenhe sempre esta \"caixa\" de três andares. <b>Volumes à esquerda, massas à direita.</b> Toda questão de índice físico vira preencher a caixa.</p>"
+     "html": "<p>A banca dá <b>massa úmida, massa seca, volume e massa específica dos sólidos</b> e pede a <b>porosidade</b>. Quem marca o índice de vazios perde o ponto.</p><svg viewBox=\"0 0 320 200\"><rect x=\"110\" y=\"20\" width=\"100\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"110\" y=\"60\" width=\"100\" height=\"50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"110\" y=\"110\" width=\"100\" height=\"70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n<text x=\"160\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">ar</text><text x=\"160\" y=\"90\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">água</text><text x=\"160\" y=\"150\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">sólidos</text>\n<line x1=\"100\" y1=\"20\" x2=\"100\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"95\" y=\"70\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">Vv (vazios)</text><line x1=\"100\" y1=\"110\" x2=\"100\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"95\" y=\"150\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">Vs</text>\n<line x1=\"220\" y1=\"60\" x2=\"220\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"226\" y=\"90\" font-size=\"13\" fill=\"currentColor\">Mw</text><line x1=\"220\" y1=\"110\" x2=\"220\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"226\" y=\"150\" font-size=\"13\" fill=\"currentColor\">Ms</text>\n<text x=\"160\" y=\"196\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">volume total V = Vv + Vs</text></svg><p>Truque: desenhe sempre esta \"caixa\" de três andares. <b>Volumes à esquerda, massas à direita.</b> Toda questão de índice físico vira preencher a caixa.</p>",
+     "pontos": [
+      "Pediu <b>porosidade</b>? Não marque o índice de vazios",
+      "Caixa de três andares: ar, água e sólidos",
+      "<b>Volumes à esquerda</b>, <b>massas à direita</b>"
+     ]
     },
     {
      "t": "conceito",
      "titulo": "Os quatro índices da caixa",
-     "html": "<table><thead><tr><th>Índice</th><th>Conta</th><th>Divide por</th></tr></thead><tbody><tr><td>Porosidade n</td><td>Vv ÷ V</td><td>volume total</td></tr><tr><td>Índice de vazios e</td><td>Vv ÷ Vs</td><td>volume de sólidos</td></tr><tr><td>Umidade w</td><td>Mw ÷ Ms</td><td>massa seca</td></tr><tr><td>Saturação S</td><td>Vw ÷ Vv</td><td>volume de vazios</td></tr></tbody></table><div class=\"formula\">n = e ÷ (1 + e)</div><div class=\"callout\">Só a <b>umidade</b> usa massas. As outras três usam volumes.</div>"
+     "html": "<table><thead><tr><th>Índice</th><th>Conta</th><th>Divide por</th></tr></thead><tbody><tr><td>Porosidade n</td><td>Vv ÷ V</td><td>volume total</td></tr><tr><td>Índice de vazios e</td><td>Vv ÷ Vs</td><td>volume de sólidos</td></tr><tr><td>Umidade w</td><td>Mw ÷ Ms</td><td>massa seca</td></tr><tr><td>Saturação S</td><td>Vw ÷ Vv</td><td>volume de vazios</td></tr></tbody></table><div class=\"formula\">n = e ÷ (1 + e)</div><div class=\"callout\">Só a <b>umidade</b> usa massas. As outras três usam volumes.</div>",
+     "pontos": [
+      "n = Vv ÷ <b>V</b>; e = Vv ÷ <b>Vs</b>",
+      "w = Mw ÷ <b>Ms</b>; S = Vw ÷ <b>Vv</b>",
+      "Ligação: <b>n = e ÷ (1 + e)</b>",
+      "Só a <b>umidade</b> usa massas; as outras três, volumes"
+     ]
     },
     {
      "t": "quiz",
@@ -76,7 +87,12 @@
     {
      "t": "dica",
      "titulo": "Como a VUNESP cobra",
-     "html": "<svg viewBox=\"0 0 320 120\"><rect x=\"20\" y=\"30\" width=\"120\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"140\" y=\"30\" width=\"160\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n<text x=\"80\" y=\"50\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">vazios 40</text><text x=\"220\" y=\"50\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">sólidos 60</text>\n<text x=\"20\" y=\"20\" font-size=\"12\" fill=\"currentColor\">n = 40 ÷ (40 + 60) = 0,40 → divide pelo TOTAL</text>\n<text x=\"20\" y=\"85\" font-size=\"12\" fill=\"currentColor\">e = 40 ÷ 60 ≈ 0,67 → divide pelos SÓLIDOS</text>\n<text x=\"20\" y=\"108\" font-size=\"12\" fill=\"currentColor\">e pode passar de 1; n nunca passa de 100%</text></svg><ul><li>Pediu <b>porosidade</b>? Divida pelo <b>total</b>.</li><li>Uma das alternativas sempre é o índice de vazios. Se o resultado passa de 100%, não é porosidade.</li><li>Massa úmida só serve para achar a água. Para Vs use a <b>massa seca</b>.</li></ul>"
+     "html": "<svg viewBox=\"0 0 320 120\"><rect x=\"20\" y=\"30\" width=\"120\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"140\" y=\"30\" width=\"160\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n<text x=\"80\" y=\"50\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">vazios 40</text><text x=\"220\" y=\"50\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">sólidos 60</text>\n<text x=\"20\" y=\"20\" font-size=\"12\" fill=\"currentColor\">n = 40 ÷ (40 + 60) = 0,40 → divide pelo TOTAL</text>\n<text x=\"20\" y=\"85\" font-size=\"12\" fill=\"currentColor\">e = 40 ÷ 60 ≈ 0,67 → divide pelos SÓLIDOS</text>\n<text x=\"20\" y=\"108\" font-size=\"12\" fill=\"currentColor\">e pode passar de 1; n nunca passa de 100%</text></svg><ul><li>Pediu <b>porosidade</b>? Divida pelo <b>total</b>.</li><li>Uma das alternativas sempre é o índice de vazios. Se o resultado passa de 100%, não é porosidade.</li><li>Massa úmida só serve para achar a água. Para Vs use a <b>massa seca</b>.</li></ul>",
+     "pontos": [
+      "Porosidade divide pelo <b>total</b>; e, pelos <b>sólidos</b>",
+      "Passou de 100%? Não é porosidade",
+      "Vs sai da <b>massa seca</b>; a úmida só serve para a água"
+     ]
     }
    ]
   },
@@ -88,7 +104,12 @@
     {
      "t": "conceito",
      "titulo": "Saturação ou umidade?",
-     "html": "<p>Na mesma amostra do exemplo anterior, a água tem 30 g. A banca pede o <b>grau de saturação</b> e coloca <b>20%</b> nas alternativas. É a umidade, não a saturação.</p><svg viewBox=\"0 0 320 150\"><rect x=\"40\" y=\"20\" width=\"80\" height=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"40\" y=\"45\" width=\"80\" height=\"75\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"none\"/>\n<text x=\"80\" y=\"138\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">vazios</text><text x=\"80\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">ar</text><text x=\"80\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">água</text>\n<text x=\"140\" y=\"50\" font-size=\"14\" fill=\"currentColor\">S = Vw ÷ Vv</text><text x=\"140\" y=\"72\" font-size=\"12\" fill=\"currentColor\">olha só para os VAZIOS</text>\n<text x=\"140\" y=\"104\" font-size=\"14\" fill=\"currentColor\">w = Mw ÷ Ms</text><text x=\"140\" y=\"126\" font-size=\"12\" fill=\"currentColor\">compara MASSAS (água/sólido)</text></svg><p>Com 30 cm³ de água em 40 cm³ de vazios: <b>S = 75%</b>. Já w = 30 ÷ 150 = 20%.</p>"
+     "html": "<p>Na mesma amostra do exemplo anterior, a água tem 30 g. A banca pede o <b>grau de saturação</b> e coloca <b>20%</b> nas alternativas. É a umidade, não a saturação.</p><svg viewBox=\"0 0 320 150\"><rect x=\"40\" y=\"20\" width=\"80\" height=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"40\" y=\"45\" width=\"80\" height=\"75\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"none\"/>\n<text x=\"80\" y=\"138\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">vazios</text><text x=\"80\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">ar</text><text x=\"80\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">água</text>\n<text x=\"140\" y=\"50\" font-size=\"14\" fill=\"currentColor\">S = Vw ÷ Vv</text><text x=\"140\" y=\"72\" font-size=\"12\" fill=\"currentColor\">olha só para os VAZIOS</text>\n<text x=\"140\" y=\"104\" font-size=\"14\" fill=\"currentColor\">w = Mw ÷ Ms</text><text x=\"140\" y=\"126\" font-size=\"12\" fill=\"currentColor\">compara MASSAS (água/sólido)</text></svg><p>Com 30 cm³ de água em 40 cm³ de vazios: <b>S = 75%</b>. Já w = 30 ÷ 150 = 20%.</p>",
+     "pontos": [
+      "S = Vw ÷ Vv: olha só para os <b>vazios</b>",
+      "w = Mw ÷ Ms: compara <b>massas</b>",
+      "30 de água em 40 de vazios: S = <b>75%</b>; w = <b>20%</b>"
+     ]
     },
     {
      "t": "quiz",
@@ -105,7 +126,13 @@
     {
      "t": "conceito",
      "titulo": "O atalho que liga tudo",
-     "html": "<div class=\"formula\">S · e = w · G<sub>s</sub></div><p>G<sub>s</sub> é a densidade dos sólidos (massa específica dos sólidos ÷ massa específica da água, sem unidade).</p><ul><li>Use quando a questão <b>não dá volumes</b>, só w, e e G<sub>s</sub>.</li><li>Use w e S em decimal: 20% = 0,20.</li><li>Solo saturado (S = 1): <b>e = w · G<sub>s</sub></b>.</li></ul>"
+     "html": "<div class=\"formula\">S · e = w · G<sub>s</sub></div><p>G<sub>s</sub> é a densidade dos sólidos (massa específica dos sólidos ÷ massa específica da água, sem unidade).</p><ul><li>Use quando a questão <b>não dá volumes</b>, só w, e e G<sub>s</sub>.</li><li>Use w e S em decimal: 20% = 0,20.</li><li>Solo saturado (S = 1): <b>e = w · G<sub>s</sub></b>.</li></ul>",
+     "pontos": [
+      "<b>S · e = w · G<sub>s</sub></b>: use quando não há volumes",
+      "w e S em decimal: 20% = 0,20",
+      "Saturado (S = 1): <b>e = w · G<sub>s</sub></b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 170\"><rect x=\"30\" y=\"86\" width=\"80\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"210\" y=\"86\" width=\"80\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70\" y=\"106\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">S · e</text><text x=\"250\" y=\"106\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">w · Gs</text><text x=\"160\" y=\"106\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\">=</text><line x1=\"40\" y1=\"120\" x2=\"280\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"160,120 148,140 172,140\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">w e S em decimal: 20% = 0,20</text><text x=\"160\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">S = 1 (saturado): e = w · Gs</text></svg>"
     },
     {
      "t": "exemplo",
@@ -134,7 +161,14 @@
     {
      "t": "conceito",
      "titulo": "Os quatro pesos específicos",
-     "html": "<table><thead><tr><th>Nome</th><th>Fórmula</th></tr></thead><tbody><tr><td>natural γ</td><td>peso total ÷ volume total</td></tr><tr><td>seco γ<sub>d</sub></td><td>γ ÷ (1 + w)</td></tr><tr><td>saturado γ<sub>sat</sub></td><td>(G<sub>s</sub> + e)·γ<sub>w</sub> ÷ (1 + e)</td></tr><tr><td>submerso γ<sub>sub</sub></td><td>γ<sub>sat</sub> − γ<sub>w</sub></td></tr></tbody></table><p>γ<sub>w</sub> ≈ 10 kN/m³. Exemplo: G<sub>s</sub> = 2,6 e e = 1,0 → γ<sub>sat</sub> = 3,6 × 10 ÷ 2 = <b>18 kN/m³</b>; γ<sub>sub</sub> = <b>8 kN/m³</b>.</p>"
+     "html": "<table><thead><tr><th>Nome</th><th>Fórmula</th></tr></thead><tbody><tr><td>natural γ</td><td>peso total ÷ volume total</td></tr><tr><td>seco γ<sub>d</sub></td><td>γ ÷ (1 + w)</td></tr><tr><td>saturado γ<sub>sat</sub></td><td>(G<sub>s</sub> + e)·γ<sub>w</sub> ÷ (1 + e)</td></tr><tr><td>submerso γ<sub>sub</sub></td><td>γ<sub>sat</sub> − γ<sub>w</sub></td></tr></tbody></table><p>γ<sub>w</sub> ≈ 10 kN/m³. Exemplo: G<sub>s</sub> = 2,6 e e = 1,0 → γ<sub>sat</sub> = 3,6 × 10 ÷ 2 = <b>18 kN/m³</b>; γ<sub>sub</sub> = <b>8 kN/m³</b>.</p>",
+     "pontos": [
+      "γ<sub>d</sub> = γ ÷ (1 + w)",
+      "γ<sub>sat</sub> = (G<sub>s</sub> + e)·γ<sub>w</sub> ÷ (1 + e)",
+      "<b>γ<sub>sub</sub> = γ<sub>sat</sub> − γ<sub>w</sub></b>, γ<sub>w</sub> ≈ 10 kN/m³",
+      "G<sub>s</sub> 2,6 e e 1,0: γ<sub>sat</sub> <b>18</b>, γ<sub>sub</sub> <b>8</b> kN/m³"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"70\" y=\"30\" width=\"234\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"62\" y=\"47\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">γsat</text><text x=\"187\" y=\"47\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">18 kN/m³</text><rect x=\"70\" y=\"80\" width=\"104\" height=\"24\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"174\" y=\"80\" width=\"130\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"62\" y=\"97\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">partes</text><text x=\"122\" y=\"97\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">γsub 8</text><text x=\"239\" y=\"97\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">γw 10 (água)</text><text x=\"160\" y=\"135\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">γsub = 18 − 10 = 8 kN/m³</text></svg>"
     },
     {
      "t": "exemplo",
@@ -145,7 +179,8 @@
       "<b>Fator.</b> 1 + 0,20 = <b>1,2</b>.",
       "<b>Divisão.</b> 18 ÷ 1,2 = <b>15 kN/m³</b>."
      ],
-     "resposta": "γd = 15 kN/m³. Checagem: 15 × 1,2 = 18. Erro comum: fazer 18 × 0,8 = 14,4."
+     "resposta": "γd = 15 kN/m³. Checagem: 15 × 1,2 = 18. Erro comum: fazer 18 × 0,8 = 14,4.",
+     "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"70\" y=\"20\" width=\"234\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"62\" y=\"37\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">γ</text><text x=\"187\" y=\"37\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">18</text><rect x=\"70\" y=\"60\" width=\"195\" height=\"24\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"62\" y=\"77\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">γd</text><text x=\"167\" y=\"77\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">15 = 18 ÷ 1,2</text><rect x=\"70\" y=\"100\" width=\"187\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"5 3\"/><text x=\"62\" y=\"117\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">erro</text><text x=\"163\" y=\"117\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">14,4 = 18 × 0,8</text><text x=\"160\" y=\"143\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">divida por 1 + w; não tire 20%</text></svg>"
     },
     {
      "t": "quiz",
@@ -169,12 +204,21 @@
     {
      "t": "conceito",
      "titulo": "Prédio de 380 m²: quantos furos?",
-     "html": "<p>A VUNESP já perguntou isso. Resposta: <b>3 furos</b>. Quem lembra só de \"1 a cada 200 m²\" faz 380 ÷ 200 ≈ 2 e erra.</p><svg viewBox=\"0 0 320 120\"><line x1=\"10\" y1=\"60\" x2=\"310\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2\"/>\n<line x1=\"60\" y1=\"52\" x2=\"60\" y2=\"68\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"110\" y1=\"52\" x2=\"110\" y2=\"68\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"190\" y1=\"52\" x2=\"190\" y2=\"68\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"270\" y1=\"52\" x2=\"270\" y2=\"68\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n<text x=\"60\" y=\"85\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">200</text><text x=\"110\" y=\"85\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">400</text><text x=\"190\" y=\"85\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">1.200</text><text x=\"270\" y=\"85\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">2.400 m²</text>\n<text x=\"35\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">mín. 2</text><text x=\"85\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">mín. 3</text><text x=\"150\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">1 a cada 200</text><text x=\"230\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">+1 a cada 400</text><text x=\"295\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">plano</text>\n<text x=\"160\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">área de projeção do edifício em planta</text></svg><p>A regra é da <b>NBR 8036</b> e conta a <b>área de projeção do edifício em planta</b>, não a área do terreno.</p>"
+     "html": "<p>A VUNESP já perguntou isso. Resposta: <b>3 furos</b>. Quem lembra só de \"1 a cada 200 m²\" faz 380 ÷ 200 ≈ 2 e erra.</p><svg viewBox=\"0 0 320 120\"><line x1=\"10\" y1=\"60\" x2=\"310\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2\"/>\n<line x1=\"60\" y1=\"52\" x2=\"60\" y2=\"68\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"110\" y1=\"52\" x2=\"110\" y2=\"68\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"190\" y1=\"52\" x2=\"190\" y2=\"68\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"270\" y1=\"52\" x2=\"270\" y2=\"68\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n<text x=\"60\" y=\"85\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">200</text><text x=\"110\" y=\"85\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">400</text><text x=\"190\" y=\"85\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">1.200</text><text x=\"270\" y=\"85\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">2.400 m²</text>\n<text x=\"35\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">mín. 2</text><text x=\"85\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">mín. 3</text><text x=\"150\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">1 a cada 200</text><text x=\"230\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">+1 a cada 400</text><text x=\"295\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">plano</text>\n<text x=\"160\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">área de projeção do edifício em planta</text></svg><p>A regra é da <b>NBR 8036</b> e conta a <b>área de projeção do edifício em planta</b>, não a área do terreno.</p>",
+     "pontos": [
+      "380 m² de projeção: <b>3 furos</b>, não 2",
+      "NBR 8036 conta a <b>projeção em planta</b>, não o terreno"
+     ]
     },
     {
      "t": "conceito",
      "titulo": "Como funciona o SPT",
-     "html": "<svg viewBox=\"0 0 320 210\"><rect x=\"150\" y=\"20\" width=\"20\" height=\"170\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n<line x1=\"130\" y1=\"20\" x2=\"190\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"130\" y1=\"76\" x2=\"190\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"130\" y1=\"133\" x2=\"190\" y2=\"133\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"130\" y1=\"190\" x2=\"190\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1\"/>\n<text x=\"120\" y=\"52\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">1º trecho 15 cm</text><text x=\"120\" y=\"109\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">2º trecho 15 cm</text><text x=\"120\" y=\"166\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">3º trecho 15 cm</text>\n<text x=\"198\" y=\"52\" font-size=\"12\" fill=\"currentColor\">4 golpes</text><text x=\"198\" y=\"109\" font-size=\"12\" fill=\"currentColor\">6 golpes</text><text x=\"198\" y=\"166\" font-size=\"12\" fill=\"currentColor\">7 golpes</text>\n<line x1=\"280\" y1=\"78\" x2=\"280\" y2=\"188\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"286\" y=\"137\" font-size=\"14\" fill=\"currentColor\">N</text><text x=\"160\" y=\"206\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">N = 6 + 7 = 13 (últimos 30 cm)</text></svg><ul><li>Martelo de <b>65 kg</b>, queda de <b>75 cm</b> (NBR 6484:2020).</li><li>Amostrador crava <b>45 cm</b>, em 3 trechos de 15 cm.</li><li><b>N = golpes dos últimos 30 cm</b>. O 1º trecho é descartado.</li></ul>"
+     "html": "<svg viewBox=\"0 0 320 210\"><rect x=\"150\" y=\"20\" width=\"20\" height=\"170\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n<line x1=\"130\" y1=\"20\" x2=\"190\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"130\" y1=\"76\" x2=\"190\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"130\" y1=\"133\" x2=\"190\" y2=\"133\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"130\" y1=\"190\" x2=\"190\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1\"/>\n<text x=\"120\" y=\"52\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">1º trecho 15 cm</text><text x=\"120\" y=\"109\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">2º trecho 15 cm</text><text x=\"120\" y=\"166\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">3º trecho 15 cm</text>\n<text x=\"198\" y=\"52\" font-size=\"12\" fill=\"currentColor\">4 golpes</text><text x=\"198\" y=\"109\" font-size=\"12\" fill=\"currentColor\">6 golpes</text><text x=\"198\" y=\"166\" font-size=\"12\" fill=\"currentColor\">7 golpes</text>\n<line x1=\"280\" y1=\"78\" x2=\"280\" y2=\"188\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"286\" y=\"137\" font-size=\"14\" fill=\"currentColor\">N</text><text x=\"160\" y=\"206\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">N = 6 + 7 = 13 (últimos 30 cm)</text></svg><ul><li>Martelo de <b>65 kg</b>, queda de <b>75 cm</b> (NBR 6484:2020).</li><li>Amostrador crava <b>45 cm</b>, em 3 trechos de 15 cm.</li><li><b>N = golpes dos últimos 30 cm</b>. O 1º trecho é descartado.</li></ul>",
+     "pontos": [
+      "Martelo <b>65 kg</b>, queda <b>75 cm</b> (NBR 6484:2020)",
+      "Crava <b>45 cm</b> em 3 trechos de 15 cm",
+      "<b>N = golpes dos últimos 30 cm</b>; 1º trecho descartado"
+     ]
     },
     {
      "t": "quiz",
@@ -191,7 +235,14 @@
     {
      "t": "conceito",
      "titulo": "A tabela da NBR 8036",
-     "html": "<table><thead><tr><th>Área de projeção</th><th>Mínimo de furos</th></tr></thead><tbody><tr><td>até 200 m²</td><td>2</td></tr><tr><td>200 a 400 m²</td><td>3</td></tr><tr><td>até 1.200 m²</td><td>1 a cada 200 m²</td></tr><tr><td>1.200 a 2.400 m²</td><td>6 + 1 a cada 400 m² acima de 1.200</td></tr><tr><td>acima de 2.400 m²</td><td>plano particular</td></tr></tbody></table><div class=\"callout\">Os mínimos de 2 e 3 furos vencem a conta de \"1 a cada 200\".</div>"
+     "html": "<table><thead><tr><th>Área de projeção</th><th>Mínimo de furos</th></tr></thead><tbody><tr><td>até 200 m²</td><td>2</td></tr><tr><td>200 a 400 m²</td><td>3</td></tr><tr><td>até 1.200 m²</td><td>1 a cada 200 m²</td></tr><tr><td>1.200 a 2.400 m²</td><td>6 + 1 a cada 400 m² acima de 1.200</td></tr><tr><td>acima de 2.400 m²</td><td>plano particular</td></tr></tbody></table><div class=\"callout\">Os mínimos de 2 e 3 furos vencem a conta de \"1 a cada 200\".</div>",
+     "pontos": [
+      "Até 200 m²: <b>2</b> furos; de 200 a 400 m²: <b>3</b>",
+      "Até 1.200 m²: <b>1 a cada 200 m²</b>",
+      "1.200 a 2.400: <b>6 + 1 a cada 400</b> acima de 1.200",
+      "Acima de 2.400 m²: plano particular"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 190\"><rect x=\"30\" y=\"110\" width=\"50\" height=\"40\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"100\" y=\"90\" width=\"50\" height=\"60\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"170\" y=\"30\" width=\"50\" height=\"120\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"55\" y=\"102\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">2</text><text x=\"125\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">3</text><text x=\"195\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">6</text><text x=\"55\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">até 200</text><text x=\"125\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">200 a 400</text><text x=\"195\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1.200 m²</text><text x=\"275\" y=\"70\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">depois:</text><text x=\"275\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">+1 a cada 400</text><text x=\"275\" y=\"118\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">> 2.400:</text><text x=\"275\" y=\"136\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">plano</text><text x=\"160\" y=\"186\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">mínimos 2 e 3 vencem a conta</text></svg>"
     },
     {
      "t": "exemplo",
@@ -203,7 +254,8 @@
       "<b>Faixa de 400.</b> 800 ÷ 400 = <b>2 furos</b> a mais.",
       "<b>Total.</b> 6 + 2 = <b>8 furos</b>."
      ],
-     "resposta": "8 sondagens. Erro comum: 2.000 ÷ 200 = 10, aplicando a primeira faixa à área toda."
+     "resposta": "8 sondagens. Erro comum: 2.000 ÷ 200 = 10, aplicando a primeira faixa à área toda.",
+     "fig": "<svg viewBox=\"0 0 320 140\"><rect x=\"20\" y=\"50\" width=\"168\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M48 50V80M76 50V80M104 50V80M132 50V80M160 50V80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"188\" y=\"50\" width=\"112\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M244 50V80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"104\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">6 furos (÷ 200)</text><text x=\"244\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">2 furos (÷ 400)</text><text x=\"188\" y=\"98\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">1.200</text><text x=\"300\" y=\"98\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">2.000 m²</text><text x=\"160\" y=\"128\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">total: 6 + 2 = 8 furos</text></svg>"
     },
     {
      "t": "quiz",
@@ -220,7 +272,14 @@
     {
      "t": "conceito",
      "titulo": "Outros ensaios de campo",
-     "html": "<table><thead><tr><th>Ensaio</th><th>Dá o quê</th></tr></thead><tbody><tr><td>Trado</td><td>amostra deformada rasa, acima do NA</td></tr><tr><td>Poço</td><td>vê o solo; permite amostra indeformada em bloco</td></tr><tr><td>Rotativa</td><td>atravessa rocha; recuperação e RQD</td></tr><tr><td>CPT / CPTu</td><td>cone cravado por pressão; resistência de ponta e atrito lateral, sem amostra</td></tr><tr><td>Placa</td><td>prova de carga em fundação direta (NBR 6489:2019)</td></tr></tbody></table>"
+     "html": "<table><thead><tr><th>Ensaio</th><th>Dá o quê</th></tr></thead><tbody><tr><td>Trado</td><td>amostra deformada rasa, acima do NA</td></tr><tr><td>Poço</td><td>vê o solo; permite amostra indeformada em bloco</td></tr><tr><td>Rotativa</td><td>atravessa rocha; recuperação e RQD</td></tr><tr><td>CPT / CPTu</td><td>cone cravado por pressão; resistência de ponta e atrito lateral, sem amostra</td></tr><tr><td>Placa</td><td>prova de carga em fundação direta (NBR 6489:2019)</td></tr></tbody></table>",
+     "pontos": [
+      "Trado: amostra deformada rasa, acima do NA",
+      "Poço: vê o solo; amostra indeformada em bloco",
+      "Rotativa: atravessa rocha; recuperação e RQD",
+      "CPT: ponta e atrito, sem amostra; placa: fundação direta"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 210\"><line x1=\"10\" y1=\"50\" x2=\"310\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"10\" y1=\"100\" x2=\"310\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"6 3\"/><text x=\"14\" y=\"94\" font-size=\"12\" fill=\"currentColor\">NA</text><line x1=\"10\" y1=\"165\" x2=\"310\" y2=\"165\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"14\" y=\"184\" font-size=\"12\" fill=\"currentColor\">rocha</text><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"85\" stroke=\"currentColor\" stroke-width=\"2.5\"/><rect x=\"92\" y=\"50\" width=\"26\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"165\" y1=\"50\" x2=\"165\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"159,140 171,140 165,152\" fill=\"currentColor\"/><line x1=\"225\" y1=\"50\" x2=\"225\" y2=\"198\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"262\" y=\"44\" width=\"36\" height=\"6\" fill=\"currentColor\"/><text x=\"50\" y=\"36\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">trado</text><text x=\"105\" y=\"36\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">poço</text><text x=\"165\" y=\"36\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">CPT</text><text x=\"225\" y=\"36\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">rotativa</text><text x=\"280\" y=\"36\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">placa</text></svg>"
     },
     {
      "t": "quiz",
@@ -244,7 +303,12 @@
     {
      "t": "conceito",
      "titulo": "Argila: de pedra a lama só com água",
-     "html": "<p>A mesma argila é dura seca e escorre encharcada. Os <b>limites de Atterberg</b> marcam as umidades das mudanças de estado.</p><svg viewBox=\"0 0 320 110\"><line x1=\"10\" y1=\"50\" x2=\"310\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"2\"/>\n<line x1=\"50\" y1=\"42\" x2=\"50\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"140\" y1=\"42\" x2=\"140\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"230\" y1=\"42\" x2=\"230\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n<text x=\"50\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">LC</text><text x=\"140\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">LP</text><text x=\"230\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">LL</text>\n<text x=\"25\" y=\"35\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">sólido</text><text x=\"95\" y=\"35\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">semissólido</text><text x=\"185\" y=\"35\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">plástico</text><text x=\"272\" y=\"35\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">líquido</text>\n<line x1=\"140\" y1=\"90\" x2=\"230\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"185\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">IP = LL − LP</text><text x=\"10\" y=\"105\" font-size=\"11\" fill=\"currentColor\">umidade cresce →</text></svg><div class=\"formula\">IC = (LL − w) ÷ IP</div><p>IC perto de 1: solo duro. IC perto de 0: quase líquido.</p>"
+     "html": "<p>A mesma argila é dura seca e escorre encharcada. Os <b>limites de Atterberg</b> marcam as umidades das mudanças de estado.</p><svg viewBox=\"0 0 320 110\"><line x1=\"10\" y1=\"50\" x2=\"310\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"2\"/>\n<line x1=\"50\" y1=\"42\" x2=\"50\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"140\" y1=\"42\" x2=\"140\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"230\" y1=\"42\" x2=\"230\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n<text x=\"50\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">LC</text><text x=\"140\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">LP</text><text x=\"230\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">LL</text>\n<text x=\"25\" y=\"35\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">sólido</text><text x=\"95\" y=\"35\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">semissólido</text><text x=\"185\" y=\"35\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">plástico</text><text x=\"272\" y=\"35\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">líquido</text>\n<line x1=\"140\" y1=\"90\" x2=\"230\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"185\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">IP = LL − LP</text><text x=\"10\" y=\"105\" font-size=\"11\" fill=\"currentColor\">umidade cresce →</text></svg><div class=\"formula\">IC = (LL − w) ÷ IP</div><p>IC perto de 1: solo duro. IC perto de 0: quase líquido.</p>",
+     "pontos": [
+      "Ordem: sólido, LC, semissólido, LP, plástico, LL, líquido",
+      "<b>IP = LL − LP</b>",
+      "<b>IC = (LL − w) ÷ IP</b>: perto de 1 duro; perto de 0 líquido"
+     ]
     },
     {
      "t": "exemplo",
@@ -256,7 +320,8 @@
       "<b>IP.</b> 12 ÷ 0,6 = <b>20%</b>.",
       "<b>LP.</b> LP = LL − IP = 45 − 20 = <b>25%</b>."
      ],
-     "resposta": "IP = 20% e LP = 25%. Checagem: (45 − 33) ÷ 20 = 0,6."
+     "resposta": "IP = 20% e LP = 25%. Checagem: (45 − 33) ÷ 20 = 0,6.",
+     "fig": "<svg viewBox=\"0 0 320 150\"><line x1=\"30\" y1=\"70\" x2=\"305\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M90 62V78M170 62V78M290 62V78\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"90\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">LP 25</text><text x=\"170\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">w 33</text><text x=\"290\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">LL 45</text><path d=\"M90 46V40H290V46\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"190\" y=\"32\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">IP = 45 − 25 = 20</text><path d=\"M170 104V110H290V104\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"230\" y=\"128\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">LL − w = 12</text><text x=\"20\" y=\"146\" font-size=\"12\" fill=\"currentColor\">IC = 12 ÷ 20 = 0,6</text></svg>"
     },
     {
      "t": "quiz",
@@ -273,7 +338,13 @@
     {
      "t": "conceito",
      "titulo": "Tensão total, neutra e efetiva",
-     "html": "<div class=\"formula\">σ' = σ − u</div><ul><li><b>Total σ</b>: soma de γ × espessura de cada camada, mais a sobrecarga.</li><li><b>Neutra u</b>: só abaixo do NA, u = 10 × profundidade abaixo do NA.</li><li><b>Efetiva σ'</b>: o que os grãos sentem; é ela que gera recalque e resistência (Terzaghi).</li></ul><svg viewBox=\"0 0 320 200\"><line x1=\"20\" y1=\"30\" x2=\"300\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">sobrecarga q = 10 kPa</text>\n<rect x=\"40\" y=\"30\" width=\"140\" height=\"50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">areia γ = 17, 2 m</text>\n<line x1=\"30\" y1=\"80\" x2=\"190\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"6 3\"/><text x=\"194\" y=\"84\" font-size=\"12\" fill=\"currentColor\">NA</text>\n<rect x=\"40\" y=\"80\" width=\"140\" height=\"75\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">argila γsat = 20, 3 m</text>\n<text x=\"110\" y=\"172\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">ponto P (5 m)</text><circle cx=\"110\" cy=\"155\" r=\"4\" fill=\"currentColor\"/>\n<text x=\"220\" y=\"120\" font-size=\"12\" fill=\"currentColor\">γ em kN/m³</text><text x=\"220\" y=\"140\" font-size=\"12\" fill=\"currentColor\">γw = 10 kN/m³</text></svg>"
+     "html": "<div class=\"formula\">σ' = σ − u</div><ul><li><b>Total σ</b>: soma de γ × espessura de cada camada, mais a sobrecarga.</li><li><b>Neutra u</b>: só abaixo do NA, u = 10 × profundidade abaixo do NA.</li><li><b>Efetiva σ'</b>: o que os grãos sentem; é ela que gera recalque e resistência (Terzaghi).</li></ul><svg viewBox=\"0 0 320 200\"><line x1=\"20\" y1=\"30\" x2=\"300\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">sobrecarga q = 10 kPa</text>\n<rect x=\"40\" y=\"30\" width=\"140\" height=\"50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">areia γ = 17, 2 m</text>\n<line x1=\"30\" y1=\"80\" x2=\"190\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"6 3\"/><text x=\"194\" y=\"84\" font-size=\"12\" fill=\"currentColor\">NA</text>\n<rect x=\"40\" y=\"80\" width=\"140\" height=\"75\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">argila γsat = 20, 3 m</text>\n<text x=\"110\" y=\"172\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">ponto P (5 m)</text><circle cx=\"110\" cy=\"155\" r=\"4\" fill=\"currentColor\"/>\n<text x=\"220\" y=\"120\" font-size=\"12\" fill=\"currentColor\">γ em kN/m³</text><text x=\"220\" y=\"140\" font-size=\"12\" fill=\"currentColor\">γw = 10 kN/m³</text></svg>",
+     "pontos": [
+      "<b>σ' = σ − u</b> (Terzaghi)",
+      "σ: soma γ × espessura de cada camada + sobrecarga",
+      "u só abaixo do NA: 10 × profundidade abaixo do NA",
+      "σ' gera recalque e resistência"
+     ]
     },
     {
      "t": "exemplo",
@@ -286,7 +357,8 @@
       "<b>Neutra.</b> 3 m abaixo do NA: u = 10 × 3 = <b>30 kPa</b>.",
       "<b>Efetiva.</b> σ' = 104 − 30 = <b>74 kPa</b>."
      ],
-     "resposta": "σ = 104 kPa, u = 30 kPa e σ' = 74 kPa. Atalho: 10 + 34 + 3 × (20 − 10) = 74."
+     "resposta": "σ = 104 kPa, u = 30 kPa e σ' = 74 kPa. Atalho: 10 + 34 + 3 × (20 − 10) = 74.",
+     "fig": "<svg viewBox=\"0 0 320 165\"><text x=\"50\" y=\"14\" font-size=\"12\" fill=\"currentColor\">σ = 104 kPa (q + areia + argila)</text><rect x=\"50\" y=\"20\" width=\"260\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M75 20V48M160 20V48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"62\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">10</text><text x=\"117\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">34</text><text x=\"235\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">60</text><text x=\"310\" y=\"72\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">u = 10 × 3 = 30 kPa</text><rect x=\"235\" y=\"78\" width=\"75\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"50\" y=\"126\" font-size=\"12\" fill=\"currentColor\">σ' = 104 − 30 = 74 kPa</text><rect x=\"50\" y=\"132\" width=\"185\" height=\"24\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg>"
     },
     {
      "t": "quiz",
@@ -303,7 +375,13 @@
     {
      "t": "dica",
      "titulo": "O que decorar",
-     "html": "<ul><li>n = Vv ÷ V; e = Vv ÷ Vs; <b>n = e ÷ (1 + e)</b>.</li><li>w = Mw ÷ Ms; S = Vw ÷ Vv; <b>S·e = w·G<sub>s</sub></b>.</li><li>γ<sub>d</sub> = γ ÷ (1 + w); γ<sub>sub</sub> = γ<sub>sat</sub> − 10.</li><li>IP = LL − LP; IC = (LL − w) ÷ IP.</li><li>σ' = σ − u.</li><li>SPT: N = últimos 30 cm.</li><li>NBR 8036: 2 / 3 / 1 a cada 200 / +1 a cada 400.</li></ul><div class=\"callout\">Distratores clássicos: e no lugar de n; w no lugar de S; soma dos 3 trechos do SPT.</div>"
+     "html": "<ul><li>n = Vv ÷ V; e = Vv ÷ Vs; <b>n = e ÷ (1 + e)</b>.</li><li>w = Mw ÷ Ms; S = Vw ÷ Vv; <b>S·e = w·G<sub>s</sub></b>.</li><li>γ<sub>d</sub> = γ ÷ (1 + w); γ<sub>sub</sub> = γ<sub>sat</sub> − 10.</li><li>IP = LL − LP; IC = (LL − w) ÷ IP.</li><li>σ' = σ − u.</li><li>SPT: N = últimos 30 cm.</li><li>NBR 8036: 2 / 3 / 1 a cada 200 / +1 a cada 400.</li></ul><div class=\"callout\">Distratores clássicos: e no lugar de n; w no lugar de S; soma dos 3 trechos do SPT.</div>",
+     "pontos": [
+      "n = e ÷ (1 + e); S·e = w·G<sub>s</sub>",
+      "γ<sub>d</sub> = γ ÷ (1 + w); γ<sub>sub</sub> = γ<sub>sat</sub> − 10",
+      "IP = LL − LP; IC = (LL − w) ÷ IP; σ' = σ − u",
+      "Pegadinhas: e por n; w por S; somar os 3 trechos do SPT"
+     ]
     }
    ]
   }
@@ -1076,5 +1154,61 @@
    "explicacao": "Frações da escala da ABNT (limites da NBR 6502 de 1995; a edição vigente, de 2022, não foi conferida), do menor para o maior diâmetro:<br>1) Argila: menor que 0,002 mm (2 µm).<br>2) <b>Silte</b>: de 0,002 mm a 0,06 mm.<br>3) Areia: de 0,06 mm a 2,0 mm (subdividida em fina, média e grossa).<br>4) Pedregulho: de 2,0 mm a 60 mm.<br>Distratores: argila fica abaixo de 0,002 mm; areia fina começa em 0,06 mm, limite superior do silte; areia grossa e pedregulho estão na faixa de milímetros. A pegadinha comum é trocar o limite silte/areia de 0,06 mm (ABNT) pelo de 0,075 mm, que é a abertura da peneira nº 200 usada no SUCS e na HRB.",
    "fonte": "Escala granulométrica da ABNT (NBR 6502:1995, Solos e rochas – Terminologia; limites não conferidos na edição vigente de 05/2022)"
   }
- ]
+ ],
+ "mapa": {
+  "centro": "Mecânica dos solos e sondagens",
+  "ramos": [
+   {
+    "titulo": "Porosidade x índice de vazios",
+    "itens": [
+     "n = Vv ÷ V: nunca passa de 100%",
+     "e = Vv ÷ Vs: pode passar de 1",
+     "n = e ÷ (1 + e)",
+     "Vs = massa seca ÷ massa específica dos sólidos"
+    ]
+   },
+   {
+    "titulo": "Umidade e saturação",
+    "itens": [
+     "w = Mw ÷ Ms (massas)",
+     "S = Vw ÷ Vv (volumes)",
+     "S · e = w · Gs; saturado: e = w · Gs"
+    ]
+   },
+   {
+    "titulo": "Pesos específicos",
+    "itens": [
+     "γd = γ ÷ (1 + w); não é γ × 0,8",
+     "γsat = (Gs + e)·γw ÷ (1 + e)",
+     "γsub = γsat − γw, com γw ≈ 10 kN/m³"
+    ]
+   },
+   {
+    "titulo": "Limites de Atterberg",
+    "itens": [
+     "IP = LL − LP",
+     "IC = (LL − w) ÷ IP",
+     "IC ≥ 1 duro; 0 a 1 plástico; ≤ 0 líquido",
+     "Atividade = IP ÷ % de fração argila"
+    ]
+   },
+   {
+    "titulo": "Tensões (Terzaghi)",
+    "itens": [
+     "σ' = σ − u",
+     "σ = soma de γ·h das camadas + sobrecarga",
+     "u = γw · hw, só abaixo do NA"
+    ]
+   },
+   {
+    "titulo": "Sondagens",
+    "itens": [
+     "SPT: 65 kg, 75 cm; 45 cm em 3 trechos de 15 cm",
+     "N = golpes dos últimos 30 cm",
+     "NBR 8036: 1/200 m² até 1.200; +1/400 até 2.400",
+     "Mínimos: 2 até 200 m²; 3 de 200 a 400 m²"
+    ]
+   }
+  ]
+ }
 }

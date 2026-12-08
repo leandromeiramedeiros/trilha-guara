@@ -24,7 +24,13 @@
     {
      "t": "conceito",
      "titulo": "Cinco números vizinhos. Só um é o certo.",
-     "html": "<p>A questão de Excel da VUNESP mostra uma planilha pequena, uma fórmula e cinco resultados próximos. Cada errado é uma leitura errada da mesma fórmula.</p><table><thead><tr><th></th><th>A</th><th>B (dias)</th><th>C (custo)</th></tr></thead><tbody><tr><td>2</td><td>Alfa</td><td>4</td><td>10</td></tr><tr><td>3</td><td>Beta</td><td>6</td><td>20</td></tr><tr><td>4</td><td>Gama</td><td>5</td><td>30</td></tr><tr><td>5</td><td>Delta</td><td>6</td><td>40</td></tr><tr><td>6</td><td>Ômega</td><td>3</td><td>50</td></tr></tbody></table><div class=\"formula\">=SOMASE(B2:B6;\"&gt;=6\";C2:C6)</div><p>1º onde testar, 2º o critério (entre aspas), 3º o que somar. B = 6 nas linhas 3 e 5: 20 + 40 = <b>60</b>.</p>"
+     "html": "<p>A questão de Excel da VUNESP mostra uma planilha pequena, uma fórmula e cinco resultados próximos. Cada errado é uma leitura errada da mesma fórmula.</p><table><thead><tr><th></th><th>A</th><th>B (dias)</th><th>C (custo)</th></tr></thead><tbody><tr><td>2</td><td>Alfa</td><td>4</td><td>10</td></tr><tr><td>3</td><td>Beta</td><td>6</td><td>20</td></tr><tr><td>4</td><td>Gama</td><td>5</td><td>30</td></tr><tr><td>5</td><td>Delta</td><td>6</td><td>40</td></tr><tr><td>6</td><td>Ômega</td><td>3</td><td>50</td></tr></tbody></table><div class=\"formula\">=SOMASE(B2:B6;\"&gt;=6\";C2:C6)</div><p>1º onde testar, 2º o critério (entre aspas), 3º o que somar. B = 6 nas linhas 3 e 5: 20 + 40 = <b>60</b>.</p>",
+     "pontos": [
+      "SOMASE(<b>onde testar</b>; critério; <b>o que somar</b>)",
+      "Critério com operador vai entre aspas: \"&gt;=6\"",
+      "B = 6 nas linhas 3 e 5: 20 + 40 = <b>60</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 176\"><text x=\"70\" y=\"18\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">testa B</text><text x=\"210\" y=\"18\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">soma C</text><text x=\"70\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">4</text><text x=\"210\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">10</text><text x=\"70\" y=\"64\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">6</text><text x=\"210\" y=\"64\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">20</text><text x=\"70\" y=\"86\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">5</text><text x=\"210\" y=\"86\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">30</text><text x=\"70\" y=\"108\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">6</text><text x=\"210\" y=\"108\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">40</text><text x=\"70\" y=\"130\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">3</text><text x=\"210\" y=\"130\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">50</text><rect x=\"30\" y=\"48\" width=\"220\" height=\"21\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"30\" y=\"92\" width=\"220\" height=\"21\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">B = 6: 20 + 40 = 60</text></svg>"
     },
     {
      "t": "exemplo",
@@ -36,7 +42,8 @@
       "Passaram as linhas 3, 4 e 5. Na coluna C delas: 20, 30 e 40.",
       "Some: 20 + 30 + 40 = 90."
      ],
-     "resposta": "<b>90</b>. Checagem: com \"&gt;5\" o 5 sairia e daria 60, que é exatamente o distrator que a banca põe ao lado."
+     "resposta": "<b>90</b>. Checagem: com \"&gt;5\" o 5 sairia e daria 60, que é exatamente o distrator que a banca põe ao lado.",
+     "fig": "<svg viewBox=\"0 0 320 150\"><text x=\"10\" y=\"45\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">&gt;=5</text><line x1=\"70\" y1=\"40\" x2=\"260\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"180\" y1=\"40\" x2=\"260\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"180\" cy=\"40\" r=\"6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"292\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">90</text><text x=\"10\" y=\"105\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">&gt;5</text><line x1=\"70\" y1=\"100\" x2=\"174\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"186\" y1=\"100\" x2=\"260\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"180\" cy=\"100\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"292\" y=\"105\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">60</text><text x=\"90\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">3</text><text x=\"135\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">4</text><text x=\"180\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">5</text><text x=\"225\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">6</text><text x=\"160\" y=\"138\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">o \"igual\" inclui o 5</text></svg>"
     },
     {
      "t": "quiz",
@@ -53,7 +60,14 @@
     {
      "t": "conceito",
      "titulo": "A família CONT: quem conta o quê",
-     "html": "<p>Intervalo A1:A6 com: <code>5</code> | <code>obra</code> | (vazia) | <code>0</code> | <code>-3</code> | <code>12/05/2026</code></p><table><thead><tr><th>Função</th><th>Conta</th><th>Aqui</th></tr></thead><tbody><tr><td>CONT.NÚM</td><td>só números (data é número)</td><td><b>4</b></td></tr><tr><td>CONT.VALORES</td><td>tudo que não está vazio</td><td><b>5</b></td></tr><tr><td>CONTAR.VAZIO</td><td>só as vazias</td><td><b>1</b></td></tr><tr><td>CONT.SE(A1:A6;\"obra\")</td><td>as que passam no critério</td><td><b>1</b></td></tr></tbody></table><div class=\"callout\">CONT.NÚM conta negativo e zero. Num intervalo, ignora texto, vazia e VERDADEIRO/FALSO.</div>"
+     "html": "<p>Intervalo A1:A6 com: <code>5</code> | <code>obra</code> | (vazia) | <code>0</code> | <code>-3</code> | <code>12/05/2026</code></p><table><thead><tr><th>Função</th><th>Conta</th><th>Aqui</th></tr></thead><tbody><tr><td>CONT.NÚM</td><td>só números (data é número)</td><td><b>4</b></td></tr><tr><td>CONT.VALORES</td><td>tudo que não está vazio</td><td><b>5</b></td></tr><tr><td>CONTAR.VAZIO</td><td>só as vazias</td><td><b>1</b></td></tr><tr><td>CONT.SE(A1:A6;\"obra\")</td><td>as que passam no critério</td><td><b>1</b></td></tr></tbody></table><div class=\"callout\">CONT.NÚM conta negativo e zero. Num intervalo, ignora texto, vazia e VERDADEIRO/FALSO.</div>",
+     "pontos": [
+      "<b>CONT.NÚM</b>: só números; zero, negativo e data contam",
+      "<b>CONT.VALORES</b>: tudo que não está vazio",
+      "<b>CONTAR.VAZIO</b>: só as vazias; <b>CONT.SE</b>: as do critério",
+      "Num intervalo, CONT.NÚM ignora texto, vazia e VERDADEIRO/FALSO"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 160\"><text x=\"160\" y=\"16\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">A1:A6</text><text x=\"10\" y=\"48\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">CONT.NÚM</text><rect x=\"100\" y=\"34\" width=\"120\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"228\" y=\"49\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\" font-weight=\"bold\">4</text><text x=\"10\" y=\"82\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">CONT.VALORES</text><rect x=\"100\" y=\"68\" width=\"150\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"258\" y=\"83\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\" font-weight=\"bold\">5</text><text x=\"10\" y=\"116\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">CONTAR.VAZIO</text><rect x=\"100\" y=\"102\" width=\"30\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"138\" y=\"117\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\" font-weight=\"bold\">1</text><text x=\"160\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">data é número; texto e vazia não</text></svg>"
     },
     {
      "t": "quiz",
@@ -71,7 +85,12 @@
     {
      "t": "conceito",
      "titulo": "MAIOR e MENOR: k é a posição no ranking",
-     "html": "<p><code>=MAIOR(C2:C6;2)</code> = o <b>2º maior</b>. Com C = 10, 20, 30, 40, 50, dá <b>40</b>.</p><svg viewBox=\"0 0 320 160\"><text x=\"30\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"currentColor\">MAIOR</text><text x=\"290\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"currentColor\">MENOR</text><text x=\"30\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=1</text><rect x=\"64\" y=\"24\" width=\"150\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"220\" y=\"38\" font-size=\"12\" fill=\"currentColor\">50</text><text x=\"290\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=5</text><text x=\"30\" y=\"65\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=2</text><rect x=\"64\" y=\"51\" width=\"120\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"190\" y=\"65\" font-size=\"12\" fill=\"currentColor\">40</text><text x=\"290\" y=\"65\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=4</text><text x=\"30\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=3</text><rect x=\"64\" y=\"78\" width=\"90\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"92\" font-size=\"12\" fill=\"currentColor\">30</text><text x=\"290\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=3</text><text x=\"30\" y=\"119\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=4</text><rect x=\"64\" y=\"105\" width=\"60\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"130\" y=\"119\" font-size=\"12\" fill=\"currentColor\">20</text><text x=\"290\" y=\"119\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=2</text><text x=\"30\" y=\"146\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=5</text><rect x=\"64\" y=\"132\" width=\"30\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"100\" y=\"146\" font-size=\"12\" fill=\"currentColor\">10</text><text x=\"290\" y=\"146\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=1</text></svg><div class=\"callout\">k é obrigatório e é a posição, não um valor da tabela. Sem k, o Excel nem aceita a fórmula. MÁXIMO e MÍNIMO não têm k.</div>"
+     "html": "<p><code>=MAIOR(C2:C6;2)</code> = o <b>2º maior</b>. Com C = 10, 20, 30, 40, 50, dá <b>40</b>.</p><svg viewBox=\"0 0 320 160\"><text x=\"30\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"currentColor\">MAIOR</text><text x=\"290\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"currentColor\">MENOR</text><text x=\"30\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=1</text><rect x=\"64\" y=\"24\" width=\"150\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"220\" y=\"38\" font-size=\"12\" fill=\"currentColor\">50</text><text x=\"290\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=5</text><text x=\"30\" y=\"65\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=2</text><rect x=\"64\" y=\"51\" width=\"120\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"190\" y=\"65\" font-size=\"12\" fill=\"currentColor\">40</text><text x=\"290\" y=\"65\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=4</text><text x=\"30\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=3</text><rect x=\"64\" y=\"78\" width=\"90\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"92\" font-size=\"12\" fill=\"currentColor\">30</text><text x=\"290\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=3</text><text x=\"30\" y=\"119\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=4</text><rect x=\"64\" y=\"105\" width=\"60\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"130\" y=\"119\" font-size=\"12\" fill=\"currentColor\">20</text><text x=\"290\" y=\"119\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=2</text><text x=\"30\" y=\"146\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=5</text><rect x=\"64\" y=\"132\" width=\"30\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"100\" y=\"146\" font-size=\"12\" fill=\"currentColor\">10</text><text x=\"290\" y=\"146\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">k=1</text></svg><div class=\"callout\">k é obrigatório e é a posição, não um valor da tabela. Sem k, o Excel nem aceita a fórmula. MÁXIMO e MÍNIMO não têm k.</div>",
+     "pontos": [
+      "MAIOR(C2:C6;2) = <b>2º maior</b> = 40",
+      "k é a <b>posição</b> no ranking, não um valor da tabela",
+      "k é obrigatório; MÁXIMO e MÍNIMO não têm k"
+     ]
     },
     {
      "t": "quiz",
@@ -88,7 +107,13 @@
     {
      "t": "dica",
      "titulo": "Como a VUNESP arma os distratores",
-     "html": "<ul><li><b>&gt; contra &gt;=</b>: uma alternativa é sempre a soma sem os valores iguais ao limite.</li><li><b>Ordem trocada</b>: SOMASE é (onde testar; critério; o que somar). SOMASES começa pelo que somar: <code>SOMASES(C2:C6;B2:B6;\"&gt;=5\")</code>.</li><li><b>Texto em ordem alfabética</b>: <code>\"&gt;C\"</code> pega D, E… e não pega o texto \"C\" sozinho; mas \"Cal\" ou \"Casa\" entram, porque vêm depois de \"C\" no dicionário.</li><li><b>Sinal antes da função</b>: <code>=-SOMA(A1:A3)</code> com 5, -2 e 1 dá -4 (soma 4 e inverte).</li><li>Separador de argumentos é <code>;</code> e intervalo é <code>:</code>. <code>A1:B3</code> são 6 células; <code>A1;B3</code> são só 2.</li></ul>"
+     "html": "<ul><li><b>&gt; contra &gt;=</b>: uma alternativa é sempre a soma sem os valores iguais ao limite.</li><li><b>Ordem trocada</b>: SOMASE é (onde testar; critério; o que somar). SOMASES começa pelo que somar: <code>SOMASES(C2:C6;B2:B6;\"&gt;=5\")</code>.</li><li><b>Texto em ordem alfabética</b>: <code>\"&gt;C\"</code> pega D, E… e não pega o texto \"C\" sozinho; mas \"Cal\" ou \"Casa\" entram, porque vêm depois de \"C\" no dicionário.</li><li><b>Sinal antes da função</b>: <code>=-SOMA(A1:A3)</code> com 5, -2 e 1 dá -4 (soma 4 e inverte).</li><li>Separador de argumentos é <code>;</code> e intervalo é <code>:</code>. <code>A1:B3</code> são 6 células; <code>A1;B3</code> são só 2.</li></ul>",
+     "pontos": [
+      "<b>&gt;</b> exclui o limite; <b>&gt;=</b> inclui (isca certa)",
+      "SOMASES começa pelo que <b>somar</b>",
+      "\"&gt;C\" não pega \"C\", mas pega \"Cal\" e \"Casa\"",
+      "<b>;</b> separa argumentos; <b>:</b> é intervalo (A1:B3 = 6 células)"
+     ]
     }
    ]
   },
@@ -100,7 +125,12 @@
     {
      "t": "conceito",
      "titulo": "O SE para no primeiro verdadeiro",
-     "html": "<p>B2 = 12 dias de atraso. A fórmula foi escrita na ordem errada:</p><div class=\"formula\">=SE(B2&gt;5;\"Aviso\";SE(B2&gt;10;\"Multa\";\"OK\"))</div><svg viewBox=\"0 0 320 170\"><rect x=\"10\" y=\"10\" width=\"110\" height=\"34\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"65\" y=\"32\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">B2&gt;5 ?</text><line x1=\"120\" y1=\"27\" x2=\"200\" y2=\"27\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"21\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">VERDADEIRO</text><rect x=\"200\" y=\"10\" width=\"110\" height=\"34\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"255\" y=\"32\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">\"Aviso\" (PARA)</text><line x1=\"65\" y1=\"44\" x2=\"65\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"72\" y=\"72\" font-size=\"11\" fill=\"currentColor\">FALSO</text><rect x=\"10\" y=\"90\" width=\"110\" height=\"34\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"65\" y=\"112\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">B2&gt;10 ?</text><line x1=\"120\" y1=\"107\" x2=\"200\" y2=\"107\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"101\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">VERDADEIRO</text><rect x=\"200\" y=\"90\" width=\"110\" height=\"34\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"255\" y=\"112\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">\"Multa\"</text><text x=\"65\" y=\"148\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">FALSO</text><text x=\"65\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">\"OK\"</text></svg><p>12 &gt; 5 já é verdadeiro: sai <b>\"Aviso\"</b>. O teste B2 &gt; 10, também verdadeiro, nunca é lido. É a isca: \"Multa\".</p>"
+     "html": "<p>B2 = 12 dias de atraso. A fórmula foi escrita na ordem errada:</p><div class=\"formula\">=SE(B2&gt;5;\"Aviso\";SE(B2&gt;10;\"Multa\";\"OK\"))</div><svg viewBox=\"0 0 320 170\"><rect x=\"10\" y=\"10\" width=\"110\" height=\"34\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"65\" y=\"32\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">B2&gt;5 ?</text><line x1=\"120\" y1=\"27\" x2=\"200\" y2=\"27\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"21\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">VERDADEIRO</text><rect x=\"200\" y=\"10\" width=\"110\" height=\"34\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"255\" y=\"32\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">\"Aviso\" (PARA)</text><line x1=\"65\" y1=\"44\" x2=\"65\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"72\" y=\"72\" font-size=\"11\" fill=\"currentColor\">FALSO</text><rect x=\"10\" y=\"90\" width=\"110\" height=\"34\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"65\" y=\"112\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">B2&gt;10 ?</text><line x1=\"120\" y1=\"107\" x2=\"200\" y2=\"107\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"101\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">VERDADEIRO</text><rect x=\"200\" y=\"90\" width=\"110\" height=\"34\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"255\" y=\"112\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">\"Multa\"</text><text x=\"65\" y=\"148\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">FALSO</text><text x=\"65\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">\"OK\"</text></svg><p>12 &gt; 5 já é verdadeiro: sai <b>\"Aviso\"</b>. O teste B2 &gt; 10, também verdadeiro, nunca é lido. É a isca: \"Multa\".</p>",
+     "pontos": [
+      "SE aninhado <b>para no primeiro teste verdadeiro</b>",
+      "B2 = 12: 12 &gt; 5 já dá \"Aviso\"; B2 &gt; 10 nem é lido",
+      "Isca da banca: \"Multa\""
+     ]
     },
     {
      "t": "exemplo",
@@ -128,12 +158,24 @@
     {
      "t": "conceito",
      "titulo": "Os erros do Excel e o SEERRO",
-     "html": "<table><thead><tr><th>Erro</th><th>Causa típica</th></tr></thead><tbody><tr><td><code>#DIV/0!</code></td><td>divisão por zero ou por célula vazia</td></tr><tr><td><code>#NOME?</code></td><td>função escrita errado (<code>=SOMAA</code>) ou texto sem aspas</td></tr><tr><td><code>#VALOR!</code></td><td>tipo errado: <code>=\"obra\"+1</code></td></tr><tr><td><code>#REF!</code></td><td>a célula referida foi excluída</td></tr><tr><td><code>#N/D</code></td><td>valor não encontrado (PROCV exato)</td></tr><tr><td><code>#####</code></td><td>coluna estreita para o número ou data</td></tr></tbody></table><p><code>=SEERRO(A1/B1;0)</code> mostra 0 em vez do erro.</p>"
+     "html": "<table><thead><tr><th>Erro</th><th>Causa típica</th></tr></thead><tbody><tr><td><code>#DIV/0!</code></td><td>divisão por zero ou por célula vazia</td></tr><tr><td><code>#NOME?</code></td><td>função escrita errado (<code>=SOMAA</code>) ou texto sem aspas</td></tr><tr><td><code>#VALOR!</code></td><td>tipo errado: <code>=\"obra\"+1</code></td></tr><tr><td><code>#REF!</code></td><td>a célula referida foi excluída</td></tr><tr><td><code>#N/D</code></td><td>valor não encontrado (PROCV exato)</td></tr><tr><td><code>#####</code></td><td>coluna estreita para o número ou data</td></tr></tbody></table><p><code>=SEERRO(A1/B1;0)</code> mostra 0 em vez do erro.</p>",
+     "pontos": [
+      "<b>#DIV/0!</b> divisão por zero; <b>#NOME?</b> função errada",
+      "<b>#VALOR!</b> tipo errado; <b>#REF!</b> célula excluída",
+      "<b>#N/D</b> não encontrado; <b>#####</b> coluna estreita",
+      "=SEERRO(A1/B1;0) mostra 0 no lugar do erro"
+     ]
     },
     {
      "t": "conceito",
      "titulo": "PROCV sem o 4º argumento: busca aproximada",
-     "html": "<table><thead><tr><th></th><th>A (a partir de)</th><th>B (desconto)</th></tr></thead><tbody><tr><td>2</td><td>0</td><td>5%</td></tr><tr><td>3</td><td>100</td><td>8%</td></tr><tr><td>4</td><td>200</td><td>10%</td></tr><tr><td>5</td><td>300</td><td>12%</td></tr></tbody></table><div class=\"formula\">=PROCV(250;A2:B5;2)</div><p>Sem o 4º argumento, o PROCV pega a <b>última linha que não passa de 250</b>: a do 200. Coluna 2 dessa linha: <b>10%</b>.</p><div class=\"callout\">Aproximada exige a 1ª coluna em ordem crescente. Com FALSO a busca é exata: <code>=PROCV(250;A2:B5;2;FALSO)</code> dá <code>#N/D</code>.</div>"
+     "html": "<table><thead><tr><th></th><th>A (a partir de)</th><th>B (desconto)</th></tr></thead><tbody><tr><td>2</td><td>0</td><td>5%</td></tr><tr><td>3</td><td>100</td><td>8%</td></tr><tr><td>4</td><td>200</td><td>10%</td></tr><tr><td>5</td><td>300</td><td>12%</td></tr></tbody></table><div class=\"formula\">=PROCV(250;A2:B5;2)</div><p>Sem o 4º argumento, o PROCV pega a <b>última linha que não passa de 250</b>: a do 200. Coluna 2 dessa linha: <b>10%</b>.</p><div class=\"callout\">Aproximada exige a 1ª coluna em ordem crescente. Com FALSO a busca é exata: <code>=PROCV(250;A2:B5;2;FALSO)</code> dá <code>#N/D</code>.</div>",
+     "pontos": [
+      "PROCV sem 4º argumento: busca <b>aproximada</b>",
+      "Pega a última linha que <b>não passa</b>: 250 → 200 → 10%",
+      "1ª coluna crescente; com FALSO é exata e dá #N/D"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 144\"><line x1=\"20\" y1=\"60\" x2=\"300\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M40 54V66M110 54V66M180 54V66M250 54V66\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"40\" y=\"47\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">0</text><text x=\"40\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">5%</text><text x=\"110\" y=\"47\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">100</text><text x=\"110\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">8%</text><text x=\"180\" y=\"47\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">200</text><text x=\"180\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">10%</text><text x=\"250\" y=\"47\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">300</text><text x=\"250\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">12%</text><text x=\"215\" y=\"16\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">250</text><line x1=\"215\" y1=\"22\" x2=\"215\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"209,45 221,45 215,56\" fill=\"currentColor\"/><line x1=\"215\" y1=\"104\" x2=\"190\" y2=\"104\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"191,98 191,110 180,104\" fill=\"currentColor\"/><text x=\"160\" y=\"132\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">não passa de 250: linha do 200</text></svg>"
     },
     {
      "t": "quiz",
@@ -150,7 +192,13 @@
     {
      "t": "conceito",
      "titulo": "\"=\" não liga para maiúsculas. EXATO liga.",
-     "html": "<table><thead><tr><th>A1</th><th>B1</th><th><code>=A1=B1</code></th><th><code>=EXATO(A1;B1)</code></th></tr></thead><tbody><tr><td>Obra</td><td>OBRA</td><td>VERDADEIRO</td><td><b>FALSO</b></td></tr><tr><td>Obra</td><td>Obra</td><td>VERDADEIRO</td><td>VERDADEIRO</td></tr><tr><td>0,1</td><td>10%</td><td>VERDADEIRO</td><td>VERDADEIRO</td></tr></tbody></table><p>EXATO diferencia maiúsculas de minúsculas, mas <b>ignora formatação</b>: 0,1 e 10% são o mesmo valor.</p><p>Concatenar é com <code>&amp;</code>: <code>=\"Bloco \"&amp;\"A\"</code> dá <code>Bloco A</code>.</p>"
+     "html": "<table><thead><tr><th>A1</th><th>B1</th><th><code>=A1=B1</code></th><th><code>=EXATO(A1;B1)</code></th></tr></thead><tbody><tr><td>Obra</td><td>OBRA</td><td>VERDADEIRO</td><td><b>FALSO</b></td></tr><tr><td>Obra</td><td>Obra</td><td>VERDADEIRO</td><td>VERDADEIRO</td></tr><tr><td>0,1</td><td>10%</td><td>VERDADEIRO</td><td>VERDADEIRO</td></tr></tbody></table><p>EXATO diferencia maiúsculas de minúsculas, mas <b>ignora formatação</b>: 0,1 e 10% são o mesmo valor.</p><p>Concatenar é com <code>&amp;</code>: <code>=\"Bloco \"&amp;\"A\"</code> dá <code>Bloco A</code>.</p>",
+     "pontos": [
+      "<b>=</b> ignora maiúsculas: Obra = OBRA dá VERDADEIRO",
+      "<b>EXATO</b> diferencia maiúsculas: Obra × OBRA dá FALSO",
+      "EXATO ignora formatação: 0,1 e 10% são iguais",
+      "Concatenar com <b>&amp;</b>: \"Bloco \"&amp;\"A\" = Bloco A"
+     ]
     },
     {
      "t": "quiz",
@@ -174,7 +222,14 @@
     {
      "t": "conceito",
      "titulo": "Arrastou a fórmula e o preço sumiu",
-     "html": "<p>Em C2: <code>=B2*E1</code>, com o preço do m³ em E1. Ao arrastar para C3 vira <code>=B3*E2</code>, e E2 está vazia: resultado 0. A cura é o <b>&#36;</b>.</p><table><thead><tr><th>Escrita</th><th>Ao copiar</th></tr></thead><tbody><tr><td><code>E1</code></td><td>coluna e linha andam</td></tr><tr><td><code>&#36;E&#36;1</code></td><td>nada anda</td></tr><tr><td><code>&#36;E1</code></td><td>coluna fixa, linha anda</td></tr><tr><td><code>E&#36;1</code></td><td>coluna anda, linha fixa</td></tr></tbody></table><div class=\"callout\">O &#36; trava só o que vem logo depois dele. F4 alterna: E1 → &#36;E&#36;1 → E&#36;1 → &#36;E1 → E1.</div>"
+     "html": "<p>Em C2: <code>=B2*E1</code>, com o preço do m³ em E1. Ao arrastar para C3 vira <code>=B3*E2</code>, e E2 está vazia: resultado 0. A cura é o <b>&#36;</b>.</p><table><thead><tr><th>Escrita</th><th>Ao copiar</th></tr></thead><tbody><tr><td><code>E1</code></td><td>coluna e linha andam</td></tr><tr><td><code>&#36;E&#36;1</code></td><td>nada anda</td></tr><tr><td><code>&#36;E1</code></td><td>coluna fixa, linha anda</td></tr><tr><td><code>E&#36;1</code></td><td>coluna anda, linha fixa</td></tr></tbody></table><div class=\"callout\">O &#36; trava só o que vem logo depois dele. F4 alterna: E1 → &#36;E&#36;1 → E&#36;1 → &#36;E1 → E1.</div>",
+     "pontos": [
+      "O <b>&#36;</b> trava só o que vem logo depois dele",
+      "&#36;E&#36;1 nada anda; &#36;E1 coluna fixa; E&#36;1 linha fixa",
+      "<b>F4</b> alterna: E1 → &#36;E&#36;1 → E&#36;1 → &#36;E1",
+      "Sem &#36;, E1 vira E2 (vazia) e o resultado dá 0"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 156\"><text x=\"80\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">sem &#36;</text><text x=\"240\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">com &#36;</text><line x1=\"160\" y1=\"8\" x2=\"160\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"80\" y=\"48\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">C2: =B2*E1</text><line x1=\"80\" y1=\"58\" x2=\"80\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"74,79 86,79 80,90\" fill=\"currentColor\"/><text x=\"80\" y=\"108\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">C3: =B3*E2</text><text x=\"80\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">E2 vazia: 0</text><text x=\"240\" y=\"48\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">C2: =B2*&#36;E&#36;1</text><line x1=\"240\" y1=\"58\" x2=\"240\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"234,79 246,79 240,90\" fill=\"currentColor\"/><text x=\"240\" y=\"108\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">C3: =B3*&#36;E&#36;1</text><text x=\"240\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">E1 não anda</text></svg>"
     },
     {
      "t": "exemplo",
@@ -186,7 +241,8 @@
       "B&#36;1 tem a linha travada: só a coluna anda, B vira D. Fica D&#36;1.",
       "&#36;C2 tem a coluna travada: só a linha anda, 2 vira 4. Fica &#36;C4."
      ],
-     "resposta": "<b>=C4+D&#36;1+&#36;C4</b>. Checagem: tudo que tem &#36; ficou igual na parte travada."
+     "resposta": "<b>=C4+D&#36;1+&#36;C4</b>. Checagem: tudo que tem &#36; ficou igual na parte travada.",
+     "fig": "<svg viewBox=\"0 0 320 136\"><text x=\"160\" y=\"18\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">D2 → F4: 2 colunas e 2 linhas</text><text x=\"60\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">A2</text><text x=\"60\" y=\"104\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">C4</text><text x=\"60\" y=\"126\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">relativa</text><text x=\"160\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">B&#36;1</text><text x=\"160\" y=\"104\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">D&#36;1</text><text x=\"160\" y=\"126\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">linha travada</text><text x=\"262\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">&#36;C2</text><text x=\"262\" y=\"104\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">&#36;C4</text><text x=\"262\" y=\"126\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">coluna travada</text><path d=\"M60 56V74M160 56V74M262 56V74\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M54 73H66L60 84ZM154 73H166L160 84ZM256 73H268L262 84Z\" fill=\"currentColor\"/></svg>"
     },
     {
      "t": "quiz",
@@ -203,7 +259,13 @@
     {
      "t": "conceito",
      "titulo": "Hora é pedaço de dia",
-     "html": "<svg viewBox=\"0 0 320 90\"><line x1=\"20\" y1=\"40\" x2=\"300\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"32\" x2=\"20\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"20\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">0:00</text><text x=\"20\" y=\"66\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">0</text><line x1=\"90\" y1=\"32\" x2=\"90\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"90\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">6:00</text><text x=\"90\" y=\"66\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">0,25</text><line x1=\"160\" y1=\"32\" x2=\"160\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">12:00</text><text x=\"160\" y=\"66\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">0,5</text><line x1=\"230\" y1=\"32\" x2=\"230\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"230\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">18:00</text><text x=\"230\" y=\"66\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">0,75</text><line x1=\"300\" y1=\"32\" x2=\"300\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"300\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">24:00</text><text x=\"300\" y=\"66\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">1</text><text x=\"160\" y=\"86\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">valor guardado na célula (fração do dia)</text></svg><p>Para o Excel, 1 = um dia inteiro. Por isso:</p><ul><li><code>=A1+\"0:30\"</code> ou <code>=A1+TEMPO(0;30;0)</code> somam 30 minutos.</li><li><code>=A1+30</code> soma 30 <b>dias</b>.</li><li>Total acima de 24 h: formato <code>[h]:mm</code>.</li></ul>"
+     "html": "<svg viewBox=\"0 0 320 90\"><line x1=\"20\" y1=\"40\" x2=\"300\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"32\" x2=\"20\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"20\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">0:00</text><text x=\"20\" y=\"66\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">0</text><line x1=\"90\" y1=\"32\" x2=\"90\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"90\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">6:00</text><text x=\"90\" y=\"66\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">0,25</text><line x1=\"160\" y1=\"32\" x2=\"160\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">12:00</text><text x=\"160\" y=\"66\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">0,5</text><line x1=\"230\" y1=\"32\" x2=\"230\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"230\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">18:00</text><text x=\"230\" y=\"66\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">0,75</text><line x1=\"300\" y1=\"32\" x2=\"300\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"300\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\">24:00</text><text x=\"300\" y=\"66\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">1</text><text x=\"160\" y=\"86\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">valor guardado na célula (fração do dia)</text></svg><p>Para o Excel, 1 = um dia inteiro. Por isso:</p><ul><li><code>=A1+\"0:30\"</code> ou <code>=A1+TEMPO(0;30;0)</code> somam 30 minutos.</li><li><code>=A1+30</code> soma 30 <b>dias</b>.</li><li>Total acima de 24 h: formato <code>[h]:mm</code>.</li></ul>",
+     "pontos": [
+      "1 = um dia: 6:00 = 0,25; 12:00 = 0,5",
+      "+\"0:30\" ou TEMPO(0;30;0) somam 30 <b>minutos</b>",
+      "+30 soma 30 <b>dias</b>",
+      "Acima de 24 h: formato <b>[h]:mm</b>"
+     ]
     },
     {
      "t": "quiz",
@@ -220,7 +282,14 @@
     {
      "t": "conceito",
      "titulo": "Classificar move a linha inteira",
-     "html": "<table><thead><tr><th></th><th>A (material)</th><th>B (qtde)</th></tr></thead><tbody><tr><td>2</td><td>Brita</td><td>4</td></tr><tr><td>3</td><td>Areia</td><td>7</td></tr><tr><td>4</td><td>Cimento</td><td>2</td></tr><tr><td>5</td><td>Tijolo</td><td>9</td></tr></tbody></table><p>Selecione A1:B5 e use <b>Dados &gt; Classificar</b> por Material, de Z a A. A quantidade vai junto com seu material: Tijolo 9, Cimento 2, Brita 4, Areia 7.</p><div class=\"callout\">Ctrl+clique seleciona células não vizinhas. A barra de status mostra Média, Contagem e Soma do que está selecionado.</div>"
+     "html": "<table><thead><tr><th></th><th>A (material)</th><th>B (qtde)</th></tr></thead><tbody><tr><td>2</td><td>Brita</td><td>4</td></tr><tr><td>3</td><td>Areia</td><td>7</td></tr><tr><td>4</td><td>Cimento</td><td>2</td></tr><tr><td>5</td><td>Tijolo</td><td>9</td></tr></tbody></table><p>Selecione A1:B5 e use <b>Dados &gt; Classificar</b> por Material, de Z a A. A quantidade vai junto com seu material: Tijolo 9, Cimento 2, Brita 4, Areia 7.</p><div class=\"callout\">Ctrl+clique seleciona células não vizinhas. A barra de status mostra Média, Contagem e Soma do que está selecionado.</div>",
+     "pontos": [
+      "Dados &gt; Classificar move a <b>linha inteira</b>",
+      "Z a A: Tijolo 9, Cimento 2, Brita 4, Areia 7",
+      "Ctrl+clique seleciona células não vizinhas",
+      "Barra de status: Média, Contagem e Soma"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 170\"><text x=\"65\" y=\"18\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">antes</text><text x=\"255\" y=\"18\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Z a A</text><text x=\"65\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Brita 4</text><text x=\"65\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Areia 7</text><text x=\"65\" y=\"98\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Cimento 2</text><text x=\"65\" y=\"124\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Tijolo 9</text><text x=\"255\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Tijolo 9</text><text x=\"255\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Cimento 2</text><text x=\"255\" y=\"98\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Brita 4</text><text x=\"255\" y=\"124\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Areia 7</text><line x1=\"108\" y1=\"41\" x2=\"212\" y2=\"93\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"108\" y1=\"67\" x2=\"212\" y2=\"119\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"108\" y1=\"93\" x2=\"212\" y2=\"67\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"108\" y1=\"119\" x2=\"212\" y2=\"41\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"160\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">a qtde vai junto com o material</text></svg>"
     },
     {
      "t": "quiz",
@@ -237,7 +306,13 @@
     {
      "t": "dica",
      "titulo": "O que decorar",
-     "html": "<ul><li><b>SOMASE</b>(testar; critério; somar). <b>SOMASES</b>(somar; testar; critério).</li><li><b>&gt;</b> exclui o limite; <b>&gt;=</b> inclui.</li><li><b>SE aninhado</b> para no 1º verdadeiro.</li><li><b>PROCV</b> sem 4º argumento: aproximada, última linha que não passa.</li><li><b>CONT.NÚM</b>: só números, de qualquer sinal.</li><li><b>MAIOR/MENOR</b>: k é a posição.</li><li><b>&#36;</b> trava o que vem depois; <b>F4</b> alterna.</li><li><b>Atalhos</b>: F2 edita a célula; Ctrl+; data de hoje; Ctrl+1 Formatar Células; Alt+= AutoSoma.</li><li><b>Arquivos</b>: .xlsx comum; .xlsm com macro; .xltx modelo; .csv texto separado.</li><li><b>Impressão</b> (guia Layout da Página): Área de Impressão, Quebras, Imprimir Títulos.</li></ul>"
+     "html": "<ul><li><b>SOMASE</b>(testar; critério; somar). <b>SOMASES</b>(somar; testar; critério).</li><li><b>&gt;</b> exclui o limite; <b>&gt;=</b> inclui.</li><li><b>SE aninhado</b> para no 1º verdadeiro.</li><li><b>PROCV</b> sem 4º argumento: aproximada, última linha que não passa.</li><li><b>CONT.NÚM</b>: só números, de qualquer sinal.</li><li><b>MAIOR/MENOR</b>: k é a posição.</li><li><b>&#36;</b> trava o que vem depois; <b>F4</b> alterna.</li><li><b>Atalhos</b>: F2 edita a célula; Ctrl+; data de hoje; Ctrl+1 Formatar Células; Alt+= AutoSoma.</li><li><b>Arquivos</b>: .xlsx comum; .xlsm com macro; .xltx modelo; .csv texto separado.</li><li><b>Impressão</b> (guia Layout da Página): Área de Impressão, Quebras, Imprimir Títulos.</li></ul>",
+     "pontos": [
+      "SOMASE(testar; critério; somar); SOMASES(somar; …)",
+      "F2 edita; Ctrl+; data; Ctrl+1 Formatar; Alt+= AutoSoma",
+      ".xlsm com macro; .xltx modelo; .csv texto separado",
+      "Impressão: Layout da Página (Área, Quebras, Títulos)"
+     ]
     }
    ]
   }
@@ -754,5 +829,60 @@
    "explicacao": "A guia Dados reúne os comandos de obtenção de dados externos (da Web, do Access, de arquivo de texto e de outras fontes), além de Atualizar Tudo, Classificar e Filtrar. Os distratores: Inserir cuida de tabelas, gráficos, imagens e cabeçalho/rodapé, mas não importa dados de fontes externas; Exibir controla modos de exibição, zoom e congelar painéis; Revisão traz ortografia, comentários e proteção; Fórmulas traz a biblioteca de funções e a auditoria de fórmulas.",
    "fonte": "Suporte Microsoft – Importar ou exportar arquivos de texto; Conectar-se a uma fonte de dados externa"
   }
- ]
+ ],
+ "mapa": {
+  "centro": "Excel 2016: fórmulas e pegadinhas",
+  "ramos": [
+   {
+    "titulo": "SOMASE e critérios",
+    "itens": [
+     "SOMASE(testar; critério; somar)",
+     "SOMASES: o intervalo da soma vem primeiro",
+     "> exclui o limite; >= inclui",
+     "Critério com operador entre aspas: \">=6\""
+    ]
+   },
+   {
+    "titulo": "Contar e ranking",
+    "itens": [
+     "CONT.NÚM: só números (zero, negativo e data)",
+     "CONT.VALORES: não vazias; CONTAR.VAZIO: vazias",
+     "MAIOR/MENOR(intervalo; k): k é a posição"
+    ]
+   },
+   {
+    "titulo": "SE e lógica",
+    "itens": [
+     "SE aninhado para no primeiro teste verdadeiro",
+     "E: todos verdadeiros; OU: basta um; NÃO inverte"
+    ]
+   },
+   {
+    "titulo": "PROCV",
+    "itens": [
+     "Sem 4º argumento: aproximada, 1ª coluna crescente",
+     "Devolve a linha do maior valor que não passa",
+     "FALSO: exata; se não achar, #N/D",
+     "PROCH faz o mesmo na horizontal"
+    ]
+   },
+   {
+    "titulo": "Referências e horas",
+    "itens": [
+     "$ trava o que vem logo depois; F4 alterna",
+     "Hora é fração do dia: 12:00 = 0,5",
+     "+30 soma 30 dias; meia hora é +\"0:30\"",
+     "Acima de 24 h: formato [h]:mm"
+    ]
+   },
+   {
+    "titulo": "Erros, EXATO e arquivos",
+    "itens": [
+     "= ignora maiúsculas; EXATO diferencia",
+     "#DIV/0! zero; #NOME? nome errado; #REF! excluída",
+     ".xlsm guarda macro; .xlsx não; .xltx modelo"
+    ]
+   }
+  ]
+ }
 }

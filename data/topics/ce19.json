@@ -33,12 +33,24 @@
     {
      "t": "conceito",
      "titulo": "Tubo de esgoto nunca trabalha cheio",
-     "html": "<p>Você fiscaliza uma rede coletora com tubo DN 200. Até que altura o esgoto pode subir: 100, 133, 150 ou 160 mm?</p><svg viewBox=\"0 0 320 140\"><circle cx=\"80\" cy=\"70\" r=\"50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M36.7 45 A50 50 0 1 0 123.3 45 Z\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\"/><line x1=\"150\" y1=\"45\" x2=\"150\" y2=\"120\" stroke=\"currentColor\"/><line x1=\"144\" y1=\"45\" x2=\"156\" y2=\"45\" stroke=\"currentColor\"/><line x1=\"144\" y1=\"120\" x2=\"156\" y2=\"120\" stroke=\"currentColor\"/><text x=\"164\" y=\"34\" font-size=\"13\" fill=\"currentColor\">ar em cima</text><text x=\"164\" y=\"80\" font-size=\"13\" fill=\"currentColor\">esgoto: até 75% de D</text><text x=\"164\" y=\"100\" font-size=\"13\" fill=\"currentColor\">DN 200 → 150 mm</text></svg><p>Rede coletora é <b>conduto livre</b>: o esgoto desce por gravidade e sobra ar em cima para ventilar. A NBR 9649:1986 limita a lâmina a <b>75% do diâmetro</b>, calculada para a vazão final.</p><div class=\"formula\">0,75 × 200 = 150 mm</div>"
+     "html": "<p>Você fiscaliza uma rede coletora com tubo DN 200. Até que altura o esgoto pode subir: 100, 133, 150 ou 160 mm?</p><svg viewBox=\"0 0 320 140\"><circle cx=\"80\" cy=\"70\" r=\"50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M36.7 45 A50 50 0 1 0 123.3 45 Z\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\"/><line x1=\"150\" y1=\"45\" x2=\"150\" y2=\"120\" stroke=\"currentColor\"/><line x1=\"144\" y1=\"45\" x2=\"156\" y2=\"45\" stroke=\"currentColor\"/><line x1=\"144\" y1=\"120\" x2=\"156\" y2=\"120\" stroke=\"currentColor\"/><text x=\"164\" y=\"34\" font-size=\"13\" fill=\"currentColor\">ar em cima</text><text x=\"164\" y=\"80\" font-size=\"13\" fill=\"currentColor\">esgoto: até 75% de D</text><text x=\"164\" y=\"100\" font-size=\"13\" fill=\"currentColor\">DN 200 → 150 mm</text></svg><p>Rede coletora é <b>conduto livre</b>: o esgoto desce por gravidade e sobra ar em cima para ventilar. A NBR 9649:1986 limita a lâmina a <b>75% do diâmetro</b>, calculada para a vazão final.</p><div class=\"formula\">0,75 × 200 = 150 mm</div>",
+     "pontos": [
+      "Rede coletora é conduto livre: sobra ar em cima",
+      "Lâmina máxima: <b>75% de D</b>, para a vazão final",
+      "DN 200 → 0,75 × 200 = <b>150 mm</b>"
+     ]
     },
     {
      "t": "conceito",
      "titulo": "Os seis números da rede coletora",
-     "html": "<table><thead><tr><th>Critério (NBR 9649:1986)</th><th>Valor</th></tr></thead><tbody><tr><td>Vazão mínima de cálculo</td><td><b>1,5 L/s</b></td></tr><tr><td>Diâmetro mínimo</td><td><b>DN 100</b></td></tr><tr><td>Tensão trativa mínima</td><td><b>1,0 Pa</b></td></tr><tr><td>Velocidade final máxima</td><td><b>5 m/s</b></td></tr><tr><td>Lâmina máxima</td><td><b>75% de D</b></td></tr><tr><td>Recobrimento mínimo</td><td>0,90 m na via; 0,65 m no passeio</td></tr></tbody></table><p>Tensão trativa é a força da água que arrasta o sólido: garante a autolimpeza. Se a velocidade final passar da velocidade crítica, a lâmina máxima é reduzida: o ar arrastado precisa de espaço.</p>"
+     "html": "<table><thead><tr><th>Critério (NBR 9649:1986)</th><th>Valor</th></tr></thead><tbody><tr><td>Vazão mínima de cálculo</td><td><b>1,5 L/s</b></td></tr><tr><td>Diâmetro mínimo</td><td><b>DN 100</b></td></tr><tr><td>Tensão trativa mínima</td><td><b>1,0 Pa</b></td></tr><tr><td>Velocidade final máxima</td><td><b>5 m/s</b></td></tr><tr><td>Lâmina máxima</td><td><b>75% de D</b></td></tr><tr><td>Recobrimento mínimo</td><td>0,90 m na via; 0,65 m no passeio</td></tr></tbody></table><p>Tensão trativa é a força da água que arrasta o sólido: garante a autolimpeza. Se a velocidade final passar da velocidade crítica, a lâmina máxima é reduzida: o ar arrastado precisa de espaço.</p>",
+     "pontos": [
+      "Mínimos: <b>1,5 L/s</b>, <b>DN 100</b>, tensão trativa <b>1,0 Pa</b>",
+      "Máximos: velocidade final <b>5 m/s</b>, lâmina <b>75% de D</b>",
+      "Recobrimento: <b>0,90 m</b> na via; <b>0,65 m</b> no passeio",
+      "V final acima da crítica: lâmina máxima reduzida"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 150\"><line x1=\"10\" y1=\"30\" x2=\"310\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"160\" y1=\"18\" x2=\"160\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"82\" y=\"20\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">via</text><text x=\"237\" y=\"20\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">passeio</text><path d=\"M54 30 H66 M60 30 V102 M54 102 H66\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"130\" cy=\"112\" r=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"70\" y=\"70\" font-size=\"13\" fill=\"currentColor\">0,90 m</text><path d=\"M209 30 H221 M215 30 V82 M209 82 H221\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"280\" cy=\"92\" r=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"225\" y=\"60\" font-size=\"13\" fill=\"currentColor\">0,65 m</text><text x=\"160\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">recobrimento mínimo</text></svg>"
     },
     {
      "t": "quiz",
@@ -55,7 +67,13 @@
     {
      "t": "conceito",
      "titulo": "Rede de água: a pressão tem piso e teto",
-     "html": "<svg viewBox=\"0 0 320 90\"><rect x=\"20\" y=\"34\" width=\"280\" height=\"18\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"76\" y=\"34\" width=\"168\" height=\"18\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\"/><text x=\"76\" y=\"26\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">100 kPa</text><text x=\"244\" y=\"26\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">400 kPa</text><text x=\"160\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">faixa permitida</text><text x=\"76\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">mínima dinâmica</text><text x=\"244\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">máxima estática</text></svg><p>NBR 12218:2017. <b>Piso</b>: pressão dinâmica mínima de 100 kPa, com consumo máximo, para a água chegar à caixa-d'água. <b>Teto</b>: pressão estática máxima de 400 kPa, com consumo zero, para não estourar tubo nem aumentar vazamento. Em topografia acidentada admite-se 500 kPa.</p><p>Também: a velocidade máxima é a que gera perda de carga de até <b>10 m/km</b> (gabarito VUNESP) e diâmetro mínimo <b>DN 50</b>.</p><div class=\"callout\">Conversão: 10 mca = 100 kPa. Logo, 400 kPa = 40 m de coluna de água.</div>"
+     "html": "<svg viewBox=\"0 0 320 90\"><rect x=\"20\" y=\"34\" width=\"280\" height=\"18\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"76\" y=\"34\" width=\"168\" height=\"18\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\"/><text x=\"76\" y=\"26\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">100 kPa</text><text x=\"244\" y=\"26\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">400 kPa</text><text x=\"160\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">faixa permitida</text><text x=\"76\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">mínima dinâmica</text><text x=\"244\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">máxima estática</text></svg><p>NBR 12218:2017. <b>Piso</b>: pressão dinâmica mínima de 100 kPa, com consumo máximo, para a água chegar à caixa-d'água. <b>Teto</b>: pressão estática máxima de 400 kPa, com consumo zero, para não estourar tubo nem aumentar vazamento. Em topografia acidentada admite-se 500 kPa.</p><p>Também: a velocidade máxima é a que gera perda de carga de até <b>10 m/km</b> (gabarito VUNESP) e diâmetro mínimo <b>DN 50</b>.</p><div class=\"callout\">Conversão: 10 mca = 100 kPa. Logo, 400 kPa = 40 m de coluna de água.</div>",
+     "pontos": [
+      "Dinâmica mínima <b>100 kPa</b>; estática máxima <b>400 kPa</b>",
+      "Topografia acidentada: estática até <b>500 kPa</b>",
+      "V máx.: perda de até <b>10 m/km</b>; diâmetro mínimo <b>DN 50</b>",
+      "10 mca = 100 kPa → 400 kPa = 40 mca"
+     ]
     },
     {
      "t": "exemplo",
@@ -68,7 +86,8 @@
       "Rede de distribuição (depois do reservatório): ela enfrenta o pico da hora, então entra também K2. 120 × 1,5 = <b>180 L/s</b>.",
       "Esgoto médio: só parte da água volta para a rede. 100 × 0,8 = <b>80 L/s</b>."
      ],
-     "resposta": "Média de água <b>100 L/s</b>; adutora <b>120 L/s</b>; rede <b>180 L/s</b>; esgoto médio <b>80 L/s</b>. Checagem: rede &gt; adutora &gt; média &gt; esgoto, como deve ser."
+     "resposta": "Média de água <b>100 L/s</b>; adutora <b>120 L/s</b>; rede <b>180 L/s</b>; esgoto médio <b>80 L/s</b>. Checagem: rede &gt; adutora &gt; média &gt; esgoto, como deve ser.",
+     "fig": "<svg viewBox=\"0 0 320 150\"><text x=\"10\" y=\"25\" font-size=\"13\" fill=\"currentColor\">esgoto</text><rect x=\"75\" y=\"12\" width=\"88\" height=\"18\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"167\" y=\"25\" font-size=\"13\" fill=\"currentColor\">80</text><text x=\"10\" y=\"55\" font-size=\"13\" fill=\"currentColor\">média</text><rect x=\"75\" y=\"42\" width=\"110\" height=\"18\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"189\" y=\"55\" font-size=\"13\" fill=\"currentColor\">100</text><text x=\"10\" y=\"85\" font-size=\"13\" fill=\"currentColor\">adutora</text><rect x=\"75\" y=\"72\" width=\"132\" height=\"18\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"211\" y=\"85\" font-size=\"13\" fill=\"currentColor\">120</text><text x=\"10\" y=\"115\" font-size=\"13\" fill=\"currentColor\">rede</text><rect x=\"75\" y=\"102\" width=\"198\" height=\"18\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"277\" y=\"115\" font-size=\"13\" fill=\"currentColor\">180</text><text x=\"160\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">vazões em L/s</text></svg>"
     },
     {
      "t": "quiz",
@@ -85,7 +104,13 @@
     {
      "t": "dica",
      "titulo": "Como a VUNESP cobra",
-     "html": "<ul><li>A banca <b>não escreve \"NBR\"</b>: diz \"norma de projeto de redes coletoras\". Reconheça pelo assunto.</li><li>Os 75% vêm em percentual ou em milímetros. Distratores: 50%, 2/3 e 80%. Os <b>2/3</b> são da água pluvial predial (NBR 10844).</li><li><b>Mínimo × máximo</b>: 1,5 L/s e DN 100 são mínimos; 5 m/s e 75% são máximos.</li><li>Pressão estática: gabarito VUNESP de <b>400 kPa</b> para topografia pouco acidentada; 500 kPa só em topografia acidentada.</li><li>Vala com água e esgoto: gabarito da banca de <b>1,00 m</b> na horizontal e <b>0,20 m</b> na vertical, com a água por cima.</li><li>Distrito de medição e controle: gabarito de até <b>25 km</b> de rede.</li></ul>"
+     "html": "<ul><li>A banca <b>não escreve \"NBR\"</b>: diz \"norma de projeto de redes coletoras\". Reconheça pelo assunto.</li><li>Os 75% vêm em percentual ou em milímetros. Distratores: 50%, 2/3 e 80%. Os <b>2/3</b> são da água pluvial predial (NBR 10844).</li><li><b>Mínimo × máximo</b>: 1,5 L/s e DN 100 são mínimos; 5 m/s e 75% são máximos.</li><li>Pressão estática: gabarito VUNESP de <b>400 kPa</b> para topografia pouco acidentada; 500 kPa só em topografia acidentada.</li><li>Vala com água e esgoto: gabarito da banca de <b>1,00 m</b> na horizontal e <b>0,20 m</b> na vertical, com a água por cima.</li><li>Distrito de medição e controle: gabarito de até <b>25 km</b> de rede.</li></ul>",
+     "pontos": [
+      "Banca não escreve \"NBR\": reconheça pelo assunto",
+      "75% × distratores 50%, 2/3 (pluvial predial) e 80%",
+      "Vala: água por cima; <b>1,00 m</b> horiz. e <b>0,20 m</b> vert.",
+      "Distrito de medição e controle: até <b>25 km</b> de rede"
+     ]
     },
     {
      "t": "quiz",
@@ -109,7 +134,13 @@
     {
      "t": "conceito",
      "titulo": "Bomba divide, turbina multiplica",
-     "html": "<p>A água precisa de 100 CV. O rendimento é 80%. Quanto vale a potência da máquina? Depende de quem dá e de quem recebe.</p><table><thead><tr><th>Máquina</th><th>Conta</th><th>Resultado</th></tr></thead><tbody><tr><td><b>Bomba</b>: o motor dá energia à água</td><td>100 ÷ 0,8</td><td>125 CV</td></tr><tr><td><b>Turbina</b>: a água dá energia ao eixo</td><td>100 × 0,8</td><td>80 CV</td></tr></tbody></table><div class=\"formula\">P (CV) = 1.000 × Q × H ÷ (75 × η)</div><p>Q em m³/s, H em metros, η em decimal. O 1.000 é o peso de 1 m³ de água em kgf; o 75 converte para CV.</p>"
+     "html": "<p>A água precisa de 100 CV. O rendimento é 80%. Quanto vale a potência da máquina? Depende de quem dá e de quem recebe.</p><table><thead><tr><th>Máquina</th><th>Conta</th><th>Resultado</th></tr></thead><tbody><tr><td><b>Bomba</b>: o motor dá energia à água</td><td>100 ÷ 0,8</td><td>125 CV</td></tr><tr><td><b>Turbina</b>: a água dá energia ao eixo</td><td>100 × 0,8</td><td>80 CV</td></tr></tbody></table><div class=\"formula\">P (CV) = 1.000 × Q × H ÷ (75 × η)</div><p>Q em m³/s, H em metros, η em decimal. O 1.000 é o peso de 1 m³ de água em kgf; o 75 converte para CV.</p>",
+     "pontos": [
+      "Bomba: rendimento <b>divide</b> (100 ÷ 0,8 = 125 CV)",
+      "Turbina: rendimento <b>multiplica</b> (100 × 0,8 = 80 CV)",
+      "P (CV) = 1.000 × Q × H ÷ (75 × η), Q em m³/s"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 120\"><text x=\"10\" y=\"29\" font-size=\"13\" fill=\"currentColor\">bomba</text><rect x=\"80\" y=\"15\" width=\"175\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"259\" y=\"29\" font-size=\"13\" fill=\"currentColor\">125 CV</text><text x=\"10\" y=\"59\" font-size=\"13\" fill=\"currentColor\">água</text><rect x=\"80\" y=\"45\" width=\"140\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"224\" y=\"59\" font-size=\"13\" fill=\"currentColor\">100 CV</text><text x=\"10\" y=\"89\" font-size=\"13\" fill=\"currentColor\">turbina</text><rect x=\"80\" y=\"75\" width=\"112\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"196\" y=\"89\" font-size=\"13\" fill=\"currentColor\">80 CV</text><text x=\"160\" y=\"114\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">bomba ÷ 0,8; turbina × 0,8</text></svg>"
     },
     {
      "t": "exemplo",
@@ -123,7 +154,8 @@
       "Denominador: 75 × 0,8 = <b>60</b>. É bomba, então o rendimento fica embaixo.",
       "Potência: 1.500 ÷ 60 = <b>25 CV</b>."
      ],
-     "resposta": "<b>25 CV</b>. Checagem: sem perdas de rendimento seriam 1.500 ÷ 75 = 20 CV; a bomba real pede mais que isso, e 25 é maior que 20."
+     "resposta": "<b>25 CV</b>. Checagem: sem perdas de rendimento seriam 1.500 ÷ 75 = 20 CV; a bomba real pede mais que isso, e 25 é maior que 20.",
+     "fig": "<svg viewBox=\"0 0 320 172\"><rect x=\"40\" y=\"20\" width=\"50\" height=\"13\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"40\" y=\"33\" width=\"50\" height=\"39\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"40\" y=\"72\" width=\"50\" height=\"78\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"100\" y=\"31\" font-size=\"13\" fill=\"currentColor\">perdas localizadas: 5 m</text><text x=\"100\" y=\"57\" font-size=\"13\" fill=\"currentColor\">perda distribuída: 15 m</text><text x=\"100\" y=\"115\" font-size=\"13\" fill=\"currentColor\">desnível: 30 m</text><text x=\"65\" y=\"166\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Hm = 50 m</text></svg>"
     },
     {
      "t": "quiz",
@@ -140,7 +172,12 @@
     {
      "t": "conceito",
      "titulo": "Adutora por gravidade: a linha que desce",
-     "html": "<svg viewBox=\"0 0 320 150\"><polyline points=\"15,18 15,55 65,55 65,18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"15\" y1=\"28\" x2=\"65\" y2=\"28\" stroke=\"currentColor\"/><text x=\"18\" y=\"14\" font-size=\"12\" fill=\"currentColor\">nível d'água</text><line x1=\"65\" y1=\"50\" x2=\"270\" y2=\"125\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"65\" y1=\"28\" x2=\"270\" y2=\"28\" stroke=\"currentColor\" stroke-dasharray=\"3 4\"/><line x1=\"65\" y1=\"28\" x2=\"270\" y2=\"75\" stroke=\"currentColor\" stroke-dasharray=\"7 4\"/><line x1=\"270\" y1=\"28\" x2=\"270\" y2=\"125\" stroke=\"currentColor\"/><line x1=\"264\" y1=\"75\" x2=\"276\" y2=\"75\" stroke=\"currentColor\"/><text x=\"262\" y=\"56\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">perda = J × L</text><text x=\"262\" y=\"104\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">pressão em B</text><text x=\"278\" y=\"130\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"80\" y=\"70\" font-size=\"11\" fill=\"currentColor\">linha piezométrica</text><text x=\"120\" y=\"140\" font-size=\"11\" fill=\"currentColor\">tubo</text></svg><p>Sem bomba, a energia é o <b>desnível</b>. Ao longo do tubo a água perde carga:</p><div class=\"formula\">J = perda de carga ÷ comprimento</div><p><b>Pressão na chegada</b> = desnível até o nível d'água − perda no caminho.</p><p>Se a adutora liga dois reservatórios, todo o desnível entre os níveis é gasto em perda: J = desnível ÷ comprimento.</p>"
+     "html": "<svg viewBox=\"0 0 320 150\"><polyline points=\"15,18 15,55 65,55 65,18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"15\" y1=\"28\" x2=\"65\" y2=\"28\" stroke=\"currentColor\"/><text x=\"18\" y=\"14\" font-size=\"12\" fill=\"currentColor\">nível d'água</text><line x1=\"65\" y1=\"50\" x2=\"270\" y2=\"125\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"65\" y1=\"28\" x2=\"270\" y2=\"28\" stroke=\"currentColor\" stroke-dasharray=\"3 4\"/><line x1=\"65\" y1=\"28\" x2=\"270\" y2=\"75\" stroke=\"currentColor\" stroke-dasharray=\"7 4\"/><line x1=\"270\" y1=\"28\" x2=\"270\" y2=\"125\" stroke=\"currentColor\"/><line x1=\"264\" y1=\"75\" x2=\"276\" y2=\"75\" stroke=\"currentColor\"/><text x=\"262\" y=\"56\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">perda = J × L</text><text x=\"262\" y=\"104\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">pressão em B</text><text x=\"278\" y=\"130\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"80\" y=\"70\" font-size=\"11\" fill=\"currentColor\">linha piezométrica</text><text x=\"120\" y=\"140\" font-size=\"11\" fill=\"currentColor\">tubo</text></svg><p>Sem bomba, a energia é o <b>desnível</b>. Ao longo do tubo a água perde carga:</p><div class=\"formula\">J = perda de carga ÷ comprimento</div><p><b>Pressão na chegada</b> = desnível até o nível d'água − perda no caminho.</p><p>Se a adutora liga dois reservatórios, todo o desnível entre os níveis é gasto em perda: J = desnível ÷ comprimento.</p>",
+     "pontos": [
+      "J = perda de carga ÷ comprimento",
+      "Pressão na chegada = desnível − perda",
+      "Entre dois reservatórios: J = desnível ÷ comprimento"
+     ]
     },
     {
      "t": "exemplo",
@@ -152,7 +189,8 @@
       "Pressão com a rede funcionando: 50 − 20 = <b>30 mca</b>.",
       "Em kPa: cada 1 mca vale 10 kPa. 30 × 10 = <b>300 kPa</b>."
      ],
-     "resposta": "<b>300 kPa</b> (30 mca). Checagem pela norma de rede de água: está entre o mínimo dinâmico de 100 kPa e o teto de 400 kPa."
+     "resposta": "<b>300 kPa</b> (30 mca). Checagem pela norma de rede de água: está entre o mínimo dinâmico de 100 kPa e o teto de 400 kPa.",
+     "fig": "<svg viewBox=\"0 0 320 160\"><rect x=\"60\" y=\"20\" width=\"40\" height=\"48\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"60\" y=\"68\" width=\"40\" height=\"72\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"10\" y=\"25\" font-size=\"13\" fill=\"currentColor\">150 m</text><text x=\"10\" y=\"145\" font-size=\"13\" fill=\"currentColor\">100 m</text><text x=\"110\" y=\"48\" font-size=\"13\" fill=\"currentColor\">perda: 4 × 5 = 20 m</text><text x=\"110\" y=\"100\" font-size=\"13\" fill=\"currentColor\">pressão em B: 30 mca</text><text x=\"110\" y=\"118\" font-size=\"13\" fill=\"currentColor\">= 300 kPa</text><text x=\"160\" y=\"156\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">desnível total: 50 m</text></svg>"
     },
     {
      "t": "quiz",
@@ -169,12 +207,25 @@
     {
      "t": "conceito",
      "titulo": "Duas bombas e a rotação",
-     "html": "<table><thead><tr><th>Situação</th><th>Efeito</th></tr></thead><tbody><tr><td>Bombas em <b>série</b></td><td>somam as <b>alturas</b>; a vazão é a mesma</td></tr><tr><td>Bombas em <b>paralelo</b></td><td>somam as <b>vazões</b>; a altura é a mesma</td></tr><tr><td>Dobrar a <b>rotação</b></td><td>vazão × 2; altura × 4; potência × 8</td></tr></tbody></table><p>Leis de semelhança: vazão ∝ n, altura ∝ n², potência ∝ n³ (n = rotação).</p><div class=\"callout\"><b>Cavitação</b>: bolhas de vapor na sucção que corroem o rotor. Evita-se com NPSH disponível maior que o NPSH requerido pela bomba.</div>"
+     "html": "<table><thead><tr><th>Situação</th><th>Efeito</th></tr></thead><tbody><tr><td>Bombas em <b>série</b></td><td>somam as <b>alturas</b>; a vazão é a mesma</td></tr><tr><td>Bombas em <b>paralelo</b></td><td>somam as <b>vazões</b>; a altura é a mesma</td></tr><tr><td>Dobrar a <b>rotação</b></td><td>vazão × 2; altura × 4; potência × 8</td></tr></tbody></table><p>Leis de semelhança: vazão ∝ n, altura ∝ n², potência ∝ n³ (n = rotação).</p><div class=\"callout\"><b>Cavitação</b>: bolhas de vapor na sucção que corroem o rotor. Evita-se com NPSH disponível maior que o NPSH requerido pela bomba.</div>",
+     "pontos": [
+      "Série: somam as <b>alturas</b>; paralelo: somam as <b>vazões</b>",
+      "Rotação × 2: vazão × 2, altura × 4, potência × 8",
+      "Vazão ∝ n; altura ∝ n²; potência ∝ n³",
+      "Cavitação: NPSH disponível maior que o requerido"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 125\"><text x=\"160\" y=\"16\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">dobrar a rotação</text><text x=\"10\" y=\"42\" font-size=\"13\" fill=\"currentColor\">vazão</text><rect x=\"78\" y=\"28\" width=\"44\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"126\" y=\"42\" font-size=\"12\" fill=\"currentColor\">× 2 (n)</text><text x=\"10\" y=\"74\" font-size=\"13\" fill=\"currentColor\">altura</text><rect x=\"78\" y=\"60\" width=\"88\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"170\" y=\"74\" font-size=\"12\" fill=\"currentColor\">× 4 (n²)</text><text x=\"10\" y=\"106\" font-size=\"13\" fill=\"currentColor\">potência</text><rect x=\"78\" y=\"92\" width=\"176\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"258\" y=\"106\" font-size=\"12\" fill=\"currentColor\">× 8 (n³)</text></svg>"
     },
     {
      "t": "dica",
      "titulo": "Como a VUNESP cobra",
-     "html": "<ul><li><b>Bomba × turbina</b>: a alternativa com o rendimento do lado errado sempre existe.</li><li><b>Unidade</b>: converta L/s para m³/s (divida por 1.000) antes da fórmula.</li><li><b>Altura montada</b>: às vezes o enunciado dá desnível, perda distribuída e perda localizada separados. Some os três.</li><li><b>Série × paralelo</b>: as alternativas cruzam vazão simples ou dobrada com altura simples ou dobrada.</li><li><b>Em kW</b>: P = 10 × Q × H ÷ η, com o peso específico de 10 kN/m³.</li><li><b>Golpe de aríete</b>: sobrepressão causada por fechamento rápido de válvula ou parada brusca da bomba.</li></ul>"
+     "html": "<ul><li><b>Bomba × turbina</b>: a alternativa com o rendimento do lado errado sempre existe.</li><li><b>Unidade</b>: converta L/s para m³/s (divida por 1.000) antes da fórmula.</li><li><b>Altura montada</b>: às vezes o enunciado dá desnível, perda distribuída e perda localizada separados. Some os três.</li><li><b>Série × paralelo</b>: as alternativas cruzam vazão simples ou dobrada com altura simples ou dobrada.</li><li><b>Em kW</b>: P = 10 × Q × H ÷ η, com o peso específico de 10 kN/m³.</li><li><b>Golpe de aríete</b>: sobrepressão causada por fechamento rápido de válvula ou parada brusca da bomba.</li></ul>",
+     "pontos": [
+      "Bomba × turbina: rendimento do lado certo",
+      "L/s ÷ 1.000 = m³/s antes da fórmula",
+      "Hm = desnível + perda distribuída + localizadas",
+      "Em kW: P = 10 × Q × H ÷ η"
+     ]
     }
    ]
   },
@@ -186,7 +237,12 @@
     {
      "t": "conceito",
      "titulo": "Meia seção: D ÷ 2 ou D ÷ 4?",
-     "html": "<p>Tubo circular escoando pela metade. Qual o raio hidráulico? Quase todo mundo marca D ÷ 2. Está errado.</p><svg viewBox=\"0 0 320 130\"><circle cx=\"80\" cy=\"65\" r=\"50\" fill=\"none\" stroke=\"currentColor\"/><path d=\"M30 65 A50 50 0 0 0 130 65 Z\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"none\"/><path d=\"M30 65 A50 50 0 0 0 130 65\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><line x1=\"30\" y1=\"65\" x2=\"130\" y2=\"65\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"150\" y=\"40\" font-size=\"13\" fill=\"currentColor\">área: metade</text><text x=\"150\" y=\"62\" font-size=\"13\" fill=\"currentColor\">perímetro molhado:</text><text x=\"150\" y=\"80\" font-size=\"13\" fill=\"currentColor\">metade (traço grosso)</text><text x=\"150\" y=\"108\" font-size=\"14\" fill=\"currentColor\">R = D ÷ 4</text></svg><div class=\"formula\">R = área molhada ÷ perímetro molhado</div><p>Tubo cheio: área π·D²/4 dividida pelo perímetro π·D dá <b>D ÷ 4</b>. Na meia seção caem pela metade a área e o perímetro: o resultado é o mesmo <b>D ÷ 4</b>.</p>"
+     "html": "<p>Tubo circular escoando pela metade. Qual o raio hidráulico? Quase todo mundo marca D ÷ 2. Está errado.</p><svg viewBox=\"0 0 320 130\"><circle cx=\"80\" cy=\"65\" r=\"50\" fill=\"none\" stroke=\"currentColor\"/><path d=\"M30 65 A50 50 0 0 0 130 65 Z\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"none\"/><path d=\"M30 65 A50 50 0 0 0 130 65\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><line x1=\"30\" y1=\"65\" x2=\"130\" y2=\"65\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"150\" y=\"40\" font-size=\"13\" fill=\"currentColor\">área: metade</text><text x=\"150\" y=\"62\" font-size=\"13\" fill=\"currentColor\">perímetro molhado:</text><text x=\"150\" y=\"80\" font-size=\"13\" fill=\"currentColor\">metade (traço grosso)</text><text x=\"150\" y=\"108\" font-size=\"14\" fill=\"currentColor\">R = D ÷ 4</text></svg><div class=\"formula\">R = área molhada ÷ perímetro molhado</div><p>Tubo cheio: área π·D²/4 dividida pelo perímetro π·D dá <b>D ÷ 4</b>. Na meia seção caem pela metade a área e o perímetro: o resultado é o mesmo <b>D ÷ 4</b>.</p>",
+     "pontos": [
+      "R = área molhada ÷ perímetro molhado",
+      "Tubo cheio ou a meia seção: <b>R = D ÷ 4</b>",
+      "D ÷ 2 é a resposta errada mais marcada"
+     ]
     },
     {
      "t": "exemplo",
@@ -197,7 +253,8 @@
       "Perímetro molhado: só o que a água toca, ou seja, o fundo e as duas paredes. 4 + 2 + 2 = <b>8 m</b>. A superfície livre não entra.",
       "Raio hidráulico: 8 ÷ 8 = <b>1 m</b>."
      ],
-     "resposta": "<b>1 m</b>. Checagem: quem soma a superfície livre acha perímetro de 12 m e raio de 0,67 m, que costuma estar entre as alternativas."
+     "resposta": "<b>1 m</b>. Checagem: quem soma a superfície livre acha perímetro de 12 m e raio de 0,67 m, que costuma estar entre as alternativas.",
+     "fig": "<svg viewBox=\"0 0 320 165\"><text x=\"160\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">superfície livre: fora de P</text><rect x=\"80\" y=\"40\" width=\"160\" height=\"80\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"none\"/><path d=\"M80 30 V40 M240 30 V40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"40\" x2=\"240\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><path d=\"M80 40 V120 H240 V40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"160\" y=\"74\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">A = 8 m²</text><text x=\"160\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">P = 4 + 2 + 2 = 8 m</text><text x=\"70\" y=\"84\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">2 m</text><text x=\"160\" y=\"138\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">4 m</text><text x=\"160\" y=\"158\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">R = 8 ÷ 8 = 1 m</text></svg>"
     },
     {
      "t": "quiz",
@@ -214,7 +271,12 @@
     {
      "t": "conceito",
      "titulo": "Pressão cresce com a profundidade",
-     "html": "<svg viewBox=\"0 0 320 150\"><line x1=\"10\" y1=\"130\" x2=\"310\" y2=\"130\" stroke=\"currentColor\"/><rect x=\"150\" y=\"18\" width=\"14\" height=\"112\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\"/><line x1=\"20\" y1=\"30\" x2=\"150\" y2=\"30\" stroke=\"currentColor\"/><polygon points=\"150,30 150,130 92,130\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\"/><line x1=\"40\" y1=\"30\" x2=\"40\" y2=\"130\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"26\" y=\"85\" font-size=\"14\" fill=\"currentColor\">h</text><line x1=\"100\" y1=\"97\" x2=\"142\" y2=\"97\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"142,92 150,97 142,102\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"22\" y=\"24\" font-size=\"12\" fill=\"currentColor\">nível d'água</text><text x=\"176\" y=\"60\" font-size=\"13\" fill=\"currentColor\">E = γ · h² ÷ 2</text><text x=\"176\" y=\"92\" font-size=\"12\" fill=\"currentColor\">aplicado a h/3 do fundo</text><text x=\"176\" y=\"120\" font-size=\"12\" fill=\"currentColor\">pressão no fundo = γ · h</text></svg><p>Lei de Stevin: <b>p = γ · h</b>. Com γ = 10 kN/m³, cada metro de água vale 10 kPa.</p><p>Numa parede vertical a pressão vai de zero, na superfície, até γ · h, no fundo: um triângulo. O <b>empuxo</b> é a área desse triângulo, por metro de largura da parede, e atua a <b>um terço da altura</b>, contado do fundo.</p>"
+     "html": "<svg viewBox=\"0 0 320 150\"><line x1=\"10\" y1=\"130\" x2=\"310\" y2=\"130\" stroke=\"currentColor\"/><rect x=\"150\" y=\"18\" width=\"14\" height=\"112\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\"/><line x1=\"20\" y1=\"30\" x2=\"150\" y2=\"30\" stroke=\"currentColor\"/><polygon points=\"150,30 150,130 92,130\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\"/><line x1=\"40\" y1=\"30\" x2=\"40\" y2=\"130\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"26\" y=\"85\" font-size=\"14\" fill=\"currentColor\">h</text><line x1=\"100\" y1=\"97\" x2=\"142\" y2=\"97\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"142,92 150,97 142,102\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"22\" y=\"24\" font-size=\"12\" fill=\"currentColor\">nível d'água</text><text x=\"176\" y=\"60\" font-size=\"13\" fill=\"currentColor\">E = γ · h² ÷ 2</text><text x=\"176\" y=\"92\" font-size=\"12\" fill=\"currentColor\">aplicado a h/3 do fundo</text><text x=\"176\" y=\"120\" font-size=\"12\" fill=\"currentColor\">pressão no fundo = γ · h</text></svg><p>Lei de Stevin: <b>p = γ · h</b>. Com γ = 10 kN/m³, cada metro de água vale 10 kPa.</p><p>Numa parede vertical a pressão vai de zero, na superfície, até γ · h, no fundo: um triângulo. O <b>empuxo</b> é a área desse triângulo, por metro de largura da parede, e atua a <b>um terço da altura</b>, contado do fundo.</p>",
+     "pontos": [
+      "p = γ · h; γ = 10 kN/m³: cada metro de água vale 10 kPa",
+      "Empuxo: <b>E = γ · h² ÷ 2</b> por metro de largura",
+      "Atua a <b>h/3 do fundo</b>"
+     ]
     },
     {
      "t": "exemplo",
@@ -226,7 +288,8 @@
       "Pela fórmula direta, para conferir: 10 × 6² ÷ 2 = 10 × 36 ÷ 2 = <b>180</b>.",
       "Ponto de aplicação: um terço da altura, a partir do fundo. 6 ÷ 3 = <b>2 m</b>."
      ],
-     "resposta": "<b>180 kN por metro</b> de largura, a <b>2 m do fundo</b>. Quem esquece de dividir por 2 acha 360, o distrator clássico."
+     "resposta": "<b>180 kN por metro</b> de largura, a <b>2 m do fundo</b>. Quem esquece de dividir por 2 acha 360, o distrator clássico.",
+     "fig": "<svg viewBox=\"0 0 320 165\"><line x1=\"10\" y1=\"140\" x2=\"310\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"30\" y1=\"20\" x2=\"200\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"200\" y=\"14\" width=\"14\" height=\"126\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"200,20 200,140 110,140\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M34 20 H46 M40 20 V140 M34 140 H46\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"50\" y=\"84\" font-size=\"13\" fill=\"currentColor\">6 m</text><line x1=\"120\" y1=\"100\" x2=\"190\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"2.5\"/><polygon points=\"198,100 189,95 189,105\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"155\" y=\"157\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">60 kPa</text><text x=\"218\" y=\"80\" font-size=\"12\" fill=\"currentColor\">E = 180 kN/m</text><text x=\"218\" y=\"106\" font-size=\"12\" fill=\"currentColor\">a 2 m do fundo</text></svg>"
     },
     {
      "t": "quiz",
@@ -243,12 +306,25 @@
     {
      "t": "conceito",
      "titulo": "Como classificar um escoamento",
-     "html": "<table><thead><tr><th>Pergunta</th><th>Resposta</th></tr></thead><tbody><tr><td>Tem superfície livre?</td><td>Sim: <b>conduto livre</b> (canal, galeria, esgoto). Não: <b>conduto forçado</b> (rede de água, recalque)</td></tr><tr><td>Reynolds</td><td>até cerca de 2.000: <b>laminar</b>; acima de cerca de 4.000: <b>turbulento</b></td></tr><tr><td>Froude (canais)</td><td>menor que 1: <b>fluvial</b>; maior que 1: <b>torrencial</b></td></tr></tbody></table><p>Velocidade em canal, por Manning: V = (1/n) · R<sup>2/3</sup> · I<sup>1/2</sup>. Depois, continuidade: Q = V · A.</p>"
+     "html": "<table><thead><tr><th>Pergunta</th><th>Resposta</th></tr></thead><tbody><tr><td>Tem superfície livre?</td><td>Sim: <b>conduto livre</b> (canal, galeria, esgoto). Não: <b>conduto forçado</b> (rede de água, recalque)</td></tr><tr><td>Reynolds</td><td>até cerca de 2.000: <b>laminar</b>; acima de cerca de 4.000: <b>turbulento</b></td></tr><tr><td>Froude (canais)</td><td>menor que 1: <b>fluvial</b>; maior que 1: <b>torrencial</b></td></tr></tbody></table><p>Velocidade em canal, por Manning: V = (1/n) · R<sup>2/3</sup> · I<sup>1/2</sup>. Depois, continuidade: Q = V · A.</p>",
+     "pontos": [
+      "Com superfície livre: conduto livre; sem: forçado",
+      "Reynolds até ~2.000 laminar; acima de ~4.000 turbulento",
+      "Froude menor que 1: fluvial; maior que 1: torrencial",
+      "Manning: V = (1/n) · R<sup>2/3</sup> · I<sup>1/2</sup>; Q = V · A"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 160\"><text x=\"20\" y=\"20\" font-size=\"13\" fill=\"currentColor\">Reynolds</text><text x=\"70\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">laminar</text><text x=\"262\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">turbulento</text><line x1=\"20\" y1=\"54\" x2=\"300\" y2=\"54\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M120 48 V60 M220 48 V60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"120\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2.000</text><text x=\"220\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">4.000</text><text x=\"20\" y=\"104\" font-size=\"13\" fill=\"currentColor\">Froude</text><text x=\"90\" y=\"126\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">fluvial</text><text x=\"230\" y=\"126\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">torrencial</text><line x1=\"20\" y1=\"134\" x2=\"300\" y2=\"134\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M160 128 V140\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"154\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1</text></svg>"
     },
     {
      "t": "dica",
      "titulo": "Como a VUNESP cobra",
-     "html": "<ul><li><b>Raio hidráulico a meia seção</b> já caiu mais de uma vez. Resposta: D ÷ 4. Distrator: D ÷ 2.</li><li><b>Perímetro molhado</b> não inclui a superfície livre.</li><li><b>Empuxo</b>: a fórmula tem \"÷ 2\" e o h vai ao quadrado. Sem o 2, o resultado dobra.</li><li><b>Ponto de aplicação</b>: h/3 do fundo, não do topo.</li><li><b>Unidades</b>: as alternativas misturam kPa, mca e MPa. 10 mca = 100 kPa = 0,1 MPa.</li><li><b>Ressalto hidráulico</b>: passagem brusca do regime torrencial para o fluvial, com perda de energia.</li></ul>"
+     "html": "<ul><li><b>Raio hidráulico a meia seção</b> já caiu mais de uma vez. Resposta: D ÷ 4. Distrator: D ÷ 2.</li><li><b>Perímetro molhado</b> não inclui a superfície livre.</li><li><b>Empuxo</b>: a fórmula tem \"÷ 2\" e o h vai ao quadrado. Sem o 2, o resultado dobra.</li><li><b>Ponto de aplicação</b>: h/3 do fundo, não do topo.</li><li><b>Unidades</b>: as alternativas misturam kPa, mca e MPa. 10 mca = 100 kPa = 0,1 MPa.</li><li><b>Ressalto hidráulico</b>: passagem brusca do regime torrencial para o fluvial, com perda de energia.</li></ul>",
+     "pontos": [
+      "Meia seção: D ÷ 4, não D ÷ 2",
+      "Perímetro molhado sem a superfície livre",
+      "Empuxo sem o ÷ 2 dobra; ponto a h/3 do fundo",
+      "10 mca = 100 kPa = 0,1 MPa; ressalto: torrencial → fluvial"
+     ]
     }
    ]
   },
@@ -260,7 +336,12 @@
     {
      "t": "conceito",
      "titulo": "Quanto da chuva vira vazão?",
-     "html": "<p>Uma bacia de 31,536 km² recebe 1.000 mm de chuva por ano e metade escoa. Qual a vazão média do rio? São três contas. O que derruba o candidato é a unidade.</p><div class=\"formula\">Q = C × chuva × área ÷ tempo</div><table><thead><tr><th>De</th><th>Para</th><th>Como</th></tr></thead><tbody><tr><td>mm</td><td>m</td><td>÷ 1.000</td></tr><tr><td>km²</td><td>m²</td><td>× 1.000.000</td></tr><tr><td>1 ano</td><td>s</td><td>31.536.000 s</td></tr></tbody></table><p>C é o coeficiente de escoamento: a fração da chuva que chega ao rio.</p>"
+     "html": "<p>Uma bacia de 31,536 km² recebe 1.000 mm de chuva por ano e metade escoa. Qual a vazão média do rio? São três contas. O que derruba o candidato é a unidade.</p><div class=\"formula\">Q = C × chuva × área ÷ tempo</div><table><thead><tr><th>De</th><th>Para</th><th>Como</th></tr></thead><tbody><tr><td>mm</td><td>m</td><td>÷ 1.000</td></tr><tr><td>km²</td><td>m²</td><td>× 1.000.000</td></tr><tr><td>1 ano</td><td>s</td><td>31.536.000 s</td></tr></tbody></table><p>C é o coeficiente de escoamento: a fração da chuva que chega ao rio.</p>",
+     "pontos": [
+      "Q = C × chuva × área ÷ tempo",
+      "mm ÷ 1.000 = m; km² × 1.000.000 = m²",
+      "1 ano = <b>31.536.000 s</b>; C = fração da chuva que escoa"
+     ]
     },
     {
      "t": "exemplo",
@@ -273,7 +354,8 @@
       "Volume que escoa: só metade vira vazão. 31.536.000 × 0,5 = <b>15.768.000 m³</b>.",
       "Vazão: divida pelos segundos do ano. 15.768.000 ÷ 31.536.000 = <b>0,5 m³/s</b>."
      ],
-     "resposta": "<b>0,5 m³/s</b> (500 L/s). Atalho: a banca escolhe área que \"casa\" com 31.536.000 s. Aqui a área e o tempo se cancelam e sobra 1 × 0,5."
+     "resposta": "<b>0,5 m³/s</b> (500 L/s). Atalho: a banca escolhe área que \"casa\" com 31.536.000 s. Aqui a área e o tempo se cancelam e sobra 1 × 0,5.",
+     "fig": "<svg viewBox=\"0 0 320 165\"><text x=\"160\" y=\"26\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">chuva no ano: 31.536.000 m³</text><rect x=\"20\" y=\"36\" width=\"280\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"20\" y=\"36\" width=\"140\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"90\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">escoa (C = 0,5)</text><text x=\"90\" y=\"106\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">15.768.000 m³</text><text x=\"230\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">não escoa</text><text x=\"160\" y=\"136\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">15.768.000 ÷ 31.536.000 s</text><text x=\"160\" y=\"156\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">= 0,5 m³/s</text></svg>"
     },
     {
      "t": "quiz",
@@ -290,7 +372,13 @@
     {
      "t": "conceito",
      "titulo": "Os tempos do hidrograma",
-     "html": "<svg viewBox=\"0 0 320 172\"><line x1=\"30\" y1=\"140\" x2=\"310\" y2=\"140\" stroke=\"currentColor\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"140\" stroke=\"currentColor\"/><text x=\"12\" y=\"22\" font-size=\"13\" fill=\"currentColor\">Q</text><rect x=\"50\" y=\"12\" width=\"40\" height=\"16\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><text x=\"96\" y=\"25\" font-size=\"12\" fill=\"currentColor\">chuva</text><path d=\"M50 135 C 95 135, 110 60, 140 60 C 185 60, 200 128, 270 135\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"50\" y1=\"135\" x2=\"270\" y2=\"135\" stroke=\"currentColor\" stroke-dasharray=\"3 4\"/><line x1=\"140\" y1=\"42\" x2=\"140\" y2=\"140\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><line x1=\"70\" y1=\"42\" x2=\"140\" y2=\"42\" stroke=\"currentColor\"/><line x1=\"70\" y1=\"28\" x2=\"70\" y2=\"46\" stroke=\"currentColor\"/><text x=\"146\" y=\"46\" font-size=\"12\" fill=\"currentColor\">tempo de pico</text><text x=\"146\" y=\"66\" font-size=\"12\" fill=\"currentColor\">vazão máxima</text><line x1=\"50\" y1=\"152\" x2=\"270\" y2=\"152\" stroke=\"currentColor\"/><line x1=\"50\" y1=\"147\" x2=\"50\" y2=\"157\" stroke=\"currentColor\"/><line x1=\"270\" y1=\"147\" x2=\"270\" y2=\"157\" stroke=\"currentColor\"/><text x=\"160\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">tempo de base</text><text x=\"296\" y=\"134\" font-size=\"12\" fill=\"currentColor\">t</text></svg><ul><li><b>Concentração</b>: tempo para a água do ponto mais distante da bacia chegar à saída.</li><li><b>Pico</b>: do centro da chuva até a vazão máxima.</li><li><b>Retardo</b>: defasagem entre o centro da chuva e o centro do hidrograma.</li><li><b>Base</b>: duração do escoamento superficial, da subida ao fim da descida.</li></ul><div class=\"callout\">Os livros variam no ponto de partida do pico e do retardo. Fixe a ideia de cada um.</div>"
+     "html": "<svg viewBox=\"0 0 320 172\"><line x1=\"30\" y1=\"140\" x2=\"310\" y2=\"140\" stroke=\"currentColor\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"140\" stroke=\"currentColor\"/><text x=\"12\" y=\"22\" font-size=\"13\" fill=\"currentColor\">Q</text><rect x=\"50\" y=\"12\" width=\"40\" height=\"16\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><text x=\"96\" y=\"25\" font-size=\"12\" fill=\"currentColor\">chuva</text><path d=\"M50 135 C 95 135, 110 60, 140 60 C 185 60, 200 128, 270 135\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"50\" y1=\"135\" x2=\"270\" y2=\"135\" stroke=\"currentColor\" stroke-dasharray=\"3 4\"/><line x1=\"140\" y1=\"42\" x2=\"140\" y2=\"140\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><line x1=\"70\" y1=\"42\" x2=\"140\" y2=\"42\" stroke=\"currentColor\"/><line x1=\"70\" y1=\"28\" x2=\"70\" y2=\"46\" stroke=\"currentColor\"/><text x=\"146\" y=\"46\" font-size=\"12\" fill=\"currentColor\">tempo de pico</text><text x=\"146\" y=\"66\" font-size=\"12\" fill=\"currentColor\">vazão máxima</text><line x1=\"50\" y1=\"152\" x2=\"270\" y2=\"152\" stroke=\"currentColor\"/><line x1=\"50\" y1=\"147\" x2=\"50\" y2=\"157\" stroke=\"currentColor\"/><line x1=\"270\" y1=\"147\" x2=\"270\" y2=\"157\" stroke=\"currentColor\"/><text x=\"160\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">tempo de base</text><text x=\"296\" y=\"134\" font-size=\"12\" fill=\"currentColor\">t</text></svg><ul><li><b>Concentração</b>: tempo para a água do ponto mais distante da bacia chegar à saída.</li><li><b>Pico</b>: do centro da chuva até a vazão máxima.</li><li><b>Retardo</b>: defasagem entre o centro da chuva e o centro do hidrograma.</li><li><b>Base</b>: duração do escoamento superficial, da subida ao fim da descida.</li></ul><div class=\"callout\">Os livros variam no ponto de partida do pico e do retardo. Fixe a ideia de cada um.</div>",
+     "pontos": [
+      "Concentração: do ponto mais distante até a saída",
+      "Pico: do centro da chuva até a vazão máxima",
+      "Retardo: centro da chuva × centro do hidrograma",
+      "Base: duração do escoamento superficial"
+     ]
     },
     {
      "t": "quiz",
@@ -308,17 +396,37 @@
     {
      "t": "conceito",
      "titulo": "Drenagem urbana: micro e macro",
-     "html": "<table><thead><tr><th>Sistema</th><th>Componentes</th></tr></thead><tbody><tr><td><b>Microdrenagem</b> (a rua)</td><td>guia, sarjeta, boca de lobo, galeria, poço de visita</td></tr><tr><td><b>Macrodrenagem</b> (o fundo de vale)</td><td>canais, grandes galerias, reservatórios de detenção</td></tr></tbody></table><p>Vazão de pico em bacia pequena, pelo método racional:</p><div class=\"formula\">Q = C × i × A ÷ 360</div><p>i em mm/h, A em hectares, Q em m³/s. Teste: 0,5 × 72 × 10 ÷ 360 = 1 m³/s.</p><p>Urbanizar impermeabiliza: mais volume escoado, pico maior e mais cedo.</p>"
+     "html": "<table><thead><tr><th>Sistema</th><th>Componentes</th></tr></thead><tbody><tr><td><b>Microdrenagem</b> (a rua)</td><td>guia, sarjeta, boca de lobo, galeria, poço de visita</td></tr><tr><td><b>Macrodrenagem</b> (o fundo de vale)</td><td>canais, grandes galerias, reservatórios de detenção</td></tr></tbody></table><p>Vazão de pico em bacia pequena, pelo método racional:</p><div class=\"formula\">Q = C × i × A ÷ 360</div><p>i em mm/h, A em hectares, Q em m³/s. Teste: 0,5 × 72 × 10 ÷ 360 = 1 m³/s.</p><p>Urbanizar impermeabiliza: mais volume escoado, pico maior e mais cedo.</p>",
+     "pontos": [
+      "Micro (a rua): sarjeta, boca de lobo, galeria, PV",
+      "Macro (fundo de vale): canais e reservatórios",
+      "Racional: Q = C × i × A ÷ 360 (mm/h, ha, m³/s)",
+      "Urbanizar: mais volume, pico maior e mais cedo"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 185\"><text x=\"14\" y=\"16\" font-size=\"13\" fill=\"currentColor\">microdrenagem (a rua)</text><rect x=\"10\" y=\"24\" width=\"300\" height=\"50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><text x=\"55\" y=\"54\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">sarjeta</text><text x=\"160\" y=\"54\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">boca de lobo</text><text x=\"265\" y=\"54\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">galeria</text><path d=\"M85 50 H104 M208 50 H227 M265 78 V104\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"112,50 104,46 104,54\" fill=\"currentColor\" stroke=\"currentColor\"/><polygon points=\"235,50 227,46 227,54\" fill=\"currentColor\" stroke=\"currentColor\"/><polygon points=\"265,112 261,104 269,104\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"10\" y=\"112\" width=\"300\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><text x=\"160\" y=\"139\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">canais e reservatórios</text><text x=\"14\" y=\"176\" font-size=\"13\" fill=\"currentColor\">macrodrenagem (fundo de vale)</text></svg>"
     },
     {
      "t": "conceito",
      "titulo": "Loteamento: o que a lei exige",
-     "html": "<table><thead><tr><th>Lei 6.766/1979</th><th>Regra</th></tr></thead><tbody><tr><td>Infraestrutura básica (art. 2º, § 5º)</td><td>drenagem pluvial, iluminação pública, esgoto, água potável, energia e vias</td></tr><tr><td>Lote mínimo (art. 4º, II)</td><td><b>125 m²</b>, frente de <b>5 m</b></td></tr><tr><td>Faixa não edificável (art. 4º, III e III-A)</td><td><b>15 m</b> de cada lado de rodovias e ferrovias</td></tr><tr><td>Águas correntes e dormentes (art. 4º, III-B, Lei 14.285/2021)</td><td>faixa definida por <b>lei municipal</b> (o texto antigo dava 15 m)</td></tr></tbody></table><p>Na rodovia, lei municipal pode reduzir a faixa até 5 m.</p><div class=\"callout\">Na obra: redes enterradas antes do pavimento, a mais profunda primeiro. Água sempre acima do esgoto.</div>"
+     "html": "<table><thead><tr><th>Lei 6.766/1979</th><th>Regra</th></tr></thead><tbody><tr><td>Infraestrutura básica (art. 2º, § 5º)</td><td>drenagem pluvial, iluminação pública, esgoto, água potável, energia e vias</td></tr><tr><td>Lote mínimo (art. 4º, II)</td><td><b>125 m²</b>, frente de <b>5 m</b></td></tr><tr><td>Faixa não edificável (art. 4º, III e III-A)</td><td><b>15 m</b> de cada lado de rodovias e ferrovias</td></tr><tr><td>Águas correntes e dormentes (art. 4º, III-B, Lei 14.285/2021)</td><td>faixa definida por <b>lei municipal</b> (o texto antigo dava 15 m)</td></tr></tbody></table><p>Na rodovia, lei municipal pode reduzir a faixa até 5 m.</p><div class=\"callout\">Na obra: redes enterradas antes do pavimento, a mais profunda primeiro. Água sempre acima do esgoto.</div>",
+     "pontos": [
+      "Infraestrutura: drenagem, iluminação, esgoto, água, energia, vias",
+      "Lote mínimo <b>125 m²</b>, frente <b>5 m</b>",
+      "Rodovia e ferrovia: <b>15 m</b> não edificável de cada lado",
+      "Águas correntes e dormentes: faixa por lei municipal"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 235\"><rect x=\"10\" y=\"10\" width=\"300\" height=\"24\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"27\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">rodovia ou ferrovia</text><path d=\"M18 34 H30 M24 34 V94 M18 94 H30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"36\" y=\"68\" font-size=\"13\" fill=\"currentColor\">15 m não edificável</text><line x1=\"10\" y1=\"94\" x2=\"310\" y2=\"94\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><rect x=\"200\" y=\"110\" width=\"20\" height=\"100\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M200 210 H220\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"190\" y=\"150\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">lote mínimo 125 m²</text><text x=\"210\" y=\"228\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">frente 5 m</text></svg>"
     },
     {
      "t": "dica",
      "titulo": "O que decorar",
-     "html": "<table><thead><tr><th>Assunto</th><th>Número ou regra</th></tr></thead><tbody><tr><td>Esgoto</td><td>75% de D; 1,5 L/s; DN 100; 1,0 Pa; 5 m/s</td></tr><tr><td>Água</td><td>máx. 400 kPa; mín. 100 kPa; 10 m/km</td></tr><tr><td>Bomba</td><td>CV = 1.000 × Q × H ÷ (75 × η); turbina multiplica η</td></tr><tr><td>Raio hidráulico</td><td>área ÷ perímetro molhado; tubo = D ÷ 4</td></tr><tr><td>Empuxo</td><td>γ · h² ÷ 2, a h/3 do fundo</td></tr><tr><td>Bacia</td><td>C × chuva × área ÷ 31.536.000 s</td></tr><tr><td>Hidrograma</td><td>base = duração do escoamento superficial</td></tr><tr><td>Loteamento</td><td>125 m²; frente 5 m; faixa 15 m</td></tr></tbody></table><p>Antes de qualquer conta: L/s para m³/s, mm para m, km² para m².</p>"
+     "html": "<table><thead><tr><th>Assunto</th><th>Número ou regra</th></tr></thead><tbody><tr><td>Esgoto</td><td>75% de D; 1,5 L/s; DN 100; 1,0 Pa; 5 m/s</td></tr><tr><td>Água</td><td>máx. 400 kPa; mín. 100 kPa; 10 m/km</td></tr><tr><td>Bomba</td><td>CV = 1.000 × Q × H ÷ (75 × η); turbina multiplica η</td></tr><tr><td>Raio hidráulico</td><td>área ÷ perímetro molhado; tubo = D ÷ 4</td></tr><tr><td>Empuxo</td><td>γ · h² ÷ 2, a h/3 do fundo</td></tr><tr><td>Bacia</td><td>C × chuva × área ÷ 31.536.000 s</td></tr><tr><td>Hidrograma</td><td>base = duração do escoamento superficial</td></tr><tr><td>Loteamento</td><td>125 m²; frente 5 m; faixa 15 m</td></tr></tbody></table><p>Antes de qualquer conta: L/s para m³/s, mm para m, km² para m².</p>",
+     "pontos": [
+      "Esgoto: 75% de D; 1,5 L/s; DN 100; 1,0 Pa; 5 m/s",
+      "Água: máx. 400 kPa; mín. 100 kPa; 10 m/km",
+      "Loteamento: 125 m²; frente 5 m; faixa 15 m",
+      "Antes da conta: L/s → m³/s, mm → m, km² → m²"
+     ]
     }
    ]
   }
@@ -1144,5 +1252,63 @@
    "explicacao": "Na rede <b>malhada</b>, os condutos formam anéis: a água chega a um ponto por mais de um caminho, a pressão fica mais uniforme e um reparo isola só um trecho, sem cortar o abastecimento a jusante. Na rede <b>ramificada</b>, também chamada de <b>espinha de peixe</b>, há um conduto tronco com ramais, e cada ponto recebe água por um único caminho. A <b>adutora</b> leva água até o reservatório e não distribui aos consumidores. \"Distribuição em marcha\" descreve a vazão retirada ao longo do conduto, não um traçado de rede.",
    "fonte": "Tsutiya, Abastecimento de água (traçado das redes de distribuição)"
   }
- ]
+ ],
+ "mapa": {
+  "centro": "Hidráulica, drenagem e saneamento",
+  "ramos": [
+   {
+    "titulo": "Rede de esgoto (NBR 9649)",
+    "itens": [
+     "Lâmina máx. 75% de D (distratores 50%, 2/3, 80%)",
+     "Mínimos: 1,5 L/s; DN 100; tensão trativa 1,0 Pa",
+     "V final máx. 5 m/s; recobrimento 0,90 m via, 0,65 m passeio"
+    ]
+   },
+   {
+    "titulo": "Rede de água (NBR 12218)",
+    "itens": [
+     "Estática máx. 400 kPa (500 em topografia acidentada)",
+     "Dinâmica mín. 100 kPa; perda até 10 m/km; DN 50",
+     "Adutora × K1 = 1,2; rede × K1 × K2 (1,5)",
+     "Esgoto = água × 0,8 (coeficiente de retorno)"
+    ]
+   },
+   {
+    "titulo": "Bombas e adutoras",
+    "itens": [
+     "CV = 1.000·Q·H ÷ (75·η); turbina multiplica η",
+     "Hm = desnível + perda distribuída + localizadas",
+     "Série soma alturas; paralelo soma vazões",
+     "Vazão ∝ n; altura ∝ n²; potência ∝ n³"
+    ]
+   },
+   {
+    "titulo": "Canais e hidrostática",
+    "itens": [
+     "R = área ÷ perímetro molhado; tubo cheio ou meio: D ÷ 4",
+     "p = γ·h: 10 mca = 100 kPa = 0,1 MPa",
+     "Empuxo γ·h² ÷ 2, a h/3 do fundo",
+     "Froude menor que 1 fluvial; maior que 1 torrencial"
+    ]
+   },
+   {
+    "titulo": "Hidrologia e drenagem",
+    "itens": [
+     "Bacia: Q = C × chuva × área ÷ 31.536.000 s",
+     "Racional: Q = C·i·A ÷ 360 (mm/h, ha, m³/s)",
+     "Tempo de base = duração do escoamento superficial",
+     "Separador absoluto: esgoto e chuva em redes diferentes"
+    ]
+   },
+   {
+    "titulo": "Loteamento e saneamento",
+    "itens": [
+     "Lote mínimo 125 m², frente 5 m",
+     "Faixa não edificável de 15 m em rodovias e ferrovias",
+     "Águas correntes: faixa por lei municipal",
+     "Meta até 2033: 99% com água e 90% com esgoto"
+    ]
+   }
+  ]
+ }
 }
