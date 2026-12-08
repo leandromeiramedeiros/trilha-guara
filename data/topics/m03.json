@@ -1,0 +1,1383 @@
+{
+ "id": "m03",
+ "materia": "mat",
+ "titulo": "Porcentagem",
+ "resumo": [
+  "<b>Por cento</b> é \"dividido por 100\": 25% = 25/100 = 0,25 = 1/4. A palavra <b>\"de\"</b> vira vezes. Decore: 50% = 1/2, 25% = 1/4, 20% = 1/5, 12,5% = 1/8, 10% = 1/10.",
+  "<b>Conta de cabeça por pedaços</b>: 10% (vírgula uma casa à esquerda), 1% (duas casas), 5% (metade de 10%). Qualquer percentual é soma desses pedaços: 15% = 10% + 5%.",
+  "<b>Fator multiplicativo</b>: aumento de p% → multiplique por (1 + p/100); desconto de p% → multiplique por (1 − p/100). Ex.: +15% → 1,15; −15% → 0,85; +8% → 1,08.",
+  "<b>Valor original</b> = valor final ÷ fator. Após desconto de 20%, o valor pago é 80% do original. Nunca aplique o percentual sobre o valor final: é a pegadinha mais usada pela VUNESP.",
+  "<b>Aumentos e descontos sucessivos</b>: multiplique os fatores, não some os percentuais. +10% e +20% = 1,10 × 1,20 = 1,32 (32%). Subir 20% e cair 20% dá 0,96 (queda de 4%).",
+  "<b>Variação percentual</b> = (novo − antigo) ÷ antigo: a base é o valor antigo. A diferença simples entre duas taxas se mede em <b>pontos percentuais</b>: de 8% para 10% são 2 p.p., mas 25% de aumento.",
+  "<b>Troca de base</b>: se A é 25% maior que B, B é 20% menor que A. Se A é 80% de B, B é 125% de A. Sem valores no enunciado, suponha 100.",
+  "<b>Parte ÷ todo</b>: \"A é quantos por cento de B\" = A ÷ B. Percentuais do mesmo total somam e subtraem; percentuais de totais diferentes não se somam, e não dizem qual quantidade é maior: só dá para comparar a taxa. Para juntar os grupos, volte às quantidades.",
+  "<b>Dois grupos com percentuais diferentes</b> (nível difícil das provas recentes): um grupo é x, o outro é total − x; monte uma equação. Não tire a média dos percentuais.",
+  "<b>Lucro</b> = venda − custo; o percentual muda conforme a base (sobre o custo ou sobre a venda). <b>Juros simples</b>: J = C · i · t; em compra parcelada, o acréscimo incide só sobre o saldo devedor do mês (nunca sobre a entrada nem sobre o que já foi pago)."
+ ],
+ "normas": [],
+ "licoes": [
+  {
+   "id": "m03-l1",
+   "titulo": "Fator multiplicativo e valor original (1/2)",
+   "min": 4,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Por cento = dividido por 100",
+     "html": "<p><b>Por cento</b> quer dizer \"a cada 100\". Então 25% é <code>25/100</code>, que é <code>0,25</code>, que é <code>1/4</code>. São três jeitos de escrever o mesmo número.</p><p>Em conta de porcentagem, a palavra <b>\"de\"</b> vira <b>vezes</b>: 25% de 80 = 0,25 × 80 = 20 (ou 80 ÷ 4).</p><table><thead><tr><th>%</th><th>fração</th><th>decimal</th></tr></thead><tbody><tr><td>50%</td><td>1/2</td><td>0,5</td></tr><tr><td>25%</td><td>1/4</td><td>0,25</td></tr><tr><td>20%</td><td>1/5</td><td>0,2</td></tr><tr><td>12,5%</td><td>1/8</td><td>0,125</td></tr><tr><td>10%</td><td>1/10</td><td>0,1</td></tr><tr><td>5%</td><td>1/20</td><td>0,05</td></tr><tr><td>1%</td><td>1/100</td><td>0,01</td></tr></tbody></table><p>Decore a tabela: dividir por 4, 5 ou 8 é mais rápido do que multiplicar por decimal.</p>",
+     "fala": "Você sabe o que quer dizer por cento? Quer dizer a cada 100. Então 25 por cento é 25 sobre 100. Isso é 0,25, que é 1 sobre 4. São 3 jeitos de escrever o mesmo número. Na conta, a palavra de vira vezes. 25 por cento de 80 é 0,25 vezes 80, que dá 20. Ou, mais rápido, 80 dividido por 4. Decore os pares da tabela: 50 por cento é metade, 20 por cento é 1 sobre 5, 12,5 por cento é 1 sobre 8. Dividir por 4, 5 ou 8 é mais rápido do que multiplicar por decimal.",
+     "pontos": [
+      "Por cento = <b>dividido por 100</b>",
+      "\"de\" vira <b>vezes</b>: 25% de 80 = 20",
+      "25% = 1/4 · 20% = 1/5 · 12,5% = 1/8",
+      "50% = 1/2 · 10% = 1/10"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 140\"><circle cx=\"70\" cy=\"70\" r=\"50\" fill=\"none\" stroke=\"currentColor\"/><path d=\"M70,70 L70,20 A50,50 0 0,1 120,70 Z\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"70\" y1=\"70\" x2=\"70\" y2=\"120\" stroke=\"currentColor\"/><line x1=\"20\" y1=\"70\" x2=\"70\" y2=\"70\" stroke=\"currentColor\"/><text x=\"165\" y=\"45\" font-size=\"15\" text-anchor=\"start\" fill=\"currentColor\">25%</text><text x=\"165\" y=\"75\" font-size=\"15\" text-anchor=\"start\" fill=\"currentColor\">= 0,25</text><text x=\"165\" y=\"105\" font-size=\"15\" text-anchor=\"start\" fill=\"currentColor\">= 1/4</text></svg>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Conta de cabeça: monte por pedaços",
+     "html": "<p>Você não precisa de fórmula. Ache pedaços fáceis e some. Com o valor 240:</p><ul><li><b>10%</b>: ande a vírgula uma casa para a esquerda → 24.</li><li><b>1%</b>: ande duas casas → 2,4.</li><li><b>5%</b>: metade dos 10% → 12.</li><li><b>20%</b>: dobro dos 10% → 48.</li><li><b>15%</b>: 10% + 5% → 36.</li><li><b>25%</b>: divida por 4 → 60.</li><li><b>12,5%</b>: divida por 8 → 30.</li></ul><div class=\"callout\"><b>Truque da troca:</b> a% de b é igual a b% de a. Achar 8% de 50 é chato; 50% de 8 é 4. O resultado é o mesmo.</div>",
+     "fala": "Fórmula? Não precisa. Você monta a porcentagem por pedaços fáceis. Pegue 240. 10 por cento: ande a vírgula 1 casa, dá 24. 1 por cento: ande 2 casas, dá 2,4. 5 por cento é metade dos 10: 12. 20 por cento é o dobro: 48. 15 por cento é 10 mais 5: 36. 25 por cento, divida por 4: 60. E 12,5 por cento, divida por 8: 30. Guarde também o truque da troca. 8 por cento de 50 é chato. Mas 50 por cento de 8 é 4. O resultado é o mesmo.",
+     "pontos": [
+      "10%: vírgula 1 casa → 240 vira <b>24</b>",
+      "5% = metade dos 10% · 20% = dobro",
+      "15% = 10% + 5% = <b>36</b>",
+      "Troca: 8% de 50 = 50% de 8 = <b>4</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 120\"><text x=\"160\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">base 240</text><rect x=\"10\" y=\"40\" width=\"80\" height=\"60\" fill=\"none\" stroke=\"currentColor\"/><text x=\"50\" y=\"65\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">10%</text><text x=\"50\" y=\"88\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">24</text><text x=\"105\" y=\"76\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">+</text><rect x=\"120\" y=\"40\" width=\"80\" height=\"60\" fill=\"none\" stroke=\"currentColor\"/><text x=\"160\" y=\"65\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">5%</text><text x=\"160\" y=\"88\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">12</text><text x=\"215\" y=\"76\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">=</text><rect x=\"230\" y=\"40\" width=\"80\" height=\"60\" fill=\"none\" stroke=\"currentColor\"/><text x=\"270\" y=\"65\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">15%</text><text x=\"270\" y=\"88\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">36</text></svg>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Percentual de um total, por pedaços",
+     "enunciado": "Uma obra prevê 240 m de meio-fio. Na primeira semana foram executados 35% do total. Quantos metros foram executados?",
+     "passos": [
+      "Ache 10%: ande a vírgula uma casa. 10% de 240 = <b>24</b>.",
+      "Ache 30%: é 3 vezes os 10%. 3 × 24 = <b>72</b>.",
+      "Ache 5%: é metade dos 10%. 24 ÷ 2 = <b>12</b>.",
+      "Some os pedaços: 35% = 30% + 5% = 72 + 12 = <b>84</b>."
+     ],
+     "resposta": "<b>84 m</b>. Checagem: 35% é um pouco mais que 1/3, e 1/3 de 240 é 80. Faz sentido.",
+     "fala": "Uma obra prevê 240 metros de meio-fio. Na primeira semana, foram executados 35 por cento do total. Quantos metros foram feitos? Pense: qual pedaço fácil você acha primeiro?",
+     "falaPassos": [
+      "Comece pelos 10 por cento. Ande a vírgula 1 casa: 10 por cento de 240 é 24.",
+      "30 por cento é 3 vezes os 10 por cento. 3 vezes 24 dá 72.",
+      "5 por cento é metade dos 10 por cento. 24 dividido por 2 dá 12.",
+      "Agora some os pedaços. 35 por cento é 30 mais 5. Então 72 mais 12 dá 84."
+     ],
+     "falaResposta": "Foram 84 metros. Confira: 35 por cento é um pouco mais que 1 terço, e 1 terço de 240 é 80. Faz sentido."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Quanto é 12,5% de 640?",
+     "alternativas": [
+      "64",
+      "76,8",
+      "80",
+      "160"
+     ],
+     "correta": 2,
+     "explicacao": "12,5% é 1/8: 640 ÷ 8 = 80. Outro caminho: 10% = 64 e 2,5% = 16 (um quarto de 64); soma 80. Quem marca 64 parou nos 10%; 76,8 é 12% (esqueceu o meio por cento); 160 é 25% (dividiu por 4).",
+     "fala": "Quanto é 12,5 por cento de 640? Opção A: 64. Opção B: 76,8. Opção C: 80. Opção D: 160.",
+     "falaResposta": "A certa é a C, 80. 12,5 por cento é 1 sobre 8, e 640 dividido por 8 dá 80. Outro caminho: 10 por cento é 64, e 2,5 por cento é 16. Soma 80. Quem marca 64 parou nos 10 por cento. E 160 é 25 por cento: dividiu por 4."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Aumento e desconto: o fator",
+     "html": "<p>Aumentar 15% é ficar com 100% + 15% = <b>115%</b> do valor, e 115% = 1,15. Descontar 15% é ficar com 100% − 15% = 85% = 0,85.</p><div class=\"formula\">aumento de p% → multiplique por (1 + p/100)</div><div class=\"formula\">desconto de p% → multiplique por (1 − p/100)</div><table><thead><tr><th>variação</th><th>fator</th></tr></thead><tbody><tr><td>+15%</td><td>1,15</td></tr><tr><td>+25%</td><td>1,25</td></tr><tr><td>+8%</td><td>1,08</td></tr><tr><td>−15%</td><td>0,85</td></tr><tr><td>−20%</td><td>0,80</td></tr><tr><td>−40%</td><td>0,60</td></tr></tbody></table><div class=\"callout\">Aumento de 8% tem fator <b>1,08</b>, não 1,8. O fator 1,8 seria aumento de 80%.</div><p>Os fatores 1,15, 0,85, 1,25 e 0,6 se repetem nas provas da VUNESP.</p>",
+     "fala": "Quer o jeito mais rápido de aumentar ou descontar? Use o fator. Aumentar 15 por cento é ficar com 100 mais 15, ou seja, 115 por cento do valor. Isso é 1,15. Descontar 15 por cento é ficar com 85 por cento, ou 0,85. No aumento, multiplique por 1 mais a taxa. No desconto, por 1 menos a taxa. Cuidado: aumento de 8 por cento tem fator 1,08, não 1,8. O fator 1,8 seria aumento de 80 por cento. Os fatores 1,15, 0,85, 1,25 e 0,6 se repetem na VUNESP.",
+     "pontos": [
+      "Aumento p% → × (1 + p/100)",
+      "Desconto p% → × (1 − p/100)",
+      "+15% → <b>1,15</b> · −15% → <b>0,85</b>",
+      "+8% → <b>1,08</b>, não 1,8"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 130\"><line x1=\"30\" y1=\"70\" x2=\"290\" y2=\"70\" stroke=\"currentColor\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"78\" stroke=\"currentColor\"/><line x1=\"160\" y1=\"62\" x2=\"160\" y2=\"78\" stroke=\"currentColor\"/><line x1=\"260\" y1=\"62\" x2=\"260\" y2=\"78\" stroke=\"currentColor\"/><text x=\"60\" y=\"45\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">−15%</text><text x=\"160\" y=\"45\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">100%</text><text x=\"260\" y=\"45\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">+15%</text><text x=\"60\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">0,85</text><text x=\"160\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">1</text><text x=\"260\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">1,15</text></svg>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Aplicando o fator de aumento",
+     "enunciado": "O aluguel semanal de uma betoneira era de R$ 400,00 e foi reajustado em 15%. Qual é o novo valor?",
+     "passos": [
+      "Aumento de 15% → fator 1,15. O novo valor é 400 × 1,15: os 400 inteiros mais 15% de 400.",
+      "10% de 400 = <b>40</b> (vírgula uma casa).",
+      "5% de 400 = <b>20</b> (metade de 40).",
+      "Some tudo: 400 + 40 + 20 = <b>460</b>."
+     ],
+     "resposta": "<b>460 reais</b>. Checagem: 400 × 1,15 = 460. Se fosse desconto de 15%, seria 400 − 60 = 340 (fator 0,85).",
+     "fala": "O aluguel semanal de uma betoneira era de 400 reais e foi reajustado em 15 por cento. Qual é o novo valor? Pense: qual é o fator desse aumento?",
+     "falaPassos": [
+      "Aumento de 15 por cento quer dizer fator 1,15. O novo valor é 400 vezes 1,15: os 400 inteiros mais 15 por cento de 400.",
+      "Ache 10 por cento de 400. Ande a vírgula 1 casa: 40.",
+      "5 por cento é metade disso. Metade de 40 é 20.",
+      "Agora some tudo: 400 mais 40 mais 20 dá 460."
+     ],
+     "falaResposta": "O novo valor é 460 reais. Confira: 400 vezes 1,15 dá 460. Se fosse desconto de 15 por cento, seria 400 menos 60, ou 340, com fator 0,85."
+    }
+   ]
+  },
+  {
+   "id": "m03-l2",
+   "titulo": "Fator multiplicativo e valor original (2/2)",
+   "min": 4,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "O caminho de volta: achar o valor original",
+     "html": "<p>A questão de porcentagem mais comum da VUNESP dá o valor <b>depois</b> do aumento ou do desconto e pede o valor de <b>antes</b>.</p><p>Se <code>final = original × fator</code>, então:</p><div class=\"formula\">original = final ÷ fator</div><p>De cabeça, pense em pedaços. Com 15% de desconto, o valor pago é <b>85%</b> do original. Pagou 340?</p><ul><li>85% vale 340</li><li>5% vale 340 ÷ 17 = 20 (85% são 17 pedaços de 5%)</li><li>100% vale 20 × 20 = <b>400</b></li></ul><div class=\"callout\">Erro clássico: somar 15% de 340 (daria 391). Os 15% foram tirados do valor original, que você ainda não conhece.</div>",
+     "fala": "Esta é a questão de porcentagem mais comum da VUNESP. Ela dá o valor depois do aumento ou do desconto e pede o de antes. Se o final é o original vezes o fator, o original é o final dividido pelo fator. De cabeça, pense em pedaços. Desconto de 15 por cento: você pagou 85 por cento. Pagou 340? Então 85 por cento vale 340. São 17 pedaços de 5 por cento, e cada um vale 20. 100 por cento vale 20 vezes 20: 400. O erro clássico é somar 15 por cento de 340, que daria 391.",
+     "pontos": [
+      "original = final <b>÷ fator</b>",
+      "Pagou 340 com −15% → 85% = 340",
+      "5% = 340 ÷ 17 = 20 → 100% = <b>400</b>",
+      "Erro: somar 15% de 340 (daria 391)"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 125\"><rect x=\"10\" y=\"40\" width=\"100\" height=\"50\" fill=\"none\" stroke=\"currentColor\"/><text x=\"60\" y=\"60\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">original</text><text x=\"60\" y=\"80\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">400</text><rect x=\"210\" y=\"40\" width=\"100\" height=\"50\" fill=\"none\" stroke=\"currentColor\"/><text x=\"260\" y=\"60\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">final</text><text x=\"260\" y=\"80\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">340</text><line x1=\"115\" y1=\"50\" x2=\"205\" y2=\"50\" stroke=\"currentColor\"/><polygon points=\"205,50 198,46 198,54\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"160\" y=\"35\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">−15%</text><line x1=\"205\" y1=\"80\" x2=\"115\" y2=\"80\" stroke=\"currentColor\"/><polygon points=\"115,80 122,76 122,84\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"160\" y=\"110\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">÷ fator</text></svg>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Voltando de um desconto",
+     "enunciado": "Com 20% de desconto à vista, uma furadeira saiu por R$ 360,00. De quantos reais foi o desconto?",
+     "passos": [
+      "Desconto de 20% → quem compra paga 100% − 20% = <b>80%</b> do preço original. Então 80% vale 360.",
+      "Ache 10%: se 80% vale 360, 10% vale 360 ÷ 8 = <b>45</b>.",
+      "Ache 100%: 10 × 45 = <b>450</b>. Esse era o preço original.",
+      "A pergunta é o desconto, não o preço: 450 − 360 = <b>90</b> (ou 20% de 450 = 2 × 45)."
+     ],
+     "resposta": "<b>90 reais</b>. Checagem de ida: 20% de 450 = 90; 450 − 90 = 360. Quem calcula 20% de 360 acha 72, valor errado que costuma estar entre as alternativas.",
+     "fala": "Com 20 por cento de desconto à vista, uma furadeira saiu por 360 reais. De quantos reais foi o desconto? Pense: 360 é quanto por cento do preço original?",
+     "falaPassos": [
+      "Desconto de 20 por cento: quem compra paga 80 por cento do preço original. Então 80 por cento vale 360.",
+      "Se 80 por cento vale 360, 10 por cento vale 360 dividido por 8. Dá 45.",
+      "100 por cento é 10 vezes 45: 450. Esse era o preço original.",
+      "Mas a pergunta é o desconto, não o preço. 450 menos 360 dá 90. Ou 20 por cento de 450, que é 2 vezes 45."
+     ],
+     "falaResposta": "O desconto foi de 90 reais. Confira na ida: 450 menos 90 dá 360. Quem calcula 20 por cento de 360 acha 72, valor errado que costuma estar nas alternativas."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra: a base errada",
+     "html": "<p>Nas provas analisadas, a pegadinha número 1 de porcentagem é aplicar o percentual sobre o <b>valor final</b>.</p><ul><li>Enunciado: \"com desconto de 15%, pagou X\". Armadilha nas alternativas: \"15% de X\" como valor do desconto.</li><li>Enunciado: \"após aumento de 15%, passou a X\". Armadilha: X × 0,85.</li></ul><p><b>Regra:</b> \"após\", \"já com\" e \"passou a\" avisam que o número dado é o final. O valor final se <b>divide</b> pelo fator; só o valor original se multiplica.</p><p><b>Checagem de 5 segundos:</b> pegue sua resposta, aplique nela o aumento ou o desconto e veja se chega ao número do enunciado.</p>",
+     "fala": "Qual é a pegadinha número 1 de porcentagem na VUNESP? Aplicar o percentual sobre o valor final. Se o enunciado diz: com desconto de 15 por cento, pagou X, a armadilha é dar 15 por cento de X como desconto. Se diz: após aumento de 15 por cento, passou a X, a armadilha é X vezes 0,85. Palavras como após, já com e passou a avisam que o número é o final. O valor final se divide pelo fator. Só o original se multiplica. E confira em 5 segundos: aplique o percentual na sua resposta e veja se chega ao enunciado.",
+     "pontos": [
+      "\"após\", \"já com\", \"passou a\" → valor <b>final</b>",
+      "Final <b>÷ fator</b>; só o original se multiplica",
+      "Armadilha: 15% de X, ou X × 0,85",
+      "Checagem de 5 segundos: refaça a ida"
+     ]
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Voltando de um aumento",
+     "enunciado": "Após um reajuste de 25%, o valor mensal de um contrato de manutenção passou a ser de R$ 3.000,00. Qual era o valor antes do reajuste?",
+     "passos": [
+      "Aumento de 25% → o valor novo é 100% + 25% = <b>125%</b> do antigo. Então 125% vale 3.000.",
+      "Ache 25%: 125% são 5 pedaços de 25%. 3.000 ÷ 5 = <b>600</b>.",
+      "Ache 100%: são 4 pedaços de 25%. 4 × 600 = <b>2.400</b>.",
+      "Confira pela ida: 25% de 2.400 = 600; 2.400 + 600 = 3.000. Fechou."
+     ],
+     "resposta": "<b>2.400 reais</b>. Atalho: dividir por 1,25 é o mesmo que multiplicar por 0,8. O erro típico é tirar 25% de 3.000 (750) e responder 2.250.",
+     "fala": "Após um reajuste de 25 por cento, um contrato de manutenção passou a custar 3.000 reais por mês. Qual era o valor antes do reajuste? Pense: 3.000 é quantos por cento do valor antigo?",
+     "falaPassos": [
+      "Aumento de 25 por cento: o valor novo é 125 por cento do antigo. Então 125 por cento vale 3.000.",
+      "125 por cento são 5 pedaços de 25 por cento. 3.000 dividido por 5 dá 600. Cada pedaço vale 600.",
+      "100 por cento são 4 pedaços de 25 por cento. 4 vezes 600 dá 2.400.",
+      "Confira pela ida: 25 por cento de 2.400 é 600. E 2.400 mais 600 dá 3.000. Fechou."
+     ],
+     "falaResposta": "Era 2.400 reais. Atalho: dividir por 1,25 é o mesmo que multiplicar por 0,8. O erro típico é tirar 25 por cento de 3.000, que é 750, e responder 2.250."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Após um aumento de 15%, uma peça passou a custar 230 reais. Quanto ela custava antes do aumento?",
+     "alternativas": [
+      "195,50 reais",
+      "200 reais",
+      "215 reais",
+      "264,50 reais"
+     ],
+     "correta": 1,
+     "explicacao": "115% vale 230; então 1% vale 2 e 100% vale 200. Conferindo: 200 + 15% de 200 = 230. O valor 195,50 é 230 × 0,85 (percentual aplicado sobre o valor final); 215 é 230 − 15 (tratou 15% como 15 reais); 264,50 é 230 × 1,15 (aumentou de novo em vez de voltar).",
+     "fala": "Após um aumento de 15 por cento, uma peça passou a custar 230 reais. Quanto ela custava antes? Opção A: 195,50 reais. Opção B: 200 reais. Opção C: 215 reais. Opção D: 264,50 reais.",
+     "falaResposta": "A certa é a B, 200 reais. 115 por cento vale 230, então 1 por cento vale 2 e 100 por cento vale 200. Confira: 200 mais 15 por cento dá 230. A armadilha é a A, 195,50: é 230 vezes 0,85, o percentual aplicado sobre o valor final."
+    },
+    {
+     "t": "dica",
+     "titulo": "Releia a última linha",
+     "html": "<p>A VUNESP muitas vezes não pergunta o número que você acha primeiro. Em problema de desconto ou aumento há três números possíveis, e os três costumam estar nas alternativas:</p><ul><li>o <b>valor original</b>;</li><li>o <b>valor final</b>;</li><li>a <b>diferença</b> em reais (o desconto ou o aumento).</li></ul><p>Antes de marcar, releia a última linha: \"o valor do desconto foi\", \"o preço sem desconto era\", \"pagou a mais\".</p><div class=\"callout\">Desconfie quando o primeiro número que você calculou já aparece entre as alternativas. Pode ser só o valor intermediário.</div>",
+     "fala": "Você achou um número e ele está nas alternativas. Pronto? Calma. Em problema de desconto ou aumento existem 3 números possíveis: o valor original, o valor final e a diferença em reais, que é o desconto ou o aumento. E os 3 costumam estar nas alternativas. Antes de marcar, releia a última linha. O valor do desconto foi? O preço sem desconto era? Pagou a mais? Desconfie quando o primeiro número que você calculou já aparece nas alternativas. Pode ser só o valor intermediário.",
+     "pontos": [
+      "Três candidatos: <b>original</b>, <b>final</b>, <b>diferença</b>",
+      "Releia a <b>última linha</b> antes de marcar",
+      "Primeiro número achado está lá? <b>Desconfie</b>"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m03-l3",
+   "titulo": "Sucessivos, variação e troca de base (1/2)",
+   "min": 3,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Aumentos e descontos em sequência",
+     "html": "<p>Quando há duas variações seguidas, a segunda incide sobre o valor <b>já alterado</b> pela primeira. Por isso os percentuais <b>não se somam</b>.</p><div class=\"formula\">multiplique os fatores</div><p>Aumento de 10% e depois de 20%:</p><ul><li>fatores: 1,10 e 1,20</li><li>1,10 × 1,20 = 1,32</li><li>aumento total de <b>32%</b>, não de 30%</li></ul><p>Com 100 reais: 100 → 110 → 132. Os 2 a mais vêm dos 20% aplicados sobre os 10 reais do primeiro aumento.</p><p>A ordem não muda o resultado: 1,10 × 1,20 = 1,20 × 1,10.</p>",
+     "fala": "Aumento de 10 por cento e depois de 20 por cento. Deu 30 por cento? Não. A segunda variação incide sobre o valor já alterado. Por isso os percentuais não se somam: você multiplica os fatores. 1,10 vezes 1,20 dá 1,32. Aumento total de 32 por cento. Com 100 reais: vai a 110 e depois a 132. Os 2 a mais vêm dos 20 por cento aplicados sobre os 10 reais do primeiro aumento. E a ordem não muda nada: 1,10 vezes 1,20 é o mesmo que 1,20 vezes 1,10.",
+     "pontos": [
+      "Sucessivos: <b>multiplique os fatores</b>",
+      "1,10 × 1,20 = <b>1,32</b> → +32%, não 30%",
+      "100 → 110 → 132",
+      "A ordem não muda o resultado"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 135\"><rect x=\"30\" y=\"65\" width=\"60\" height=\"60\" fill=\"none\" stroke=\"currentColor\"/><text x=\"60\" y=\"58\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">100</text><rect x=\"130\" y=\"59\" width=\"60\" height=\"66\" fill=\"none\" stroke=\"currentColor\"/><text x=\"160\" y=\"52\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">110</text><rect x=\"230\" y=\"46\" width=\"60\" height=\"79\" fill=\"none\" stroke=\"currentColor\"/><text x=\"260\" y=\"39\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">132</text><text x=\"110\" y=\"25\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+10%</text><text x=\"205\" y=\"20\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+20%</text></svg>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Sobe 20%, cai 20%",
+     "enunciado": "O preço de um material subiu 20% em janeiro e caiu 20% em fevereiro. Em relação ao preço inicial, o que aconteceu com o preço?",
+     "passos": [
+      "O enunciado não dá valor. Suponha preço inicial de <b>100</b>.",
+      "Janeiro, +20%: 100 × 1,20 = <b>120</b>.",
+      "Fevereiro, −20%: agora os 20% são de 120, não de 100. 20% de 120 = 24; 120 − 24 = <b>96</b>.",
+      "Compare com o início: de 100 para 96 → queda de <b>4%</b>."
+     ],
+     "resposta": "<b>Queda de 4%</b> (fator 1,20 × 0,80 = 0,96). Subir e descer o mesmo percentual não devolve o valor inicial: a queda incide sobre uma base maior.",
+     "fala": "O preço de um material subiu 20 por cento em janeiro e caiu 20 por cento em fevereiro. Comparado ao preço inicial, o que aconteceu? Pense: voltou ao mesmo valor?",
+     "falaPassos": [
+      "O enunciado não dá valor. Então suponha um preço inicial de 100.",
+      "Em janeiro, sobe 20 por cento: 100 vezes 1,20 dá 120.",
+      "Em fevereiro, cai 20 por cento. Mas agora os 20 por cento são de 120, não de 100. 20 por cento de 120 é 24. 120 menos 24 dá 96.",
+      "Compare com o início: de 100 para 96. Queda de 4 por cento."
+     ],
+     "falaResposta": "Queda de 4 por cento. Fator: 1,20 vezes 0,80 dá 0,96. Subir e descer o mesmo percentual não devolve o valor inicial, porque a queda incide sobre uma base maior."
+    },
+    {
+     "t": "dica",
+     "titulo": "Sem valor no enunciado? Use 100",
+     "html": "<p>Em questão de percentual sem nenhum valor em reais, invente o valor inicial <b>100</b>. O número final já é o percentual do valor inicial, e a distância até 100 é a variação: terminou em 96, queda de 4%; terminou em 132, aumento de 32%.</p><p>A VUNESP às vezes escreve a resposta com letra. Se o preço inicial é P e o fator total é 0,96, a alternativa certa aparece como <b>\"0,96 P\"</b>.</p><div class=\"callout\">A soma dos percentuais costuma estar entre as alternativas. Exemplo: +30% seguido de −50%. Somando, daria −20% (\"0,80 P\"). O certo é 1,30 × 0,50 = 0,65, isto é, <b>\"0,65 P\"</b>: queda de 35%.</div>",
+     "fala": "Questão de percentual sem nenhum valor em reais? Invente o valor inicial 100. O número final já é o percentual do inicial. Terminou em 96: queda de 4 por cento. Terminou em 132: aumento de 32 por cento. A VUNESP às vezes escreve a resposta com letra: fator total 0,96 vira 0,96 P. E atenção: a soma dos percentuais costuma estar nas alternativas. Aumento de 30 por cento e depois queda de 50 por cento. Somando, daria 0,80 P. O certo é 1,30 vezes 0,50, que dá 0,65 P. Queda de 35 por cento.",
+     "pontos": [
+      "Sem valor? Comece com <b>100</b>",
+      "Terminou em 96 → −4% · em 132 → +32%",
+      "+30% e −50%: 1,30 × 0,50 = <b>0,65 P</b>",
+      "Armadilha: somar os percentuais → 0,80 P"
+     ]
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Dois descontos seguidos",
+     "enunciado": "Uma loja de ferramentas dá 20% de desconto sobre a etiqueta e, para pagamento em dinheiro, mais 10% sobre o valor já descontado. Para uma etiqueta de R$ 500,00, qual é o preço final e a que desconto único isso equivale?",
+     "passos": [
+      "Primeiro desconto, 20%: fator 0,80. 500 × 0,80 = <b>400</b>.",
+      "Segundo desconto, 10% sobre os 400: 400 − 40 = <b>360</b>.",
+      "Desconto total em reais: 500 − 360 = <b>140</b>.",
+      "Em percentual da etiqueta: 140 ÷ 500 = 28 ÷ 100 = <b>28%</b>."
+     ],
+     "resposta": "<b>360 reais</b>, desconto único de <b>28%</b> (0,80 × 0,90 = 0,72). Não é 30%: o segundo desconto incidiu sobre 400, não sobre 500.",
+     "fala": "Uma loja dá 20 por cento de desconto na etiqueta e, em dinheiro, mais 10 por cento sobre o valor já descontado. Para uma etiqueta de 500 reais, qual é o preço final, e a que desconto único isso equivale? Pense: o segundo desconto incide sobre quanto?",
+     "falaPassos": [
+      "Primeiro desconto, 20 por cento: fator 0,80. 500 vezes 0,80 dá 400.",
+      "Segundo desconto, 10 por cento sobre os 400, não sobre 500. 400 menos 40 dá 360.",
+      "Agora o desconto total em reais: 500 menos 360 dá 140.",
+      "Em percentual da etiqueta: 140 dividido por 500 é o mesmo que 28 sobre 100. Desconto de 28 por cento."
+     ],
+     "falaResposta": "Preço final de 360 reais, com desconto único de 28 por cento. Fator: 0,80 vezes 0,90 dá 0,72. Não é 30 por cento, porque o segundo desconto incidiu sobre 400."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um preço teve aumento de 40% e, em seguida, desconto de 25%. Em relação ao preço inicial, houve:",
+     "alternativas": [
+      "redução de 5%",
+      "aumento de 5%",
+      "aumento de 15%",
+      "aumento de 65%"
+     ],
+     "correta": 1,
+     "explicacao": "Com 100: sobe 40% → 140; 25% de 140 = 35; 140 − 35 = 105. Aumento de 5% (1,40 × 0,75 = 1,05). Quem faz 40 − 25 marca 15%; quem soma os dois percentuais marca 65%; redução de 5% é o sinal trocado.",
+     "fala": "Um preço teve aumento de 40 por cento e, em seguida, desconto de 25 por cento. Em relação ao preço inicial, houve: Opção A: redução de 5 por cento. Opção B: aumento de 5 por cento. Opção C: aumento de 15 por cento. Opção D: aumento de 65 por cento.",
+     "falaResposta": "A certa é a B, aumento de 5 por cento. Com 100: sobe 40 por cento e vai a 140. 25 por cento de 140 é 35. 140 menos 35 dá 105. A tentadora é a C, 15 por cento: quem faz 40 menos 25 cai nela."
+    }
+   ]
+  },
+  {
+   "id": "m03-l4",
+   "titulo": "Sucessivos, variação e troca de base (2/2)",
+   "min": 4,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Porcentagem de porcentagem",
+     "html": "<p>\"De\" continua sendo <b>vezes</b>, mesmo entre dois percentuais.</p><div class=\"formula\">20% de 30% = 0,20 × 0,30 = 0,06 = 6%</div><p>Atalho: multiplique os números e divida por 100. 20 × 30 = 600 → <b>6%</b>.</p><p>Aparece assim: \"40% dos servidores são da Secretaria de Obras e, destes, 25% são engenheiros\". Os engenheiros de Obras são 25% de 40% = <b>10% do total</b>.</p><div class=\"callout\">A palavra <b>\"destes\"</b> (ou \"dos quais\", \"desse grupo\") muda a base: o segundo percentual é sobre o subgrupo, não sobre o total.</div>",
+     "fala": "Quanto é 20 por cento de 30 por cento? A palavra de continua sendo vezes. 0,20 vezes 0,30 dá 0,06, ou seja, 6 por cento. Atalho: multiplique os números e divida por 100. 20 vezes 30 dá 600, que vira 6 por cento. Na prova aparece assim: 40 por cento dos servidores são da Secretaria de Obras e, destes, 25 por cento são engenheiros. Os engenheiros de Obras são 25 por cento de 40 por cento: 10 por cento do total. Repare na palavra destes. Ela muda a base para o subgrupo.",
+     "pontos": [
+      "20% de 30% = <b>6%</b>",
+      "Atalho: 20 × 30 = 600 → ÷ 100",
+      "\"destes\" = nova base (o <b>subgrupo</b>)",
+      "25% de 40% = <b>10% do total</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 140\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"130\" fill=\"none\" stroke=\"currentColor\"/><text x=\"20\" y=\"25\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">total</text><rect x=\"20\" y=\"35\" width=\"180\" height=\"90\" fill=\"none\" stroke=\"currentColor\"/><text x=\"30\" y=\"55\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">Obras: 40%</text><rect x=\"35\" y=\"70\" width=\"110\" height=\"45\" fill=\"none\" stroke=\"currentColor\"/><text x=\"90\" y=\"97\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">25% destes</text><text x=\"215\" y=\"85\" font-size=\"15\" text-anchor=\"start\" fill=\"currentColor\">= 10%</text><text x=\"215\" y=\"105\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">do total</text></svg>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Variação percentual",
+     "html": "<p>Para saber de quantos por cento algo subiu ou caiu:</p><div class=\"formula\">variação = (novo − antigo) ÷ antigo</div><p>A base é sempre o valor <b>antigo</b>, o de partida.</p><ul><li>De 80 para 100: subiu 20; 20 ÷ 80 = 1/4 → <b>+25%</b></li><li>De 100 para 80: caiu 20; 20 ÷ 100 → <b>−20%</b></li></ul><p>A mesma diferença de 20 dá percentuais diferentes porque a base mudou.</p><div class=\"callout\">Erro que vira alternativa: dividir a diferença pelo valor <b>novo</b>.</div>",
+     "fala": "Subiu de 80 para 100. Quantos por cento? Faça a diferença e divida pelo valor antigo, o de partida. Subiu 20, e 20 dividido por 80 é 1 sobre 4: mais 25 por cento. Agora o contrário: de 100 para 80. Caiu 20, e 20 dividido por 100 dá menos 20 por cento. A mesma diferença de 20 deu percentuais diferentes, porque a base mudou. O erro que vira alternativa é dividir pelo valor novo. Fique com isto: a base é sempre o antigo.",
+     "pontos": [
+      "variação = (novo − antigo) ÷ <b>antigo</b>",
+      "80 → 100: <b>+25%</b>",
+      "100 → 80: <b>−20%</b>",
+      "Erro: dividir pelo valor <b>novo</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 125\"><text x=\"30\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">80</text><line x1=\"55\" y1=\"40\" x2=\"120\" y2=\"40\" stroke=\"currentColor\"/><polygon points=\"120,40 113,36 113,44\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"145\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">100</text><text x=\"185\" y=\"45\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">÷ 80 → +25%</text><text x=\"30\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">100</text><line x1=\"55\" y1=\"95\" x2=\"120\" y2=\"95\" stroke=\"currentColor\"/><polygon points=\"120,95 113,91 113,99\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"145\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">80</text><text x=\"185\" y=\"100\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">÷ 100 → −20%</text></svg>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Taxa que muda de um ano para o outro",
+     "enunciado": "Em certo município, a parcela das obras entregues com atraso passou de 8% para 10% de um ano para o outro. De quantos por cento foi o aumento dessa taxa?",
+     "passos": [
+      "Diferença entre as taxas: 10 − 8 = 2. Isso se chama <b>2 pontos percentuais</b> (2 p.p.), e não \"2%\".",
+      "A pergunta quer o aumento em por cento. Use variação = diferença ÷ valor antigo.",
+      "2 ÷ 8 = 1/4 = <b>25%</b>."
+     ],
+     "resposta": "<b>Aumento de 25%</b> (ou de 2 pontos percentuais). Quem divide pela taxa nova faz 2 ÷ 10 = 20%, erro que a VUNESP já colocou em alternativa.",
+     "fala": "Num município, a parcela de obras entregues com atraso passou de 8 por cento para 10 por cento de um ano para o outro. De quantos por cento foi o aumento dessa taxa? Pense: a pergunta quer diferença simples ou variação?",
+     "falaPassos": [
+      "Diferença entre as taxas: 10 menos 8 dá 2. Isso se chama 2 pontos percentuais. Não é 2 por cento.",
+      "A pergunta quer o aumento em por cento. Então use a variação: a diferença dividida pelo valor antigo.",
+      "2 dividido por 8 é 1 sobre 4. Aumento de 25 por cento."
+     ],
+     "falaResposta": "Aumento de 25 por cento, ou de 2 pontos percentuais. Quem divide pela taxa nova faz 2 dividido por 10 e acha 20 por cento. Esse é o erro."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Pontos percentuais × por cento",
+     "html": "<p><b>Ponto percentual (p.p.)</b> é a diferença simples entre duas porcentagens: uma subtração.</p><p><b>Variação percentual</b> é essa diferença dividida pela taxa antiga.</p><table><thead><tr><th>taxa</th><th>em p.p.</th><th>em %</th></tr></thead><tbody><tr><td>de 5% para 10%</td><td>+5 p.p.</td><td>+100%</td></tr><tr><td>de 20% para 25%</td><td>+5 p.p.</td><td>+25%</td></tr><tr><td>de 50% para 40%</td><td>−10 p.p.</td><td>−20%</td></tr></tbody></table><p>Na prova, veja o que a última linha pede: \"quantos pontos percentuais\" (só subtraia) ou \"de quantos por cento foi o aumento\" (subtraia e divida pela taxa antiga).</p>",
+     "fala": "Ponto percentual e por cento não são a mesma coisa. Ponto percentual é a diferença simples entre 2 taxas: uma subtração. Variação percentual é essa diferença dividida pela taxa antiga. Veja: de 5 para 10 por cento são 5 pontos, mas um aumento de 100 por cento. De 20 para 25 por cento também são 5 pontos, mas só 25 por cento de aumento. Na prova, leia a última linha. Quantos pontos percentuais? Só subtraia. De quantos por cento foi o aumento? Subtraia e divida pela taxa antiga.",
+     "pontos": [
+      "p.p. = <b>subtração</b> entre taxas",
+      "variação % = diferença <b>÷ taxa antiga</b>",
+      "5% → 10%: +5 p.p. = <b>+100%</b>",
+      "20% → 25%: +5 p.p. = <b>+25%</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"40\" y=\"85\" width=\"60\" height=\"40\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"140\" y=\"45\" width=\"60\" height=\"80\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"70\" y=\"142\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">5%</text><text x=\"170\" y=\"142\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">10%</text><line x1=\"100\" y1=\"85\" x2=\"210\" y2=\"85\" stroke=\"currentColor\"/><line x1=\"210\" y1=\"45\" x2=\"210\" y2=\"85\" stroke=\"currentColor\"/><line x1=\"204\" y1=\"45\" x2=\"210\" y2=\"45\" stroke=\"currentColor\"/><text x=\"218\" y=\"62\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">+5 p.p.</text><text x=\"218\" y=\"80\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">+100%</text></svg>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Troca de base: a volta não é igual à ida",
+     "html": "<p>\"A é 25% maior que B\" <b>não</b> significa \"B é 25% menor que A\". A base mudou.</p><p>Se B = 100, então A = 125. Olhando a partir de A: a diferença é 25 e a base agora é 125 → 25 ÷ 125 = <b>20%</b>.</p><table><thead><tr><th>ida</th><th>volta</th></tr></thead><tbody><tr><td>+25%</td><td>−20%</td></tr><tr><td>+100%</td><td>−50%</td></tr><tr><td>−20%</td><td>+25%</td></tr><tr><td>−50%</td><td>+100%</td></tr></tbody></table><p>Mesma ideia para \"A é x% de B\": se A é 80% de B, então B é 100 ÷ 80 = 1,25 = <b>125% de A</b>.</p>",
+     "fala": "Se A é 25 por cento maior que B, então B é 25 por cento menor que A? Não. A base mudou. Faça B igual a 100. Então A é 125. Olhando a partir de A, a diferença é 25 e a base é 125. 25 sobre 125 dá 20 por cento. Guarde os pares: mais 25 volta com menos 20. Mais 100 volta com menos 50. Vale também para A é tantos por cento de B. Se A é 80 por cento de B, B é 100 dividido por 80, ou 1,25. Ou seja, 125 por cento de A.",
+     "pontos": [
+      "Ida <b>+25%</b> → volta <b>−20%</b>",
+      "Ida <b>+100%</b> → volta <b>−50%</b>",
+      "A é 80% de B → B é <b>125%</b> de A"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 125\"><rect x=\"10\" y=\"40\" width=\"90\" height=\"50\" fill=\"none\" stroke=\"currentColor\"/><text x=\"55\" y=\"60\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">B</text><text x=\"55\" y=\"80\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">100</text><rect x=\"220\" y=\"40\" width=\"90\" height=\"50\" fill=\"none\" stroke=\"currentColor\"/><text x=\"265\" y=\"60\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">A</text><text x=\"265\" y=\"80\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">125</text><line x1=\"105\" y1=\"50\" x2=\"215\" y2=\"50\" stroke=\"currentColor\"/><polygon points=\"215,50 208,46 208,54\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"160\" y=\"35\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">+25%</text><line x1=\"215\" y1=\"80\" x2=\"105\" y2=\"80\" stroke=\"currentColor\"/><polygon points=\"105,80 112,76 112,84\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"160\" y=\"110\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">−20%</text></svg>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "B é quantos por cento de A?",
+     "enunciado": "O consumo de água de um canteiro de obras em março foi igual a 40% do consumo de abril. O consumo de abril corresponde a quantos por cento do consumo de março?",
+     "passos": [
+      "Sem valores? Suponha abril = <b>100</b>.",
+      "Março é 40% de abril: março = <b>40</b>.",
+      "Agora a base é março. Abril ÷ março = 100 ÷ 40 = <b>2,5</b>.",
+      "Passe para percentual: 2,5 = <b>250%</b>."
+     ],
+     "resposta": "<b>250%</b>. Abril é duas vezes e meia março (150% a mais). Erros típicos: responder 60% (100 − 40) ou 160%.",
+     "fala": "Em março, o consumo de água de um canteiro foi 40 por cento do consumo de abril. O consumo de abril é quantos por cento do de março? Pense: qual é a base agora?",
+     "falaPassos": [
+      "O enunciado não dá valores? Então suponha que abril é igual a 100.",
+      "Março é 40 por cento de abril. Então março é 40.",
+      "Agora a base é março. Abril dividido por março: 100 dividido por 40 dá 2,5.",
+      "Por fim, passe para percentual: 2,5 é o mesmo que 250 por cento."
+     ],
+     "falaResposta": "Abril é 250 por cento de março: 2 vezes e meia. Os erros típicos são 60 por cento, que é 100 menos 40, ou 160 por cento."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma taxa caiu de 25% para 20%. É correto afirmar que ela caiu:",
+     "alternativas": [
+      "5 pontos percentuais, o que corresponde a uma queda de 20%",
+      "5 pontos percentuais, o que corresponde a uma queda de 25%",
+      "5%, o que é o mesmo que 5 pontos percentuais",
+      "20 pontos percentuais"
+     ],
+     "correta": 0,
+     "explicacao": "25 − 20 = 5 pontos percentuais. Em por cento: 5 ÷ 25 (taxa antiga) = 1/5 = 20%. A opção com 25% dividiu pela taxa nova (5 ÷ 20). Dizer \"caiu 5%\" confunde ponto percentual com variação percentual: uma queda de 5% levaria a taxa de 25% para 23,75%.",
+     "fala": "Uma taxa caiu de 25 por cento para 20 por cento. É correto afirmar que ela caiu: Opção A: 5 pontos percentuais, o que corresponde a uma queda de 20 por cento. Opção B: 5 pontos percentuais, o que corresponde a uma queda de 25 por cento. Opção C: 5 por cento, o mesmo que 5 pontos percentuais. Opção D: 20 pontos percentuais.",
+     "falaResposta": "A certa é a A. 25 menos 20 dá 5 pontos percentuais. Em por cento: 5 dividido por 25, a taxa antiga, dá 1 sobre 5, ou 20 por cento. A opção B dividiu pela taxa nova, 5 dividido por 20. E dizer caiu 5 por cento confunde ponto percentual com variação percentual."
+    }
+   ]
+  },
+  {
+   "id": "m03-l5",
+   "titulo": "Partes, grupos, lucro e parcelas (1/2)",
+   "min": 4,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Parte sobre o todo",
+     "html": "<p>\"A é quantos por cento de B?\" → divida <b>A por B</b>. Quem vem depois do \"de\" vai embaixo.</p><div class=\"formula\">percentual = parte ÷ todo</div><p>Exemplo: 40 kg de cal em 250 kg de argamassa seca. 40/250: multiplique em cima e embaixo por 4 → 160/1.000 = <b>16%</b>.</p><p>Truque: leve o denominador a 100 ou 1.000 (×2, ×4, ×5) ou simplifique a fração.</p><p><b>Caminho inverso</b> (achar o todo): se 5% de um valor é 12, então 10% é 24 e 100% é <b>240</b>.</p>",
+     "fala": "A é quantos por cento de B? Divida A por B. Quem vem depois do de vai embaixo. Exemplo: 40 quilogramas de cal em 250 quilogramas de argamassa seca. Fica 40 sobre 250. Multiplique em cima e embaixo por 4: 160 sobre 1.000. Isso é 16 por cento. O truque é levar o denominador a 100 ou 1.000, ou simplificar a fração. E o caminho inverso, para achar o todo: se 5 por cento de um valor é 12, então 10 por cento é 24, e 100 por cento é 240.",
+     "pontos": [
+      "percentual = <b>parte ÷ todo</b>",
+      "Quem vem depois do \"de\" vai <b>embaixo</b>",
+      "40/250 = 160/1.000 = <b>16%</b>",
+      "5% = 12 → 10% = 24 → 100% = <b>240</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 110\"><text x=\"80\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">parte</text><line x1=\"30\" y1=\"58\" x2=\"130\" y2=\"58\" stroke=\"currentColor\"/><text x=\"80\" y=\"82\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">todo</text><text x=\"220\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">40</text><line x1=\"190\" y1=\"58\" x2=\"250\" y2=\"58\" stroke=\"currentColor\"/><text x=\"220\" y=\"82\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">250</text><text x=\"258\" y=\"63\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">= 16%</text></svg>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Mesma base soma; bases diferentes, não",
+     "html": "<p>Percentuais do <b>mesmo total</b> podem ser somados e subtraídos direto.</p><ul><li>50% fizeram o curso A e 20% do total fizeram A e B → só A: 50% − 20% = <b>30%</b>.</li><li>30% foram reprovados → aprovados: 100% − 30% = <b>70%</b>.</li></ul><p>Percentuais de <b>totais diferentes</b> não se somam e não dizem qual <b>quantidade</b> é maior. Dá para comparar só as taxas (30% é uma fatia maior que 20%).</p><div class=\"callout\">Tabela só com percentuais: \"segunda, 20% dos atendimentos foram reclamações; terça, 30%\". Sem o total de atendimentos de cada dia, não dá para dizer em qual dia houve mais reclamações.</div>",
+     "fala": "Quando dá para somar percentuais? Só quando eles são do mesmo total. 50 por cento fizeram o curso A, e 20 por cento do total fizeram A e B. Só A: 50 menos 20, ou 30 por cento. 30 por cento reprovados? Aprovados são 70 por cento. Já percentuais de totais diferentes não se somam e não dizem qual quantidade é maior. Segunda, 20 por cento dos atendimentos foram reclamações. Terça, 30 por cento. Sem o total de cada dia, não dá para saber em qual dia houve mais reclamações.",
+     "pontos": [
+      "Mesmo total: <b>soma e subtrai</b> direto",
+      "Só A: 50% − 20% = <b>30%</b>",
+      "Totais diferentes: <b>não soma</b>",
+      "20% na segunda, 30% na terça: sem total, não compara"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 140\"><rect x=\"20\" y=\"30\" width=\"160\" height=\"40\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"20\" y=\"30\" width=\"32\" height=\"40\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"195\" y=\"55\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">segunda: 20%</text><rect x=\"20\" y=\"90\" width=\"80\" height=\"40\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"20\" y=\"90\" width=\"24\" height=\"40\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"115\" y=\"115\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">terça: 30%</text></svg>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Diferença de percentuais do mesmo total",
+     "enunciado": "Dos 360 servidores de uma prefeitura, 45% fizeram o curso de segurança do trabalho, e 20% do total fizeram esse curso e também o de primeiros socorros. Quantos servidores fizeram o curso de segurança do trabalho, mas não o de primeiros socorros?",
+     "passos": [
+      "Os dois percentuais são do mesmo total (360). Pode subtrair direto.",
+      "Só segurança do trabalho = 45% − 20% = <b>25%</b> do total.",
+      "25% é 1/4: 360 ÷ 4 = <b>90</b>."
+     ],
+     "resposta": "<b>90 servidores</b>. Armadilhas que viram alternativa: 20% de 360 = 72 (os que fizeram os dois cursos) e 65% de 360 = 234 (somou em vez de subtrair).",
+     "fala": "Dos 360 servidores de uma prefeitura, 45 por cento fizeram o curso de segurança do trabalho. E 20 por cento do total fizeram esse curso e também o de primeiros socorros. Quantos fizeram só segurança do trabalho? Pense: dá para subtrair os percentuais?",
+     "falaPassos": [
+      "Os 2 percentuais são do mesmo total, 360. Então pode subtrair direto.",
+      "Só segurança do trabalho: 45 menos 20, que dá 25 por cento do total.",
+      "25 por cento é 1 sobre 4. 360 dividido por 4 dá 90."
+     ],
+     "falaResposta": "São 90 servidores. Armadilhas: 72, que é 20 por cento de 360, os que fizeram os 2 cursos. E 234, que é 65 por cento: somou em vez de subtrair."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma tabela informa que, na segunda-feira, 20% dos atendimentos de um posto foram reclamações e que, na terça-feira, 30% foram reclamações. Só com esses dados, é necessariamente verdadeiro que:",
+     "alternativas": [
+      "houve mais reclamações na terça do que na segunda",
+      "nos dois dias juntos, 50% dos atendimentos foram reclamações",
+      "nos dois dias juntos, 25% dos atendimentos foram reclamações",
+      "na terça, a maioria dos atendimentos não foi reclamação"
+     ],
+     "correta": 3,
+     "explicacao": "Na terça, 100% − 30% = 70% dos atendimentos não foram reclamações, qualquer que seja o total. As outras dependem dos totais de cada dia, que a tabela não dá: se a segunda teve 1.000 atendimentos (200 reclamações) e a terça 100 (30 reclamações), houve mais reclamações na segunda e o percentual conjunto seria 230 ÷ 1.100, perto de 21%. Somar (50%) ou tirar a média (25%) de percentuais de totais diferentes é erro.",
+     "fala": "Uma tabela informa que, na segunda, 20 por cento dos atendimentos de um posto foram reclamações e, na terça, 30 por cento. Só com esses dados, o que é necessariamente verdadeiro? Opção A: houve mais reclamações na terça. Opção B: nos 2 dias juntos, 50 por cento foram reclamações. Opção C: nos 2 dias juntos, 25 por cento foram reclamações. Opção D: na terça, a maioria dos atendimentos não foi reclamação.",
+     "falaResposta": "A certa é a D. Na terça, 100 menos 30 dá 70 por cento que não foram reclamações, qualquer que seja o total. As outras dependem do total de cada dia. A tentadora é a A: se a segunda teve 1.000 atendimentos e a terça 100, houve mais reclamações na segunda."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Dois grupos, dois percentuais",
+     "html": "<p>Molde das provas mais recentes: um total dividido em dois grupos, cada um com seu percentual, e o enunciado dá o resultado somado.</p><ol><li>Chame um grupo de <b>x</b>. O outro é <b>total − x</b>.</li><li>Escreva: (percentual 1) · x + (percentual 2) · (total − x) = resultado.</li><li>Resolva e releia a pergunta: ela pode pedir o outro grupo.</li></ol><div class=\"callout\">Nunca tire a média dos dois percentuais. Ela só valeria se os dois grupos tivessem o mesmo tamanho.</div>",
+     "fala": "Este é o molde das provas mais recentes. Um total dividido em 2 grupos, cada um com seu percentual, e o enunciado dá o resultado somado. Como resolver? Chame um grupo de x. O outro é o total menos x. Escreva: o percentual do primeiro vezes x, mais o percentual do segundo vezes o total menos x, é igual ao resultado. Resolva e releia a pergunta, porque ela pode pedir o outro grupo. E nunca tire a média dos 2 percentuais. Ela só valeria se os grupos tivessem o mesmo tamanho.",
+     "pontos": [
+      "Um grupo = <b>x</b>; o outro = <b>total − x</b>",
+      "(% de um)·x + (% do outro)·(total − x) = resultado",
+      "Nunca tire a <b>média</b> dos percentuais",
+      "Releia: pode pedir o <b>outro</b> grupo"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 120\"><line x1=\"10\" y1=\"25\" x2=\"310\" y2=\"25\" stroke=\"currentColor\"/><text x=\"160\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">total</text><rect x=\"10\" y=\"40\" width=\"300\" height=\"40\" fill=\"none\" stroke=\"currentColor\"/><line x1=\"130\" y1=\"40\" x2=\"130\" y2=\"80\" stroke=\"currentColor\"/><text x=\"70\" y=\"65\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">x</text><text x=\"220\" y=\"65\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">total − x</text><text x=\"70\" y=\"105\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">% de um</text><text x=\"220\" y=\"105\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">% do outro</text></svg>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Montando a equação dos dois grupos",
+     "enunciado": "Um curso teve 1.000 inscritos, entre servidores e estudantes. Compareceram 40% dos servidores e 20% dos estudantes, num total de 280 presentes. Quantos servidores se inscreveram?",
+     "passos": [
+      "Servidores inscritos = <b>x</b>. Estudantes inscritos = <b>1.000 − x</b>.",
+      "Presentes: 0,4 · x + 0,2 · (1.000 − x) = 280.",
+      "Abra o parêntese: 0,2 × 1.000 = 200. Fica 0,4x + 200 − 0,2x = 280.",
+      "Junte os x: 0,2x + 200 = 280; então 0,2x = <b>80</b>.",
+      "0,2x = 80 quer dizer que 20% de x vale 80. Então 10% vale 40 e x = <b>400</b>.",
+      "Confira: 40% de 400 = 160; estudantes = 600 e 20% de 600 = 120; 160 + 120 = 280."
+     ],
+     "resposta": "<b>400 servidores</b> (e 600 estudantes). Repare: o comparecimento geral foi 280 ÷ 1.000 = 28%, e não 30%, que seria a média de 40% e 20%.",
+     "fala": "Um curso teve 1.000 inscritos, entre servidores e estudantes. Compareceram 40 por cento dos servidores e 20 por cento dos estudantes: 280 presentes no total. Quantos servidores se inscreveram? Pense: quem você chama de x?",
+     "falaPassos": [
+      "Chame os servidores inscritos de x. Os estudantes inscritos são 1.000 menos x.",
+      "Presentes: 0,4 vezes x, mais 0,2 vezes 1.000 menos x, é igual a 280.",
+      "Abra o parêntese: 0,2 vezes 1.000 dá 200. Fica 0,4 x, mais 200, menos 0,2 x, igual a 280.",
+      "Junte os x: 0,2 x mais 200 é igual a 280. Então 0,2 x é igual a 80.",
+      "0,2 x igual a 80 quer dizer que 20 por cento de x vale 80. Então 10 por cento vale 40, e x é 400.",
+      "Confira: 40 por cento de 400 é 160. Estudantes são 600, e 20 por cento de 600 é 120. 160 mais 120 dá 280."
+     ],
+     "falaResposta": "São 400 servidores e 600 estudantes. Repare: o comparecimento geral foi 28 por cento, e não 30 por cento, que seria a média de 40 e 20."
+    }
+   ]
+  },
+  {
+   "id": "m03-l6",
+   "titulo": "Partes, grupos, lucro e parcelas (2/2)",
+   "min": 4,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Lucro: sobre o custo ou sobre a venda?",
+     "html": "<div class=\"formula\">lucro = preço de venda − custo</div><p>O mesmo lucro em reais dá dois percentuais, conforme a base:</p><ul><li><b>sobre o custo</b>: lucro ÷ custo</li><li><b>sobre a venda</b>: lucro ÷ preço de venda</li></ul><p>Custo 80, venda 100, lucro 20:</p><ul><li>sobre o custo: 20 ÷ 80 = <b>25%</b></li><li>sobre a venda: 20 ÷ 100 = <b>20%</b></li></ul><p>Procure no enunciado \"sobre o custo\" ou \"sobre o preço de venda\": essas palavras dizem quem é o 100%. Com <b>prejuízo</b> é igual: prejuízo = custo − venda, dividido pela base indicada.</p>",
+     "fala": "Lucro é preço de venda menos custo. Mas o mesmo lucro em reais dá 2 percentuais, conforme a base. Custo 80, venda 100, lucro 20. Sobre o custo: 20 dividido por 80, ou 25 por cento. Sobre a venda: 20 dividido por 100, ou 20 por cento. Procure no enunciado as palavras sobre o custo ou sobre o preço de venda. Elas dizem quem é o 100 por cento. Com prejuízo é igual: custo menos venda, dividido pela base indicada.",
+     "pontos": [
+      "lucro = venda − custo",
+      "Sobre o <b>custo</b>: 20 ÷ 80 = <b>25%</b>",
+      "Sobre a <b>venda</b>: 20 ÷ 100 = <b>20%</b>",
+      "O enunciado diz quem é o 100%"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 120\"><line x1=\"20\" y1=\"35\" x2=\"300\" y2=\"35\" stroke=\"currentColor\"/><text x=\"160\" y=\"25\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">venda 100</text><rect x=\"20\" y=\"50\" width=\"224\" height=\"40\" fill=\"none\" stroke=\"currentColor\"/><text x=\"132\" y=\"75\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">custo 80</text><rect x=\"244\" y=\"50\" width=\"56\" height=\"40\" fill=\"none\" stroke=\"currentColor\"/><text x=\"272\" y=\"75\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">20</text><text x=\"272\" y=\"110\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">lucro</text></svg>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Lucro sobre o preço de venda",
+     "enunciado": "Um comerciante comprou um equipamento por R$ 480,00 e quer vendê-lo com lucro de 20% sobre o preço de venda. Por quanto deve vender?",
+     "passos": [
+      "A base (100%) é o <b>preço de venda</b>, que ainda não se conhece.",
+      "Se o lucro é 20% da venda, o custo é o que sobra: 100% − 20% = <b>80%</b> da venda. Então 80% vale 480.",
+      "10% vale 480 ÷ 8 = <b>60</b>.",
+      "100% vale 10 × 60 = <b>600</b>.",
+      "Confira: lucro = 600 − 480 = 120, e 120 ÷ 600 = 20%."
+     ],
+     "resposta": "<b>600 reais</b>. Quem faz 480 × 1,20 = 576 calculou 20% sobre o custo, que é outra pergunta. Sobre o custo, o lucro de 120 seria 120 ÷ 480 = 25%.",
+     "fala": "Um comerciante comprou um equipamento por 480 reais e quer vendê-lo com lucro de 20 por cento sobre o preço de venda. Por quanto deve vender? Pense: quem é o 100 por cento aqui?",
+     "falaPassos": [
+      "A base, os 100 por cento, é o preço de venda. E ele ainda é desconhecido.",
+      "Se o lucro é 20 por cento da venda, o custo é o que sobra: 80 por cento da venda. Então 80 por cento vale 480.",
+      "Então 10 por cento vale 480 dividido por 8, que dá 60.",
+      "E 100 por cento vale 10 vezes 60, que dá 600.",
+      "Confira: o lucro é 600 menos 480, que dá 120. E 120 dividido por 600 dá 20 por cento."
+     ],
+     "falaResposta": "Deve vender por 600 reais. Quem faz 480 vezes 1,20 acha 576: calculou 20 por cento sobre o custo, que é outra pergunta."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Juros simples e parcela com acréscimo",
+     "html": "<p>Nos <b>juros simples</b>, a taxa incide sempre sobre o valor inicial (o capital):</p><div class=\"formula\">J = C · i · t</div><div class=\"formula\">M = C + J</div><p>C é o capital, i a taxa, t o tempo e M o total a pagar. Taxa e tempo na <b>mesma unidade</b> (taxa ao mês → tempo em meses).</p><p>Exemplo: 500 reais a 2% ao mês por 3 meses → 2% de 500 = 10 por mês → J = 30 → M = 530.</p><p>Na VUNESP aparece mais como compra parcelada: entrada + saldo com acréscimo. Com uma parcela só, é um mês de juros sobre o saldo. Com duas ou mais parcelas, o acréscimo de cada mês incide sobre o saldo <b>daquele mês</b>, e não sobre o saldo inicial: volte de trás para a frente, dividindo pelo fator a cada mês.</p><div class=\"callout\">O acréscimo incide só sobre o <b>saldo devedor</b> (preço à vista − entrada), nunca sobre a entrada já paga.</div>",
+     "fala": "Nos juros simples, a taxa incide sempre sobre o capital, o valor inicial. Juros é capital vezes taxa vezes tempo. O total a pagar é capital mais juros. Taxa e tempo na mesma unidade: taxa ao mês, tempo em meses. Exemplo: 500 reais a 2 por cento ao mês, por 3 meses. 2 por cento de 500 dá 10 por mês. Juros de 30, total de 530. Na VUNESP, aparece mais como compra parcelada: entrada mais saldo com acréscimo. Com várias parcelas, volte de trás para a frente, dividindo pelo fator a cada mês. E o acréscimo incide só sobre o saldo devedor, nunca sobre a entrada.",
+     "pontos": [
+      "J = C · i · t   e   M = C + J",
+      "Taxa e tempo na <b>mesma unidade</b>",
+      "500 a 2% ao mês por 3 meses → J = 30",
+      "Acréscimo só no <b>saldo devedor</b>, nunca na entrada"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 125\"><text x=\"130\" y=\"20\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">preço à vista</text><rect x=\"10\" y=\"30\" width=\"100\" height=\"40\" fill=\"none\" stroke=\"currentColor\"/><text x=\"60\" y=\"55\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">entrada</text><rect x=\"110\" y=\"30\" width=\"140\" height=\"40\" fill=\"none\" stroke=\"currentColor\"/><text x=\"180\" y=\"55\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">saldo devedor</text><line x1=\"180\" y1=\"72\" x2=\"180\" y2=\"95\" stroke=\"currentColor\"/><polygon points=\"180,95 176,88 184,88\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"180\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">parcela = saldo + acréscimo</text></svg>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Entrada mais parcela com acréscimo",
+     "enunciado": "Uma máquina foi comprada com entrada de R$ 300,00. O restante foi pago um mês depois, com acréscimo de 10% sobre o saldo devedor, em uma parcela de 550 reais. Qual era o preço à vista da máquina?",
+     "passos": [
+      "A parcela de 550 é o saldo <b>já com</b> o acréscimo: saldo × 1,10 = 550. É problema de volta.",
+      "110% vale 550; então 10% vale 550 ÷ 11 = <b>50</b>.",
+      "100% vale 10 × 50 = <b>500</b>. Esse era o saldo devedor.",
+      "Preço à vista = entrada + saldo = 300 + 500 = <b>800</b>."
+     ],
+     "resposta": "<b>800 reais</b>. Checagem: 800 − 300 = 500; 500 + 10% de 500 = 550. Erros típicos: tirar 10% de 550 (saldo de 495) ou somar 300 + 550 = 850, que é o total pago, não o preço à vista.",
+     "fala": "Uma máquina foi comprada com entrada de 300 reais. O restante foi pago um mês depois, com acréscimo de 10 por cento sobre o saldo devedor, numa parcela de 550 reais. Qual era o preço à vista? Pense: os 550 são o saldo antes ou depois do acréscimo?",
+     "falaPassos": [
+      "A parcela de 550 é o saldo já com o acréscimo: saldo vezes 1,10 dá 550. É problema de volta.",
+      "110 por cento vale 550. Então 10 por cento vale 550 dividido por 11: 50.",
+      "100 por cento vale 10 vezes 50: 500. Esse era o saldo devedor.",
+      "Preço à vista é entrada mais saldo: 300 mais 500 dá 800."
+     ],
+     "falaResposta": "O preço à vista era 800 reais. Confira: 800 menos 300 dá 500, e 500 mais 10 por cento dá 550. Não responda 850: esse é o total pago."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma operadora de cartão cobra do lojista uma taxa de 4% sobre cada venda, limitada a 30 reais por venda. A partir de que valor de venda a taxa atinge esse limite?",
+     "alternativas": [
+      "120 reais",
+      "300 reais",
+      "750 reais",
+      "1.200 reais"
+     ],
+     "correta": 2,
+     "explicacao": "Procura-se o valor do qual 4% é 30. Se 4% vale 30, 1% vale 7,5 e 100% vale 750. Conferindo: 4% de 750 = 30. Os valores 120 e 1.200 vêm de multiplicar 30 por 4 ou por 40 em vez de dividir por 0,04; 300 é só 30 × 10.",
+     "fala": "Uma operadora de cartão cobra do lojista 4 por cento sobre cada venda, limitado a 30 reais por venda. A partir de que valor de venda a taxa atinge esse limite? Opção A: 120 reais. Opção B: 300 reais. Opção C: 750 reais. Opção D: 1.200 reais.",
+     "falaResposta": "A certa é a C, 750 reais. Procure o valor do qual 4 por cento é 30. Se 4 por cento vale 30, 1 por cento vale 7,5, e 100 por cento vale 750. Quem multiplica 30 por 4 ou por 40, em vez de dividir, cai em 120 ou 1.200."
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar",
+     "html": "<ul><li><b>Fator</b>: +p% → ×(1 + p/100); −p% → ×(1 − p/100).</li><li><b>Voltar</b>: valor final ÷ fator. Nunca aplique o percentual sobre o valor final.</li><li><b>Sucessivos</b>: multiplique os fatores; não some percentuais.</li><li><b>Variação</b>: (novo − antigo) ÷ antigo. Diferença entre taxas = pontos percentuais.</li><li><b>Troca de base</b>: +25% volta com −20%; +100% volta com −50%.</li><li><b>Dois grupos</b>: x e total − x, uma equação.</li><li><b>Lucro</b>: veja se a base é o custo ou a venda.</li><li><b>Sem valor no enunciado</b>: suponha 100.</li></ul><div class=\"callout\">Antes de marcar: releia a última linha e refaça a conta no sentido da ida.</div>",
+     "fala": "O que vale decorar deste tópico? Fator: no aumento, multiplique por 1 mais a taxa; no desconto, por 1 menos a taxa. Para voltar, divida o valor final pelo fator. Sucessivos: multiplique os fatores, não some. Variação: diferença dividida pelo antigo. Diferença entre taxas é ponto percentual. Troca de base: mais 25 volta com menos 20; mais 100 volta com menos 50. Grupos: x e total menos x. Lucro: veja se a base é custo ou venda. Sem valor? Suponha 100. E antes de marcar, releia a última linha e refaça a conta na ida.",
+     "pontos": [
+      "Voltar: final <b>÷ fator</b>",
+      "Sucessivos: <b>multiplique</b> os fatores",
+      "+25% volta com −20% · +100% volta com −50%",
+      "Releia a última linha; refaça a ida"
+     ]
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "m03-f1",
+   "frente": "12,5% equivale a que fração?",
+   "verso": "1/8. Para achar 12,5% de um valor, divida por 8. Ex.: 12,5% de 640 = 80."
+  },
+  {
+   "id": "m03-f2",
+   "frente": "Como achar 15% de um valor de cabeça?",
+   "verso": "10% (vírgula uma casa à esquerda) + 5% (metade dos 10%). Ex.: 15% de 240 = 24 + 12 = 36."
+  },
+  {
+   "id": "m03-f3",
+   "frente": "Qual é o fator de um aumento de 8%?",
+   "verso": "1,08 (100% + 8% = 108%). Cuidado: 1,8 seria aumento de 80%."
+  },
+  {
+   "id": "m03-f4",
+   "frente": "Qual é o fator de um desconto de 15%?",
+   "verso": "0,85 (100% − 15% = 85%). Quem tem 15% de desconto paga 85% do preço."
+  },
+  {
+   "id": "m03-f5",
+   "frente": "Com desconto de 20%, pagou 360. Como achar o preço original?",
+   "verso": "Divida pelo fator: 360 ÷ 0,80 = 450. Por pedaços: 80% vale 360 → 10% vale 45 → 100% vale 450. Não some 20% de 360."
+  },
+  {
+   "id": "m03-f6",
+   "frente": "Aumentos sucessivos de 10% e 20% equivalem a um aumento único de quanto?",
+   "verso": "32%. Multiplique os fatores: 1,10 × 1,20 = 1,32. Somar (30%) é o erro clássico."
+  },
+  {
+   "id": "m03-f7",
+   "frente": "Subir 20% e depois cair 20% devolve o valor inicial?",
+   "verso": "Não. 1,20 × 0,80 = 0,96: fica 4% abaixo do inicial, porque a queda incide sobre o valor já aumentado."
+  },
+  {
+   "id": "m03-f8",
+   "frente": "Qual é a fórmula da variação percentual?",
+   "verso": "(valor novo − valor antigo) ÷ valor antigo. A base é sempre o valor de partida. Ex.: de 80 para 100 → 20 ÷ 80 = 25%."
+  },
+  {
+   "id": "m03-f9",
+   "frente": "Uma taxa passa de 8% para 10%. Quanto subiu em pontos percentuais e em por cento?",
+   "verso": "2 pontos percentuais (10 − 8) e 25% (2 ÷ 8, com base na taxa antiga)."
+  },
+  {
+   "id": "m03-f10",
+   "frente": "A é 25% maior que B. B é quantos por cento menor que A?",
+   "verso": "20%. Se B = 100, A = 125; a diferença de 25 sobre a base 125 dá 20%."
+  },
+  {
+   "id": "m03-f11",
+   "frente": "Quanto é 25% de 40%?",
+   "verso": "10%. \"De\" é vezes: 0,25 × 0,40 = 0,10. Atalho: 25 × 40 = 1.000; divida por 100."
+  },
+  {
+   "id": "m03-f12",
+   "frente": "Dois grupos com percentuais diferentes e resultado somado conhecido: como montar?",
+   "verso": "Um grupo é x, o outro é total − x. Equação: (percentual 1) · x + (percentual 2) · (total − x) = resultado. Não tire a média dos percentuais."
+  },
+  {
+   "id": "m03-f13",
+   "frente": "Custo 80, venda 100. Qual é o lucro sobre o custo e sobre a venda?",
+   "verso": "Lucro de 20. Sobre o custo: 20 ÷ 80 = 25%. Sobre a venda: 20 ÷ 100 = 20%. A base muda o percentual."
+  },
+  {
+   "id": "m03-f14",
+   "frente": "Quais são as fórmulas dos juros simples?",
+   "verso": "J = C · i · t e M = C + J. A taxa incide sobre o capital inicial; taxa e tempo na mesma unidade (ao mês ↔ meses). Em compra com várias parcelas, o acréscimo do mês incide sobre o saldo daquele mês."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "m03-q1",
+   "sub": "cálculo mental por pedaços",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "O contrato de uma obra de recapeamento prevê 1.800 m² de pavimento. Até o fim do primeiro mês, foram executados 35% dessa área. A área que ainda falta executar é de",
+   "alternativas": [
+    "540 m²",
+    "630 m²",
+    "1.170 m²",
+    "1.260 m²",
+    "1.765 m²"
+   ],
+   "correta": 2,
+   "explicacao": "A pergunta é sobre o que <b>falta</b>, não sobre o que já foi feito.<br>1) Se foram executados 35%, faltam 100% − 35% = 65%.<br>2) 65% de 1.800 por pedaços: 10% = 180; 60% = 6 × 180 = 1.080; 5% = 90.<br>3) 1.080 + 90 = <b>1.170 m²</b>.<br>Conferência: 35% de 1.800 = 630, e 1.800 − 630 = 1.170.<br>Erros que geram as outras respostas: 630 m² é a área já executada (parou no valor intermediário); 540 m² é só 30% do total (esqueceu os 5%); 1.260 m² é o que faltaria se o executado fosse 30%; 1.765 m² vem de subtrair 35 de 1.800, como se 35% fossem 35 m²."
+  },
+  {
+   "id": "m03-q2",
+   "sub": "conceito e formas (fração → porcentagem)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em uma vistoria da iluminação pública de um bairro, verificou-se que, de cada 20 luminárias, 3 estavam queimadas, e as demais funcionavam normalmente. Em relação ao total de luminárias do bairro, as que funcionavam normalmente correspondem a",
+   "alternativas": [
+    "15%",
+    "17%",
+    "60%",
+    "85%",
+    "97%"
+   ],
+   "correta": 3,
+   "explicacao": "\"3 em cada 20\" é a fração 3/20. Para virar porcentagem, leve o denominador a 100.<br>1) Multiplique em cima e embaixo por 5: 3/20 = 15/100 = 15% de luminárias queimadas.<br>2) A pergunta é sobre as que funcionam: 100% − 15% = <b>85%</b>.<br>Outro caminho: funcionam 17 de cada 20, e 17/20 = 85/100.<br>Erros que geram as outras respostas: 15% é o percentual das queimadas (não releu a última linha); 17% e 97% tratam contagens como se já fossem porcentagens (17 luminárias viram 17%; 3 luminárias viram 3% e sobram 97%); 60% vem de multiplicar 3 por 20."
+  },
+  {
+   "id": "m03-q3",
+   "sub": "cálculo mental (12,5% = 1/8)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "A caixa-d'água de uma escola municipal, com capacidade de 9.600 litros, estava cheia. Por causa de um vazamento, perderam-se 12,5% desse volume em um fim de semana. O volume de água perdido foi de",
+   "alternativas": [
+    "768 litros",
+    "960 litros",
+    "1.152 litros",
+    "1.200 litros",
+    "8.400 litros"
+   ],
+   "correta": 3,
+   "explicacao": "12,5% é a metade de 25%. Como 25% = 1/4, então 12,5% = 1/8.<br>1) 9.600 ÷ 8 = <b>1.200 litros</b>.<br>Conferência por pedaços: 10% = 960; 2,5% é um quarto de 10% = 240; 960 + 240 = 1.200.<br>Erros que geram as outras respostas: 960 litros é só 10%; 1.152 litros é 12% (esqueceu o 0,5%); 768 litros vem de dividir 9.600 por 12,5, em vez de dividir por 8; 8.400 litros é o volume que restou na caixa, não o que se perdeu."
+  },
+  {
+   "id": "m03-q4",
+   "sub": "aumento (fator multiplicativo)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "O piso salarial de certa categoria de servidores, que era de R$ 3.200,00, foi reajustado em 5%. Após o reajuste, o piso salarial passou a ser de",
+   "alternativas": [
+    "R$ 3.205,00",
+    "R$ 3.216,00",
+    "R$ 3.360,00",
+    "R$ 3.520,00",
+    "R$ 4.800,00"
+   ],
+   "correta": 2,
+   "explicacao": "Aumento de 5% → o valor passa a 105% do anterior (fator 1,05).<br>1) 10% de 3.200 = 320.<br>2) 5% é a metade: 160.<br>3) 3.200 + 160 = <b>3.360 reais</b>.<br>Conferência: 3.200 × 1,05 = 3.360.<br>Erros que geram as outras respostas: 3.205 soma 5 reais, como se 5% fossem 5 reais; 3.216 usa 0,5% (fator 1,005, com a vírgula uma casa além do certo); 3.520 soma os 10% e esquece de tirar a metade; 4.800 usa o fator 1,5, que é aumento de 50%. Guarde: +5% é fator 1,05, e não 1,5."
+  },
+  {
+   "id": "m03-q5",
+   "sub": "desconto (fator multiplicativo)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma loja de materiais de construção anuncia uma serra circular por R$ 450,00 e oferece 12% de desconto para pagamento via Pix. Nessa condição, o valor pago pelo cliente é de",
+   "alternativas": [
+    "R$ 54,00",
+    "R$ 396,00",
+    "R$ 405,00",
+    "R$ 438,00",
+    "R$ 504,00"
+   ],
+   "correta": 1,
+   "explicacao": "Desconto de 12% → paga-se 88% do preço (fator 0,88).<br>1) 10% de 450 = 45.<br>2) 1% = 4,50; então 2% = 9.<br>3) Desconto de 12% = 45 + 9 = 54.<br>4) 450 − 54 = <b>396 reais</b>.<br>Erros que geram as outras respostas: 54 reais é o valor do desconto, não o valor pago (parou no intermediário); 405 desconta só os 10%; 438 subtrai 12 reais, como se 12% fossem 12 reais; 504 soma os 54 em vez de subtrair, o que seria um acréscimo de 12%."
+  },
+  {
+   "id": "m03-q6",
+   "sub": "valor original após aumento",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Após um reajuste de 20%, o valor cobrado pelo aluguel de uma caçamba de entulho passou a ser de R$ 660,00. Antes do reajuste, o valor desse aluguel era de",
+   "alternativas": [
+    "R$ 550,00",
+    "R$ 528,00",
+    "R$ 640,00",
+    "R$ 540,00",
+    "R$ 792,00"
+   ],
+   "correta": 0,
+   "explicacao": "Os 660 reais já contêm o aumento: eles são 120% do valor antigo.<br>1) 120% = 660 → 10% = 660 ÷ 12 = 55.<br>2) 100% = 10 × 55 = <b>550 reais</b>.<br>Regra: original = final ÷ fator = 660 ÷ 1,20.<br>Conferência de ida: 20% de 550 = 110; 550 + 110 = 660.<br>Erros que geram as outras respostas: 528 tira 20% de 660 (132), aplicando o percentual sobre o valor final, que é a pegadinha mais usada pela banca; 540 subtrai 120, lendo \"120%\" como 120 reais; 640 subtrai 20 reais; 792 aplica o aumento outra vez (660 × 1,20)."
+  },
+  {
+   "id": "m03-q7",
+   "sub": "valor original após desconto (pede o desconto)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Ao pagar à vista o conserto de uma bomba-d'água, o síndico de um condomínio obteve 15% de desconto sobre o valor do orçamento e pagou R$ 510,00. O valor do desconto obtido foi de",
+   "alternativas": [
+    "R$ 76,50",
+    "R$ 600,00",
+    "R$ 15,00",
+    "R$ 433,50",
+    "R$ 90,00"
+   ],
+   "correta": 4,
+   "explicacao": "Com 15% de desconto, o valor pago é 85% do orçamento.<br>1) 85% = 510 → 5% = 510 ÷ 17 = 30.<br>2) O desconto é 15% = 3 × 30 = <b>90 reais</b>.<br>Conferência: orçamento = 100% = 20 × 30 = 600; 15% de 600 = 90; 600 − 90 = 510.<br>Erros que geram as outras respostas: 76,50 é 15% de 510, percentual aplicado sobre o valor já descontado (base errada); 600 é o valor do orçamento, e a pergunta pede o desconto; 433,50 é 85% de 510; 15 reais lê 15% como se fossem 15 reais."
+  },
+  {
+   "id": "m03-q8",
+   "sub": "valor original após aumento (pede o aumento)",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "O valor mensal do contrato de limpeza de um prédio público foi reajustado em 12% e passou a ser de R$ 8.960,00. Em reais, o aumento no valor mensal desse contrato foi de",
+   "alternativas": [
+    "R$ 896,00",
+    "R$ 960,00",
+    "R$ 1.075,20",
+    "R$ 1.120,00",
+    "R$ 8.000,00"
+   ],
+   "correta": 1,
+   "explicacao": "O valor novo é 112% do antigo, então antigo = 8.960 ÷ 1,12.<br>1) 112% vale 8.960, então 1% vale 8.960 ÷ 112 = 80 (porque 112 × 8 = 896).<br>2) O aumento é 12% = 12 × 80 = <b>960 reais</b>; o valor antigo é 100 × 80 = 8.000.<br>Conferência: 12% de 8.000 = 800 + 160 = 960.<br>Erros que geram as outras respostas: 1.075,20 é 12% de 8.960 (base errada: o reajuste incidiu sobre o valor antigo, não sobre o novo); 1.120 é um oitavo de 8.960, de quem arredonda 12% para 12,5% e ainda usa o valor novo; 896 é 10% de 8.960; 8.000 é o valor antes do reajuste, mas a pergunta pede o aumento."
+  },
+  {
+   "id": "m03-q9",
+   "sub": "aumento e desconto sucessivos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O preço P do metro cúbico de areia em um depósito teve aumento de 50% no período de chuvas. Passado esse período, o depósito deu desconto de 40% sobre o preço já aumentado. Em relação ao preço inicial P, o preço final do metro cúbico de areia é igual a",
+   "alternativas": [
+    "0,20 P",
+    "0,60 P",
+    "0,70 P",
+    "0,90 P",
+    "1,10 P"
+   ],
+   "correta": 3,
+   "explicacao": "Em variações seguidas, multiplique os fatores.<br>1) Aumento de 50% → fator 1,50.<br>2) Desconto de 40% → fator 0,60.<br>3) 1,50 × 0,60 = 0,90 → preço final <b>0,90 P</b>, isto é, queda de 10%.<br>Com números: P = 100 → sobe para 150 → tira 40% de 150, que são 60 → 90.<br>Erros que geram as outras respostas: 1,10 P soma os percentuais (+50 − 40 = +10), mas o desconto incide sobre o preço já aumentado; 0,60 P aplica só o desconto; 0,70 P troca os fatores (0,50 × 1,40); 0,20 P multiplica 0,50 por 0,40, ou seja, os percentuais, e não os fatores."
+  },
+  {
+   "id": "m03-q10",
+   "sub": "descontos sucessivos (desconto único)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na liquidação de uma loja de ferramentas, todos os preços tiveram desconto de 25%. No último dia, a loja deu mais 20% de desconto sobre os preços já remarcados. Os dois descontos equivalem a um único desconto, sobre o preço original, de",
+   "alternativas": [
+    "60%",
+    "55%",
+    "45%",
+    "40%",
+    "5%"
+   ],
+   "correta": 3,
+   "explicacao": "1) Desconto de 25% → fator 0,75.<br>2) Desconto de 20% → fator 0,80.<br>3) 0,75 × 0,80 = 0,60: paga-se 60% do preço original.<br>4) Desconto único = 100% − 60% = <b>40%</b>.<br>Com 100 reais: 100 → 75 → tira 20% de 75, que são 15 → 60.<br>Erros que geram as outras respostas: 45% soma os descontos, mas o segundo incide sobre 75, e não sobre 100; 55% é o que se pagaria com essa soma errada; 60% é o percentual pago, não o desconto (parou no intermediário); 5% é 25% de 20% (multiplicou as taxas)."
+  },
+  {
+   "id": "m03-q11",
+   "sub": "variação percentual",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Após a troca de uma escavadeira por um modelo mais novo, o consumo mensal de óleo diesel de uma obra caiu de 1.250 litros para 1.000 litros. A redução percentual do consumo mensal foi de",
+   "alternativas": [
+    "2,5%",
+    "20%",
+    "25%",
+    "75%",
+    "80%"
+   ],
+   "correta": 1,
+   "explicacao": "Variação percentual = (novo − antigo) ÷ antigo. A base é sempre o valor de partida.<br>1) Redução = 1.250 − 1.000 = 250 litros.<br>2) 250 ÷ 1.250 = 1/5 = <b>20%</b>.<br>Erros que geram as outras respostas: 25% divide por 1.000, o valor novo (base errada; 25% seria o aumento necessário para voltar de 1.000 a 1.250); 80% é 1.000 ÷ 1.250, quanto o consumo novo representa do antigo, e não quanto caiu; 75% é o complemento do 25% errado; 2,5% lê a redução de 250 litros como 2,5%."
+  },
+  {
+   "id": "m03-q12",
+   "sub": "variação percentual de uma taxa",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em certo município, as perdas de água na rede de distribuição correspondiam a 16% do volume tratado em 2025. Em 2026, esse índice de perdas passou para 20% do volume tratado. Em relação ao índice de 2025, o índice de 2026 representa um aumento percentual de",
+   "alternativas": [
+    "80%",
+    "4%",
+    "125%",
+    "20%",
+    "25%"
+   ],
+   "correta": 4,
+   "explicacao": "A pergunta é sobre a variação relativa do índice: diferença ÷ índice antigo.<br>1) Diferença = 20 − 16 = 4 pontos percentuais.<br>2) 4 ÷ 16 = 1/4 = <b>25%</b>.<br>Conferência: 25% de 16 = 4; 16 + 4 = 20.<br>Erros que geram as outras respostas: 4% confunde pontos percentuais (a subtração simples) com variação percentual; 20% divide pelo índice novo (4 ÷ 20); 80% é 16 ÷ 20; 125% é 20 ÷ 16, quanto o índice novo representa do antigo, e o aumento é só o que passa de 100%."
+  },
+  {
+   "id": "m03-q13",
+   "sub": "porcentagem de porcentagem",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Do orçamento anual de uma secretaria municipal, 60% são destinados a obras de infraestrutura. Do valor destinado a essas obras, 15% vão para a drenagem urbana. Em relação ao orçamento anual da secretaria, a verba da drenagem urbana corresponde a",
+   "alternativas": [
+    "4%",
+    "9%",
+    "25%",
+    "45%",
+    "75%"
+   ],
+   "correta": 1,
+   "explicacao": "A palavra \"de\" vira vezes, mesmo entre dois percentuais.<br>1) 15% de 60% = 0,15 × 0,60 = 0,09 = <b>9%</b>.<br>Atalho: 15 × 60 = 900; dividindo por 100, 9.<br>Com números: orçamento de 100 → obras ficam com 60 → drenagem fica com 15% de 60 = 9.<br>Erros que geram as outras respostas: 75% soma os percentuais; 45% subtrai, como se os 15% fossem do orçamento inteiro; 25% divide 15 por 60, e 4% divide 60 por 15 (nos dois casos faltou perceber que a drenagem é uma parte da parte, o que pede multiplicação)."
+  },
+  {
+   "id": "m03-q14",
+   "sub": "percentuais sobre a mesma base",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma pesquisa de mobilidade ouviu 600 moradores de Guaratinguetá. Do total de entrevistados, 55% usam ônibus, e 30% do total usam ônibus e também bicicleta. O número de entrevistados que usam ônibus, mas não usam bicicleta, é",
+   "alternativas": [
+    "150",
+    "330",
+    "99",
+    "510",
+    "180"
+   ],
+   "correta": 0,
+   "explicacao": "Os dois percentuais são do mesmo total (600 entrevistados), então podem ser subtraídos direto.<br>1) Usam ônibus: 55% do total.<br>2) Dentro desse grupo estão os 30% do total que usam ônibus e bicicleta.<br>3) Usam ônibus, mas não bicicleta: 55% − 30% = 25%.<br>4) 25% de 600 = 600 ÷ 4 = <b>150 entrevistados</b>.<br>Erros que geram as outras respostas: 180 é 30% de 600, os que usam os dois; 330 é 55% de 600, todos os que usam ônibus; 510 soma 55% + 30%; 99 calcula 30% de 55% (porcentagem de porcentagem), mas o enunciado diz \"30% do total\"."
+  },
+  {
+   "id": "m03-q15",
+   "sub": "achar o todo a partir da parte (limite)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um cartão devolve ao cliente, como cashback, 5% do valor de cada compra, até o limite de R$ 40,00 por compra. O menor valor de compra em que o cashback atinge esse limite é de",
+   "alternativas": [
+    "R$ 400,00",
+    "R$ 840,00",
+    "R$ 200,00",
+    "R$ 760,00",
+    "R$ 800,00"
+   ],
+   "correta": 4,
+   "explicacao": "O cashback é 5% do valor da compra. Ele chega ao limite quando 5% da compra valem 40 reais.<br>1) 5% = 40 → 10% = 80.<br>2) 100% = 10 × 80 = <b>800 reais</b>.<br>Regra: todo = parte ÷ taxa = 40 ÷ 0,05.<br>Conferência: 5% de 800 = 40. Em compras acima desse valor, o cashback continua em 40 reais.<br>Erros que geram as outras respostas: 200 multiplica 40 por 5, em vez de dividir por 0,05; 400 multiplica por 10, como se a taxa fosse de 10%; 760 e 840 partem do valor certo e depois subtraem ou somam os 40 reais do cashback, que não fazem parte da pergunta."
+  },
+  {
+   "id": "m03-q16",
+   "sub": "valor original com variações sucessivas",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "O preço de tabela de um gerador foi aumentado em 25%. Semanas depois, em uma promoção, a loja deu 10% de desconto sobre o preço já aumentado, e o gerador foi vendido por R$ 1.800,00. Antes do aumento, o preço de tabela desse gerador era de",
+   "alternativas": [
+    "R$ 1.530,00",
+    "R$ 1.575,00",
+    "R$ 1.600,00",
+    "R$ 1.620,00",
+    "R$ 2.000,00"
+   ],
+   "correta": 2,
+   "explicacao": "Volte um passo de cada vez, do fim para o começo, sempre dividindo pelo fator.<br>1) Desfazer o desconto de 10%: 1.800 são 90% do preço aumentado → 10% = 200 → preço aumentado = 2.000.<br>2) Desfazer o aumento de 25%: 2.000 são 125% do preço de tabela → 2.000 ÷ 1,25 = 2.000 × 0,8 = <b>1.600 reais</b>.<br>Conferência de ida: 1.600 + 25% = 2.000; 2.000 − 10% = 1.800.<br>Erros que geram as outras respostas: 2.000 é o preço depois do aumento (valor intermediário); 1.530 soma os percentuais (+25 − 10 = +15) e tira 15% de 1.800; 1.575 tira 12,5% de 1.800 (variação total certa, aplicada sobre o valor final); 1.620 só tira 10% de 1.800."
+  },
+  {
+   "id": "m03-q17",
+   "sub": "desconto condicionado à quantidade mínima",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um depósito de materiais vende o saco de cimento por R$ 40,00 e dá 15% de desconto sobre o valor total da compra a quem leva 50 sacos ou mais. Antônio comprou 48 sacos, e Bruno, 50 sacos. O valor que Bruno pagou a menos do que Antônio foi de",
+   "alternativas": [
+    "R$ 300,00",
+    "R$ 80,00",
+    "R$ 380,00",
+    "R$ 288,00",
+    "R$ 220,00"
+   ],
+   "correta": 4,
+   "explicacao": "Calcule cada compra com a regra que vale para ela.<br>1) Antônio levou 48 sacos, menos de 50, então não teve desconto: 48 × 40 = 1.920 reais.<br>2) Bruno, sem desconto: 50 × 40 = 2.000.<br>3) Desconto de Bruno: 15% de 2.000 = 300. Ele pagou 2.000 − 300 = 1.700 reais.<br>4) Diferença: 1.920 − 1.700 = <b>220 reais</b>. Bruno levou 2 sacos a mais e pagou menos.<br>Erros que geram as outras respostas: 300 é o desconto de Bruno, sem comparar com o que Antônio pagou; 288 é 15% de 1.920 (desconto aplicado na compra de quem não tinha direito); 80 é a diferença sem desconto nenhum (2 sacos); 380 soma 300 + 80, quando o certo é subtrair."
+  },
+  {
+   "id": "m03-q18",
+   "sub": "aumentos sucessivos (achar o segundo)",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "O preço da tonelada de certo insumo importado, usado em obras, teve dois aumentos em um ano. O primeiro foi de 40%. O segundo incidiu sobre o preço já reajustado, e, ao final do ano, o preço acumulava alta de 75% em relação ao preço inicial. O segundo aumento foi de",
+   "alternativas": [
+    "25%",
+    "115%",
+    "20%",
+    "80%",
+    "35%"
+   ],
+   "correta": 0,
+   "explicacao": "Sem valor em reais no enunciado, suponha preço inicial 100.<br>1) Depois do primeiro aumento (40%): 140.<br>2) Ao final, com alta acumulada de 75%: 175.<br>3) O segundo aumento levou o preço de 140 a 175: subiu 35, e a base é 140.<br>4) 35 ÷ 140 = 1/4 = <b>25%</b>.<br>Por fatores: 1,40 × f = 1,75 → f = 1,75 ÷ 1,40 = 1,25.<br>Erros que geram as outras respostas: 35% subtrai os percentuais (75 − 40), esquecendo que o segundo aumento incide sobre 140, e não sobre 100; 20% divide 35 por 175, o preço final, em vez de dividir pelo preço de partida; 115% soma os dois percentuais; 80% divide ao contrário (1,40 ÷ 1,75 = 0,80)."
+  },
+  {
+   "id": "m03-q19",
+   "sub": "porcentagem de porcentagem (achar o total)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Em uma prefeitura, 30% dos servidores trabalham na Secretaria de Obras e, destes, 20% são engenheiros. Sabendo que a Secretaria de Obras tem 27 engenheiros, o número de servidores dessa prefeitura que não trabalham na Secretaria de Obras é",
+   "alternativas": [
+    "108",
+    "135",
+    "315",
+    "423",
+    "450"
+   ],
+   "correta": 2,
+   "explicacao": "1) Engenheiros da Secretaria de Obras em relação a toda a prefeitura: 20% de 30% = 0,20 × 0,30 = 6%.<br>2) 6% = 27 → 1% = 4,5 → total = 450 servidores na prefeitura.<br>3) Fora da Secretaria de Obras: 100% − 30% = 70%.<br>4) 70% de 450 = 7 × 45 = <b>315</b>.<br>Outro caminho: 20% da secretaria = 27 → a secretaria tem 27 × 5 = 135 servidores; 135 são 30% do total → total = 450; 450 − 135 = 315.<br>Erros que geram as outras respostas: 450 é o total da prefeitura, e 135 é o pessoal da Secretaria de Obras (valores intermediários); 108 são os servidores da secretaria que não são engenheiros (135 − 27); 423 tira do total só os 27 engenheiros."
+  },
+  {
+   "id": "m03-q20",
+   "sub": "achar o todo a partir da parte",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Na concretagem de um edifício, houve perda de 8 m³ de concreto, o que corresponde a 4% do volume comprado. Do volume efetivamente aproveitado, 25% foram usados nas fundações. O volume de concreto usado nas fundações foi de",
+   "alternativas": [
+    "48 m³",
+    "50 m³",
+    "144 m³",
+    "192 m³",
+    "200 m³"
+   ],
+   "correta": 0,
+   "explicacao": "1) Achar o volume comprado: 4% = 8 m³ → 1% = 2 m³ → 100% = 200 m³.<br>2) Volume aproveitado: 200 − 8 = 192 m³.<br>3) Fundações: 25% do aproveitado = 192 ÷ 4 = <b>48 m³</b>.<br>Atenção à base: os 25% são do volume aproveitado, e não do volume comprado.<br>Conferência: 4% de 200 = 8; 200 − 8 = 192; um quarto de 192 = 48.<br>Erros que geram as outras respostas: 50 m³ é 25% de 200 (base errada: usou o volume comprado); 192 m³ e 200 m³ são o volume aproveitado e o volume comprado (valores intermediários); 144 m³ é o concreto aproveitado fora das fundações (192 − 48)."
+  },
+  {
+   "id": "m03-q21",
+   "sub": "porcentagem do todo com partes",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "O orçamento de reforma de uma praça em Guaratinguetá é de 300 mil reais, assim distribuídos: 150 mil reais para pavimentação, 90 mil reais para drenagem e o restante para iluminação. Em relação ao orçamento total, a parcela destinada à iluminação corresponde a",
+   "alternativas": [
+    "20%",
+    "25%",
+    "30%",
+    "40%",
+    "60%"
+   ],
+   "correta": 0,
+   "explicacao": "<b>1.</b> Ache a parte que falta: 300.000 − 150.000 − 90.000 = 60.000 reais para iluminação.<br><b>2.</b> Parte ÷ todo: 60.000 ÷ 300.000 = 6/30 = 1/5 = <b>20%</b>.<br><b>Conferência:</b> pavimentação 50% + drenagem 30% + iluminação 20% = 100%.<br>De onde vêm os erros: 25% é 60.000 ÷ 240.000, ou seja, dividir pela soma das outras duas parcelas em vez de dividir pelo total; 30% é a fatia da drenagem (90.000 ÷ 300.000); 40% é 60.000 ÷ 150.000, comparação com a pavimentação e não com o todo; 60% é ler os 60 mil reais como se já fossem o percentual. Quando o enunciado diz \"em relação ao orçamento total\", o denominador é o total."
+  },
+  {
+   "id": "m03-q22",
+   "sub": "porcentagem do todo com partes",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A equipe de fiscalização de obras de uma prefeitura é formada por engenheiros, técnicos e estagiários. Os engenheiros são 40% da equipe, os técnicos são 35% e os 15 integrantes restantes são estagiários. O número de engenheiros dessa equipe é",
+   "alternativas": [
+    "6",
+    "21",
+    "24",
+    "45",
+    "60"
+   ],
+   "correta": 2,
+   "explicacao": "O único dado em quantidade é o dos estagiários; comece por eles.<br><b>1.</b> Percentual dos estagiários: 100% − 40% − 35% = 25%.<br><b>2.</b> 25% é 1/4 da equipe. Se 1/4 vale 15 pessoas, a equipe tem 4 × 15 = 60 pessoas.<br><b>3.</b> Engenheiros: 40% de 60 = 4 × 6 = <b>24</b>.<br><b>Conferência:</b> 24 engenheiros + 21 técnicos + 15 estagiários = 60.<br>Erros que caem nas outras respostas: 60 é o total da equipe (parar no valor intermediário); 21 é o número de técnicos (35% de 60); 45 é a soma de engenheiros e técnicos (60 − 15); 6 é 40% de 15, isto é, aplicar o percentual dos engenheiros sobre os estagiários, que são apenas uma parte da equipe."
+  },
+  {
+   "id": "m03-q23",
+   "sub": "mistura de grupos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um concurso de uma prefeitura teve 500 candidatos, dos quais 60% eram mulheres. Foram aprovados 20% das mulheres e 10% dos homens. Entre os candidatos aprovados, os homens representam",
+   "alternativas": [
+    "4%",
+    "10%",
+    "16%",
+    "25%",
+    "40%"
+   ],
+   "correta": 3,
+   "explicacao": "Cada percentual tem a sua base; transforme tudo em quantidade.<br><b>1.</b> Mulheres: 60% de 500 = 300. Homens: 500 − 300 = 200.<br><b>2.</b> Aprovadas: 20% de 300 = 60. Aprovados: 10% de 200 = 20.<br><b>3.</b> Total de aprovados: 60 + 20 = 80.<br><b>4.</b> A pergunta é sobre os aprovados, então a base é 80: 20 ÷ 80 = 1/4 = <b>25%</b>.<br>Erros típicos: 10% é a taxa de aprovação dos homens (base: os 200 homens), não a participação deles entre os aprovados; 4% é 20 ÷ 500, base no total de candidatos; 16% é 80 ÷ 500, o percentual de aprovados no concurso; 40% é a participação dos homens entre os candidatos. Leia sempre depois de \"entre os\" ou \"do total de\": é ali que está o denominador."
+  },
+  {
+   "id": "m03-q24",
+   "sub": "mistura de grupos",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma prefeitura mantém duas frentes de recapeamento. Na frente A, com 600 m de extensão, já foram executados 50% do serviço; na frente B, com 400 m, foram executados 25%. Considerando a extensão total das duas frentes, o percentual já executado é de",
+   "alternativas": [
+    "35%",
+    "37,5%",
+    "40%",
+    "60%",
+    "75%"
+   ],
+   "correta": 2,
+   "explicacao": "Percentuais de totais diferentes não se somam nem se tira a média simples: volte aos metros.<br><b>1.</b> Frente A: 50% de 600 = 300 m.<br><b>2.</b> Frente B: 25% de 400 = 100 m.<br><b>3.</b> Executado: 300 + 100 = 400 m, de um total de 600 + 400 = 1.000 m.<br><b>4.</b> 400 ÷ 1.000 = <b>40%</b>.<br>O resultado fica mais perto de 50% do que de 25% porque a frente A é a maior (média ponderada).<br>Erros: 37,5% é a média simples de 50% e 25%, que só valeria se as frentes tivessem o mesmo tamanho; 75% é a soma dos dois percentuais; 35% sai de trocar as extensões (50% de 400 + 25% de 600 = 350 m); 60% é a parte que ainda falta executar."
+  },
+  {
+   "id": "m03-q25",
+   "sub": "mistura de grupos (dois subgrupos)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Em certo ano, uma prefeitura recebeu 1.200 pedidos de reparo de pavimento, parte da zona urbana e parte da zona rural. Foram atendidos 75% dos pedidos da zona urbana e 40% dos pedidos da zona rural, num total de 760 pedidos atendidos. O número de pedidos da zona rural que não foram atendidos é",
+   "alternativas": [
+    "160",
+    "440",
+    "200",
+    "400",
+    "240"
+   ],
+   "correta": 4,
+   "explicacao": "Dois grupos com percentuais diferentes: um é x, o outro é o total menos x.<br><b>1.</b> Pedidos urbanos = x; rurais = 1.200 − x.<br><b>2.</b> Atendidos: 0,75x + 0,40 × (1.200 − x) = 760.<br><b>3.</b> 0,75x + 480 − 0,40x = 760 → 0,35x = 280 → x = 800.<br><b>4.</b> Rurais: 1.200 − 800 = 400.<br><b>5.</b> Não atendidos na zona rural: 60% de 400 = <b>240</b>.<br><b>Conferência:</b> 75% de 800 = 600; 40% de 400 = 160; 600 + 160 = 760.<br>Erros: 400 é o total de pedidos rurais (faltou o último passo); 160 são os rurais atendidos; 200 são os urbanos não atendidos (25% de 800); 440 são todos os não atendidos (1.200 − 760). Em questão de dois grupos, a pergunta final muitas vezes não é o x: releia a última linha antes de marcar."
+  },
+  {
+   "id": "m03-q26",
+   "sub": "mistura de grupos",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Em uma secretaria de obras, 40% dos servidores trabalham em campo e os demais, no escritório. Fizeram o curso de atualização 30% dos servidores de campo e, considerando a secretaria inteira, 24% dos servidores. A porcentagem dos servidores do escritório que fizeram esse curso é",
+   "alternativas": [
+    "6%",
+    "12%",
+    "18%",
+    "20%",
+    "27%"
+   ],
+   "correta": 3,
+   "explicacao": "Não há quantidades: suponha 100 servidores.<br><b>1.</b> Campo: 40 servidores; escritório: 60.<br><b>2.</b> Fizeram o curso no campo: 30% de 40 = 12.<br><b>3.</b> Fizeram o curso na secretaria toda: 24% de 100 = 24.<br><b>4.</b> Logo, no escritório foram 24 − 12 = 12 servidores.<br><b>5.</b> A base agora é o escritório: 12 ÷ 60 = 1/5 = <b>20%</b>.<br><b>Conferência:</b> 0,30 × 40 + 0,20 × 60 = 12 + 12 = 24.<br>Erros: 12% é a fatia que os cursistas do escritório representam da secretaria inteira (parou no passo 4); 18% vem de tratar 24% como média simples, (30 + p) ÷ 2 = 24, o que ignora que os grupos têm tamanhos diferentes; 27% é a média de 30% e 24%; 6% é a diferença 30 − 24."
+  },
+  {
+   "id": "m03-q27",
+   "sub": "lucro sobre custo x sobre venda",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um fornecedor compra certo lote de tubos de PVC por 600 reais e o revende a uma construtora por 750 reais. Calculado sobre o preço de venda, o lucro dessa operação é de",
+   "alternativas": [
+    "15%",
+    "20%",
+    "25%",
+    "80%",
+    "125%"
+   ],
+   "correta": 1,
+   "explicacao": "<b>1.</b> Lucro em reais = venda − custo = 750 − 600 = 150.<br><b>2.</b> O enunciado manda calcular sobre o preço de venda, então a base é 750: 150 ÷ 750 = 1/5 = <b>20%</b>.<br>O mesmo lucro de 150 reais vira 25% se a base for o custo (150 ÷ 600 = 1/4). É a pegadinha central deste assunto: o percentual de lucro muda conforme a base, e a banca coloca os dois resultados lado a lado.<br>Outros erros: 15% é ler os 150 reais como percentual; 80% é custo ÷ venda (600 ÷ 750), a parte do preço que cobre o custo, não o lucro; 125% é venda ÷ custo (750 ÷ 600), quanto o preço de venda representa do custo."
+  },
+  {
+   "id": "m03-q28",
+   "sub": "lucro sobre custo x sobre venda",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma empresa de topografia fixa o preço de cada levantamento de modo que o lucro corresponda a 25% do preço cobrado do cliente. Em um levantamento cujo custo é de R$ 1.200,00, o lucro da empresa, em reais, é",
+   "alternativas": [
+    "R$ 300,00",
+    "R$ 1.600,00",
+    "R$ 375,00",
+    "R$ 1.500,00",
+    "R$ 400,00"
+   ],
+   "correta": 4,
+   "explicacao": "O lucro é 25% do <b>preço</b>, não do custo. Então o preço se divide em duas fatias: 25% de lucro e 75% de custo.<br><b>1.</b> 75% do preço = 1.200.<br><b>2.</b> 25% do preço = 1.200 ÷ 3 = <b>400 reais</b> (25% é um terço de 75%).<br><b>3.</b> Preço cobrado: 1.200 + 400 = 1.600.<br><b>Conferência:</b> 400 ÷ 1.600 = 1/4 = 25%.<br>Erros: 300 reais são 25% do custo (base errada), o que levaria ao preço de 1.500 reais, em que o lucro seria só 20% do preço; 375 reais são 25% desses 1.500; 1.600 reais é o preço cobrado, valor intermediário, e não o lucro pedido."
+  },
+  {
+   "id": "m03-q29",
+   "sub": "lucro e prejuízo sobre o custo",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma locadora vendeu duas betoneiras usadas por R$ 2.400,00 cada uma. Em relação ao preço que havia pago por cada máquina (custo), uma foi vendida com lucro de 20% e a outra, com prejuízo de 20%. Considerando as duas vendas em conjunto, a locadora teve",
+   "alternativas": [
+    "lucro de R$ 200,00",
+    "prejuízo de R$ 96,00",
+    "prejuízo de R$ 192,00",
+    "nem lucro nem prejuízo",
+    "prejuízo de R$ 200,00"
+   ],
+   "correta": 4,
+   "explicacao": "Os dois percentuais são iguais, mas as bases (os custos) são diferentes; por isso não se anulam.<br><b>1.</b> Máquina com lucro: custo × 1,20 = 2.400 → custo = 2.400 ÷ 1,2 = 2.000.<br><b>2.</b> Máquina com prejuízo: custo × 0,80 = 2.400 → custo = 2.400 ÷ 0,8 = 3.000.<br><b>3.</b> Custo total: 2.000 + 3.000 = 5.000. Venda total: 2 × 2.400 = 4.800.<br><b>4.</b> 4.800 − 5.000 = −200 → <b>prejuízo de 200 reais</b>.<br><b>Conferência:</b> lucro de 400 em uma, prejuízo de 600 na outra.<br>Erros: \"nem lucro nem prejuízo\" vem de aplicar os 20% sobre o preço de venda de 2.400 (+480 e −480), mas a base é o custo; os prejuízos de 192 e de 96 reais vêm de tratar o caso como aumento e desconto sucessivos (1,2 × 0,8 = 0,96) e tirar 4% de 4.800 ou de 2.400; o lucro de 200 reais é o sinal trocado."
+  },
+  {
+   "id": "m03-q30",
+   "sub": "juros simples",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um contrato de fornecimento de brita prevê juros simples de 2% ao mês sobre o valor das faturas pagas com atraso. Uma fatura de R$ 450,00 foi paga com 3 meses de atraso. O valor total pago por essa fatura foi de",
+   "alternativas": [
+    "R$ 27,00",
+    "R$ 456,00",
+    "R$ 459,00",
+    "R$ 477,00",
+    "R$ 720,00"
+   ],
+   "correta": 3,
+   "explicacao": "Em juros simples, a taxa incide sempre sobre o valor inicial: J = C × i × t.<br><b>1.</b> Juros de um mês: 2% de 450 = 9 reais (1% é 4,50; o dobro é 9).<br><b>2.</b> Juros de 3 meses: 3 × 9 = 27 reais. Dá no mesmo pensar em 3 × 2% = 6% de 450.<br><b>3.</b> Total pago: 450 + 27 = <b>477 reais</b>.<br>Erros: 27 reais são só os juros, e a pergunta pede o total; 459 reais consideram um mês só; 456 reais somam \"6\" como se 6% fossem 6 reais; 720 reais vêm de escrever 2% como 0,2 em vez de 0,02, o que dá 60% de juros. Lembre: 2% = 0,02."
+  },
+  {
+   "id": "m03-q31",
+   "sub": "juros: parcelas com acréscimo sobre o saldo devedor",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um equipamento de topografia foi comprado da seguinte forma: entrada de R$ 400,00 no ato da compra; um mês depois, o saldo devedor foi acrescido de 10% e pagou-se uma parcela de R$ 660,00; mais um mês depois, o novo saldo devedor foi acrescido de 10% e a dívida foi quitada com um pagamento de R$ 605,00. A soma dos algarismos do número que representa, em reais, o preço à vista desse equipamento é",
+   "alternativas": [
+    "2",
+    "6",
+    "11",
+    "14",
+    "18"
+   ],
+   "correta": 1,
+   "explicacao": "Resolva de trás para a frente, desfazendo um acréscimo de cada vez (÷ 1,1).<br><b>1.</b> O último pagamento quitou a dívida: saldo × 1,1 = 605 → saldo = 605 ÷ 1,1 = 550.<br><b>2.</b> Esses 550 sobraram depois da parcela de 660; antes dela, a dívida era 550 + 660 = 1.210.<br><b>3.</b> 1.210 já tinha os 10%: saldo inicial = 1.210 ÷ 1,1 = 1.100.<br><b>4.</b> Preço à vista = entrada + saldo inicial = 400 + 1.100 = 1.500.<br><b>5.</b> Soma dos algarismos: 1 + 5 + 0 + 0 = <b>6</b>.<br><b>Conferência:</b> 1.100 × 1,1 = 1.210; 1.210 − 660 = 550; 550 × 1,1 = 605.<br>Erros: 18 é a soma dos algarismos de 1.665, o total pago; 11 vem de 1.550, obtido ao tirar o acréscimo de cada parcela uma única vez (400 + 600 + 550); 2 vem de 1.100, o saldo sem a entrada; 14 vem de 1.265, a soma das duas parcelas."
+  },
+  {
+   "id": "m03-q32",
+   "sub": "pontos percentuais x percentual",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em uma obra de drenagem, o percentual executado do cronograma físico passou de 25%, no fim de março, para 40%, no fim de abril. Em relação ao percentual de março, é correto afirmar que o de abril é maior em",
+   "alternativas": [
+    "15 pontos percentuais, ou seja, 60%.",
+    "15 pontos percentuais, ou seja, 37,5%.",
+    "15 pontos percentuais, ou seja, 15%.",
+    "60 pontos percentuais, ou seja, 15%.",
+    "37,5 pontos percentuais, ou seja, 60%."
+   ],
+   "correta": 0,
+   "explicacao": "São duas medidas diferentes da mesma mudança.<br><b>1.</b> Pontos percentuais: é a subtração simples das duas taxas, 40 − 25 = 15 p.p.<br><b>2.</b> Variação percentual: diferença ÷ valor antigo = 15 ÷ 25 = 3/5 = <b>60%</b>. A base é a taxa de março, como o enunciado pede.<br>Erros: 37,5% é 15 ÷ 40, divisão pela taxa nova; dizer que 15 pontos percentuais são \"15%\" é confundir as duas unidades (um aumento de 15% sobre 25% levaria a 28,75%, não a 40%); as respostas com \"60 pontos percentuais\" e \"37,5 pontos percentuais\" trocam os nomes: em pontos percentuais a resposta é só a subtração, 15."
+  },
+  {
+   "id": "m03-q33",
+   "sub": "pontos percentuais x percentual",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Em certo município, o índice de perdas de água na rede de distribuição em 2026 foi de 24% do volume tratado, valor 20% menor que o índice registrado em 2025. De 2025 para 2026, a redução desse índice, em pontos percentuais, foi de",
+   "alternativas": [
+    "4",
+    "6",
+    "4,8",
+    "20",
+    "30"
+   ],
+   "correta": 1,
+   "explicacao": "Os 20% são uma redução relativa: o índice de 2026 vale 80% do índice de 2025. É um problema de valor original aplicado a uma taxa.<br><b>1.</b> 80% do índice de 2025 = 24%.<br><b>2.</b> 10% dele = 24 ÷ 8 = 3; então 100% = 30. O índice de 2025 era 30%.<br><b>3.</b> Redução em pontos percentuais: 30 − 24 = <b>6</b>.<br><b>Conferência:</b> 6 ÷ 30 = 20%.<br>Erros: 4,8 é 20% de 24, percentual aplicado sobre o índice final em vez do inicial; 30 é o índice de 2025, valor intermediário; 20 é ler \"20% menor\" como 20 pontos percentuais (o índice de 2025 teria de ser 44%); 4 é a subtração 24 − 20, que mistura um percentual relativo com uma taxa."
+  },
+  {
+   "id": "m03-q34",
+   "sub": "tabela de percentuais",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A tabela mostra como se distribuiu o custo total de uma obra de pavimentação.<table><thead><tr><th>Item</th><th>Parcela do custo total</th></tr></thead><tbody><tr><td>Mão de obra</td><td>40%</td></tr><tr><td>Materiais</td><td>35%</td></tr><tr><td>Equipamentos</td><td>15%</td></tr><tr><td>Outros</td><td>10%</td></tr></tbody></table>Sabendo que o gasto com materiais superou o gasto com equipamentos em R$ 48.000,00, o gasto com mão de obra foi de",
+   "alternativas": [
+    "R$ 19.200,00",
+    "R$ 36.000,00",
+    "R$ 84.000,00",
+    "R$ 96.000,00",
+    "R$ 240.000,00"
+   ],
+   "correta": 3,
+   "explicacao": "Todos os percentuais têm a mesma base (o custo total), então podem ser subtraídos.<br><b>1.</b> Materiais − equipamentos = 35% − 15% = 20% do custo total.<br><b>2.</b> 20% do total = 48.000.<br><b>3.</b> Mão de obra é 40%, o dobro de 20%: 2 × 48.000 = <b>96.000 reais</b>.<br>Pelo caminho longo: total = 48.000 × 5 = 240.000; 40% de 240.000 = 96.000.<br>Erros: 240.000 reais é o custo total (valor intermediário); 84.000 reais é o gasto com materiais (35%) e 36.000 reais, com equipamentos (15%): a diferença entre eles confere os 48.000, mas não é o que se pede; 19.200 reais são 40% de 48.000, tratando a diferença como se fosse o total."
+  },
+  {
+   "id": "m03-q35",
+   "sub": "tabela de quantidades e valores (variação percentual)",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um relatório da secretaria de obras de um município informa que, em 2025, foram compradas 200 toneladas de massa asfáltica por um total de 80 mil reais e que, em 2026, foram compradas 240 toneladas por um total de 120 mil reais. De 2025 para 2026, o preço pago por tonelada aumentou",
+   "alternativas": [
+    "20%",
+    "25%",
+    "30%",
+    "40%",
+    "50%"
+   ],
+   "correta": 1,
+   "explicacao": "A pergunta é sobre o preço <b>por tonelada</b>, não sobre o total gasto.<br><b>1.</b> 2025: 80.000 ÷ 200 = 400 reais por tonelada.<br><b>2.</b> 2026: 120.000 ÷ 240 = 500 reais por tonelada.<br><b>3.</b> Variação = (novo − antigo) ÷ antigo = 100 ÷ 400 = 1/4 = <b>25%</b>.<br>Outro caminho: o total foi multiplicado por 1,5 e a quantidade por 1,2; o preço unitário foi multiplicado por 1,5 ÷ 1,2 = 1,25.<br>Erros: 50% é a variação do valor total (de 80.000 para 120.000), que mistura preço e quantidade; 30% é subtrair as variações (50% − 20%), quando o certo é dividir os fatores (1,5 ÷ 1,2); 20% é 100 ÷ 500, base no preço novo (é também a variação da quantidade); 40% é ler os 40 mil reais a mais no total como percentual."
+  },
+  {
+   "id": "m03-q36",
+   "sub": "tabela de percentuais (totais diferentes)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A tabela mostra, para três secretarias de um município, o percentual do orçamento anual de cada uma que já havia sido gasto até o fim de junho.<table><thead><tr><th>Secretaria</th><th>Parcela do próprio orçamento já gasta</th></tr></thead><tbody><tr><td>Obras</td><td>45%</td></tr><tr><td>Saúde</td><td>60%</td></tr><tr><td>Educação</td><td>50%</td></tr></tbody></table>Com base apenas nesses dados, é necessariamente verdadeiro que, até o fim de junho,",
+   "alternativas": [
+    "a Secretaria de Saúde gastou, em reais, mais do que a de Obras.",
+    "as três secretarias, juntas, gastaram mais da metade da soma de seus orçamentos.",
+    "o orçamento anual da Secretaria de Saúde é o maior dos três.",
+    "a Secretaria de Educação gastou, em reais, menos do que a de Saúde.",
+    "a Secretaria de Obras ainda tinha mais da metade do seu orçamento por gastar."
+   ],
+   "correta": 4,
+   "explicacao": "Cada percentual tem como base o orçamento da própria secretaria, e a tabela não informa nenhum orçamento em reais. Só dá para afirmar o que depende de uma secretaria sozinha.<br><b>Verdadeira:</b> Obras gastou 45% do que tem; faltam 100% − 45% = 55%, mais da metade, qualquer que seja o orçamento.<br><b>Contraexemplo para as demais:</b> suponha orçamentos de 10 milhões para Obras, 1 milhão para Saúde e 10 milhões para Educação. Obras gastou 4,5 milhões, Saúde 0,6 milhão e Educação 5 milhões. Então Saúde gastou menos que Obras, Educação gastou mais que Saúde, o orçamento da Saúde é o menor e, juntas, gastaram 10,1 de 21 milhões, menos da metade.<br>O erro explorado é comparar percentuais de totais diferentes como se fossem quantidades: 60% de pouco pode ser menos que 45% de muito."
+  },
+  {
+   "id": "m03-q37",
+   "sub": "troca de base",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O custo estimado da obra A é 60% maior que o custo estimado da obra B. Nessas condições, o custo da obra B é menor que o custo da obra A em",
+   "alternativas": [
+    "37,5%",
+    "40%",
+    "60%",
+    "62,5%",
+    "160%"
+   ],
+   "correta": 0,
+   "explicacao": "A diferença em reais é a mesma nas duas frases; o que muda é a base da comparação. Sem valores, suponha B = 100.<br><b>1.</b> A é 60% maior: A = 160.<br><b>2.</b> Diferença: 160 − 100 = 60.<br><b>3.</b> \"B é menor que A em\": agora a base é A. 60 ÷ 160 = 3/8 = <b>37,5%</b>.<br><b>Conferência:</b> 160 × (1 − 0,375) = 160 × 0,625 = 100.<br>Erros: 60% é achar que a volta é igual à ida, mantendo a base B; 40% é fazer 100 − 60; 62,5% é 100 ÷ 160, quanto B representa de A (o que se pede é quanto falta para chegar a A); 160% é quanto A representa de B."
+  },
+  {
+   "id": "m03-q38",
+   "sub": "troca de base",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em um projeto viário, a largura da calçada corresponde a 25% da largura da pista de rolamento. Nesse projeto, a largura da pista corresponde a que porcentagem da largura da calçada?",
+   "alternativas": [
+    "400%",
+    "300%",
+    "125%",
+    "75%",
+    "4%"
+   ],
+   "correta": 0,
+   "explicacao": "25% é 1/4: a calçada tem um quarto da largura da pista. Invertendo a frase, a pista tem 4 vezes a largura da calçada, e 4 vezes = <b>400%</b>.<br>Com números: se a pista mede 8 m, a calçada mede 25% de 8 = 2 m; pista ÷ calçada = 8 ÷ 2 = 4 = 400%.<br>Regra: se A é x% de B, então B é (100 ÷ x) × 100% de A. Aqui, 100 ÷ 25 = 4 → 400%.<br>Erros: 300% é quanto a pista é <b>maior</b> que a calçada (6 m a mais sobre 2 m); a pergunta foi a quanto ela <b>corresponde</b>; 125% é somar 25% a 100%; 75% é o complemento, 100% − 25%; 4% é escrever o quociente 4 como percentual sem multiplicar por 100."
+  },
+  {
+   "id": "m03-q39",
+   "sub": "variações sucessivas (achar a taxa que falta)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A dotação de uma prefeitura para manutenção de vias em 2025 foi 25% maior que a de 2024. Em 2026, houve um corte, e a dotação ficou apenas 10% maior que a de 2024. Em relação à dotação de 2025, a de 2026 é menor em",
+   "alternativas": [
+    "15%",
+    "10%",
+    "12%",
+    "88%",
+    "35%"
+   ],
+   "correta": 2,
+   "explicacao": "Variações sucessivas multiplicam fatores; para achar a que falta, compare os valores. Sem valores no enunciado, suponha 100 em 2024.<br><b>1.</b> 2025: 100 × 1,25 = 125.<br><b>2.</b> 2026: 100 × 1,10 = 110.<br><b>3.</b> De 2025 para 2026: queda de 125 − 110 = 15 sobre a base 125.<br><b>4.</b> 15 ÷ 125 = 3/25 = <b>12%</b>. Pelos fatores: 1,10 ÷ 1,25 = 0,88, queda de 12%.<br><b>Conferência:</b> 125 × 0,88 = 110.<br>Erros: 15% é subtrair os percentuais (25 − 10), o que usa a dotação de 2024 como base, e o enunciado pede a de 2025; 88% é 110 ÷ 125, quanto a dotação de 2026 representa da de 2025, e não a redução; 35% é a soma 25 + 10; 10% é o aumento que restou em relação a 2024."
+  },
+  {
+   "id": "m03-q40",
+   "sub": "valor original (pergunta deslocada)",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Uma empresa contratada por uma prefeitura recebe o valor de cada medição de serviço com desconto de 5%, referente a uma taxa prevista em contrato. Em certo mês, depois de aplicado esse desconto, a empresa recebeu R$ 57.000,00. O valor descontado nessa medição foi de",
+   "alternativas": [
+    "R$ 2.850,00",
+    "R$ 60.000,00",
+    "R$ 3.000,00",
+    "R$ 54.150,00",
+    "R$ 59.850,00"
+   ],
+   "correta": 2,
+   "explicacao": "O desconto de 5% incide sobre o valor cheio da medição, que não foi dado. Os 57.000 reais são o que sobrou: 95% do valor cheio.<br><b>1.</b> 95% = 57.000. Como 95 = 19 × 5 e 57 = 19 × 3, cada 5% vale 57.000 ÷ 19 = 3.000.<br><b>2.</b> O desconto é exatamente 5%: <b>3.000 reais</b>.<br><b>3.</b> Valor cheio da medição: 57.000 + 3.000 = 60.000.<br><b>Conferência:</b> 5% de 60.000 = 3.000; 60.000 − 3.000 = 57.000.<br>Erros: 2.850 reais são 5% de 57.000, percentual aplicado sobre o valor já descontado (a pegadinha mais comum da banca); 60.000 reais é o valor cheio, intermediário; 59.850 reais são 57.000 × 1,05, tentativa de \"devolver\" os 5% sobre a base errada; 54.150 reais são 57.000 × 0,95, descontar de novo."
+  }
+ ],
+ "mapa": {
+  "centro": "Porcentagem",
+  "ramos": [
+   {
+    "titulo": "Fator",
+    "itens": [
+     "+15% → × 1,15; −15% → × 0,85",
+     "+8% → fator 1,08 (não 1,8)",
+     "Voltar: valor final ÷ fator"
+    ]
+   },
+   {
+    "titulo": "Sucessivos",
+    "itens": [
+     "Multiplique os fatores, não some",
+     "+20% e −20% → 0,96: queda de 4%",
+     "Sem valor? Comece com 100"
+    ]
+   },
+   {
+    "titulo": "Variação e pontos percentuais",
+    "itens": [
+     "(novo − antigo) ÷ antigo",
+     "8% → 10%: +2 p.p. = +25%",
+     "Troca de base: +25% volta com −20%"
+    ]
+   },
+   {
+    "titulo": "Partes e grupos",
+    "itens": [
+     "parte ÷ todo: 40/250 = 16%",
+     "Mesmo total soma; totais diferentes, não",
+     "Dois grupos: x e total − x; nunca a média"
+    ]
+   },
+   {
+    "titulo": "Lucro e parcelas",
+    "itens": [
+     "Lucro: a base é o custo ou a venda?",
+     "Custo 80, venda 100: 25% sobre custo, 20% sobre venda",
+     "Acréscimo só no saldo devedor"
+    ]
+   },
+   {
+    "titulo": "Pegadinhas VUNESP",
+    "itens": [
+     "Percentual aplicado sobre o valor final",
+     "Releia: original, final ou diferença?",
+     "Refaça a conta no sentido da ida"
+    ]
+   }
+  ]
+ }
+}
