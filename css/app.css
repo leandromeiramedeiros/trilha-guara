@@ -177,3 +177,5 @@ input.num:focus{outline:none;border-color:var(--accent)}
 .card.vf{padding:18px 16px;min-height:32vh;display:flex;flex-direction:column;justify-content:center}
 .card.vf.ok{border-color:var(--ok)} .card.vf.bad{border-color:var(--bad)}
 .grade.two{display:grid;grid-template-columns:1fr 1fr;gap:10px} .grade.two .btn{min-height:64px;font-size:1.15rem;font-weight:700}
+.chip,.btn.sm{min-height:44px}
+.numrow ~ .btn.ghost.sm{margin-top:10px}

@@ -61,15 +61,26 @@ export function frases(html, max = 150) {
   for (const s of sents) { const k = out.length - 1; if (k >= 0 && plainLen(out[k]) + plainLen(s) <= max) out[k] += ' ' + s; else out.push(s); }
   return out;
 }
+const BLOCO = new Set(['P', 'OL', 'UL', 'DIV', 'TABLE', 'SVG', 'FIGURE', 'H1', 'H2', 'H3', 'H4', 'BLOCKQUOTE', 'DETAILS', 'PRE', 'HR']);
+/* nós do primeiro nível; texto e marcação inline soltos (b, i, sup...) são reunidos em parágrafos, um por <br> */
+function topo(html) {
+  const tpl = document.createElement('template'); tpl.innerHTML = html || '';
+  const out = []; let p = null;
+  const flush = () => { if (p && p.textContent.trim()) out.push(p); p = null; };
+  for (const n of [...tpl.content.childNodes]) {
+    if (n.nodeType === 1 && BLOCO.has(n.tagName.toUpperCase())) { flush(); out.push(n); }
+    else if (n.nodeType === 1 && n.tagName === 'BR') flush();
+    else if (n.nodeType === 1 || n.nodeType === 3) (p = p || document.createElement('p')).append(n);
+  }
+  flush();
+  return out;
+}
 /* quebra o HTML de uma tela em blocos pequenos: frases, itens de lista, tabela, figura */
 export function trechos(html, max = 150) {
-  const tpl = document.createElement('template'); tpl.innerHTML = html || '';
   const out = [];
-  for (const n of [...tpl.content.childNodes]) {
-    if (n.nodeType === 3) { if (n.textContent.trim()) out.push(h('p', null, n.textContent.trim())); continue; }
-    if (n.nodeType !== 1) continue;
+  for (const n of topo(html)) {
     const tag = n.tagName.toLowerCase();
-    if (tag === 'p' && !n.querySelector('svg,table')) for (const s of frases(n.innerHTML, max)) out.push(h('p', { html: s }));
+    if (tag === 'p' && !n.querySelector('svg,table')) for (const s of frases(n.innerHTML.trim(), max)) out.push(h('p', { html: s }));
     else if ((tag === 'ul' || tag === 'ol') && n.children.length > 1) {
       // itens curtos vizinhos ficam no mesmo trecho (até ~110 caracteres)
       let cur = null, len = 0;
@@ -86,12 +97,11 @@ export function trechos(html, max = 150) {
 
 /* resolução em passos: cada item de lista numerada é um passo; o resto vira trechos curtos */
 export function blocos(html) {
-  const tpl = document.createElement('template'); tpl.innerHTML = html || '';
   const out = [];
-  for (const n of [...tpl.content.childNodes]) {
-    if (n.nodeType === 1 && n.tagName === 'OL' && n.children.length > 1) {
+  for (const n of topo(html)) {
+    if (n.tagName === 'OL' && n.children.length > 1) {
       [...n.children].forEach((li, k) => out.push(h('div', { class: 'step' }, h('div', { class: 'n' }, `Passo ${k + 1}`), h('div', { class: 'content', html: li.innerHTML }))));
-    } else { const d = document.createElement('div'); d.append(n.cloneNode(true)); out.push(...trechos(d.innerHTML, 260)); }
+    } else out.push(...trechos(n.outerHTML, 260));
   }
   return out;
 }

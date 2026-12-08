@@ -4,7 +4,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { P, readJ, writeJ, topicFile, sha } from './lib.mjs';
 import { validateTopic } from './validate.mjs';
 import { execFileSync } from 'node:child_process';
-import { validateTreino, treinoFile } from './validate-treino.mjs';
+import { validateTreinoObj, treinoFile } from './validate-treino.mjs';
 
 // Tópico com edição em andamento (arquivo diferente do último commit) só entra com o conteúdo novo
 // se estiver em PUBLICAR=id1,id2; senão o manifest descreve a versão já publicada (git HEAD),
@@ -23,7 +23,14 @@ const pend = [];
 const emEdicao = [];
 const treinoFora = [];
 /* treino (roteiros, guiadas, certo/errado): arquivo à parte; se não validar, só ele fica de fora */
-const treinoDe = id => { if (!existsSync(treinoFile(id))) return undefined; const { errs, stats } = validateTreino(id); if (errs.length) { treinoFora.push(`${id} (${errs[0]})`); return undefined; } return { hash: sha(readFileSync(treinoFile(id), 'utf8')), ...stats }; };
+/* validado contra a versão do tópico que o manifest publica (não a que está em edição) */
+const treinoDe = (id, t) => {
+  if (!existsSync(treinoFile(id))) return undefined;
+  let errs, stats;
+  try { ({ errs, stats } = validateTreinoObj(id, readJ(treinoFile(id)), t)); } catch (e) { errs = ['JSON inválido: ' + e.message]; }
+  if (errs.length) { treinoFora.push(`${id} (${errs[0]})`); return undefined; }
+  return { hash: sha(readFileSync(treinoFile(id), 'utf8')), ...stats };
+};
 // Tópicos publicados com valores de norma ainda não conferidos na fonte oficial (o app avisa o aluno).
 const conferir = new Set(existsSync(P('tools', 'conferir.json')) ? readJ(P('tools', 'conferir.json')) : []);
 const topics = plano.topicos.map(meta => {
@@ -37,7 +44,7 @@ const topics = plano.topicos.map(meta => {
   if (!PUBLICAR.has(meta.id) && dirty(meta.id)) { const hr = headRaw(meta.id); if (hr != null) { raw = hr; emEdicao.push(meta.id); } }
   const t = JSON.parse(raw.replace(/^﻿/, ''));
   ready++; nq += t.questoes.length; nf += t.flashcards.length; nl += t.licoes.length;
-  return { ...base, ready: true, conferir: conferir.has(meta.id) || undefined, hash: sha('r2' + raw), licoes: t.licoes.map(l => ({ id: l.id, titulo: l.titulo, min: l.min })), nQuestoes: t.questoes.length, nFlash: t.flashcards.length, treino: treinoDe(meta.id) };
+  return { ...base, ready: true, conferir: conferir.has(meta.id) || undefined, hash: sha('r2' + raw), licoes: t.licoes.map(l => ({ id: l.id, titulo: l.titulo, min: l.min })), nQuestoes: t.questoes.length, nFlash: t.flashcards.length, treino: treinoDe(meta.id, t) };
 });
 const manifest = { gerado: new Date().toISOString().slice(0, 10), prova: plano.prova, materias: plano.materias, ordem: plano.ordem, provasOficiais: plano.provasOficiais || [], topics };
 manifest.versao = sha(JSON.stringify(manifest));

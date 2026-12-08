@@ -125,7 +125,9 @@ export async function viewImprimir(view, topicId, setTitle, params) {
         h('div', { class: 'tag' }, 'Tipo de folha'), chips(TIPOS, k => k === tipo, k => { tipo = k; }),
         tipo === 'caderno' ? [h('div', { class: 'tag mt' }, 'Questões'), chips(QTDS.map(x => [x, String(x)]), k => k === n, k => { n = k; })] : null),
       h('button', { class: 'btn primary block', onclick: () => window.print() }, 'Imprimir ou salvar em PDF'),
-      h('p', { class: 'small muted center mt' }, 'No iPhone: Compartilhar → Imprimir; no computador, Ctrl+P'),
+      h('p', { class: 'small muted center mt' }, navigator.standalone || matchMedia('(display-mode: standalone)').matches
+        ? 'Se nada acontecer aqui no app instalado, abra o endereço do app no Safari (ou no computador) e imprima por lá.'
+        : 'No iPhone: Compartilhar → Imprimir; no computador, Ctrl+P'),
       task ? h('button', { class: 'btn block mt', onclick: feito }, 'Já tenho a folha: marcar como feito') : null,
       h('p', { class: 'small muted mt mb' }, 'Pré-visualização:'));
     folha.className = 'pr-folha pr-t-' + tipo;

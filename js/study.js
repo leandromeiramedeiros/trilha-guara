@@ -53,7 +53,7 @@ export async function viewTopico(view, id, setTitle) {
   const nCards = t.flashcards.length;
   const reais = await provasPorTopico(id);
   const sf = await semFonte(id);
-  const tr = await treino(id);
+  const tr = await treino(id).catch(() => null);
   const practice = async (n, calc) => startQuiz({ title: meta.titulo, ids: await pickTopic(id, n, calc), back: '#/t/' + id });
   mount(view, 
     h('div', { class: 'row wrap mb' }, h('span', { class: 'pill ' + meta.materia }, m.materias[meta.materia].nome), h('span', { class: 'pill' }, `~${meta.peso} questão(ões) na prova`)),

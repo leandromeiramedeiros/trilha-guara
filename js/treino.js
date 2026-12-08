@@ -7,20 +7,24 @@ import { runNext, nextLabel } from './flow.js';
 import { h, mount, pct, shuffle, rng, hash, addDays, diffDays, toast } from './util.js';
 
 const C = new Map();
+/* null = o tópico não tem treino. Se o arquivo existe mas não carregou (sem rede), lança erro e NÃO guarda a falha. */
 export async function treino(id) {
   if (C.has(id)) return C.get(id);
   const m = await manifest(), e = m.byId[id];
-  let j = null;
-  if (e && e.ready && e.treino) { try { const r = await fetch(`data/treino/${id}.json?v=${e.treino.hash}`); if (r.ok) j = await r.json(); } catch (err) { j = null; } }
+  if (!(e && e.ready && e.treino)) { C.set(id, null); return null; }
+  const r = await fetch(`data/treino/${id}.json?v=${e.treino.hash}`);
+  if (!r.ok) throw new Error('treino ' + r.status);
+  const j = await r.json();
   C.set(id, j);
   return j;
 }
 /* aceita 1.234,5 | 1234.5 | 12,5 % | R$ 40 */
 export function parseNum(s) {
+  if (/[\/:]|\d\s*[a-zA-Z]+\s*\d/.test(String(s || ''))) return NaN; // fração, hora ou "7h15": não adivinha
   let x = String(s || '').replace(/[^\d.,-]/g, '');
   if (!x || !/\d/.test(x)) return NaN;
   if (x.includes(',')) x = x.replace(/\./g, '').replace(',', '.');
-  else if (/^-?\d{1,3}(\.\d{3})+$/.test(x)) x = x.replace(/\./g, '');
+  else if (/^-?[1-9]\d{0,2}(\.\d{3})+$/.test(x)) x = x.replace(/\./g, ''); // 1.500 = milhar; 0.125 = decimal
   return Number(x);
 }
 const fmtNum = v => { const [i, d] = String(v).split('.'); return i.replace(/\B(?=(\d{3})+(?!\d))/g, '.') + (d ? ',' + d : ''); };
@@ -52,10 +56,13 @@ function pickGuiadas(tr, n, only) {
 
 export async function viewGuiada(view, topicId, setTitle, params) {
   const task = params.get('task'), back = task ? '#/hoje' : '#/t/' + topicId;
-  const t = await topic(topicId), tr = await treino(topicId);
+  const h0 = location.hash;
+  const t = await topic(topicId), tr = await treino(topicId); // sem rede e sem cache: o erro sobe para a rota (a tarefa não é concluída)
+  if (location.hash !== h0) return; // o aluno já saiu desta tela
   setTitle('Passo a passo: ' + t.titulo, back);
   document.body.classList.add('focus');
-  const queue = tr ? pickGuiadas(tr, Number(params.get('n')) || 3, params.get('g')) : [];
+  // só guiadas cuja questão existe na versão do tópico que o app carregou
+  const queue = tr ? pickGuiadas({ ...tr, guiadas: (tr.guiadas || []).filter(g => t.qById[g.q]) }, Math.max(1, Number(params.get('n')) || 3), params.get('g')) : [];
   if (!queue.length) { if (task) completeTask(task); mount(view, h('div', { class: 'card center' }, h('h2', null, 'Sem resolução guiada aqui ainda'), h('p', { class: 'muted' }, 'Este tópico ainda não tem questões com passo a passo interativo.')), fim(task, back)); return; }
   let gi = 0, feitos = 0, somaOk = 0;
   const bar = h('i');
@@ -93,7 +100,7 @@ export async function viewGuiada(view, topicId, setTitle, params) {
         mount(stage, h('div', { class: 'content big', html: p.pergunta }), btns, fb, dica);
         mount(actions);
       } else {
-        const inp = h('input', { type: 'text', inputmode: 'decimal', autocomplete: 'off', class: 'num', placeholder: 'sua resposta', 'aria-label': 'Sua resposta' });
+        const inp = h('input', { type: 'text', inputmode: 'decimal', autocomplete: 'off', autocorrect: 'off', enterkeyhint: 'done', class: 'num', placeholder: 'sua resposta', 'aria-label': 'Sua resposta' });
         const check = () => {
           const v = parseNum(inp.value);
           if (Number.isNaN(v)) { toast('Digite um número.'); return; }
@@ -101,9 +108,11 @@ export async function viewGuiada(view, topicId, setTitle, params) {
           wrong(); inp.select();
           if (miss >= 2) resolve(false, fmtNum(p.valor) + (p.unidade ? ' ' + p.unidade : ''));
         };
-        inp.addEventListener('keydown', e => { if (e.key === 'Enter') check(); });
-        mount(stage, h('div', { class: 'content big', html: p.pergunta }), h('div', { class: 'row numrow' }, inp, p.unidade ? h('span', { class: 'muted' }, p.unidade) : null), fb, dica);
-        mount(actions, h('button', { class: 'btn primary block', onclick: check }, 'Conferir'));
+        inp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); check(); } });
+        // "Conferir" fica logo abaixo do campo: o teclado numérico do iPhone não tem Enter e cobriria um botão no rodapé
+        mount(stage, h('div', { class: 'content big', html: p.pergunta }), h('div', { class: 'row numrow' }, inp, p.unidade ? h('span', { class: 'muted' }, p.unidade) : null),
+          h('button', { class: 'btn primary block', onclick: check }, 'Conferir'), fb, dica);
+        mount(actions);
       }
     }
     function close() {
@@ -134,18 +143,21 @@ export async function viewGuiada(view, topicId, setTitle, params) {
 async function vfPool(topicId) {
   const m = await manifest();
   const ids = topicId && topicId !== 'mix' ? [topicId] : m.topics.filter(t => t.ready && t.treino && t.treino.v && S.unlocked[t.id]).map(t => t.id);
-  const out = [];
-  for (const id of ids) { const tr = await treino(id); if (tr && tr.vf) for (const v of tr.vf) out.push({ v, topico: m.byId[id].titulo, materia: m.byId[id].materia }); }
+  const out = []; let falhou = 0;
+  for (const id of ids) { const tr = await treino(id).catch(() => { falhou++; return null; }); if (tr && tr.vf) for (const v of tr.vf) out.push({ v, topico: m.byId[id].titulo, materia: m.byId[id].materia }); }
+  if (!out.length && falhou) throw new Error('Sem conexão: este treino ainda não foi baixado.'); // não é "sem afirmações": a tarefa fica pendente
   return out;
 }
 export async function viewVF(view, topicId, setTitle, params) {
   const task = params.get('task'), back = task ? '#/hoje' : topicId && topicId !== 'mix' ? '#/t/' + topicId : '#/praticar';
+  const h0 = location.hash;
+  const pool = await vfPool(topicId);
+  if (location.hash !== h0) return;
   setTitle('Certo ou errado', back);
   document.body.classList.add('focus');
-  const pool = await vfPool(topicId);
   const t0 = today(), r = rng(hash('vf' + (topicId || 'mix') + t0 + Object.keys(S.vf).length));
   const rank = it => { const o = S.vf[it.v.id]; return o && o.due && diffDays(o.due, t0) >= 0 ? 0 : !o ? 1 : 2 + (o.last ? 1 / (1 + diffDays(o.last, t0)) : 0); };
-  const queue = shuffle(pool, r).sort((a, b) => rank(a) - rank(b)).slice(0, Number(params.get('n')) || 10);
+  const queue = shuffle(pool, r).sort((a, b) => rank(a) - rank(b)).slice(0, Math.max(1, Number(params.get('n')) || 10));
   if (!queue.length) { if (task) completeTask(task); mount(view, h('div', { class: 'card center' }, h('h2', null, 'Sem afirmações aqui ainda'), h('p', { class: 'muted' }, 'O certo/errado aparece depois da primeira aula de um tópico que tenha esse treino.')), fim(task, back)); return; }
   let i = 0, ok = 0, streak = 0, best = 0;
   const total = queue.length, bar = h('i'), box = h('div', { class: 'licao' });
@@ -157,7 +169,7 @@ export async function viewVF(view, topicId, setTitle, params) {
     const answer = val => {
       const right = val === v.certo;
       const o = S.vf[v.id] || (S.vf[v.id] = { n: 0, ok: 0 });
-      o.n++; o.last = t0; if (right) { o.ok++; o.due = null; } else o.due = addDays(t0, 2);
+      o.last = t0; if (!it.again) { o.n++; if (right) { o.ok++; o.due = null; } else o.due = addDays(t0, 2); } // a repetição da mesma rodada não apaga a revisão marcada
       logDay('vf'); save();
       if (right) { if (!it.again) ok++; streak++; best = Math.max(best, streak); } else { streak = 0; if (!it.again) queue.push({ ...it, again: true }); }
       card.classList.add(right ? 'ok' : 'bad');

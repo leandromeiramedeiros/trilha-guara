@@ -67,7 +67,8 @@ export async function buildSession(date) {
   const L = queue.slice(0, quota);
   const blocks = [];
   const m = await manifest();
-  const anyG = m.topics.some(t => t.treino && t.treino.g && S.unlocked[t.id]), anyVF = m.topics.some(t => t.treino && t.treino.v && S.unlocked[t.id]);
+  const hasT = (k, mats) => m.topics.some(t => t.ready && t.treino && t.treino[k] && S.unlocked[t.id] && (!mats || mats.includes(t.materia)));
+  const anyG = hasT('g'), anyVF = hasT('v');
   if (mode === 'bus') {
     // ônibus = leitura mínima: sprints curtos alternando aula em trechos, flashcards e questões curtas
     // por aula: aula → (1ª do trecho: flashcards) → passo a passo guiado e certo/errado do tópico, uma vez por tópico → questões curtas
@@ -89,7 +90,7 @@ export async function buildSession(date) {
     blocks.push({ titulo: 'Bloco 1 · Teoria com papel e caneta', sub: '≈ 90 min', tarefas: withQ(first, 10) });
     if (sim) blocks.push({ titulo: 'Bloco 2 · Simulado completo', sub: '3 h cronometradas · 50 questões', tarefas: [T('simulado', 'Simulado no formato da prova', 180)] });
     else {
-      blocks.push({ titulo: 'Bloco 2 · Matemática intensiva', sub: '≈ 60 min', tarefas: [tMental(15), ...(anyG ? [tGuiada(null, 4, ['mat'])] : []), tMisto(25, 'papel', ['mat'], '25 questões de Matemática')] });
+      blocks.push({ titulo: 'Bloco 2 · Matemática intensiva', sub: '≈ 60 min', tarefas: [tMental(15), ...(hasT('g', ['mat']) ? [tGuiada(null, 4, ['mat'])] : []), tMisto(25, 'papel', ['mat'], '25 questões de Matemática')] });
       blocks.push({ titulo: 'Bloco 3 · Específicas', sub: '≈ 70 min', tarefas: [...withQ(rest, 8), ...(anyVF ? [tVF(null, 20)] : []), tMisto(20, 'papel', ['ce'], '20 questões de Específicas')] });
     }
     blocks.push({ titulo: `Bloco ${sim ? 3 : 4} · Revisão`, sub: '≈ 40 min', tarefas: [tCards(60), tErros(20), tMisto(12, 'papel', ['pt', 'info'], '12 questões: Português e Informática')] });
