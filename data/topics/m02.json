@@ -1141,6 +1141,326 @@
    ],
    "correta": 3,
    "explicacao": "Os restos são diferentes (5, 9 e 12), mas a falta para completar o pacote é a mesma: 8 − 5 = 12 − 9 = 15 − 12 = 3. Logo, N + 3 é múltiplo de 8, 12 e 15.<br>1) MMC(8, 12, 15) = 2³ × 3 × 5 = 120.<br>2) N + 3 = 120, 240, 360, 480, 600… Entre 400 e 500 para N: N + 3 = 480 → N = 477.<br>3) Conferência: 477 = 8 × 59 + 5 = 12 × 39 + 9 = 15 × 31 + 12.<br>4) Soma dos algarismos: 4 + 7 + 7 = <b>18</b>.<br>Distratores: 12 vem de 480 (esqueceu de subtrair 3); 15 vem de 483 (somou 3) ou de 357 (múltiplo errado, 360 − 3); 21 vem de 597 (600 − 3, fora da faixa); 9 vem de 360 (múltiplo errado e sem ajuste)."
+  },
+  {
+   "id": "m02-q41",
+   "sub": "MDC: ladrilho quadrado máximo",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma sala de 2,40 m por 3,90 m receberá placas quadradas iguais, do maior tamanho possível, com lado inteiro em centímetros e sem cortes. Para cobrir perdas na obra, compra-se 25% a mais de placas, que são vendidas apenas em caixas fechadas com 12 unidades. O número mínimo de caixas a comprar é",
+   "alternativas": [
+    "8.",
+    "9.",
+    "10.",
+    "11.",
+    "12."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede o número de CAIXAS. Dados: sala 240 cm × 390 cm, placa quadrada máxima, 25% de perda, caixa com 12 placas.</li><li>Placa quadrada máxima sem corte = MDC dos lados: 240 = 2⁴ × 3 × 5 e 390 = 2 × 3 × 5 × 13 → MDC = 2 × 3 × 5 = 30 cm.</li><li>Placas: 240 ÷ 30 = 8 e 390 ÷ 30 = 13 → 8 × 13 = 104 placas.</li><li>Com perda: 104 × 1,25 = 130 placas.</li><li>Caixas: 130 ÷ 12 = 10,83… → não se compra caixa pela metade: <b>11 caixas</b>. Conferência: 11 × 12 = 132 ≥ 130 e 10 × 12 = 120 &lt; 130.</li></ol><p><b>Erro típico:</b> 9 sai de esquecer os 25% (104 ÷ 12 ≈ 8,7 → 9); 8 é esse mesmo erro arredondado para baixo; 10 é 130 ÷ 12 arredondado para baixo (faltariam placas); 12 aplica os 25% sobre as 9 caixas (11,25 → 12).</p>"
+  },
+  {
+   "id": "m02-q42",
+   "sub": "MDC: kits iguais",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um almoxarifado tem 480 itens de proteção: 25% são capacetes, 35% são pares de luvas e o restante são óculos. Serão montados kits idênticos, no maior número possível, usando todos os itens. Quantos óculos haverá em cada kit?",
+   "alternativas": [
+    "8",
+    "5",
+    "7",
+    "16",
+    "24"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede quantos ÓCULOS vão em cada kit (não o número de kits). Dados: 480 itens, 25% capacetes, 35% luvas, o resto óculos.</li><li>Quantidades: capacetes 0,25 × 480 = 120; luvas 0,35 × 480 = 168; óculos 480 − 120 − 168 = 192 (que são 40%).</li><li>Maior número de kits iguais = MDC(120, 168, 192). Fatorando: 120 = 2³ × 3 × 5; 168 = 2³ × 3 × 7; 192 = 2⁶ × 3 → MDC = 2³ × 3 = 24 kits.</li><li>Óculos por kit: 192 ÷ 24 = <b>8</b>. Conferência: cada kit tem 5 capacetes + 7 pares de luvas + 8 óculos = 20 itens, e 24 × 20 = 480.</li></ol><p><b>Erro típico:</b> 24 é o número de kits (a primeira conta, não a pedida); 5 e 7 são capacetes e luvas por kit; 16 sai de usar 12 como divisor comum (192 ÷ 12), que não é o máximo.</p>"
+  },
+  {
+   "id": "m02-q43",
+   "sub": "MMC – contagem de coincidências (semáforos)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Na fachada da prefeitura, uma luz pisca a cada 1 min 12 s e outra a cada 1 min 48 s. Às 19h as duas piscaram juntas. Contando a das 19h, quantas vezes as duas piscarão juntas até as 20h, inclusive?",
+   "alternativas": [
+    "16",
+    "17",
+    "18",
+    "34",
+    "51"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede o NÚMERO de piscadas juntas entre 19h e 20h, contando a das 19h. Dados: 1 min 12 s e 1 min 48 s.</li><li>Converta para segundos: 1 min 12 s = 60 + 12 = 72 s; 1 min 48 s = 60 + 48 = 108 s. Período de 1 h = 3.600 s.</li><li>Coincidem a cada MMC(72, 108): 72 = 2³ × 3² e 108 = 2² × 3³ → MMC = 2³ × 3³ = 216 s (3 min 36 s).</li><li>Depois das 19h: 3.600 ÷ 216 = 16,6… → 16 coincidências completas até as 20h (216 × 16 = 3.456 s).</li><li>Somando a das 19h: 16 + 1 = <b>17</b>. Conferência: a 17ª depois seria em 3.672 s, já passou das 20h.</li></ol><p><b>Erro típico:</b> 16 esquece a coincidência das 19h; 18 arredonda 16,6 para cima e ainda soma 1; 34 usa 108 s como intervalo (33 + 1); 51 usa 72 s como intervalo (50 + 1).</p>"
+  },
+  {
+   "id": "m02-q44",
+   "sub": "MDC – cubos em bloco retangular",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Uma caixa de madeira tem medidas internas de 60 cm, 84 cm e 108 cm. Ela será preenchida totalmente, sem folgas, por blocos cúbicos iguais, com a maior aresta possível em número inteiro de centímetros. O número de blocos necessários é",
+   "alternativas": [
+    "21",
+    "35",
+    "63",
+    "315",
+    "2.520"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede o NÚMERO de cubos. Dados: dimensões internas 60 cm × 84 cm × 108 cm; cubo de maior aresta possível, sem folga.</li><li>A aresta precisa dividir as três medidas e ser a maior: aresta = MDC(60, 84, 108).</li><li>Fatorando: 60 = 2² × 3 × 5; 84 = 2² × 3 × 7; 108 = 2² × 3³ → MDC = 2² × 3 = 12 cm.</li><li>Cubos em cada direção: 60 ÷ 12 = 5; 84 ÷ 12 = 7; 108 ÷ 12 = 9.</li><li>Total = 5 × 7 × 9 = <b>315</b> cubos. Conferência por volume: 60 × 84 × 108 = 544.320 cm³ e 315 × 12³ = 315 × 1.728 = 544.320 cm³.</li></ol><p><b>Erro típico:</b> 21 soma 5 + 7 + 9 em vez de multiplicar; 35 e 63 multiplicam só duas direções (esquecem a altura); 2.520 usa aresta de 6 cm (divisor comum, mas não o máximo): 10 × 14 × 18.</p>"
+  },
+  {
+   "id": "m02-q45",
+   "sub": "MMC – data e dia da semana",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Três equipamentos de uma estação de bombeamento recebem revisão a cada 12, 18 e 20 dias. Na quarta-feira, 10 de março de 2027, os três foram revisados juntos. A próxima revisão simultânea dos três ocorrerá em",
+   "alternativas": [
+    "5 de setembro, domingo.",
+    "6 de setembro, segunda-feira.",
+    "6 de setembro, quarta-feira.",
+    "10 de setembro, sexta-feira.",
+    "10 de setembro, segunda-feira."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede a DATA e o DIA DA SEMANA. Dados: ciclos de 12, 18 e 20 dias; início na quarta, 10/03/2027.</li><li>MMC(12, 18, 20): 12 = 2² × 3; 18 = 2 × 3²; 20 = 2² × 5 → MMC = 2² × 3² × 5 = 180 dias.</li><li>Datas, mês a mês: de 10/03 a 31/03 são 21 dias (sobram 159); abril 30 (129); maio 31 (98); junho 30 (68); julho 31 (37); agosto 31 (6) → 6 de setembro.</li><li>Dia da semana: 180 = 7 × 25 + 5 → avança 5 dias a partir de quarta: qui, sex, sáb, dom, <b>segunda-feira</b>.</li><li>Resposta: <b>6 de setembro, segunda-feira</b>. Conferência: 21 + 30 + 31 + 30 + 31 + 31 + 6 = 180.</li></ol><p><b>Erro típico:</b> 10 de setembro sai de contar todo mês com 30 dias (6 × 30): com sexta-feira, o dia real dessa data; com segunda-feira, o avanço de 5 dias aplicado à data errada. Quarta-feira supõe que 180 é múltiplo de 7; 5 de setembro conta 10 de março como 1º dia.</p>"
+  },
+  {
+   "id": "m02-q46",
+   "sub": "MMC com resto comum",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um lote tem mais de 300 e menos de 400 lajotas. Empilhando-as de 9 em 9, de 12 em 12 ou de 15 em 15, sobram sempre 4 lajotas. Se 25% do lote for usado na calçada da escola, quantas lajotas restarão?",
+   "alternativas": [
+    "91",
+    "270",
+    "273",
+    "276",
+    "364"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede quantas lajotas RESTAM depois de usar 25%. Dados: 300 &lt; N &lt; 400; resto 4 nas divisões por 9, 12 e 15.</li><li>Se sempre sobram 4, então N − 4 é múltiplo comum de 9, 12 e 15.</li><li>MMC(9, 12, 15): 9 = 3²; 12 = 2² × 3; 15 = 3 × 5 → MMC = 2² × 3² × 5 = 180. Múltiplos: 180, 360, 540…</li><li>N − 4 = 360 → N = 364 (o único entre 300 e 400). Prova: 364 = 9 × 40 + 4 = 12 × 30 + 4 = 15 × 24 + 4.</li><li>Restam 75%: 0,75 × 364 = <b>273</b>. Conferência: usadas 364 ÷ 4 = 91, e 91 + 273 = 364.</li></ol><p><b>Erro típico:</b> 364 é o lote inteiro (etapa intermediária); 91 é o que foi usado, não o que restou; 270 esquece de somar o resto 4 (0,75 × 360); 276 soma 4 duas vezes (0,75 × 368).</p>"
+  },
+  {
+   "id": "m02-q47",
+   "sub": "MMC – engrenagens",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Numa betoneira, a engrenagem A, de 24 dentes, está acoplada à engrenagem B, de 40 dentes, e as marcas de ambas estão alinhadas. A engrenagem A gira a 30 voltas por minuto. Nos 3 minutos seguintes, quantas vezes as marcas voltarão a ficar alinhadas?",
+   "alternativas": [
+    "6",
+    "18",
+    "30",
+    "54",
+    "90"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede QUANTAS vezes as marcas se alinham em 3 min. Dados: A com 24 dentes, B com 40 dentes, A a 30 voltas/min.</li><li>As marcas se reencontram quando passa um número de dentes múltiplo de 24 e de 40: MMC(24, 40). 24 = 2³ × 3 e 40 = 2³ × 5 → MMC = 2³ × 3 × 5 = 120 dentes.</li><li>Voltas de A por alinhamento: 120 ÷ 24 = 5 voltas (B dá 120 ÷ 40 = 3 voltas).</li><li>Voltas de A em 3 min: 30 × 3 = 90 voltas.</li><li>Alinhamentos: 90 ÷ 5 = <b>18</b>. Conferência: 1 alinhamento a cada 10 s (5 voltas a 30 por minuto), e 180 s ÷ 10 s = 18.</li></ol><p><b>Erro típico:</b> 90 é o total de voltas de A (esqueceu o MMC); 30 divide 90 pelas 3 voltas de B, que valem para B, não para A; 54 é o número de voltas de B em 3 min (18 por minuto); 6 é a contagem de apenas 1 minuto.</p>"
+  },
+  {
+   "id": "m02-q48",
+   "sub": "MDC – lotes quadrados com área",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um terreno retangular de 48 m por 72 m será dividido em lotes quadrados iguais, do maior tamanho possível, sem sobra de terreno. Em cada lote, 25% da área será reservada para jardim. A área de cada lote que poderá ser construída é de",
+   "alternativas": [
+    "108 m².",
+    "144 m².",
+    "432 m².",
+    "576 m².",
+    "2.592 m²."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede a área CONSTRUÍVEL de UM lote. Dados: terreno 48 m × 72 m; lote quadrado máximo; 25% para jardim.</li><li>Lado do maior quadrado que divide os dois lados = MDC(48, 72): 48 = 2⁴ × 3 e 72 = 2³ × 3² → MDC = 2³ × 3 = 24 m.</li><li>Área de um lote: 24 × 24 = 576 m² (são 2 × 3 = 6 lotes).</li><li>Construível = 75% do lote: 0,75 × 576 = <b>432 m²</b>. Conferência: jardim 576 ÷ 4 = 144 m², e 432 + 144 = 576.</li></ol><p><b>Erro típico:</b> 576 m² esquece de tirar o jardim; 144 m² é a área do jardim; 108 m² usa lado 12 m (divisor comum, não o máximo): 0,75 × 144; 2.592 m² é a área construível do terreno inteiro (0,75 × 3.456).</p>"
+  },
+  {
+   "id": "m02-q49",
+   "sub": "múltiplos com custo (pacotes)",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Parafusos são vendidos em pacotes com 6 unidades, a R$ 9,00 o pacote, e porcas, em pacotes com 15 unidades, a R$ 12,00 o pacote. Um encarregado quer comprar pacotes fechados para ter a mesma quantidade de parafusos e de porcas, sendo pelo menos 100 de cada, com o menor gasto possível. Ele gastará",
+   "alternativas": [
+    "R$ 69,00.",
+    "R$ 180,00.",
+    "R$ 207,00.",
+    "R$ 276,00.",
+    "R$ 345,00."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede o GASTO total. Dados: parafusos 6 por pacote (R$ 9,00); porcas 15 por pacote (R$ 12,00); quantidades iguais e pelo menos 100.</li><li>Quantidade igual nos dois produtos = múltiplo comum de 6 e 15. MMC(6, 15) = 30, então as quantidades possíveis são 30, 60, 90, 120…</li><li>Menor múltiplo de 30 que chega a 100: 120 (90 não basta).</li><li>Pacotes: parafusos 120 ÷ 6 = 20 → 20 × 9 = R$ 180,00; porcas 120 ÷ 15 = 8 → 8 × 12 = R$ 96,00.</li><li>Total: 180 + 96 = <b>R$ 276,00</b>. Conferência: cada bloco de 30 custa 5 × 9 + 2 × 12 = 69, e 4 × 69 = 276.</li></ol><p><b>Erro típico:</b> R$ 69,00 para no MMC (só 30 de cada); R$ 207,00 compra 90 de cada (menos de 100); R$ 345,00 vai até 150; R$ 180,00 soma só os parafusos.</p>"
+  },
+  {
+   "id": "m02-q50",
+   "sub": "MMC × MDC: achar os números",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Duas inspeções periódicas de uma ponte ocorrem a cada x dias e a cada y dias, com x menor que y. Sabe-se que x + y = 156, que o MDC de x e y é 12 e que o MMC de x e y é 432. A diferença y − x, em dias, é",
+   "alternativas": [
+    "36",
+    "48",
+    "108",
+    "420",
+    "60"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede a DIFERENÇA y − x. Dados: x + y = 156, MDC = 12, MMC = 432.</li><li>Como 12 divide os dois: x = 12p e y = 12q, com p e q primos entre si. Então MMC = 12 × p × q.</li><li>12 × p × q = 432 → p × q = 36. Pares primos entre si com produto 36: (1, 36) e (4, 9).</li><li>Soma: 12(p + q) = 156 → p + q = 13 → só (4, 9) serve, pois 4 + 9 = 13 (o par 1 e 36 daria 12 e 432, soma 444). Logo x = 48 e y = 108.</li><li>Diferença: 108 − 48 = <b>60</b>. Conferência: 48 × 108 = 5.184 = 12 × 432 (MDC × MMC = produto).</li></ol><p><b>Erro típico:</b> 48 e 108 são os próprios números (etapa intermediária); 36 é o produto p × q; 420 é 432 − 12, subtrair MMC e MDC não tem sentido aqui.</p>"
+  },
+  {
+   "id": "m02-q51",
+   "sub": "MDC: kits iguais",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A Defesa Civil do município vai montar kits de emergência idênticos usando 54 lanternas, 90 capas de chuva e 126 garrafas de água, no maior número possível de kits e sem sobrar nenhum item. Em cada kit, o número de garrafas de água supera o de lanternas em",
+   "alternativas": [
+    "2.",
+    "4.",
+    "15.",
+    "18.",
+    "72."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede: em cada kit, garrafas − lanternas. Dados: 54 lanternas, 90 capas e 126 garrafas. \"Maior número de kits iguais, sem sobra\" → MDC.</li><li>Fatorar: 54 = 2 × 3³; 90 = 2 × 3² × 5; 126 = 2 × 3² × 7.</li><li>MDC = fatores comuns com o menor expoente: 2 × 3² = 18 kits.</li><li>Por kit: 54 ÷ 18 = 3 lanternas; 90 ÷ 18 = 5 capas; 126 ÷ 18 = 7 garrafas.</li><li>Diferença: 7 − 3 = <b>4</b>. Conferência: 18 × 3 = 54 e 18 × 7 = 126.</li></ol><p><b>Erro típico:</b> 18 é o número de kits (parou no MDC); 72 = 126 − 54 é a diferença no estoque inteiro, não por kit; 15 = 3 + 5 + 7 é o total de itens do kit; 2 = 5 − 3 compara capas com lanternas.</p>"
+  },
+  {
+   "id": "m02-q52",
+   "sub": "MDC – estacas em perímetro",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma praça tem a forma de um triângulo com lados de 105 m, 135 m e 165 m. A prefeitura vai instalar postes ao longo de todo o contorno, com um poste em cada vértice, todos igualmente espaçados e com o maior espaçamento possível. O número de postes será",
+   "alternativas": [
+    "15.",
+    "24.",
+    "28.",
+    "30.",
+    "27."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede: número de postes. O espaçamento deve caber exato em 105, 135 e 165 m e ser o maior possível → MDC.</li><li>MDC(105, 135, 165): os três são divisíveis por 15, e os quocientes 7, 9 e 11 não têm divisor comum → espaçamento de 15 m.</li><li>Intervalos por lado: 105 ÷ 15 = 7; 135 ÷ 15 = 9; 165 ÷ 15 = 11 → 7 + 9 + 11 = 27 intervalos.</li><li>Contorno fechado: o último intervalo termina no primeiro poste, então postes = intervalos = <b>27</b>. Conferência: 405 m ÷ 15 m = 27.</li></ol><p><b>Erro típico:</b> 30 soma \"intervalos + 1\" em cada lado (8 + 10 + 12), contando cada vértice duas vezes; 28 aplica a regra da linha aberta (27 + 1); 24 = 27 − 3 desconta os vértices sem motivo; 15 é o espaçamento, em metros.</p>"
+  },
+  {
+   "id": "m02-q53",
+   "sub": "MMC – engrenagens",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No guincho de uma obra, a engrenagem A, com 20 dentes, gira acoplada à engrenagem B, com 32 dentes. Marca-se com tinta o par de dentes que está em contato. Até que esses dois dentes marcados voltem a se tocar pela primeira vez, a engrenagem B terá dado",
+   "alternativas": [
+    "5 voltas.",
+    "8 voltas.",
+    "13 voltas.",
+    "160 voltas.",
+    "4 voltas."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede: voltas da engrenagem B (32 dentes). Pelo ponto de contato passa o mesmo número de dentes nas duas; as marcas se reencontram num múltiplo comum de 20 e 32 → MMC.</li><li>Fatorar: 20 = 2² × 5; 32 = 2⁵.</li><li>MMC = 2⁵ × 5 = 160 dentes.</li><li>B: 160 ÷ 32 = <b>5 voltas</b> (A: 160 ÷ 20 = 8 voltas). Conferência: a engrenagem maior gira menos.</li></ol><p><b>Erro típico:</b> 8 voltas é a resposta da engrenagem A; 160 é o MMC em dentes, não em voltas; 4 é o MDC(20, 32), ferramenta trocada; 13 = 8 + 5 soma as voltas das duas.</p>"
+  },
+  {
+   "id": "m02-q54",
+   "sub": "MDC: número de pedaços",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para montar um guarda-corpo, o serralheiro da prefeitura tem três tubos de aço, com 2,40 m, 3,60 m e 4,20 m. Ele vai cortá-los em pedaços todos do mesmo comprimento, o maior possível, sem sobra. O total de pedaços obtidos será",
+   "alternativas": [
+    "14.",
+    "34.",
+    "17.",
+    "51.",
+    "60."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede: total de pedaços. Pedaço igual e o maior possível, que caiba exato nos três tubos → MDC. Em centímetros: 240, 360 e 420 cm.</li><li>Fatorar: 240 = 2⁴ × 3 × 5; 360 = 2³ × 3² × 5; 420 = 2² × 3 × 5 × 7 → MDC = 2² × 3 × 5 = 60 cm.</li><li>Pedaços por tubo: 240 ÷ 60 = 4; 360 ÷ 60 = 6; 420 ÷ 60 = 7.</li><li>Total: 4 + 6 + 7 = <b>17 pedaços</b>. Conferência: 17 × 0,60 m = 10,20 m = 2,40 + 3,60 + 4,20.</li></ol><p><b>Erro típico:</b> 60 é o comprimento do pedaço, em cm (parou no MDC); 14 = 3 + 5 + 6 é o número de cortes, não de pedaços; 34 e 51 saem de pedaços de 30 cm e de 20 cm, que dividem os três tubos mas não são o maior.</p>"
+  },
+  {
+   "id": "m02-q55",
+   "sub": "MDC: fileiras iguais",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O viveiro municipal tem 72 mudas de ipê e 108 mudas de jacarandá. Elas serão plantadas em fileiras, cada fileira com uma só espécie, todas as fileiras com o mesmo número de mudas, sendo esse número o maior possível. O total de fileiras será",
+   "alternativas": [
+    "3.",
+    "10.",
+    "36.",
+    "5.",
+    "180."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede: total de fileiras. \"Mesmo número de mudas por fileira, o maior possível\" → o MDC(72, 108) dá as mudas de cada fileira.</li><li>Fatorar: 72 = 2³ × 3²; 108 = 2² × 3³ → MDC = 2² × 3² = 36 mudas por fileira.</li><li>Fileiras: ipê 72 ÷ 36 = 2; jacarandá 108 ÷ 36 = 3.</li><li>Total: 2 + 3 = <b>5 fileiras</b>. Conferência: 5 × 36 = 180 = 72 + 108.</li></ol><p><b>Erro típico:</b> 36 é o número de mudas por fileira (resposta intermediária); 180 é o total de mudas; 3 conta só as fileiras de jacarandá; 10 usa 18 mudas por fileira (4 + 6), divisor comum que não é o maior.</p>"
+  },
+  {
+   "id": "m02-q56",
+   "sub": "MDC: ladrilhos em dois ambientes",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "O piso de duas salas retangulares de uma unidade de saúde, uma de 4,20 m × 6,30 m e outra de 2,10 m × 3,50 m, será revestido com placas quadradas, todas do mesmo tamanho, do maior tamanho possível, com lado em número inteiro de centímetros e sem cortes. O total de placas usadas nas duas salas será",
+   "alternativas": [
+    "69.",
+    "21.",
+    "54.",
+    "70.",
+    "276."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede: total de placas nas duas salas. A mesma placa serve às duas, então o lado divide as quatro medidas: 420, 630, 210 e 350 cm → MDC das quatro.</li><li>Como 210 divide 420 e 630, basta o MDC(210, 350): 210 = 2 × 3 × 5 × 7 e 350 = 2 × 5² × 7 → 2 × 5 × 7 = 70 cm.</li><li>Sala 1: (420 ÷ 70) × (630 ÷ 70) = 6 × 9 = 54 placas.</li><li>Sala 2: (210 ÷ 70) × (350 ÷ 70) = 3 × 5 = 15 placas.</li><li>Total: 54 + 15 = <b>69 placas</b>. Conferência pela área: (26,46 + 7,35) m² ÷ 0,49 m² = 33,81 ÷ 0,49 = 69.</li></ol><p><b>Erro típico:</b> 54 conta só a primeira sala; 70 é o lado da placa, em cm; 21 usa uma placa diferente em cada sala (210 cm na primeira → 2 × 3 = 6, mais 15 na segunda); 276 usa placa de 35 cm, divisor comum mas não o maior (216 + 60).</p>"
+  },
+  {
+   "id": "m02-q57",
+   "sub": "MMC: dia da semana",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Num canteiro de obras, o gerador 1 é abastecido a cada 18 horas e o gerador 2, a cada 30 horas. Os dois foram abastecidos juntos numa segunda-feira, às 8h. Eles voltarão a ser abastecidos juntos, pela primeira vez, na",
+   "alternativas": [
+    "segunda-feira, às 14h.",
+    "terça-feira, às 20h.",
+    "quinta-feira, às 2h.",
+    "quinta-feira, às 15h30.",
+    "sexta-feira, às 2h."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede: dia e hora da próxima coincidência. Ciclos de 18 h e 30 h, juntos na segunda às 8h → MMC em horas.</li><li>Fatorar: 18 = 2 × 3²; 30 = 2 × 3 × 5 → MMC = 2 × 3² × 5 = 90 h.</li><li>Converter: 90 ÷ 24 = 3, resto 18 → 3 dias e 18 h.</li><li>Segunda, 8h + 3 dias = quinta, 8h.</li><li>Quinta, 8h + 18 h = \"26h\" de quinta = <b>sexta-feira, às 2h</b>. Conferência: 90 = 5 × 18 = 3 × 30.</li></ol><p><b>Erro típico:</b> \"quinta, às 2h\" soma 8 h + 18 h e esquece de passar para o dia seguinte; \"quinta, às 15h30\" lê 3,75 dias como 3 dias e 7,5 h; \"segunda, às 14h\" usa o MDC (6 h); \"terça, às 20h\" usa o produto 18 × 30 = 540 h = 22 dias e 12 h.</p>"
+  },
+  {
+   "id": "m02-q58",
+   "sub": "MMC – contagem até a k-ésima coincidência",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Em 2027, ano em que fevereiro tem 28 dias, a vigilância sanitária inspeciona a cozinha de uma escola municipal a cada 12 dias e o almoxarifado da mesma escola a cada 18 dias. As duas inspeções ocorreram juntas em 20 de janeiro, que é a 1ª coincidência. A 3ª coincidência ocorrerá em",
+   "alternativas": [
+    "25 de fevereiro.",
+    "31 de março.",
+    "1º de abril.",
+    "2 de abril.",
+    "8 de maio."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede: a data da 3ª coincidência, sendo 20 de janeiro a 1ª. Ciclos de 12 e 18 dias → MMC.</li><li>Fatorar: 12 = 2² × 3; 18 = 2 × 3² → MMC = 2² × 3² = 36 dias.</li><li>Da 1ª até a 3ª coincidência há 2 intervalos: 2 × 36 = 72 dias depois de 20 de janeiro.</li><li>Janeiro: 31 − 20 = 11 dias → faltam 72 − 11 = 61.</li><li>Fevereiro (28 dias) → faltam 61 − 28 = 33.</li><li>Março (31 dias) → faltam 33 − 31 = 2 → <b>2 de abril</b>. Conferência: a 2ª coincidência, 36 dias após 20/jan, cai em 25 de fevereiro.</li></ol><p><b>Erro típico:</b> 25 de fevereiro é a 2ª coincidência; 8 de maio soma 3 intervalos (108 dias); 31 de março trata fevereiro como mês de 30 dias; 1º de abril usa fevereiro com 29 dias.</p>"
+  },
+  {
+   "id": "m02-q59",
+   "sub": "múltiplos com razão (caixas de tamanhos diferentes)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Tubos de PVC de 100 mm são vendidos em amarrados de 12 unidades, e tubos de 50 mm, em amarrados de 10 unidades. Para uma obra de drenagem, a prefeitura vai comprar apenas amarrados fechados, de modo a ter exatamente 2 tubos de 100 mm para cada 3 tubos de 50 mm. O menor número total de amarrados que atende a essa condição é",
+   "alternativas": [
+    "5.",
+    "9.",
+    "14.",
+    "11.",
+    "28."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede: o menor total de amarrados. Sejam a amarrados de 12 (12a tubos de 100 mm) e b amarrados de 10 (10b tubos de 50 mm).</li><li>Montagem da razão: 12a ÷ 10b = 2 ÷ 3 → produto cruzado: 36a = 20b.</li><li>Simplificando por 4: 9a = 5b. Menores inteiros: a = 5 e b = 9.</li><li>Tubos: 12 × 5 = 60 de 100 mm e 10 × 9 = 90 de 50 mm; 60 : 90 = 2 : 3.</li><li>Total: 5 + 9 = <b>14 amarrados</b>.</li></ol><p><b>Erro típico:</b> 5 = 2 + 3 aplica a razão aos amarrados (24 e 30 tubos, razão 4 : 5); 11 sai do MMC(12, 10) = 60 tubos de cada tipo (5 + 6), ignorando a razão; 9 inverte a razão (3 : 2 → a = 5 e b = 4); 28 cumpre a razão, mas é o dobro do mínimo.</p>"
+  },
+  {
+   "id": "m02-q60",
+   "sub": "MMC – horário de reencontro",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Numa obra noturna em uma avenida, três sinalizadores luminosos piscaram juntos às 21h50. O primeiro pisca a cada 1 min 12 s, o segundo a cada 48 s e o terceiro a cada 2 min. Os três voltarão a piscar juntos, pela primeira vez, às",
+   "alternativas": [
+    "21h50min24s.",
+    "22h02.",
+    "21h52min24s.",
+    "21h57min20s.",
+    "22h18."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede: o horário da próxima coincidência. Unidades misturadas: passar tudo para segundos. 1 min 12 s = 72 s; 48 s; 2 min = 120 s.</li><li>Fatorar: 72 = 2³ × 3²; 48 = 2⁴ × 3; 120 = 2³ × 3 × 5.</li><li>MMC = 2⁴ × 3² × 5 = 720 s.</li><li>Converter: 720 ÷ 60 = 12 min.</li><li>21h50 + 12 min = <b>22h02</b>. Conferência: 720 = 10 × 72 = 15 × 48 = 6 × 120.</li></ol><p><b>Erro típico:</b> 22h18 converte 1 min 12 s em 112 s (MMC de 1.680 s = 28 min); 21h57min20s lê 720 s como 7 min 20 s; 21h52min24s esquece o terceiro sinalizador (MMC(72, 48) = 144 s); 21h50min24s usa o MDC (24 s).</p>"
   }
  ],
  "mapa": {

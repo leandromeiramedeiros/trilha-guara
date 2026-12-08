@@ -1131,6 +1131,326 @@
    ],
    "correta": 2,
    "explicacao": "1) Com n secretarias, cada uma envia n − 1 relatórios: total n(n − 1) = 240 (aqui o envio tem sentido, então A para B e B para A contam separado). 2) Dois consecutivos de produto 240: 16 × 15. Logo n = 16. 3) Com 2 a mais, n = 18: 18 × 17 = 306 relatórios. 4) A mais: 306 − 240 = 66. Erros que levam aos distratores: 306 é o novo total, não o acréscimo pedido; 272 é 17 × 16, de quem soma só 1 secretaria; 32 é 272 − 240, o acréscimo com 1 secretaria a mais; 34 conta só os relatórios enviados pelas 2 novas secretarias (2 × 17), esquecendo os que as antigas passam a enviar a elas. Conferência pelo raciocínio direto: as 2 novas enviam 17 cada (34) e as 16 antigas enviam 2 a mais cada (32); 34 + 32 = 66."
+  },
+  {
+   "id": "m07-q41",
+   "sub": "volume: base retangular e conversão de litros",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma cisterna de uma escola municipal tem forma de bloco retangular, com 1,2 m de altura e capacidade de 18.000 litros. O comprimento da base mede 2 m a mais do que a largura. O fundo e as quatro paredes internas serão impermeabilizados (a tampa, não). A área a ser impermeabilizada é de",
+   "alternativas": [
+    "15,0 m²",
+    "34,2 m²",
+    "19,2 m²",
+    "49,2 m²",
+    "24,6 m²"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede a área do fundo + 4 paredes (sem tampa). Dados: altura 1,2 m; capacidade 18.000 L; comprimento = largura + 2 m.</li><li>Converta: 1 m³ = 1.000 L, então 18.000 L = 18 m³. Volume = área da base × altura.</li><li>Área da base = 18 ÷ 1,2 = 15 m².</li><li>Com largura x: x(x + 2) = 15 → x² + 2x − 15 = 0. Dois números de produto −15 e soma −2: 3 e −5. Largura 3 m, comprimento 5 m.</li><li>Paredes = perímetro × altura = 2(3 + 5) × 1,2 = 16 × 1,2 = 19,2 m².</li><li>Total = fundo + paredes = 15 + 19,2 = 34,2 m². Conferência: 3 × 5 × 1,2 = 18 m³ = 18.000 L.</li></ol><p><b>Erro típico:</b> 19,2 m² é só a área das paredes; 15,0 m² é só o fundo; 49,2 m² inclui a tampa (15 + 15 + 19,2); 24,6 m² usa o meio perímetro (3 + 5 = 8) nas paredes.</p>"
+  },
+  {
+   "id": "m07-q42",
+   "sub": "mesmo valor, preço e quantidade variando",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "A Secretaria de Obras gastou R$ 600,00 na compra de certa quantidade de metros de mangueira. Se cada metro custasse R$ 2,00 a menos, com os mesmos R$ 600,00 teriam sido comprados 15 metros a mais. Em relação ao preço original do metro, a redução de R$ 2,00 corresponde a",
+   "alternativas": [
+    "25%",
+    "10%",
+    "15%",
+    "20%",
+    "8%"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede a redução de R$ 2,00 em porcentagem do preço ORIGINAL. Primeiro é preciso achar esse preço p (em R$/m).</li><li>Com n metros: p · n = 600 e (p − 2)(n + 15) = 600. Abrindo a 2ª: pn + 15p − 2n − 30 = 600 → 15p − 2n = 30 → n = (15p − 30) ÷ 2.</li><li>Substitua em pn = 600: p(15p − 30) ÷ 2 = 600 → 15p² − 30p = 1.200 → p² − 2p − 80 = 0.</li><li>Produto −80 e soma 2: 10 e −8. Preço só pode ser positivo: p = R$ 10,00 (n = 60 m).</li><li>Redução = 2 ÷ 10 = 0,20 = 20%. Conferência: 8 × 75 = 600, ou seja, R$ 8,00 o metro e 60 + 15 = 75 m.</li></ol><p><b>Erro típico:</b> 25% calcula 2 sobre o preço novo (2 ÷ 8), base errada; 10% e 8% são os preços original e novo lidos como porcentagem; 15% é a quantidade a mais confundida com o percentual.</p>"
+  },
+  {
+   "id": "m07-q43",
+   "sub": "soma conhecida e produto conhecido",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um lote retangular tem 120 m² de área, e a média aritmética entre as medidas da frente e da lateral é 11,5 m. Será construída uma passarela reta ligando dois cantos opostos do lote. O comprimento dessa passarela é",
+   "alternativas": [
+    "17 m",
+    "23 m",
+    "15 m",
+    "46 m",
+    "7 m"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede a diagonal do retângulo (passarela entre cantos opostos). Dados: área 120 m², média dos lados 11,5 m.</li><li>Média de 2 valores = soma ÷ 2, então a soma dos lados é 2 × 11,5 = 23 m. Os lados têm soma 23 e produto 120.</li><li>Equação: x² − 23x + 120 = 0. Dois números de soma 23 e produto 120: 8 e 15. Lados 8 m e 15 m.</li><li>Pitágoras: d² = 8² + 15² = 64 + 225 = 289.</li><li>d = √289 = 17 m. Conferência: 17 é maior que o maior lado (15) e menor que a soma (23), como deve ser.</li></ol><p><b>Erro típico:</b> 23 m é a soma dos lados; 15 m é só o maior lado; 46 m é o perímetro; 7 m é a diferença entre os lados.</p>"
+  },
+  {
+   "id": "m07-q44",
+   "sub": "retângulo: área para perímetro",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "O piso de uma sala retangular foi revestido, sem sobras nem cortes, com 1.200 lajotas quadradas de 40 cm de lado. O comprimento da sala mede 4 m a mais do que a largura. Será instalado rodapé em todo o contorno da sala, exceto no vão da porta, que tem 0,80 m. O comprimento de rodapé necessário é",
+   "alternativas": [
+    "56,00 m",
+    "27,20 m",
+    "47,20 m",
+    "63,20 m",
+    "55,20 m"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede o rodapé = perímetro da sala − vão da porta (0,80 m). Dados: 1.200 lajotas de 40 cm × 40 cm; comprimento = largura + 4 m.</li><li>Área de uma lajota: 0,4 m × 0,4 m = 0,16 m² (converta cm para m antes de multiplicar).</li><li>Área da sala = 1.200 × 0,16 = 192 m².</li><li>Com largura x: x(x + 4) = 192 → x² + 4x − 192 = 0. Produto −192 e soma −4: 12 e −16. Largura 12 m, comprimento 16 m.</li><li>Perímetro = 2(12 + 16) = 56 m.</li><li>Rodapé = 56 − 0,80 = 55,20 m. Conferência: 12 × 16 = 192 m² ✓.</li></ol><p><b>Erro típico:</b> 56,00 m esquece de descontar a porta; 27,20 m usa o meio perímetro (28 − 0,8); 47,20 m e 63,20 m tratam a sala como quadrado de lado 12 m ou 16 m.</p>"
+  },
+  {
+   "id": "m07-q45",
+   "sub": "calçada de largura x em volta",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um espelho d'água retangular de uma praça mede 8 m por 5 m. Em todo o seu contorno externo será plantada uma faixa de grama de largura constante. Com a faixa, a área total ocupada (espelho d'água mais grama) ficará 35% maior do que a área do espelho d'água. O perímetro externo da faixa de grama será de",
+   "alternativas": [
+    "26 m",
+    "28 m",
+    "30 m",
+    "34 m",
+    "15 m"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede o perímetro EXTERNO (contorno da grama). Dados: espelho 8 m × 5 m = 40 m²; área total = 40 × 1,35.</li><li>Área total = 40 × 1,35 = 54 m².</li><li>Com faixa de largura x, cada dimensão ganha 2x (um x de cada lado): (8 + 2x)(5 + 2x) = 54.</li><li>Abrindo: 40 + 26x + 4x² = 54 → 4x² + 26x − 14 = 0 → 2x² + 13x − 7 = 0.</li><li>Bhaskara: Δ = 169 + 56 = 225; x = (−13 ± 15) ÷ 4 → x = 0,5 ou x = −7. Largura não é negativa: x = 0,5 m.</li><li>Medidas externas: 9 m × 6 m. Perímetro = 2(9 + 6) = 30 m. Conferência: 9 × 6 = 54 = 1,35 × 40 ✓.</li></ol><p><b>Erro típico:</b> 26 m é o perímetro do espelho d'água; 28 m soma x só uma vez a cada dimensão (8,5 × 5,5); 34 m usa x = 1 (10 × 7); 15 m é o meio perímetro.</p>"
+  },
+  {
+   "id": "m07-q46",
+   "sub": "Bhaskara com a ≠ 1 em problema",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma bomba A, sozinha, enche um reservatório em certo número de horas; a bomba B, sozinha, leva 2 horas a mais do que A. Ligadas juntas, desde o início, elas enchem o reservatório vazio em 2 h 24 min. Num dia, A funcionou sozinha por 1 hora e foi desligada; B, sozinha, terminou de encher o reservatório. B trabalhou durante",
+   "alternativas": [
+    "4 h 30 min",
+    "4 h 50 min",
+    "6 h 00 min",
+    "5 h 00 min",
+    "1 h 48 min"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede o tempo de B no 2º dia. Dados: A leva x h, B leva x + 2 h, juntas 2 h 24 min. Converta: 24 min = 0,4 h, logo 2,4 h = <span class=\"frac\"><span>12</span><span>5</span></span> h.</li><li>Em 1 h, A enche <span class=\"frac\"><span>1</span><span>x</span></span>, B enche <span class=\"frac\"><span>1</span><span>x + 2</span></span> e juntas <span class=\"frac\"><span>5</span><span>12</span></span> do reservatório: <span class=\"frac\"><span>1</span><span>x</span></span> + <span class=\"frac\"><span>1</span><span>x + 2</span></span> = <span class=\"frac\"><span>5</span><span>12</span></span>.</li><li>Multiplicando por 12x(x + 2): 12(2x + 2) = 5x(x + 2) → 5x² − 14x − 24 = 0.</li><li>Δ = 196 + 480 = 676 = 26²; x = (14 ± 26) ÷ 10 → x = 4 ou x = −1,2. Logo A leva 4 h e B leva 6 h.</li><li>Em 1 h, A enche <span class=\"frac\"><span>1</span><span>4</span></span>. Falta <span class=\"frac\"><span>3</span><span>4</span></span>, que B faz em <span class=\"frac\"><span>3</span><span>4</span></span> × 6 = 4,5 h.</li><li>4,5 h = 4 h + 0,5 × 60 min = 4 h 30 min. Conferência: <span class=\"frac\"><span>1</span><span>4</span></span> + <span class=\"frac\"><span>1</span><span>6</span></span> = <span class=\"frac\"><span>5</span><span>12</span></span> ✓.</li></ol><p><b>Erro típico:</b> 4 h 50 min lê 4,5 h como 4 h 50 min; 6 h 00 min é o tempo de B enchendo tudo; 5 h 00 min só subtrai 1 h de 6 h; 1 h 48 min aplica <span class=\"frac\"><span>3</span><span>4</span></span> ao tempo das duas juntas.</p>"
+  },
+  {
+   "id": "m07-q47",
+   "sub": "incompleta com b = 0",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Num auditório municipal, as cadeiras estão em fileiras iguais, e o número de cadeiras em cada fileira é 50% maior do que o número de fileiras. Ao todo há 384 cadeiras. Por uma exigência de segurança, serão retiradas 2 fileiras inteiras e, em cada fileira que restar, 4 cadeiras. O número de cadeiras que permanecerão é",
+   "alternativas": [
+    "272",
+    "104",
+    "336",
+    "280",
+    "320"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede as cadeiras que FICAM. Dados: x fileiras, cada uma com x + 50% de x = 1,5x cadeiras; total 384.</li><li>Montagem: x · 1,5x = 384 → 1,5x² = 384 → x² = 256 (equação incompleta, b = 0).</li><li>x = √256 = 16 fileiras (a raiz −16 não serve). Cadeiras por fileira: 1,5 × 16 = 24.</li><li>Depois da retirada: 16 − 2 = 14 fileiras, cada uma com 24 − 4 = 20 cadeiras.</li><li>Permanecem 14 × 20 = 280 cadeiras. Conferência: saem 2 × 24 + 14 × 4 = 48 + 56 = 104, e 384 − 104 = 280 ✓.</li></ol><p><b>Erro típico:</b> 272 tira 4 cadeiras também das 2 fileiras já removidas (384 − 48 − 64); 104 é o número de cadeiras retiradas; 336 retira só as fileiras; 320 retira só as 4 cadeiras por fileira.</p>"
+  },
+  {
+   "id": "m07-q48",
+   "sub": "cada par conta uma vez",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Na preparação de um plano de obras, cada um dos coordenadores de uma prefeitura fez uma única videochamada com cada um dos outros coordenadores, sempre só os dois. Foram 66 videochamadas, cada uma com 15 minutos de duração. O tempo total que cada coordenador passou nessas videochamadas foi de",
+   "alternativas": [
+    "3 h 00 min",
+    "2 h 45 min",
+    "16 h 30 min",
+    "8 h 15 min",
+    "2 h 30 min"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede o tempo de UM coordenador, não o total de chamadas. Dados: cada par conversa uma vez; 66 chamadas; 15 min cada.</li><li>Com n coordenadores, cada par conta uma vez: n(n − 1) ÷ 2 = 66 → n(n − 1) = 132.</li><li>Dois consecutivos de produto 132: 12 × 11. Logo n = 12 coordenadores.</li><li>Cada coordenador fala com os outros 11: 11 × 15 = 165 min.</li><li>165 min = 120 + 45 = 2 h 45 min. Conferência: 12 × 11 ÷ 2 = 66 ✓.</li></ol><p><b>Erro típico:</b> 3 h 00 min usa 12 chamadas por pessoa (conta a si mesmo); 16 h 30 min é a duração de todas as 66 chamadas; 8 h 15 min é metade desse total; 2 h 30 min usa 10 chamadas por pessoa.</p>"
+  },
+  {
+   "id": "m07-q49",
+   "sub": "soma e produto (fatoração mental)",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Ao revisar um projeto, um engenheiro notou que as medidas, em metros, da frente e da lateral de um galpão retangular são as raízes da equação x² − 16x + k = 0, e que a lateral mede o triplo da frente. A área desse galpão é",
+   "alternativas": [
+    "64 m²",
+    "12 m²",
+    "16 m²",
+    "4 m²",
+    "48 m²"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede a área = frente × lateral = produto das raízes. Dados: equação x² − 16x + k = 0; lateral = 3 × frente.</li><li>Soma das raízes = −b ÷ a = 16. Com frente r e lateral 3r: r + 3r = 16 → 4r = 16.</li><li>r = 4 m (frente) e 3r = 12 m (lateral).</li><li>Área = 4 × 12 = 48 m², que é também o produto das raízes (k = 48). Conferência: 16² − 4 × 48 = 64 = 8², raízes (16 ± 8) ÷ 2 = 12 e 4 ✓.</li></ol><p><b>Erro típico:</b> 64 m² vem de impor raiz dupla (Δ = 0, k = 64), o que contradiz lados diferentes; 12 m² e 4 m² são os lados; 16 m² é a soma das raízes.</p>"
+  },
+  {
+   "id": "m07-q50",
+   "sub": "discriminante e número de raízes",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Numa planilha de cálculo, um parâmetro inteiro m aparece na equação x² + 6x + (m − 2) = 0. O engenheiro precisa que essa equação tenha duas raízes reais e diferentes. O maior valor inteiro que m pode assumir é",
+   "alternativas": [
+    "11",
+    "8",
+    "10",
+    "6",
+    "4"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede o maior m inteiro. Duas raízes reais e diferentes exigem Δ &gt; 0 (estritamente). Dados: a = 1, b = 6, c = m − 2.</li><li>Δ = b² − 4ac = 36 − 4 · 1 · (m − 2) = 36 − 4m + 8 = 44 − 4m.</li><li>44 − 4m &gt; 0 → 4m &lt; 44 → m &lt; 11.</li><li>Maior inteiro menor que 11: m = 10. Conferência: m = 10 dá Δ = 4 &gt; 0 (raízes −2 e −4); m = 11 dá Δ = 0, raiz dupla.</li></ol><p><b>Erro típico:</b> 11 aceita Δ = 0 (raiz dupla, não são diferentes); 8 esquece o −2 (36 − 4m &gt; 0); 6 erra o sinal ao distribuir (−4 · (−2) virou −8); 4 usa b² = 12 em vez de 36.</p>"
+  },
+  {
+   "id": "m07-q51",
+   "sub": "cada par conta uma vez",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No torneio de futsal entre as escolas municipais, cada escola jogou exatamente uma vez contra cada uma das outras, num total de 45 jogos. Cada escola inscreveu 12 atletas. O número total de atletas inscritos no torneio foi",
+   "alternativas": [
+    "108",
+    "120",
+    "132",
+    "540",
+    "1.080"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se o total de atletas. Dados: 45 jogos, cada par de escolas joga uma vez, 12 atletas por escola.</li><li>Montagem: cada uma das n escolas enfrenta as outras n − 1; como o jogo A×B é o mesmo que B×A, divide-se por 2: <span class=\"frac\"><span>n(n − 1)</span><span>2</span></span> = 45.</li><li>Multiplique por 2: n(n − 1) = 90. Dois números consecutivos com produto 90: 10 × 9. Logo n = 10 escolas.</li><li>Total de atletas: 10 × 12 = 120.</li><li>Resposta: 120 atletas. Conferência: 10 × 9 ÷ 2 = 45 jogos.</li></ol><p><b>Erro típico:</b> 108 usa 9 escolas (o n − 1); 132 usa 11; 540 multiplica os 45 jogos por 12; 1.080 esquece de dividir por 2 e multiplica 90 por 12.</p>"
+  },
+  {
+   "id": "m07-q52",
+   "sub": "retângulo: perímetro e área → lados",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O pátio retangular de um posto de saúde tem 38 m de perímetro e 84 m² de área. A frente do pátio é o seu menor lado. A medida da frente é",
+   "alternativas": [
+    "12 m",
+    "5 m",
+    "19 m",
+    "7 m",
+    "9,5 m"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se a frente (o menor lado). Dados: perímetro 38 m, área 84 m².</li><li>Montagem: dois lados vizinhos somam metade do perímetro, 38 ÷ 2 = 19 m, e multiplicados dão 84 m². Equação: x² − 19x + 84 = 0.</li><li>Procure dois números com soma 19 e produto 84: 7 × 12 = 84 e 7 + 12 = 19.</li><li>A frente é o menor lado: 7 m (o outro lado, 12 m, é a lateral).</li><li>Resposta: 7 m. Conferência: 2 × (7 + 12) = 38 m e 7 × 12 = 84 m².</li></ol><p><b>Erro típico:</b> 12 m é o lado maior; 19 m é o semiperímetro, um dado intermediário; 5 m é a diferença entre os lados; 9,5 m trata o pátio como quadrado (38 ÷ 4).</p>"
+  },
+  {
+   "id": "m07-q53",
+   "sub": "produto de números consecutivos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Num lado de uma rua, a numeração dos imóveis é formada só por números ímpares. Dois imóveis vizinhos desse lado têm números ímpares consecutivos cujo produto é 323. A soma dos números desses dois imóveis é",
+   "alternativas": [
+    "34",
+    "35",
+    "36",
+    "38",
+    "19"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se a soma de dois números ímpares consecutivos com produto 323.</li><li>Montagem: ímpares consecutivos diferem de 2, então são x e x + 2: x(x + 2) = 323, ou x² + 2x − 323 = 0.</li><li>√323 fica entre 17 e 18 (17² = 289; 18² = 324). Teste os ímpares em volta: 17 × 19 = 323.</li><li>Soma: 17 + 19 = 36.</li><li>Resposta: 36. Conferência: 17 × 19 = 18² − 1 = 323.</li></ol><p><b>Erro típico:</b> 35 trata como inteiros consecutivos (17 + 18); 34 e 38 dobram só um dos números; 19 é o maior número, não a soma.</p>"
+  },
+  {
+   "id": "m07-q54",
+   "sub": "produto com diferença conhecida",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na limpeza de um terreno, a prefeitura usou x caminhões, e cada caminhão fez x − 6 viagens, num total de 112 viagens. Em cada viagem, o caminhão levou 6 m³ de entulho. O volume de entulho levado por um único caminhão foi",
+   "alternativas": [
+    "48 m³",
+    "36 m³",
+    "60 m³",
+    "84 m³",
+    "672 m³"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se o volume levado por UM caminhão. Dados: x caminhões, x − 6 viagens cada, 112 viagens, 6 m³ por viagem.</li><li>Montagem: caminhões × viagens de cada = total: x(x − 6) = 112, ou x² − 6x − 112 = 0.</li><li>Dois números com diferença 6 e produto 112: 14 × 8. Logo x = 14 caminhões, cada um com 8 viagens.</li><li>Volume de um caminhão: 8 × 6 m³ = 48 m³.</li><li>Resposta: 48 m³. Conferência: 14 × 48 = 672 m³, que é 112 × 6.</li></ol><p><b>Erro típico:</b> 84 m³ usa 14 (o número de caminhões) no lugar das viagens; 672 m³ é o volume de todos os caminhões; 36 m³ usa o 6 da diferença como número de viagens; 60 m³ usa 10 viagens, chute por √112 ≈ 10,6.</p>"
+  },
+  {
+   "id": "m07-q55",
+   "sub": "descarte da raiz inadequada",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um lote de 300 placas de sinalização foi dividido igualmente entre as equipes de uma operação. O número de equipes somado ao número de placas recebidas por equipe dá 35. Sabe-se que cada equipe recebeu mais placas do que o número de equipes. O número de equipes foi",
+   "alternativas": [
+    "12",
+    "20",
+    "25",
+    "35",
+    "15"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se o número de equipes. Dados: equipes × placas por equipe = 300; equipes + placas por equipe = 35.</li><li>Montagem: com e equipes, cada uma recebe 35 − e placas: e(35 − e) = 300, ou e² − 35e + 300 = 0.</li><li>Dois números com soma 35 e produto 300: 15 × 20. As raízes são 15 e 20, ambas positivas.</li><li>Use a frase que decide: placas por equipe maior que o número de equipes. Logo 15 equipes com 20 placas cada.</li><li>Resposta: 15 equipes. Conferência: 15 × 20 = 300 e 15 + 20 = 35.</li></ol><p><b>Erro típico:</b> 20 é a raiz descartada (seriam 20 equipes com só 15 placas); 12 e 25 dividem 300, mas somam 37; 35 é a soma dada.</p>"
+  },
+  {
+   "id": "m07-q56",
+   "sub": "soma e produto conhecidos",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "A comissão de aprovação de projetos tem 34 membros, entre engenheiros e arquitetos, com mais engenheiros que arquitetos. Cada engenheiro formou uma única dupla com cada arquiteto, num total de 280 duplas diferentes. Se 2 engenheiros fossem substituídos por 2 arquitetos, o total de duplas possíveis passaria a ser",
+   "alternativas": [
+    "252",
+    "264",
+    "280",
+    "288",
+    "320"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se o novo total de duplas. Dados: 34 membros, 280 duplas engenheiro-arquiteto, mais engenheiros que arquitetos.</li><li>Montagem: E + A = 34 e E × A = 280 (cada engenheiro com cada arquiteto). Equação: x² − 34x + 280 = 0.</li><li>Dois números com soma 34 e produto 280: 14 × 20. Como há mais engenheiros: E = 20 e A = 14.</li><li>Troca: saem 2 engenheiros e entram 2 arquitetos: E = 18 e A = 16.</li><li>Novas duplas: 18 × 16 = 288.</li><li>Resposta: 288. Conferência: 18 + 16 = 34, e o produto sobe porque os grupos ficaram mais parecidos.</li></ol><p><b>Erro típico:</b> 252 = 18 × 14 só tira os engenheiros; 320 = 20 × 16 só acrescenta arquitetos; 264 = 12 × 22 inverte quem é o grupo maior; 280 supõe que, com o total igual, nada muda.</p>"
+  },
+  {
+   "id": "m07-q57",
+   "sub": "malha linhas × colunas",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "O estacionamento da prefeitura tinha as vagas dispostas em x fileiras, cada uma com x vagas. Na ampliação, foram criadas 3 fileiras a mais e cada fileira ganhou 2 vagas a mais, e o estacionamento passou a ter 156 vagas. O número de vagas acrescentadas na ampliação foi",
+   "alternativas": [
+    "30",
+    "50",
+    "56",
+    "100",
+    "156"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se quantas vagas foram acrescentadas. Dados: antes x fileiras de x vagas; depois x + 3 fileiras de x + 2 vagas; total final 156.</li><li>Montagem: (x + 3)(x + 2) = 156, ou x² + 5x − 150 = 0.</li><li>Atalho: x + 3 e x + 2 são consecutivos com produto 156 = 13 × 12. Logo x + 3 = 13 e x = 10.</li><li>Vagas antes: 10 × 10 = 100.</li><li>Acréscimo: 156 − 100 = 56 vagas.</li><li>Resposta: 56. Conferência: x² + 5x − 150 com x = 10 dá 100 + 50 − 150 = 0.</li></ol><p><b>Erro típico:</b> 100 é o total antigo e 156 o total novo; 30 conta só as 3 fileiras novas de 10 vagas; 50 soma 3 × 10 + 2 × 10 e esquece o canto 3 × 2 = 6.</p>"
+  },
+  {
+   "id": "m07-q58",
+   "sub": "despesa dividida com novos participantes",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um grupo de servidores combinou dividir igualmente R$ 2.400,00, valor do aluguel de um ônibus para uma visita técnica. Na véspera, mais 4 servidores entraram no grupo, a despesa foi redividida igualmente entre todos, e a parte de cada um ficou R$ 20,00 menor do que a combinada no início. Depois da entrada dos novos servidores, cada um pagou",
+   "alternativas": [
+    "R$ 80,00",
+    "R$ 100,00",
+    "R$ 120,00",
+    "R$ 140,00",
+    "R$ 150,00"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se o valor final por servidor. Dados: R$ 2.400,00 no total, 4 servidores a mais, cada um paga R$ 20,00 a menos.</li><li>Montagem: com n servidores no início, <span class=\"frac\"><span>2.400</span><span>n</span></span> − <span class=\"frac\"><span>2.400</span><span>n + 4</span></span> = 20.</li><li>Multiplique tudo por n(n + 4): 2.400 × 4 = 20 × n(n + 4), logo n(n + 4) = 480.</li><li>Dois números com diferença 4 e produto 480: 20 × 24. Então n = 20 e o grupo final tem 24 servidores.</li><li>Valor final: 2.400 ÷ 24 = R$ 100,00.</li><li>Resposta: R$ 100,00. Conferência: antes 2.400 ÷ 20 = R$ 120,00, e 120 − 100 = 20.</li></ol><p><b>Erro típico:</b> R$ 120,00 é a cota antes da entrada; R$ 140,00 soma os R$ 20,00 em vez de subtrair; R$ 80,00 desconta R$ 20,00 da cota final; R$ 150,00 toma 20 como grupo final e divide por 16.</p>"
+  },
+  {
+   "id": "m07-q59",
+   "sub": "faixa de largura x por dentro",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "O salão de um centro comunitário é retangular, com 12 m por 9 m. O piso receberá uma faixa de granito de largura constante x, encostada em todas as paredes, e o retângulo central, de 70 m², será de concreto polido. A largura da faixa de granito é",
+   "alternativas": [
+    "0,5 m",
+    "1 m",
+    "1,5 m",
+    "2 m",
+    "2,5 m"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se a largura x da faixa. Dados: salão 12 m × 9 m; retângulo central de 70 m².</li><li>Montagem: a faixa aparece dos DOIS lados, então o centro mede (12 − 2x) por (9 − 2x): (12 − 2x)(9 − 2x) = 70.</li><li>Desenvolva: 108 − 42x + 4x² = 70, ou 4x² − 42x + 38 = 0. Divida por 2: 2x² − 21x + 19 = 0.</li><li>Bhaskara: Δ = 441 − 152 = 289, √Δ = 17. x = (21 ± 17) ÷ 4, ou seja, x = 9,5 ou x = 1.</li><li>Descarte 9,5 m: daria lado central negativo (9 − 19). Fica x = 1 m.</li><li>Resposta: 1 m. Conferência: centro de 10 m × 7 m = 70 m².</li></ol><p><b>Erro típico:</b> 2 m vem de descontar x só uma vez, (12 − x)(9 − x) = 70; mas com 2 m o centro seria 8 m × 5 m = 40 m². As outras medidas dão 88, 54 e 28 m², não 70.</p>"
+  },
+  {
+   "id": "m07-q60",
+   "sub": "Pitágoras com lados em função de x",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma torre de iluminação da quadra municipal será travada por 4 cabos iguais. Cada cabo vai do ponto de fixação na torre, a (x + 1) metros do chão, até uma âncora no chão a x metros da base da torre, e mede (x + 9) metros. A torre é vertical e o chão é plano. O comprimento total de cabo necessário é",
+   "alternativas": [
+    "29 m",
+    "80 m",
+    "84 m",
+    "116 m",
+    "164 m"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se o total de cabo para 4 cabos. Dados (m): altura x + 1, distância ao chão x, cabo x + 9.</li><li>Montagem: torre, chão e cabo formam um triângulo retângulo; o cabo é a hipotenusa: x² + (x + 1)² = (x + 9)².</li><li>Desenvolva: x² + x² + 2x + 1 = x² + 18x + 81, ou x² − 16x − 80 = 0.</li><li>Produto −80 e soma 16: raízes 20 e −4. Distância não é negativa: x = 20 m.</li><li>Um cabo: 20 + 9 = 29 m. Quatro cabos: 4 × 29 = 116 m.</li><li>Resposta: 116 m. Conferência: 20² + 21² = 400 + 441 = 841 = 29².</li></ol><p><b>Erro típico:</b> 29 m é um cabo só; 164 m = 4 × 41 soma os catetos 20 e 21 em vez de usar Pitágoras; 84 m e 80 m multiplicam por 4 a altura ou a distância, e não o cabo.</p>"
   }
  ],
  "mapa": {

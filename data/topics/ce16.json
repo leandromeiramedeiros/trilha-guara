@@ -820,6 +820,176 @@
    "correta": 1,
    "explicacao": "I. Correta: a berma de equilíbrio é um aterro lateral, mais baixo, que coloca peso sobre a região onde a cunha de ruptura do solo mole tenderia a subir, aumentando o momento resistente. II. Correta: o tempo de adensamento cresce com o quadrado da distância de drenagem; drenos verticais (de areia ou geodrenos) criam caminhos curtos e horizontais para a água, e o recalque acontece em meses em vez de anos, sobretudo quando combinados com sobrecarga temporária (pré-carregamento). III. Incorreta: o filtro é permeável; ele deixa a água passar e retém as partículas do solo, impedindo a erosão regressiva interna (piping). Quem é pouco permeável é o núcleo. Distratores: aceitar a III confunde filtro com núcleo; ficar só com a I descarta o efeito dos drenos; combinações com a III falham pelo mesmo motivo.",
    "fonte": "Massad, Obras de Terra"
+  },
+  {
+   "id": "ce16-q25",
+   "sub": "empolamento e número de viagens",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um aterro precisa de 1.200 m³ de solo medidos já compactados. O solo virá de um corte com fator de contração (volume compactado ÷ volume no corte) de 0,80 e empolamento de 20%. Cada caminhão transporta 12 m³ de solo solto. Desprezando perdas, o número de viagens necessário é",
+   "alternativas": [
+    "120.",
+    "125.",
+    "150.",
+    "96.",
+    "100."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se o número de viagens. Dados: 1.200 m³ compactados; contração 0,80 (compactado ÷ corte); empolamento E = 20%; caçamba de 12 m³ soltos.</li><li>Montagem: compactado → corte (divide pela contração) → solto (multiplica por 1 + E) → viagens (divide pela caçamba).</li><li>Volume no corte: 1.200 ÷ 0,80 = 1.500 m³.</li><li>Volume solto: 1.500 × 1,20 = 1.800 m³.</li><li>Viagens: 1.800 ÷ 12 = 150. Conferência: 150 × 12 = 1.800 m³ soltos, mais que os 1.200 compactados, como deve ser.</li></ol><p><b>Erro típico:</b> 120 esquece a contração (1.200 × 1,2 ÷ 12); 125 esquece o empolamento (1.500 ÷ 12); 96 multiplica por 0,80 em vez de dividir; 100 ignora os dois fatores.</p>",
+   "fonte": "Mecânica dos solos / terraplenagem: fatores de empolamento e de contração"
+  },
+  {
+   "id": "ce16-q26",
+   "sub": "volume de platô e empolamento",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um lote de 25 m × 40 m, com cota média do terreno de 100,60 m, será rebaixado até a cota 100,00 m. Parte do corte será usada em um aterro que exige 450 m³ compactados, com fator de contração (volume compactado ÷ volume no corte) de 0,90. O restante vai para bota-fora. Com empolamento de 20%, o volume solto enviado ao bota-fora é, em m³,",
+   "alternativas": [
+    "120.",
+    "100.",
+    "180.",
+    "150.",
+    "80."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se o volume solto que sobra. Dados: área 25 × 40 m; altura de corte 100,60 − 100,00 = 0,60 m; aterro de 450 m³ compactados; contração 0,90; E = 20%.</li><li>Volume de corte (platô): 1.000 m² × 0,60 m = 600 m³ no corte.</li><li>Corte consumido pelo aterro: 450 ÷ 0,90 = 500 m³ no corte.</li><li>Sobra no corte: 600 − 500 = 100 m³.</li><li>Sobra solta (caminhão): 100 × 1,20 = 120 m³. Conferência: 120 ÷ 1,2 + 500 = 600 m³, o corte inteiro.</li></ol><p><b>Erro típico:</b> 100 responde o volume no corte, sem empolar; 180 esquece a contração (600 − 450 = 150, × 1,2); 150 esquece contração e empolamento; 80 multiplica por (1 − E).</p>",
+   "fonte": "Terraplenagem: volume de terrapleno, compensação e bota-fora"
+  },
+  {
+   "id": "ce16-q27",
+   "sub": "volume entre seções (áreas médias)",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Em um trecho de estrada, três seções transversais consecutivas de corte, espaçadas de 20 m, têm áreas de 10 m², 30 m² e 80 m², nessa ordem. Pelo método das áreas médias, o volume total de corte entre a primeira e a última seção é, em m³,",
+   "alternativas": [
+    "1.600.",
+    "1.800.",
+    "2.400.",
+    "1.500.",
+    "3.000."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se o volume entre a 1ª e a 3ª seção. Dados: áreas 10, 30 e 80 m²; distância de 20 m entre seções vizinhas.</li><li>Montagem: o método vale para cada par vizinho, V = (A₁ + A₂) ÷ 2 × d; depois somam-se os dois trechos.</li><li>Trecho 1: (10 + 30) ÷ 2 × 20 = 20 × 20 = 400 m³.</li><li>Trecho 2: (30 + 80) ÷ 2 × 20 = 55 × 20 = 1.100 m³.</li><li>Total: 400 + 1.100 = 1.500 m³. Conferência: área média geral entre 10 e 80, vezes 40 m, dá ordem de 1.000 a 2.000 m³.</li></ol><p><b>Erro típico:</b> 1.600 usa a média simples das três áreas × 40 m; 1.800 pula a seção do meio ((10 + 80) ÷ 2 × 40); 2.400 soma as áreas × 20 m; 3.000 esquece de dividir por 2.</p>",
+   "fonte": "Terraplenagem: cálculo de volumes por seções (áreas médias)"
+  },
+  {
+   "id": "ce16-q28",
+   "sub": "momento e custo de transporte no diagrama de massas",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Em um trecho de 1.600 m, o diagrama de massas sobe linearmente de 0, no início, até 4.000 m³, a 800 m, e desce linearmente até 0, a 1.600 m. A linha de compensação é a de ordenada zero e todo o corte vai para o aterro do mesmo trecho. A distância média de transporte (DMT) é",
+   "alternativas": [
+    "1,6 km.",
+    "0,8 km.",
+    "0,4 km.",
+    "8,0 km.",
+    "3,2 km."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se a DMT. Dados: curva em triângulo, base 1.600 m, altura 4.000 m³; a altura é o volume transportado.</li><li>Montagem: área entre curva e linha de compensação = momento de transporte; DMT = momento ÷ volume.</li><li>Momento: ½ × 1.600 m × 4.000 m³ = 3.200.000 m³·m.</li><li>DMT: 3.200.000 ÷ 4.000 = 800 m.</li><li>Em km: 800 m = 0,8 km. Conferência: o corte está centrado em 400 m e o aterro em 1.200 m; 1.200 − 400 = 800 m.</li></ol><p><b>Erro típico:</b> 1,6 km esquece o ½ da área do triângulo; 0,4 km divide por 2 duas vezes; 8,0 km erra a conversão de metro para quilômetro; 3,2 km confunde o momento (3,2 milhões) com a distância.</p>",
+   "fonte": "Terraplenagem: diagrama de massas (Brückner), momento de transporte e DMT"
+  },
+  {
+   "id": "ce16-q29",
+   "sub": "cálculo do grau de compactação",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "No controle de um aterro, o frasco de areia deu massa específica úmida de 2,16 g/cm³ e o speedy, umidade de 12,5%. O ensaio de compactação indicou massa específica seca máxima de 2,00 g/cm³ e umidade ótima de 14%. O projeto exige GC ≥ 95% e desvio de umidade de ±2 pontos. Considere γd = γ ÷ (1 + w). A camada tem",
+   "alternativas": [
+    "GC de 108% e está aprovada.",
+    "GC de 94,5% e está reprovada.",
+    "GC de 96% e está reprovada pela umidade.",
+    "GC de 108% e está reprovada por excesso.",
+    "GC de 96% e está aprovada."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se o GC e o veredito. Dados: γ úmida 2,16 g/cm³; w = 12,5%; γd máx 2,00 g/cm³; w ótima 14%; exigências GC ≥ 95% e ±2 pontos.</li><li>Montagem: tirar a água (γd = γ ÷ (1 + w)) e comparar com o ensaio: GC = γd campo ÷ γd máx × 100.</li><li>γd campo: 2,16 ÷ 1,125 = 1,92 g/cm³.</li><li>GC: 1,92 ÷ 2,00 = 0,96 → 96% (≥ 95%, atende).</li><li>Umidade: 12,5 − 14 = −1,5 ponto, dentro de ±2. Camada aprovada. Prova real: 1,92 × 1,125 = 2,16.</li></ol><p><b>Erro típico:</b> 108% compara a massa úmida com a seca máxima; 94,5% multiplica por (1 − w) em vez de dividir por (1 + w); o desvio de 1,5 ponto não reprova; GC acima de 100% não é motivo de reprovação.</p>",
+   "fonte": "Controle de compactação: grau de compactação e desvio de umidade (frasco de areia e speedy)"
+  },
+  {
+   "id": "ce16-q30",
+   "sub": "empuxo ativo de Rankine",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um muro de paramento vertical liso arrima 3 m de areia seca, com terrapleno horizontal, γ = 20 kN/m³ e φ = 30°. Pela teoria de Rankine, o momento do empuxo ativo em relação à base do muro, por metro, é",
+   "alternativas": [
+    "60 kN·m/m.",
+    "45 kN·m/m.",
+    "30 kN·m/m.",
+    "90 kN·m/m.",
+    "270 kN·m/m."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se o momento do empuxo ativo em relação à base. Dados: H = 3 m; γ = 20 kN/m³; φ = 30°; paramento liso e terrapleno horizontal (vale Rankine).</li><li>Montagem: momento = empuxo × braço; o diagrama de pressão é triangular, então o empuxo atua a H/3 da base.</li><li>Coeficiente ativo: para φ = 30°, Ka = 1/3.</li><li>Empuxo: Ea = ½ × Ka × γ × H² = ½ × 1/3 × 20 × 9 = 30 kN/m.</li><li>Braço: H/3 = 3 ÷ 3 = 1 m.</li><li>Momento: 30 × 1 = 30 kN·m/m. Conferência: pressão na base Ka × γ × H = 20 kPa; área do triângulo ½ × 20 × 3 = 30 kN/m.</li></ol><p><b>Erro típico:</b> 45 aplica o empuxo a H/2 (1,5 m); 60 esquece o ½; 90 esquece o Ka; 270 usa Kp = 3 no lugar de Ka.</p>",
+   "fonte": "Teoria de Rankine: empuxo ativo e ponto de aplicação (H/3)"
+  },
+  {
+   "id": "ce16-q31",
+   "sub": "verificação ao tombamento de muro de gravidade",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um muro de gravidade de 6 m arrima areia seca (γ = 16 kN/m³, φ = 30°), com terrapleno horizontal e paramento vertical liso; o empuxo é o ativo de Rankine. O peso do muro é 240 kN/m, com braço de 2,0 m em relação à aresta externa da base. Considere FS = momento estabilizante ÷ momento de tombamento e mínimo exigido de 2,0. O FS e a conclusão são",
+   "alternativas": [
+    "5,0; atende.",
+    "2,5; atende.",
+    "≈ 1,67; não atende.",
+    "1,25; não atende.",
+    "0,4; não atende."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se o FS ao tombamento. Dados: H = 6 m; γ = 16 kN/m³; φ = 30° (Ka = 1/3); peso 240 kN/m com braço 2,0 m; mínimo 2,0.</li><li>Montagem: os momentos são tomados na aresta externa da base; o empuxo tomba, o peso estabiliza.</li><li>Empuxo: ½ × 1/3 × 16 × 36 = 96 kN/m, a H/3 = 2 m da base.</li><li>Momentos: tombamento 96 × 2 = 192 kN·m/m; estabilizante 240 × 2,0 = 480 kN·m/m.</li><li>FS = 480 ÷ 192 = 2,5 ≥ 2,0: atende. Conferência: 192 × 2,5 = 480.</li></ol><p><b>Erro típico:</b> 5,0 divide o momento pela força (480 ÷ 96); 1,67 aplica o empuxo a H/2; 1,25 esquece o ½ do empuxo; 0,4 inverte a razão.</p>",
+   "fonte": "Verificação de muros de gravidade: tombamento (empuxo de Rankine)"
+  },
+  {
+   "id": "ce16-q32",
+   "sub": "produtividade e ciclo de transporte",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Uma escavadeira escava 120 m³/h de solo medido no corte, com empolamento de 25%. O material é levado por caminhões de 10 m³ de solo solto, cada um com ciclo completo de 20 min. O número mínimo de caminhões para a escavadeira não ficar parada é",
+   "alternativas": [
+    "4.",
+    "3.",
+    "15.",
+    "5.",
+    "12."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se o número de caminhões. Dados: 120 m³/h no corte; E = 25%; caçamba 10 m³ soltos; ciclo de 20 min.</li><li>Montagem: produção da escavadeira em volume solto ÷ produção de um caminhão por hora.</li><li>Produção solta: 120 × 1,25 = 150 m³/h.</li><li>Um caminhão: 60 ÷ 20 = 3 viagens/h × 10 m³ = 30 m³/h.</li><li>Caminhões: 150 ÷ 30 = 5. Conferência: 5 × 30 = 150 m³/h, igual à escavadeira.</li></ol><p><b>Erro típico:</b> 4 esquece o empolamento (120 ÷ 30); 3 multiplica por (1 − E); 15 ignora o ciclo e divide 150 pela caçamba; 12 ignora o ciclo e o empolamento.</p>",
+   "fonte": "Terraplenagem: produtividade de equipamentos e ciclo de transporte"
+  },
+  {
+   "id": "ce16-q33",
+   "sub": "verificação da resultante em muro de gravidade",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Em um muro de gravidade com base de 3,0 m, a soma das forças verticais é 200 kN/m. Em relação à aresta externa da base, o momento estabilizante é 420 kN·m/m e o de tombamento, 180 kN·m/m. Considere que a resultante corta a base a x = (Me − Mt) ÷ N dessa aresta e deve ficar no terço central. É correto afirmar que x vale",
+   "alternativas": [
+    "2,1 m e a resultante está no terço central.",
+    "3,0 m e a resultante está fora do terço central.",
+    "0,9 m e a resultante está fora do terço central.",
+    "1,2 m e a resultante está fora do terço central.",
+    "1,2 m e a resultante está no terço central."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se a posição da resultante e o veredito. Dados: B = 3,0 m; N = 200 kN/m; Me = 420 e Mt = 180 kN·m/m.</li><li>Montagem: o momento líquido (Me − Mt) dividido pela força vertical dá a distância da resultante até a aresta externa.</li><li>x = (420 − 180) ÷ 200 = 240 ÷ 200 = 1,2 m.</li><li>Terço central: de B/3 = 1,0 m a 2B/3 = 2,0 m, medidos da aresta.</li><li>1,0 ≤ 1,2 ≤ 2,0: está no terço central (excentricidade 1,5 − 1,2 = 0,3 m, menor que B/6 = 0,5 m). Base toda comprimida.</li></ol><p><b>Erro típico:</b> 2,1 m esquece o momento de tombamento; 3,0 m soma os momentos; 0,9 m usa só o momento de tombamento; dizer que 1,2 m está fora confunde o terço central com o primeiro terço da base.</p>",
+   "fonte": "Muros de gravidade: resultante no terço central da base"
+  },
+  {
+   "id": "ce16-q34",
+   "sub": "métodos de análise e FS de taludes",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um talude junto a uma escola foi enquadrado na ABNT NBR 11682:2009 com nível de segurança alto contra perda de vidas e alto contra danos materiais e ambientais. Os ensaios de resistência do solo mostraram grande variabilidade. O FS mínimo a deslizamentos a adotar é",
+   "alternativas": [
+    "1,65.",
+    "1,50.",
+    "1,60.",
+    "1,35.",
+    "1,32."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se o FS mínimo a deslizamentos. Dados: nível de segurança alto contra perda de vidas e alto contra danos materiais e ambientais; ensaios com grande variabilidade.</li><li>Montagem: primeiro o valor da Tabela 3 da NBR 11682:2009 para o caso alto/alto; depois a Nota 1 da tabela (grande variabilidade → majorar o FS em 10%).</li><li>Tabela 3, caso alto/alto: FS mínimo = 1,5.</li><li>Majoração de 10%: 1,5 × 1,10 = 1,65 (10% de 1,5 é 0,15, não 0,10).</li><li>FS mínimo a adotar: 1,65.</li></ol><p><b>Erro típico:</b> 1,50 ignora a nota; 1,60 soma 0,10 em vez de 10%; 1,35 reduz 10% em vez de majorar; 1,32 majora o FS do nível baixo/baixo (1,2 × 1,1).</p>",
+   "fonte": "ABNT NBR 11682:2009, Tabela 3 e Nota 1"
   }
  ],
  "mapa": {

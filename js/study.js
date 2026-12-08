@@ -26,12 +26,12 @@ export async function viewTrilha(view) {
     out.push(h('div', { class: 'bar ' + mat }, h('i', { style: { width: pct(done, tot) + '%' } })));
     out.push(h('div', { class: 'card tight list' }, ts.map(t => {
       const st = topicStats(t);
-      if (!t.ready) return h('div', { class: 'item' }, h('div', { class: 'grow muted' }, t.titulo, h('div', { class: 'small' }, 'em preparação')), h('span', { class: 'pill' }, '~' + t.peso));
+      if (!t.ready) return h('div', { class: 'item' }, h('div', { class: 'grow muted' }, t.titulo, h('div', { class: 'small' }, 'em preparação')), h('span', { class: 'pill' }, t.transversal ? 'transversal' : '~' + t.peso));
       return h('a', { class: 'item', href: '#/t/' + t.id },
         h('div', { class: 'grow' }, h('div', { style: { fontWeight: 600 } }, t.titulo),
           h('div', { class: 'small muted' }, `${st.ld}/${st.lt} lições · ${st.seen}/${t.nQuestoes} questões` + (st.acc != null ? ` · ${Math.round(st.acc * 100)}% acerto` : ''))),
         st.acc != null ? h('span', { class: 'pill ' + (st.acc >= .8 ? 'ok' : st.acc >= .6 ? 'warn' : 'bad') }, Math.round(st.acc * 100) + '%') : null,
-        h('span', { class: 'pill' }, '~' + t.peso));
+        h('span', { class: 'pill' }, t.transversal ? 'transversal' : '~' + t.peso));
     })));
   }
   mount(view, ...out);
@@ -56,7 +56,7 @@ export async function viewTopico(view, id, setTitle) {
   const tr = await treino(id).catch(() => null);
   const practice = async (n, calc) => startQuiz({ title: meta.titulo, ids: await pickTopic(id, n, calc), back: '#/t/' + id });
   mount(view, 
-    h('div', { class: 'row wrap mb' }, h('span', { class: 'pill ' + meta.materia }, m.materias[meta.materia].nome), h('span', { class: 'pill' }, `~${meta.peso} questão(ões) na prova`)),
+    h('div', { class: 'row wrap mb' }, h('span', { class: 'pill ' + meta.materia }, m.materias[meta.materia].nome), h('span', { class: 'pill' }, meta.transversal ? 'transversal: junta os outros tópicos' : `~${meta.peso} questão(ões) na prova`)),
     meta.conferir ? h('div', { class: 'callout small' }, 'Em conferência: os números de norma deste tópico ainda estão sendo checados na fonte oficial. As regras gerais e as questões já passaram por revisão.') : null,
     sf.length ? h('details', { class: 'card' }, h('summary', null, `${sf.length} ${sf.length === 1 ? 'número' : 'números'} de norma sem fonte aberta`), h('p', { class: 'small muted mt' }, 'O resto do tópico foi conferido na fonte. Estes valores não puderam ser checados no texto da norma (as NBR são pagas). Estude-os, mas confirme se tiver acesso à norma.'), h('ul', { class: 'content small' }, sf.map(x => h('li', null, x.texto, h('span', { class: 'muted' }, ` — apoio: ${x.base}`))))) : null,
     h('details', { class: 'card', open: st.ld === st.lt && st.lt > 0 }, h('summary', null, 'Resumo de 1 minuto'), h('div', { class: 'content' }, h('ul', null, t.resumo.map(r => h('li', { html: r }))))),

@@ -1129,6 +1129,326 @@
    ],
    "correta": 0,
    "explicacao": "Compare o preço por m², e não o preço total.<br>1) Terreno 1: área 12 × 30 = 360 m²; preço por m² = 108.000 ÷ 360 = R$ 300,00.<br>2) Terreno 2: área do trapézio = (10 + 14) × 25 ÷ 2 = 300 m²; preço por m² = 99.000 ÷ 300 = R$ 330,00.<br>3) Diferença: 330 − 300 = R$ 30,00 a mais por m² no terreno 2.<br>Distratores: \"R$ 30,00 mais barato\" inverte a comparação, pois o terreno 2 custa menos no total, mas é menor; \"R$ 25,00 mais barato\" divide a diferença dos preços totais (9.000) pela área do terreno 1; \"R$ 135,00 mais barato\" esquece o ÷ 2 do trapézio (600 m² → R$ 165,00); \"R$ 96,00 mais caro\" usa só a frente como base (10 × 25 = 250 m² → R$ 396,00)."
+  },
+  {
+   "id": "m11-q41",
+   "sub": "trapézio retângulo: altura por Pitágoras",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um terreno municipal tem a forma de um trapézio retângulo. Os lados paralelos medem 24 m e 39 m, e o lado oblíquo (o que não é perpendicular às bases) mede 25 m. Do terreno, 40% da área será gramada e o restante será pavimentado. A área a ser pavimentada é",
+   "alternativas": [
+    "252 m²",
+    "378 m²",
+    "472,5 m²",
+    "630 m²",
+    "756 m²"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se a área PAVIMENTADA (60% do terreno). Dados: bases 24 m e 39 m; lado oblíquo 25 m; a altura não foi dada.</li><li>Montagem: tire um triângulo retângulo do canto inclinado. Cateto de baixo = 39 − 24 = 15 m; hipotenusa = 25 m; o outro cateto é a altura h.</li><li>Pitágoras: h² = 25² − 15² = 625 − 225 = 400 → h = 20 m (terno 15-20-25).</li><li>Área do trapézio: (24 + 39) × 20 ÷ 2 = 63 × 10 = 630 m².</li><li>Pavimentado = 100% − 40% = 60%: 0,6 × 630 = 378 m². Conferência: gramado 252 m² + 378 m² = 630 m².</li></ol><p><b>Erro típico:</b> 252 m² é a área gramada (40%); 630 m² é o terreno todo; 472,5 m² usa o lado oblíquo de 25 m como altura; 756 m² esquece o ÷ 2 da fórmula do trapézio.</p>"
+  },
+  {
+   "id": "m11-q42",
+   "sub": "Tales: paralelas e transversais",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Três ruas paralelas cortam duas avenidas retas. Na Avenida 1, os trechos entre a primeira e a segunda rua e entre a segunda e a terceira medem 18 m e 30 m. Na Avenida 2, os trechos correspondentes medem (x + 6) m e (2x − 2) m. Será recapeada, na Avenida 2, uma faixa retangular de 7 m de largura, do cruzamento com a primeira rua ao cruzamento com a terceira. A área a recapear é",
+   "alternativas": [
+    "252 m²",
+    "294 m²",
+    "336 m²",
+    "490 m²",
+    "784 m²"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se a ÁREA da faixa na Avenida 2 (comprimento total × 7 m). Dados: Avenida 1 com 18 m e 30 m; Avenida 2 com (x + 6) m e (2x − 2) m.</li><li>Montagem (Tales): os trechos são proporcionais: <span class=\"frac\"><span>x + 6</span><span>2x − 2</span></span> = <span class=\"frac\"><span>18</span><span>30</span></span> = <span class=\"frac\"><span>3</span><span>5</span></span>.</li><li>Multiplicando cruzado: 5(x + 6) = 3(2x − 2) → 5x + 30 = 6x − 6 → x = 36.</li><li>Trechos da Avenida 2: 36 + 6 = 42 m e 2 × 36 − 2 = 70 m. Total: 42 + 70 = 112 m.</li><li>Área: 112 × 7 = 784 m². Conferência: 42 ÷ 70 = 0,6 = 18 ÷ 30. ✔</li></ol><p><b>Erro típico:</b> 252 m² usa x = 36 como comprimento; 294 m² e 490 m² usam só um dos trechos (42 m ou 70 m); 336 m² usa o comprimento da Avenida 1 (48 m).</p>"
+  },
+  {
+   "id": "m11-q43",
+   "sub": "figura composta: quadrado e círculo",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma praça quadrada tem perímetro de 80 m. No centro, há um gramado circular que toca os quatro lados da praça. As quatro regiões dos cantos, fora do gramado, receberão pedra portuguesa, comprada com 10% a mais de área para cobrir perdas, a R$ 40,00 o metro quadrado. Considerando π = 3,14, o gasto com a pedra será de",
+   "alternativas": [
+    "R$ 946,00",
+    "R$ 3.440,00",
+    "R$ 3.784,00",
+    "R$ 13.816,00",
+    "R$ 17.600,00"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se o GASTO com a pedra dos 4 cantos, com 10% de perdas. Dados: perímetro 80 m; círculo tocando os lados; π = 3,14; R$ 40,00/m².</li><li>Lado da praça: 80 ÷ 4 = 20 m → área do quadrado = 20 × 20 = 400 m².</li><li>O círculo toca os 4 lados, então o diâmetro é 20 m e o raio é 10 m. Área: 3,14 × 10² = 314 m².</li><li>Cantos: 400 − 314 = 86 m². Com 10% a mais: 86 × 1,1 = 94,6 m².</li><li>Gasto: 94,6 × 40 = R$ 3.784,00. Conferência: sem perdas seria 86 × 40 = R$ 3.440,00, e 10% disso é R$ 344,00. ✔</li></ol><p><b>Erro típico:</b> R$ 3.440,00 esquece os 10% de perdas; R$ 946,00 calcula só um dos quatro cantos; R$ 13.816,00 paga a área do gramado (314 m²); R$ 17.600,00 paga a praça inteira (400 m²).</p>"
+  },
+  {
+   "id": "m11-q44",
+   "sub": "Pitágoras: diagonal do retângulo",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um drone de vistoria sobrevoa um canteiro de obras retangular de 480 m por 140 m, sempre na mesma altura e a 18 km/h. Para ir de um canto ao canto oposto, ele costumava seguir dois lados consecutivos do canteiro; agora vai em linha reta, pela diagonal. Com a mudança, o tempo de cada viagem diminui em",
+   "alternativas": [
+    "24 s",
+    "100 s",
+    "120 s",
+    "124 s",
+    "600 s"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se a DIFERENÇA de tempo entre os dois trajetos, em segundos. Dados: lados 480 m e 140 m; velocidade 18 km/h.</li><li>Diagonal (Pitágoras): d² = 480² + 140² = 230.400 + 19.600 = 250.000 → d = 500 m (terno 7-24-25 × 20).</li><li>Trajeto antigo: 480 + 140 = 620 m. Economia de caminho: 620 − 500 = 120 m.</li><li>Converter a velocidade: 18 km/h ÷ 3,6 = 5 m/s.</li><li>Tempo economizado: 120 ÷ 5 = 24 s. Conferência: 620 ÷ 5 = 124 s e 500 ÷ 5 = 100 s; 124 − 100 = 24 s. ✔</li></ol><p><b>Erro típico:</b> 100 s e 124 s são os tempos de cada trajeto, não a diferença; 120 s confunde os 120 m economizados com segundos; 600 s multiplica 120 m por 5 m/s em vez de dividir.</p>"
+  },
+  {
+   "id": "m11-q45",
+   "sub": "retângulo: perímetro e área",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "A frente e a profundidade (a lateral) de um lote retangular estão na razão de 3 para 5, e o perímetro do lote é de 96 m. A legislação municipal permite que a construção ocupe, no máximo, 60% da área do lote. A maior área que a construção pode ocupar é",
+   "alternativas": [
+    "216 m²",
+    "540 m²",
+    "900 m²",
+    "324 m²",
+    "1.296 m²"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se a área MÁXIMA construída (60% do lote). Dados: lados na razão 3 : 5; perímetro 96 m.</li><li>Montagem: lados 3k e 5k. Perímetro = 2 × (3k + 5k) = 16k = 96 → k = 6.</li><li>Lados: 3 × 6 = 18 m e 5 × 6 = 30 m. Conferência: 2 × (18 + 30) = 96 m. ✔</li><li>Área do lote: 18 × 30 = 540 m².</li><li>Construção: 0,6 × 540 = 324 m² (10% de 540 = 54; 6 × 54 = 324).</li></ol><p><b>Erro típico:</b> 540 m² é a área do lote inteiro; 216 m² é a parte livre (40%); 900 m² divide 540 por 0,6; 1.296 m² usa 3k + 5k = 96 (esquece que o perímetro tem cada lado duas vezes): lados 36 e 60.</p>"
+  },
+  {
+   "id": "m11-q46",
+   "sub": "escala e Pitágoras: área real",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Numa planta na escala 1 : 100, uma sala retangular aparece com diagonal de 13 cm e com um dos lados medindo 5 cm. O piso da sala real custará R$ 45,00 por metro quadrado, já com a instalação. O custo do piso dessa sala será de",
+   "alternativas": [
+    "R$ 1.350,00",
+    "R$ 1.530,00",
+    "R$ 2.700,00",
+    "R$ 2.925,00",
+    "R$ 7.020,00"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se o CUSTO do piso da sala real. Dados na planta: diagonal 13 cm, um lado 5 cm; escala 1 : 100 (1 cm no papel = 100 cm = 1 m real); R$ 45,00/m².</li><li>Outro lado na planta (Pitágoras): 13² − 5² = 169 − 25 = 144 → lado = 12 cm.</li><li>Medidas reais: 5 cm → 5 m e 12 cm → 12 m.</li><li>Área real: 5 × 12 = 60 m².</li><li>Custo: 60 × 45 = R$ 2.700,00. Conferência: 60 × 50 = 3.000; menos 60 × 5 = 300 → 2.700. ✔</li></ol><p><b>Erro típico:</b> R$ 1.350,00 divide a área por 2, como se fosse triângulo; R$ 1.530,00 usa o perímetro (34 m); R$ 2.925,00 usa 5 m × 13 m e R$ 7.020,00 usa 12 m × 13 m, tomando a diagonal como lado.</p>"
+  },
+  {
+   "id": "m11-q47",
+   "sub": "soma dos ângulos internos do polígono",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "O contorno de um terreno tem a forma de um hexágono convexo. Quatro de seus ângulos internos são iguais entre si, e cada um dos outros dois mede 30° a menos que cada um desses quatro. Em cada vértice, o ângulo externo é o suplemento do ângulo interno. O menor ângulo externo desse hexágono mede",
+   "alternativas": [
+    "50°",
+    "70°",
+    "80°",
+    "100°",
+    "130°"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se o MENOR ângulo EXTERNO (ele fica no vértice do MAIOR ângulo interno). Dados: hexágono convexo; 4 ângulos x e 2 ângulos x − 30°.</li><li>Soma dos internos: (n − 2) × 180° = (6 − 2) × 180° = 720°.</li><li>Equação: 4x + 2(x − 30°) = 720° → 6x − 60° = 720° → 6x = 780° → x = 130°.</li><li>Os outros dois: 130° − 30° = 100°. Conferência: 4 × 130 + 2 × 100 = 520 + 200 = 720. ✔</li><li>Externos: 180° − 130° = 50° e 180° − 100° = 80°. O menor é 50°.</li></ol><p><b>Erro típico:</b> 130° e 100° são ângulos internos; 80° é o maior externo; 70° vem de usar 540° (soma do pentágono): 6x − 60° = 540° → x = 100°, e os outros dois ficam com 70° (um ângulo interno, não externo).</p>"
+  },
+  {
+   "id": "m11-q48",
+   "sub": "aumento do lado → área",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Uma praça quadrada foi ampliada: cada um de seus lados aumentou 2 m, e ela continuou quadrada. Com isso, sua área aumentou 44 m². O perímetro da praça depois da ampliação é",
+   "alternativas": [
+    "12 m",
+    "40 m",
+    "52 m",
+    "48 m",
+    "88 m"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se o perímetro NOVO. Dados: lado antigo L; lado novo L + 2; aumento de área 44 m².</li><li>Equação: (L + 2)² − L² = 44.</li><li>Desenvolvendo: L² + 4L + 4 − L² = 44 → 4L + 4 = 44 → L = 10 m.</li><li>Lado novo: 10 + 2 = 12 m. Perímetro novo: 4 × 12 = 48 m.</li><li>Conferência: 12² − 10² = 144 − 100 = 44 m². ✔</li></ol><p><b>Erro típico:</b> 40 m é o perímetro antigo; 12 m é o lado novo; 52 m esquece o +4 do quadrado da soma (4L = 44 → L = 11); 88 m usa só 2L em vez de 4L (2L + 4 = 44 → L = 20).</p>"
+  },
+  {
+   "id": "m11-q49",
+   "sub": "Pitágoras: telhado de duas águas",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um galpão retangular de 7,2 m de largura e 10 m de comprimento terá telhado de duas águas iguais, sem beirais. A cumeeira fica no meio da largura, 1,5 m acima do nível das bordas do telhado. Usam-se 16 telhas por metro quadrado de telhado. A quantidade de telhas necessária é",
+   "alternativas": [
+    "624",
+    "1.248",
+    "1.152",
+    "1.632",
+    "2.496"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se o número de TELHAS. Dados: largura 7,2 m (meia largura 3,6 m por água); comprimento 10 m; altura da cumeeira 1,5 m; 16 telhas/m².</li><li>Cada água é inclinada: largura da água = hipotenusa de catetos 3,6 m e 1,5 m.</li><li>Pitágoras: 3,6² + 1,5² = 12,96 + 2,25 = 15,21 → √15,21 = 3,9 m.</li><li>Área do telhado: 2 águas × 3,9 × 10 = 78 m².</li><li>Telhas: 78 × 16 = 1.248. Conferência: a área inclinada (78 m²) é um pouco maior que a da planta (72 m²). ✔</li></ol><p><b>Erro típico:</b> 624 cobre só uma água; 1.152 usa a área da planta (7,2 × 10 = 72 m²), sem a inclinação; 1.632 soma 3,6 + 1,5 = 5,1 m em vez de usar Pitágoras; 2.496 conta 4 águas.</p>"
+  },
+  {
+   "id": "m11-q50",
+   "sub": "preço por m²: divisão proporcional à área",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "A prefeitura comprou três lotes por R$ 468.000,00 no total, pagando o mesmo preço por metro quadrado em todos. O lote 1 é um retângulo de 15 m por 20 m; o lote 2 é um triângulo retângulo cujo maior lado mede 26 m e um dos lados do ângulo reto mede 10 m; o lote 3 é um trapézio de bases 20 m e 28 m e altura 15 m. O valor pago pelo lote 2 foi",
+   "alternativas": [
+    "R$ 124.800,00",
+    "R$ 156.000,00",
+    "R$ 180.000,00",
+    "R$ 216.000,00",
+    "R$ 72.000,00"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se o valor do lote 2 (triangular). Dados: total R$ 468.000,00; mesmo preço por m²; as áreas têm de ser calculadas.</li><li>Lote 2: outro cateto² = 26² − 10² = 676 − 100 = 576 → 24 m. Área: 10 × 24 ÷ 2 = 120 m².</li><li>Lote 1: 15 × 20 = 300 m². Lote 3: (20 + 28) × 15 ÷ 2 = 360 m². Total: 300 + 120 + 360 = 780 m².</li><li>Preço por m²: 468.000 ÷ 780 = R$ 600,00.</li><li>Lote 2: 120 × 600 = R$ 72.000,00. Conferência: 180.000 + 72.000 + 216.000 = 468.000. ✔</li></ol><p><b>Erro típico:</b> R$ 156.000,00 divide o total igualmente por 3; R$ 180.000,00 e R$ 216.000,00 são os lotes 1 e 3; R$ 124.800,00 esquece o ÷ 2 no triângulo (240 m², total 900 m², R$ 520,00/m²).</p>"
+  },
+  {
+   "id": "m11-q51",
+   "sub": "trapézio retângulo: lado oblíquo e perímetro",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um lote de esquina tem a forma de um trapézio retângulo. A frente mede 12 m e o fundo, paralelo à frente, mede 21 m. A lateral perpendicular à frente e ao fundo mede 12 m. O lote será cercado em todo o contorno. O comprimento total da cerca é de",
+   "alternativas": [
+    "45 m",
+    "54 m",
+    "57 m",
+    "60 m",
+    "63 m"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se o perímetro. Dados: frente 12 m, fundo 21 m (paralelos), lateral reta 12 m. Falta a lateral inclinada.</li><li>Montagem: baixe a altura a partir da frente. Forma-se um triângulo retângulo com catetos 12 m (altura) e 21 − 12 = 9 m; a lateral inclinada é a hipotenusa.</li><li>Pitágoras: 9² + 12² = 81 + 144 = 225 → lateral inclinada = √225 = 15 m (terno 9-12-15, o 3-4-5 vezes 3).</li><li>Perímetro: 12 + 21 + 12 + 15 = 60 m. Conferência: a inclinada (15) é maior que a reta (12), como deve ser.</li></ol><p><b>Erro típico:</b> 45 m esquece a lateral inclinada; 54 m usa a diferença das bases (9 m) como lado inclinado; 57 m acha que o lado inclinado também mede 12 m; 63 m trata o lote como isósceles e põe 15 m nos dois lados.</p>"
+  },
+  {
+   "id": "m11-q52",
+   "sub": "retângulo: perímetro → dimensões → área",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para cercar um depósito de materiais da prefeitura, de forma retangular, foram usados exatamente 96 m de tela, sem sobra, no contorno completo. O comprimento do depósito é o triplo de sua largura. A área do depósito é de",
+   "alternativas": [
+    "216 m²",
+    "432 m²",
+    "288 m²",
+    "576 m²",
+    "1.728 m²"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se a área. Dados: perímetro 96 m; comprimento = 3 × largura.</li><li>Montagem: chame a largura de x; o comprimento é 3x. O perímetro soma dois comprimentos e duas larguras: 2 × (3x + x) = 8x.</li><li>Equação: 8x = 96 → x = 12 m (largura) e 3x = 36 m (comprimento).</li><li>Área: 36 × 12 = 432 m². Prova real: 2 × (36 + 12) = 96 m.</li></ol><p><b>Erro típico:</b> 1.728 m² usa 96 m como se fosse a soma de um só comprimento e uma só largura (4x = 96 → 24 por 72); 576 m² trata o depósito como quadrado de lado 96 ÷ 4 = 24; 288 m² acha a largura certa (12 m), mas usa o dobro (24 m) como comprimento; 216 m² divide a área por 2 como se fosse triângulo.</p>"
+  },
+  {
+   "id": "m11-q53",
+   "sub": "Pitágoras: terno 7-24-25 (telhado)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O telhado de duas águas de um abrigo de ônibus tem vão de 4,8 m entre os apoios, e a cumeeira fica exatamente no meio do vão, 0,7 m acima do nível dos apoios. Cada água leva um caibro reto, do apoio até a cumeeira. Somando os dois caibros, o comprimento total é de",
+   "alternativas": [
+    "5,0 m",
+    "2,5 m",
+    "6,2 m",
+    "3,1 m",
+    "5,5 m"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se a soma dos dois caibros. Dados: vão 4,8 m, cumeeira no meio, altura 0,7 m.</li><li>Montagem: cada caibro é a hipotenusa de um triângulo retângulo com catetos de meio vão (4,8 ÷ 2 = 2,4 m) e altura 0,7 m.</li><li>Pitágoras: 0,7² + 2,4² = 0,49 + 5,76 = 6,25 → caibro = √6,25 = 2,5 m (terno 7-24-25 dividido por 10).</li><li>Dois caibros: 2 × 2,5 = 5,0 m. Conferência: cada caibro (2,5) é só um pouco maior que o meio vão (2,4), pois o telhado é pouco inclinado.</li></ol><p><b>Erro típico:</b> 2,5 m responde um caibro só; 3,1 m soma os catetos (2,4 + 0,7) em vez de usar Pitágoras, e 6,2 m é esse erro dobrado; 5,5 m soma o vão inteiro com a altura.</p>"
+  },
+  {
+   "id": "m11-q54",
+   "sub": "quadrados de área dada: área de triângulo",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Dois canteiros quadrados, de áreas 144 m² e 64 m², estão encostados lado a lado, com um lado de cada um sobre o mesmo meio-fio reto. Será coberto com lona o triângulo de vértices: o canto do canteiro maior sobre o meio-fio e mais distante do menor; o ponto médio do lado do maior oposto ao meio-fio; e o canto do menor sobre o meio-fio e mais distante do maior. A área desse triângulo é",
+   "alternativas": [
+    "80 m²",
+    "72 m²",
+    "144 m²",
+    "240 m²",
+    "120 m²"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se a área de um triângulo. Dados: quadrados de 144 m² e 64 m², encostados sobre o meio-fio.</li><li>Lados pela raiz: √144 = 12 m e √64 = 8 m.</li><li>Base: os dois vértices sobre o meio-fio ficam nas pontas dos dois canteiros, então a base mede 12 + 8 = 20 m.</li><li>Altura: o ponto médio do lado de cima do maior está a 12 m do meio-fio (o lado do quadrado maior), seja qual for sua posição na horizontal.</li><li>Área = <span class=\"frac\"><span>base × altura</span><span>2</span></span> = <span class=\"frac\"><span>20 × 12</span><span>2</span></span> = 120 m². Conferência: menor que 20 × 12 = 240, o retângulo que o contém.</li></ol><p><b>Erro típico:</b> 240 m² esquece de dividir por 2; 80 m² usa o lado do menor (8 m) como altura; 72 m² usa só o lado do maior (12 m) como base; 144 m² responde a área do canteiro maior.</p>"
+  },
+  {
+   "id": "m11-q55",
+   "sub": "Tales: paralelas e transversais",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Três lotes vizinhos de um loteamento municipal têm todas as divisas laterais paralelas entre si, e essas divisas cortam a Rua A e a Rua B. Na Rua A, as frentes dos lotes medem 12 m, 18 m e 30 m. Na Rua B, a soma das frentes dos três lotes é 80 m. Na Rua B, a frente do lote que mede 30 m na Rua A é de",
+   "alternativas": [
+    "16 m",
+    "22,5 m",
+    "24 m",
+    "40 m",
+    "50 m"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se a frente, na Rua B, do lote de 30 m na Rua A. Dados: frentes na Rua A 12, 18 e 30 m (total 60 m); total na Rua B 80 m.</li><li>Montagem (Tales): divisas paralelas cortando duas ruas mantêm a proporção. Cada trecho na B está para o total da B como o trecho na A está para o total da A.</li><li>Proporção: <span class=\"frac\"><span>x</span><span>80</span></span> = <span class=\"frac\"><span>30</span><span>60</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>.</li><li>Conta: x = 80 ÷ 2 = 40 m.</li><li>Conferência: as três frentes na B ficam 16, 24 e 40 m, que somam 80 m.</li></ol><p><b>Erro típico:</b> 22,5 m inverte a razão (30 × 60 ÷ 80); 50 m joga toda a diferença de 20 m num só lote; 24 m e 16 m são as frentes dos outros dois lotes na Rua B (grandeza errada).</p>"
+  },
+  {
+   "id": "m11-q56",
+   "sub": "terreno poligonal: decomposição e preço",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Visto de cima, o terreno de um centro comunitário é um pentágono: frente de 24 m, duas laterais de 15 m perpendiculares à frente e fundo formado por dois segmentos de 13 m cada, que se encontram num ponto, formando uma ponta para fora. Se o valor venal é de R$ 150,00 por m², o valor venal desse terreno é de",
+   "alternativas": [
+    "R$ 54.000,00",
+    "R$ 63.000,00",
+    "R$ 72.000,00",
+    "R$ 77.400,00",
+    "R$ 100.800,00"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se o valor do terreno. Dados: frente 24 m, laterais 15 m, fundo com dois lados de 13 m; R$ 150,00 por m².</li><li>Montagem: divida o pentágono em um retângulo de 24 m × 15 m e um triângulo isósceles de base 24 m e lados de 13 m.</li><li>Retângulo: 24 × 15 = 360 m².</li><li>Altura do triângulo (Pitágoras na metade da base, 12 m): 13² − 12² = 169 − 144 = 25 → altura = 5 m (terno 5-12-13).</li><li>Triângulo: <span class=\"frac\"><span>24 × 5</span><span>2</span></span> = 60 m². Total: 360 + 60 = 420 m².</li><li>Valor: 420 × 150 = R$ 63.000,00. Conferência: pouco acima de 360 × 150 = 54.000, pois a ponta é pequena.</li></ol><p><b>Erro típico:</b> R$ 54.000,00 esquece o triângulo; R$ 72.000,00 não divide a área do triângulo por 2 (360 + 120); R$ 77.400,00 usa o lado de 13 m como altura (360 + 156); R$ 100.800,00 junta os dois erros (360 + 312).</p>"
+  },
+  {
+   "id": "m11-q57",
+   "sub": "faixa ao redor: área → lado → perímetro",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um reservatório de base quadrada ocupa uma área de 576 m². Em toda a sua volta será deixada uma faixa de serviço de 2,5 m de largura, e o contorno externo dessa faixa será cercado com alambrado, ao custo de R$ 35,00 por metro. O custo do alambrado será de",
+   "alternativas": [
+    "R$ 4.060,00",
+    "R$ 3.360,00",
+    "R$ 3.710,00",
+    "R$ 4.760,00",
+    "R$ 9.275,00"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se o custo da cerca externa. Dados: base quadrada de 576 m², faixa de 2,5 m em volta, R$ 35,00 por metro.</li><li>Lado do reservatório: √576 = 24 m.</li><li>Montagem: a faixa aparece dos dois lados de cada medida, então o lado externo cresce 2 × 2,5 = 5 m: 24 + 5 = 29 m.</li><li>Perímetro externo: 4 × 29 = 116 m.</li><li>Custo: 116 × 35 = R$ 4.060,00. Conferência: 100 m custariam 3.500, e 16 m a mais somam 560.</li></ol><p><b>Erro típico:</b> R$ 3.710,00 soma a faixa só de um lado (lado 26,5 m); R$ 3.360,00 cerca o próprio reservatório (96 m); R$ 4.760,00 soma a faixa quatro vezes (lado 34 m); R$ 9.275,00 multiplica a área da faixa (265 m²) pelo preço por metro.</p>"
+  },
+  {
+   "id": "m11-q58",
+   "sub": "retângulo dividido: áreas → lados → perímetro",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um galpão retangular de 27 m de comprimento foi dividido em três salas retangulares por duas paredes paralelas à largura do galpão, de modo que todas as salas têm a largura do galpão. As áreas das salas são 60 m², 90 m² e 120 m². Desprezando a espessura das paredes, o perímetro da sala de 90 m² é de",
+   "alternativas": [
+    "38 m",
+    "19 m",
+    "32 m",
+    "44 m",
+    "74 m"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se o perímetro da sala de 90 m². Dados: comprimento total 27 m; áreas 60, 90 e 120 m²; as três salas têm a mesma largura.</li><li>Área do galpão: 60 + 90 + 120 = 270 m².</li><li>Largura comum: 270 ÷ 27 = 10 m.</li><li>Comprimento da sala de 90 m²: 90 ÷ 10 = 9 m.</li><li>Perímetro: 2 × (9 + 10) = 38 m. Conferência: os comprimentos 6, 9 e 12 m somam 27 m.</li></ol><p><b>Erro típico:</b> 19 m soma só um comprimento e uma largura (semiperímetro); 32 m e 44 m são os perímetros das salas de 60 m² e 120 m²; 74 m é o perímetro do galpão inteiro.</p>"
+  },
+  {
+   "id": "m11-q59",
+   "sub": "figura composta: retângulo e semicírculos",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "O pátio retangular de uma escola municipal mede 16 m por 10 m. Junto a cada um dos dois lados de 10 m, por dentro do pátio, há um canteiro em forma de semicírculo cujo diâmetro é esse lado. O restante do pátio será pavimentado. Considerando π = 3,14, a área a pavimentar é de",
+   "alternativas": [
+    "3,0 m²",
+    "78,5 m²",
+    "120,75 m²",
+    "128,6 m²",
+    "81,5 m²"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se a área pavimentada. Dados: pátio de 16 m × 10 m; dois semicírculos de diâmetro 10 m; π = 3,14.</li><li>Montagem: área a pavimentar = área do retângulo − área dos dois canteiros. Raio = 10 ÷ 2 = 5 m; dois semicírculos iguais formam um círculo inteiro.</li><li>Retângulo: 16 × 10 = 160 m².</li><li>Canteiros: π × r² = 3,14 × 25 = 78,5 m².</li><li>Pavimento: 160 − 78,5 = 81,5 m². Conferência: os canteiros vão até 5 m de cada ponta e não se sobrepõem, pois 5 + 5 = 10 m, menos que 16 m.</li></ol><p><b>Erro típico:</b> 78,5 m² responde a área dos canteiros (grandeza intermediária); 120,75 m² desconta só um semicírculo (39,25 m²); 128,6 m² desconta o comprimento 2πr = 31,4 em vez da área; 3,0 m² conta cada semicírculo como círculo inteiro (157 m²).</p>"
+  },
+  {
+   "id": "m11-q60",
+   "sub": "Pitágoras: deslocamento",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Dois agentes de trânsito saem juntos do mesmo cruzamento: um segue para o norte a 1,2 m/s e o outro segue para o leste a 0,9 m/s, ambos em linha reta e com velocidade constante. Após 5 minutos de caminhada, a distância em linha reta entre os dois agentes é de",
+   "alternativas": [
+    "7,5 m",
+    "90 m",
+    "450 m",
+    "630 m",
+    "750 m"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se a distância entre os agentes. Dados: 1,2 m/s para o norte, 0,9 m/s para o leste, 5 min. Norte e leste formam ângulo reto.</li><li>Converta o tempo: 5 min = 5 × 60 = 300 s.</li><li>Distâncias: 1,2 × 300 = 360 m (norte) e 0,9 × 300 = 270 m (leste).</li><li>Pitágoras: os catetos 270 e 360 são 3 × 90 e 4 × 90, então a hipotenusa é 5 × 90 = 450 m.</li><li>Conferência: 270² + 360² = 72.900 + 129.600 = 202.500 = 450².</li></ol><p><b>Erro típico:</b> 7,5 m usa 5 como se fosse segundos; 750 m converte 5 min em 500 s; 630 m soma as distâncias; 90 m subtrai uma da outra.</p>"
   }
  ],
  "mapa": {

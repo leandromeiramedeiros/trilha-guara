@@ -879,6 +879,176 @@
    "correta": 1,
    "explicacao": "As bolhas com núcleo são <b>vesículas</b>. A cor do núcleo indica a causa: <b>branco</b> = óxidos da cal (de cálcio ou magnésio) que não se hidrataram antes da aplicação e hidratam depois, expandindo; <b>preto</b> = pirita ou matéria orgânica na areia; <b>marrom-avermelhado</b> = concreções ferruginosas. Prevenção: usar cal bem hidratada (ou maturar a pasta) e agregado limpo. Distratores: a <b>retração por secagem</b> gera fissuras mapeadas, não bolhas; a <b>movimentação térmica da laje</b> gera fissura horizontal no topo das paredes do último pavimento; a <b>carbonatação</b> é o endurecimento normal da cal e, no concreto armado, despassiva a armadura, sem formar vesículas; a <b>condensação</b> gera manchas e bolor, sem núcleo expansivo.",
    "fonte": "Bauer, Materiais de Construção (patologia de revestimentos de argamassa)"
+  },
+  {
+   "id": "ce13-q27",
+   "sub": "carbonatação e ensaio de fenolftaleína",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Na vistoria de um galpão municipal, extraiu-se um testemunho que atravessa toda a espessura de uma parede de concreto armado de 20 cm, exposta ao ar nas duas faces. Rompido o testemunho no sentido do comprimento, aspergiu-se fenolftaleína na superfície recém-fraturada: o trecho central, de 14 cm, ficou vermelho-carmim, e os dois trechos junto às faces, de mesma extensão, ficaram incolores. O pacômetro indicou cobrimento de 2,5 cm. A profundidade de carbonatação e a conclusão correta são",
+   "alternativas": [
+    "6 cm; a frente de carbonatação já ultrapassou a armadura.",
+    "3 cm; a frente de carbonatação ainda não atingiu a armadura.",
+    "3 cm; a frente de carbonatação já ultrapassou a armadura.",
+    "7 cm; a frente de carbonatação já ultrapassou a armadura.",
+    "0,5 cm; a frente de carbonatação ainda não atingiu a armadura."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se a profundidade carbonatada (cm) e se ela chegou ao aço. Dados: parede de 20 cm, miolo vermelho de 14 cm, duas faixas incolores iguais, cobrimento de 2,5 cm.</li><li>Leitura da cor: incolor = concreto carbonatado; vermelho-carmim = ainda alcalino. A carbonatação é a faixa incolor, que entra pelas duas faces.</li><li>Total incolor: 20 − 14 = 6 cm, somando as duas faces.</li><li>Cada face: 6 ÷ 2 = 3 cm de profundidade de carbonatação.</li><li>Comparação com o cobrimento: 3 cm &gt; 2,5 cm. A frente passou 0,5 cm além da armadura, que perdeu a película passivadora.</li><li>Resposta: 3 cm, e a frente já ultrapassou a armadura. Conferência: 3 + 14 + 3 = 20 cm.</li></ol><p><b>Erro típico:</b> 6 cm sai de esquecer que a carbonatação entra pelas duas faces; 7 cm, de tomar o miolo vermelho como carbonatado (14 ÷ 2); 0,5 cm é só a diferença entre frente e cobrimento; e quem acerta os 3 cm mas compara ao contrário conclui que o aço ainda está protegido.</p>",
+   "fonte": "Vitório & Melo, Fundamentos da patologia das estruturas, item 3.4.1; ensaio de fenolftaleína (EN 14630:2006)"
+  },
+  {
+   "id": "ce13-q28",
+   "sub": "tratamento de fissuras ativas x passivas",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma fissura numa viga de concreto de uma escola municipal foi monitorada com fissurômetro. As leituras de abertura foram 0,30 mm em janeiro, 0,45 mm em abril e 0,60 mm em julho. Considerando crescimento uniforme no período, a taxa média de abertura e o tratamento adequado da fissura são",
+   "alternativas": [
+    "0,05 mm por mês; tratar a causa e vedar com selante flexível.",
+    "0,05 mm por mês; injetar epóxi para restabelecer o monolitismo.",
+    "0,10 mm por mês; tratar a causa e vedar com selante flexível.",
+    "0,15 mm por mês; tratar a causa e vedar com selante flexível.",
+    "0,60 mm por mês; injetar epóxi para restabelecer o monolitismo."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se a taxa média de abertura (mm por mês) e o reparo. Dados: 0,30 mm em janeiro e 0,60 mm em julho.</li><li>Montagem: taxa = (abertura final − abertura inicial) ÷ número de meses entre as leituras.</li><li>Aumento: 0,60 − 0,30 = 0,30 mm.</li><li>Tempo: de janeiro a julho são 6 meses.</li><li>Taxa: 0,30 ÷ 6 = 0,05 mm por mês. Prova real: 0,30 + 3 × 0,05 = 0,45 mm em abril, como medido.</li><li>Se a abertura continua crescendo, a fissura é ativa: primeiro trata-se a causa e depois veda-se com material flexível (selante, poliuretano), que acompanha o movimento.</li></ol><p><b>Erro típico:</b> 0,10 mm divide o aumento por 3 (número de leituras); 0,15 mm é o aumento de um trimestre lido como mensal; 0,60 mm é só a última leitura. A injeção de epóxi é rígida e serve para fissura passiva, estabilizada: numa fissura que ainda abre, a peça trinca de novo ao lado.</p>",
+   "fonte": "N. Braga, Fissuras em alvenarias (UFMG), item 3.8.11"
+  },
+  {
+   "id": "ce13-q29",
+   "sub": "fissuras de cisalhamento em vigas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na vistoria de uma creche, o fiscal encontra uma viga biapoiada com fissuras inclinadas junto aos dois apoios e nenhuma fissura no meio do vão. Considere as afirmações. I. A configuração indica o esforço cortante, que é máximo perto dos apoios. II. A armadura provavelmente insuficiente é a de estribos. III. A configuração indica falta de armadura longitudinal de tração no meio do vão. É correto o que se afirma em",
+   "alternativas": [
+    "I, apenas.",
+    "III, apenas.",
+    "I e III, apenas.",
+    "I e II, apenas.",
+    "II e III, apenas."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se quais afirmações explicam fissuras inclinadas junto aos dois apoios de uma viga biapoiada, sem fissuras no meio do vão.</li><li>Regra de leitura: fissura <b>inclinada perto do apoio</b> é a assinatura do <b>esforço cortante</b>, que na viga biapoiada é máximo junto aos apoios. I está correta.</li><li>A armadura que resiste ao cortante é a de <b>estribos</b> (armadura de cisalhamento); fissura de cisalhamento indica estribos insuficientes. II está correta.</li><li>Falta de armadura longitudinal de tração gera fissuras de <b>flexão</b>: verticais, no meio do vão, do lado tracionado, justamente onde a viga não fissurou. III está errada.</li><li>Resposta: I e II, apenas.</li></ol><p><b>Erro típico:</b> marcar só I (sabe o esforço mas não liga à armadura) ou incluir III (confunde cisalhamento com flexão).</p>",
+   "fonte": "Vitório & Melo, Fundamentos da patologia das estruturas, item 3.3"
+  },
+  {
+   "id": "ce13-q30",
+   "sub": "fissuras de flexão em vigas e balanços",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Uma marquise de concreto armado, em balanço e engastada na viga da fachada, apresenta fissuras retas na face superior, perpendiculares ao comprimento do balanço e concentradas junto ao engaste. A face inferior não tem fissuras. A causa estrutural mais provável é",
+   "alternativas": [
+    "armadura inferior insuficiente na ponta livre do balanço.",
+    "armadura superior insuficiente na região do engaste.",
+    "estribos insuficientes na região da ponta livre.",
+    "retração plástica por falta de cura nas primeiras horas.",
+    "torção da marquise, com fissuras em todas as faces."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se a causa de fissuras retas na face superior de uma marquise em balanço, junto ao engaste, com a face inferior íntegra.</li><li>Regra: a fissura de flexão é perpendicular à armadura longitudinal, aparece no trecho de <b>maior momento</b> e abre do <b>lado tracionado</b>.</li><li>No balanço, o momento é máximo no <b>engaste</b> e traciona a face de <b>cima</b> (momento negativo). A posição e a direção das fissuras batem com flexão nesse ponto.</li><li>Quem resiste a essa tração é a <b>armadura superior (negativa)</b>; se ela é insuficiente ou foi posicionada baixa demais, a face de cima fissura junto ao engaste.</li><li>Descartes: armadura inferior é a da viga biapoiada, não do balanço; estribos dariam fissuras inclinadas; retração plástica não se concentra no engaste; torção daria fissuras em espiral em todas as faces.</li><li>Resposta: armadura superior insuficiente na região do engaste.</li></ol>",
+   "fonte": "Vitório & Melo, Fundamentos da patologia das estruturas, item 3.3"
+  },
+  {
+   "id": "ce13-q31",
+   "sub": "retração por secagem",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um muro de arrimo de concreto, longo e preso à sua fundação, não tinha fissuras na desforma. Semanas depois da concretagem, surgiram fissuras que atravessam a parede de cima a baixo, sem sinais de carga excessiva ou de recalque. O mecanismo mais provável é",
+   "alternativas": [
+    "retração plástica por evaporação rápida.",
+    "assentamento plástico sobre as barras.",
+    "reação álcali-agregado do concreto.",
+    "calcinação da camada superficial.",
+    "retração por secagem com restrição."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se o mecanismo de fissuras que atravessam um muro longo, preso à fundação, surgidas semanas depois de uma desforma sem fissuras.</li><li>Pista de tempo: as fissuras surgiram <b>semanas</b> depois, no concreto já endurecido. Retração plástica e assentamento plástico ocorrem nas <b>primeiras horas</b> e já seriam vistos na desforma.</li><li>Pista de forma: peça <b>longa e presa</b>. Na <b>retração por secagem</b>, a água sai, o concreto encolhe e, como o encurtamento é impedido pela fundação, a peça fissura.</li><li>Descartes: a reação álcali-agregado leva anos e gera fissuras mapeadas com gel; calcinação é dano por fogo.</li><li>Resposta: retração por secagem com restrição.</li></ol>",
+   "fonte": "N. Braga, Fissuras em alvenarias (UFMG), item 3.6.1"
+  },
+  {
+   "id": "ce13-q32",
+   "sub": "fissura térmica em peças maciças",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No primeiro bloco de fundação de grande volume de uma obra pública, concretado de uma só vez, surgiram fissuras na superfície poucos dias após a concretagem, atribuídas ao calor de hidratação. Para os próximos blocos, uma medida que ataca essa causa é",
+   "alternativas": [
+    "usar cimento de alta resistência inicial.",
+    "aumentar o consumo de cimento do traço.",
+    "usar cimento de baixo calor e concretar em camadas.",
+    "lançar todo o volume nas horas mais quentes do dia.",
+    "substituir o agregado por outro com sílica reativa."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se uma medida que reduza as fissuras causadas pelo calor de hidratação num bloco de grande volume.</li><li>Mecanismo: em peças maciças, o <b>calor de hidratação</b> aquece o núcleo nos primeiros dias; a superfície, mais fria, tenta encolher em relação ao miolo e fica tracionada.</li><li>Prevenção: reduzir o calor gerado e o gradiente de temperatura, com <b>cimento de baixo calor de hidratação</b>, resfriamento do concreto e <b>concretagem em camadas</b>.</li><li>Descartes: cimento de alta resistência inicial e mais cimento no traço liberam <b>mais</b> calor; lançar tudo no horário mais quente aumenta a temperatura do concreto; agregado com sílica reativa provoca reação álcali-agregado, outro problema.</li><li>Resposta: usar cimento de baixo calor e concretar em camadas.</li></ol>",
+   "fonte": "Vitório & Melo, Fundamentos da patologia das estruturas, item 3.3"
+  },
+  {
+   "id": "ce13-q33",
+   "sub": "umidade por condensação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Num apartamento de pavimento intermediário, o banheiro não tem janela nem exaustão. O fiscal observa bolor no teto e na parte alta das paredes e gotículas que escorrem logo após os banhos, inclusive em semanas sem chuva. Não há tubulação no teto nem manchas na base das paredes. A causa mais provável é",
+   "alternativas": [
+    "condensação do vapor nas superfícies frias.",
+    "infiltração de chuva pela cobertura do prédio.",
+    "umidade ascensional vinda do solo pela base.",
+    "vazamento acidental de tubulação embutida.",
+    "eflorescência por sais trazidos pela água."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se a origem da umidade num banheiro sem ventilação, com bolor no alto e gotículas logo após os banhos.</li><li>Regra: a umidade tem quatro origens principais: <b>ascensional</b> (sobe do solo, na base das paredes), <b>infiltração</b> (chuva pela cobertura, fachada ou fissuras), <b>condensação</b> (vapor do ambiente que vira água nas superfícies frias) e <b>acidental</b> (vazamento).</li><li>Descartes pelo enunciado: pavimento intermediário e semanas sem chuva afastam infiltração; base das paredes seca afasta ascensional; sem tubulação no teto afasta vazamento. Eflorescência é depósito de sais, não fonte de umidade.</li><li>Pistas que sobram: banheiro sem janela nem exaustão, gotículas logo após o banho e bolor no alto, onde o vapor quente se acumula.</li><li>Resposta: condensação do vapor nas superfícies frias; o tratamento é ventilar ou exaurir o ambiente.</li></ol>",
+   "fonte": "Vitório & Melo, Fundamentos da patologia das estruturas, item 4.2.1.2"
+  },
+  {
+   "id": "ce13-q34",
+   "sub": "reparo de corrosão de armaduras",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na marquise de um mercado municipal, o cobrimento se destacou e expôs barras com ferrugem. A empreiteira propõe um reparo localizado. Assinale a sequência tecnicamente adequada para esse reparo.",
+   "alternativas": [
+    "Escovar só a face visível das barras e recompor o cobrimento, sem retirar o concreto contaminado em volta.",
+    "Injetar epóxi nas fissuras paralelas às barras para restabelecer o monolitismo da marquise.",
+    "Retirar o concreto solto e aplicar a argamassa de reparo direto sobre as barras, sem limpá-las.",
+    "Remover o concreto contaminado, limpar as barras e repor com argamassa polimérica ou graute.",
+    "Aplicar pintura impermeabilizante na face inferior, sem remover o concreto, para cortar a umidade."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se a sequência correta de reparo localizado de armadura corroída com cobrimento destacado.</li><li>Regra de reparo de corrosão, em três etapas: <b>remover o concreto contaminado</b> ou solto em volta das barras; <b>limpar as barras</b>, retirando os produtos de corrosão; <b>repor o cobrimento</b> com argamassa polimérica ou graute.</li><li>Escovar só a face visível deixa concreto contaminado em volta da barra; aplicar argamassa sobre barras sujas deixa o óxido preso sob o reparo. Nos dois casos a corrosão continua.</li><li>Injeção de epóxi serve para fissura passiva e não protege o aço; pintura sem remover o concreto apenas esconde o problema.</li><li>Resposta: remover o concreto contaminado, limpar as barras e repor com argamassa polimérica ou graute. Se a seção de aço tiver perdido muito, avalia-se reforço.</li></ol>",
+   "fonte": "Helene, Manual para reparo, reforço e proteção de estruturas de concreto"
+  },
+  {
+   "id": "ce13-q35",
+   "sub": "pulverulência do reboco",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O reboco de um muro recém-construído numa praça esfarela ao ser esfregado com a mão, soltando pó, sem bolhas, sem manchas brancas e sem fissuras. A causa mais provável dessa pulverulência é",
+   "alternativas": [
+    "excesso de cimento, que deixou a argamassa rígida.",
+    "argamassa pobre em aglomerante ou com finos em excesso.",
+    "hidratação retardada de óxidos livres da cal no reboco.",
+    "depósito de sais trazidos pela água que evaporou.",
+    "umidade de condensação nas faces frias do muro."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se a causa de um reboco que esfarela ao toque, sem bolhas, sem manchas brancas e sem fissuras.</li><li>Regra: <b>pulverulência</b> é a perda de coesão da argamassa, que se desfaz em pó. Causa típica: argamassa <b>pobre em aglomerante</b> ou com <b>excesso de finos</b>.</li><li>Descartes pelos sinais ausentes: hidratação retardada da cal gera <b>vesículas</b> (bolhas com núcleo branco), e não há bolhas; depósito de sais é eflorescência (manchas brancas), e não há manchas.</li><li>Excesso de cimento deixa a argamassa rígida e sujeita a fissuras, não pulverulenta; condensação não explica um muro externo esfarelando.</li><li>Resposta: argamassa pobre em aglomerante ou com finos em excesso.</li></ol>",
+   "fonte": "Bauer, Materiais de Construção (patologia de revestimentos de argamassa)"
+  },
+  {
+   "id": "ce13-q36",
+   "sub": "ensaios de diagnóstico",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para inspecionar o prédio da prefeitura, o engenheiro planeja os ensaios. I. Percussão na fachada cerâmica, para localizar placas descoladas pelo som cavo. II. Extração de testemunhos, para obter a resistência real do concreto. III. Pacômetro, para medir a profundidade de carbonatação. IV. Selo de gesso sobre fissura, para saber se ela ainda está ativa. Estão corretas as associações",
+   "alternativas": [
+    "I e II, apenas.",
+    "II e III, apenas.",
+    "III e IV, apenas.",
+    "I, III e IV, apenas.",
+    "I, II e IV, apenas."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se quais associações entre ensaio e finalidade estão corretas.</li><li>I – correta: na percussão, o som cavo denuncia revestimento descolado.</li><li>II – correta: a extração de testemunhos (NBR 7680-1:2015) é o método mais confiável para a resistência do concreto existente.</li><li>III – incorreta: o pacômetro localiza as barras e mede o cobrimento; a profundidade de carbonatação se mede com fenolftaleína em fratura recente. As duas medidas são comparadas, mas cada uma vem de um ensaio.</li><li>IV – correta: se o selo de gesso trinca, a fissura ainda se movimenta (ativa).</li><li>Resposta: I, II e IV, apenas.</li></ol>",
+   "fonte": "NBR 7680-1:2015; Vitório & Melo, item 3.4.1"
   }
  ],
  "mapa": {

@@ -1126,6 +1126,326 @@
    ],
    "correta": 0,
    "explicacao": "Conte o serviço em operário-hora.<br>1) Serviço total: 12 × 8 × 20 = 1.920 operário-hora.<br>2) Feito em 5 dias: 12 × 8 × 5 = 480; resto: 1.920 − 480 = 1.440.<br>3) Nova capacidade diária: (12 + 3) × 6 = 90 operário-hora por dia.<br>4) Dias restantes: 1.440 ÷ 90 = 16.<br>5) Total: 5 + 16 = <b>21 dias</b>.<br>Erros que levam aos distratores: 16 dias é só o trecho depois da mudança, sem somar os 5 dias iniciais; 17 dias esquece a redução da jornada (1.440 ÷ (15 × 8) = 12, mais 5); 25 dias esquece os 3 contratados (1.440 ÷ (12 × 6) = 20, mais 5); 20 dias supõe que os operários extras compensam exatamente a jornada menor, mas 15 × 6 = 90 é menor que 12 × 8 = 96."
+  },
+  {
+   "id": "m05-q41",
+   "sub": "produtividade diferente (eficiência) com porcentagem",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Na reforma de um prédio público, 6 azulejistas, trabalhando 8 horas por dia, revestiram 576 m² de parede em 4 dias. Na etapa seguinte, 5 desses azulejistas, trabalhando 6 horas por dia, vão revestir 1.080 m²; como as peças são menores, o rendimento de cada um por hora será 25% menor que na primeira etapa. O número de dias que a segunda etapa durará a mais que a primeira é",
+   "alternativas": [
+    "16 dias.",
+    "8 dias.",
+    "12 dias.",
+    "11 dias.",
+    "5 dias."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede a DIFERENÇA de prazo entre as etapas. Dados: etapa 1 = 6 azulejistas, 8 h/dia, 4 dias, 576 m²; etapa 2 = 5 azulejistas, 6 h/dia, 1.080 m², rendimento 25% menor.</li><li>Use a taxa por azulejista-hora: m² ÷ (pessoas × horas/dia × dias). Etapa 1: 6 × 8 × 4 = 192 azulejista-hora; 576 ÷ 192 = 3 m² por azulejista-hora.</li><li>Rendimento 25% menor: 3 × 0,75 = 2,25 m² por azulejista-hora.</li><li>Produção diária na etapa 2: 5 × 6 × 2,25 = 67,5 m² por dia.</li><li>Prazo da etapa 2: 1.080 ÷ 67,5 = 16 dias.</li><li>Diferença: 16 − 4 = <b>12 dias a mais</b>. Conferência: 67,5 × 16 = 1.080 m².</li></ol><p><b>Erro típico:</b> 16 dias é o prazo da etapa 2, não a diferença; 8 dias esquece a queda de rendimento (1.080 ÷ 90 = 12; 12 − 4); 11 dias aplica os 25% sobre o tempo (12 × 1,25 = 15; 15 − 4); 5 dias inverte a queda, dividindo a taxa por 0,75 (1.080 ÷ 120 = 9; 9 − 4).</p>"
+  },
+  {
+   "id": "m05-q42",
+   "sub": "composta 4 grandezas com volume (escavação de vala)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Quatro operários, trabalhando 8 horas por dia, escavaram em 6 dias uma vala de 40 m de comprimento, 0,8 m de largura e 1,5 m de profundidade. Com o mesmo rendimento por operário, 6 operários trabalhando 6 horas por dia escavarão uma vala de 60 m de comprimento, 0,9 m de largura e 2,0 m de profundidade em",
+   "alternativas": [
+    "12 dias.",
+    "8 dias.",
+    "9 dias.",
+    "18 dias.",
+    "27 dias."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede o número de dias da 2ª vala. O serviço é medido em VOLUME (m³), não em comprimento. Dados: 4 operários, 8 h/dia, 6 dias; depois 6 operários, 6 h/dia.</li><li>Volume da 1ª vala: 40 × 0,8 × 1,5 = 48 m³.</li><li>Taxa: 4 × 8 × 6 = 192 operário-hora; 48 ÷ 192 = 0,25 m³ por operário-hora.</li><li>Volume da 2ª vala: 60 × 0,9 × 2,0 = 108 m³.</li><li>Escavação por dia na 2ª vala: 6 × 6 × 0,25 = 9 m³ por dia.</li><li>Prazo: 108 ÷ 9 = <b>12 dias</b>. Conferência: 6 × 6 × 12 = 432 operário-hora; 432 × 0,25 = 108 m³.</li></ol><p><b>Erro típico:</b> 8 dias usa só os comprimentos (60 ÷ 40) e ignora largura e profundidade; 9 dias esquece a mudança de jornada; 18 dias esquece o aumento de operários; 27 dias trata operários como grandeza direta (multiplica por <span class=\"frac\"><span>6</span><span>4</span></span>).</p>"
+  },
+  {
+   "id": "m05-q43",
+   "sub": "produtividade diferente: máquinas trabalhando juntas",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Duas bombas iguais, funcionando juntas, esvaziam uma cisterna em 3 horas. Antes de começar o esvaziamento, foi ligada também uma terceira bomba, cuja vazão é a metade da vazão de cada uma das outras duas. Com as três bombas funcionando juntas desde o início, o tempo de esvaziamento da cisterna será reduzido em",
+   "alternativas": [
+    "20 min.",
+    "45 min.",
+    "1 h.",
+    "36 min.",
+    "2 h 24 min."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede a REDUÇÃO de tempo, não o novo tempo. Dados: 2 bombas iguais levam 3 h; a 3ª bomba vale meia bomba.</li><li>Conte em \"bombas equivalentes\": antes 2; agora 2 + 0,5 = 2,5. Mais bombas, menos tempo: grandezas inversas.</li><li>Novo tempo: 3 × <span class=\"frac\"><span>2</span><span>2,5</span></span> = 2,4 h.</li><li>Converta: 0,4 h × 60 = 24 min; logo 2,4 h = 2 h 24 min = 144 min.</li><li>Redução: 180 − 144 = <b>36 minutos</b>. Conferência: 2,5 × 2,4 = 6 = 2 × 3 (mesmo serviço).</li></ol><p><b>Erro típico:</b> 2 h 24 min é o novo tempo, não a redução; 20 min lê 2,4 h como 2 h 40 min; 45 min corta 25% do tempo (vazão 25% maior não reduz o tempo em 25%); 1 h trata a 3ª bomba como igual às outras.</p>"
+  },
+  {
+   "id": "m05-q44",
+   "sub": "composta com média diária e reforço de equipe",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma equipe de 4 calceteiros assentou, nos 5 primeiros dias de uma obra de 3.220 m² de blocos intertravados, 130 m², 150 m², 140 m², 160 m² e 120 m². A partir do 6º dia, 2 calceteiros de mesmo rendimento foram acrescentados à equipe. Considerando que cada calceteiro passou a produzir, por dia, a média diária por calceteiro dos 5 primeiros dias, a obra toda terá durado",
+   "alternativas": [
+    "12 dias.",
+    "17 dias.",
+    "23 dias.",
+    "18 dias.",
+    "32 dias."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede a duração TOTAL da obra, contando os 5 dias iniciais. Dados: 3.220 m² no total; 5 dias com 4 calceteiros; depois 6 calceteiros.</li><li>Feito nos 5 dias: 130 + 150 + 140 + 160 + 120 = 700 m². Média da equipe: 700 ÷ 5 = 140 m² por dia (35 m² por calceteiro).</li><li>Falta: 3.220 − 700 = 2.520 m².</li><li>Nova equipe: 6 × 35 = 210 m² por dia (regra de três direta: 4 → 140, 6 → 210).</li><li>Dias restantes: 2.520 ÷ 210 = 12 dias.</li><li>Total: 5 + 12 = <b>17 dias</b>. Conferência: 700 + 12 × 210 = 3.220 m².</li></ol><p><b>Erro típico:</b> 12 dias esquece somar os 5 dias iniciais; 23 dias ignora o reforço (3.220 ÷ 140); 18 dias ignora o reforço e não soma os 5 dias (2.520 ÷ 140); 32 dias trata calceteiros como inversa à produção (2.520 ÷ 93,33… = 27, mais 5).</p>"
+  },
+  {
+   "id": "m05-q45",
+   "sub": "direta com escala, área e embalagens",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Numa planta na escala 1:50, o piso retangular de uma sala mede 12 cm por 9 cm. Para assentar o porcelanato, gastam-se 5 sacos de argamassa colante a cada 12 m² de piso. Cada saco custa R$ 30,00 e só é vendido inteiro. O gasto mínimo com argamassa para o piso dessa sala será de",
+   "alternativas": [
+    "R$ 337,50.",
+    "R$ 330,00.",
+    "R$ 270,00.",
+    "R$ 90,00.",
+    "R$ 360,00."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede o GASTO em reais. Dados: escala 1:50; planta 12 cm × 9 cm; 5 sacos por 12 m²; R$ 30,00 por saco; só saco inteiro.</li><li>Medidas reais: 12 × 50 = 600 cm = 6 m; 9 × 50 = 450 cm = 4,5 m.</li><li>Área real: 6 × 4,5 = 27 m².</li><li>Regra de três direta: 12 m² → 5 sacos; 27 m² → 27 × 5 ÷ 12 = 11,25 sacos. Como só se vende saco inteiro, compram-se 12.</li><li>Gasto: 12 × 30 = <b>R$ 360,00</b>. Conferência: 11 sacos cobririam só 26,4 m², menos que 27 m².</li></ol><p><b>Erro típico:</b> R$ 337,50 paga 11,25 sacos (não arredonda); R$ 330,00 arredonda para baixo (11 sacos); R$ 270,00 usa o perímetro (21 m) no lugar da área; R$ 90,00 inverte a regra de três (12 × 5 ÷ 27 ≈ 2,2 → 3 sacos).</p>"
+  },
+  {
+   "id": "m05-q46",
+   "sub": "composta com variações percentuais",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma equipe de 15 operários, trabalhando 8 horas por dia, executaria uma obra em 30 dias. Antes do início, um aditivo aumentou o serviço em 20%, a equipe foi reduzida em 20% e a jornada diária foi aumentada em 25%. Mantido o rendimento de cada operário por hora, o novo prazo da obra é de",
+   "alternativas": [
+    "34,5 dias.",
+    "45 dias.",
+    "36 dias.",
+    "28,8 dias.",
+    "30 dias."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede o novo prazo. Percentuais NÃO se somam: transforme cada um em número. Serviço: 1,2; operários: 15 → 12; jornada: 8 h → 10 h.</li><li>Montagem (processo/produto): operários × horas/dia × dias é proporcional ao serviço. Antes: 15 × 8 × 30 = 3.600 operário-hora para o serviço 1.</li><li>Serviço novo: 3.600 × 1,2 = 4.320 operário-hora.</li><li>Capacidade diária nova: 12 × 10 = 120 operário-hora por dia.</li><li>Prazo: 4.320 ÷ 120 = <b>36 dias</b>. Conferência: equipe −20% e jornada +25% se anulam (0,8 × 1,25 = 1); sobra só o serviço +20%: 30 × 1,2 = 36.</li></ol><p><b>Erro típico:</b> 34,5 dias soma os percentuais (+20 +20 −25 = +15%); 45 dias esquece o aumento da jornada; 28,8 dias esquece a redução da equipe; 30 dias esquece o aumento do serviço.</p>"
+  },
+  {
+   "id": "m05-q47",
+   "sub": "composta com incógnita no dado (sistema)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Certo número de operários, de mesmo rendimento, faria uma obra em certo número de dias. Com 4 operários a mais, a obra ficaria pronta 6 dias antes; com 4 operários a menos, ficaria pronta 10 dias depois. Mantida a jornada, se a obra fosse feita por 24 desses operários, ela ficaria pronta em",
+   "alternativas": [
+    "20 dias.",
+    "18 dias.",
+    "24 dias.",
+    "30 dias.",
+    "16 dias."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede o prazo com 24 operários. Antes é preciso descobrir a equipe x e o prazo d originais. Operários e dias são inversos: o produto x × d (serviço) é constante.</li><li>Montagem: (x + 4)(d − 6) = xd e (x − 4)(d + 10) = xd.</li><li>Desenvolva a 1ª: xd − 6x + 4d − 24 = xd → 4d − 6x = 24.</li><li>Desenvolva a 2ª: xd + 10x − 4d − 40 = xd → 10x − 4d = 40.</li><li>Some as duas: 4x = 64 → x = 16 operários. Na 1ª: 4d = 24 + 96 = 120 → d = 30 dias.</li><li>Serviço: 16 × 30 = 480 operário-dias. Com 24 operários: 480 ÷ 24 = <b>20 dias</b>. Conferência: 20 × 24 = 480 e 12 × 40 = 480.</li></ol><p><b>Erro típico:</b> 30 dias e 16 são o prazo e a equipe originais (respostas intermediárias); 24 dias é o prazo com 20 operários; 18 dias supõe queda linear (cada 4 operários a mais tirariam 6 dias), mas a relação é inversa, não linear.</p>"
+  },
+  {
+   "id": "m05-q48",
+   "sub": "direta com volume, conversão m³→L e horário",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Uma caixa-d'água vazia, em forma de bloco retangular, tem base interna de 1,2 m por 1,0 m e altura interna de 0,8 m. Ela deve ser enchida até <span class=\"frac\"><span>3</span><span>4</span></span> da altura por uma torneira que despeja 15 litros a cada 2 minutos, com vazão constante. Se a torneira for aberta às 9 h 50 min, o nível desejado será atingido às",
+   "alternativas": [
+    "11 h 58 min.",
+    "10 h 22 min.",
+    "10 h 38 min.",
+    "11 h 26 min.",
+    "10 h 56 min."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede o HORÁRIO de término. Dados: base 1,2 m × 1,0 m; enche só <span class=\"frac\"><span>3</span><span>4</span></span> de 0,8 m; 15 L a cada 2 min; início 9 h 50 min.</li><li>Altura da água: 0,8 × <span class=\"frac\"><span>3</span><span>4</span></span> = 0,6 m. Volume: 1,2 × 1,0 × 0,6 = 0,72 m³ = 720 L (1 m³ = 1.000 L).</li><li>Regra de três direta: 15 L → 2 min; 720 L → 720 × 2 ÷ 15 = 96 min.</li><li>Converta: 96 min = 60 + 36 = 1 h 36 min.</li><li>Horário: 9 h 50 min + 1 h 36 min = 10 h 86 min = <b>11 h 26 min</b>. Conferência: 7,5 L/min × 96 min = 720 L.</li></ol><p><b>Erro típico:</b> 11 h 58 min enche a caixa inteira (960 L, 128 min); 10 h 22 min usa só <span class=\"frac\"><span>1</span><span>4</span></span> da altura (240 L, 32 min); 10 h 38 min lê 15 L por minuto (48 min); 10 h 56 min transforma 96 min em 1,6 h e lê como 1 h 06 min.</p>"
+  },
+  {
+   "id": "m05-q49",
+   "sub": "composta: quantas máquinas a mais (arredondar)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Numa terraplenagem, 5 caminhões com caçamba de 8 m³, fazendo 6 viagens por dia cada um, removeram 1.920 m³ de terra em 8 dias. Na próxima etapa, é preciso remover 2.160 m³ em 6 dias, com caminhões de caçamba de 12 m³ que, pela distância maior, farão só 4 viagens por dia cada um. Em relação à primeira etapa, o número mínimo de caminhões a mais necessários é",
+   "alternativas": [
+    "8.",
+    "3.",
+    "2.",
+    "7.",
+    "1."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede quantos caminhões A MAIS que os 5 da 1ª etapa. Dados da 2ª etapa: 2.160 m³, 6 dias, caçamba de 12 m³, 4 viagens por dia.</li><li>Montagem: caminhões × m³ por viagem × viagens/dia × dias = volume. Confira a 1ª etapa: 5 × 8 × 6 × 8 = 1.920 m³.</li><li>Volume por caminhão na 2ª etapa: 12 × 4 × 6 = 288 m³.</li><li>Caminhões: 2.160 ÷ 288 = 7,5. Não existe meio caminhão e 7 não bastam: arredonde para cima, 8.</li><li>A mais: 8 − 5 = <b>3 caminhões</b>. Conferência: 8 × 288 = 2.304 ≥ 2.160 e 7 × 288 = 2.016, menor que 2.160.</li></ol><p><b>Erro típico:</b> 8 é o total de caminhões, não o acréscimo; 2 arredonda 7,5 para baixo; 7 mantém a caçamba de 8 m³ (11,25 → 12 caminhões); 1 usa o prazo antigo de 8 dias (5,625 → 6 caminhões).</p>"
+  },
+  {
+   "id": "m05-q50",
+   "sub": "troca de parte da equipe com produtividade diferente",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Oito pintores, de mesmo rendimento, pintaram <span class=\"frac\"><span>2</span><span>5</span></span> das salas de um centro esportivo em 6 dias. Em seguida, 2 deles foram transferidos e substituídos por 2 pintores que rendem, cada um, 50% a mais que um dos pintores anteriores. Mantida a jornada, contando desde o início, a pintura de todas as salas terá levado",
+   "alternativas": [
+    "8 dias.",
+    "15 dias.",
+    "18 dias.",
+    "12 dias.",
+    "14 dias."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede o prazo TOTAL, desde o início. Dados: 8 pintores fizeram <span class=\"frac\"><span>2</span><span>5</span></span> em 6 dias; depois ficam 6 pintores comuns + 2 que valem 1,5 cada.</li><li>Serviço em pintor-dia: <span class=\"frac\"><span>2</span><span>5</span></span> da obra = 8 × 6 = 48. Então <span class=\"frac\"><span>1</span><span>5</span></span> = 24 e a obra toda = 5 × 24 = 120.</li><li>Falta: 120 − 48 = 72 pintor-dia (os <span class=\"frac\"><span>3</span><span>5</span></span> restantes).</li><li>Equipe nova em pintores comuns: 6 + 2 × 1,5 = 6 + 3 = 9 pintores equivalentes.</li><li>Dias restantes: 72 ÷ 9 = 8 dias.</li><li>Total: 6 + 8 = <b>14 dias</b>. Conferência: 48 + 9 × 8 = 120 pintor-dia.</li></ol><p><b>Erro típico:</b> 8 dias esquece os 6 dias iniciais; 15 dias ignora os 50% a mais (72 ÷ 8 = 9, mais 6); 18 dias esquece os 2 substitutos (72 ÷ 6 = 12, mais 6); 12 dias esquece os substitutos e também não soma os 6 dias iniciais.</p>"
+  },
+  {
+   "id": "m05-q51",
+   "sub": "inversa simples: quanto tempo a mais",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Quatro caminhões-pipa iguais, trabalhando juntos, molham todos os canteiros de uma avenida em 1 hora e 30 minutos. Num dia em que só 3 desses caminhões estão disponíveis, no mesmo ritmo, o serviço levará, a mais do que o habitual,",
+   "alternativas": [
+    "2 h.",
+    "22 min 30 s.",
+    "30 min.",
+    "1 h 7 min 30 s.",
+    "1 h."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede o tempo A MAIS (diferença), não o novo tempo. Dados: 4 caminhões → 1 h 30 min; agora 3 caminhões.</li><li>Converta para minutos: 1 h 30 min = 60 + 30 = 90 min.</li><li>Menos caminhões → mais tempo: grandezas inversas. Multiplique o tempo por <span class=\"frac\"><span>4</span><span>3</span></span>.</li><li>Novo tempo: 90 × 4 ÷ 3 = 360 ÷ 3 = 120 min = 2 h.</li><li>A mais: 120 − 90 = <b>30 min</b>. Prova real: 4 × 90 = 360 = 3 × 120 (mesmo caminhão-minuto).</li></ol><p><b>Erro típico:</b> 2 h é o novo tempo, não o acréscimo; 22 min 30 s supõe que tirar 1 de 4 aumenta o tempo em ¼ (o certo é ⅓); 1 h 7 min 30 s vem de montar como direta (90 × 3 ÷ 4); 1 h é achar que com menos caminhões o tempo cai 30 min.</p>"
+  },
+  {
+   "id": "m05-q52",
+   "sub": "direta com conversão m³→L e h→min",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma bomba da estação de tratamento recalca 1,5 m³ de água a cada 10 minutos, em ritmo constante. Funcionando sem parar durante 2 horas e 30 minutos, essa bomba recalcará",
+   "alternativas": [
+    "2.250 litros.",
+    "225.000 litros.",
+    "19.500 litros.",
+    "3.750 litros.",
+    "22.500 litros."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede o volume em LITROS. Dados: 1,5 m³ em 10 min; tempo total 2 h 30 min.</li><li>Converta o tempo: 2 h 30 min = 120 + 30 = 150 min.</li><li>Mais tempo → mais água: direta. 150 min são 150 ÷ 10 = 15 blocos de 10 min.</li><li>Volume: 15 × 1,5 = 22,5 m³.</li><li>Converta: 1 m³ = 1.000 L, então 22,5 × 1.000 = <b>22.500 litros</b>. Conferência: cerca de 9 m³ por hora, 2,5 h → 22,5 m³.</li></ol><p><b>Erro típico:</b> 2.250 e 225.000 litros saem de usar 1 m³ = 100 L ou 10.000 L; 19.500 litros vem de ler 2 h 30 min como 130 min; 3.750 litros vem de usar 2,5 (horas) como se fosse o número de blocos de 10 min.</p>"
+  },
+  {
+   "id": "m05-q53",
+   "sub": "composta: quantos operários a mais",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Oito pedreiros, de mesmo rendimento, levantam 160 m² do muro de divisa do cemitério municipal em 6 dias. Para levantar 240 m² desse mesmo muro em apenas 4 dias, no mesmo ritmo e com a mesma jornada, será preciso contratar mais",
+   "alternativas": [
+    "18 pedreiros.",
+    "10 pedreiros.",
+    "4 pedreiros.",
+    "12 pedreiros.",
+    "8 pedreiros."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede quantos pedreiros A MAIS. Dados: 8 pedreiros, 160 m², 6 dias; novo: 240 m², 4 dias.</li><li>Mais área → mais pedreiros (direta): fator <span class=\"frac\"><span>240</span><span>160</span></span> = 1,5. Menos dias → mais pedreiros (inversa): fator <span class=\"frac\"><span>6</span><span>4</span></span> = 1,5.</li><li>Total necessário: 8 × 1,5 × 1,5 = 12 × 1,5 = 18 pedreiros.</li><li>A mais: 18 − 8 = <b>10 pedreiros</b>. Conferência: 8 × 6 = 48 pedreiro-dia para 160 m²; 18 × 4 = 72 para 240 m² (72 ÷ 48 = 1,5).</li></ol><p><b>Erro típico:</b> 18 é o total, não o acréscimo; 12 (total) e 4 (a mais) esquecem a redução do prazo; 8 vem de somar os aumentos (+50% e +50% = +100%) em vez de multiplicar os fatores.</p>"
+  },
+  {
+   "id": "m05-q54",
+   "sub": "composta 3 grandezas (resposta em h e min)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Três roçadeiras iguais, operando 6 horas por dia, roçam toda a área de um parque municipal em 4 dias. Para roçar a mesma área em 3 dias, com 5 dessas roçadeiras, cada uma deverá operar, por dia,",
+   "alternativas": [
+    "4 h 8 min.",
+    "5 h 20 min.",
+    "7 h 30 min.",
+    "4 h 48 min.",
+    "3 h 36 min."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede horas por dia de cada roçadeira. Dados: 3 roçadeiras, 6 h/dia, 4 dias; novo: 5 roçadeiras, 3 dias, mesma área.</li><li>Serviço em roçadeira-hora: 3 × 6 × 4 = 72 roçadeira-hora.</li><li>Por dia, com 5 roçadeiras em 3 dias: 72 ÷ (5 × 3) = 72 ÷ 15 = 4,8 h.</li><li>Converta o decimal: 0,8 h = 0,8 × 60 = 48 min.</li><li>Resposta: <b>4 h 48 min</b>. Prova real: 5 × 4,8 × 3 = 72.</li></ol><p><b>Erro típico:</b> 4 h 8 min lê 0,8 h como 8 min; 5 h 20 min lê 0,8 h como 80 min; 7 h 30 min monta as setas ao contrário (6 × 5 ÷ 3 × 3 ÷ 4); 3 h 36 min esquece a mudança de 4 para 3 dias (6 × 3 ÷ 5 = 3,6 h).</p>"
+  },
+  {
+   "id": "m05-q55",
+   "sub": "parte do serviço feita e reforço da equipe",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Quatro pintores, de mesmo rendimento, pintaram 1/3 do ginásio municipal em 9 dias. A partir daí, mais 2 pintores com o mesmo rendimento juntaram-se à equipe. O restante da pintura será concluído em",
+   "alternativas": [
+    "12 dias.",
+    "6 dias.",
+    "18 dias.",
+    "21 dias.",
+    "27 dias."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede os dias para terminar o RESTANTE. Dados: 4 pintores fizeram ⅓ em 9 dias; agora são 6 pintores.</li><li>Falta 1 − ⅓ = ⅔, o dobro do que foi feito.</li><li>Com os mesmos 4 pintores, o dobro do serviço levaria 2 × 9 = 18 dias.</li><li>Com 6 pintores (mais pintores → menos dias, inversa): 18 × 4 ÷ 6 = 72 ÷ 6 = 12 dias.</li><li>Resposta: <b>12 dias</b>. Prova real: 4 × 9 = 36 pintor-dia para ⅓; 6 × 12 = 72 para ⅔.</li></ol><p><b>Erro típico:</b> 18 dias ignora os 2 pintores novos; 6 dias aplica o reforço só aos 9 dias (esquece que falta o dobro); 21 dias soma os 9 dias já passados; 27 dias monta o reforço como direta (18 × 6 ÷ 4).</p>"
+  },
+  {
+   "id": "m05-q56",
+   "sub": "composta 4 grandezas (resposta em h e min)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Cinco caminhões basculantes iguais, trabalhando 8 horas por dia, transportam 1.200 toneladas de terra de uma escavação em 6 dias. Para transportar 1.000 toneladas em 6 dias, com apenas 4 desses caminhões, cada um deverá trabalhar, por dia,",
+   "alternativas": [
+    "8 h 33 min.",
+    "10 h.",
+    "8 h 20 min.",
+    "6 h 40 min.",
+    "12 h."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede horas por dia de cada caminhão. Dados: 5 caminhões, 8 h/dia, 6 dias → 1.200 t; novo: 4 caminhões, 6 dias, 1.000 t.</li><li>Ache a taxa unitária (por caminhão-hora): primeiro, o total de caminhão-hora: 5 × 8 × 6 = 240.</li><li>Taxa: 1.200 ÷ 240 = 5 t por caminhão-hora.</li><li>Caminhão-hora necessário: 1.000 ÷ 5 = 200.</li><li>Por dia: 200 ÷ (4 × 6) = 200 ÷ 24 = 8<span class=\"frac\"><span>1</span><span>3</span></span> h; ⅓ h = 20 min.</li><li>Resposta: <b>8 h 20 min</b>. Prova real: 4 × 6 × 8⅓ × 5 = 24 × 5 × 8⅓ = 1.000 t.</li></ol><p><b>Erro típico:</b> 8 h 33 min lê 8,33 h como 8 h 33 min; 10 h esquece a mudança de 1.200 t para 1.000 t; 6 h 40 min esquece a redução de 5 para 4 caminhões; 12 h inverte a razão das toneladas (8 × 5 ÷ 4 × 1.200 ÷ 1.000).</p>"
+  },
+  {
+   "id": "m05-q57",
+   "sub": "parte do serviço feita: atraso e reforço da equipe",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma equipe de 8 operários, trabalhando 6 horas por dia, deveria concluir a drenagem de uma rua em 36 dias. Após 12 dias, verificou-se que apenas 1/4 do serviço estava pronto. Mantidos a jornada de 6 horas por dia e o ritmo de cada operário, para concluir o serviço no prazo previsto, a equipe deverá passar a ter, no total,",
+   "alternativas": [
+    "4 operários.",
+    "9 operários.",
+    "24 operários.",
+    "8 operários.",
+    "12 operários."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede o TOTAL de operários. Dados: 8 operários, 6 h/dia; prazo 36 dias; em 12 dias fizeram só ¼. O ritmo real é o dos 12 dias, não o previsto.</li><li>Operário-hora gasto até agora: 8 × 6 × 12 = 576, e isso foi ¼ do serviço.</li><li>Falta ¾ = 3 × ¼, logo faltam 3 × 576 = 1.728 operário-hora.</li><li>Dias que sobram: 36 − 12 = 24; horas por operário: 24 × 6 = 144.</li><li>Operários: 1.728 ÷ 144 = <b>12 operários</b>. Conferência: 12 × 6 × 24 = 1.728.</li></ol><p><b>Erro típico:</b> 4 é só o acréscimo, não o total; 9 usa o ritmo previsto (¾ de 8 × 6 × 36 = 1.296, ÷ 144); 24 esquece que sobram 24 dias e só triplica a equipe; 8 divide pelos 36 dias inteiros (1.728 ÷ 216).</p>"
+  },
+  {
+   "id": "m05-q58",
+   "sub": "composta com área (comprimento × altura do muro)",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Seis pedreiros, trabalhando 8 horas por dia, construíram em 5 dias um muro de 60 m de comprimento e 2 m de altura. Com 9 pedreiros de mesmo rendimento, trabalhando 4 horas por dia, um muro do mesmo tipo com 90 m de comprimento e 2,4 m de altura será construído em",
+   "alternativas": [
+    "10 dias.",
+    "12 dias.",
+    "6 dias.",
+    "18 dias.",
+    "9 dias."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede o número de dias. A produção é a ÁREA do muro (comprimento × altura), não só o comprimento.</li><li>Áreas: 60 × 2 = 120 m² (feito) e 90 × 2,4 = 216 m² (novo).</li><li>Serviço feito em pedreiro-hora: 6 × 8 × 5 = 240 para 120 m², ou seja, 2 pedreiro-hora por m².</li><li>Novo muro: 216 × 2 = 432 pedreiro-hora.</li><li>Por dia a nova equipe faz 9 × 4 = 36 pedreiro-hora; dias: 432 ÷ 36 = <b>12 dias</b>. Prova real: 9 × 4 × 12 = 432.</li></ol><p><b>Erro típico:</b> 10 dias usa só o comprimento (90 ÷ 60) e ignora a altura; 6 dias esquece a jornada menor (usa 8 h); 18 dias esquece os pedreiros a mais (usa 6); 9 dias só aplica a razão das áreas (5 × 216 ÷ 120), sem mudar equipe e jornada.</p>"
+  },
+  {
+   "id": "m05-q59",
+   "sub": "produtividade diferente (eficiência)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Seis operários, trabalhando 8 horas por dia, construíram 240 m de sarjeta em 5 dias. Para construir 360 m de sarjeta, a prefeitura formou uma equipe com 4 desses operários e 4 aprendizes, e cada aprendiz rende a metade de um operário. Trabalhando 5 horas por dia, essa equipe concluirá o serviço em",
+   "alternativas": [
+    "9 dias.",
+    "18 dias.",
+    "6 dias.",
+    "12 dias.",
+    "8 dias."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede o número de dias. Dados: 6 operários, 8 h/dia, 5 dias → 240 m; nova equipe: 4 operários + 4 aprendizes (cada um vale ½), 5 h/dia, 360 m.</li><li>Taxa: 240 ÷ (6 × 8 × 5) = 240 ÷ 240 = 1 m por operário-hora.</li><li>Converta a equipe em operários equivalentes: 4 + 4 × ½ = 4 + 2 = 6 operários.</li><li>Por dia: 6 × 5 = 30 operário-hora = 30 m de sarjeta.</li><li>Dias: 360 ÷ 30 = <b>12 dias</b>. Prova real: 12 × 30 = 360 m.</li></ol><p><b>Erro típico:</b> 9 dias conta os aprendizes como operários inteiros (8 × 5 = 40 por dia); 18 dias ignora os aprendizes; 6 dias faz cada aprendiz valer o dobro em vez da metade; 8 dias usa os 240 m antigos no lugar dos 360 m.</p>"
+  },
+  {
+   "id": "m05-q60",
+   "sub": "composta 4 grandezas com conversão m³→L",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Durante uma falta d'água, três caminhões-pipa iguais, fazendo 4 viagens por dia cada um, levaram 216 m³ de água aos bairros em 3 dias. Se forem usados 5 desses caminhões, cada um fazendo 3 viagens por dia, sempre com a mesma carga por viagem, em 4 dias eles levarão",
+   "alternativas": [
+    "360.000 litros.",
+    "36.000 litros.",
+    "3.600.000 litros.",
+    "480.000 litros.",
+    "216.000 litros."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede o volume em LITROS. Dados: 3 caminhões × 4 viagens/dia × 3 dias → 216 m³; novo: 5 caminhões × 3 viagens/dia × 4 dias.</li><li>Viagens feitas: 3 × 4 × 3 = 36; carga por viagem: 216 ÷ 36 = 6 m³.</li><li>Novas viagens: 5 × 3 × 4 = 60.</li><li>Volume: 60 × 6 = 360 m³.</li><li>Converta: 360 × 1.000 = <b>360.000 litros</b>. Conferência: 60 viagens contra 36, isto é, <span class=\"frac\"><span>5</span><span>3</span></span> de 216 m³ = 360 m³.</li></ol><p><b>Erro típico:</b> 36.000 e 3.600.000 litros usam 1 m³ = 100 L ou 10.000 L; 480.000 litros esquece a queda de 4 para 3 viagens por dia; 216.000 litros esquece o aumento de 3 para 5 caminhões.</p>"
   }
  ],
  "mapa": {

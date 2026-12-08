@@ -1118,6 +1118,176 @@
    ],
    "correta": 3,
    "explicacao": "A curva S soma, mês a mês, o avanço físico (ou o desembolso) da obra. A inclinação da curva em cada trecho é o avanço daquele mês.<br>1) No início, a obra mobiliza canteiro e faz serviços preliminares e fundações: pouco avanço por mês, curva quase plana.<br>2) No meio, estrutura, alvenaria e instalações correm em paralelo: avanço mensal máximo, curva íngreme.<br>3) No fim, restam acabamentos, limpeza e entrega: o ritmo cai e a curva volta a achatar até 100%.<br>Erros que levam aos distratores: parcelas iguais gerariam uma reta, não um S; avanço mensal sempre crescente daria uma curva só côncava para cima, sem o achatamento final; caminho crítico e curva ABC não definem a forma da curva. No controle, a curva realizada abaixo da prevista indica atraso."
+  },
+  {
+   "id": "ce03-q37",
+   "sub": "prazo da obra (tabela de precedência)",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "A tabela de precedência da construção de um centro comunitário traz as atividades, com durações em dias: A (3) inicia a obra; B (9) e C (2) dependem de A; D (3) depende de C; E (2) depende de D; F (4) depende de B; G (3) depende de E; I (4) depende de C; H (2) depende de F, de G e de I e encerra a obra. O prazo mínimo para executar a obra é de",
+   "alternativas": [
+    "11 dias.",
+    "15 dias.",
+    "18 dias.",
+    "16 dias.",
+    "32 dias."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se o prazo mínimo: a duração do caminho mais longo do início (A) ao fim (H). Dados: durações em dias e predecessoras.</li><li>Montagem: listar todos os caminhos de A até H, seguindo as setas da tabela. São três: A-B-F-H, A-C-D-E-G-H e A-C-I-H.</li><li>Caminho A-B-F-H: 3 + 9 + 4 + 2 = 18 dias.</li><li>Caminho A-C-D-E-G-H: 3 + 2 + 3 + 2 + 3 + 2 = 15 dias.</li><li>Caminho A-C-I-H: 3 + 2 + 4 + 2 = 11 dias.</li><li>O maior é A-B-F-H, com 18 dias: é o caminho crítico e o prazo mínimo. Conferência: 18 é menor que a soma de todas (32), como deve ser.</li></ol><p><b>Erro típico:</b> 32 dias é a soma de todas as durações (atividades em paralelo não se somam); 11 dias é o caminho mais curto; 15 dias é o caminho com mais atividades, que não é o mais longo; 16 dias esquece a atividade final H.</p>",
+   "fonte": "Método do caminho crítico (CPM): prazo = duração do caminho mais longo"
+  },
+  {
+   "id": "ce03-q38",
+   "sub": "datas mais tarde (cálculo de volta)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Na rede da construção de uma quadra coberta (precedência término-início), as durações em dias são: A = 4, inicial; B = 3 e C = 6, ambas após A; D = 2, após B; E = 5, após C e D; F = 3, após D; G = 2, após E e F, final. As datas de início mais cedo e de início mais tarde da atividade D são, respectivamente, os dias",
+   "alternativas": [
+    "7 e 8.",
+    "7 e 10.",
+    "9 e 10.",
+    "7 e 7.",
+    "4 e 8."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se o início mais cedo (ida) e o início mais tarde (volta) de D, que dura 2 dias. A obra começa no dia 0.</li><li>Ida: A vai de 0 a 4; B, de 4 a 7; C, de 4 a 10. D depende só de B, então início cedo de D = 7 (término 9).</li><li>Continuação da ida: E começa no maior término das predecessoras, máx(10; 9) = 10, e termina em 15; F vai de 9 a 12; G começa em máx(15; 12) = 15 e termina em 17. Prazo = 17.</li><li>Volta: G começa tarde em 15. E: término tarde 15, início tarde 10. F: término tarde 15, início tarde 12.</li><li>D tem duas sucessoras (E e F): término tarde de D = menor início tarde delas = mín(10; 12) = 10.</li><li>Início tarde de D = 10 − 2 = 8. Resposta: 7 e 8 (folga total de D = 8 − 7 = 1 dia, coerente com D fora do caminho crítico A-C-E-G).</li></ol><p><b>Erro típico:</b> 7 e 10 sai de usar o maior início tarde das sucessoras (12) em vez do menor; 9 e 10 responde os términos, não os inícios; 7 e 7 supõe D crítica; 4 e 8 esquece que D espera o fim de B.</p>",
+   "fonte": "CPM: ida (datas mais cedo) e volta (datas mais tarde)"
+  },
+  {
+   "id": "ce03-q39",
+   "sub": "cronograma físico-financeiro: acumulado",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "O cronograma físico-financeiro de uma obra pública de R$ 600.000, com prazo de 4 meses, prevê: terraplenagem (peso 10%), 100% no mês 1; fundações (peso 30%), 50% no mês 1 e 50% no mês 2; estrutura (peso 60%), 20% no mês 2, 40% no mês 3 e 40% no mês 4. O valor acumulado previsto até o fim do mês 3 é de",
+   "alternativas": [
+    "R$ 144.000.",
+    "R$ 312.000.",
+    "R$ 450.000.",
+    "R$ 240.000.",
+    "R$ 456.000."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se o valor acumulado até o mês 3. Dados: obra de R$ 600.000; pesos 10%, 30% e 60%; percentuais de cada serviço por mês.</li><li>Montagem: % da obra no mês = soma de (% do serviço no mês × peso). Depois, somar os meses 1, 2 e 3.</li><li>Mês 1: 100% × 10% + 50% × 30% = 10% + 15% = 25%.</li><li>Mês 2: 50% × 30% + 20% × 60% = 15% + 12% = 27%.</li><li>Mês 3: 40% × 60% = 24%.</li><li>Acumulado = 25% + 27% + 24% = 76%; valor = 76% × 600.000 = R$ 456.000. Conferência: o mês 4 fica com 24%, e 76% + 24% = 100%.</li></ol><p><b>Erro típico:</b> R$ 144.000 usa só o mês 3 (24%); R$ 312.000 para no mês 2 (52%); R$ 450.000 supõe avanço linear (3 de 4 meses = 75%); R$ 240.000 aplica o percentual do mês 3 da estrutura (40%) sem o peso.</p>",
+   "fonte": "Cronograma físico-financeiro: soma de (% executado × peso)"
+  },
+  {
+   "id": "ce03-q40",
+   "sub": "controle: previsto x realizado",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Uma reforma de escola municipal custa R$ 400.000: demolição, R$ 40.000; alvenaria, R$ 120.000; revestimento, R$ 160.000; pintura, R$ 80.000. O cronograma previa 60% de avanço físico acumulado até o mês 3. A medição desse mês apurou: demolição 100%, alvenaria 50%, revestimento 50% e pintura 0%. É correto afirmar que o avanço realizado é de",
+   "alternativas": [
+    "50%, com atraso de 10 pontos percentuais.",
+    "45%, com atraso de 15 pontos percentuais.",
+    "45%, com adiantamento de 15 pontos percentuais.",
+    "75%, com adiantamento de 15 pontos percentuais.",
+    "60%, sem atraso em relação ao previsto."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se o avanço físico realizado e a comparação com o previsto (60%). Dados: custo de cada serviço e % executado de cada um.</li><li>Montagem: o peso de cada serviço é o custo dele ÷ custo total; o avanço da obra é a soma de (% executado × custo), dividida por R$ 400.000.</li><li>Valor executado: 40.000 × 100% + 120.000 × 50% + 160.000 × 50% + 80.000 × 0% = 40.000 + 60.000 + 80.000 + 0 = R$ 180.000.</li><li>Avanço realizado = 180.000 ÷ 400.000 = 45%.</li><li>Comparação: 45% realizado contra 60% previsto = 15 pontos percentuais abaixo, ou seja, obra atrasada. Conferência: 15% de 400.000 = R$ 60.000 de serviço a recuperar.</li></ol><p><b>Erro típico:</b> 50% sai da média simples dos quatro percentuais (100 + 50 + 50 + 0) ÷ 4, sem os pesos; 75% é a razão 45 ÷ 60, lida como avanço; dizer adiantamento inverte a leitura (realizado abaixo do previsto é atraso); 60% repete o previsto.</p>",
+   "fonte": "Controle físico: realizado x previsto (curva S)"
+  },
+  {
+   "id": "ce03-q41",
+   "sub": "Curva ABC: classificação de itens",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Na curva ABC dos insumos de uma creche municipal constam: concreto, 1.000 m³ a R$ 200; aço, 15.000 kg a R$ 10; cerâmica, 2.000 m² a R$ 25; blocos, 20.000 unidades a R$ 2; cimento, 600 sacos a R$ 50; areia, 200 m³ a R$ 100; pregos, 1.000 kg a R$ 10. Adotando como classe A os itens cujo custo acumulado, em ordem decrescente, chega a 80% do total (inclusive), a classe A é formada por",
+   "alternativas": [
+    "blocos, aço e cerâmica.",
+    "concreto e aço.",
+    "concreto, areia e cimento.",
+    "concreto, aço e cerâmica.",
+    "concreto, aço, cerâmica e blocos."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se a classe A: os primeiros itens, em ordem decrescente de custo total, até 80% acumulado. Dados: quantidade e preço unitário de cada insumo.</li><li>Montagem: custo do item = quantidade × preço unitário. Concreto 200.000; aço 150.000; cerâmica 50.000; blocos 40.000; cimento 30.000; areia 20.000; pregos 10.000.</li><li>Total = 200 + 150 + 50 + 40 + 30 + 20 + 10 = R$ 500 mil.</li><li>Participações: concreto 40%, aço 30%, cerâmica 10%, blocos 8%, cimento 6%, areia 4%, pregos 2%.</li><li>Acumulado: 40%, 70%, 80%, 88%... A classe A para em 80%, na cerâmica: concreto, aço e cerâmica (3 de 7 itens, 80% do custo).</li></ol><p><b>Erro típico:</b> blocos, aço e cerâmica ordena pela quantidade, não pelo custo; concreto, areia e cimento ordena pelo preço unitário; concreto e aço para em 70%; incluir os blocos passa do corte (88%).</p>",
+   "fonte": "Princípio de Pareto aplicado a orçamentos (curva ABC); corte da classe A dado no enunciado"
+  },
+  {
+   "id": "ce03-q42",
+   "sub": "PERT: tempo esperado",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma obra de drenagem tem dois caminhos independentes entre o início e o fim: A seguida de B, e C seguida de D. As estimativas PERT (otimista, mais provável e pessimista, em dias) são: A (2, 4, 12); B (3, 5, 13); C (4, 6, 8); D (1, 4, 7). Pelo tempo esperado, o prazo da obra e o caminho crítico são",
+   "alternativas": [
+    "11 dias, pelo caminho A-B.",
+    "10 dias, pelo caminho C-D.",
+    "13 dias, pelo caminho A-B.",
+    "21 dias, somando os dois caminhos.",
+    "25 dias, pelo caminho A-B."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se o prazo pelo tempo esperado e o caminho crítico. Dados: (a, m, b) de cada atividade, em dias.</li><li>Montagem: te = (a + 4m + b) ÷ 6 para cada atividade; somar te em cada caminho; o maior é o crítico.</li><li>A: (2 + 16 + 12) ÷ 6 = 5. B: (3 + 20 + 13) ÷ 6 = 6. Caminho A-B = 11 dias.</li><li>C: (4 + 24 + 8) ÷ 6 = 6. D: (1 + 16 + 7) ÷ 6 = 4. Caminho C-D = 10 dias.</li><li>O maior é A-B, com 11 dias. Conferência: os pessimistas altos de A e B (12 e 13) puxam o te para cima, por isso A-B passa C-D.</li></ol><p><b>Erro típico:</b> 10 dias por C-D sai de usar só os valores mais prováveis (4 + 5 = 9 contra 6 + 4 = 10); 13 dias usa a média simples (a + m + b) ÷ 3; 21 dias soma caminhos paralelos; 25 dias soma os pessimistas de A e B.</p>",
+   "fonte": "PERT: te = (a + 4m + b) ÷ 6"
+  },
+  {
+   "id": "ce03-q43",
+   "sub": "aceleração (crashing): custo por dia",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "A reforma de um ginásio tem as atividades críticas A (8 dias, R$ 10.000; acelerada, 6 dias, R$ 16.000) e B (12 dias, R$ 20.000; acelerada, 9 dias, R$ 26.000), em sequência, com prazo de 20 dias. A atividade C (15 dias, R$ 9.000; acelerada, 12 dias, R$ 10.500) corre em paralelo a elas. Admita que o custo de aceleração de cada atividade é proporcional aos dias reduzidos. Para reduzir o prazo para 16 dias, o menor custo adicional é de",
+   "alternativas": [
+    "R$ 8.000.",
+    "R$ 10.000.",
+    "R$ 9.000.",
+    "R$ 12.000.",
+    "R$ 1.500."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se o menor custo extra para tirar 4 dias do prazo (20 → 16). Dados: duração e custo normal e acelerado de A, B e C.</li><li>Montagem: como o custo é proporcional aos dias, custo por dia = (custo acelerado − normal) ÷ (dias normais − acelerados). Acelera-se primeiro a atividade crítica mais barata por dia.</li><li>A: 6.000 ÷ 2 = R$ 3.000/dia. B: 6.000 ÷ 3 = R$ 2.000/dia. C: 1.500 ÷ 3 = R$ 500/dia, mas C não é crítica (15 &lt; 20).</li><li>Primeiro B, no limite de 3 dias: 3 × 2.000 = R$ 6.000. Prazo vai a 17 dias.</li><li>Falta 1 dia: só resta A, 1 × 3.000 = R$ 3.000. Prazo 16 dias.</li><li>Total = 6.000 + 3.000 = R$ 9.000. Conferência: C, com 15 dias, segue abaixo de 16, então não vira crítica.</li></ol><p><b>Erro típico:</b> R$ 8.000 tira 4 dias de B, que só aceita 3; R$ 10.000 começa por A (2 × 3.000 + 2 × 2.000); R$ 12.000 acelera A e B por inteiro; R$ 1.500 acelera C, que tem folga e não reduz o prazo.</p>",
+   "fonte": "Aceleração (crashing): custo por período = (custo acelerado − normal) ÷ (duração normal − acelerada)"
+  },
+  {
+   "id": "ce03-q44",
+   "sub": "linha de balanço",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Num conjunto de 30 casas populares, a alvenaria começa na semana 0 e avança no ritmo constante de 3 casas por semana. O reboco, no ritmo constante de 5 casas por semana, só pode ser feito em casa com alvenaria concluída. Trate a produção como contínua (cada serviço é uma reta no gráfico casas × semanas) e admita que a linha do reboco pode encostar na da alvenaria, mas não cruzá-la. Para o reboco correr sem interrupção, ele pode começar, no mínimo, na semana",
+   "alternativas": [
+    "0.",
+    "6.",
+    "10.",
+    "16.",
+    "4."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se o início mais cedo do reboco sem que ele alcance a alvenaria. Dados: 30 casas; alvenaria 3 casas/semana; reboco 5 casas/semana.</li><li>Montagem: na linha de balanço, a inclinação é o ritmo. O reboco é mais íngreme (mais rápido), então as linhas se aproximam; o ponto mais apertado é a última casa.</li><li>Alvenaria termina em 30 ÷ 3 = 10 semanas.</li><li>Reboco leva 30 ÷ 5 = 6 semanas.</li><li>Para a última casa do reboco não chegar antes da última alvenaria: início ≥ 10 − 6 = semana 4.</li><li>Conferência: na semana 7, alvenaria fez 21 casas e o reboco, 5 × 3 = 15; na semana 10, ambos chegam a 30.</li></ol><p><b>Erro típico:</b> semana 0 faz o reboco alcançar a alvenaria e parar; semana 6 confunde o início com a duração do reboco; semana 10 espera toda a alvenaria, sem necessidade; semana 16 soma as durações (fim do reboco nessa hipótese).</p>",
+   "fonte": "Linha de balanço: inclinação = ritmo de produção; ritmos dados no enunciado"
+  },
+  {
+   "id": "ce03-q45",
+   "sub": "folga de caminho não crítico",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na ampliação de uma UBS, a atividade A (5 dias) inicia a obra; B (10 dias) e C (7 dias) dependem de A; D (6 dias) depende de B e de C e encerra a obra. A fiscalização constatou que C atrasará 5 dias. Mantidas as demais durações, o novo prazo da obra será de",
+   "alternativas": [
+    "26 dias.",
+    "23 dias.",
+    "21 dias.",
+    "24 dias.",
+    "28 dias."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se o novo prazo da obra depois do atraso de 5 dias em C. Dados: A 5, B 10, C 7, D 6 dias.</li><li>Montagem: o prazo é o caminho mais longo. Caminhos: A-B-D e A-C-D.</li><li>A-B-D = 5 + 10 + 6 = 21 dias (crítico). A-C-D = 5 + 7 + 6 = 18 dias.</li><li>Folga total de C = 21 − 18 = 3 dias: até 3 dias de atraso em C não mudam o prazo.</li><li>Com atraso de 5 dias, C passa a 12 dias: A-C-D = 5 + 12 + 6 = 23 dias, maior que 21. O caminho crítico muda.</li><li>Novo prazo = 23 dias. Conferência: atraso da obra = 5 − 3 = 2 dias, e 21 + 2 = 23.</li></ol><p><b>Erro típico:</b> 26 dias soma o atraso inteiro ao prazo, ignorando a folga; 21 dias supõe que a folga absorve tudo; 24 dias soma a folga ao prazo em vez de descontá-la; 28 dias soma todas as durações (5 + 10 + 7 + 6).</p>",
+   "fonte": "CPM: folga total de caminho não crítico = duração crítica − duração do caminho"
+  },
+  {
+   "id": "ce03-q46",
+   "sub": "valor agregado: IDP e IDC",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No controle da construção de uma praça, até o mês 5 o valor planejado é R$ 400 mil, o valor agregado (serviço executado a preço de orçamento) é R$ 300 mil e o custo real é R$ 250 mil. Com base no IDP e no IDC, é correto afirmar que a obra está",
+   "alternativas": [
+    "adiantada e com custo acima do orçado.",
+    "atrasada e com custo acima do orçado.",
+    "adiantada e com custo abaixo do orçado.",
+    "atrasada e com custo abaixo do orçado.",
+    "no prazo e com custo igual ao orçado."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se a situação de prazo e de custo pelo IDP e pelo IDC. Dados: VP = 400 mil; VA = 300 mil; CR = 250 mil.</li><li>Regras: IDP = VA ÷ VP e IDC = VA ÷ CR. Índice menor que 1 é desempenho ruim (atraso ou custo acima do orçado); maior que 1 é desempenho bom.</li><li>IDP = 300 ÷ 400 = 0,75, menor que 1: executou-se menos do que o planejado, logo a obra está atrasada.</li><li>IDC = 300 ÷ 250 = 1,2, maior que 1: o serviço feito custou menos do que o orçado para ele, logo o custo está abaixo do orçado.</li><li>Conclusão: atrasada e com custo abaixo do orçado.</li></ol><p><b>Erro típico:</b> inverter as razões (VP ÷ VA = 1,33 e CR ÷ VA = 0,83) troca as duas conclusões e leva a adiantada com custo acima; comparar o custo real com o planejado (250 &lt; 400) sem olhar o executado leva a conclusões parciais.</p>",
+   "fonte": "PMBOK 6, análise do valor agregado (IDP = VA ÷ VP; IDC = VA ÷ CR)"
   }
  ],
  "mapa": {

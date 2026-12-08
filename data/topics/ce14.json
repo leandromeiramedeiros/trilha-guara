@@ -1153,6 +1153,176 @@
    "correta": 1,
    "explicacao": "Frações da escala da ABNT (limites da NBR 6502 de 1995; a edição vigente, de 2022, não foi conferida), do menor para o maior diâmetro:<br>1) Argila: menor que 0,002 mm (2 µm).<br>2) <b>Silte</b>: de 0,002 mm a 0,06 mm.<br>3) Areia: de 0,06 mm a 2,0 mm (subdividida em fina, média e grossa).<br>4) Pedregulho: de 2,0 mm a 60 mm.<br>Distratores: argila fica abaixo de 0,002 mm; areia fina começa em 0,06 mm, limite superior do silte; areia grossa e pedregulho estão na faixa de milímetros. A pegadinha comum é trocar o limite silte/areia de 0,06 mm (ABNT) pelo de 0,075 mm, que é a abertura da peneira nº 200 usada no SUCS e na HRB.",
    "fonte": "Escala granulométrica da ABNT (NBR 6502:1995, Solos e rochas – Terminologia; limites não conferidos na edição vigente de 05/2022)"
+  },
+  {
+   "id": "ce14-q39",
+   "sub": "índices físicos: porosidade",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Para o projeto de uma creche municipal, o laboratório ensaiou uma amostra indeformada do terreno: volume de 400 cm³, massa úmida de 715 g e massa seca em estufa de 650 g. A massa específica dos sólidos é 2,5 g/cm³. A porosidade dessa amostra é de",
+   "alternativas": [
+    "54%.",
+    "10%.",
+    "35%.",
+    "65%.",
+    "46%."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se a porosidade n = Vv ÷ V. Dados: V = 400 cm³; massa seca Ms = 650 g; massa específica dos sólidos ρs = 2,5 g/cm³. A massa úmida (715 g) não entra na porosidade.</li><li>Montagem pelo diagrama de fases: primeiro o volume de sólidos (Vs = Ms ÷ ρs), depois o volume de vazios (Vv = V − Vs).</li><li>Vs = 650 ÷ 2,5 = 260 cm³.</li><li>Vv = 400 − 260 = 140 cm³.</li><li>n = <span class=\"frac\"><span>140</span><span>400</span></span> = 0,35 = <b>35%</b>. Conferência: 35% de 400 = 140 cm³, e porosidade fica sempre entre 0 e 100%.</li></ol><p><b>Erro típico:</b> 54% é o índice de vazios (140 ÷ 260 ≈ 0,54), que divide pelo volume de sólidos e não pelo total; 65% é a fração de sólidos (260 ÷ 400); 10% é a umidade (65 ÷ 650); 46% é o grau de saturação (65 ÷ 140).</p>",
+   "fonte": "Pinto, C. S. Curso Básico de Mecânica dos Solos (índices físicos)"
+  },
+  {
+   "id": "ce14-q40",
+   "sub": "índices físicos: grau de saturação",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Na sondagem para o muro de um cemitério municipal, retirou-se um corpo de prova de 200 cm³ com massa de 348 g. Após secagem em estufa, a massa caiu para 300 g. Com massa específica dos sólidos de 2,5 g/cm³ e da água de 1,0 g/cm³, o grau de saturação do solo é",
+   "alternativas": [
+    "60%.",
+    "40%.",
+    "16%.",
+    "24%.",
+    "67%."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se o grau de saturação S = Vw ÷ Vv. Dados: V = 200 cm³; M = 348 g; Ms = 300 g; ρs = 2,5 g/cm³; ρw = 1,0 g/cm³.</li><li>Montagem: água sai da diferença de massas (Mw = M − Ms; com ρw = 1, 1 g = 1 cm³); vazios saem de V − Vs, com Vs = Ms ÷ ρs.</li><li>Mw = 348 − 300 = 48 g → Vw = 48 cm³.</li><li>Vs = 300 ÷ 2,5 = 120 cm³ → Vv = 200 − 120 = 80 cm³.</li><li>S = <span class=\"frac\"><span>48</span><span>80</span></span> = 0,6 = <b>60%</b>. Conferência: a água (48 cm³) cabe nos vazios (80 cm³), então S tem de ser menor que 100%.</li></ol><p><b>Erro típico:</b> 16% é a umidade (48 ÷ 300), a troca mais cobrada pela banca; 40% é a porosidade (80 ÷ 200); 24% divide a água pelo volume total (48 ÷ 200); 67% é o índice de vazios (80 ÷ 120).</p>",
+   "fonte": "Pinto, C. S. Curso Básico de Mecânica dos Solos (índices físicos)"
+  },
+  {
+   "id": "ce14-q41",
+   "sub": "efeito do rebaixamento do NA",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Num terreno homogêneo, o nível d'água está a 1 m de profundidade. O solo tem peso específico de 18 kN/m³ acima do NA e de 20 kN/m³ (saturado) abaixo dele. Uma obra rebaixará o NA para 4 m, e o trecho drenado passará a ter 18 kN/m³. Com γw = 10 kN/m³, a tensão efetiva vertical a 8 m de profundidade",
+   "alternativas": [
+    "aumenta 30 kPa.",
+    "aumenta 6 kPa.",
+    "aumenta 112 kPa.",
+    "aumenta 24 kPa.",
+    "aumenta 36 kPa."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se a variação de σ' a 8 m. Dados: NA de 1 m para 4 m; γ = 18 kN/m³ acima do NA e 20 kN/m³ abaixo; γw = 10 kN/m³.</li><li>Montagem: Terzaghi, σ' = σ − u, calculado antes e depois do rebaixamento; a resposta é a diferença.</li><li>Antes: σ = 18 × 1 + 20 × 7 = 158 kPa; u = 10 × 7 = 70 kPa; σ' = 88 kPa.</li><li>Depois: σ = 18 × 4 + 20 × 4 = 152 kPa; u = 10 × 4 = 40 kPa; σ' = 112 kPa.</li><li>Δσ' = 112 − 88 = <b>+24 kPa</b>. Prova real: u cai 30 kPa, mas σ total também cai 6 kPa (3 m passam de 20 para 18); 30 − 6 = 24.</li></ol><p><b>Erro típico:</b> 30 kPa considera só a queda da pressão neutra e esquece que o solo drenado ficou mais leve; 36 kPa soma as duas variações em vez de subtrair; 6 kPa é só a variação da tensão total; 112 kPa é a tensão efetiva final, não o acréscimo.</p>",
+   "fonte": "Princípio das tensões efetivas de Terzaghi (Pinto, C. S. Curso Básico de Mecânica dos Solos)"
+  },
+  {
+   "id": "ce14-q42",
+   "sub": "acréscimo de tensão: espraiamento 2:1",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "A sapata retangular de 1 m × 2 m de um muro de arrimo de uma praça transmite ao solo uma carga vertical de 600 kN. Pelo método do espraiamento 2:1, o acréscimo médio de tensão vertical a 2 m abaixo da base da sapata é",
+   "alternativas": [
+    "300 kPa.",
+    "50 kPa.",
+    "20 kPa.",
+    "100 kPa.",
+    "150 kPa."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se o acréscimo Δσ a z = 2 m. Dados: B = 1 m; L = 2 m; Q = 600 kN.</li><li>Montagem: no espraiamento 2:1, a carga se distribui numa área que cresce z em cada dimensão: Δσ = Q ÷ [(B + z)(L + z)].</li><li>Área a 2 m: (1 + 2) × (2 + 2) = 3 × 4 = 12 m².</li><li>Δσ = 600 ÷ 12 = <b>50 kPa</b>. Conferência: é bem menor que a pressão na base (600 ÷ 2 = 300 kPa), como deve ser, porque a carga se espalha com a profundidade.</li></ol><p><b>Erro típico:</b> 300 kPa é a pressão na base, sem espraiar; 20 kPa soma 2z em cada dimensão (5 × 6 = 30 m²); 100 kPa espraia só a largura (3 × 2 = 6 m²); 150 kPa espraia só o comprimento (1 × 4 = 4 m²).</p>",
+   "fonte": "Pinto, C. S. Curso Básico de Mecânica dos Solos (distribuição de tensões: espraiamento 2:1)"
+  },
+  {
+   "id": "ce14-q43",
+   "sub": "número mínimo de sondagens (NBR 8036)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um edifício administrativo municipal terá 4 pavimentos iguais, com 800 m² de projeção em planta e 3.200 m² de área construída total. Pela NBR 8036, o número mínimo de furos de sondagem de simples reconhecimento a exigir é",
+   "alternativas": [
+    "16.",
+    "11.",
+    "3.",
+    "8.",
+    "4."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se o número mínimo de furos. Dados: 4 pavimentos; projeção em planta = 800 m²; área construída = 3.200 m².</li><li>Regra da NBR 8036: conta-se pela <b>área de projeção em planta</b>, não pela área construída. Os pavimentos de cima aumentam a carga, mas o subsolo a investigar é o mesmo.</li><li>Até 1.200 m² de projeção: 1 furo a cada 200 m².</li><li>800 ÷ 200 = <b>4 furos</b>.</li><li>Conferência: 4 é maior que o mínimo de 3 furos (exigido para 200 a 400 m²), então o mínimo não governa.</li></ol><p><b>Erro típico:</b> 16 divide a área construída por 200 (3.200 ÷ 200); 11 estende indevidamente a regra de 1.200 a 2.400 m² à área construída (6 + 2.000 ÷ 400); 8 divide a projeção por 100; 3 usa o mínimo da faixa de 200 a 400 m².</p>",
+   "fonte": "ABNT NBR 8036:1983 – Programação de sondagens de simples reconhecimento dos solos para fundações de edifícios"
+  },
+  {
+   "id": "ce14-q44",
+   "sub": "permeabilidade: Lei de Darcy",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Num permeâmetro de carga constante, uma amostra de areia com 25 cm de comprimento e 100 cm² de seção, de coeficiente de permeabilidade 0,02 cm/s, é submetida a uma diferença de carga de 50 cm. O volume de água que atravessa a amostra em 10 minutos é",
+   "alternativas": [
+    "1,2 litro.",
+    "0,6 litro.",
+    "2,4 litros.",
+    "0,24 litro.",
+    "24 litros."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se o volume em 10 min. Dados: L = 25 cm; A = 100 cm²; k = 0,02 cm/s; Δh = 50 cm.</li><li>Montagem: Lei de Darcy, Q = k · i · A, com gradiente i = Δh ÷ L; depois volume = Q × tempo.</li><li>i = 50 ÷ 25 = 2.</li><li>Q = 0,02 × 2 × 100 = 4 cm³/s.</li><li>Tempo: 10 min = 600 s → volume = 4 × 600 = 2.400 cm³.</li><li>Como 1 litro = 1.000 cm³, o volume é <b>2,4 litros</b>. Conferência: 4 cm³ por segundo dá 240 cm³ por minuto, ou 2,4 L em 10 min.</li></ol><p><b>Erro típico:</b> 1,2 litro esquece o gradiente (usa i = 1); 0,6 litro inverte o gradiente (25 ÷ 50 = 0,5); 0,24 litro usa 60 s no lugar de 600 s; 24 litros erra a conversão (divide por 100 em vez de 1.000).</p>",
+   "fonte": "Lei de Darcy (Pinto, C. S. Curso Básico de Mecânica dos Solos, permeabilidade)"
+  },
+  {
+   "id": "ce14-q45",
+   "sub": "compacidade relativa",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "A areia da base de uma quadra municipal tem, em laboratório, índice de vazios máximo de 0,80 e mínimo de 0,40. No campo, mediu-se peso específico aparente seco de 18 kN/m³. Considere peso específico dos sólidos de 27 kN/m³ e γd = γs ÷ (1 + e). A compacidade relativa dessa areia é",
+   "alternativas": [
+    "75%.",
+    "25%.",
+    "62,5%.",
+    "37,5%.",
+    "50%."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se a compacidade relativa Dr. Dados: emáx = 0,80; emín = 0,40; γd = 18 kN/m³; γs = 27 kN/m³.</li><li>Montagem: primeiro o índice de vazios de campo, isolando e em γd = γs ÷ (1 + e); depois Dr = (emáx − e) ÷ (emáx − emín).</li><li>1 + e = 27 ÷ 18 = 1,5 → e = 0,50.</li><li>Dr = <span class=\"frac\"><span>0,80 − 0,50</span><span>0,80 − 0,40</span></span> = <span class=\"frac\"><span>0,30</span><span>0,40</span></span> = <b>75%</b>.</li><li>Conferência: e = 0,50 está mais perto de emín (0,40) que de emáx (0,80), então a areia está mais compacta que fofa: Dr acima de 50%.</li></ol><p><b>Erro típico:</b> 25% põe (e − emín) no numerador, invertendo a escala; 62,5% faz e ÷ emáx (0,50 ÷ 0,80); 37,5% divide por emáx em vez de (emáx − emín) (0,30 ÷ 0,80); 50% responde o índice de vazios de campo (0,50), grandeza intermediária.</p>",
+   "fonte": "Pinto, C. S. Curso Básico de Mecânica dos Solos (compacidade das areias)"
+  },
+  {
+   "id": "ce14-q46",
+   "sub": "resistência ao cisalhamento: Mohr-Coulomb",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Num terreno de argila saturada com NA na superfície, γsat = 20 kN/m³, coesão efetiva de 10 kPa e tg φ' = 0,6. Considere γw = 10 kN/m³ e que a tensão normal no plano de ruptura é a tensão vertical. A resistência ao cisalhamento a 4 m de profundidade é",
+   "alternativas": [
+    "58 kPa.",
+    "24 kPa.",
+    "48 kPa.",
+    "34 kPa.",
+    "40 kPa."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se τ a z = 4 m. Dados: γsat = 20 kN/m³; NA na superfície; c' = 10 kPa; tg φ' = 0,6; γw = 10 kN/m³.</li><li>Montagem: Mohr-Coulomb em tensões efetivas, τ = c' + σ' · tg φ', com σ' = σ − u (Terzaghi).</li><li>σ = 20 × 4 = 80 kPa; u = 10 × 4 = 40 kPa.</li><li>σ' = 80 − 40 = 40 kPa.</li><li>τ = 10 + 40 × 0,6 = 10 + 24 = <b>34 kPa</b>. Conferência: τ é maior que a coesão sozinha (10 kPa) e menor que σ' (40 kPa), coerente com tg φ' &lt; 1.</li></ol><p><b>Erro típico:</b> 58 kPa usa a tensão total (10 + 80 × 0,6) e ignora a pressão neutra; 24 kPa esquece a coesão; 48 kPa esquece a coesão e usa a tensão total; 40 kPa responde a tensão efetiva, grandeza intermediária.</p>",
+   "fonte": "Critério de Mohr-Coulomb e princípio de Terzaghi (Pinto, C. S. Curso Básico de Mecânica dos Solos)"
+  },
+  {
+   "id": "ce14-q47",
+   "sub": "compactação: umidade ótima",
+   "dif": 1,
+   "calc": "papel",
+   "enunciado": "Para compactar o aterro de uma viela, o solo da jazida chega com umidade de 8%, e o ensaio Proctor indicou umidade ótima de 12%. Um lote desse solo tem massa úmida de 5.400 kg. A quantidade de água a acrescentar para levá-lo à umidade ótima é",
+   "alternativas": [
+    "216 kg.",
+    "200 kg.",
+    "648 kg.",
+    "600 kg.",
+    "400 kg."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se a água a acrescentar. Dados: w inicial = 8%; w ótima = 12%; massa úmida = 5.400 kg.</li><li>Montagem: umidade é massa de água ÷ massa <b>seca</b> (w = Mw ÷ Ms). A massa seca não muda; então água a pôr = (12% − 8%) × Ms.</li><li>Ms = 5.400 ÷ 1,08 = 5.000 kg.</li><li>Água a pôr = 0,04 × 5.000 = <b>200 kg</b> (cerca de 200 litros).</li><li>Conferência: antes, água = 0,08 × 5.000 = 400 kg; depois, 0,12 × 5.000 = 600 kg; diferença de 200 kg.</li></ol><p><b>Erro típico:</b> 216 kg aplica os 4% sobre a massa úmida (base errada); 600 kg é a água total na umidade ótima, não o acréscimo; 648 kg aplica 12% sobre a massa úmida; 400 kg é a água que o solo já tem (0,08 × 5.000), grandeza intermediária.</p>",
+   "fonte": "Pinto, C. S. Curso Básico de Mecânica dos Solos (índices físicos e compactação)"
+  },
+  {
+   "id": "ce14-q48",
+   "sub": "número mínimo de sondagens (NBR 8036)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "A Prefeitura quer investigar uma faixa de terreno de 400 m × 60 m para um futuro conjunto habitacional, ainda sem a disposição dos edifícios em planta. Os furos ficarão alinhados no eixo longitudinal, com o primeiro e o último nas extremidades. Pela NBR 8036, o número mínimo de furos é",
+   "alternativas": [
+    "4.",
+    "3.",
+    "120.",
+    "2.",
+    "5."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se o número mínimo de furos. Dados: faixa de 400 m × 60 m; sem planta dos edifícios; furos alinhados no eixo de 400 m, com furos nas duas extremidades.</li><li>Regra da NBR 8036 sem planta definida: distância máxima de 100 m entre furos, com mínimo de 3 furos. A regra por área (1 furo a cada 200 m²) vale para a projeção de um edifício já definido, não para o terreno.</li><li>Intervalos no eixo: 400 ÷ 100 = 4 intervalos de 100 m.</li><li>Com furo nas duas pontas, furos = intervalos + 1 = 4 + 1 = <b>5 furos</b> (em 0, 100, 200, 300 e 400 m).</li><li>Conferência: 5 é maior que o mínimo de 3, então o mínimo não governa.</li></ol><p><b>Erro típico:</b> 4 conta os intervalos e esquece o furo da ponta; 3 usa só o mínimo absoluto; 120 aplica 1 furo a cada 200 m² à área do terreno (24.000 ÷ 200); 2 confunde com o mínimo de 2 furos para edifícios de até 200 m² de projeção.</p>",
+   "fonte": "ABNT NBR 8036:1983 – Programação de sondagens de simples reconhecimento dos solos para fundações de edifícios"
   }
  ],
  "mapa": {

@@ -1212,6 +1212,176 @@
    "correta": 4,
    "explicacao": "No pavimento urbano de concreto armado, a placa é reforçada por armadura ou por fibras estruturais, e a espessura mínima depende do tipo de reforço:<br>• armadura <b>dupla</b>: no mínimo <b>12 cm</b>;<br>• armadura <b>simples</b> estrutural ou <b>fibras</b>: no mínimo <b>15 cm</b>.<br>Como o enunciado fala em armadura simples, a resposta é 15 cm. O distrator mais forte é 12 cm, que vale para armadura dupla: com duas malhas a placa resiste melhor e pode ser mais fina. 8 cm e 10 cm ficam abaixo dos dois mínimos; 20 cm é espessura possível em projeto, mas não é o mínimo.",
    "fonte": "Pavimento urbano de concreto armado (ABCP; valores já cobrados pela VUNESP)"
+  },
+  {
+   "id": "ce20-q39",
+   "sub": "curva circular e estaqueamento",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "No projeto de uma estrada vicinal, o PI de uma curva circular simples está na estaca 35 + 17,50 m. A curva tem raio de 250 m e ângulo central de 90°. Considerando estacas de 20 m e π = 3,14, a estaca do PT é",
+   "alternativas": [
+    "48 + 7,50 m.",
+    "55 + 10,00 m.",
+    "43 + 0,00 m.",
+    "42 + 2,50 m.",
+    "29 + 12,50 m."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede a estaca do PT. Dados: PI na estaca 35 + 17,50 m; R = 250 m; AC = 90°; estaca = 20 m; π = 3,14.</li><li>Montagem: PC = PI − T, com T = R·tg(AC/2). Depois, PT = PC + D, com D = π·R·AC/180°. O PT se acha somando o ARCO ao PC, não as tangentes.</li><li>PI em metros: 35 × 20 + 17,5 = 717,5 m.</li><li>Tangente: T = 250 × tg 45° = 250 × 1 = 250 m. PC = 717,5 − 250 = 467,5 m (estaca 23 + 7,50 m).</li><li>Desenvolvimento: D = 3,14 × 250 × 90 ÷ 180 = 3,14 × 125 = 392,5 m.</li><li>PT = 467,5 + 392,5 = 860 m. 860 ÷ 20 = 43 estacas exatas: <b>estaca 43 + 0,00 m</b>. Conferência: o arco (392,5 m) é menor que as duas tangentes juntas (500 m), como deve ser.</li></ol><p><b>Erro típico:</b> 48 + 7,50 m soma as duas tangentes ao PC (467,5 + 500) em vez do arco; 55 + 10,00 m soma o arco ao PI, esquecendo de recuar a tangente; 42 + 2,50 m lê o PI como 700 m, ignorando os 17,50 m; 29 + 12,50 m esquece o π no desenvolvimento (D = 125 m).</p>",
+   "fonte": "Geometria da curva circular simples: T = R·tg(AC/2); D = π·R·AC/180°; estaca de 20 m"
+  },
+  {
+   "id": "ce20-q40",
+   "sub": "atrito transversal (conta inversa)",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Na fiscalização de uma estrada municipal, o engenheiro verifica uma curva horizontal com raio de 50 m e superelevação de 6%, sinalizada para 36 km/h. Adotando g = 10 m/s², o coeficiente de atrito transversal que precisa ser mobilizado nessa velocidade é",
+   "alternativas": [
+    "0,14.",
+    "0,20.",
+    "0,26.",
+    "1,94.",
+    "0,04."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede o atrito f. Dados: R = 50 m; e = 6% = 0,06; V = 36 km/h; g = 10 m/s².</li><li>Montagem: no equilíbrio da curva, v² = g·R·(e + f), com v em m/s. Isolando: e + f = v² ÷ (g·R).</li><li>Converter a velocidade: 36 ÷ 3,6 = 10 m/s. Logo, v² = 100.</li><li>g·R = 10 × 50 = 500.</li><li>e + f = 100 ÷ 500 = 0,20.</li><li>f = 0,20 − 0,06 = <b>0,14</b>. Prova real: 10 × 50 × (0,06 + 0,14) = 100 = 10², ou seja, 10 m/s = 36 km/h.</li></ol><p><b>Erro típico:</b> 0,20 é a soma e + f, a grandeza intermediária, sem descontar a superelevação; 0,26 soma a superelevação em vez de subtraí-la; 1,94 esquece o g no denominador (100 ÷ 50 − 0,06); 0,04 usa v²/2, como na energia cinética (50 ÷ 500 − 0,06).</p>",
+   "fonte": "Equilíbrio de forças na curva horizontal: v² = g·R·(e + f)"
+  },
+  {
+   "id": "ce20-q41",
+   "sub": "dimensionamento pelo método do DNER",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "No dimensionamento pelo método do DNER de uma avenida com N = 4 × 10<sup>6</sup>, adotou-se revestimento de concreto betuminoso (K = 2,0) com a espessura mínima para esse N e base granular (K = 1,0) de 15 cm. A sub-base granular (K = 1,0) fica direto sobre o subleito, para o qual a espessura total equivalente exigida é H<sub>m</sub> = 48 cm. A espessura mínima da sub-base, em cm, é",
+   "alternativas": [
+    "28.",
+    "18.",
+    "33.",
+    "23.",
+    "25."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede a espessura da sub-base. Dados: N = 4 × 10<sup>6</sup>; K<sub>R</sub> = 2,0; B = 15 cm com K<sub>B</sub> = 1,0; K<sub>S</sub> = 1,0; H<sub>m</sub> = 48 cm.</li><li>Revestimento mínimo: N entre 10<sup>6</sup> e 5 × 10<sup>6</sup> pede concreto betuminoso de 5,0 cm.</li><li>Montagem: R·K<sub>R</sub> + B·K<sub>B</sub> + h·K<sub>S</sub> ≥ H<sub>m</sub>, pois a sub-base apoia no subleito.</li><li>Parcela já garantida: 5,0 × 2,0 + 15 × 1,0 = 10 + 15 = 25 cm.</li><li>h × 1,0 ≥ 48 − 25 → h ≥ <b>23 cm</b>. Conferência: 10 + 15 + 23 = 48. Como passa de 20 cm, a sub-base será compactada em duas camadas.</li></ol><p><b>Erro típico:</b> 28 esquece o K = 2,0 do revestimento (48 − 5 − 15); 18 usa 7,5 cm de revestimento, que é da faixa de N acima de 5 × 10<sup>6</sup>; 33 ignora o revestimento; 25 é a espessura equivalente já garantida, grandeza intermediária.</p>",
+   "fonte": "DNIT, Manual de Pavimentação (IPR-719), método do DNER: inequações de espessura e tabela de revestimento mínimo"
+  },
+  {
+   "id": "ce20-q42",
+   "sub": "pintura de ligação (quantitativo)",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Antes do recapeamento de uma avenida com 400 m de extensão e 10,0 m de largura, será executada pintura de ligação com emulsão RR-1C diluída em água na proporção 1:1. Considerando a taxa de aplicação da emulsão diluída de 0,9 l/m², o volume de emulsão RR-1C pura a adquirir é de",
+   "alternativas": [
+    "3.600 litros.",
+    "1.800 litros.",
+    "7.200 litros.",
+    "900 litros.",
+    "1.600 litros."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede o volume de emulsão pura. Dados: 400 m × 10,0 m; taxa da emulsão DILUÍDA = 0,9 l/m²; diluição 1:1 (uma parte de emulsão para uma de água).</li><li>Montagem: volume diluído = área × taxa; na mistura 1:1, metade do volume é emulsão.</li><li>Área: 400 × 10,0 = 4.000 m².</li><li>Volume diluído: 4.000 × 0,9 = 3.600 litros.</li><li>Emulsão pura: 3.600 ÷ 2 = <b>1.800 litros</b>. Conferência: 1.800 ÷ 4.000 = 0,45 l/m² de emulsão pura, metade da taxa diluída.</li></ol><p><b>Erro típico:</b> 3.600 litros é o volume diluído, sem descontar a água; 7.200 litros multiplica por 2 em vez de dividir; 900 litros considera só metade da largura (uma faixa de 5 m); 1.600 litros usa 0,4 l/m², que é a taxa de ligante RESIDUAL, e não a da emulsão diluída.</p>",
+   "fonte": "DNIT 145/2012-ES (pintura de ligação), item 5.1"
+  },
+  {
+   "id": "ce20-q43",
+   "sub": "imprimação x pintura de ligação",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Na imprimação de uma base granular, a taxa de projeto de CM-30 é 1,2 l/m². Ao final do dia, o fiscal da prefeitura verifica que o caminhão distribuidor aplicou 3.900 litros em um trecho de 400 m com 7,5 m de largura. Pela tolerância da especificação de imprimação do DNIT, a taxa aplicada é",
+   "alternativas": [
+    "1,3 l/m², rejeitada por exceder a taxa de projeto.",
+    "0,77 l/m², rejeitada por ficar abaixo do limite.",
+    "2,6 l/m², rejeitada por ficar acima do limite.",
+    "9,75 l/m², rejeitada por ficar acima do limite.",
+    "1,3 l/m², aceita por estar dentro da tolerância."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede a taxa aplicada e se ela é aceita. Dados: 3.900 l; trecho de 400 m × 7,5 m; projeto 1,2 l/m²; tolerância da imprimação ± 0,2 l/m².</li><li>Montagem: taxa = volume ÷ área (litros por metro quadrado).</li><li>Área: 400 × 7,5 = 3.000 m².</li><li>Taxa: 3.900 ÷ 3.000 = 1,3 l/m².</li><li>Faixa aceita: 1,2 ± 0,2 → de 1,0 a 1,4 l/m². Como 1,3 está dentro, a taxa é <b>aceita</b>. Conferência: 1,3 × 3.000 = 3.900 l.</li></ol><p><b>Erro típico:</b> rejeitar 1,3 l/m² esquece a tolerância de ± 0,2; 0,77 l/m² inverte a razão (área ÷ volume); 2,6 l/m² usa só metade da largura; 9,75 l/m² divide pela extensão e esquece a largura.</p>",
+   "fonte": "DNIT 144/2014-ES (imprimação), tolerância de ± 0,2 l/m² na taxa de aplicação"
+  },
+  {
+   "id": "ce20-q44",
+   "sub": "grau de compactação",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Na fiscalização de um recapeamento em concreto asfáltico, a massa específica aparente de projeto é 2,40 g/cm³ e um corpo de prova extraído da pista apresentou 2,43 g/cm³. Pelos critérios da DNIT 031/2006-ES, o grau de compactação desse ponto é",
+   "alternativas": [
+    "101,25%, dentro da faixa, que só fixa o mínimo de 97%.",
+    "98,8%, dentro da faixa de 97% a 101%.",
+    "101,25%, fora da faixa de 97% a 101%.",
+    "103,0%, fora da faixa de 97% a 101%.",
+    "101,25%, dentro da faixa, que exige no mínimo 100%."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede o grau de compactação (GC) e a conclusão. Dados: projeto 2,40 g/cm³; pista 2,43 g/cm³; faixa aceita para o CBUQ (2006): 97% a 101%.</li><li>Montagem: GC = massa específica da pista ÷ massa específica de projeto × 100. A pista vai no numerador.</li><li>Diferença sobre a base: 2,43 − 2,40 = 0,03; e 0,03 ÷ 2,40 = 0,0125, ou seja, 1,25% a mais.</li><li>GC = 100% + 1,25% = 101,25%.</li><li>101,25% passa do limite superior de 101%: ponto <b>fora da faixa</b>. Conferência: 2,40 × 1,0125 = 2,43. Pela DNIT 031/2024-ES (97% a 100%), também estaria fora.</li></ol><p><b>Erro típico:</b> dizer que só há mínimo esquece o teto de 101%; 98,8% inverte a razão (2,40 ÷ 2,43); 103,0% lê a diferença de 0,03 como 3 pontos percentuais, sem dividir pela base; exigir no mínimo 100% é o critério da base de solo-cimento, não do concreto asfáltico.</p>",
+   "fonte": "DNIT 031/2006-ES, item 7.2.2"
+  },
+  {
+   "id": "ce20-q45",
+   "sub": "quantitativo de concreto asfáltico",
+   "dif": 1,
+   "calc": "papel",
+   "enunciado": "A prefeitura vai recapear uma rua com 500 m de extensão e 6,0 m de largura com concreto asfáltico de 4,0 cm de espessura compactada. Considerando a massa específica aparente da mistura compactada de 2,4 t/m³, a massa de concreto asfáltico necessária é de",
+   "alternativas": [
+    "288 t.",
+    "120 t.",
+    "2.880 t.",
+    "28,8 t.",
+    "50 t."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede a massa, em toneladas. Dados: 500 m × 6,0 m; espessura 4,0 cm; massa específica 2,4 t/m³.</li><li>Montagem: massa = volume × massa específica, com volume = área × espessura, tudo em metros.</li><li>Área: 500 × 6,0 = 3.000 m²; espessura: 4,0 cm = 0,04 m.</li><li>Volume: 3.000 × 0,04 = 120 m³.</li><li>Massa: 120 × 2,4 = <b>288 t</b>. Conferência: cada m² leva 0,04 × 2,4 ≈ 0,1 t, e 3.000 × 0,1 ≈ 300 t, perto de 288.</li></ol><p><b>Erro típico:</b> 120 t é o volume em m³, grandeza intermediária; 2.880 t converte 4 cm como 0,4 m; 28,8 t converte como 0,004 m; 50 t divide o volume pela massa específica em vez de multiplicar.</p>",
+   "fonte": "Quantitativo: massa = área × espessura × massa específica (dado do enunciado)"
+  },
+  {
+   "id": "ce20-q46",
+   "sub": "controle do reforço do subleito",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma estrada municipal receberá reforço do subleito com 35 cm de espessura total compactada, em 0,9 km de extensão e 7,0 m de largura. Pela DNIT 138/2010-ES, executando o menor número de camadas permitido, o número mínimo de determinações da umidade antes da compactação em todo o reforço é",
+   "alternativas": [
+    "9.",
+    "27.",
+    "10.",
+    "18.",
+    "36."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede o total de determinações de umidade. Dados: 35 cm compactados; 0,9 km × 7,0 m. Regras: camada acima de 20 cm é subdividida, com mínimo de 10 cm; umidade a cada 100 m, por camada.</li><li>Camadas: 35 cm não cabe em uma (máximo 20 cm). Menor número = 2 camadas (por exemplo, 20 + 15 cm, ambas com 10 cm ou mais).</li><li>Por camada: 0,9 km = 900 m; 900 ÷ 100 = 9 determinações.</li><li>Área: 900 × 7,0 = 6.300 m², acima de 4.000 m², então a regra de no mínimo 5 por camada (áreas pequenas) não se aplica.</li><li>Total: 9 × 2 = <b>18</b>. Conferência: uma por estação de 100 m, em cada uma das 2 camadas.</li></ol><p><b>Erro típico:</b> 9 esquece que o reforço tem 2 camadas; 27 usa 3 camadas, mais que o mínimo; 10 aplica a regra das áreas de até 4.000 m² (5 por camada); 36 conta também a massa específica in situ, que não foi pedida.</p>",
+   "fonte": "DNIT 138/2010-ES, itens 5.3 b e 7.2"
+  },
+  {
+   "id": "ce20-q47",
+   "sub": "imprimação x pintura de ligação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em quatro trechos de base imprimada de uma obra municipal, o concreto asfáltico será aplicado nas condições: I – 7 dias após a imprimação, sem tráfego; II – 9 dias após, sem tráfego; III – 5 dias após, com a imprimação recoberta por pó de pedra; IV – 4 dias após, sem tráfego e sem recobrimento. Pela DNIT 031/2006-ES, a pintura de ligação é obrigatória em",
+   "alternativas": [
+    "II, apenas.",
+    "II e III, apenas.",
+    "I, II e III, apenas.",
+    "III, apenas.",
+    "I e II, apenas."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede em quais trechos a pintura de ligação é obrigatória antes do concreto asfáltico.</li><li>Regra da DNIT 031/2006-ES (item 5.4.1): é obrigatória se houver MAIS de 7 dias entre a imprimação e o revestimento, OU tráfego sobre a imprimação, OU imprimação recoberta com areia ou pó de pedra. Basta UMA condição.</li><li>Trecho I: exatamente 7 dias não é MAIS de 7, e não houve tráfego nem recobrimento: dispensa.</li><li>Trecho II: 9 dias, passa de 7: obrigatória.</li><li>Trecho III: só 5 dias, mas recoberta com pó de pedra: obrigatória.</li><li>Trecho IV: 4 dias, sem tráfego e sem recobrimento: dispensa.</li><li>Resposta: <b>II e III, apenas</b>.</li></ol><p><b>Erro típico:</b> marcar só o II olha apenas o prazo; incluir o I lê \"7 dias\" como limite já ultrapassado; marcar só o III esquece o prazo; I e II troca o recobrimento pelo prazo mal lido.</p>",
+   "fonte": "DNIT 031/2006-ES, item 5.4.1"
+  },
+  {
+   "id": "ce20-q48",
+   "sub": "controle do concreto asfáltico",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma camada de rolamento em concreto asfáltico terá 4,5 cm de espessura. Pela DNIT 031/2006-ES, a faixa granulométrica escolhida deve ter diâmetro máximo do agregado inferior a",
+   "alternativas": [
+    "22,5 mm.",
+    "67,5 mm.",
+    "15 mm.",
+    "45 mm.",
+    "30 mm."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede o limite do diâmetro máximo. Dados: espessura 4,5 cm = 45 mm. Regra: diâmetro máximo inferior a 2/3 da espessura da camada.</li><li>Montagem: limite = 2/3 × espessura, em milímetros.</li><li>Um terço de 45 mm: 45 ÷ 3 = 15 mm.</li><li>Dois terços: 2 × 15 = <b>30 mm</b>. Conferência: 30 mm é menor que a camada (45 mm), como deve ser para a pedra caber e ser envolvida.</li></ol><p><b>Erro típico:</b> 22,5 mm usa metade da espessura; 67,5 mm inverte a fração (3/2); 15 mm para em um terço; 45 mm toma a própria espessura como limite.</p>",
+   "fonte": "DNIT 031/2006-ES, item 5.2"
   }
  ],
  "mapa": {

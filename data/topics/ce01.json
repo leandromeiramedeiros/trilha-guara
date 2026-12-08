@@ -816,6 +816,176 @@
    "correta": 3,
    "explicacao": "O guarda-corpo é proteção coletiva contra queda de pessoas e de materiais. Pela NR-18 vigente (item 18.9.4.2), ele tem <b>travessão superior a 1,20 m</b>, <b>travessão intermediário a 0,70 m</b> e <b>rodapé com altura mínima de 0,15 m</b>.<br>A pegadinha está na opção 1,20 m, 0,70 m e 0,20 m: ela repete a redação <b>antiga</b> da NR-18, que pedia rodapé de 0,20 m. As demais combinam valores que não pertencem à regra (1,10 m e 1,00 m para o travessão superior, 0,50 m e 0,60 m para o intermediário). Dica: o travessão intermediário fica pouco acima da metade da altura do superior, e o rodapé segura ferramentas e materiais no nível do piso.",
    "fonte": "NR-18, item 18.9.4.2"
+  },
+  {
+   "id": "ce01-q25",
+   "sub": "instalação sanitária e chuveiros: dimensionamento",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Em vistoria a um canteiro com 52 trabalhadores, o fiscal da prefeitura encontra 3 conjuntos sanitários (lavatório, bacia sifonada e mictório), 5 chuveiros e 2 bebedouros. Confrontando com os mínimos da NR-18 vigente, é correto afirmar que",
+   "alternativas": [
+    "faltam 3 conjuntos sanitários e 1 bebedouro.",
+    "nada falta: o canteiro atende a todos os mínimos.",
+    "faltam 1 chuveiro e 1 bebedouro.",
+    "falta 1 chuveiro; os bebedouros atendem.",
+    "falta 1 bebedouro; os chuveiros atendem."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se o que falta. Dados: 52 trabalhadores; há 3 conjuntos, 5 chuveiros e 2 bebedouros. Regras da NR-18: 1 conjunto para 20, 1 chuveiro para 10 e 1 bebedouro para 25, sempre \"ou fração\".</li><li>Montagem: \"ou fração\" = dividir e arredondar para cima. Qualquer sobra de trabalhadores exige mais uma unidade.</li><li>Conjuntos: 52 ÷ 20 = 2,6 → 3. Há 3: atende.</li><li>Chuveiros: 52 ÷ 10 = 5,2 → 6. Há 5: falta 1.</li><li>Bebedouros: 52 ÷ 25 = 2,08 → 3. Há 2: falta 1.</li><li>Resultado: faltam 1 chuveiro e 1 bebedouro. Conferência: 5 chuveiros e 2 bebedouros servem só 50 pessoas; 2 trabalhadores ficam sem atendimento.</li></ol><p><b>Erro típico:</b> truncar 5,2 e 2,08 leva a \"nada falta\"; truncar só uma das duas divisões leva às opções com um único item faltando; trocar as proporções (1 conjunto para 10, 1 chuveiro para 20) leva a \"faltam 3 conjuntos sanitários e 1 bebedouro\".</p>",
+   "fonte": "NR-18, itens 18.5.3 e 18.5.6"
+  },
+  {
+   "id": "ce01-q26",
+   "sub": "bebedouros: deslocamento máximo",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Numa obra, o posto de trabalho fica no 6º pavimento, 18 m acima do térreo. O bebedouro e a instalação sanitária estão no térreo, e o percurso total do posto até o sanitário é de 60 m. Pela NR-18, considere as afirmações.<br>I. O sanitário atende ao limite de deslocamento.<br>II. O bebedouro não atende, pois o desnível supera o limite vertical.<br>III. Sem como pôr bebedouro mais perto, admite-se copo coletivo no posto.<br>Está correto o que se afirma em",
+   "alternativas": [
+    "I e II, apenas.",
+    "I, apenas.",
+    "II, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se quais afirmações estão corretas. Dados: posto 18 m acima do térreo; sanitário e bebedouro no térreo; percurso de 60 m até o sanitário.</li><li>Regras da NR-18: até o sanitário, no máximo <b>150 m</b> (item 18.5.5); até o bebedouro, no máximo <b>100 m na horizontal e 15 m na vertical</b> (item 18.5.6.1); fora desses limites, água em <b>recipientes portáteis herméticos</b> no posto (item 18.5.6.2); copo coletivo é vedado (item 18.5.6).</li><li>Afirmação I: 60 m ≤ 150 m → atende. Verdadeira.</li><li>Afirmação II: desnível de 18 m &gt; 15 m → o bebedouro não atende, qualquer que seja a distância horizontal. Verdadeira.</li><li>Afirmação III: a saída prevista é o recipiente portátil hermético; copo coletivo é sempre proibido. Falsa.</li><li>Resultado: I e II, apenas.</li></ol><p><b>Erro típico:</b> esquecer o limite vertical do bebedouro leva a \"I, apenas\"; esquecer que o copo coletivo é proibido leva a \"I, II e III\".</p>",
+   "fonte": "NR-18, itens 18.5.5, 18.5.6, 18.5.6.1 e 18.5.6.2"
+  },
+  {
+   "id": "ce01-q27",
+   "sub": "frente de trabalho: instalação sanitária",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma equipe de 34 trabalhadores implanta rede de esgoto, avançando quadra a quadra pela cidade. O fiscal verifica essa frente de trabalho pela NR-18. Considere as afirmações.<br>I. A instalação sanitária pode ser feita com banheiros químicos.<br>II. Admite-se convênio formal com estabelecimento próximo, garantido o transporte.<br>III. Por ser móvel, a frente dispensa local para refeição protegido das intempéries.<br>Está correto o que se afirma em",
+   "alternativas": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e III, apenas.",
+    "I e II, apenas.",
+    "I, II e III."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se quais afirmações estão corretas para uma <b>frente de trabalho</b> (área móvel e temporária, pelo Glossário da NR-18).</li><li>Regras: o item 18.5.7 exige instalação sanitária com bacia sifonada e lavatório para cada 20 trabalhadores ou fração, <b>admitido o banheiro químico</b>, e local para refeição <b>protegido das intempéries</b>; o item 18.5.7.1 permite <b>convênio formal</b> com estabelecimento próximo, garantido o transporte.</li><li>Afirmação I: banheiro químico é admitido. Verdadeira.</li><li>Afirmação II: convênio formal com transporte garantido é admitido. Verdadeira.</li><li>Afirmação III: ser móvel não dispensa o local de refeição protegido das intempéries; essa é justamente a regra própria da frente. Falsa.</li><li>Resultado: I e II, apenas. Os 34 trabalhadores são só contexto e não mudam a resposta.</li></ol><p><b>Erro típico:</b> achar que a mobilidade dispensa a proteção leva às opções com III; desconfiar do banheiro químico leva a \"II, apenas\".</p>",
+   "fonte": "NR-18, itens 18.5.7 e 18.5.7.1"
+  },
+  {
+   "id": "ce01-q28",
+   "sub": "alojamento: dimensionamento",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Num alojamento de obra, o fiscal encontra um quarto de 28 m² com 9 camas simples, onde dormem 9 trabalhadores. Aplicando a NR-24, a que a NR-18 remete, é correto concluir que o quarto está",
+   "alternativas": [
+    "regular, pois 28 m² superam os 27 m² exigidos.",
+    "irregular pela lotação, embora a área baste.",
+    "irregular pela área, pois exige 40,5 m².",
+    "irregular pela lotação e pela área de 40,5 m².",
+    "regular, pois o limite é de 10 por quarto."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se se o quarto atende à NR-24. Dados: 28 m², 9 camas simples, 9 trabalhadores. Regras (item 24.7.3): no máximo 8 trabalhadores por quarto e 3,00 m² por cama simples.</li><li>Montagem: são dois critérios independentes, lotação e área. Basta um falhar para o quarto ser irregular.</li><li>Lotação: 9 trabalhadores &gt; 8 → não atende.</li><li>Área: 9 × 3,00 = 27 m² exigidos; 28 m² ≥ 27 m² → atende.</li><li>Resultado: irregular só pela lotação. Conferência: com 8 camas, a área exigida cairia para 24 m², e o quarto ficaria regular; o 9º trabalhador vai para outro quarto.</li></ol><p><b>Erro típico:</b> conferir só a área leva a \"regular, 28 m² superam 27 m²\"; usar 4,50 m² (valor do beliche) por cama simples dá 9 × 4,50 = 40,5 m²; trocar o limite de 8 pelo 1 para 10 dos chuveiros leva ao \"limite de 10 por quarto\".</p>",
+   "fonte": "NR-24, item 24.7.3, alíneas e) e g)"
+  },
+  {
+   "id": "ce01-q29",
+   "sub": "vestiário: área mínima",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "O projeto do canteiro de uma obra com 400 trabalhadores prevê vestiário de 420 m². A NR-24, aplicável por remissão da NR-18, fixa área mínima por trabalhador de 1,5 − (nº de trabalhadores ÷ 1.000), em m², até 750 trabalhadores. Na análise do projeto, conclui-se que o vestiário",
+   "alternativas": [
+    "atende: o mínimo é de 400 m².",
+    "atende: o mínimo é de 160 m².",
+    "não atende: o mínimo é de 600 m².",
+    "não atende: o mínimo é de 760 m².",
+    "não atende: o mínimo é de 440 m²."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se a área mínima e a comparação com os 420 m² do projeto. Dado: 400 trabalhadores, abaixo de 750, então vale a fórmula do enunciado.</li><li>Montagem: área total = (área por trabalhador) × (nº de trabalhadores). Primeiro o desconto, depois a área por pessoa, depois o total.</li><li>Desconto: 400 ÷ 1.000 = 0,4.</li><li>Área por trabalhador: 1,5 − 0,4 = 1,1 m².</li><li>Total: 1,1 × 400 = 440 m².</li><li>Resultado: 420 m² &lt; 440 m², não atende (faltam 20 m²). Conferência: entre 1 m² e 1,5 m² por pessoa, o total fica entre 400 m² e 600 m².</li></ol><p><b>Erro típico:</b> esquecer o desconto dá 1,5 × 400 = 600 m²; somar em vez de subtrair dá 1,9 × 400 = 760 m²; usar o 0,4 como área por pessoa dá 160 m²; arredondar a área para 1 m² por pessoa dá 400 m².</p>",
+   "fonte": "NR-24, itens 24.4.2 e 24.4.2.1"
+  },
+  {
+   "id": "ce01-q30",
+   "sub": "tapume: área",
+   "dif": 1,
+   "calc": "papel",
+   "enunciado": "Na vistoria de uma obra, o fiscal encontra a frente de 40 m fechada por tapume de 1,60 m de altura. O construtor terá de alteá-lo até a altura mínima exigida pela NR-18 vigente. A área de tapume a acrescentar é de",
+   "alternativas": [
+    "24 m².",
+    "64 m².",
+    "16 m².",
+    "80 m².",
+    "88 m²."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se só a faixa que falta. Dados: frente de 40 m; altura atual de 1,60 m; altura mínima vigente de 2 m (NR-18, item 18.16.18).</li><li>Montagem: área a acrescentar = comprimento × (altura exigida − altura existente).</li><li>Diferença de altura: 2,00 − 1,60 = 0,40 m.</li><li>Área: 40 × 0,40 = 16 m².</li><li>Resultado: 16 m². Prova real: área final 40 × 2 = 80 m², menos a existente 40 × 1,60 = 64 m², dá 16 m².</li></ol><p><b>Erro típico:</b> 80 m² é a área total do tapume, e 64 m², a já existente (respostas de grandezas intermediárias); 24 m² e 88 m² vêm da altura de 2,20 m da redação antiga da NR-18 (40 × 0,60 e 40 × 2,20).</p>",
+   "fonte": "NR-18, item 18.16.18"
+  },
+  {
+   "id": "ce01-q31",
+   "sub": "estocagem e materiais perigosos",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em vistoria a um canteiro, o fiscal anota:<br>I. Tambores de thinner guardados no almoxarifado comum, ao lado dos sacos de cimento.<br>II. Tábuas de fôrmas empilhadas depois de retirados ou rebatidos os pregos, arames e fitas.<br>III. Paletes de blocos estocados diante do extintor e da saída de emergência.<br>Pela NR-18, está irregular o que se descreve em",
+   "alternativas": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e II, apenas.",
+    "II e III, apenas.",
+    "I e III, apenas."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se quais situações estão <b>irregulares</b> pela NR-18.</li><li>Regras: o item 18.16.4 proíbe estocagem que atrapalhe a circulação, o acesso a equipamento de combate a incêndio ou obstrua saída de emergência; o item 18.16.5 manda guardar inflamáveis, tóxicos, corrosivos e explosivos em local isolado, apropriado e sinalizado, com acesso só a autorizados e com a FISPQ; o item 18.16.4.1 libera empilhar madeira reaproveitada depois de retirados ou rebatidos pregos, arames e fitas.</li><li>Situação I: thinner é inflamável e está no almoxarifado comum → irregular.</li><li>Situação II: os pregos foram retirados ou rebatidos antes de empilhar → regular.</li><li>Situação III: paletes diante do extintor e da saída de emergência → irregular.</li><li>Resultado: irregulares I e III, apenas.</li></ol><p><b>Erro típico:</b> ler II pela metade (\"madeira com pregos\") e incluí-la entre as irregularidades; achar que estoque provisório pode bloquear o extintor e ficar só com I.</p>",
+   "fonte": "NR-18, itens 18.16.4, 18.16.4.1 e 18.16.5"
+  },
+  {
+   "id": "ce01-q32",
+   "sub": "organização e limpeza do canteiro",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Num edifício em construção, o fiscal flagra entulho sendo lançado em queda livre do 4º pavimento para a caçamba e restos orgânicos sendo queimados no fundo do lote. Pela NR-18, a conduta correta é",
+   "alternativas": [
+    "manter a queda livre, com a área de baixo isolada, e proibir a queima.",
+    "retirar o entulho por equipamentos ou calhas fechadas e proibir a queima.",
+    "retirar o entulho por calhas abertas e proibir a queima.",
+    "retirar o entulho por calhas fechadas e permitir a queima longe dos tapumes.",
+    "manter a queda livre e permitir a queima em tambor metálico."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se a conduta correta para as duas irregularidades: entulho em queda livre e queima de restos orgânicos.</li><li>Regras da NR-18 (itens 18.16.15 a 18.16.17): canteiro organizado, limpo e desimpedido; entulho removido por <b>equipamentos ou calhas fechadas</b>; <b>proibida a queima</b> de resíduos orgânicos no canteiro.</li><li>Entulho: queda livre não é meio previsto, mesmo com a área de baixo isolada; calha aberta também não serve. Só equipamentos ou calhas fechadas.</li><li>Queima: vedada em qualquer ponto do lote, com ou sem afastamento ou tambor.</li><li>Resultado: retirar por equipamentos ou calhas fechadas e proibir a queima.</li></ol><p><b>Erro típico:</b> achar que isolar a área libera a queda livre; aceitar calha aberta; achar que a queima é permitida se feita longe dos tapumes.</p>",
+   "fonte": "NR-18, itens 18.16.15 a 18.16.17"
+  },
+  {
+   "id": "ce01-q33",
+   "sub": "armazenamento de cimento",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Chegam à obra 280 sacos de cimento. O fiscal encontra no depósito pilhas de 14 sacos sobre estrados, encostadas na parede. Para atender à especificação DNIT 050/2004-EM, o depósito deve ter, no mínimo,",
+   "alternativas": [
+    "20 pilhas, a pelo menos 30 cm do chão e das paredes.",
+    "28 pilhas, encostadas na parede, sobre estrados de madeira.",
+    "14 pilhas, a pelo menos 30 cm do chão e das paredes.",
+    "28 pilhas, a pelo menos 30 cm do chão e das paredes.",
+    "28 pilhas, a pelo menos 10 cm do chão e das paredes."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se o menor número de pilhas e o arranjo. Dados: 280 sacos. Regra (DNIT 050/2004-EM, item 4.3): pilhas de no máximo 10 sacos, a pelo menos 30 cm do chão e das paredes.</li><li>Montagem: menor número de pilhas = total de sacos ÷ maior pilha permitida (se sobrar, arredonda para cima).</li><li>Conta: 280 ÷ 10 = 28 pilhas, divisão exata.</li><li>Arranjo: as pilhas encontradas falham duas vezes: 14 sacos passam de 10, e encostar na parede viola o afastamento de 30 cm.</li><li>Resultado: 28 pilhas, a pelo menos 30 cm do chão e das paredes. Prova real: 28 × 10 = 280 sacos.</li></ol><p><b>Erro típico:</b> manter as pilhas de 14 sacos dá 280 ÷ 14 = 20 pilhas; pilhas de 20 sacos dão 14; a opção com pilhas encostadas acerta a conta e ignora o afastamento; 10 cm troca os 30 cm pelo número de sacos da pilha.</p>",
+   "fonte": "DNIT 050/2004-EM, item 4.3"
+  },
+  {
+   "id": "ce01-q34",
+   "sub": "locação: esquadro 3-4-5",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Para conferir o esquadro de um canto da locação, o encarregado mede, a partir do canto, 1,20 m sobre uma linha e 1,60 m sobre a outra. A distância entre as duas marcas resultou em 2,10 m. Sobre esse canto, é correto afirmar que",
+   "alternativas": [
+    "o ângulo é maior que 90°; reto, a medida seria 2,00 m.",
+    "o ângulo é menor que 90°; reto, a medida seria 2,00 m.",
+    "o ângulo é maior que 90°; reto, a medida seria 2,80 m.",
+    "o ângulo é menor que 90°; reto, a medida seria 2,80 m.",
+    "o ângulo é menor que 90°; reto, a medida seria só de 1,40 m."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se se o canto está em esquadro. Dados: lados de 1,20 m e 1,60 m a partir do canto; distância medida entre as marcas, 2,10 m.</li><li>Montagem: 1,20 e 1,60 são o triângulo 3-4-5 multiplicado por 0,4. Se o ângulo for reto, vale Pitágoras: d² = 1,20² + 1,60².</li><li>Quadrados: 1,20² + 1,60² = 1,44 + 2,56 = 4,00.</li><li>Raiz: d = √4,00 = 2,00 m (confere com 5 × 0,4 = 2,00 m).</li><li>Comparação: 2,10 m &gt; 2,00 m. Com os lados fixos, abrir o ângulo afasta as marcas; logo o ângulo passou de 90°.</li><li>Resultado: ângulo maior que 90°; reto, mediria 2,00 m. Conferência: fechado (0°), as marcas ficariam a 0,40 m; aberto ao máximo (180°), a 2,80 m.</li></ol><p><b>Erro típico:</b> 2,80 m soma os lados (1,20 + 1,60) em vez de aplicar Pitágoras; \"menor que 90°\" inverte o sentido (medida maior que a do esquadro significa ângulo mais aberto); 1,40 m é a média dos lados.</p>",
+   "fonte": "Teorema de Pitágoras (triângulo 3-4-5)"
   }
  ],
  "mapa": {

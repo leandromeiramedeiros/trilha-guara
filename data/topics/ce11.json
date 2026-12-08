@@ -1106,6 +1106,176 @@
    "correta": 1,
    "explicacao": "Geometria: A = 0,20 × 0,60 = 0,12 m²; W = b·h²/6 = 0,20 × 0,36 ÷ 6 = 0,012 m³. Convenção: compressão positiva.<ol><li>P/A = 1.200 ÷ 0,12 = 10.000 kN/m² = 10 MPa (comprime as duas fibras).</li><li>P·e/W = 1.200 × 0,10 ÷ 0,012 = 120 ÷ 0,012 = 10 MPa. Com o cabo embaixo, <b>traciona</b> a fibra superior.</li><li>M/W = 180 ÷ 0,012 = 15 MPa. A carga <b>comprime</b> a fibra superior.</li><li>σ<sub>sup</sub> = 10 − 10 + 15 = <b>15 MPa de compressão</b>.</li></ol>Observe que e = h/6: o cabo está no limite do núcleo central, e por isso a protensão sozinha zera a tensão no topo.<br>Distratores: 5 MPa é a fibra inferior (10 + 10 − 15), resposta à pergunta mais comum; 35 MPa soma tudo; 15 MPa de tração troca o sinal do momento; 25 MPa omite a parcela da excentricidade.",
    "fonte": "Resistência dos materiais (flexão composta); NBR 6118:2023, concreto protendido"
+  },
+  {
+   "id": "ce11-q37",
+   "sub": "área de aço com fyd",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Na reforma da quadra coberta de uma escola municipal, uma viga de concreto armado recebe momento fletor característico de 130,5 kN·m. Considere γ<sub>f</sub> = 1,4, aço CA-50 com f<sub>yd</sub> = 43,5 kN/cm² e braço de alavanca interno z = 42 cm. A área de aço tracionado necessária é de",
+   "alternativas": [
+    "7,1 cm²",
+    "8,7 cm²",
+    "10,0 cm²",
+    "6,2 cm²",
+    "1,0 cm²"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se A<sub>s</sub>. Dados: M<sub>k</sub> = 130,5 kN·m; γ<sub>f</sub> = 1,4; f<sub>yd</sub> = 43,5 kN/cm²; z = 42 cm.</li><li>Montagem: o aço escoando e o concreto comprimido formam um binário. M<sub>d</sub> = A<sub>s</sub> · f<sub>yd</sub> · z, logo A<sub>s</sub> = M<sub>d</sub> ÷ (f<sub>yd</sub> · z).</li><li>Majorar e converter: M<sub>d</sub> = 1,4 × 130,5 = 182,7 kN·m = 18.270 kN·cm (1 kN·m = 100 kN·cm).</li><li>Força no aço: 18.270 ÷ 42 = 435 kN.</li><li>Área: 435 ÷ 43,5 = 10,0 cm².</li><li>Conferência: 10 × 43,5 × 42 = 18.270 kN·cm, igual a M<sub>d</sub>.</li></ol><p><b>Erro típico:</b> esquecer o γ<sub>f</sub> dá 7,1 cm²; usar 50 kN/cm² (500 MPa sem dividir por 1,15) dá 8,7 cm²; cometer os dois erros juntos dá 6,2 cm²; converter kN·m em kN·cm multiplicando por 10 dá 1,0 cm².</p>",
+   "fonte": "NBR 6118:2023, Tabela 12.1 (γs = 1,15; fyd = 500 ÷ 1,15)"
+  },
+  {
+   "id": "ce11-q38",
+   "sub": "armadura mínima de pilar",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "A planilha de projeto de um pilar de 25 cm × 50 cm de uma base da Guarda Municipal indica força normal de cálculo de 2.030 kN, aço CA-50 (f<sub>yd</sub> = 43,5 kN/cm²) e barras longitudinais de 12,5 mm (considere 1,25 cm² por barra). Segundo a NBR 6118:2023, a armadura longitudinal mínima e o menor número de barras que a atende são",
+   "alternativas": [
+    "5,0 cm² e 4 barras",
+    "6,1 cm² e 5 barras",
+    "7,0 cm² e 5 barras",
+    "100 cm² e 80 barras",
+    "7,0 cm² e 6 barras"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se A<sub>s,mín</sub> e o número de barras. Dados: A<sub>c</sub> = 25 × 50 = 1.250 cm²; N<sub>d</sub> = 2.030 kN; f<sub>yd</sub> = 43,5 kN/cm²; cada barra tem 1,25 cm².</li><li>Regra (17.3.5.3.1): A<sub>s,mín</sub> é o maior entre 0,15·N<sub>d</sub>/f<sub>yd</sub> e 0,4% de A<sub>c</sub>. Calcule os dois.</li><li>Critério da força: 0,15 × 2.030 = 304,5 kN; 304,5 ÷ 43,5 = 7,0 cm².</li><li>Critério da área: 0,004 × 1.250 = 5,0 cm². Vale o maior: 7,0 cm².</li><li>Barras: 7,0 ÷ 1,25 = 5,6, arredondado para cima: 6 barras (6 × 1,25 = 7,5 cm² ≥ 7,0 cm²).</li><li>Conferência: 7,5 cm² é 0,6% de A<sub>c</sub>, entre o mínimo de 0,4% e o máximo de 8%.</li></ol><p><b>Erro típico:</b> parar no critério de 0,4% dá 5,0 cm² e 4 barras; arredondar 5,6 para baixo dá 5 barras, que somam só 6,25 cm²; usar 50 kN/cm² dá 6,1 cm² e 5 barras; aplicar o limite máximo de 8% dá 100 cm².</p>",
+   "fonte": "NBR 6118:2023, 17.3.5.3.1 e 17.3.5.3.2"
+  },
+  {
+   "id": "ce11-q39",
+   "sub": "armadura mínima de viga",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Uma viga de 25 cm × 60 cm, com altura útil d = 48 cm, concreto C35 e aço CA-50, será executada no novo paço municipal. Considere a taxa mínima de 0,164% da Tabela 17.3 para C35. Pela NBR 6118:2023, a armadura de tração mínima e o limite de A<sub>s</sub> + A'<sub>s</sub> fora da zona de emendas são, respectivamente,",
+   "alternativas": [
+    "2,46 cm² e 60 cm²",
+    "2,25 cm² e 60 cm²",
+    "2,46 cm² e 120 cm²",
+    "6,00 cm² e 60 cm²",
+    "1,97 cm² e 48 cm²"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se a armadura mínima e o teto de armadura. Dados: b = 25 cm; h = 60 cm; C35; CA-50. As taxas incidem sobre a seção bruta b·h, não sobre b·d.</li><li>Área de concreto: A<sub>c</sub> = 25 × 60 = 1.500 cm².</li><li>Mínima (Tabela 17.3, C35: ρ<sub>mín</sub> = 0,164%): 0,00164 × 1.500 = 2,46 cm².</li><li>Máxima (17.3.5.2.4): A<sub>s</sub> + A'<sub>s</sub> ≤ 4% A<sub>c</sub> = 0,04 × 1.500 = 60 cm².</li><li>Conferência: 2,46 cm² fica pouco acima de 0,15% × 1.500 = 2,25 cm², como se espera de um concreto mais forte que C30.</li></ol><p><b>Erro típico:</b> usar 0,15% (que vale só até C30) dá 2,25 cm²; aplicar as taxas sobre b·d dá 1,97 cm² e 48 cm²; trazer as regras de pilar dá 6,00 cm² (0,4%) ou 120 cm² (8%).</p>",
+   "fonte": "NBR 6118:2023, Tabela 17.3 e 17.3.5.2.4"
+  },
+  {
+   "id": "ce11-q40",
+   "sub": "armadura de pele",
+   "dif": 1,
+   "calc": "papel",
+   "enunciado": "No projeto de uma viga de transição de 25 cm × 100 cm de um centro cultural, a armadura de pele será feita com barras de 8 mm (considere 0,5 cm² por barra). Segundo a NBR 6118:2023, a área mínima de armadura de pele por face e o menor número de barras por face que atende a essa área são",
+   "alternativas": [
+    "1,25 cm² e 3 barras",
+    "3,75 cm² e 8 barras",
+    "5,0 cm² e 10 barras",
+    "2,5 cm² e 5 barras",
+    "0,25 cm² e 1 barra"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se a armadura de pele por face. Dados: b<sub>w</sub> = 25 cm; h = 100 cm; cada barra tem 0,5 cm².</li><li>Regra (17.3.5.2.3): como h = 100 cm passa de 60 cm, a pele é obrigatória: 0,10% de A<sub>c,alma</sub> em cada face, com espaçamento ≤ 20 cm.</li><li>Área da alma: 25 × 100 = 2.500 cm².</li><li>Por face: 0,0010 × 2.500 = 2,5 cm².</li><li>Barras: 2,5 ÷ 0,5 = 5 barras em cada face (10 na viga). Conferência: 5 × 0,5 = 2,5 cm².</li></ol><p><b>Erro típico:</b> dividir os 0,10% entre as duas faces dá 1,25 cm² e 3 barras; somar as duas faces dá 5,0 cm² e 10 barras; usar a taxa de 0,15% da flexão dá 3,75 cm² e 8 barras; errar a vírgula (0,01%) dá 0,25 cm².</p>",
+   "fonte": "NBR 6118:2023, 17.3.5.2.3"
+  },
+  {
+   "id": "ce11-q41",
+   "sub": "armadura secundária de laje",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma laje maciça de piso de uma biblioteca municipal tem vãos de 3,0 m × 7,5 m, 10 cm de espessura e armadura principal de 6,0 cm²/m. A armadura de distribuição terá barras de 6,3 mm (considere 0,30 cm² por barra). Com ρ<sub>mín</sub> = 0,15% e os critérios da NBR 6118:2023, o maior espaçamento permitido para essas barras é de",
+   "alternativas": [
+    "33 cm",
+    "25 cm",
+    "40 cm",
+    "20 cm",
+    "5 cm"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se o espaçamento máximo da secundária. Dados: vãos 3,0 m e 7,5 m; h = 10 cm; principal 6,0 cm²/m; barra 0,30 cm²; ρ<sub>mín</sub> = 0,15%.</li><li>Tipo de laje: 7,5 ÷ 3,0 = 2,5, maior que 2: armada em uma direção. Vale a regra da armadura secundária (Tabela 19.1).</li><li>Critério da principal: 20% × 6,0 = 1,2 cm²/m. Critério absoluto: 0,9 cm²/m.</li><li>Critério da taxa: 0,5 × 0,15% × 100 × 10 = 0,75 cm²/m. Vale o maior dos três: 1,2 cm²/m.</li><li>Espaçamento pela área: s = 0,30 ÷ 1,2 = 0,25 m = 25 cm.</li><li>Teto da norma (20.1): s ≤ 33 cm. Como 25 cm é menor que 33 cm, o máximo é 25 cm. Conferência: 4 barras por metro × 0,30 = 1,2 cm²/m.</li></ol><p><b>Erro típico:</b> usar só o teto, ou o mínimo de 0,9 cm²/m, dá 33 cm; usar 0,5ρ<sub>mín</sub> dá 40 cm; usar ρ<sub>mín</sub> inteiro (1,5 cm²/m) dá 20 cm; dimensionar pela armadura principal dá 5 cm.</p>",
+   "fonte": "NBR 6118:2023, Tabela 19.1 e item 20.1"
+  },
+  {
+   "id": "ce11-q42",
+   "sub": "tensões em viga protendida",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma viga biapoiada protendida da cobertura do teatro municipal tem seção retangular de 25 cm × 60 cm. O cabo fica 15 cm abaixo do centroide e o momento das cargas externas no meio do vão é de 375 kN·m. Desprezando perdas, a força de protensão que torna nula a tensão normal na fibra inferior dessa seção (descompressão) é de",
+   "alternativas": [
+    "2.500 kN",
+    "3.750 kN",
+    "1.500 kN",
+    "1.875 kN",
+    "7.500 kN"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se P tal que σ<sub>inf</sub> = 0. Dados: b = 25 cm; h = 60 cm; e = 15 cm; M = 375 kN·m = 37.500 kN·cm.</li><li>Montagem: σ<sub>inf</sub> = P/A + P·e/W − M/W = 0, logo P · (1/A + e/W) = M/W.</li><li>Propriedades: A = 25 × 60 = 1.500 cm²; W = b·h²/6 = 25 × 3.600 ÷ 6 = 15.000 cm³.</li><li>Lado direito: M/W = 37.500 ÷ 15.000 = 2,5 kN/cm².</li><li>Parênteses: 1/1.500 + 15/15.000 = 1/1.500 + 1/1.000 = 5/3.000 = 1/600 (por cm²).</li><li>P = 2,5 × 600 = 1.500 kN. Prova real: 1.500/1.500 + 1.500 × 15 ÷ 15.000 = 1 + 1,5 = 2,5 kN/cm², igual a M/W.</li></ol><p><b>Erro típico:</b> usar só a parcela P·e/W (P = M/e) dá 2.500 kN; usar só a compressão centrada P/A dá 3.750 kN; dividir I por h em vez de h/2 (W = b·h²/12) dá 1.875 kN; trocar o sinal de P·e/W dá 7.500 kN.</p>",
+   "fonte": "σ = P/A ± P·e/W ∓ M/W (resistência dos materiais); NBR 6118:2023, 3.2 (ELS-D, descompressão)"
+  },
+  {
+   "id": "ce11-q43",
+   "sub": "cobrimento nominal e agregado",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O projeto de um pilar de concreto armado de uma escola em área urbana (CAA II) especifica controle rigoroso de qualidade, com Δc = 5 mm. Segundo a NBR 6118:2023, o cobrimento nominal desse pilar e a maior dimensão máxima do agregado graúdo permitida são",
+   "alternativas": [
+    "25 mm e 30 mm",
+    "30 mm e 36 mm",
+    "20 mm e 24 mm",
+    "35 mm e 42 mm",
+    "25 mm e 21 mm"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se c<sub>nom</sub> e d<sub>máx</sub>. Dados: pilar; CAA II; Δc = 5 mm (controle rigoroso, explícito no projeto).</li><li>Tabela 7.2 (feita com Δc = 10 mm): pilar em CAA II tem c<sub>nom</sub> = 30 mm. Logo c<sub>mín</sub> = 30 − 10 = 20 mm.</li><li>Com controle rigoroso: c<sub>nom</sub> = c<sub>mín</sub> + Δc = 20 + 5 = 25 mm.</li><li>Agregado: d<sub>máx</sub> ≤ 1,2 × c<sub>nom</sub> = 1,2 × 25 = 30 mm. Conferência: 30 mm é maior que o cobrimento, como a regra prevê.</li></ol><p><b>Erro típico:</b> manter o valor da tabela (Δc = 10 mm) dá 30 mm e 36 mm; usar o c<sub>mín</sub> como nominal dá 20 mm e 24 mm; somar 5 mm à tabela dá 35 mm e 42 mm; dividir por 1,2 em vez de multiplicar dá 21 mm.</p>",
+   "fonte": "NBR 6118:2023, 7.4.7.2 a 7.4.7.4, Tabela 7.2 e 7.4.7.6"
+  },
+  {
+   "id": "ce11-q44",
+   "sub": "cisalhamento: espaçamento de estribos",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma viga com b<sub>w</sub> = 20 cm, altura de 75 cm e altura útil d = 70 cm, em concreto C25 (γ<sub>c</sub> = 1,4), recebe força cortante de cálculo de 450 kN. Pelo Modelo I da NBR 6118:2023, com V<sub>Rd2</sub> = 0,27·α<sub>v2</sub>·f<sub>cd</sub>·b<sub>w</sub>·d e α<sub>v2</sub> = 1 − f<sub>ck</sub>/250, o espaçamento máximo entre os estribos é de",
+   "alternativas": [
+    "30 cm",
+    "42 cm",
+    "21 cm",
+    "20 cm",
+    "45 cm"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se s<sub>máx</sub>. Dados: b<sub>w</sub> = 20 cm; d = 70 cm; f<sub>ck</sub> = 25 MPa; γ<sub>c</sub> = 1,4; V<sub>d</sub> = 450 kN.</li><li>Regra (18.3.3.2): se V<sub>d</sub> ≤ 0,67V<sub>Rd2</sub>, s ≤ 0,6d e ≤ 30 cm; se for maior, s ≤ 0,3d e ≤ 20 cm. Falta achar V<sub>Rd2</sub>.</li><li>α<sub>v2</sub> = 1 − 25/250 = 0,9; então 0,27 × 0,9 = 0,243.</li><li>f<sub>cd</sub>·b<sub>w</sub>·d = (25 ÷ 1,4) × 1.400 = 25 × 1.000 = 25.000 MPa·cm². Vezes 0,243: 6.075 MPa·cm².</li><li>Conversão: 1 MPa·cm² = 0,1 kN, logo V<sub>Rd2</sub> = 607,5 kN, maior que 450 kN (a biela resiste).</li><li>Comparação: 0,67 × 607,5 ≈ 407 kN, abaixo de 450 kN. É o caso de cortante alta: s ≤ 0,3d e ≤ 20 cm.</li><li>0,3 × 70 = 21 cm, mas o teto é 20 cm. Resposta: 20 cm. Conferência: 20 cm ≤ 21 cm e ≤ 20 cm, atende às duas condições.</li></ol><p><b>Erro típico:</b> aplicar o caso de cortante baixa dá 42 cm (0,6d) ou o teto de 30 cm; esquecer o teto de 20 cm dá 21 cm; usar a altura total no lugar de d (0,6 × 75) dá 45 cm.</p>",
+   "fonte": "NBR 6118:2023, 17.4.2.2 e 18.3.3.2"
+  },
+  {
+   "id": "ce11-q45",
+   "sub": "ganchos de estribos",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na fiscalização da armação das vigas do museu municipal, o engenheiro confere estribos de aço CA-50 com 8 mm de diâmetro e ganchos a 135°. Segundo a NBR 6118:2023, a ponta reta mínima desses ganchos é de",
+   "alternativas": [
+    "4 cm",
+    "5 cm",
+    "8 cm",
+    "7 cm",
+    "2,4 cm"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se a ponta reta do gancho de estribo. Dados: φ<sub>t</sub> = 8 mm; gancho a 135°.</li><li>Regra (9.4.6): gancho semicircular ou a 135° tem ponta reta ≥ 5φ<sub>t</sub> e ≥ 5 cm; o gancho a 90° pede ≥ 10φ<sub>t</sub> e ≥ 7 cm.</li><li>Conta: 5 × 8 mm = 40 mm = 4 cm, abaixo do piso de 5 cm. Vale o maior: 5 cm.</li></ol><p><b>Erro típico:</b> parar em 5φ<sub>t</sub> dá 4 cm; aplicar a regra do gancho a 90° dá 8 cm (10φ<sub>t</sub>) ou 7 cm (seu piso); confundir com o pino de dobramento de estribo (3φ<sub>t</sub>) dá 2,4 cm.</p>",
+   "fonte": "NBR 6118:2023, 9.4.6"
+  },
+  {
+   "id": "ce11-q46",
+   "sub": "vão efetivo de viga",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Uma viga de 50 cm de altura do almoxarifado municipal tem vão livre de 5,00 m entre as faces de dois pilares: um com 20 cm e outro com 60 cm de dimensão na direção da viga. Segundo a NBR 6118:2023, o vão efetivo dessa viga é de",
+   "alternativas": [
+    "5,40 m",
+    "5,30 m",
+    "5,00 m",
+    "5,45 m",
+    "5,25 m"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se ℓ<sub>ef</sub>. Dados: ℓ<sub>0</sub> = 500 cm; t<sub>1</sub> = 20 cm; t<sub>2</sub> = 60 cm; h = 50 cm.</li><li>Montagem (14.6.2.4): ℓ<sub>ef</sub> = ℓ<sub>0</sub> + a<sub>1</sub> + a<sub>2</sub>, com cada a<sub>i</sub> igual ao menor entre t<sub>i</sub>/2 e 0,3h.</li><li>Limite comum: 0,3h = 0,3 × 50 = 15 cm.</li><li>Apoio 1: t<sub>1</sub>/2 = 10 cm, menor que 15 cm, então a<sub>1</sub> = 10 cm.</li><li>Apoio 2: t<sub>2</sub>/2 = 30 cm, maior que 15 cm, então a<sub>2</sub> = 15 cm.</li><li>ℓ<sub>ef</sub> = 500 + 10 + 15 = 525 cm = 5,25 m. Conferência: fica entre o vão livre (5,00 m) e o vão entre eixos (5,40 m).</li></ol><p><b>Erro típico:</b> usar o vão entre eixos (t/2 nos dois apoios) dá 5,40 m; usar 0,3h nos dois dá 5,30 m; pegar o maior valor em cada apoio dá 5,45 m; ficar no vão livre dá 5,00 m.</p>",
+   "fonte": "NBR 6118:2023, 14.6.2.4"
   }
  ],
  "mapa": {

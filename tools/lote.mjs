@@ -12,10 +12,14 @@ import { P, readJ, writeJ, topicFile, perm, strip } from './lib.mjs';
 
 const [cmd, id, k, ...rest] = process.argv.slice(2).filter(x => !x.startsWith('--'));
 if (!['check', 'blind', 'compare'].includes(cmd) || !id || !k) { console.error('uso: node tools/lote.mjs check|blind|compare <id> <k>'); process.exit(2); }
+// lote "final": as questões já incorporadas ao tópico com número >= <de> (segunda resolução cega, depois da edição)
+//   node tools/lote.mjs blind <id> final <de>   |   node tools/lote.mjs compare <id> final <de>
 const f = P('work', 'q', `${id}.${k}.json`);
-if (!existsSync(f)) { console.error('falta ' + f); process.exit(2); }
-const j = readJ(f), qs = Array.isArray(j) ? j : j.questoes || [], textos = Array.isArray(j) ? [] : j.textos || [];
-const pm = q => perm(5, q.id + '|lote');
+let j;
+if (k === 'final') j = readJ(topicFile(id)).questoes.filter(q => Number(q.id.split('-q')[1]) >= Number(rest[0] || 1));
+else { if (!existsSync(f)) { console.error('falta ' + f); process.exit(2); } j = readJ(f); }
+const qs = Array.isArray(j) ? j : j.questoes || [], textos = Array.isArray(j) ? [] : j.textos || [];
+const pm = q => perm(5, q.id + '|lote' + (k === 'final' ? '2' : ''));
 
 if (cmd === 'check') {
   let out = '', code = 0;

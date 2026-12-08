@@ -1251,6 +1251,176 @@
    "correta": 0,
    "explicacao": "Na rede <b>malhada</b>, os condutos formam anéis: a água chega a um ponto por mais de um caminho, a pressão fica mais uniforme e um reparo isola só um trecho, sem cortar o abastecimento a jusante. Na rede <b>ramificada</b>, também chamada de <b>espinha de peixe</b>, há um conduto tronco com ramais, e cada ponto recebe água por um único caminho. A <b>adutora</b> leva água até o reservatório e não distribui aos consumidores. \"Distribuição em marcha\" descreve a vazão retirada ao longo do conduto, não um traçado de rede.",
    "fonte": "Tsutiya, Abastecimento de água (traçado das redes de distribuição)"
+  },
+  {
+   "id": "ce19-q40",
+   "sub": "vazões de projeto de água",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Uma cidade de 36.000 habitantes, com consumo per capita de 240 L por habitante por dia, terá nova adutora de água bruta e nova ETA, ambas a montante do reservatório de distribuição. Adote coeficiente do dia de maior consumo K1 = 1,2 e da hora de maior consumo K2 = 1,5, e despreze o consumo próprio da ETA. A vazão de dimensionamento da adutora é de:",
+   "alternativas": [
+    "120 L/s.",
+    "100 L/s.",
+    "180 L/s.",
+    "150 L/s.",
+    "96 L/s."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se a vazão da adutora, que fica antes do reservatório. Dados: 36.000 hab, 240 L/hab·dia, K1 = 1,2 e K2 = 1,5.</li><li>Montagem: vazão média = população × per capita ÷ 86.400 s. Antes do reservatório usa-se só K1; o K2 (pico horário) é absorvido pelo reservatório e vale só para a rede.</li><li>Consumo diário: 36.000 × 240 = 8.640.000 L/dia.</li><li>Vazão média: 8.640.000 ÷ 86.400 = 100 L/s.</li><li>Com o dia de maior consumo: 100 × 1,2 = 120 L/s. Conferência: 120 L/s ≈ 10.368 m³/dia, coerente com 36.000 pessoas.</li></ol><p><b>Erro típico:</b> 100 L/s esquece o K1; 180 L/s aplica K1 × K2, que é a vazão da rede; 150 L/s usa só o K2; 96 L/s aplica o coeficiente de retorno 0,8, que é de esgoto.</p>",
+   "fonte": "Literatura clássica de abastecimento (Tsutiya); vazões de projeto com K1 a montante do reservatório"
+  },
+  {
+   "id": "ce19-q41",
+   "sub": "pressão estática máxima",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um reservatório tem nível d'água máximo na cota 845 m e abastece um bairro plano, sem topografia acidentada. O ponto mais baixo da rede está na cota 800 m; nele, na hora de maior consumo, a perda de carga acumulada é de 8 m. Adote 1 mca = 10 kPa. A pressão estática nesse ponto e sua situação perante a NBR 12218:2017 são:",
+   "alternativas": [
+    "370 kPa, dentro do máximo de 400 kPa.",
+    "450 kPa, dentro do máximo de 500 kPa.",
+    "45 kPa, abaixo do mínimo de 100 kPa.",
+    "450 kPa, acima do máximo de 400 kPa.",
+    "4.500 kPa, acima do máximo de 400 kPa."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se a pressão estática no ponto mais baixo e se ela respeita a NBR 12218:2017. Dados: nível máximo na cota 845 m, ponto na cota 800 m, perda de 8 m, 1 mca = 10 kPa, bairro sem topografia acidentada.</li><li>Montagem: pressão estática é a pressão com a rede parada, sem consumo; não há perda de carga. Vale só o desnível entre o nível d'água máximo e o ponto.</li><li>Desnível: 845 − 800 = 45 mca.</li><li>Conversão: 45 × 10 = 450 kPa.</li><li>Limite da NBR 12218:2017: estática máxima de 400 kPa; 500 kPa só em topografia acidentada, que o enunciado exclui.</li><li>Comparação: 450 kPa é maior que 400 kPa, portanto está acima do máximo.</li></ol><p><b>Erro típico:</b> 370 kPa desconta a perda de 8 m, o que dá a pressão dinâmica, não a estática; \"dentro de 500 kPa\" usa o limite da topografia acidentada (ou da edição de 1994); 45 kPa e 4.500 kPa erram a conversão (cada metro de coluna d'água vale 10 kPa).</p>",
+   "fonte": "NBR 12218:2017, item 5.3"
+  },
+  {
+   "id": "ce19-q42",
+   "sub": "critérios da rede coletora",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um trecho de cabeceira de rede coletora de esgoto atende 480 habitantes, com consumo de água de 180 L por habitante por dia. Adote coeficiente de retorno 0,8, K1 = 1,2 e K2 = 1,5, e despreze a infiltração. Segundo a NBR 9649, a vazão final a adotar no dimensionamento hidráulico desse trecho é de:",
+   "alternativas": [
+    "1,44 L/s.",
+    "1,50 L/s.",
+    "1,80 L/s.",
+    "0,80 L/s.",
+    "1,00 L/s."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se a vazão de cálculo do trecho. Dados: 480 hab, 180 L/hab·dia, retorno 0,8, K1 = 1,2, K2 = 1,5.</li><li>Montagem: vazão de água média × retorno × K1 × K2. Depois, comparar com a vazão mínima de cálculo da NBR 9649, de 1,5 L/s.</li><li>Água média: 480 × 180 = 86.400 L/dia; 86.400 ÷ 86.400 s = 1,00 L/s.</li><li>Esgoto médio: 1,00 × 0,8 = 0,80 L/s.</li><li>Esgoto máximo: 0,80 × 1,2 × 1,5 = 0,80 × 1,8 = 1,44 L/s.</li><li>Como 1,44 L/s é menor que 1,5 L/s, adota-se 1,50 L/s, o mínimo da norma em qualquer trecho.</li></ol><p><b>Erro típico:</b> 1,44 L/s é a conta certa sem aplicar o mínimo; 1,80 L/s esquece o retorno 0,8; 0,80 L/s esquece K1 e K2; 1,00 L/s é a vazão média de água.</p>",
+   "fonte": "NBR 9649:1986 (vazão mínima de cálculo de 1,5 L/s)"
+  },
+  {
+   "id": "ce19-q43",
+   "sub": "Froude e ressalto hidráulico",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um canal retangular de drenagem, com 2,5 m de largura de fundo, conduz 3,0 m³/s com lâmina d'água de 0,40 m. Considere g = 10 m/s² e o número de Froude dado por Fr = V ÷ √(g · y), em que y é a lâmina d'água. O número de Froude e o regime de escoamento são:",
+   "alternativas": [
+    "Fr = 1,5; regime fluvial.",
+    "Fr = 0,75; regime fluvial.",
+    "Fr = 0,6; regime fluvial.",
+    "Fr = 2,25; regime torrencial.",
+    "Fr = 1,5; regime torrencial."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se o Froude e o regime. Dados: largura 2,5 m, Q = 3,0 m³/s, y = 0,40 m, g = 10 m/s².</li><li>Montagem: primeiro a velocidade pela continuidade (V = Q ÷ A); depois Fr = V ÷ √(g · y).</li><li>Área molhada: 2,5 × 0,40 = 1,0 m².</li><li>Velocidade: 3,0 ÷ 1,0 = 3,0 m/s.</li><li>Denominador: √(10 × 0,40) = √4 = 2,0 m/s. Froude: 3,0 ÷ 2,0 = 1,5.</li><li>Fr maior que 1: regime torrencial (supercrítico). Conferência: a velocidade (3 m/s) supera a da onda (2 m/s).</li></ol><p><b>Erro típico:</b> 1,5 com regime fluvial inverte a classificação; 0,75 esquece a raiz (3 ÷ 4); 2,25 eleva ao quadrado (Fr²); 0,6 calcula V = Q ÷ largura, sem a lâmina.</p>",
+   "fonte": "Hidráulica de canais: Froude menor que 1 fluvial, maior que 1 torrencial"
+  },
+  {
+   "id": "ce19-q44",
+   "sub": "método racional",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um loteamento ocupará uma bacia de 0,12 km². O coeficiente de escoamento passará de 0,2, antes da ocupação, para 0,7, depois dela. Para a mesma chuva de projeto, de 60 mm/h, e pelo método racional, Q = C · i · A ÷ 360 (Q em m³/s, i em mm/h, A em ha), o acréscimo da vazão de pico causado pela urbanização é de:",
+   "alternativas": [
+    "1,4 m³/s.",
+    "0,4 m³/s.",
+    "1,0 m³/s.",
+    "1,8 m³/s.",
+    "0,01 m³/s."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se o aumento da vazão de pico. Dados: área 0,12 km², C de 0,2 para 0,7, i = 60 mm/h.</li><li>Converter a área: 1 km² = 100 ha, então 0,12 km² = 12 ha.</li><li>Antes: Q = 0,2 × 60 × 12 ÷ 360 = 144 ÷ 360 = 0,4 m³/s.</li><li>Depois: Q = 0,7 × 60 × 12 ÷ 360 = 504 ÷ 360 = 1,4 m³/s.</li><li>Acréscimo: 1,4 − 0,4 = 1,0 m³/s. Conferência direta: (0,7 − 0,2) × 60 × 12 ÷ 360 = 1,0 m³/s.</li></ol><p><b>Erro típico:</b> 1,4 m³/s é a vazão depois da ocupação, não o acréscimo; 0,4 m³/s é a vazão antes; 1,8 m³/s soma os coeficientes (0,9); 0,01 m³/s usa a área em km² sem converter para ha.</p>",
+   "fonte": "Método racional (hidrologia clássica, Tucci)"
+  },
+  {
+   "id": "ce19-q45",
+   "sub": "leis de semelhança de bombas",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Em uma estação elevatória de esgoto, uma bomba centrífuga consome 32 CV a 2.000 rpm. A prefeitura instalou um inversor de frequência que reduz a rotação para 1.500 rpm, mantido o rotor. Desprezando a variação de rendimento, pelas leis de semelhança a potência consumida passa a ser de:",
+   "alternativas": [
+    "13,5 CV.",
+    "24 CV.",
+    "18 CV.",
+    "8 CV.",
+    "0,5 CV."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se a nova potência. Dados: 32 CV a 2.000 rpm; nova rotação de 1.500 rpm; mesmo rotor.</li><li>Montagem: pela semelhança, vazão ∝ n, altura ∝ n² e potência ∝ n³. Então P₂ = P₁ × (n₂ ÷ n₁)³.</li><li>Razão das rotações: 1.500 ÷ 2.000 = 3/4 = 0,75.</li><li>Ao cubo: 0,75³ = 27/64.</li><li>Nova potência: 32 × 27 ÷ 64 = 27 ÷ 2 = 13,5 CV. Conferência: menos da metade dos 32 CV, como se espera de uma queda ao cubo.</li></ol><p><b>Erro típico:</b> 24 CV aplica a razão linear (lei da vazão); 18 CV aplica a razão ao quadrado (lei da altura); 8 CV multiplica a redução de 25% por 3; 0,5 CV eleva ao cubo a redução (0,25³) em vez da razão.</p>",
+   "fonte": "Leis de semelhança de bombas (Azevedo Netto, Manual de Hidráulica)"
+  },
+  {
+   "id": "ce19-q46",
+   "sub": "distrito de medição e controle",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Para reduzir perdas, a prefeitura vai setorizar a rede de distribuição de água de uma região com 68 km de tubulações, criando distritos de medição e controle (DMC). Respeitando a extensão máxima de rede por distrito adotada pela NBR 12218:2017, o número mínimo de distritos é:",
+   "alternativas": [
+    "2.",
+    "4.",
+    "3.",
+    "7.",
+    "14."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se o número mínimo de distritos de medição e controle para 68 km de rede.</li><li>Regra da NBR 12218:2017: cada distrito tem no máximo 25 km de rede.</li><li>Divisão: 68 ÷ 25 = 2,72.</li><li>Nenhum distrito pode passar de 25 km, então arredonda-se para cima: 3 distritos (por exemplo, 25 + 25 + 18 km).</li></ol><p><b>Erro típico:</b> 2 arredonda para baixo e deixa um distrito com 34 km; 4 acrescenta um distrito sem necessidade; 7 e 14 usam limites de 10 km e de 5 km, confundindo o critério com a perda de carga de 10 m/km ou com a velocidade de 5 m/s do esgoto.</p>",
+   "fonte": "NBR 12218:2017 (DMC com extensão máxima de 25 km de rede)"
+  },
+  {
+   "id": "ce19-q47",
+   "sub": "perda de carga na rede de distribuição",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Na hora de maior consumo, em um trecho de 500 m de rede de distribuição com diâmetro constante, mediu-se pressão de 300 kPa no ponto A, na cota 700 m, e de 360 kPa no ponto B, a jusante, na cota 690 m. Adote 1 mca = 10 kPa. A perda de carga unitária do trecho e sua situação perante o critério de 10 m/km são:",
+   "alternativas": [
+    "12 m/km, acima do limite.",
+    "8 m/km, dentro do limite.",
+    "20 m/km, acima do limite.",
+    "4 m/km, dentro do limite.",
+    "32 m/km, acima do limite."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se a perda de carga por km. Dados: L = 500 m; A: cota 700 m e 300 kPa; B: cota 690 m e 360 kPa.</li><li>Montagem (Bernoulli): carga = cota + pressão em mca. Diâmetro constante: a velocidade não muda e a carga cinética se cancela. Perda = carga em A − carga em B.</li><li>Carga em A: 700 + 30 = 730 m. Carga em B: 690 + 36 = 726 m.</li><li>Perda no trecho: 730 − 726 = 4 m.</li><li>Unitária: 4 m ÷ 0,5 km = 8 m/km, menor que 10 m/km: dentro do limite. Conferência: a carga cai no sentido do escoamento, de A para B.</li></ol><p><b>Erro típico:</b> 12 m/km usa só a diferença de pressões (6 m); 20 m/km usa só o desnível (10 m); 4 m/km confunde a perda total com a unitária; 32 m/km soma desnível e diferença de pressão.</p>",
+   "fonte": "NBR 12218:2017 (perda de carga de até 10 m/km, conforme gabarito VUNESP)"
+  },
+  {
+   "id": "ce19-q48",
+   "sub": "redes de água e esgoto na mesma vala",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na abertura de uma rua, o projeto prevê assentar a rede de água e o coletor de esgoto na mesma vala. Ao fiscalizar a execução, o engenheiro da prefeitura deve exigir a seguinte disposição entre as duas tubulações:",
+   "alternativas": [
+    "esgoto acima da água, com 1,00 m na horizontal e 0,20 m na vertical.",
+    "água acima do esgoto, com 0,20 m na horizontal e 1,00 m na vertical.",
+    "água acima do esgoto, com 0,30 m na horizontal e 0,30 m na vertical.",
+    "esgoto acima da água, com 0,60 m na horizontal e 0,20 m na vertical.",
+    "água acima do esgoto, com 1,00 m na horizontal e 0,20 m na vertical."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se a posição relativa e o afastamento mínimo entre rede de água e coletor de esgoto na mesma vala.</li><li>Posição: a água fica por cima, para que um vazamento do coletor não contamine a rede potável.</li><li>Afastamento: no mínimo 1,00 m na horizontal e 0,20 m na vertical, critério já cobrado pela VUNESP.</li></ol><p><b>Erro típico:</b> pôr o esgoto por cima inverte a lógica de proteção da água potável; trocar 1,00 m e 0,20 m entre horizontal e vertical é o erro de memória mais comum; 0,30 m e 0,30 m valem para tubulações de água potável e não potável (aproveitamento de chuva), assunto de outro tópico.</p>",
+   "fonte": "NBR 17015:2023, citada em gabarito VUNESP"
+  },
+  {
+   "id": "ce19-q49",
+   "sub": "Lei 6.766/1979: lote mínimo",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma quadra de loteamento tem 40 m de frente para uma única rua e 20 m de profundidade, e todos os lotes terão frente para essa rua e a profundidade total da quadra. Não há lei municipal mais exigente nem urbanização específica. Pela Lei 6.766/1979, o maior número de lotes nessa quadra é:",
+   "alternativas": [
+    "8.",
+    "7.",
+    "16.",
+    "6.",
+    "5."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se o máximo de lotes. Dados: frente da quadra 40 m, profundidade 20 m; lei: área mínima 125 m² e frente mínima 5 m (art. 4º, II).</li><li>Montagem: com 20 m de profundidade, a frente de cada lote tem de garantir 125 m². Vale a mais exigente entre a frente mínima e a frente que dá a área.</li><li>Frente pela área: 125 ÷ 20 = 6,25 m, maior que 5 m. Esta é a frente que manda.</li><li>Número de lotes: 40 ÷ 6,25 = 6,4. Como não há fração de lote, ficam 6 lotes.</li><li>Conferência: 6 lotes de cerca de 6,7 m × 20 m ≈ 133 m² cada, acima de 125 m²; com 7 lotes, cada um teria 114 m².</li></ol><p><b>Erro típico:</b> 8 usa só a frente de 5 m (lotes de 100 m²); 7 arredonda 6,4 para cima; 16 divide a profundidade em duas fileiras de 10 m; 5 aplica frente de 8 m sem base legal.</p>",
+   "fonte": "Lei 6.766/1979, art. 4º, II"
   }
  ],
  "mapa": {

@@ -1,0 +1,903 @@
+{
+ "id": "m13",
+ "roteiros": [
+  {
+   "id": "m13-r1",
+   "titulo": "Modelar e responder o que foi pedido",
+   "reconhecer": "Dois valores ligados (\"a mais\", troco, idades, razão, compra de dois tipos) e a pergunta final sobre a diferença, a soma ou o outro valor.",
+   "passos": [
+    "Sublinhe a última frase: ela diz qual número você vai marcar (diferença, soma, o outro).",
+    "Liste os dados com unidades e tire o que não foi gasto (pagou 200, troco 26: gastou 174).",
+    "Chame o desconhecido de x e escreva o outro em função dele (x + 12, 3x, 40 − x).",
+    "Escreva a frase do enunciado como equação e resolva.",
+    "Teste as alternativas, a do meio primeiro, se travar na equação.",
+    "Volte à pergunta: calcule o que foi pedido e confira no enunciado."
+   ],
+   "armadilha": "Marcar o primeiro valor achado (o x, o outro, o intermediário): a banca põe esses números entre as alternativas.",
+   "exemplo": "m13-q12"
+  },
+  {
+   "id": "m13-r2",
+   "titulo": "Frações e porcentagens em sequência",
+   "reconhecer": "\"Do que restou\", \"do restante\", aumento seguido de desconto, preço depois do reajuste, ou história com o valor final dado.",
+   "passos": [
+    "Marque se cada fração ou porcentagem é do total ou do resto.",
+    "Escreva o que fica em cada etapa: gastou 1/4, fica 3/4; caiu 10%, fica 0,9.",
+    "Multiplique o que fica: 3/4 × 2/3 = 1/2. Só porcentagens? Comece com 100.",
+    "Volte do fim para o começo quando o valor final é dado: − 200 vira + 200; metade vira dobro.",
+    "Divida por 1,2 o preço que já tem +20%; não tire 20% dele.",
+    "Confira refazendo a história para a frente."
+   ],
+   "armadilha": "Somar as frações ou porcentagens (1 − 1/3 − 2/5; +10% e −10% dando zero) ou aplicar o percentual sobre o valor final.",
+   "exemplo": "m13-q33"
+  },
+  {
+   "id": "m13-r3",
+   "titulo": "Trabalho conjunto: torneiras, bombas e equipes",
+   "reconhecer": "Dois ou mais agentes (torneiras, bombas, equipes) com o tempo de cada um sozinho, às vezes com ralo ou com um que entra ou sai no meio.",
+   "passos": [
+    "Escreva quanto cada um faz por unidade de tempo: 6 h vira 1/6 por hora.",
+    "Some as frações dos que ajudam; subtraia a do ralo ou do vazamento.",
+    "Inverta o resultado: 1/3 por hora dá 3 h. Para dois: (a × b) ÷ (a + b).",
+    "Desconte, em etapas, o que já foi feito e divida o que falta pela nova velocidade.",
+    "Some as etapas se a pergunta é o tempo total; confira: juntos é menos que o mais rápido sozinho."
+   ],
+   "armadilha": "Somar os tempos ou tirar a média (6 e 3 dias virando 4,5), tratar o ralo como torneira ou responder só a última etapa.",
+   "exemplo": "m13-q20"
+  },
+  {
+   "id": "m13-r4",
+   "titulo": "Ciclos: MMC e resto da divisão",
+   "reconhecer": "\"Voltam a coincidir\", \"juntos de novo\": alarmes, betoneiras, coleta. Ou dia da semana daqui a n dias, cor ou figura da posição n.",
+   "passos": [
+    "Monte o ciclo completo de cada evento: tempo ligado + pausa.",
+    "Calcule o MMC dos ciclos fatorando (24 = 2³ × 3; 36 = 2² × 3²).",
+    "Some o MMC ao horário inicial e passe os minutos acima de 60 para horas.",
+    "Veja, ao contar encontros, se o instante zero e o último horário entram.",
+    "Divida n por k na sequência que se repete a cada k: o resto é a posição; resto 0 é o último."
+   ],
+   "armadilha": "Esquecer a pausa no ciclo, multiplicar os intervalos em vez de tirar o MMC, responder o intervalo em vez do horário ou errar ±1 na contagem.",
+   "exemplo": "m13-q18"
+  },
+  {
+   "id": "m13-r5",
+   "titulo": "Extra de lógica: Venn e \"para garantir\"",
+   "reconhecer": "Grupos que se sobrepõem (usa A, usa B, os dois, nenhum) ou \"número mínimo para garantir\" em retiradas no escuro.",
+   "passos": [
+    "Desenhe os círculos e preencha do centro para fora.",
+    "Calcule pelo menos um = A + B − os dois; nenhum = total − pelo menos um.",
+    "Faça A + B − (pelo menos um) quando falta a interseção: o excesso foi contado duas vezes.",
+    "Some só as regiões exclusivas quando se pede \"apenas um\".",
+    "Monte o pior azar possível em \"garantir\" e some o que falta para cumprir a condição."
+   ],
+   "armadilha": "Esquecer que a interseção foi contada duas vezes ou responder \"pelo menos um\" quando se pede \"apenas um\"; em \"garantir\", pensar no caso provável.",
+   "exemplo": "m13-q35"
+  }
+ ],
+ "guiadas": [
+  {
+   "id": "m13-g1",
+   "q": "m13-q12",
+   "roteiro": "m13-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "O preço de um saco de argamassa",
+      "O preço de um balde",
+      "O gasto total da compra"
+     ],
+     "correta": 1,
+     "dica": "Releia a última frase do enunciado.",
+     "explica": "Pede o preço do <b>balde</b>, que custa R$ 12,00 a mais que o saco."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto ele gastou de fato na compra?",
+     "valor": 174,
+     "unidade": "R$",
+     "dica": "Pagou com uma nota e recebeu troco.",
+     "explica": "Gasto = 200 − 26 = 174."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com saco = s, qual equação traduz a compra?",
+     "opcoes": [
+      "3s + 2(s + 12) = 174",
+      "3s + 2s = 174",
+      "3s + 2(s + 12) = 200",
+      "3(s + 12) + 2s = 174"
+     ],
+     "correta": 0,
+     "dica": "São 3 sacos e 2 baldes; o balde é o mais caro.",
+     "explica": "3 sacos a s e 2 baldes a s + 12, somando o gasto real: 3s + 2(s + 12) = 174, ou 5s + 24 = 174."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale s, o preço do saco?",
+     "valor": 30,
+     "unidade": "R$",
+     "dica": "Tire 24 dos dois lados e divida por 5.",
+     "explica": "5s = 150, logo s = 30."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o preço de um balde?",
+     "valor": 42,
+     "unidade": "R$",
+     "dica": "Volte à pergunta: o balde custa 12 a mais.",
+     "explica": "Balde = 30 + 12 = 42. Conferência: 90 + 84 = 174."
+    }
+   ],
+   "fecho": "Gasto 174; 3s + 2(s + 12) = 174 dá s = 30 e balde R$ 42,00. Quem marca R$ 30,00 respondeu o saco; quem divide 174 por 5 esquece os R$ 12,00 a mais."
+  },
+  {
+   "id": "m13-g2",
+   "q": "m13-q9",
+   "roteiro": "m13-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "A idade da engenheira hoje",
+      "A soma das idades hoje",
+      "A soma das idades daqui a 12 anos"
+     ],
+     "correta": 1,
+     "dica": "Leia a frase final inteira, até o \"hoje\".",
+     "explica": "Pede a <b>soma</b> das duas idades, <b>hoje</b>."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com filho = x e mãe = 3x hoje, qual equação vale para daqui a 12 anos?",
+     "opcoes": [
+      "3x + 12 = 2(x + 12)",
+      "3x + 12 = 2x",
+      "3x = 2(x + 12)",
+      "3x + 12 = 2x + 12"
+     ],
+     "correta": 0,
+     "dica": "Os 12 anos passam para as duas pessoas.",
+     "explica": "Mãe 3x + 12, filho x + 12, e ela terá o dobro dele: 3x + 12 = 2(x + 12)."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale x, a idade do filho hoje?",
+     "valor": 12,
+     "unidade": "anos",
+     "dica": "Desenvolva: 3x + 12 = 2x + 24.",
+     "explica": "3x − 2x = 24 − 12, logo x = 12."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a idade da mãe hoje?",
+     "valor": 36,
+     "unidade": "anos",
+     "dica": "Ela tem o triplo do filho.",
+     "explica": "3 × 12 = 36."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a soma das idades hoje?",
+     "valor": 48,
+     "unidade": "anos",
+     "dica": "Volte à pergunta.",
+     "explica": "12 + 36 = 48. Conferência: em 12 anos, 48 e 24, e 48 é o dobro de 24."
+    }
+   ],
+   "fecho": "3x + 12 = 2(x + 12) dá x = 12; mãe 36; soma 48 anos. 12 e 36 são as idades sozinhas e 72 é a soma daqui a 12 anos: todos estão nas alternativas."
+  },
+  {
+   "id": "m13-g3",
+   "q": "m13-q13",
+   "roteiro": "m13-r1",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "O trecho original da equipe menor",
+      "O que a equipe menor de fato executou",
+      "O comprimento total da calçada"
+     ],
+     "correta": 1,
+     "dica": "Houve uma transferência no meio da obra.",
+     "explica": "Pede o que a equipe menor <b>executou</b>, depois de perder 20% do trecho."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Menor = 3p e maior = 5p. Depois de passar 20% do trecho da menor, ficam:",
+     "opcoes": [
+      "Menor 2,4p e maior 5,6p",
+      "Menor 2,4p e maior 5p",
+      "Menor 3p e maior 5p",
+      "Menor 2p e maior 6p"
+     ],
+     "correta": 0,
+     "dica": "O que sai de uma equipe entra na outra; 20% de 3p é quanto?",
+     "explica": "20% de 3p = 0,6p. Menor: 3p − 0,6p = 2,4p. Maior: 5p + 0,6p = 5,6p."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "A diferença final 5,6p − 2,4p vale quantos p?",
+     "valor": 3.2,
+     "unidade": "p",
+     "dica": "Subtraia os coeficientes.",
+     "explica": "5,6 − 2,4 = 3,2, então 3,2p = 320."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale p?",
+     "valor": 100,
+     "unidade": "m",
+     "dica": "Divida 320 por 3,2.",
+     "explica": "320 ÷ 3,2 = 100."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos metros a equipe menor executou?",
+     "valor": 240,
+     "unidade": "m",
+     "dica": "Use 2,4p, não 3p.",
+     "explica": "2,4 × 100 = 240. Conferência: 560 − 240 = 320."
+    }
+   ],
+   "fecho": "Menor 2,4p, maior 5,6p; diferença 3,2p = 320 dá p = 100 e 240 m. Quem ignora a transferência acha 480; 300 é o trecho antes de passar os 20%."
+  },
+  {
+   "id": "m13-g4",
+   "q": "m13-q33",
+   "roteiro": "m13-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Por onde começar, sabendo quanto sobrou no fim?",
+     "opcoes": [
+      "Desfazer de trás para a frente, a partir do transporte",
+      "Somar as frações gastas: 1/4 + 2/5",
+      "Dividir 1.050 por 3/4"
+     ],
+     "correta": 0,
+     "dica": "O último gasto foi o primeiro a ser desfeito.",
+     "explica": "Com o valor final dado, volte do fim para o começo com a operação contrária."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto havia logo depois do mercado (antes do transporte)?",
+     "valor": 1350,
+     "unidade": "R$",
+     "dica": "Pagou 300: desfazer é somar.",
+     "explica": "1.050 + 300 = 1.350."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Os 1.350 são que fração do que havia antes do mercado?",
+     "opcoes": [
+      "3/5",
+      "2/5",
+      "3/4"
+     ],
+     "correta": 0,
+     "dica": "Quem gasta 2/5 fica com quanto?",
+     "explica": "Gastou 2/5, ficou com 3/5. Então 1.350 = 3/5 do valor anterior."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto havia antes do mercado?",
+     "valor": 2250,
+     "unidade": "R$",
+     "dica": "Ache 1/5 e multiplique por 5.",
+     "explica": "1.350 ÷ 3 = 450; 450 × 5 = 2.250."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual era o salário?",
+     "valor": 3000,
+     "unidade": "R$",
+     "dica": "Os 2.250 são os 3/4 que sobraram do aluguel.",
+     "explica": "2.250 ÷ 3 × 4 = 3.000. Conferência: 750 de aluguel, 900 no mercado, 300 de transporte: sobram 1.050."
+    }
+   ],
+   "fecho": "Volta: 1.050 + 300 = 1.350; ÷ 3/5 = 2.250; ÷ 3/4 = 3.000. Dividir pela fração gasta (2/5) em vez da que fica leva a 3.375 e 4.500; 2.250 é o intermediário."
+  },
+  {
+   "id": "m13-g5",
+   "q": "m13-q30",
+   "roteiro": "m13-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Para desfazer a tarde (metade mais 2, sobraram 10), o que fazer primeiro?",
+     "opcoes": [
+      "Somar 2 aos 10 e depois dobrar",
+      "Dobrar os 10 e depois somar 2",
+      "Dobrar os 10 e ignorar os 2"
+     ],
+     "correta": 0,
+     "dica": "Desfaça na ordem inversa da história: o \"mais 2\" foi o último a sair.",
+     "explica": "Primeiro devolva os 2 sacos extras; o que resta era a metade do estoque da tarde."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Devolvendo os 2 sacos extras, quantos sacos são?",
+     "valor": 12,
+     "unidade": "sacos",
+     "dica": "Desfazer \"entregou 2\" é somar 2.",
+     "explica": "10 + 2 = 12, que era a metade do estoque antes da tarde."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos sacos havia antes da tarde?",
+     "valor": 24,
+     "unidade": "sacos",
+     "dica": "12 era a metade.",
+     "explica": "12 × 2 = 24."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Desfazendo o \"mais 4\" da manhã, quantos sacos são?",
+     "valor": 28,
+     "unidade": "sacos",
+     "dica": "Mesma ordem: primeiro devolva os extras.",
+     "explica": "24 + 4 = 28, que era a metade do estoque inicial."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos sacos havia no início do dia?",
+     "valor": 56,
+     "unidade": "sacos",
+     "dica": "28 era a metade.",
+     "explica": "28 × 2 = 56. Conferência: 56 → 24 → 10."
+    }
+   ],
+   "fecho": "De trás para a frente, devolva os extras e depois dobre: 10 + 2 = 12, × 2 = 24; 24 + 4 = 28, × 2 = 56. Dobrar antes de devolver dá 48; ignorar os extras dá 40."
+  },
+  {
+   "id": "m13-g6",
+   "q": "m13-q31",
+   "roteiro": "m13-r2",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O enunciado só traz porcentagens. Como começar?",
+     "opcoes": [
+      "Atribuir R$ 100 ao orçamento original",
+      "Fazer 10% − 5% = 5%",
+      "Tirar a média de 10% e 5%"
+     ],
+     "correta": 0,
+     "dica": "Os pesos 40% e 60% importam.",
+     "explica": "Com 100: mão de obra 40 e material 60. O resultado já sai em porcentagem."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto passa a custar a mão de obra?",
+     "valor": 44,
+     "unidade": "R$",
+     "dica": "10% mais cara, sobre 40.",
+     "explica": "10% de 40 = 4; 40 + 4 = 44."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto passa a custar o material?",
+     "valor": 57,
+     "unidade": "R$",
+     "dica": "5% mais barato, sobre 60.",
+     "explica": "5% de 60 = 3; 60 − 3 = 57."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o novo total?",
+     "valor": 101,
+     "unidade": "R$",
+     "dica": "Some as duas parcelas novas.",
+     "explica": "44 + 57 = 101."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Em relação ao orçamento original, o novo total teve:",
+     "opcoes": [
+      "aumento de 1%",
+      "aumento de 5%",
+      "aumento de 4%"
+     ],
+     "correta": 0,
+     "dica": "Partiu de 100.",
+     "explica": "De 100 para 101: +1%."
+    }
+   ],
+   "fecho": "Com 100: 44 + 57 = 101, aumento de 1%. Fazer 10% − 5% ignora os pesos e dá 5%; aplicar 10% sobre 60 e −5% sobre 40 troca os pesos e dá 4%."
+  },
+  {
+   "id": "m13-g7",
+   "q": "m13-q20",
+   "roteiro": "m13-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Como combinar as duas bombas?",
+     "opcoes": [
+      "Somar o que cada uma esvazia por hora",
+      "Tirar a média dos tempos: 4,5 h",
+      "Somar os tempos: 9 h"
+     ],
+     "correta": 0,
+     "dica": "Juntas, são mais rápidas que a mais rápida sozinha.",
+     "explica": "A esvazia 1/6 por hora e B, 1/3. Some as velocidades, nunca os tempos."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Depois da 1ª hora, só com A ligada, que fração da cisterna ainda falta?",
+     "opcoes": [
+      "5/6",
+      "1/2",
+      "2/3"
+     ],
+     "correta": 0,
+     "dica": "A tira 1/6 por hora.",
+     "explica": "1 − 1/6 = 5/6."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Juntas, que fração as duas esvaziam por hora?",
+     "opcoes": [
+      "1/2",
+      "1/9",
+      "2/9"
+     ],
+     "correta": 0,
+     "dica": "Escreva 1/3 como 2/6.",
+     "explica": "1/6 + 2/6 = 3/6 = 1/2 por hora."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quanto tempo, em horas, as duas levam juntas para tirar os 5/6?",
+     "opcoes": [
+      "5/3 h",
+      "5/12 h",
+      "3/5 h"
+     ],
+     "correta": 0,
+     "dica": "Tempo = o que falta ÷ velocidade: (5/6) ÷ (1/2).",
+     "explica": "(5/6) ÷ (1/2) = 5/6 × 2 = 10/6 = 5/3 h."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos minutos são 5/3 h?",
+     "valor": 100,
+     "unidade": "min",
+     "dica": "Multiplique por 60.",
+     "explica": "5/3 × 60 = 100 min = 1 h 40 min."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Contando desde que A foi ligada, o tempo total foi:",
+     "opcoes": [
+      "2 h 40 min",
+      "1 h 40 min",
+      "2 h"
+     ],
+     "correta": 0,
+     "dica": "Não esqueça a hora em que A trabalhou sozinha.",
+     "explica": "1 h + 1 h 40 min = 2 h 40 min."
+    }
+   ],
+   "fecho": "A tira 1/6 na 1ª hora; faltam 5/6 a 1/2 por hora: 1 h 40 min. Total 2 h 40 min. 1 h 40 min é só o trecho em conjunto; 5 h 30 min vem da média dos tempos."
+  },
+  {
+   "id": "m13-g8",
+   "q": "m13-q18",
+   "roteiro": "m13-r4",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "Qual é o ciclo completo da betoneira A?",
+     "opcoes": [
+      "24 min (20 ligada + 4 de pausa)",
+      "20 min (só o tempo ligada)",
+      "4 min (só a pausa)"
+     ],
+     "correta": 0,
+     "dica": "Ela só volta a ligar depois da pausa.",
+     "explica": "Ciclo = 20 + 4 = 24 min."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "E o ciclo completo da betoneira B?",
+     "valor": 36,
+     "unidade": "min",
+     "dica": "Mesmo raciocínio: ligada + pausa.",
+     "explica": "30 + 6 = 36 min."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Que conta dá o próximo instante em que ligam juntas?",
+     "opcoes": [
+      "MMC(24, 36)",
+      "24 × 36",
+      "MDC(24, 36)"
+     ],
+     "correta": 0,
+     "dica": "Procura-se o primeiro múltiplo comum dos dois ciclos.",
+     "explica": "Coincidência de ciclos é o MMC."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto vale o MMC(24, 36)?",
+     "valor": 72,
+     "unidade": "min",
+     "dica": "24 = 2³ × 3 e 36 = 2² × 3².",
+     "explica": "Maiores expoentes: 2³ × 3² = 72 min."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Saindo juntas às 7h, a que horas voltam a ligar juntas?",
+     "opcoes": [
+      "8h12",
+      "8h00",
+      "7h36",
+      "7h12"
+     ],
+     "correta": 0,
+     "dica": "Passe 72 min para horas e minutos.",
+     "explica": "72 min = 1 h 12 min; 7h + 1 h 12 min = 8h12."
+    }
+   ],
+   "fecho": "Ciclos 24 e 36 min; MMC 72 min = 1 h 12 min; 8h12. Sem a pausa (MMC de 20 e 30) sai 8h00; multiplicar 24 × 36 em vez de MMC leva a 21h24."
+  },
+  {
+   "id": "m13-g9",
+   "q": "m13-q14",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "A média dos 5 novos, já com o reajuste",
+      "A nova média geral dos 25, com o reajuste",
+      "A média dos 5 novos, antes do reajuste"
+     ],
+     "correta": 0,
+     "dica": "Leia a última frase inteira: de quem é a média e em que momento.",
+     "explica": "Pede a média <b>só dos novos</b>, <b>depois</b> do reajuste de 10%."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como tirar a média dos novos das médias dadas?",
+     "opcoes": [
+      "Passar pelos totais: média × quantidade",
+      "Somar a diferença das médias: 3.000 + 200",
+      "Tirar a média de 3.000 e 3.200"
+     ],
+     "correta": 0,
+     "dica": "Média vezes quantidade dá a soma.",
+     "explica": "Média não se subtrai direto: calcule as folhas (somas) e tire uma da outra."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a folha dos 20 antigos?",
+     "valor": 60000,
+     "unidade": "R$",
+     "dica": "Quantidade × média.",
+     "explica": "20 × 3.000 = 60.000."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a folha dos 25, antes do reajuste?",
+     "valor": 80000,
+     "unidade": "R$",
+     "dica": "Quantidade × nova média.",
+     "explica": "25 × 3.200 = 80.000."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quanto somam os salários dos 5 novos?",
+     "valor": 20000,
+     "unidade": "R$",
+     "dica": "Diferença entre as duas folhas.",
+     "explica": "80.000 − 60.000 = 20.000."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a média dos 5 novos, antes do reajuste?",
+     "valor": 4000,
+     "unidade": "R$",
+     "dica": "Soma ÷ quantidade.",
+     "explica": "20.000 ÷ 5 = 4.000."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a média dos novos depois do reajuste de 10%?",
+     "valor": 4400,
+     "unidade": "R$",
+     "dica": "Aumentar 10% é multiplicar por 1,1.",
+     "explica": "4.000 × 1,1 = 4.400."
+    }
+   ],
+   "fecho": "Folhas 60.000 e 80.000; novos somam 20.000, média 4.000; com 10%, R$ 4.400,00. R$ 4.000,00 esquece o reajuste; R$ 3.520,00 é a média geral reajustada."
+  },
+  {
+   "id": "m13-g10",
+   "q": "m13-q16",
+   "passos": [
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é a área da sala?",
+     "valor": 30,
+     "unidade": "m²",
+     "dica": "Retângulo: comprimento × largura.",
+     "explica": "6 × 5 = 30 m²."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como incluir os 10% a mais pelos recortes?",
+     "opcoes": [
+      "30 × 1,1",
+      "30 × 0,1",
+      "30 × 0,9"
+     ],
+     "correta": 0,
+     "dica": "Compra-se a área inteira e mais 10%.",
+     "explica": "Aumentar 10% é multiplicar por 1,1."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos m² devem ser comprados?",
+     "valor": 33,
+     "unidade": "m²",
+     "dica": "30 mais 10% de 30.",
+     "explica": "30 × 1,1 = 33 m²."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantas caixas de 2,5 m² dão 33 m², sem arredondar?",
+     "valor": 13.2,
+     "unidade": "caixas",
+     "dica": "Divida 33 por 2,5.",
+     "explica": "33 ÷ 2,5 = 13,2."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Quantas caixas é preciso comprar?",
+     "opcoes": [
+      "14",
+      "13",
+      "13,2"
+     ],
+     "correta": 0,
+     "dica": "Só se vende caixa fechada, e não pode faltar piso.",
+     "explica": "Arredonde para cima: 14 caixas. Com 13, faltaria piso."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o menor valor gasto?",
+     "valor": 630,
+     "unidade": "R$",
+     "dica": "Caixas × preço da caixa.",
+     "explica": "14 × 45 = 630."
+    }
+   ],
+   "fecho": "30 m² × 1,1 = 33 m²; 33 ÷ 2,5 = 13,2, arredonde para 14 caixas; 14 × 45 = R$ 630,00. 13,2 × 45 = 594 e 13 caixas = 585 são as armadilhas do arredondamento."
+  },
+  {
+   "id": "m13-g11",
+   "q": "m13-q35",
+   "roteiro": "m13-r5",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "Quem tem apenas um dos cursos",
+      "Quem tem pelo menos um curso",
+      "Quem tem os dois cursos"
+     ],
+     "correta": 0,
+     "dica": "Atenção à palavra \"apenas\".",
+     "explica": "\"Apenas um\" soma as duas regiões exclusivas, sem a interseção."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos têm pelo menos um curso?",
+     "valor": 51,
+     "unidade": "operários",
+     "dica": "Tire do total os que não têm nenhum.",
+     "explica": "60 − 9 = 51."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Como achar quem tem os dois cursos?",
+     "opcoes": [
+      "38 + 27 − 51",
+      "38 + 27 − 60",
+      "60 − 38 − 27"
+     ],
+     "correta": 0,
+     "dica": "A soma 38 + 27 passa de quem tem pelo menos um. Por quê?",
+     "explica": "Quem tem os dois foi contado duas vezes: o excesso sobre 51 é a interseção."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos têm os dois cursos?",
+     "valor": 14,
+     "unidade": "operários",
+     "dica": "Faça a conta escolhida.",
+     "explica": "65 − 51 = 14."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos têm apenas um curso?",
+     "valor": 37,
+     "unidade": "operários",
+     "dica": "Pelo menos um menos os dois.",
+     "explica": "51 − 14 = 37 (ou 24 só altura + 13 só eletricidade)."
+    }
+   ],
+   "fecho": "Pelo menos um = 51; os dois = 65 − 51 = 14; apenas um = 51 − 14 = 37. 51, 14, 24 e 13 são regiões do mesmo diagrama e estão nas alternativas."
+  },
+  {
+   "id": "m13-g12",
+   "q": "m13-q21",
+   "roteiro": "m13-r3",
+   "passos": [
+    {
+     "tipo": "escolha",
+     "pergunta": "O que a questão pede?",
+     "opcoes": [
+      "A água que saiu da torneira",
+      "A capacidade da caixa",
+      "A água que vazou"
+     ],
+     "correta": 0,
+     "dica": "Releia a última frase: \"saiu da torneira\".",
+     "explica": "Pede tudo o que a torneira despejou até a caixa encher, e não a capacidade."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Qual é o volume da caixa em m³?",
+     "valor": 3,
+     "unidade": "m³",
+     "dica": "Comprimento × largura × altura.",
+     "explica": "2 × 1,5 × 1 = 3 m³."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos litros cabem na caixa?",
+     "valor": 3000,
+     "unidade": "L",
+     "dica": "1 m³ = 1.000 L.",
+     "explica": "3 × 1.000 = 3.000 L."
+    },
+    {
+     "tipo": "escolha",
+     "pergunta": "Com o vazamento aberto o tempo todo, a caixa ganha por minuto:",
+     "opcoes": [
+      "50 − 20 = 30 L",
+      "50 + 20 = 70 L",
+      "50 L"
+     ],
+     "correta": 0,
+     "dica": "O vazamento trabalha contra a torneira.",
+     "explica": "Vazão efetiva = entra − sai = 50 − 20 = 30 L/min."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Em quantos minutos a caixa enche?",
+     "valor": 100,
+     "unidade": "min",
+     "dica": "Volume ÷ vazão efetiva.",
+     "explica": "3.000 ÷ 30 = 100 min."
+    },
+    {
+     "tipo": "numero",
+     "pergunta": "Quantos litros saíram da torneira nesse tempo?",
+     "valor": 5000,
+     "unidade": "L",
+     "dica": "Use a vazão da torneira, não a efetiva.",
+     "explica": "50 × 100 = 5.000 L. Conferência: 5.000 − 2.000 vazados = 3.000 L."
+    }
+   ],
+   "fecho": "Caixa 3.000 L; enche a 30 L/min em 100 min; a torneira despejou 50 × 100 = 5.000 L. 3.000 L é a capacidade, 2.000 L o que vazou e 7.000 L soma as vazões."
+  }
+ ],
+ "vf": [
+  {
+   "id": "m13-v1",
+   "afirmacao": "Quem gasta 1/3 de uma verba e depois 2/5 do que sobrou fica com 2/5 da verba.",
+   "certo": true,
+   "porque": "Multiplique o que fica: 2/3 × 3/5 = 6/15 = 2/5."
+  },
+  {
+   "id": "m13-v2",
+   "afirmacao": "Se um preço passou a R$ 840,00 após reajuste de 20%, o preço antes do reajuste era R$ 672,00.",
+   "certo": false,
+   "porque": "Preço antigo × 1,2 = 840, então 840 ÷ 1,2 = 700. Os R$ 672,00 vêm de tirar 20% de 840, base errada."
+  },
+  {
+   "id": "m13-v3",
+   "afirmacao": "Um preço que sobe 10% e, no mês seguinte, cai 10% termina 1% abaixo do original.",
+   "certo": true,
+   "porque": "Com valor 100: 100 → 110 → 99. O desconto incide sobre 110, uma base maior."
+  },
+  {
+   "id": "m13-v4",
+   "afirmacao": "Aumentar o comprimento de um retângulo em 20% e reduzir a largura em 10% aumenta a área em 10%.",
+   "certo": false,
+   "porque": "Os fatores se multiplicam: 1,2 × 0,9 = 1,08, aumento de 8%."
+  },
+  {
+   "id": "m13-v5",
+   "afirmacao": "Se 5 viagens têm média de 8 t e, com a 6ª viagem, a média passa a 9 t, a 6ª viagem levou 14 t.",
+   "certo": true,
+   "porque": "Passe pelas somas: 6 × 9 = 54 e 5 × 8 = 40; a 6ª viagem é 54 − 40 = 14 t."
+  },
+  {
+   "id": "m13-v6",
+   "afirmacao": "Se um pedreiro faz um muro em 6 dias e outro faz o mesmo muro em 3 dias, juntos levam 4,5 dias.",
+   "certo": false,
+   "porque": "Somam-se as velocidades: 1/6 + 2/6 = 1/2 do muro por dia, ou seja, 2 dias. 4,5 é a média dos tempos."
+  },
+  {
+   "id": "m13-v7",
+   "afirmacao": "Nas contas de consumo por hora, 7 h 30 min de trabalho correspondem a 7,3 h.",
+   "certo": false,
+   "porque": "30 min é meia hora: 7 h 30 min = 7,5 h. Ler 7,3 h é o erro que a banca usa como alternativa."
+  },
+  {
+   "id": "m13-v8",
+   "afirmacao": "Caminhões que voltam à central a cada 40 min e a cada 60 min, juntos às 7h, voltam a se encontrar lá às 9h.",
+   "certo": true,
+   "porque": "MMC(40, 60) = 120 min = 2 h; 7h + 2 h = 9h."
+  },
+  {
+   "id": "m13-v9",
+   "afirmacao": "Uma betoneira que trabalha 20 min e pausa 4 min tem ciclo de 20 min para o cálculo do MMC.",
+   "certo": false,
+   "porque": "O ciclo completo inclui a pausa: 20 + 4 = 24 min."
+  },
+  {
+   "id": "m13-v10",
+   "afirmacao": "Daqui a 10 anos, a diferença entre as idades de um pai e de seu filho será a mesma de hoje.",
+   "certo": true,
+   "porque": "Daqui a n anos, os dois ganham n anos, então a diferença entre as idades não muda."
+  },
+  {
+   "id": "m13-v11",
+   "afirmacao": "Se A der R$ 50,00 a B e os dois ficarem com valores iguais, a diferença inicial entre eles era de R$ 50,00.",
+   "certo": false,
+   "porque": "A perde 50 e B ganha 50: a diferença era o dobro, 100."
+  },
+  {
+   "id": "m13-v12",
+   "afirmacao": "Dividindo R$ 18.000,00 em partes diretamente proporcionais a 2, 3 e 4, quem tem peso 4 recebe R$ 8.000,00.",
+   "certo": true,
+   "porque": "Soma dos pesos: 2 + 3 + 4 = 9; 18.000 ÷ 9 = 2.000. As parcelas são 4.000, 6.000 e 8.000."
+  },
+  {
+   "id": "m13-v13",
+   "afirmacao": "Na divisão de R$ 13.000,00 inversamente proporcional a 2, 3 e 4 faltas, a equipe com 4 faltas recebe a maior parte.",
+   "certo": false,
+   "porque": "Inversa: pesos 1/2, 1/3 e 1/4, ou 6, 4 e 3. Quem teve 4 faltas recebe a menor parte, R$ 3.000,00."
+  },
+  {
+   "id": "m13-v14",
+   "afirmacao": "Se 45 servidores usam ônibus, 30 usam bicicleta e 12 usam os dois, então 63 usam pelo menos um dos dois meios.",
+   "certo": true,
+   "porque": "Pelo menos um = 45 + 30 − 12 = 63, porque os 12 foram contados duas vezes."
+  },
+  {
+   "id": "m13-v15",
+   "afirmacao": "Se hoje é segunda-feira, daqui a 100 dias será terça-feira.",
+   "certo": false,
+   "porque": "100 ÷ 7 = 14 semanas e resto 2: segunda mais 2 dias é quarta-feira."
+  },
+  {
+   "id": "m13-v16",
+   "afirmacao": "Numa caixa com parafusos de 3 tamanhos, retirar 7 no escuro garante 3 parafusos do mesmo tamanho.",
+   "certo": true,
+   "porque": "Pior caso: 2 de cada tamanho, 6 sem trio; o próximo forma o trio: 6 + 1 = 7."
+  }
+ ]
+}

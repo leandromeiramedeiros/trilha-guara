@@ -1,0 +1,1439 @@
+{
+ "id": "m13",
+ "materia": "mat",
+ "titulo": "Situações-problema mistas e raciocínio lógico",
+ "resumo": [
+  "<b>Modelar em 4 passos</b>: 1) o que se pede; 2) dados e unidades; 3) relação em forma de equação; 4) conta e conferência no enunciado. Em mais da metade das questões a VUNESP junta dois conteúdos; o método é o mesmo.",
+  "<b>A pergunta final quase nunca é o x</b>: pede diferença, soma, percentual, razão ou o algarismo das unidades. Os distratores são os <b>valores intermediários</b> da própria conta; se o primeiro número achado está nas alternativas, releia a última linha.",
+  "<b>Fração do que sobrou</b>: multiplique as frações que ficam. Gastou 1/3 e depois 2/5 do resto: fica 2/3 × 3/5 = 2/5. Nunca 1 − 1/3 − 2/5.",
+  "<b>De trás para a frente</b>: com a história e o valor final, desfaça cada passo do fim para o começo com a operação contrária (metade → dobro; − 200 → + 200).",
+  "<b>Técnicas sem calculadora</b>: testar as alternativas (comece pela do meio), atribuir valor 100 quando só há porcentagens, estimar a ordem de grandeza. Com alternativas vizinhas ou algarismo das unidades, faça a conta inteira.",
+  "<b>Trabalho conjunto</b>: some o que cada um faz por unidade de tempo. Torneiras de 4 h e 12 h: 1/4 + 1/12 = 1/3 → 3 h. Para duas: (a × b) ÷ (a + b). Ralo entra subtraindo.",
+  "<b>Ciclos que se encontram</b>: MMC dos intervalos, somado ao horário inicial. 40 min e 60 min, juntos às 7h → MMC 120 min → 9h.",
+  "<b>Idades e \"a mais\"</b>: a diferença de idade nunca muda; some os anos nas duas pessoas. \"Se A der k a B, ficam iguais\" → a diferença era 2k. Partes proporcionais: valor de uma parte = total ÷ soma das partes.",
+  "<b>Extra de raciocínio lógico</b> (fora do edital, risco baixo): Venn preenchido do centro para fora; pelo menos um = A + B − os dois. Sequência que se repete a cada k: use o resto de n ÷ k. \"No mínimo para garantir\": pior caso + 1."
+ ],
+ "normas": [],
+ "licoes": [
+  {
+   "id": "m13-l1",
+   "titulo": "Modelar em 4 passos e responder o que foi pedido",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "A conta certa, a resposta errada",
+     "html": "<p>Pedreiro e ajudante ganham juntos <b>R$ 300</b> por dia; o pedreiro ganha <b>R$ 100 a mais</b>. A pergunta é quanto ganha o <b>ajudante</b>. Muita gente acha R$ 200 (o pedreiro) e marca, porque o número está lá entre as alternativas.</p><svg viewBox=\"0 0 320 70\"><rect x=\"4\" y=\"15\" width=\"68\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"86\" y=\"15\" width=\"68\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"168\" y=\"15\" width=\"68\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"250\" y=\"15\" width=\"68\" height=\"40\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"72\" y1=\"35\" x2=\"86\" y2=\"35\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"154\" y1=\"35\" x2=\"168\" y2=\"35\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"236\" y1=\"35\" x2=\"250\" y2=\"35\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"38\" y=\"40\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Pergunta</text><text x=\"120\" y=\"40\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Dados</text><text x=\"202\" y=\"40\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Equação</text><text x=\"284\" y=\"40\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Conferir</text></svg><div class=\"callout\">Antes de fazer qualquer conta, sublinhe a <b>última frase</b> do enunciado: ela diz qual número você vai marcar.</div>",
+     "pontos": [
+      "Sublinhe a <b>última frase</b>: ela diz o que marcar",
+      "Juntos R$ 300, um ganha R$ 100 a mais: ajudante <b>R$ 100</b>",
+      "R$ 200 é o pedreiro: número certo, pessoa errada"
+     ]
+    },
+    {
+     "t": "conceito",
+     "titulo": "Os 4 passos de toda situação-problema",
+     "html": "<table><thead><tr><th>passo</th><th>o que fazer</th></tr></thead><tbody><tr><td>1. Pergunta</td><td>O que exatamente se pede? Diferença, total, a parte?</td></tr><tr><td>2. Dados</td><td>Liste os números e as <b>unidades</b> (h ou min? m ou cm?)</td></tr><tr><td>3. Relação</td><td>Chame o desconhecido de x e escreva a frase em forma de equação</td></tr><tr><td>4. Conferir</td><td>Ponha o resultado de volta no enunciado e releia a pergunta</td></tr></tbody></table><p>A VUNESP mistura dois conteúdos em mais da metade das questões: o método é o mesmo.</p>",
+     "pontos": [
+      "1) <b>Pergunta</b>: diferença, total ou a parte?",
+      "2) <b>Dados</b> com unidades (h ou min? m ou cm?)",
+      "3) Desconhecido = x, frase vira <b>equação</b>",
+      "4) <b>Conferir</b> no enunciado e reler a pergunta"
+     ]
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Porcentagem + equação: o cimento que subiu",
+     "enunciado": "Depois de um aumento de 20%, o saco de cimento passou a custar R$ 36,00. Quanto o comprador economizaria, por saco, se tivesse comprado antes do aumento?",
+     "passos": [
+      "Passo 1, a pergunta: pede-se a <b>economia</b> por saco, ou seja, preço novo − preço antigo. Não é o preço antigo.",
+      "Passo 2, os dados: preço novo R$ 36,00; aumento de 20%. Aumentar 20% é multiplicar por <b>1,2</b>.",
+      "Passo 3, a relação: preço antigo = P. Então P × 1,2 = 36.",
+      "Resolva: P = 36 ÷ 1,2. Multiplique os dois por 10 para sumir a vírgula: 360 ÷ 12 = <b>30</b>. O preço antigo era R$ 30,00.",
+      "Volte à pergunta: economia = 36 − 30 = <b>R$ 6,00</b>."
+     ],
+     "resposta": "<b>R$ 6,00 por saco</b>. Conferência: 20% de 30 é 6, e 30 + 6 = 36. Quem marca R$ 30,00 parou no valor intermediário; quem marca R$ 7,20 calculou 20% de 36 (base errada).",
+     "fig": "<svg viewBox=\"0 0 320 110\"><text x=\"160\" y=\"18\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">novo: R$ 36 (antigo × 1,2)</text><rect x=\"10\" y=\"28\" width=\"250\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"260\" y=\"28\" width=\"50\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"135\" y=\"46\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">antigo R$ 30</text><text x=\"285\" y=\"46\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">6</text><text x=\"310\" y=\"76\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">20% de 30 = 6</text><text x=\"310\" y=\"96\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">economia = R$ 6</text></svg>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Pedreiro e ajudante recebem juntos R$ 300,00 por dia, e o pedreiro recebe R$ 100,00 a mais que o ajudante. Quanto recebe o ajudante?",
+     "alternativas": [
+      "R$ 200,00",
+      "R$ 150,00",
+      "R$ 100,00",
+      "R$ 50,00"
+     ],
+     "correta": 2,
+     "explicacao": "Ajudante = x; pedreiro = x + 100. Juntos: x + x + 100 = 300, então 2x = 200 e x = 100. R$ 200,00 é o pedreiro (respondeu o outro); R$ 150,00 é dividir 300 por 2 ignorando a diferença; R$ 50,00 é dividir a diferença por 2."
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Média + equação: a sexta viagem",
+     "enunciado": "Um caminhão fez 5 viagens transportando, em média, 8 t por viagem. Depois da 6ª viagem, a média passou a 9 t. Quantas toneladas ele levou na 6ª viagem?",
+     "passos": [
+      "Pergunta: a carga de <b>uma</b> viagem, a 6ª.",
+      "Média vezes quantidade dá a soma. Soma das 5 primeiras: 5 × 8 = <b>40 t</b>.",
+      "Soma das 6 viagens: 6 × 9 = <b>54 t</b>.",
+      "A 6ª viagem é o que a soma ganhou: 54 − 40 = <b>14 t</b>."
+     ],
+     "resposta": "<b>14 t</b>. Conferência: (40 + 14) ÷ 6 = 54 ÷ 6 = 9. Quem marca 9 t ou 10 t tentou \"mexer na média\" sem passar pela soma.",
+     "fig": "<svg viewBox=\"0 0 320 120\"><text x=\"10\" y=\"33\" font-size=\"12\" fill=\"currentColor\">5 × 8</text><rect x=\"80\" y=\"20\" width=\"160\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"34\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">40 t</text><text x=\"10\" y=\"73\" font-size=\"12\" fill=\"currentColor\">6 × 9</text><rect x=\"80\" y=\"60\" width=\"160\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"240\" y=\"60\" width=\"56\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"74\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">40 t</text><text x=\"268\" y=\"74\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">14 t</text><text x=\"160\" y=\"108\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">54 − 40 = 14 t</text></svg>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Numa obra, para cada 3 pedreiros há 5 serventes, e são 40 operários ao todo. Quantos serventes há a mais que pedreiros?",
+     "alternativas": [
+      "5",
+      "10",
+      "15",
+      "25"
+     ],
+     "correta": 1,
+     "explicacao": "Razão 3 para 5: são 3 + 5 = 8 partes, e 40 ÷ 8 = 5 operários por parte. Pedreiros = 3 × 5 = 15; serventes = 5 × 5 = 25. A pergunta é a diferença: 25 − 15 = 10 (atalho: 2 partes × 5). 15 e 25 são os grupos (valores intermediários); 5 é o valor de uma parte."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um terreno retangular tem 60 m de perímetro, e a frente mede o dobro da lateral. Qual é a área do terreno?",
+     "alternativas": [
+      "100 m²",
+      "200 m²",
+      "400 m²",
+      "600 m²"
+     ],
+     "correta": 1,
+     "explicacao": "Lateral = x, frente = 2x. Perímetro: 2x + 2x + x + x = 6x = 60, logo x = 10 m e a frente tem 20 m. Área = 20 × 10 = 200 m². 100 m² é 10 × 10 (usou só a lateral, como se fosse quadrado); 400 m² é 20 × 20 (só a frente); 600 m² é 60 × 10, que mistura perímetro com lado."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra",
+     "html": "<ul><li>A pergunta final quase nunca é o x: pede <b>diferença, soma, razão, percentual</b> de um sobre o outro ou até o <b>algarismo das unidades</b> do resultado.</li><li>As alternativas erradas são feitas com os <b>valores intermediários</b> da sua própria conta.</li></ul><div class=\"callout\">O primeiro número que você achou já está nas alternativas? Desconfie e releia a última linha.</div>",
+     "pontos": [
+      "Pergunta final quase nunca é o x",
+      "Pede <b>diferença, soma, razão, %</b> ou algarismo das unidades",
+      "Alternativas erradas = <b>valores intermediários</b>",
+      "Primeiro número achado está nas alternativas? Releia a última linha"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m13-l2",
+   "titulo": "Fração do que sobrou e o caminho de trás para a frente",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Gastou 1/3, depois 2/5 do que sobrou",
+     "html": "<p>O erro que derruba: somar 1/3 + 2/5. Não pode, porque o 2/5 é do <b>resto</b>, não da verba toda.</p><svg viewBox=\"0 0 320 120\"><text x=\"10\" y=\"14\" font-size=\"12\" fill=\"currentColor\">verba toda</text><rect x=\"10\" y=\"20\" width=\"300\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"10\" y=\"20\" width=\"100\" height=\"24\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"none\"/><line x1=\"110\" y1=\"20\" x2=\"110\" y2=\"44\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"60\" y=\"37\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">gastou 1/3</text><text x=\"210\" y=\"37\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">sobrou 2/3</text><rect x=\"110\" y=\"70\" width=\"200\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"110\" y=\"70\" width=\"80\" height=\"24\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"none\"/><line x1=\"150\" y1=\"70\" x2=\"150\" y2=\"94\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"190\" y1=\"70\" x2=\"190\" y2=\"94\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"230\" y1=\"70\" x2=\"230\" y2=\"94\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"270\" y1=\"70\" x2=\"270\" y2=\"94\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"150\" y=\"110\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">2/5 do resto</text><text x=\"250\" y=\"110\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">fica 3/5</text><line x1=\"110\" y1=\"44\" x2=\"110\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"310\" y1=\"44\" x2=\"310\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"1\"/></svg><p>Truque: multiplique as frações que <b>ficam</b>. Fica 2/3 e, do resto, fica 3/5:</p><div class=\"formula\">2/3 × 3/5 = 6/15 = 2/5 da verba</div>",
+     "pontos": [
+      "2/5 \"do que sobrou\" é do <b>resto</b>, não da verba",
+      "Nunca some 1/3 + 2/5",
+      "Multiplique o que <b>fica</b>: 2/3 × 3/5 = <b>2/5</b>"
+     ]
+    },
+    {
+     "t": "exemplo",
+     "titulo": "A verba da obra",
+     "enunciado": "Da verba de uma reforma, gastou-se 1/3 na fundação e, depois, 2/5 do que sobrou na alvenaria. Restaram R$ 12.000,00. Qual era a verba inicial?",
+     "passos": [
+      "Pergunta: a verba <b>inicial</b>.",
+      "Fração que fica depois da fundação: 1 − 1/3 = <b>2/3</b>.",
+      "Fração que fica do resto depois da alvenaria: 1 − 2/5 = <b>3/5</b>.",
+      "Fica da verba toda: 2/3 × 3/5 = <b>2/5</b>. Então 2/5 da verba = 12.000.",
+      "Se 2 partes valem 12.000, uma parte (1/5) vale 6.000, e as 5 partes valem <b>30.000</b>."
+     ],
+     "resposta": "<b>R$ 30.000,00</b>. Conferência para a frente: 1/3 de 30.000 = 10.000, sobram 20.000; 2/5 de 20.000 = 8.000, sobram 12.000. Fecha.",
+     "fig": "<svg viewBox=\"0 0 320 115\"><text x=\"160\" y=\"18\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">verba = 30.000</text><rect x=\"10\" y=\"28\" width=\"100\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"110\" y=\"28\" width=\"80\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"190\" y=\"28\" width=\"120\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"60\" y=\"46\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">fundação</text><text x=\"150\" y=\"46\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">alvenaria</text><text x=\"250\" y=\"46\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">sobra</text><text x=\"60\" y=\"76\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">10.000</text><text x=\"150\" y=\"76\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">8.000</text><text x=\"250\" y=\"76\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">12.000</text><text x=\"160\" y=\"104\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">fica 2/3 × 3/5 = 2/5</text></svg>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma pessoa gastou 1/4 do salário e, depois, 1/3 do que sobrou. Que fração do salário ainda resta?",
+     "alternativas": [
+      "5/12",
+      "1/2",
+      "7/12",
+      "1/4"
+     ],
+     "correta": 1,
+     "explicacao": "Fica 3/4 e, do resto, fica 2/3: 3/4 × 2/3 = 6/12 = 1/2. 7/12 é a soma 1/4 + 1/3 (tratou as duas frações como do salário todo); 5/12 é 1 − 7/12, o mesmo erro."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Trabalhar de trás para a frente",
+     "html": "<p>Quando o enunciado conta uma história e dá só o <b>final</b>, comece pelo fim e desfaça cada passo com a operação contrária.</p><svg viewBox=\"0 0 320 80\"><text x=\"10\" y=\"20\" font-size=\"12\" fill=\"currentColor\">ida</text><line x1=\"40\" y1=\"16\" x2=\"300\" y2=\"16\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"292,10 300,16 292,22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"10\" y=\"70\" font-size=\"12\" fill=\"currentColor\">volta</text><line x1=\"50\" y1=\"66\" x2=\"300\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"58,60 50,66 58,72\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"110\" y=\"44\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">+5 vira −5</text><text x=\"230\" y=\"44\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">×3 vira ÷3</text></svg><table><thead><tr><th>na história</th><th>na volta</th></tr></thead><tbody><tr><td>gastou metade</td><td>× 2</td></tr><tr><td>gastou 200</td><td>+ 200</td></tr><tr><td>ganhou 50</td><td>− 50</td></tr></tbody></table>",
+     "pontos": [
+      "História com só o <b>final</b>: comece pelo fim",
+      "Desfaça cada passo com a operação <b>contrária</b>",
+      "Gastou metade → <b>× 2</b>; gastou 200 → <b>+ 200</b>",
+      "Ganhou 50 → <b>− 50</b>"
+     ]
+    },
+    {
+     "t": "exemplo",
+     "titulo": "A caixa-d'água de trás para a frente",
+     "enunciado": "No 1º dia, uma obra gastou metade da água da caixa. No 2º dia, gastou 200 L. No 3º dia, gastou metade do que restava, e sobraram 300 L. Quantos litros havia no início?",
+     "passos": [
+      "Comece pelo fim: sobraram <b>300 L</b>.",
+      "O 3º dia gastou metade; desfazer é dobrar: 300 × 2 = <b>600 L</b> no fim do 2º dia.",
+      "O 2º dia tirou 200 L; desfazer é somar: 600 + 200 = <b>800 L</b> no fim do 1º dia.",
+      "O 1º dia gastou metade; dobre: 800 × 2 = <b>1.600 L</b>."
+     ],
+     "resposta": "<b>1.600 L</b>. Conferência para a frente: 1.600 → 800 → 600 → 300. Fecha.",
+     "fig": "<svg viewBox=\"0 0 320 105\"><text x=\"160\" y=\"18\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">do fim para o começo</text><rect x=\"4\" y=\"36\" width=\"60\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"88\" y=\"36\" width=\"60\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"172\" y=\"36\" width=\"60\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"256\" y=\"36\" width=\"60\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"34\" y=\"56\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">300 L</text><text x=\"118\" y=\"56\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">600 L</text><text x=\"202\" y=\"56\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">800 L</text><text x=\"286\" y=\"56\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">1.600 L</text><path d=\"M66 51 H84 M79 46 L85 51 L79 56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M150 51 H168 M163 46 L169 51 L163 56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M234 51 H252 M247 46 L253 51 L247 56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"76\" y=\"90\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">× 2</text><text x=\"160\" y=\"90\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">+ 200</text><text x=\"244\" y=\"90\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">× 2</text></svg>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Pensei em um número, somei 5 e multipliquei o resultado por 3, obtendo 36. Em que número pensei?",
+     "alternativas": [
+      "7",
+      "12",
+      "17",
+      "31"
+     ],
+     "correta": 0,
+     "explicacao": "De trás para a frente: 36 ÷ 3 = 12 (desfaz o × 3) e 12 − 5 = 7 (desfaz o + 5). 12 é parar no meio do caminho; 17 é 12 + 5 (operação errada na volta); 31 é 36 − 5, desfazendo na ordem errada."
+    },
+    {
+     "t": "dica",
+     "titulo": "Olho na banca: frações sucessivas",
+     "html": "<ul><li>\"Do que restou\" ou \"do restante\": a fração é do <b>resto</b>. Multiplique o que fica.</li><li>A prova pode pedir o total, a fração final ou a soma dos algarismos do total.</li><li>Sempre confira refazendo a história para a frente: leva 20 segundos.</li></ul><div class=\"callout\">Fração que sobra = (1 − a) × (1 − b) × …, nunca 1 − a − b.</div>",
+     "pontos": [
+      "\"Do que restou\": fração do <b>resto</b>",
+      "Sobra = (1 − a) × (1 − b), nunca 1 − a − b",
+      "Pode pedir total, fração final ou soma dos algarismos",
+      "Confira refazendo a história para a frente"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m13-l3",
+   "titulo": "Técnicas sem calculadora: testar, valor 100 e estimar",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Cinco alternativas, cinco candidatas",
+     "html": "<p>Travou na equação? A resposta está escrita na prova. <b>Substitua</b> cada alternativa no enunciado e veja qual obedece a todas as condições.</p><svg viewBox=\"0 0 320 90\"><line x1=\"30\" y1=\"40\" x2=\"290\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"40\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"40\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"40\" r=\"9\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"40\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"280\" cy=\"40\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"20\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">teste o do meio</text><text x=\"70\" y=\"75\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">passou? desce</text><text x=\"250\" y=\"75\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">faltou? sobe</text></svg><p>Se as alternativas estão em ordem crescente, teste a do <b>meio</b>: o resultado diz se a resposta está acima ou abaixo, e você corta duas de uma vez.</p>",
+     "pontos": [
+      "Travou? <b>Substitua</b> as alternativas no enunciado",
+      "Em ordem crescente: teste a do <b>meio</b>",
+      "Resultado diz acima ou abaixo: corta duas de uma vez"
+     ]
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Testando as alternativas",
+     "enunciado": "Um número somado com sua metade e com sua terça parte resulta em 22. As alternativas são 6, 9, 12, 15 e 18. Qual é o número?",
+     "passos": [
+      "Teste o do meio, 12: metade = 6; terça parte = 4.",
+      "Some: 12 + 6 + 4 = <b>22</b>. Bateu na primeira tentativa.",
+      "Pela equação, só para ver que dá o mesmo: x + x/2 + x/3 = 6x/6 + 3x/6 + 2x/6 = 11x/6 = 22, então x = 22 × 6 ÷ 11 = 12."
+     ],
+     "resposta": "<b>12</b>. Testar foi mais rápido que montar a equação com frações.",
+     "fig": "<svg viewBox=\"0 0 320 110\"><text x=\"160\" y=\"18\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">teste o do meio: 12</text><rect x=\"10\" y=\"30\" width=\"144\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"154\" y=\"30\" width=\"72\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"226\" y=\"30\" width=\"48\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"82\" y=\"48\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">12</text><text x=\"190\" y=\"48\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">6</text><text x=\"250\" y=\"48\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">4</text><text x=\"82\" y=\"76\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">número</text><text x=\"190\" y=\"76\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">metade</text><text x=\"250\" y=\"76\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">terça</text><text x=\"160\" y=\"100\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">12 + 6 + 4 = 22</text></svg>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "O produto de dois números naturais consecutivos é 132. Qual é o maior deles?",
+     "alternativas": [
+      "10",
+      "11",
+      "12",
+      "13"
+     ],
+     "correta": 2,
+     "explicacao": "Teste: 11 × 12 = 132. O maior é 12. Com 10 e 11: 110 (pouco). Com 12 e 13: 156 (muito). Quem marca 11 respondeu o menor."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Sem valor no enunciado? Use 100",
+     "html": "<p>Quando o problema só tem porcentagens e não diz o valor inicial, <b>invente 100</b>. O resultado final já sai em porcentagem.</p><table><thead><tr><th>etapa</th><th>valor</th></tr></thead><tbody><tr><td>início</td><td>100</td></tr><tr><td>+25%</td><td>125</td></tr><tr><td>−20% de 125</td><td>100</td></tr></tbody></table><div class=\"callout\">+25% e depois −20% voltam ao preço original. Somar os percentuais (+5%) é a pegadinha.</div>",
+     "pontos": [
+      "Só porcentagens, sem valor inicial: <b>invente 100</b>",
+      "100 → +25% = 125 → −20% = <b>100</b>",
+      "+25% e −20% voltam ao original; somar (+5%) é pegadinha"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 160\"><rect x=\"40\" y=\"60\" width=\"60\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"130\" y=\"40\" width=\"60\" height=\"100\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"220\" y=\"60\" width=\"60\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"70\" y=\"54\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">100</text><text x=\"160\" y=\"34\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">125</text><text x=\"250\" y=\"54\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">100</text><text x=\"70\" y=\"155\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">início</text><text x=\"160\" y=\"155\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">+25%</text><text x=\"250\" y=\"155\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">−20%</text></svg>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Geometria + porcentagem: a área que mudou",
+     "enunciado": "Um terreno retangular teve o comprimento aumentado em 20% e a largura reduzida em 10%. Em quantos por cento variou a área?",
+     "passos": [
+      "Invente um terreno fácil: 10 m × 10 m. Área = <b>100 m²</b>.",
+      "Comprimento +20%: 10 vira <b>12</b>. Largura −10%: 10 vira <b>9</b>.",
+      "Área nova: 12 × 9 = <b>108 m²</b>.",
+      "De 100 para 108: aumento de <b>8%</b>."
+     ],
+     "resposta": "<b>Aumentou 8%</b>. Quem fez 20 − 10 = 10% somou os percentuais. Pelos fatores: 1,2 × 0,9 = 1,08.",
+     "fig": "<svg viewBox=\"0 0 320 150\"><rect x=\"20\" y=\"20\" width=\"90\" height=\"90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"180\" y=\"29\" width=\"108\" height=\"81\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"65\" y=\"70\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">100 m²</text><text x=\"234\" y=\"74\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">108 m²</text><text x=\"65\" y=\"126\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">10 m</text><text x=\"234\" y=\"126\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">12 m</text><text x=\"294\" y=\"74\" font-size=\"12\" fill=\"currentColor\">9 m</text><path d=\"M120 65 H168 M162 59 L170 65 L162 71\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"145\" y=\"52\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">+8%</text><text x=\"160\" y=\"144\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">1,2 × 0,9 = 1,08</text></svg>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "O preço de um material subiu 10% e, no mês seguinte, caiu 10%. Em relação ao preço original, o preço final:",
+     "alternativas": [
+      "ficou igual",
+      "caiu 1%",
+      "subiu 1%",
+      "caiu 10%"
+     ],
+     "correta": 1,
+     "explicacao": "Valor 100: +10% dá 110; −10% de 110 é 11, ficando 99. Caiu 1%. \"Ficou igual\" é somar +10 e −10; o desconto incide sobre uma base maior (110), por isso tira mais do que o aumento pôs."
+    },
+    {
+     "t": "dica",
+     "titulo": "Estimar e quando não estimar",
+     "html": "<ul><li>Arredonde para estimar: 4,95 × 202 ≈ 5 × 200 = 1.000. Se só uma alternativa está perto de 1.000, marque.</li><li>Alternativas <b>vizinhas</b> (34, 35, 36…) ou que pedem o <b>algarismo das unidades</b>: estimar não resolve, faça a conta inteira.</li><li>Testar alternativas não funciona quando a pergunta é sobre outro valor (diferença, soma): teste o valor intermediário.</li></ul>",
+     "pontos": [
+      "Estime: 4,95 × 202 ≈ 5 × 200 = <b>1.000</b>",
+      "Alternativas <b>vizinhas</b> ou unidades: conta inteira",
+      "Pergunta é diferença ou soma? Teste o valor intermediário"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m13-l4",
+   "titulo": "Torneiras, equipes juntas e ciclos que se encontram",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Juntos não é a média",
+     "html": "<p>O pedreiro A faz um muro em 6 dias; o B, em 3 dias. Juntos, 4,5 dias? Não: juntos, eles são <b>mais rápidos</b> que o mais rápido.</p><table><thead><tr><th></th><th>faz por dia</th></tr></thead><tbody><tr><td>A</td><td>1/6 do muro</td></tr><tr><td>B</td><td>1/3 = 2/6</td></tr><tr><td>juntos</td><td>3/6 = 1/2</td></tr></tbody></table><p>Metade do muro por dia: <b>2 dias</b>. Some as <b>velocidades</b>, nunca os tempos.</p><div class=\"formula\">tempo juntos = (a × b) ÷ (a + b)</div><p>a e b = tempo de cada um trabalhando sozinho.</p>",
+     "pontos": [
+      "Juntos são mais rápidos que o <b>mais rápido</b>",
+      "Some as <b>velocidades</b>, nunca os tempos",
+      "6 e 3 dias: 1/6 + 2/6 = 1/2 por dia → <b>2 dias</b>",
+      "Tempo juntos = <b>(a × b) ÷ (a + b)</b>"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 140\"><text x=\"10\" y=\"35\" font-size=\"12\" fill=\"currentColor\">A</text><rect x=\"70\" y=\"20\" width=\"240\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"70\" y=\"20\" width=\"40\" height=\"22\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"116\" y=\"35\" font-size=\"12\" fill=\"currentColor\">1/6</text><text x=\"10\" y=\"70\" font-size=\"12\" fill=\"currentColor\">B</text><rect x=\"70\" y=\"55\" width=\"240\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"70\" y=\"55\" width=\"80\" height=\"22\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"156\" y=\"70\" font-size=\"12\" fill=\"currentColor\">2/6</text><text x=\"10\" y=\"105\" font-size=\"12\" fill=\"currentColor\">juntos</text><rect x=\"70\" y=\"90\" width=\"240\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"70\" y=\"90\" width=\"120\" height=\"22\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"196\" y=\"105\" font-size=\"12\" fill=\"currentColor\">3/6 = 1/2</text><text x=\"160\" y=\"132\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">por dia, em 1 muro</text></svg>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Duas torneiras",
+     "enunciado": "Uma torneira enche um reservatório em 4 h; outra enche o mesmo reservatório em 12 h. Abertas juntas, com o reservatório vazio, em quanto tempo o enchem?",
+     "passos": [
+      "Por hora, a 1ª enche <b>1/4</b> e a 2ª enche <b>1/12</b>.",
+      "Some as frações com denominador 12: 3/12 + 1/12 = 4/12 = <b>1/3</b> por hora.",
+      "Se enchem 1/3 por hora, levam <b>3 h</b> para encher tudo.",
+      "Atalho para duas: (4 × 12) ÷ (4 + 12) = 48 ÷ 16 = 3."
+     ],
+     "resposta": "<b>3 h</b>. Bom senso: tem de ser menos que 4 h, o tempo da torneira mais rápida sozinha.",
+     "fig": "<svg viewBox=\"0 0 320 130\"><text x=\"8\" y=\"28\" font-size=\"12\" fill=\"currentColor\">torneira 1</text><rect x=\"90\" y=\"16\" width=\"72\" height=\"16\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"168\" y=\"28\" font-size=\"12\" fill=\"currentColor\">4 h</text><text x=\"8\" y=\"58\" font-size=\"12\" fill=\"currentColor\">torneira 2</text><rect x=\"90\" y=\"46\" width=\"216\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"198\" y=\"58\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">12 h</text><text x=\"8\" y=\"88\" font-size=\"12\" fill=\"currentColor\">juntas</text><rect x=\"90\" y=\"76\" width=\"54\" height=\"16\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"150\" y=\"88\" font-size=\"12\" fill=\"currentColor\">3 h</text><text x=\"160\" y=\"120\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">1/4 + 1/12 = 1/3 por hora</text></svg>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma torneira enche um tanque em 2 h, e um ralo o esvazia em 6 h. Com o tanque vazio, abrindo os dois ao mesmo tempo, em quanto tempo o tanque enche?",
+     "alternativas": [
+      "1 h 30 min",
+      "3 h",
+      "4 h",
+      "8 h"
+     ],
+     "correta": 1,
+     "explicacao": "O ralo trabalha contra: 1/2 − 1/6 = 3/6 − 1/6 = 2/6 = 1/3 por hora, ou seja, 3 h. 1 h 30 min é somar as velocidades (tratou o ralo como outra torneira); 4 h e 8 h são 6 − 2 e 6 + 2, operações com os tempos."
+    },
+    {
+     "t": "conceito",
+     "titulo": "\"Juntos de novo\": é MMC",
+     "html": "<p>Dois eventos se repetem em intervalos fixos e começam juntos. Eles voltam a coincidir no <b>MMC</b> dos intervalos.</p><svg viewBox=\"0 0 320 110\"><line x1=\"20\" y1=\"55\" x2=\"300\" y2=\"55\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30\" y1=\"35\" x2=\"30\" y2=\"55\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"110\" y1=\"35\" x2=\"110\" y2=\"55\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"190\" y1=\"35\" x2=\"190\" y2=\"55\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"270\" y1=\"35\" x2=\"270\" y2=\"55\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30\" y1=\"55\" x2=\"30\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"150\" y1=\"55\" x2=\"150\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"270\" y1=\"55\" x2=\"270\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"270\" cy=\"55\" r=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"20\" y=\"25\" font-size=\"12\" fill=\"currentColor\">A: a cada 4 min</text><text x=\"20\" y=\"95\" font-size=\"12\" fill=\"currentColor\">B: a cada 6 min</text><text x=\"300\" y=\"25\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">juntos: 12 min</text></svg><ol><li>Calcule o MMC dos intervalos.</li><li>Some ao horário inicial.</li><li>Passe os minutos que passarem de 60 para horas.</li></ol>",
+     "pontos": [
+      "Repetem em intervalos e começam juntos: <b>MMC</b>",
+      "4 min e 6 min: juntos de novo em <b>12 min</b>",
+      "MMC + horário inicial; passe min de 60 para horas"
+     ]
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Caminhões-betoneira na central",
+     "enunciado": "Um caminhão-betoneira volta à central a cada 40 min, e outro a cada 60 min. Os dois saíram juntos da central às 7h. A que horas estarão juntos na central de novo?",
+     "passos": [
+      "Pergunta: um <b>horário</b>, não um intervalo.",
+      "MMC(40, 60): múltiplos de 60 são 60, 120…; 120 ÷ 40 = 3, exato. MMC = <b>120 min</b>.",
+      "120 min = <b>2 h</b>.",
+      "7h + 2 h = <b>9h</b>."
+     ],
+     "resposta": "<b>Às 9h</b>. Quem marca 120 ou 2 h respondeu o intervalo, não o horário pedido.",
+     "fig": "<svg viewBox=\"0 0 320 120\"><text x=\"40\" y=\"28\" font-size=\"12\" fill=\"currentColor\">A: a cada 40 min</text><text x=\"310\" y=\"28\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">MMC = 120 min</text><line x1=\"30\" y1=\"60\" x2=\"300\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M40 40 V60 M120 40 V60 M200 40 V60 M280 40 V60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M40 60 V80 M160 60 V80 M280 60 V80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"280\" cy=\"60\" r=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"40\" y=\"98\" font-size=\"12\" fill=\"currentColor\">B: a cada 60 min</text><text x=\"40\" y=\"114\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">7h</text><text x=\"280\" y=\"114\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">9h</text></svg>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Dois alarmes tocam a cada 6 min e a cada 8 min e tocaram juntos às 10h. Depois das 10h e até as 11h, quantas vezes eles voltam a tocar juntos?",
+     "alternativas": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "correta": 1,
+     "explicacao": "MMC(6, 8) = 24 min. Coincidências: 10h24 e 10h48; a próxima seria 11h12, fora do intervalo. São 2. Quem marca 3 contou também o toque das 10h, que o enunciado excluiu (\"depois das 10h\")."
+    },
+    {
+     "t": "dica",
+     "titulo": "Olho na banca: equipes e ciclos",
+     "html": "<ul><li>Trabalho conjunto: some o que cada um faz <b>por unidade de tempo</b>. Somar ou tirar média dos tempos é o distrator.</li><li>Ciclo com pausa (trabalha 50 min, para 10): o ciclo é de 60 min.</li><li>Contagem de toques ou doses: confira se conta o instante zero (erro de \"poste e cerca\", ±1).</li></ul><div class=\"callout\">Resposta em horário: some o MMC à hora inicial e passe minutos para horas.</div>",
+     "pontos": [
+      "Juntos: some o que cada um faz <b>por unidade de tempo</b>",
+      "Trabalha 50 min, para 10: ciclo de <b>60 min</b>",
+      "Contagem: conta o instante zero? (±1, poste e cerca)",
+      "Horário: MMC + hora inicial"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m13-l5",
+   "titulo": "Idades, \"a mais\", partes proporcionais e medidas",
+   "min": 6,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "A diferença de idade nunca muda",
+     "html": "<p>Daqui a 10 anos, <b>todo mundo</b> fica 10 anos mais velho. Por isso a diferença entre duas idades é sempre a mesma.</p><table><thead><tr><th></th><th>hoje</th><th>daqui a 10 anos</th></tr></thead><tbody><tr><td>pai</td><td>3x</td><td>3x + 10</td></tr><tr><td>filho</td><td>x</td><td>x + 10</td></tr></tbody></table><div class=\"callout\">Erro comum: somar os anos só em uma das pessoas.</div>",
+     "pontos": [
+      "Daqui a 10 anos, <b>todos</b> ficam 10 anos mais velhos",
+      "A <b>diferença</b> de idade nunca muda",
+      "Pai 3x → 3x + 10; filho x → x + 10",
+      "Erro: somar os anos em só uma pessoa"
+     ],
+     "fig": "<svg viewBox=\"0 0 320 165\"><text x=\"10\" y=\"16\" font-size=\"12\" fill=\"currentColor\">hoje</text><text x=\"10\" y=\"34\" font-size=\"12\" fill=\"currentColor\">pai</text><rect x=\"50\" y=\"22\" width=\"120\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"176\" y=\"34\" font-size=\"12\" fill=\"currentColor\">3x</text><text x=\"10\" y=\"57\" font-size=\"12\" fill=\"currentColor\">filho</text><rect x=\"50\" y=\"44\" width=\"40\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"96\" y=\"57\" font-size=\"12\" fill=\"currentColor\">x</text><text x=\"10\" y=\"90\" font-size=\"12\" fill=\"currentColor\">daqui a 10 anos</text><text x=\"10\" y=\"108\" font-size=\"12\" fill=\"currentColor\">pai</text><rect x=\"50\" y=\"96\" width=\"160\" height=\"16\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"216\" y=\"108\" font-size=\"12\" fill=\"currentColor\">3x + 10</text><text x=\"10\" y=\"131\" font-size=\"12\" fill=\"currentColor\">filho</text><rect x=\"50\" y=\"118\" width=\"80\" height=\"16\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"136\" y=\"131\" font-size=\"12\" fill=\"currentColor\">x + 10</text><text x=\"160\" y=\"158\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">diferença sempre a mesma</text></svg>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Triplo hoje, dobro depois",
+     "enunciado": "Hoje, um pai tem o triplo da idade do filho. Daqui a 10 anos, terá o dobro. Qual é a idade do pai hoje?",
+     "passos": [
+      "Pergunta: a idade do <b>pai</b>, hoje.",
+      "Filho hoje = x; pai hoje = 3x. Daqui a 10 anos: filho x + 10, pai 3x + 10.",
+      "Daqui a 10 anos o pai terá o dobro: 3x + 10 = 2 × (x + 10) = 2x + 20.",
+      "Isole x: 3x − 2x = 20 − 10, logo x = <b>10</b> (o filho).",
+      "Pai = 3 × 10 = <b>30</b>."
+     ],
+     "resposta": "<b>30 anos</b>. Conferência: daqui a 10 anos, 40 e 20, e 40 é o dobro de 20. Quem marca 10 respondeu o filho.",
+     "fig": "<svg viewBox=\"0 0 320 150\"><text x=\"10\" y=\"16\" font-size=\"12\" fill=\"currentColor\">hoje</text><text x=\"10\" y=\"33\" font-size=\"12\" fill=\"currentColor\">pai</text><rect x=\"60\" y=\"22\" width=\"120\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"186\" y=\"33\" font-size=\"12\" fill=\"currentColor\">30</text><text x=\"10\" y=\"51\" font-size=\"12\" fill=\"currentColor\">filho</text><rect x=\"60\" y=\"40\" width=\"40\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"106\" y=\"51\" font-size=\"12\" fill=\"currentColor\">10</text><text x=\"10\" y=\"78\" font-size=\"12\" fill=\"currentColor\">daqui a 10 anos</text><text x=\"10\" y=\"95\" font-size=\"12\" fill=\"currentColor\">pai</text><rect x=\"60\" y=\"84\" width=\"160\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"226\" y=\"95\" font-size=\"12\" fill=\"currentColor\">40</text><text x=\"10\" y=\"113\" font-size=\"12\" fill=\"currentColor\">filho</text><rect x=\"60\" y=\"102\" width=\"80\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"146\" y=\"113\" font-size=\"12\" fill=\"currentColor\">20</text><text x=\"160\" y=\"140\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">40 é o dobro de 20</text></svg>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Ana tem 12 anos a mais que Bia e, hoje, tem o dobro da idade dela. Qual é a idade de Ana?",
+     "alternativas": [
+      "12",
+      "18",
+      "24",
+      "36"
+     ],
+     "correta": 2,
+     "explicacao": "Bia = x, Ana = x + 12 = 2x, então x = 12 e Ana tem 24. 12 é a idade de Bia (respondeu a outra pessoa); 36 é 3 × 12."
+    },
+    {
+     "t": "conceito",
+     "titulo": "\"Se A der 50 para B, ficam iguais\"",
+     "html": "<svg viewBox=\"0 0 320 110\"><text x=\"10\" y=\"27\" font-size=\"12\" fill=\"currentColor\">A</text><rect x=\"30\" y=\"14\" width=\"200\" height=\"18\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"10\" y=\"67\" font-size=\"12\" fill=\"currentColor\">B</text><rect x=\"30\" y=\"54\" width=\"100\" height=\"18\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"180\" y1=\"8\" x2=\"180\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"205\" y=\"50\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">passa 50</text><text x=\"180\" y=\"100\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">meio: 150 cada</text><text x=\"300\" y=\"27\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">200</text><text x=\"160\" y=\"67\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">100</text></svg><p>A tem 200 e B tem 100. A diferença é <b>100</b>; para igualar, A passa só a <b>metade</b> da diferença: 50. Cada um fica com 150.</p><div class=\"callout\">\"Dando k, ficam iguais\" significa que a diferença era <b>2k</b>, e não k.</div>",
+     "pontos": [
+      "A 200, B 100: diferença <b>100</b>",
+      "Para igualar, passa a <b>metade</b> da diferença: 50",
+      "\"Dando k, ficam iguais\": diferença era <b>2k</b>"
+     ]
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Lucro dividido em partes proporcionais",
+     "enunciado": "Três sócios investiram R$ 2 mil, R$ 3 mil e R$ 5 mil. O lucro de R$ 20.000,00 foi dividido proporcionalmente ao investimento. Quanto o sócio que investiu mais recebeu a mais que o que investiu menos?",
+     "passos": [
+      "Partes: 2 + 3 + 5 = <b>10 partes</b>.",
+      "Valor de uma parte: 20.000 ÷ 10 = <b>2.000</b>.",
+      "Maior: 5 × 2.000 = 10.000. Menor: 2 × 2.000 = 4.000.",
+      "Pergunta é a diferença: 10.000 − 4.000 = <b>6.000</b>. Atalho: (5 − 2) partes × 2.000."
+     ],
+     "resposta": "<b>R$ 6.000,00</b>. Conferência: 4.000 + 6.000 + 10.000 = 20.000.",
+     "fig": "<svg viewBox=\"0 0 320 110\"><text x=\"160\" y=\"18\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">20.000 em 10 partes</text><rect x=\"10\" y=\"28\" width=\"60\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"70\" y=\"28\" width=\"90\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"160\" y=\"28\" width=\"150\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"40\" y=\"47\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">4.000</text><text x=\"115\" y=\"47\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">6.000</text><text x=\"235\" y=\"47\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">10.000</text><text x=\"40\" y=\"74\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">2 partes</text><text x=\"115\" y=\"74\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">3 partes</text><text x=\"235\" y=\"74\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">5 partes</text><text x=\"160\" y=\"100\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">10.000 − 4.000 = 6.000</text></svg>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Paguei 3 sacos de areia e 2 sacos de cal com uma nota de R$ 50,00 e recebi R$ 4,00 de troco. O saco de areia custa R$ 2,00 a mais que o de cal. Qual é o preço do saco de cal?",
+     "alternativas": [
+      "R$ 6,00",
+      "R$ 8,00",
+      "R$ 9,20",
+      "R$ 10,00"
+     ],
+     "correta": 1,
+     "explicacao": "Gasto = 50 − 4 = 46. Cal = c, areia = c + 2: 3(c + 2) + 2c = 46, então 5c + 6 = 46, 5c = 40 e c = 8. R$ 10,00 é a areia; R$ 9,20 é 46 ÷ 5, que esquece os R$ 2,00 a mais de cada saco de areia."
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Regra de três + conversão de medidas",
+     "enunciado": "Uma bomba transfere 1.200 L de água em 40 min. Quanto tempo ela leva para encher um reservatório de 3 m³?",
+     "passos": [
+      "Mesma unidade antes de tudo: 1 m³ = 1.000 L, então 3 m³ = <b>3.000 L</b>.",
+      "Vazão: 1.200 ÷ 40 = <b>30 L por minuto</b>.",
+      "Tempo: 3.000 ÷ 30 = <b>100 min</b>.",
+      "Converta: 100 min = 60 + 40 = <b>1 h 40 min</b>."
+     ],
+     "resposta": "<b>1 h 40 min</b>. Pegadinha: escrever 1,40 h. Isso seria 1 h e 0,4 de hora, ou seja, 1 h 24 min, e não 1 h 40 min.",
+     "fig": "<svg viewBox=\"0 0 320 110\"><text x=\"310\" y=\"36\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">100 min = 1 h 40 min</text><line x1=\"10\" y1=\"50\" x2=\"310\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M10 42 V58 M190 42 V58 M310 42 V58\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M262 50 V84\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"190\" y=\"72\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">1 h</text><text x=\"310\" y=\"100\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">1,40 h = 1 h 24 min</text></svg>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma equipe assenta 12 m² de piso em 1 h 30 min. Mantido o ritmo, quantos m² assenta em 6 h?",
+     "alternativas": [
+      "36 m²",
+      "48 m²",
+      "72 m²",
+      "96 m²"
+     ],
+     "correta": 1,
+     "explicacao": "1 h 30 min = 90 min, e 6 h = 360 min = 4 × 90 min. Logo 4 × 12 = 48 m². 72 m² é 12 × 6, que trata 1 h 30 min como se fosse 1 h; 36 m² arredonda 1 h 30 min para 2 h (3 períodos); 96 m² lê 1 h 30 min como 45 min (8 períodos)."
+    }
+   ]
+  },
+  {
+   "id": "m13-l6",
+   "titulo": "Extra de raciocínio lógico: Venn, sequências e casa dos pombos",
+   "min": 6,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Extra de lógica: diagrama de Venn",
+     "html": "<p><b>Extra</b>: fora do edital, mas já caiu em provas recentes da VUNESP. Obra com 40 operários: 25 sabem armação, 20 sabem forma, 10 sabem os dois.</p><svg viewBox=\"0 0 320 170\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"160\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"125\" cy=\"80\" r=\"58\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"195\" cy=\"80\" r=\"58\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"95\" y=\"85\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">15</text><text x=\"160\" y=\"85\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">10</text><text x=\"225\" y=\"85\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">10</text><text x=\"300\" y=\"28\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">nenhum: 5</text><text x=\"95\" y=\"156\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Armação 25</text><text x=\"230\" y=\"156\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Forma 20</text></svg><p>Preencha <b>de dentro para fora</b>: meio = 10; só armação = 25 − 10 = 15; só forma = 20 − 10 = 10. Pelo menos um: 35. Nenhum: 40 − 35 = 5.</p>",
+     "pontos": [
+      "Preencha <b>de dentro para fora</b>: comece pelo meio",
+      "Só armação 25 − 10 = 15; só forma 20 − 10 = 10",
+      "Pelo menos um: <b>35</b>; nenhum: 40 − 35 = <b>5</b>"
+     ]
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Numa turma de 30 alunos, 18 gostam de cálculo, 15 gostam de desenho e 6 não gostam de nenhum dos dois. Quantos gostam dos dois?",
+     "alternativas": [
+      "3",
+      "9",
+      "15",
+      "27"
+     ],
+     "correta": 1,
+     "explicacao": "Gostam de pelo menos um: 30 − 6 = 24. Mas 18 + 15 = 33; os 9 a mais foram contados duas vezes, e são os que gostam dos dois: 33 − 24 = 9. 27 é 33 − 6 (esqueceu de tirar do total)."
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Três conjuntos: comece pelo centro",
+     "enunciado": "Pesquisa com 50 engenheiros: 20 usam o programa A, 25 o B e 15 o C; 8 usam A e B, 5 usam A e C, 6 usam B e C, e 3 usam os três. Quantos usam apenas um dos programas?",
+     "passos": [
+      "Centro (os três): <b>3</b>.",
+      "Só duas regiões, descontando o centro: A e B só = 8 − 3 = 5; A e C só = 5 − 3 = 2; B e C só = 6 − 3 = 3.",
+      "Só A = 20 − 5 − 2 − 3 = <b>10</b>. Só B = 25 − 5 − 3 − 3 = <b>14</b>. Só C = 15 − 2 − 3 − 3 = <b>7</b>.",
+      "Apenas um: 10 + 14 + 7 = <b>31</b>.<svg viewBox=\"0 0 320 200\"><circle cx=\"130\" cy=\"78\" r=\"52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"190\" cy=\"78\" r=\"52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"128\" r=\"52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"104\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">3</text><text x=\"160\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">5</text><text x=\"128\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">2</text><text x=\"192\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">3</text><text x=\"105\" y=\"70\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">10</text><text x=\"215\" y=\"70\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">14</text><text x=\"160\" y=\"160\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">7</text><text x=\"70\" y=\"25\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">A</text><text x=\"250\" y=\"25\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">B</text><text x=\"230\" y=\"190\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">C</text></svg>"
+     ],
+     "resposta": "<b>31 engenheiros</b>. Conferência: todas as regiões somam 3 + 5 + 2 + 3 + 10 + 14 + 7 = 44, e 50 − 44 = 6 não usam nenhum."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Sequências que se repetem: use o resto",
+     "html": "<svg viewBox=\"0 0 320 90\"><circle cx=\"25\" cy=\"35\" r=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"65,48 80,22 95,48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"108\" y=\"22\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"160,20 175,35 160,50 145,35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"187\" y1=\"10\" x2=\"187\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"210\" cy=\"35\" r=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"240,48 255,22 270,48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"300\" y=\"40\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">…</text><text x=\"25\" y=\"72\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">1</text><text x=\"80\" y=\"72\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">2</text><text x=\"121\" y=\"72\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">3</text><text x=\"160\" y=\"72\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">4</text><text x=\"210\" y=\"72\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">5</text><text x=\"255\" y=\"72\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">6</text></svg><p>O padrão círculo, triângulo, quadrado, losango se repete a cada <b>4</b>. Para a figura da posição n, divida n por 4 e olhe o <b>resto</b>: resto 1 = círculo, 2 = triângulo, 3 = quadrado, resto 0 = losango (último do ciclo).</p><p>Sequência que cresce de r em r: termo n = 1º termo + (n − 1) × r.</p>",
+     "pontos": [
+      "Ciclo de 4: divida n por 4 e olhe o <b>resto</b>",
+      "Resto 0 = <b>último</b> do ciclo (losango)",
+      "Cresce de r em r: termo n = 1º + (n − 1) × r"
+     ]
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Hoje é segunda-feira. Que dia da semana será daqui a 100 dias?",
+     "alternativas": [
+      "segunda-feira",
+      "terça-feira",
+      "quarta-feira",
+      "quinta-feira"
+     ],
+     "correta": 2,
+     "explicacao": "A semana é um ciclo de 7 dias. 100 ÷ 7 = 14 semanas e resto 2. As 14 semanas completas voltam à segunda; mais 2 dias: quarta-feira. Terça é contar resto 1; quinta é contar 3."
+    },
+    {
+     "t": "exemplo",
+     "titulo": "\"No mínimo, para garantir\": a casa dos pombos",
+     "enunciado": "Numa caixa há parafusos misturados de 3 tamanhos, muitos de cada. Retirando no escuro, qual é o menor número de parafusos que garante 3 do mesmo tamanho?",
+     "passos": [
+      "Pense no <b>pior azar</b>: tirar o máximo possível sem conseguir 3 iguais.",
+      "O azar máximo é 2 de cada tamanho: 2 × 3 = <b>6</b> parafusos, nenhum trio.",
+      "O próximo parafuso, seja qual for o tamanho, forma o trio: 6 + 1 = <b>7</b>.",
+      "Regra geral (casa dos pombos): com n gavetas, n × k + 1 objetos garantem uma gaveta com k + 1."
+     ],
+     "resposta": "<b>7 parafusos</b>. Com 6, ainda pode dar azar (2, 2, 2).",
+     "fig": "<svg viewBox=\"0 0 320 130\"><rect x=\"20\" y=\"30\" width=\"70\" height=\"50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"110\" y=\"30\" width=\"70\" height=\"50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"200\" y=\"30\" width=\"70\" height=\"50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"42\" cy=\"55\" r=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"68\" cy=\"55\" r=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"132\" cy=\"55\" r=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"158\" cy=\"55\" r=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"222\" cy=\"55\" r=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"248\" cy=\"55\" r=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"296\" cy=\"55\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"296\" y=\"40\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">+1</text><text x=\"145\" y=\"100\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">2 de cada = 6, nenhum trio</text><text x=\"160\" y=\"122\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">6 + 1 = 7 garante</text></svg>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Qual é o menor número de pessoas que um grupo precisa ter para garantir que pelo menos duas façam aniversário no mesmo mês?",
+     "alternativas": [
+      "2",
+      "12",
+      "13",
+      "24"
+     ],
+     "correta": 2,
+     "explicacao": "São 12 meses (gavetas). No pior caso, 12 pessoas nascem cada uma num mês diferente; a 13ª repete algum mês. 12 não garante; 24 garante, mas não é o menor."
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar do tópico",
+     "html": "<ul><li>4 passos: pergunta, dados com unidades, equação, conferir (e reler a última linha).</li><li>Fração do resto: multiplique o que <b>fica</b>.</li><li>História com final dado: volte com a operação contrária.</li><li>Só porcentagens: valor 100. Travou: teste a alternativa do meio.</li><li>Juntos: some velocidades; (a × b) ÷ (a + b).</li><li>\"Juntos de novo\": MMC. Idades: a diferença não muda. \"Dando k, ficam iguais\": diferença 2k.</li><li>Venn: do centro para fora. Ciclo: resto da divisão. Garantir: pior caso + 1.</li></ul>",
+     "pontos": [
+      "Fração do resto: multiplique o que <b>fica</b>",
+      "Juntos: (a × b) ÷ (a + b); \"juntos de novo\": <b>MMC</b>",
+      "Idades: diferença não muda; dando k: diferença <b>2k</b>",
+      "Venn do centro; ciclo: resto; garantir: pior caso + 1"
+     ]
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "m13-f1",
+   "frente": "Quais são os 4 passos para resolver uma situação-problema?",
+   "verso": "1) O que se pede; 2) dados e unidades; 3) relação/equação; 4) conta e conferência no enunciado."
+  },
+  {
+   "id": "m13-f2",
+   "frente": "Qual é o primeiro hábito antes de qualquer conta?",
+   "verso": "Ler a última frase do enunciado: ela diz qual grandeza será marcada (diferença, total, a parte, algarismo...)."
+  },
+  {
+   "id": "m13-f3",
+   "frente": "O primeiro número que você achou está nas alternativas. O que fazer?",
+   "verso": "Desconfiar: a VUNESP usa valores intermediários como distratores. Releia a pergunta final."
+  },
+  {
+   "id": "m13-f4",
+   "frente": "Gastou 1/3 e depois 2/5 do que sobrou. Que fração da verba sobrou?",
+   "verso": "2/3 × 3/5 = 2/5. Multiplique as frações que ficam."
+  },
+  {
+   "id": "m13-f5",
+   "frente": "Sequência que se repete a cada k termos: como achar o termo da posição n?",
+   "verso": "Resto de n ÷ k dá a posição no ciclo; resto 0 = último do ciclo. Ex.: ciclo de 4, posição 50 → resto 2 → 2º do ciclo."
+  },
+  {
+   "id": "m13-f6",
+   "frente": "Como resolver \"de trás para a frente\"?",
+   "verso": "Comece pelo valor final e desfaça cada passo, do último para o primeiro, com a operação contrária (gastou metade → dobre; tirou 200 → some 200)."
+  },
+  {
+   "id": "m13-f7",
+   "frente": "Quando atribuir o valor 100?",
+   "verso": "Quando o problema só tem porcentagens e não dá o valor inicial: o resultado já sai em porcentagem."
+  },
+  {
+   "id": "m13-f8",
+   "frente": "+10% e depois −10%: o que acontece com o preço?",
+   "verso": "Cai 1%: 100 → 110 → 99."
+  },
+  {
+   "id": "m13-f9",
+   "frente": "Comprimento +20% e largura −10%: quanto varia a área?",
+   "verso": "Aumenta 8%: 1,2 × 0,9 = 1,08."
+  },
+  {
+   "id": "m13-f10",
+   "frente": "Ao testar alternativas em ordem crescente, por qual começar?",
+   "verso": "Pela do meio: o resultado diz se a resposta está acima ou abaixo e elimina duas de uma vez."
+  },
+  {
+   "id": "m13-f11",
+   "frente": "Quando a estimativa não basta?",
+   "verso": "Quando as alternativas são vizinhas (ex.: 34, 35, 36) ou pedem o algarismo das unidades: faça a conta inteira."
+  },
+  {
+   "id": "m13-f12",
+   "frente": "Duas torneiras enchem em a horas e em b horas. Juntas?",
+   "verso": "Tempo = (a × b) ÷ (a + b). Ex.: 4 h e 12 h → 48 ÷ 16 = 3 h."
+  },
+  {
+   "id": "m13-f13",
+   "frente": "Torneira enche em 2 h e ralo esvazia em 6 h. Abertos juntos?",
+   "verso": "1/2 − 1/6 = 1/3 por hora → 3 h."
+  },
+  {
+   "id": "m13-f14",
+   "frente": "\"Voltam a coincidir\" ou \"juntos de novo\" pede qual operação?",
+   "verso": "MMC dos intervalos, somado ao horário inicial."
+  },
+  {
+   "id": "m13-f15",
+   "frente": "Sequência que cresce de r em r: termo da posição n?",
+   "verso": "Termo n = 1º termo + (n − 1) × r. Ex.: 5, 8, 11… → 10º termo = 5 + 9 × 3 = 32."
+  },
+  {
+   "id": "m13-f16",
+   "frente": "O que nunca muda num problema de idades?",
+   "verso": "A diferença entre as idades: daqui a n anos, todos ganham n anos."
+  },
+  {
+   "id": "m13-f17",
+   "frente": "\"Se A der 50 para B, ficam iguais.\" Qual era a diferença?",
+   "verso": "100 (o dobro do valor passado)."
+  },
+  {
+   "id": "m13-f18",
+   "frente": "Como dividir um valor em partes proporcionais a 2, 3 e 5?",
+   "verso": "Some as partes (10), divida o total por 10 e multiplique por 2, 3 e 5."
+  },
+  {
+   "id": "m13-f19",
+   "frente": "Como achar \"pelo menos um\" com dois conjuntos?",
+   "verso": "Pelo menos um = A + B − os dois (quem está nos dois foi contado duas vezes). Nenhum = total − pelo menos um."
+  },
+  {
+   "id": "m13-f20",
+   "frente": "Menor número de retiradas para garantir 3 iguais entre 3 tipos?",
+   "verso": "Pior caso 2 de cada (6) + 1 = 7. Regra (casa dos pombos): n tipos, quer k iguais → n × (k − 1) + 1 = 3 × 2 + 1 = 7."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "m13-q1",
+   "sub": "porcentagem reversa + equação",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Após um reajuste de 20%, a diária de aluguel de uma retroescavadeira contratada pela prefeitura passou a custar R$ 840,00. O valor da diária antes do reajuste era de",
+   "alternativas": [
+    "R$ 672,00",
+    "R$ 1.008,00",
+    "R$ 700,00",
+    "R$ 168,00",
+    "R$ 140,00"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>O que se pede: o preço <b>antes</b> do aumento. O valor 840 já é o preço com os 20% embutidos.</li><li>Montagem: preço antigo × 1,20 = 840.</li><li>Conta: 840 ÷ 1,2 = 8.400 ÷ 12 = 700.</li><li>Conferência: 20% de 700 = 140; 700 + 140 = 840. Correto: <b>R$ 700,00</b>.</li><li>Distratores: R$ 672,00 vem de tirar 20% de 840 (porcentagem sobre a base errada); R$ 1.008,00 aplica mais 20% sobre 840; R$ 168,00 é 20% de 840; R$ 140,00 é o valor do aumento, grandeza intermediária, e não o preço pedido.</li></ol>"
+  },
+  {
+   "id": "m13-q2",
+   "sub": "porcentagem do que sobrou",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Do orçamento de uma reforma, 30% foram gastos com fundações e, do valor que restou, 45% foram gastos com a estrutura. Depois disso, sobraram R$ 77.000,00. O orçamento total da reforma era de",
+   "alternativas": [
+    "R$ 200.000,00",
+    "R$ 308.000,00",
+    "R$ 140.000,00",
+    "R$ 182.000,00",
+    "R$ 110.000,00"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>O que se pede: o orçamento <b>inicial</b>. O segundo percentual incide sobre o que restou, não sobre o total.</li><li>Trás para a frente: os R$ 77.000,00 são 55% do que havia antes da estrutura (100% − 45%). Então esse valor era 77.000 ÷ 0,55 = 140.000.</li><li>Os R$ 140.000,00 são 70% do orçamento (100% − 30%). Total = 140.000 ÷ 0,7 = 200.000.</li><li>Conferência: 30% de 200.000 = 60.000, restam 140.000; 45% de 140.000 = 63.000, restam 77.000. Correto: <b>R$ 200.000,00</b>.</li><li>Distratores: R$ 308.000,00 soma 30% + 45% = 75% e trata 77.000 como 25% do total (base errada); R$ 140.000,00 para no passo intermediário; R$ 182.000,00 soma 30% sobre 140.000 em vez de dividir por 0,7; R$ 110.000,00 ignora o gasto com a estrutura.</li></ol>"
+  },
+  {
+   "id": "m13-q3",
+   "sub": "fração do total e do que sobrou",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um reservatório tinha 1.200 litros de água. Pela manhã, foi consumido 1/4 desse volume e, à tarde, foram consumidos 2/5 do que havia restado. Ao final do dia, o volume de água no reservatório era de",
+   "alternativas": [
+    "420 litros",
+    "900 litros",
+    "360 litros",
+    "660 litros",
+    "540 litros"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>O que se pede: o volume que <b>sobrou</b> no fim do dia. A fração da tarde é do que restou, não dos 1.200 L.</li><li>Manhã: 1/4 de 1.200 = 300 L consumidos; restam 900 L.</li><li>Tarde: 2/5 de 900 = 360 L consumidos; restam 900 − 360 = 540 L.</li><li>Atalho: fica 3/4 × 3/5 = 9/20 do total; 9/20 de 1.200 = 540. Correto: <b>540 litros</b>.</li><li>Distratores: 420 L vem de fazer 1 − 1/4 − 2/5 = 7/20 do total (fração da tarde aplicada sobre a base errada); 900 L é o que restava só depois da manhã; 360 L é o consumo da tarde; 660 L é o total consumido no dia, e não o que sobrou.</li></ol>"
+  },
+  {
+   "id": "m13-q4",
+   "sub": "total a partir da fração restante",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um técnico gastou 2/5 do salário com aluguel e 1/4 do que sobrou com transporte, restando-lhe R$ 1.800,00. O salário desse técnico é de",
+   "alternativas": [
+    "R$ 3.000,00",
+    "R$ 4.000,00",
+    "R$ 2.400,00",
+    "R$ 4.500,00",
+    "R$ 3.600,00"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>O que se pede: o salário inteiro, sabendo quanto restou.</li><li>Fração que fica após o aluguel: 1 − 2/5 = 3/5. Após o transporte fica 3/4 disso: 3/5 × 3/4 = 9/20 do salário.</li><li>Montagem: 9/20 do salário = 1.800. Então 1/20 = 1.800 ÷ 9 = 200.</li><li>Salário = 20 × 200 = 4.000.</li><li>Conferência: aluguel 1.600, sobram 2.400; transporte 600, sobram 1.800. Correto: <b>R$ 4.000,00</b>.</li><li>Distratores: R$ 3.000,00 ignora o transporte (1.800 ÷ 3/5); R$ 2.400,00 é o valor intermediário após o aluguel; R$ 4.500,00 trata 1.800 como 2/5 do salário (confunde a fração gasta com a que ficou); R$ 3.600,00 apenas dobra o que restou.</li></ol>"
+  },
+  {
+   "id": "m13-q5",
+   "sub": "média aritmética + equação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em um dia de obra, 4 caminhões fizeram, em média, 12 viagens cada um. Com a inclusão de um quinto caminhão, a média de viagens por caminhão passou a ser 13. O número de viagens feitas pelo quinto caminhão foi",
+   "alternativas": [
+    "13",
+    "14",
+    "65",
+    "17",
+    "16"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>O que se pede: as viagens do caminhão que entrou. Média vezes quantidade dá o total.</li><li>Total antes: 4 × 12 = 48 viagens.</li><li>Total depois: 5 × 13 = 65 viagens.</li><li>Quinto caminhão: 65 − 48 = 17 viagens.</li><li>Conferência: (48 + 17) ÷ 5 = 65 ÷ 5 = 13. Correto: <b>17</b>.</li><li>Distratores: 13 é a nova média, não o valor pedido; 14 supõe que bastava ficar 1 acima da média; 16 soma 12 + 4 e esquece que o próprio quinto caminhão também precisa atingir a nova média; 65 é o total de viagens, grandeza intermediária.</li></ol>"
+  },
+  {
+   "id": "m13-q6",
+   "sub": "média aritmética + equação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Nos 8 primeiros meses do ano, a conta de água de um almoxarifado municipal foi, em média, de R$ 150,00 por mês. Para que a média mensal do ano seja de R$ 140,00, a média dos 4 meses restantes deve ser de",
+   "alternativas": [
+    "R$ 130,00",
+    "R$ 480,00",
+    "R$ 120,00",
+    "R$ 160,00",
+    "R$ 140,00"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>O que se pede: a média dos 4 últimos meses. Trabalhe com totais.</li><li>Total do ano desejado: 12 × 140 = 1.680.</li><li>Total já gasto: 8 × 150 = 1.200. Restam 1.680 − 1.200 = 480 para 4 meses.</li><li>Média dos 4 meses: 480 ÷ 4 = 120.</li><li>Conferência: 1.200 + 4 × 120 = 1.680; 1.680 ÷ 12 = 140. Correto: <b>R$ 120,00</b>.</li><li>Distratores: R$ 130,00 supõe que basta ficar 10 abaixo de 140, como se os dois períodos tivessem o mesmo número de meses; R$ 480,00 é o total dos 4 meses, não a média; R$ 160,00 compensa com o sinal trocado; R$ 140,00 repete a média anual.</li></ol>"
+  },
+  {
+   "id": "m13-q7",
+   "sub": "divisão diretamente proporcional",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um prêmio de R$ 18.000,00 será dividido entre três encarregados de obra em partes diretamente proporcionais aos seus anos de serviço: 2, 3 e 4 anos. O encarregado com 4 anos de serviço receberá",
+   "alternativas": [
+    "R$ 8.000,00",
+    "R$ 6.000,00",
+    "R$ 2.000,00",
+    "R$ 4.000,00",
+    "R$ 4.500,00"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>O que se pede: a parte de quem tem peso 4.</li><li>Soma dos pesos: 2 + 3 + 4 = 9 partes.</li><li>Valor de uma parte: 18.000 ÷ 9 = 2.000.</li><li>Parte do encarregado com 4 anos: 4 × 2.000 = 8.000.</li><li>Conferência: 4.000 + 6.000 + 8.000 = 18.000. Correto: <b>R$ 8.000,00</b>.</li><li>Distratores: R$ 6.000,00 é a divisão em partes iguais (ignora a proporcionalidade) e também a parte de quem tem 3 anos; R$ 2.000,00 é o valor de uma parte; R$ 4.000,00 é a parte de quem tem 2 anos; R$ 4.500,00 divide 18.000 pelo peso 4 em vez de multiplicar.</li></ol>"
+  },
+  {
+   "id": "m13-q8",
+   "sub": "divisão inversamente proporcional",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma bonificação de R$ 13.000,00 será dividida entre três equipes em partes inversamente proporcionais ao número de faltas de cada uma no mês: 2, 3 e 4 faltas. A equipe que teve 4 faltas receberá",
+   "alternativas": [
+    "R$ 6.000,00",
+    "R$ 4.000,00",
+    "R$ 1.000,00",
+    "R$ 3.250,00",
+    "R$ 3.000,00"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>O que se pede: a parte da equipe com <b>mais</b> faltas, que deve receber <b>menos</b> (inversa).</li><li>Pesos: 1/2, 1/3 e 1/4. Multiplicando pelo MMC 12, ficam 6, 4 e 3.</li><li>Soma dos pesos: 6 + 4 + 3 = 13; uma parte vale 13.000 ÷ 13 = 1.000.</li><li>Equipe com 4 faltas: 3 × 1.000 = 3.000.</li><li>Conferência: 6.000 + 4.000 + 3.000 = 13.000, e quem faltou menos recebeu mais. Correto: <b>R$ 3.000,00</b>.</li><li>Distratores: R$ 6.000,00 é a parte de quem teve 2 faltas (troca de pesos, como se fosse direta); R$ 4.000,00 é a parte da equipe com 3 faltas; R$ 1.000,00 é o valor de uma parte; R$ 3.250,00 divide 13.000 por 4 faltas.</li></ol>"
+  },
+  {
+   "id": "m13-q9",
+   "sub": "problemas de idades",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Hoje, a idade de uma engenheira é o triplo da idade de seu filho. Daqui a 12 anos, a idade dela será o dobro da idade dele. A soma das idades dos dois, hoje, é",
+   "alternativas": [
+    "36 anos",
+    "48 anos",
+    "72 anos",
+    "24 anos",
+    "12 anos"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>O que se pede: a <b>soma</b> das idades de hoje, não a idade de um deles.</li><li>Montagem: filho hoje = x; mãe hoje = 3x. Daqui a 12 anos, os dois somam 12: 3x + 12 = 2(x + 12).</li><li>Conta: 3x + 12 = 2x + 24, logo x = 12. Mãe: 3 × 12 = 36.</li><li>Soma hoje: 12 + 36 = 48.</li><li>Conferência: em 12 anos, 48 e 24, e 48 é o dobro de 24. Correto: <b>48 anos</b>.</li><li>Distratores: 12 anos e 36 anos são as idades individuais (resposta à grandeza intermediária); 72 anos é a soma daqui a 12 anos (48 + 24); 24 anos é a idade do filho no futuro.</li></ol>"
+  },
+  {
+   "id": "m13-q10",
+   "sub": "soma e diferença ('a mais')",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Dois caminhões transportaram juntos 52 toneladas de areia. Um deles transportou 8 toneladas a mais que o outro. O caminhão que transportou mais levou",
+   "alternativas": [
+    "22 toneladas",
+    "26 toneladas",
+    "34 toneladas",
+    "30 toneladas",
+    "60 toneladas"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>O que se pede: a carga do caminhão <b>maior</b>.</li><li>Montagem: menor = x; maior = x + 8. Então x + x + 8 = 52.</li><li>Conta: 2x = 44, x = 22. Maior: 22 + 8 = 30.</li><li>Atalho: maior = (soma + diferença) ÷ 2 = (52 + 8) ÷ 2 = 30.</li><li>Conferência: 30 + 22 = 52 e 30 − 22 = 8. Correto: <b>30 toneladas</b>.</li><li>Distratores: 22 t é o caminhão menor; 26 t é metade da soma (ignora a diferença); 34 t soma 8 à metade, contando a diferença duas vezes; 60 t esquece de dividir por 2.</li></ol>"
+  },
+  {
+   "id": "m13-q11",
+   "sub": "'se der k, ficam iguais'",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Dois setores de uma prefeitura têm, juntos, R$ 90,00 em caixa para pequenas despesas. Se o setor de obras transferir R$ 15,00 para o setor de compras, os dois ficarão com valores iguais. O setor de compras tem, hoje,",
+   "alternativas": [
+    "R$ 60,00",
+    "R$ 37,50",
+    "R$ 30,00",
+    "R$ 45,00",
+    "R$ 15,00"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>O que se pede: o valor <b>atual</b> do setor de compras, que é o que tem menos.</li><li>Depois da transferência, cada um fica com 90 ÷ 2 = 45.</li><li>Trás para a frente: compras recebeu 15, então tinha 45 − 15 = 30; obras deu 15, então tinha 45 + 15 = 60.</li><li>Conferência: 60 + 30 = 90; a diferença inicial é 30, o dobro do valor transferido. Correto: <b>R$ 30,00</b>.</li><li>Distratores: R$ 60,00 é o valor do setor de obras; R$ 37,50 vem de achar que a diferença inicial é 15 (e não 2 × 15 = 30); R$ 45,00 é o valor depois da transferência; R$ 15,00 é o valor transferido.</li></ol>"
+  },
+  {
+   "id": "m13-q12",
+   "sub": "troco + equação do 1º grau",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um mestre de obras comprou 3 sacos de argamassa e 2 baldes de impermeabilizante. Cada balde custa R$ 12,00 a mais que cada saco. Ele pagou com R$ 200,00 e recebeu R$ 26,00 de troco. O preço de um balde é",
+   "alternativas": [
+    "R$ 42,00",
+    "R$ 30,00",
+    "R$ 34,80",
+    "R$ 47,20",
+    "R$ 54,00"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>O que se pede: o preço do <b>balde</b>, não o do saco.</li><li>Gasto: 200 − 26 = 174.</li><li>Montagem: saco = s; balde = s + 12. Então 3s + 2(s + 12) = 174, ou seja, 5s + 24 = 174.</li><li>Conta: 5s = 150, s = 30. Balde: 30 + 12 = 42.</li><li>Conferência: 3 × 30 + 2 × 42 = 90 + 84 = 174; 200 − 174 = 26. Correto: <b>R$ 42,00</b>.</li><li>Distratores: R$ 30,00 é o preço do saco; R$ 34,80 divide 174 por 5, esquecendo os R$ 12,00 a mais; R$ 47,20 usa 200 como gasto (esquece o troco) e chega a s = 35,20; R$ 54,00 soma 2 × 12 ao saco.</li></ol>"
+  },
+  {
+   "id": "m13-q13",
+   "sub": "razão + porcentagem + equação",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "A execução de uma calçada foi dividida entre duas equipes na razão de 3 para 5, cabendo à equipe menor o trecho menor. Por atraso, 20% do trecho da equipe menor foram transferidos para a equipe maior. Ao final, a equipe maior executou 320 metros a mais que a equipe menor. O número de metros executados pela equipe menor foi",
+   "alternativas": [
+    "300",
+    "560",
+    "384",
+    "480",
+    "240"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>O que se pede: o que a equipe menor <b>de fato executou</b>, depois da transferência.</li><li>Montagem: total = 8 partes de p metros. Menor: 3p; maior: 5p.</li><li>Transferência: 20% de 3p = 0,6p. Menor fica com 2,4p; maior fica com 5,6p.</li><li>Diferença: 5,6p − 2,4p = 3,2p = 320, logo p = 100 e o total é 800 m.</li><li>Menor executou 2,4 × 100 = 240 m.</li><li>Conferência: 300 − 60 = 240; 500 + 60 = 560; 560 − 240 = 320. Correto: <b>240</b>.</li><li>Distratores: 300 é o trecho original, antes da transferência; 560 é o que a maior executou; 480 ignora a transferência (2 partes = 320, p = 160, 3p = 480); 384 tira 20% desse valor errado.</li></ol>"
+  },
+  {
+   "id": "m13-q14",
+   "sub": "média + porcentagem + equação",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma empresa terceirizada tinha 20 funcionários com salário médio de R$ 3.000,00. Foram contratados 5 novos funcionários e o salário médio dos 25 passou a ser R$ 3.200,00. Em seguida, todos receberam reajuste de 10%. Após o reajuste, a média salarial dos 5 novos funcionários passou a ser",
+   "alternativas": [
+    "R$ 4.000,00",
+    "R$ 4.400,00",
+    "R$ 3.520,00",
+    "R$ 3.300,00",
+    "R$ 22.000,00"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>O que se pede: a média <b>só dos novos</b>, já com o reajuste.</li><li>Folha antiga: 20 × 3.000 = 60.000.</li><li>Folha com os novos: 25 × 3.200 = 80.000. Os 5 novos somam 80.000 − 60.000 = 20.000; média 20.000 ÷ 5 = 4.000.</li><li>Reajuste de 10%: 4.000 × 1,1 = 4.400.</li><li>Conferência: um aumento igual de 10% para todos multiplica cada média por 1,1. Correto: <b>R$ 4.400,00</b>.</li><li>Distratores: R$ 4.000,00 esquece o reajuste; R$ 3.520,00 é a nova média geral dos 25 (3.200 × 1,1); R$ 3.300,00 é a média dos antigos reajustada; R$ 22.000,00 é a soma dos salários dos novos, não a média.</li></ol>"
+  },
+  {
+   "id": "m13-q15",
+   "sub": "regra de três + conversão de medidas (volume e vazão)",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um reservatório de uma creche municipal tem formato de bloco retangular, com medidas internas de 4 m de comprimento, 3 m de largura e 1,5 m de altura. Ele está com 1/3 de sua capacidade ocupada por água. Uma bomba que despeja 240 litros por minuto será usada para completá-lo. O tempo necessário para encher totalmente o reservatório será de",
+   "alternativas": [
+    "5 min.",
+    "25 min.",
+    "1 h 15 min.",
+    "8 h 20 min.",
+    "50 min."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Volume total: 4 × 3 × 1,5 = <b>18 m³</b>.</li><li>Já há 1/3 de água, então falta encher 2/3: 2/3 × 18 = <b>12 m³</b>.</li><li>Converta: 1 m³ = 1.000 L, logo faltam <b>12.000 L</b>.</li><li>Tempo: 12.000 ÷ 240 = <b>50 min</b>.</li><li>Distratores: 1 h 15 min = 75 min é o tempo para encher o reservatório inteiro (esqueceu a água que já havia); 25 min é o tempo do 1/3 já ocupado (fração trocada); 5 min vem de converter 12 m³ em 1.200 L; 8 h 20 min = 500 min vem de converter 12 m³ em 120.000 L.</li></ol>"
+  },
+  {
+   "id": "m13-q16",
+   "sub": "geometria (área) + porcentagem + custo com embalagens",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "O piso de uma sala retangular de 6 m por 5 m, em um posto de saúde, será revestido com porcelanato. Por causa dos recortes, o engenheiro manda comprar 10% a mais do que a área da sala. O porcelanato é vendido apenas em caixas fechadas de 2,5 m², a R$ 45,00 cada caixa. O menor valor que deverá ser gasto na compra é",
+   "alternativas": [
+    "R$ 1.485,00.",
+    "R$ 630,00.",
+    "R$ 594,00.",
+    "R$ 585,00.",
+    "R$ 540,00."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Área da sala: 6 × 5 = <b>30 m²</b>.</li><li>Com 10% a mais de perdas: 30 × 1,1 = <b>33 m²</b>.</li><li>Caixas: 33 ÷ 2,5 = 13,2. Como só se vende caixa fechada e é preciso atender os 33 m², arredonde para cima: <b>14 caixas</b>.</li><li>Valor: 14 × 45 = <b>R$ 630,00</b>.</li><li>Distratores: R$ 594,00 = 13,2 × 45 (comprou fração de caixa); R$ 585,00 = 13 caixas (arredondou para baixo e faltaria piso); R$ 540,00 = 12 caixas (esqueceu os 10%); R$ 1.485,00 = 33 × 45 (usou o preço da caixa como preço do metro quadrado).</li></ol>"
+  },
+  {
+   "id": "m13-q17",
+   "sub": "razão + equação (razão que muda após contratação)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Em uma obra da prefeitura, a razão entre o número de serventes e o número de pedreiros era de 5 para 3. Foram contratados mais 6 pedreiros, nenhum servente entrou ou saiu, e a razão entre serventes e pedreiros passou a ser de 5 para 4. Após essa contratação, o número total de trabalhadores (serventes e pedreiros) na obra passou a ser",
+   "alternativas": [
+    "24.",
+    "30.",
+    "48.",
+    "60.",
+    "54."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Escreva a razão com uma constante: serventes = 5k e pedreiros = 3k.</li><li>Depois da contratação: 5k ÷ (3k + 6) = 5 ÷ 4.</li><li>Multiplique cruzado: 20k = 15k + 30, então 5k = 30 e <b>k = 6</b>.</li><li>Antes: 30 serventes e 18 pedreiros. Depois: 30 serventes e 18 + 6 = 24 pedreiros (confira: 30 : 24 = 5 : 4).</li><li>Total depois: 30 + 24 = <b>54</b>.</li><li>Distratores: 48 é o total antes da contratação (pergunta lida errado); 30 é o número de serventes; 24 é o número de pedreiros depois; 60 soma 6 também aos serventes: (30 + 6) + (18 + 6).</li></ol>"
+  },
+  {
+   "id": "m13-q18",
+   "sub": "MMC em ciclos com pausa",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Em um canteiro de obras, a betoneira A trabalha em ciclos de 20 minutos ligada seguidos de 4 minutos de pausa; a betoneira B, em ciclos de 30 minutos ligada seguidos de 6 minutos de pausa. As duas foram ligadas juntas às 7h e repetem seus ciclos sem interrupção. Elas voltarão a ser ligadas no mesmo instante, pela primeira vez, às",
+   "alternativas": [
+    "21h24.",
+    "8h12.",
+    "8h00.",
+    "7h36.",
+    "7h12."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>O ciclo completo inclui a pausa: A = 20 + 4 = <b>24 min</b>; B = 30 + 6 = <b>36 min</b>.</li><li>Elas voltam a ser ligadas juntas no MMC dos ciclos: 24 = 2³ × 3 e 36 = 2² × 3², logo MMC = 2³ × 3² = <b>72 min</b>.</li><li>72 min = 1 h 12 min.</li><li>Horário: 7h + 1 h 12 min = <b>8h12</b>.</li><li>Distratores: 8h00 vem do MMC só dos tempos ligados (20 e 30 → 60 min), esquecendo a pausa; 7h12 vem do MMC só das pausas (4 e 6 → 12 min); 7h36 é apenas o ciclo de B; 21h24 vem de multiplicar 24 × 36 = 864 min em vez de calcular o MMC.</li></ol>"
+  },
+  {
+   "id": "m13-q19",
+   "sub": "MMC em ciclos + contagem de encontros (instante zero)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Três caminhões da coleta municipal saem juntos da garagem às 6h. Daí em diante, o caminhão 1 sai da garagem a cada 40 minutos, o caminhão 2 a cada 60 minutos e o caminhão 3 a cada 90 minutos. Considerando o período das 6h às 18h do mesmo dia, incluindo esses dois horários, o número de vezes em que os três caminhões saem juntos da garagem é",
+   "alternativas": [
+    "3.",
+    "1.",
+    "2.",
+    "6.",
+    "7."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Fatore: 40 = 2³ × 5; 60 = 2² × 3 × 5; 90 = 2 × 3² × 5.</li><li>MMC = 2³ × 3² × 5 = <b>360 min = 6 h</b>. Os três saem juntos a cada 6 h.</li><li>Horários: 6h, 12h e 18h (o próximo seria 24h, fora do período).</li><li>O enunciado inclui as 6h e as 18h, então são <b>3 vezes</b>.</li><li>Distratores: 2 esquece a saída das 6h (erro do instante zero); 1 conta só a próxima saída; 6 e 7 vêm de usar o MMC de apenas dois caminhões (40 e 60 → 2 h): 12 h ÷ 2 h = 6 intervalos, ou 7 contando as 6h.</li></ol>"
+  },
+  {
+   "id": "m13-q20",
+   "sub": "trabalho conjunto em etapas + pergunta final deslocada",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Para esvaziar uma cisterna alagada, a bomba A, sozinha, leva 6 horas, e a bomba B, sozinha, leva 3 horas. A equipe ligou primeiro apenas a bomba A e, 1 hora depois, ligou também a bomba B, e as duas trabalharam juntas até esvaziar a cisterna. Contando desde o momento em que a bomba A foi ligada, o tempo total para esvaziar a cisterna foi de",
+   "alternativas": [
+    "1 h 40 min.",
+    "2 h.",
+    "2 h 40 min.",
+    "3 h.",
+    "5 h 30 min."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Por hora, A esvazia <b>1/6</b> da cisterna e B esvazia <b>1/3</b>.</li><li>Na 1ª hora, só A trabalha: sai 1/6; restam <b>5/6</b>.</li><li>Juntas, por hora: 1/6 + 2/6 = 3/6 = <b>1/2</b>.</li><li>Tempo para os 5/6: (5/6) ÷ (1/2) = 10/6 = 5/3 h = <b>1 h 40 min</b>.</li><li>Total desde o início: 1 h + 1 h 40 min = <b>2 h 40 min</b>.</li><li>Distratores: 1 h 40 min é só o trecho em conjunto (grandeza intermediária); 2 h é o tempo das duas juntas desde o início; 3 h soma 1 h com 2 h; 5 h 30 min soma 1 h com a média dos tempos (4,5 h), erro de tirar média em vez de somar velocidades.</li></ol>"
+  },
+  {
+   "id": "m13-q21",
+   "sub": "torneira e vazamento + volume + pergunta deslocada",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma caixa-d'água em forma de bloco retangular, com 2 m de comprimento, 1,5 m de largura e 1 m de altura internos, estava vazia. Abriu-se uma torneira que despeja 50 litros por minuto, mas há um vazamento no fundo que perde 20 litros por minuto durante todo o tempo. Até a caixa ficar completamente cheia, a quantidade de água que saiu da torneira foi de",
+   "alternativas": [
+    "1.800 L.",
+    "2.000 L.",
+    "3.000 L.",
+    "5.000 L.",
+    "7.000 L."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Volume: 2 × 1,5 × 1 = 3 m³ = <b>3.000 L</b>.</li><li>Vazão efetiva (entra menos sai): 50 − 20 = <b>30 L/min</b>.</li><li>Tempo para encher: 3.000 ÷ 30 = <b>100 min</b>.</li><li>A pergunta é quanto saiu da torneira nesse tempo: 50 × 100 = <b>5.000 L</b> (confira: 5.000 − 2.000 perdidos = 3.000 L na caixa).</li><li>Distratores: 3.000 L é a capacidade (ignora o vazamento); 2.000 L é o que vazou (20 × 100); 7.000 L soma as vazões (70 × 100); 1.800 L inverte a proporção (3.000 × 30 ÷ 50).</li></ol>"
+  },
+  {
+   "id": "m13-q22",
+   "sub": "regra de três composta + área (pintura de muro)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma equipe de 3 pintores, trabalhando 8 horas por dia, pintou 240 m² de muro em 2 dias. A prefeitura precisa pintar, dos dois lados, um muro de 120 m de comprimento e 2,5 m de altura. Mantido o mesmo rendimento por pintor por hora, uma equipe de 5 pintores, trabalhando 6 horas por dia, concluirá esse serviço em",
+   "alternativas": [
+    "2 dias.",
+    "2,5 dias.",
+    "4 dias.",
+    "5 dias.",
+    "8 dias."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Rendimento unitário: 3 × 8 × 2 = 48 pintor-horas para 240 m² → 240 ÷ 48 = <b>5 m² por pintor-hora</b>.</li><li>Área a pintar: 120 × 2,5 = 300 m² por lado; dos dois lados, <b>600 m²</b>.</li><li>Pintor-horas necessárias: 600 ÷ 5 = <b>120</b>.</li><li>Nova equipe por dia: 5 × 6 = 30 pintor-horas.</li><li>Dias: 120 ÷ 30 = <b>4 dias</b>.</li><li>Distratores: 2 dias considera só um lado do muro; 5 dias usa a equipe antiga (3 × 8 = 24 pintor-horas por dia); 2,5 dias junta os dois erros (um lado e equipe antiga); 8 dias dobra a área duas vezes.</li></ol>"
+  },
+  {
+   "id": "m13-q23",
+   "sub": "geometria (volume) + porcentagem + custo",
+   "dif": 1,
+   "calc": "papel",
+   "enunciado": "Uma laje maciça retangular de 10 m por 6 m, com 12 cm de espessura, será concretada. O engenheiro encomenda o volume da laje acrescido de 5% para perdas. Se o metro cúbico do concreto usinado custa R$ 500,00, o valor da encomenda será",
+   "alternativas": [
+    "R$ 3.420,00.",
+    "R$ 3.600,00.",
+    "R$ 3.960,00.",
+    "R$ 37.800,00.",
+    "R$ 3.780,00."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Converta a espessura para metros: 12 cm = <b>0,12 m</b>.</li><li>Volume: 10 × 6 × 0,12 = <b>7,2 m³</b>.</li><li>Com 5% de perdas: 7,2 × 1,05 = <b>7,56 m³</b>.</li><li>Valor: 7,56 × 500 = <b>R$ 3.780,00</b>.</li><li>Distratores: R$ 3.600,00 esquece as perdas; R$ 3.420,00 subtrai 5% em vez de somar; R$ 3.960,00 usa 10% de perdas; R$ 37.800,00 vem de usar 1,2 m em vez de 0,12 m na conversão de centímetros.</li></ol>"
+  },
+  {
+   "id": "m13-q24",
+   "sub": "sistema de dois tipos + pergunta deslocada",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Para uma reforma, a prefeitura comprou 40 sacos, entre cimento e cal, e pagou R$ 1.190,00 no total. Cada saco de cimento custou R$ 35,00 e cada saco de cal, R$ 20,00. O valor gasto somente com os sacos de cal foi",
+   "alternativas": [
+    "R$ 280,00.",
+    "R$ 400,00.",
+    "R$ 490,00.",
+    "R$ 520,00.",
+    "R$ 910,00."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Chame de c os sacos de cimento; os de cal são 40 − c.</li><li>Equação do valor: 35c + 20(40 − c) = 1.190.</li><li>35c + 800 − 20c = 1.190 → 15c = 390 → <b>c = 26</b> sacos de cimento e <b>14</b> de cal.</li><li>Gasto com cal: 14 × 20 = <b>R$ 280,00</b> (confira: 26 × 35 = 910; 910 + 280 = 1.190).</li><li>Distratores: R$ 910,00 é o gasto com cimento (respondeu a outra grandeza); R$ 490,00 = 14 × 35 e R$ 520,00 = 26 × 20 trocam os preços; R$ 400,00 = 20 × 20 supõe metade dos sacos de cada tipo, sem resolver a equação.</li></ol>"
+  },
+  {
+   "id": "m13-q25",
+   "sub": "divisão proporcional + sistema (soma e diferença)",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Uma gratificação de R$ 18.000,00 foi dividida entre duas equipes de fiscalização, em partes diretamente proporcionais ao número de integrantes de cada uma. A equipe A tem 4 integrantes a mais que a equipe B e, por isso, recebeu R$ 3.600,00 a mais que ela. O valor recebido pela equipe A foi",
+   "alternativas": [
+    "R$ 900,00.",
+    "R$ 7.200,00.",
+    "R$ 9.000,00.",
+    "R$ 10.800,00.",
+    "R$ 12.600,00."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Na divisão proporcional, cada integrante vale a mesma quantia p.</li><li>Os 4 integrantes a mais explicam os R$ 3.600 a mais: 4p = 3.600 → <b>p = R$ 900</b>.</li><li>Total de integrantes: 18.000 ÷ 900 = 20. Como A = B + 4: 2B + 4 = 20 → B = 8 e A = 12.</li><li>Equipe A: 12 × 900 = <b>R$ 10.800,00</b>.</li><li>Atalho de soma e diferença: maior = (18.000 + 3.600) ÷ 2 = 10.800.</li><li>Distratores: R$ 7.200,00 é a parte de B; R$ 900,00 é o valor por integrante (intermediário); R$ 9.000,00 é a metade, ignorando a diferença; R$ 12.600,00 soma a diferença inteira à metade (esqueceu de dividir a diferença por 2).</li></ol>"
+  },
+  {
+   "id": "m13-q26",
+   "sub": "geometria (área) + porcentagem sobre a base certa",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um terreno retangular de 12 m por 30 m tem uma casa com projeção retangular de 8 m por 15 m e mais 60 m² de piso cimentado; o restante é jardim (área permeável). Suponha que a prefeitura exija que pelo menos 30% da área do terreno permaneça permeável. A maior área de jardim que ainda pode ser construída ou pavimentada, respeitando essa exigência, é",
+   "alternativas": [
+    "54 m².",
+    "72 m².",
+    "108 m².",
+    "126 m².",
+    "180 m²."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Área do terreno: 12 × 30 = <b>360 m²</b>.</li><li>Área já ocupada: casa 8 × 15 = 120 m² mais 60 m² de piso = 180 m². Jardim atual: 360 − 180 = <b>180 m²</b>.</li><li>Mínimo permeável: 30% de 360 (a base é o terreno) = <b>108 m²</b>.</li><li>Pode ainda ser ocupado: 180 − 108 = <b>72 m²</b>.</li><li>Distratores: 108 m² é a área permeável mínima (intermediária); 180 m² é o jardim atual; 54 m² aplica 30% sobre o jardim (base errada) e 126 m² = 180 − 54 continua com essa base errada.</li></ol>"
+  },
+  {
+   "id": "m13-q27",
+   "sub": "regra de três + conversão de tempo (h e min) + custo",
+   "dif": 1,
+   "calc": "papel",
+   "enunciado": "Uma retroescavadeira da prefeitura consome 12 litros de óleo diesel por hora de trabalho. Em certo mês, ela trabalhou 7 h 30 min por dia, durante 22 dias. Se o litro do diesel custou R$ 6,00, o gasto com combustível dessa máquina no mês foi",
+   "alternativas": [
+    "R$ 11.880,00.",
+    "R$ 1.980,00.",
+    "R$ 11.088,00.",
+    "R$ 11.563,20.",
+    "R$ 12.672,00."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Converta o tempo: 7 h 30 min = <b>7,5 h</b> (30 min é meia hora, não 0,3 h).</li><li>Consumo por dia: 12 × 7,5 = <b>90 L</b>.</li><li>Consumo no mês: 90 × 22 = <b>1.980 L</b>.</li><li>Gasto: 1.980 × 6 = <b>R$ 11.880,00</b>.</li><li>Distratores: R$ 11.563,20 usa 7,3 h (leu 30 min como 0,30 h); R$ 11.088,00 ignora os 30 min (7 h); R$ 12.672,00 arredonda para 8 h; R$ 1.980,00 responde o número de litros como se fosse o valor em reais (grandeza intermediária).</li></ol>"
+  },
+  {
+   "id": "m13-q28",
+   "sub": "trabalho conjunto + saída de uma equipe",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "A equipe A, sozinha, pavimenta uma rua em 12 dias; a equipe B, sozinha, pavimenta a mesma rua em 6 dias. As duas começaram juntas, mas, ao fim do 2º dia, a equipe A foi deslocada para outra obra e a equipe B terminou o serviço sozinha, no mesmo ritmo. Contado desde o início, o serviço foi concluído em",
+   "alternativas": [
+    "3 dias.",
+    "4 dias.",
+    "5 dias.",
+    "6 dias.",
+    "8 dias."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Por dia: A faz <b>1/12</b> da rua e B faz <b>1/6 = 2/12</b>.</li><li>Juntas: 1/12 + 2/12 = 3/12 = <b>1/4</b> por dia. Em 2 dias: 2/4 = <b>1/2</b> da rua.</li><li>Falta 1/2. B sozinha: (1/2) ÷ (1/6) = <b>3 dias</b>.</li><li>Total: 2 + 3 = <b>5 dias</b>.</li><li>Distratores: 3 dias é só o trecho de B (grandeza intermediária); 4 dias é o tempo das duas juntas do começo ao fim; 6 dias é o tempo de B sozinha; 8 dias soma 2 dias ao tempo de B para a rua inteira (esqueceu o que já tinha sido feito).</li></ol>"
+  },
+  {
+   "id": "m13-q29",
+   "sub": "testar as alternativas (equipe e diárias)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma equipe de 18 pessoas é formada por pedreiros e serventes. A diária de cada pedreiro é R$ 200,00 e a de cada servente é R$ 120,00. Se a folha diária da equipe é R$ 2.960,00, o número de pedreiros é",
+   "alternativas": [
+    "6",
+    "8",
+    "10",
+    "12",
+    "14"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se o número de <b>pedreiros</b>. O caminho mais curto é testar as alternativas: para cada valor, serventes = 18 − pedreiros.</li><li>Teste 10: 10 × 200 = 2.000 e 8 × 120 = 960. Soma: 2.000 + 960 = 2.960. Bate com a folha.</li><li>Confira que os vizinhos não servem: 8 pedreiros dão 1.600 + 10 × 120 = 2.800; 12 pedreiros dão 2.400 + 6 × 120 = 3.120.</li><li>Pela equação (mesmo resultado): 200p + 120(18 − p) = 2.960 → 80p + 2.160 = 2.960 → 80p = 800 → p = 10.</li><li>Erro típico: marcar 8, que é o número de <b>serventes</b> (grandeza trocada). O valor 14 sai de dividir 2.960 por 200 (14,8) e desprezar a parte decimal, como se todos fossem pedreiros.</li></ol>"
+  },
+  {
+   "id": "m13-q30",
+   "sub": "de trás para a frente (metade mais tanto)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Pela manhã, o almoxarife de uma obra entregou metade dos sacos de cimento do estoque e mais 4 sacos. À tarde, entregou metade dos sacos que restavam e mais 2 sacos, e sobraram 10 sacos no estoque. No início do dia, o estoque tinha",
+   "alternativas": [
+    "24 sacos",
+    "40 sacos",
+    "48 sacos",
+    "56 sacos",
+    "64 sacos"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Conhece-se o final (10 sacos); trabalhe de trás para a frente, desfazendo cada operação com a inversa e na ordem inversa: primeiro devolva o \"mais tanto\", depois dobre.</li><li>Tarde, desfeita: 10 + 2 = 12, que era a metade do que havia → 12 × 2 = 24 sacos antes da tarde.</li><li>Manhã, desfeita: 24 + 4 = 28, que era a metade do estoque → 28 × 2 = 56 sacos.</li><li>Conferência de frente para trás: 56 ÷ 2 + 4 = 32 entregues, restam 24; 24 ÷ 2 + 2 = 14 entregues, restam 10. Confere.</li><li>Distratores: 48 vem de dobrar antes de devolver os sacos extras (10 × 2 + 2 = 22; 22 × 2 + 4 = 48); 40 vem de ignorar os sacos extras (10 × 2 × 2); 24 é o estoque antes da tarde, grandeza intermediária.</li></ol>"
+  },
+  {
+   "id": "m13-q31",
+   "sub": "atribuir valor 100 (orçamento com pesos)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No orçamento de uma reforma, a mão de obra representa 40% do total e o material, os outros 60%. A mão de obra ficou 10% mais cara e o material ficou 5% mais barato. Em relação ao orçamento original, o novo total teve",
+   "alternativas": [
+    "aumento de 1%",
+    "aumento de 2,5%",
+    "aumento de 4%",
+    "aumento de 5%",
+    "aumento de 7%"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Só há porcentagens: atribua R$ 100 ao orçamento original. Mão de obra = 40; material = 60.</li><li>Mão de obra com aumento de 10%: 40 + 4 = 44.</li><li>Material com redução de 5%: 5% de 60 = 3 → 60 − 3 = 57.</li><li>Novo total: 44 + 57 = 101. Como partiu de 100, a variação é +1%.</li><li>Distratores: 5% é fazer 10% − 5% sem considerar os pesos; 2,5% é a média simples desses dois percentuais; 4% troca os pesos (10% sobre 60 e −5% sobre 40); 7% soma as duas parcelas como se ambas fossem aumento (4 + 3).</li></ol>"
+  },
+  {
+   "id": "m13-q32",
+   "sub": "testar as alternativas (terreno: perímetro e área)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um terreno retangular da prefeitura tem perímetro de 46 m e área de 120 m². A medida do menor lado desse terreno é",
+   "alternativas": [
+    "6 m",
+    "8 m",
+    "10 m",
+    "12 m",
+    "15 m"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Perímetro 46 m → os dois lados diferentes somam 46 ÷ 2 = 23 m. Pede-se o <b>menor</b> lado.</li><li>Em vez de montar uma equação do 2º grau, teste as alternativas: o outro lado é 23 menos o valor testado, e o produto deve dar 120.</li><li>Teste 8: o outro lado é 15, e 8 × 15 = 120. Serve. Os demais: 6 × 17 = 102; 10 × 13 = 130; 12 × 11 = 132.</li><li>O retângulo é 8 m × 15 m, logo o menor lado é 8 m.</li><li>Pegadinha: 15 m também aparece no teste (15 × 8 = 120), mas é o <b>maior</b> lado. Releia a pergunta final antes de marcar.</li></ol>"
+  },
+  {
+   "id": "m13-q33",
+   "sub": "de trás para a frente (frações do que restou)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um servidor recebeu seu salário e gastou 1/4 dele com aluguel. Do que restou, gastou 2/5 no mercado. Depois, pagou R$ 300,00 de transporte e ainda ficou com R$ 1.050,00. O salário desse servidor era de",
+   "alternativas": [
+    "R$ 1.800,00",
+    "R$ 2.250,00",
+    "R$ 3.000,00",
+    "R$ 3.375,00",
+    "R$ 4.500,00"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Conhece-se o que sobrou no fim; trabalhe de trás para a frente, desfazendo cada gasto.</li><li>Desfaça o transporte: 1.050 + 300 = 1.350 reais, que é o que sobrou depois do mercado.</li><li>Quem gasta 2/5 fica com 3/5. Então 1.350 = 3/5 do que havia antes do mercado → 1.350 ÷ 3 × 5 = 2.250 reais.</li><li>Quem gasta 1/4 com aluguel fica com 3/4. Então 2.250 = 3/4 do salário → 2.250 ÷ 3 × 4 = 3.000 reais.</li><li>Conferência: 1/4 de 3.000 = 750, sobram 2.250; 2/5 de 2.250 = 900, sobram 1.350; menos 300, sobram 1.050.</li><li>Distratores: 2.250 é o valor intermediário; 1.800 pula a etapa do mercado (1.350 ÷ 3/4); 3.375 e 4.500 vêm de dividir pela fração gasta (2/5) em vez da que sobra (3/5).</li></ol>"
+  },
+  {
+   "id": "m13-q34",
+   "sub": "lógica: Venn com 2 conjuntos (nenhum)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em uma pesquisa com 80 servidores de uma prefeitura, 45 disseram usar ônibus para ir ao trabalho, 30 disseram usar bicicleta e 12 disseram usar os dois meios. O número de servidores que não usam nenhum desses dois meios é",
+   "alternativas": [
+    "5",
+    "17",
+    "29",
+    "51",
+    "63"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se quem fica <b>fora</b> dos dois conjuntos. Primeiro calcule quem usa pelo menos um (a união).</li><li>União = ônibus + bicicleta − os dois: 45 + 30 − 12 = 63, porque os 12 foram contados duas vezes.</li><li>Nenhum = total − união: 80 − 63 = 17.</li><li>Pelo diagrama: só ônibus = 45 − 12 = 33; só bicicleta = 30 − 12 = 18; ambos = 12; soma 63; fora = 17.</li><li>Distratores: 5 é 80 − 45 − 30, esquecendo que a interseção foi contada duas vezes; 63 é a união; 51 é quem usa apenas um meio (33 + 18); 29 vem de descontar a interseção a mais.</li></ol>"
+  },
+  {
+   "id": "m13-q35",
+   "sub": "lógica: Venn com 2 conjuntos (apenas um)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Dos 60 operários de uma obra, 38 têm curso de trabalho em altura, 27 têm curso de eletricidade e 9 não têm nenhum dos dois cursos. O número de operários que têm apenas um dos dois cursos é",
+   "alternativas": [
+    "13",
+    "14",
+    "24",
+    "37",
+    "51"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Quem tem pelo menos um curso: 60 − 9 = 51.</li><li>Interseção (os dois cursos): 38 + 27 − 51 = 14. A soma 65 passa de 51 justamente pelos 14 contados duas vezes.</li><li>Apenas altura: 38 − 14 = 24. Apenas eletricidade: 27 − 14 = 13.</li><li>Apenas um curso: 24 + 13 = 37. Atalho: pelo menos um − os dois = 51 − 14 = 37.</li><li>Distratores: 51 é \"pelo menos um\"; 14 é quem tem os dois; 24 e 13 são só um dos lados do diagrama. Releia: \"apenas um\" soma as duas regiões exclusivas.</li></ol>"
+  },
+  {
+   "id": "m13-q36",
+   "sub": "lógica: Venn com 3 conjuntos (apenas um)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Em uma pesquisa com 100 moradores sobre três serviços municipais, 53 disseram usar o posto de saúde, 37 a biblioteca e 32 o ginásio. Usam posto e biblioteca 15 moradores; posto e ginásio, 13; biblioteca e ginásio, 12; e 5 usam os três serviços. O número de moradores que usam apenas um desses serviços é",
+   "alternativas": [
+    "13",
+    "25",
+    "42",
+    "87",
+    "57"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Preencha o diagrama do centro para fora. Centro (os três): 5.</li><li>Só dois serviços (tire o centro de cada interseção): posto e biblioteca 15 − 5 = 10; posto e ginásio 13 − 5 = 8; biblioteca e ginásio 12 − 5 = 7.</li><li>Apenas posto: 53 − 10 − 8 − 5 = 30. Apenas biblioteca: 37 − 10 − 7 − 5 = 15. Apenas ginásio: 32 − 8 − 7 − 5 = 12.</li><li>Apenas um serviço: 30 + 15 + 12 = 57.</li><li>Conferência: 57 + (10 + 8 + 7) + 5 = 87 usam pelo menos um; 100 − 87 = 13 não usam nenhum.</li><li>Distratores: 42 sai de subtrair as interseções sem devolver o centro (53 − 15 − 13 = 25 para o posto, e assim por diante); 87 é \"pelo menos um\"; 13 é \"nenhum\"; 25 é \"exatamente dois\".</li></ol>"
+  },
+  {
+   "id": "m13-q37",
+   "sub": "lógica: Venn com porcentagens (os dois)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em um condomínio, 70% das famílias têm carro, 50% têm moto e 10% não têm nem carro nem moto. A porcentagem de famílias que têm carro e moto é",
+   "alternativas": [
+    "10%",
+    "20%",
+    "30%",
+    "40%",
+    "60%"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pense em 100 famílias. Têm pelo menos um veículo: 100 − 10 = 90.</li><li>Carro + moto = 70 + 50 = 120, que passa de 90. O excesso é quem foi contado duas vezes.</li><li>Os dois: 120 − 90 = 30, ou seja, 30%.</li><li>Conferência: só carro 70 − 30 = 40; só moto 50 − 30 = 20; ambos 30; nenhum 10. Soma: 100.</li><li>Distratores: 20% vem de 70 + 50 − 100, esquecendo os 10% que não têm nada; 40% é quem tem só carro; 60% é quem tem apenas um veículo (40 + 20).</li></ol>"
+  },
+  {
+   "id": "m13-q38",
+   "sub": "lógica: no mínimo na interseção",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Em uma equipe de 40 técnicos, 25 sabem operar a estação total e 18 sabem operar o drone de mapeamento. O número mínimo de técnicos que sabem operar os dois equipamentos é",
+   "alternativas": [
+    "0",
+    "3",
+    "7",
+    "15",
+    "18"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>A interseção é a menor possível quando o maior número de técnicos sabe pelo menos um equipamento, isto é, quando ninguém fica de fora: a união vale no máximo 40.</li><li>Como 25 + 18 = 43 e só cabem 40 pessoas, pelo menos 43 − 40 = 3 foram contadas duas vezes.</li><li>Logo, no mínimo 3 técnicos operam os dois. Exemplo possível: 22 só estação, 15 só drone, 3 os dois (22 + 15 + 3 = 40).</li><li>Distratores: 18 é o <b>máximo</b> (todos os do drone também na estação); 0 ignora que a soma passa do total; 7 é 25 − 18; 15 é 40 − 25.</li></ol>"
+  },
+  {
+   "id": "m13-q39",
+   "sub": "lógica: no mínimo para garantir (pior caso)",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Em um armário escuro há 10 capacetes brancos, 8 amarelos e 6 azuis. Retirando os capacetes sem ver a cor, o número mínimo de retiradas para garantir pelo menos 2 capacetes azuis é",
+   "alternativas": [
+    "4",
+    "7",
+    "19",
+    "20",
+    "24"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>\"Garantir\" pede o <b>pior caso</b>: imagine o maior azar possível antes de conseguir os 2 azuis.</li><li>No pior caso, saem primeiro todos os que não são azuis: 10 brancos + 8 amarelos = 18 retiradas.</li><li>Depois vem 1 azul (19 retiradas) e só então o 2º azul: 18 + 2 = 20 retiradas.</li><li>Com 19 retiradas não há garantia: podem ser 10 brancos, 8 amarelos e só 1 azul.</li><li>Distratores: 4 garante 2 da <b>mesma cor</b> (3 cores + 1); 7 garante 3 da mesma cor (3 × 2 + 1); 19 esquece que são 2 azuis; 24 é o total do armário.</li></ol>"
+  },
+  {
+   "id": "m13-q40",
+   "sub": "lógica: sequência cíclica (resto da divisão)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na decoração de uma praça, as bandeirinhas foram penduradas sempre na mesma ordem de cores, que se repete: vermelho, amarelo, verde, azul e branco. A 87ª bandeirinha da fila é",
+   "alternativas": [
+    "branco",
+    "azul",
+    "verde",
+    "amarelo",
+    "vermelho"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>O padrão tem 5 cores, então se repete a cada 5 bandeirinhas (ciclo de 5).</li><li>Divida a posição pelo tamanho do ciclo: 87 ÷ 5 = 17, resto 2 (17 × 5 = 85).</li><li>Depois de 17 ciclos completos (85 bandeirinhas, a 85ª é branca), a contagem recomeça: 86ª vermelho, 87ª amarelo.</li><li>Regra: o resto indica a posição dentro do ciclo; resto 2 → 2ª cor, amarelo. Se o resto fosse 0, seria a última cor (branco).</li><li>Distratores: branco é a cor da 85ª (resposta do último ciclo completo); verde vem de contar as posições a partir de zero (vermelho = 0, amarelo = 1, verde = 2); vermelho é a cor da 86ª, uma posição antes.</li></ol>"
+  },
+  {
+   "id": "m13-q41",
+   "sub": "lógica: dia da semana (resto por 7)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Hoje é segunda-feira. O prazo de uma obra termina exatamente daqui a 200 dias. Esse prazo termina em uma",
+   "alternativas": [
+    "segunda-feira",
+    "quinta-feira",
+    "sábado",
+    "domingo",
+    "sexta-feira"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Os dias da semana formam um ciclo de 7: a cada 7 dias volta a ser segunda-feira.</li><li>Divida 200 por 7: 7 × 28 = 196, resto 4.</li><li>Depois de 196 dias é de novo segunda-feira; faltam 4 dias: terça, quarta, quinta, sexta.</li><li>Logo, daqui a 200 dias será sexta-feira.</li><li>Distratores: quinta-feira vem de contar a própria segunda como o 1º dia (avança só 3); sábado vem de errar o resto para 5; segunda-feira supõe que 200 é múltiplo de 7.</li></ol>"
+  },
+  {
+   "id": "m13-q42",
+   "sub": "lógica: padrão de figuras (posição n)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Com palitos, monta-se uma fila de quadrados lado a lado, em que quadrados vizinhos dividem um palito. A figura com 1 quadrado usa 4 palitos; com 2 quadrados, 7 palitos; com 3 quadrados, 10 palitos. A figura com 25 quadrados usa",
+   "alternativas": [
+    "76 palitos",
+    "73 palitos",
+    "75 palitos",
+    "79 palitos",
+    "100 palitos"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Observe o padrão: 4, 7, 10… Cada quadrado novo acrescenta 3 palitos, porque aproveita um lado do vizinho.</li><li>É uma sequência que cresce de 3 em 3 a partir de 4: termo n = 4 + (n − 1) × 3.</li><li>Para n = 25: 4 + 24 × 3 = 4 + 72 = 76 palitos.</li><li>Conferência pela forma: 25 quadrados têm 26 palitos verticais e 25 + 25 = 50 horizontais; 26 + 50 = 76.</li><li>Distratores: 100 é 25 × 4, ignorando os palitos divididos; 75 é 25 × 3, esquecendo o palito inicial; 79 usa 25 em vez de 24 aumentos (4 + 25 × 3); 73 usa 23 aumentos em vez de 24 (4 + 23 × 3), o erro de ±1 na posição.</li></ol>"
+  },
+  {
+   "id": "m13-q43",
+   "sub": "lógica: contagem de algarismos",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Para numerar as páginas de um relatório técnico, de 1 a 120, quantos algarismos são escritos ao todo?",
+   "alternativas": [
+    "231",
+    "240",
+    "249",
+    "252",
+    "360"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Separe por quantidade de algarismos.</li><li>De 1 a 9: 9 números × 1 = <b>9</b>.</li><li>De 10 a 99: 90 números × 2 = <b>180</b>.</li><li>De 100 a 120: 120 − 100 + 1 = 21 números × 3 = <b>63</b>.</li><li>Total: 9 + 180 + 63 = <b>252</b>.</li><li>Distratores: 249 conta 100 a 120 como 20 números (esquece o +1); 231 trata as páginas de 100 a 120 como se tivessem 2 algarismos; 240 é 120 × 2; 360 é 120 × 3.</li></ol>"
+  }
+ ],
+ "mapa": {
+  "centro": "Situações-problema e raciocínio lógico",
+  "ramos": [
+   {
+    "titulo": "Modelar e responder o pedido",
+    "itens": [
+     "4 passos: pergunta, dados, equação, conferir",
+     "Pergunta final quase nunca é o x",
+     "Distrator = valor intermediário da conta"
+    ]
+   },
+   {
+    "titulo": "Fração do resto e de trás para a frente",
+    "itens": [
+     "Multiplique o que fica: 2/3 × 3/5 = 2/5",
+     "Nunca 1 − a − b",
+     "Volta: metade → dobro; − 200 → + 200"
+    ]
+   },
+   {
+    "titulo": "Sem calculadora",
+    "itens": [
+     "Teste a alternativa do meio",
+     "Só porcentagens: use valor 100",
+     "+10% e depois −10%: cai 1%",
+     "Alternativas vizinhas: faça a conta inteira"
+    ]
+   },
+   {
+    "titulo": "Trabalho conjunto e ciclos",
+    "itens": [
+     "Some velocidades: (a × b) ÷ (a + b)",
+     "Torneiras de 4 h e 12 h: 3 h; ralo subtrai",
+     "Juntos de novo: MMC + horário inicial"
+    ]
+   },
+   {
+    "titulo": "Idades e partes proporcionais",
+    "itens": [
+     "A diferença de idade nunca muda",
+     "Dando k ficam iguais: a diferença era 2k",
+     "Uma parte = total ÷ soma das partes"
+    ]
+   },
+   {
+    "titulo": "Extra de lógica",
+    "itens": [
+     "Venn do centro para fora",
+     "Pelo menos um = A + B − os dois",
+     "Ciclo de k: resto de n ÷ k (resto 0 = último)",
+     "Garantir: pior caso + 1"
+    ]
+   }
+  ]
+ }
+}

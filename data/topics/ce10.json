@@ -1575,6 +1575,166 @@
    "correta": 4,
    "explicacao": "A carga vertical segue o caminho laje → viga → pilar → fundação; a área de influência estima a parcela do pavimento que descarrega no pilar.<br>1) Peso próprio da laje: 25 kN/m³ × 0,12 m = 3,0 kN/m².<br>2) Carga por metro quadrado: 3,0 + 1,0 (revestimento) + 1,5 (variável) = 5,5 kN/m².<br>3) Área de influência: 4 × 5 = 20 m² → 5,5 × 20 = 110 kN por pavimento.<br>4) Quatro pavimentos: 4 × 110 = 440 kN.<br>Distratores: 110 kN considera um só pavimento; 320 kN esquece a carga variável (4,0 × 80); 360 kN esquece o revestimento (4,5 × 80); 550 kN conta 5 pavimentos. Os valores 25 kN/m³ (massa específica de 2.500 kg/m³ do concreto armado) e 1,5 kN/m² (carga variável mínima em dormitórios, salas, cozinhas e sanitários residenciais) são de norma.",
    "fonte": "NBR 6118:2023, item 8.2.2 (concreto armado, 2.500 kg/m³); NBR 6120:2019 (carga variável de 1,5 kN/m² em edifícios residenciais)"
+  },
+  {
+   "id": "ce10-q49",
+   "sub": "viga com balanço",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma viga de concreto de uma passarela municipal tem 12 m de comprimento: vão de 8 m entre o apoio A (extremidade esquerda) e o apoio B, e balanço de 4 m à direita de B. Ela recebe carga uniforme de 4 kN/m em todo o comprimento. Desprezando o peso próprio, o momento fletor máximo que traciona as fibras inferiores, no vão AB, vale",
+   "alternativas": [
+    "32 kN·m",
+    "16 kN·m",
+    "18 kN·m",
+    "36 kN·m",
+    "48 kN·m"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se o momento positivo máximo no vão (traciona embaixo). Dados: vão 8 m, balanço 4 m, q = 4 kN/m em 12 m.</li><li>Carga total: 4 × 12 = 48 kN, aplicada no meio da viga, a 6 m de A (2 m à direita de B).</li><li>Momentos em B: R<sub>A</sub> × 8 = 48 × 2 = 96 → R<sub>A</sub> = 12 kN.</li><li>O máximo fica onde V = 0: x = R<sub>A</sub> ÷ q = 12 ÷ 4 = 3 m de A, dentro do vão.</li><li>M máx = R<sub>A</sub>² ÷ (2·q) = 144 ÷ 8 = 18 kN·m.</li><li>Conferência: 12 × 3 − 4 × 3²/2 = 36 − 18 = 18 kN·m. Sobre B, o balanço dá q·a²/2 = 32 kN·m, que traciona em cima.</li></ol><p><b>Erro típico:</b> 32 kN·m é o momento sobre o apoio (fibras superiores) ou q·L²/8 do vão isolado; 16 kN·m é o momento no meio do vão, que não é o máximo; 36 kN·m esquece o ÷2 em R<sub>A</sub>²/(2q); 48 kN·m faz R<sub>A</sub> × 4 sem descontar a carga.</p>"
+  },
+  {
+   "id": "ce10-q50",
+   "sub": "carga distribuída com carga concentrada",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Uma viga biapoiada de 8 m de vão, com apoios A (esquerda) e B (direita), recebe carga uniforme de 10 kN/m apenas nos 4 m junto ao apoio A e uma carga concentrada de 20 kN a 6 m de A. A reação vertical no apoio A é",
+   "alternativas": [
+    "25 kN",
+    "30 kN",
+    "45 kN",
+    "35 kN",
+    "12,5 kN"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se R<sub>A</sub>. Dados: vão 8 m; 10 kN/m de x = 0 a x = 4 m; 20 kN em x = 6 m.</li><li>Troque a carga distribuída pela resultante: 10 × 4 = 40 kN, no meio do trecho, em x = 2 m (6 m de B).</li><li>Momentos em B (anti-horário positivo): R<sub>A</sub> × 8 = 40 × 6 + 20 × 2.</li><li>Conta: 240 + 40 = 280 → R<sub>A</sub> = 280 ÷ 8 = 35 kN.</li><li>Conferência: R<sub>B</sub> = 60 − 35 = 25 kN. A fica com mais carga porque a distribuída está do lado de A.</li></ol><p><b>Erro típico:</b> 25 kN é R<sub>B</sub> (inverteu os braços); 30 kN divide a carga total por 2, como se fosse simétrica; 45 kN põe a resultante da distribuída sobre o próprio apoio A (braço 8 m); 12,5 kN usa 10 kN como força, sem multiplicar pelos 4 m.</p>"
+  },
+  {
+   "id": "ce10-q51",
+   "sub": "treliça pelo método dos nós",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Uma treliça plana biapoiada, de 9 m de vão, recebe cargas verticais de 24 kN, para baixo, nos nós do banzo inferior situados a 3 m e a 6 m do apoio esquerdo. No nó do apoio esquerdo concorrem só duas barras: o banzo inferior, horizontal, e uma diagonal que sobe até um nó 3 m adiante e 4 m acima. A força na diagonal é",
+   "alternativas": [
+    "30 kN, tração",
+    "24 kN, compressão",
+    "40 kN, compressão",
+    "30 kN, compressão",
+    "18 kN, compressão"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se a força normal na diagonal do apoio. Geometria: 3 m na horizontal e 4 m na vertical → diagonal de 5 m (triângulo 3-4-5).</li><li>Reação: momentos no apoio direito → R × 9 = 24 × 6 + 24 × 3 = 216 → R = 24 kN, para cima.</li><li>Nó do apoio, ΣFy = 0: só a diagonal tem componente vertical; ela tem de equilibrar 24 kN e, portanto, empurra o nó para baixo.</li><li>Força na diagonal: N = 24 × <span class=\"frac\"><span>5</span><span>4</span></span> = 30 kN. Empurra o nó → compressão.</li><li>Conferência: componente horizontal 30 × 3/5 = 18 kN, equilibrada pelo banzo inferior tracionado com 18 kN.</li></ol><p><b>Erro típico:</b> 30 kN de tração acerta o módulo e erra o sentido; 24 kN responde só a componente vertical (a reação); 40 kN inverte a razão (24 × 5/3); 18 kN é a componente horizontal, que vai para o banzo.</p>"
+  },
+  {
+   "id": "ce10-q52",
+   "sub": "tensão normal na flexão",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "A viga de madeira de um quiosque de praça é biapoiada, com 5 m de vão, e recebe carga uniforme de 3,2 kN/m. A seção é retangular, com 15 cm de largura e 20 cm de altura, trabalhando em pé. Desprezando o peso próprio, a tensão normal máxima de flexão na viga é",
+   "alternativas": [
+    "1 MPa",
+    "10 MPa",
+    "20 MPa",
+    "0,1 MPa",
+    "80 MPa"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se σ máx = M ÷ W. Dados: L = 5 m, q = 3,2 kN/m, b = 15 cm, h = 20 cm.</li><li>Momento máximo da biapoiada com carga uniforme: M = q·L²/8 = 3,2 × 25 ÷ 8 = 10 kN·m = 1.000 kN·cm.</li><li>Módulo resistente: W = b·h²/6 = 15 × 400 ÷ 6 = 1.000 cm³.</li><li>Tensão: σ = 1.000 ÷ 1.000 = 1 kN/cm².</li><li>Conversão: 1 kN/cm² = 10 MPa. Resultado: 10 MPa, ordem de grandeza típica de madeira em serviço.</li></ol><p><b>Erro típico:</b> 1 MPa divide M pelo momento de inércia I = 10.000 cm⁴ em vez de W; 0,1 MPa não converte kN·m em kN·cm; 20 MPa usa P·L/4 com P = q·L; 80 MPa esquece o ÷8 de q·L²/8.</p>"
+  },
+  {
+   "id": "ce10-q53",
+   "sub": "flecha de viga em balanço",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um perfil metálico de 2 m, engastado num pilar, sustenta na ponta livre a carga de 6 kN de um letreiro de prédio público. Considere E = 200 GPa e momento de inércia de 4.000 cm⁴, e despreze o peso próprio. A flecha na ponta do balanço é",
+   "alternativas": [
+    "6 mm",
+    "0,2 mm",
+    "0,125 mm",
+    "20 mm",
+    "2 mm"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se a flecha de balanço com carga na ponta. Dados: P = 6 kN, L = 2 m, E = 200 GPa, I = 4.000 cm⁴.</li><li>Fórmula: f = P·L³ ÷ (3·E·I). Trabalhe em kN e cm: L = 200 cm, E = 200 GPa = 20.000 kN/cm².</li><li>Numerador: P·L³ = 6 × 8.000.000 = 48.000.000 kN·cm³.</li><li>Denominador: 3 × 20.000 × 4.000 = 240.000.000 kN·cm².</li><li>f = 48 ÷ 240 = 0,2 cm = 2 mm. Conferência: cerca de L/1000, valor pequeno, coerente com perfil rígido e carga leve.</li></ol><p><b>Erro típico:</b> 6 mm esquece o 3 do denominador; 0,125 mm usa P·L³/(48·E·I), da biapoiada; 0,2 mm lê 0,2 cm como milímetro; 20 mm converte 200 GPa em 2.000 kN/cm².</p>"
+  },
+  {
+   "id": "ce10-q54",
+   "sub": "cisalhamento na flexão",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Uma viga de madeira biapoiada, de 6 m de vão, numa cobertura de galpão municipal, recebe carga uniforme de 8 kN/m. A seção é retangular, com 12 cm de largura e 20 cm de altura. Desprezando o peso próprio, a tensão de cisalhamento máxima na viga é",
+   "alternativas": [
+    "1,5 MPa",
+    "1,0 MPa",
+    "3,0 MPa",
+    "0,15 MPa",
+    "1,33 MPa"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se τ máx = 1,5·V/A. Dados: L = 6 m, q = 8 kN/m, seção 12 cm × 20 cm.</li><li>Cortante máximo, nos apoios: V = q·L/2 = 8 × 6 ÷ 2 = 24 kN.</li><li>Área: A = 12 × 20 = 240 cm².</li><li>τ máx = 1,5 × 24 ÷ 240 = 0,15 kN/cm².</li><li>Conversão: 0,15 kN/cm² = 1,5 MPa. Ocorre na linha neutra, junto aos apoios.</li></ol><p><b>Erro típico:</b> 1,0 MPa usa V/A, a tensão média; 3,0 MPa usa a carga total (48 kN) como cortante; 0,15 MPa não converte kN/cm² em MPa; 1,33 MPa aplica o fator 4/3, que vale para seção circular.</p>"
+  },
+  {
+   "id": "ce10-q55",
+   "sub": "arco triarticulado atirantado",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "A cobertura de uma quadra escolar usa arcos triarticulados atirantados, com 12 m de vão, rótula no topo a 2 m acima do tirante e apoios no mesmo nível. Cada arco recebe 4 kN/m, por metro de projeção horizontal. Sendo a tensão admissível do tirante de aço 120 MPa, a área mínima da seção do tirante é",
+   "alternativas": [
+    "2 cm²",
+    "3 cm²",
+    "6 cm²",
+    "30 cm²",
+    "0,3 cm²"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se a área do tirante. A força nele é o empuxo H. Dados: L = 12 m, f = 2 m, q = 4 kN/m, σ adm = 120 MPa.</li><li>Empuxo com carga uniforme e rótula no meio: H = q·L² ÷ (8·f).</li><li>H = 4 × 144 ÷ 16 = 36 kN (tração no tirante).</li><li>Conversão: 120 MPa = 12 kN/cm².</li><li>Área: A = 36 ÷ 12 = 3 cm². Conferência: 3 × 12 = 36 kN.</li></ol><p><b>Erro típico:</b> 2 cm² usa a reação vertical q·L/2 = 24 kN no lugar do empuxo; 6 cm² esquece de dividir q·L²/8 = 72 kN·m pela flecha; 30 cm² e 0,3 cm² erram a conversão de MPa para kN/cm² (1,2 e 120 kN/cm²).</p>"
+  },
+  {
+   "id": "ce10-q56",
+   "sub": "viga engastada e apoiada (hiperestática)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma viga de concreto de 6 m, engastada numa extremidade e simplesmente apoiada na outra, recebe carga uniforme de 10 kN/m em todo o vão. A seção é retangular, com 20 cm de largura e 30 cm de altura. A tensão normal máxima de flexão na seção do engaste é",
+   "alternativas": [
+    "10 MPa",
+    "22,5 MPa",
+    "5 MPa",
+    "1,5 MPa",
+    "15 MPa"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se σ = M ÷ W no engaste. Dados: L = 6 m, q = 10 kN/m, b = 20 cm, h = 30 cm.</li><li>Fórmula tabelada da engastada-apoiada: momento no engaste = q·L²/8 (traciona as fibras superiores).</li><li>M = 10 × 36 ÷ 8 = 45 kN·m = 4.500 kN·cm.</li><li>W = b·h²/6 = 20 × 900 ÷ 6 = 3.000 cm³.</li><li>σ = 4.500 ÷ 3.000 = 1,5 kN/cm² = 15 MPa (tração em cima, compressão embaixo).</li></ol><p><b>Erro típico:</b> 10 MPa usa q·L²/12, da viga biengastada; 5 MPa usa q·L²/24, o meio do vão da biengastada; 22,5 MPa troca largura e altura no W; 1,5 MPa para em kN/cm² sem converter.</p>"
+  },
+  {
+   "id": "ce10-q57",
+   "sub": "tensão normal na flexão",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Numa vistoria de cobertura de escola, o fiscal encontrou caibros de madeira de seção 5 cm × 15 cm instalados deitados (lado de 5 cm na vertical), quando o projeto os previa em pé (lado de 15 cm na vertical). Para o mesmo momento fletor, a tensão normal máxima de flexão nos caibros deitados, em relação à prevista, fica multiplicada por",
+   "alternativas": [
+    "3",
+    "9",
+    "27",
+    "1",
+    "1/3"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se quantas vezes a tensão de flexão aumenta com o caibro deitado. Mesmo momento M; seção 5 cm × 15 cm.</li><li>Tensão máxima de flexão: σ = M ÷ W, com W = b·h²/6. A altura (lado vertical) entra ao quadrado; a largura entra uma vez só.</li><li>Em pé (b = 5, h = 15): W = 5 × 15² ÷ 6 = 1.125 ÷ 6 cm³.</li><li>Deitado (b = 15, h = 5): W = 15 × 5² ÷ 6 = 375 ÷ 6 cm³.</li><li>Razão entre os módulos: 1.125 ÷ 375 = 3 (é o mesmo que h ÷ b = 15 ÷ 5).</li><li>Como σ é inversamente proporcional a W, a tensão nos caibros deitados fica multiplicada por 3.</li></ol><p><b>Erro típico:</b> 9 é a razão entre os momentos de inércia (5 × 15³ ÷ 15 × 5³), que governa a flecha, não a tensão; 27 eleva a razão 15/5 ao cubo, esquecendo que a largura também troca; 1 acha que, sendo a mesma área, nada muda; 1/3 inverte a razão.</p>"
+  },
+  {
+   "id": "ce10-q58",
+   "sub": "efeito de temperatura: dilatação livre",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Ao conferir o projeto da cobertura de concreto de um mercado municipal, o fiscal verificou um trecho de laje de 30 m entre juntas. Considere α = 10⁻⁵/°C e variação de temperatura de 25 °C, com dilatação livre. A variação de comprimento desse trecho é",
+   "alternativas": [
+    "0,75 mm",
+    "75 mm",
+    "15 mm",
+    "7,5 mm",
+    "3,75 mm"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se a variação de comprimento ΔL do trecho com dilatação livre. Dados: L = 30 m, α = 10⁻⁵/°C, ΔT = 25 °C.</li><li>Fórmula: ΔL = α·ΔT·L. Com dilatação livre não surge tensão; σ = E·α·ΔT só aparece quando a dilatação é impedida.</li><li>Passe o comprimento para milímetros: L = 30 m = 30.000 mm.</li><li>α·ΔT = 10⁻⁵ × 25 = 0,00025 (ou seja, 0,25 mm por metro).</li><li>ΔL = 0,00025 × 30.000 = 7,5 mm. Conferência: 0,25 mm/m × 30 m = 7,5 mm.</li></ol><p><b>Erro típico:</b> 0,75 mm e 75 mm erram a conversão de metro para milímetro em uma casa; 15 mm dobra o resultado; 3,75 mm divide por 2, confundindo a variação total do trecho com o deslocamento de cada ponta.</p>"
   }
  ],
  "mapa": {

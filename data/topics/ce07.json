@@ -1168,6 +1168,176 @@
    "correta": 4,
    "explicacao": "Pela NBR 14081-1:2012: AC I é para revestimentos internos (exceto saunas, churrasqueiras e estufas); AC II serve para pisos e paredes internos e externos; AC III tem aderência superior às dos tipos I e II. Os sufixos indicam propriedades especiais: E = tempo em aberto estendido; D = deslizamento reduzido. O tempo em aberto normal é de 15 min para AC I e de 20 min para AC II e AC III. Como a fachada é externa, AC I não atende, e o sufixo E não muda isso: só dá mais tempo entre espalhar a argamassa e assentar a peça. O erro mais comum é ler o E como \"externo\", e a banca explora exatamente essa leitura. As opções sobre aderência e estufas também atribuem ao sufixo um sentido que ele não tem.",
    "fonte": "ABNT NBR 14081-1:2012"
+  },
+  {
+   "id": "ce07-q36",
+   "sub": "traço em volume para massa",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Uma central de argamassa vai pesar os materiais de um reboco cujo traço foi especificado em volume: 1:3:4 (cimento:cal:areia). As massas unitárias são: cimento, 1.200 kg/m³; cal, 600 kg/m³; areia seca, 1.500 kg/m³. Por saco de 50 kg de cimento, as massas de cal e de areia a pesar são, respectivamente,",
+   "alternativas": [
+    "150 kg e 200 kg",
+    "300 kg e 160 kg",
+    "75 kg e 250 kg",
+    "75 kg e 200 kg",
+    "150 kg e 250 kg"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede: massas de cal e de areia por saco de 50 kg. Dados: traço em volume 1:3:4; massas unitárias 1.200 (cimento), 600 (cal) e 1.500 (areia) kg/m³.</li><li>Montagem: massa = volume × massa unitária. No traço: número em massa = número em volume × (massa unitária do material ÷ a do cimento). É o caminho inverso da conversão massa → volume.</li><li>Cal: 3 × <span class=\"frac\"><span>600</span><span>1.200</span></span> = 3 × 0,5 = 1,5.</li><li>Areia: 4 × <span class=\"frac\"><span>1.500</span><span>1.200</span></span> = 4 × 1,25 = 5. Traço em massa: 1:1,5:5.</li><li>Por saco: cal = 1,5 × 50 = 75 kg; areia = 5 × 50 = 250 kg.</li><li>Conferência: a cal é mais leve que o cimento, e seu número caiu (3 → 1,5); a areia é mais pesada, e seu número subiu (4 → 5). Coerente.</li></ol><p><b>Erro típico:</b> 150 kg e 200 kg repete o traço em volume como se fosse massa; 300 kg e 160 kg divide pela razão, usando a receita da conversão massa → volume no sentido errado; 75 kg e 200 kg ou 150 kg e 250 kg convertem só um dos materiais.</p>",
+   "fonte": "Conversão de traço: massa = volume aparente × massa unitária (tecnologia das argamassas)"
+  },
+  {
+   "id": "ce07-q37",
+   "sub": "volume de areia com inchamento",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Uma calçada de 25 m de comprimento, 0,80 m de largura e 10 cm de espessura será executada em concreto de traço em massa 1:2:4:0,5 (cimento:areia:brita:água), com consumo de 350 kg de cimento por m³. A areia seca tem massa unitária de 1.400 kg/m³ e chega à obra úmida, com inchamento de 30%. Sem considerar perdas, o volume de areia úmida necessário para a calçada é de",
+   "alternativas": [
+    "1,30 m³",
+    "1,00 m³",
+    "0,65 m³",
+    "2,60 m³",
+    "1,40 m³"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede: volume de areia úmida para a calçada inteira. Dados: 25 m × 0,80 m × 10 cm; consumo 350 kg/m³; areia = 2 no traço; massa unitária seca 1.400 kg/m³; inchamento 30%.</li><li>Volume de concreto: 25 × 0,80 × 0,10 = 2,0 m³ (10 cm = 0,10 m).</li><li>Areia seca: 350 × 2 = 700 kg por m³. Para 2,0 m³: 700 × 2 = 1.400 kg.</li><li>Volume seco: 1.400 ÷ 1.400 = 1,00 m³ (massa ÷ massa unitária, que inclui os vazios).</li><li>Inchamento: 1,00 × (1 + 0,30) = 1,30 m³.</li><li>Conferência: o volume úmido é maior que o seco (1,30 &gt; 1,00), como deve ser; e dá 0,65 m³ de areia úmida por m³ de concreto.</li></ol><p><b>Erro típico:</b> 1,00 m³ esquece o inchamento; 0,65 m³ é a areia de só 1 m³ de concreto; 2,60 m³ usa a parcela da brita (4) no lugar da areia; 1,40 m³ toma a massa de 1.400 kg, em toneladas, como se fosse volume.</p>",
+   "fonte": "Dosagem: massa de cada material = consumo de cimento × parcela do traço; inchamento do agregado miúdo"
+  },
+  {
+   "id": "ce07-q38",
+   "sub": "rendimento do traço (volume absoluto)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Em uma obra de pavimentação da prefeitura, cada betonada leva 3 sacos de 50 kg de cimento e segue o traço em massa 1:2:3:0,6 (cimento:areia:brita:água). As massas específicas são: cimento, 3,0 kg/dm³; areia, 2,5 kg/dm³; brita, 2,5 kg/dm³; água, 1,0 kg/dm³. Desprezando o ar incorporado e somando os volumes absolutos, o volume de concreto produzido por betonada é de",
+   "alternativas": [
+    "350 L",
+    "390 L",
+    "300 L",
+    "440 L",
+    "990 L"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede: volume de concreto de uma betonada. Dados: 3 sacos = 150 kg de cimento; traço 1:2:3:0,6; massas específicas 3,0 (cimento), 2,5 (areia), 2,5 (brita) e 1,0 (água) kg/dm³; 1 dm³ = 1 L.</li><li>Montagem: sem ar, volume do concreto = soma dos volumes dos grãos + volume da água. Volume de cada material = massa ÷ massa específica.</li><li>Massas: cimento 150 kg; areia 2 × 150 = 300 kg; brita 3 × 150 = 450 kg; água 0,6 × 150 = 90 kg.</li><li>Cimento: 150 ÷ 3,0 = 50 L. Areia: 300 ÷ 2,5 = 120 L.</li><li>Brita: 450 ÷ 2,5 = 180 L. Água: 90 ÷ 1,0 = 90 L.</li><li>Total: 50 + 120 + 180 + 90 = 440 L. Conferência: 150 kg de cimento em 0,44 m³ dá cerca de 341 kg/m³, consumo usual.</li></ol><p><b>Erro típico:</b> 350 L esquece a água; 390 L esquece o cimento; 300 L soma só areia e brita; 990 L soma as massas em kg como se fossem litros, sem dividir pelas massas específicas.</p>",
+   "fonte": "Dosagem pelo volume absoluto: volume = massa ÷ massa específica; 1 kg de água = 1 L"
+  },
+  {
+   "id": "ce07-q39",
+   "sub": "correção de umidade",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Na obra de uma galeria de drenagem, o concreto é preparado por saco de 50 kg de cimento, com traço em massa de materiais secos 1:2:3,5:0,6 (cimento:areia:brita:água). A areia está com umidade de 5%, medida sobre a massa seca, e a brita está seca. Por saco de cimento, devem ser colocados na betoneira",
+   "alternativas": [
+    "100 kg de areia úmida e 30 L de água",
+    "105 kg de areia úmida e 25 L de água",
+    "105 kg de areia úmida e 30 L de água",
+    "100 kg de areia úmida e 25 L de água",
+    "105 kg de areia úmida e 35 L de água"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede: massa de areia úmida e volume de água a colocar, por saco. Dados: 50 kg de cimento; areia seca = 2; água = 0,6; umidade de 5% sobre a massa seca.</li><li>Montagem: massa úmida = massa seca × (1 + h). A água que vem na areia sai da água de amassamento.</li><li>Areia seca: 2 × 50 = 100 kg. Água do traço: 0,6 × 50 = 30 L.</li><li>Água na areia: 0,05 × 100 = 5 kg (5 L). Areia úmida: 100 + 5 = 105 kg.</li><li>Água a colocar: 30 − 5 = 25 L.</li><li>Conferência: entram 25 + 5 = 30 L de água no total; relação água/cimento = 30 ÷ 50 = 0,6, igual à do traço.</li></ol><p><b>Erro típico:</b> 100 kg e 30 L ignora a umidade; 105 kg e 30 L corrige a areia mas não a água (a relação sobe para 0,7); 100 kg e 25 L desconta a água sem repor a areia; 105 kg e 35 L soma a água da areia em vez de descontá-la.</p>",
+   "fonte": "Correção de umidade: massa úmida = massa seca × (1 + h); água do agregado descontada da água de amassamento"
+  },
+  {
+   "id": "ce07-q40",
+   "sub": "relação água/cimento",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Para a laje de um reservatório municipal, com 10 m³ de concreto, o estudo de dosagem indicou que a trabalhabilidade exige 180 L de água por m³. Pela resistência, bastaria relação água/cimento de até 0,60, mas o projeto, por durabilidade, especifica relação água/cimento máxima de 0,50. A massa mínima de cimento para os 10 m³ é de",
+   "alternativas": [
+    "3.000 kg",
+    "900 kg",
+    "1.080 kg",
+    "360 kg",
+    "3.600 kg"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede: massa mínima de cimento para 10 m³. Dados: água 180 L/m³ (180 kg); relação água/cimento de até 0,60 pela resistência e de até 0,50 pelo projeto.</li><li>Regra: vale o limite mais restritivo, a menor relação (0,50), porque ela atende às duas exigências ao mesmo tempo.</li><li>Montagem: a/c = água ÷ cimento, logo cimento = água ÷ (a/c).</li><li>Por m³: 180 ÷ 0,50 = 360 kg.</li><li>Para 10 m³: 360 × 10 = 3.600 kg (72 sacos de 50 kg).</li><li>Conferência: 1.800 kg de água ÷ 3.600 kg de cimento = 0,50. Com menos cimento, a relação passaria de 0,50.</li></ol><p><b>Erro típico:</b> 3.000 kg usa 0,60, o limite menos restritivo; 900 kg e 1.080 kg multiplicam a água pela relação em vez de dividir; 360 kg é o consumo de 1 m³ só.</p>",
+   "fonte": "Definição de relação água/cimento (massa de água ÷ massa de cimento); Lei de Abrams"
+  },
+  {
+   "id": "ce07-q41",
+   "sub": "classes de consistência (abatimento)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "O pedido de concreto usinado para uma obra da prefeitura especificou a classe de consistência S100. No recebimento, o abatimento de cinco caminhões foi de 90, 100, 130, 160 e 170 mm. Considerando apenas os limites da classe, sem tolerâncias, estão na classe pedida os caminhões com abatimento de",
+   "alternativas": [
+    "130 mm, apenas",
+    "100, 130 e 160 mm, apenas",
+    "100 e 130 mm, apenas",
+    "130 e 160 mm, apenas",
+    "90, 100 e 130 mm, apenas"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede: quais caminhões estão na classe S100. Dados: abatimentos de 90, 100, 130, 160 e 170 mm.</li><li>Regra: classes por abatimento (A, em mm): S50 vai de 50 até menos de 100; S100, de 100 (inclusive) até menos de 160; S160, de 160 até menos de 220. O número da classe é o limite de baixo, que entra; o de cima já é da classe seguinte.</li><li>90 mm: menor que 100, fica em S50. Fora.</li><li>100 mm e 130 mm: entre 100 (inclusive) e menos de 160. Ficam em S100.</li><li>160 mm e 170 mm: 160 ou mais, ficam em S160. Fora.</li><li>Resposta: estão na classe pedida os caminhões de 100 e 130 mm, apenas.</li></ol><p><b>Erro típico:</b> incluir 160 mm trata o limite de cima como “até 160”; ficar só com 130 mm esquece que 100 mm já é S100; 130 e 160 mm desloca a faixa para cima; incluir 90 mm arredonda para a classe vizinha.</p>",
+   "fonte": "ABNT NBR 8953:2015 (classes de consistência por abatimento)"
+  },
+  {
+   "id": "ce07-q42",
+   "sub": "moldagem de corpos de prova",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para o controle do concreto de uma fundação, o laboratório vai moldar corpos de prova cilíndricos de 150 mm de diâmetro. O ensaio de abatimento do concreto resultou em 20 mm. Segundo a NBR 5738, esses corpos de prova devem ser moldados com",
+   "alternativas": [
+    "adensamento mecânico, em 2 camadas",
+    "adensamento manual, em 3 camadas de 25 golpes",
+    "adensamento mecânico, em 1 camada",
+    "adensamento manual, em 2 camadas de 12 golpes",
+    "adensamento mecânico, em 3 camadas"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede: tipo de adensamento e número de camadas. Dados: cilindro de 150 mm de diâmetro; abatimento de 20 mm.</li><li>Classe: 20 mm está entre 10 mm e menos de 50 mm, ou seja, classe S10 (concreto bem seco).</li><li>Regra da NBR 5738: concreto S10 tem de ser adensado mecanicamente (vibrador); o manual só é aceito a partir de S50.</li><li>Camadas no adensamento mecânico: cilindro de 100 mm, 1 camada; cilindro de 150 mm, 2 camadas.</li><li>Resposta: adensamento mecânico, em 2 camadas.</li></ol><p><b>Erro típico:</b> 3 camadas de 25 golpes é o manual do cilindro de 150 mm, que um concreto S10 não admite; 1 camada é o mecânico do cilindro de 100 mm; 2 camadas de 12 golpes é o manual do cilindro de 100 mm; 3 camadas mecânicas mistura as duas tabelas.</p>",
+   "fonte": "ABNT NBR 5738:2015 (versão corrigida 2016), Tabelas 2 e 3"
+  },
+  {
+   "id": "ce07-q43",
+   "sub": "massa específica x massa unitária",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma argamassa de traço em massa 1:4 (cimento:areia seca) será dosada por saco de 50 kg de cimento, com a areia medida em 4 padiolas iguais, de base interna 0,40 m × 0,50 m. A areia tem massa específica de 2.500 kg/m³, massa unitária seca de 1.250 kg/m³ e, na umidade da obra, inchamento de 30%. A altura interna de cada padiola deve ser de",
+   "alternativas": [
+    "20 cm",
+    "13 cm",
+    "10 cm",
+    "26 cm",
+    "2,6 cm"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede: altura de cada uma das 4 padiolas. Dados: 50 kg de cimento; areia = 4; massa unitária 1.250 kg/m³; inchamento 30%; base 0,40 × 0,50 m.</li><li>Escolha do dado: a padiola mede volume solto, com os vazios entre os grãos, então vale a massa unitária. A massa específica (só os grãos) não entra.</li><li>Areia seca: 4 × 50 = 200 kg. Volume seco: 200 ÷ 1.250 = 0,16 m³.</li><li>Volume úmido: 0,16 × 1,30 = 0,208 m³. Por padiola: 0,208 ÷ 4 = 0,052 m³.</li><li>Base: 0,40 × 0,50 = 0,20 m². Altura: 0,052 ÷ 0,20 = 0,26 m = 26 cm.</li><li>Conferência: 4 × 0,20 m² × 0,26 m = 0,208 m³, que é o volume úmido calculado.</li></ol><p><b>Erro típico:</b> 20 cm esquece o inchamento; 13 cm usa a massa específica (2.500 kg/m³); 10 cm usa a massa específica e ainda esquece o inchamento; 2,6 cm erra a conversão de metro para centímetro.</p>",
+   "fonte": "Definições de massa específica e massa unitária; inchamento do agregado miúdo: V úmido = V seco × (1 + inchamento)"
+  },
+  {
+   "id": "ce07-q44",
+   "sub": "agregado reciclado",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "O concreto estrutural das sapatas e vigas-baldrame de um galpão municipal, em ambiente de classe de agressividade II, tem traço em massa 1:2,5:3 (cimento:areia:brita) e consumo de 320 kg de cimento por m³. A prefeitura quer usar agregado reciclado de concreto no limite de substituição da NBR 15116:2021 para concreto de cimento Portland. A massa máxima de agregado reciclado por m³ é de",
+   "alternativas": [
+    "192 kg",
+    "352 kg",
+    "160 kg",
+    "1.408 kg",
+    "176 kg"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede: massa máxima de agregado reciclado por m³. Dados: consumo 320 kg/m³; traço 1:2,5:3; classe de agressividade II. Limite (NBR 15116:2021, agregado reciclado de concreto em concreto de classes de agressividade I e II): 20% da massa total de agregados, somando miúdo e graúdo.</li><li>Areia: 2,5 × 320 = 800 kg/m³.</li><li>Brita: 3 × 320 = 960 kg/m³.</li><li>Total de agregados: 800 + 960 = 1.760 kg/m³.</li><li>Limite: 0,20 × 1.760 = 352 kg/m³. Conferência: sobram 1.760 − 352 = 1.408 kg de agregado natural, e 352 ÷ 1.760 = 20%.</li></ol><p><b>Erro típico:</b> 192 kg aplica os 20% só sobre a brita; 160 kg, só sobre a areia; 176 kg usa 10%; 1.408 kg é o agregado natural que sobra, não o reciclado.</p>",
+   "fonte": "ABNT NBR 15116:2021 (agregados reciclados para uso em concreto de cimento Portland)"
+  },
+  {
+   "id": "ce07-q45",
+   "sub": "gesso",
+   "dif": 1,
+   "calc": "papel",
+   "enunciado": "Na fiscalização do revestimento de gesso das paredes internas de um prédio da prefeitura, foi feito o ensaio de arrancamento com pastilhas quadradas de 5 cm de lado. A carga de ruptura de uma pastilha que corresponde à tensão de aderência mínima exigida do gesso para revestimento é de",
+   "alternativas": [
+    "1.250 N",
+    "50 N",
+    "5 N",
+    "50.000 N",
+    "500 N"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede: carga de ruptura de uma pastilha que corresponde à aderência mínima. Dados: lado de 5 cm; aderência mínima do gesso para revestimento = 0,20 MPa (200 kPa).</li><li>Montagem: tensão = força ÷ área, logo força = tensão × área. Use 1 MPa = 1 N/mm².</li><li>Área: 5 cm = 50 mm; 50 × 50 = 2.500 mm².</li><li>Força: 0,20 N/mm² × 2.500 mm² = 500 N.</li><li>Conferência: 500 N ÷ 2.500 mm² = 0,20 N/mm² = 0,20 MPa.</li></ol><p><b>Erro típico:</b> 1.250 N usa 0,50 MPa, valor da argamassa colante; 5 N multiplica 0,20 pela área em cm² (25), como se 1 MPa fosse 1 N/cm²; 50 N usa 1 MPa = 10 N/cm²; 50.000 N lê 50 mm como 0,5 m.</p>",
+   "fonte": "ABNT NBR 13207:2017 (aderência do gesso para revestimento)"
   }
  ],
  "mapa": {

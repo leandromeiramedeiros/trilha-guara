@@ -1561,6 +1561,176 @@
    "correta": 0,
    "explicacao": "1) Vazão simultânea: 2 × 250 = 500 L/min.<br>2) Volume: 500 L/min × 60 min = 30.000 L.<br>3) Conversão: 30.000 L ÷ 1.000 = 30 m³.<br>Distratores: 15 m³ considera um só hidrante; 3 m³ e 300 m³ erram a conversão de litros para metros cúbicos; 7,5 m³ junta dois erros: um só hidrante e 30 minutos de autonomia. A reserva técnica de incêndio fica normalmente no fundo do reservatório, com as saídas de consumo posicionadas acima dela, para que o uso normal do prédio nunca a consuma.",
    "fonte": "NBR 13714:2000 (reserva técnica de incêndio para hidrantes e mangotinhos); regras de SP nas Instruções Técnicas do CBPMESP"
+  },
+  {
+   "id": "ce18-q49",
+   "sub": "pressão no ponto com comprimento equivalente",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um chuveiro de um posto de saúde é abastecido por gravidade; o nível d'água do reservatório superior fica 10 m acima dele. A água desce pelo barrilete (8 m de tubo e 4 m de comprimento equivalente de conexões, perda unitária de 0,05 m/m) e depois pela coluna e pelo ramal (14 m de tubo e 6 m de comprimento equivalente, perda unitária de 0,10 m/m). Adotando 1 mca = 10 kPa, a pressão dinâmica no chuveiro é de",
+   "alternativas": [
+    "82 kPa",
+    "68 kPa",
+    "74 kPa",
+    "100 kPa",
+    "126 kPa"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se a pressão dinâmica no chuveiro, em kPa. Dados: desnível de 10 m (descendo); barrilete com 8 + 4 m e J = 0,05 m/m; coluna e ramal com 14 + 6 m e J = 0,10 m/m.</li><li>Montagem: P = desnível − perda total. Cada trecho perde J × (L real + L equivalente); como os J são diferentes, calcule um trecho de cada vez.</li><li>Barrilete: 0,05 × (8 + 4) = 0,05 × 12 = 0,6 m.</li><li>Coluna e ramal: 0,10 × (14 + 6) = 0,10 × 20 = 2,0 m.</li><li>Pressão: 10 − 0,6 − 2,0 = 7,4 mca = 74 kPa. Conferência: a perda total (2,6 m) é cerca de 1/4 do desnível, valor plausível.</li></ol><p><b>Erro típico:</b> 82 kPa sai de esquecer as conexões (0,4 + 1,4 = 1,8 m de perda); 68 kPa aplica 0,10 m/m nos 32 m todos; 100 kPa ignora a perda de carga; 126 kPa soma a perda em vez de subtrair.</p>",
+   "fonte": "Hidráulica predial: P jusante = P montante ± desnível − J × (L real + L equivalente); 1 mca ≈ 10 kPa"
+  },
+  {
+   "id": "ce18-q50",
+   "sub": "vazão de recalque com consumo per capita",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um conjunto habitacional municipal tem 180 apartamentos com 4 moradores cada. Adote consumo de 150 L por pessoa por dia. Pela NBR 5626:2020, o abastecimento deve repor o consumo diário do reservatório em até 6 h. A menor vazão de recalque que cumpre esse prazo é",
+   "alternativas": [
+    "18 L/s",
+    "1,25 L/s",
+    "30 L/s",
+    "5,0 L/s",
+    "64,8 L/s"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se a menor vazão da bomba, em L/s. Dados: 180 apartamentos × 4 moradores; 150 L por pessoa por dia; repor o consumo diário em até 6 h.</li><li>Montagem: vazão = volume a repor ÷ tempo. Quanto maior o tempo, menor a vazão; por isso, a menor vazão usa o prazo máximo de 6 h.</li><li>Consumo diário: 180 × 4 = 720 pessoas; 720 × 150 = 108.000 L = 108 m³.</li><li>Vazão horária: 108 m³ ÷ 6 h = 18 m³/h.</li><li>Em L/s: 18 ÷ 3,6 = 5,0 L/s. Prova real: 5 L/s × 3.600 s = 18.000 L por hora; em 6 h, 108.000 L.</li></ol><p><b>Erro típico:</b> 18 L/s é parar em m³/h e trocar a unidade; 30 L/s divide 108 por 3,6 sem dividir pelas 6 h; 1,25 L/s esquece os 4 moradores (27 m³ em 6 h) ou espalha o consumo pelas 24 h; 64,8 L/s multiplica por 3,6 em vez de dividir.</p>",
+   "fonte": "NBR 5626:2020 (reposição do consumo diário em até 6 h); m³/h ÷ 3,6 = L/s"
+  },
+  {
+   "id": "ce18-q51",
+   "sub": "verificação da velocidade máxima",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Na fiscalização de uma obra municipal, o engenheiro confere um trecho de tubulação de água fria com área interna de 25 cm², previsto para conduzir 9 L/s. Considerando a velocidade máxima admitida pela NBR 5626:2020, a velocidade da água nesse trecho e a conclusão correta são",
+   "alternativas": [
+    "3,6 m/s; acima do limite da norma",
+    "0,36 m/s; dentro do limite da norma",
+    "36 m/s; acima do limite da norma",
+    "0,28 m/s; dentro do limite da norma",
+    "3,6 m/s; dentro do limite da norma"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se a velocidade e a comparação com o limite. Dados: Q = 9 L/s; A = 25 cm²; velocidade máxima da NBR 5626:2020 = 3 m/s.</li><li>Montagem: Q = v × A, logo v = Q ÷ A, com Q em m³/s e A em m².</li><li>Vazão: 9 L/s = 0,009 m³/s (1 m³ = 1.000 L).</li><li>Área: 25 cm² = 25 ÷ 10.000 = 0,0025 m² (1 m² = 10.000 cm²).</li><li>Velocidade: 0,009 ÷ 0,0025 = 3,6 m/s, acima de 3 m/s: o trecho não atende. Conferência: a 3 m/s essa área levaria só 7,5 L/s (3 × 0,0025 = 0,0075 m³/s).</li></ol><p><b>Erro típico:</b> 0,36 m/s vem de converter 25 cm² em 0,025 m² (dividir por 1.000); 36 m/s, de dividir por 100.000; 0,28 m/s inverte a razão (A ÷ Q); 3,6 m/s \"dentro do limite\" acerta a conta, mas esquece que o máximo é 3 m/s.</p>",
+   "fonte": "NBR 5626:2020 (velocidade máxima de 3 m/s); Q = v × A"
+  },
+  {
+   "id": "ce18-q52",
+   "sub": "águas pluviais: vazão de projeto",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "A cobertura de um galpão da prefeitura tem 900 m² de área de contribuição. Adote intensidade pluviométrica de projeto de 120 mm/h e capacidade de 500 L/min para cada condutor vertical. Usando a vazão de projeto da NBR 10844:1989, o número mínimo de condutores verticais é",
+   "alternativas": [
+    "3",
+    "4",
+    "216",
+    "1",
+    "2"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se o número de condutores. Dados: A = 900 m²; I = 120 mm/h; cada condutor leva até 500 L/min.</li><li>Montagem: Q (L/min) = I × A ÷ 60 (NBR 10844:1989). Depois, condutores = Q ÷ capacidade de um condutor, arredondando para cima.</li><li>Vazão de projeto: 120 × 900 ÷ 60 = 2 × 900 = 1.800 L/min.</li><li>Condutores: 1.800 ÷ 500 = 3,6, que sobe para 4 (com 3, a capacidade seria só 1.500 L/min).</li><li>Conferência: 4 × 500 = 2.000 L/min, que cobre os 1.800 L/min.</li></ol><p><b>Erro típico:</b> 3 arredonda 3,6 para baixo; 216 esquece o ÷ 60 (108.000 ÷ 500); 1 compara a vazão em L/s (30 L/s) com a capacidade em L/min; 2 divide a área, e não a vazão, por 500 (900 ÷ 500 = 1,8).</p>",
+   "fonte": "NBR 10844:1989 (Q = I × A ÷ 60, em L/min)"
+  },
+  {
+   "id": "ce18-q53",
+   "sub": "esgoto: declividade mínima e cotas",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Numa escola municipal, um ramal de esgoto DN 75 com 6 m de extensão chega a uma caixa de inspeção, da qual parte um subcoletor DN 100 com 18 m até a caixa seguinte. No início do ramal, a geratriz inferior do tubo está a 0,40 m de profundidade. Usando as declividades mínimas da NBR 8160:1999 e desprezando desníveis dentro da caixa, a profundidade da geratriz inferior do subcoletor na chegada à caixa seguinte é",
+   "alternativas": [
+    "0,64 m",
+    "0,88 m",
+    "0,82 m",
+    "0,43 m",
+    "0,70 m"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se a profundidade no fim do subcoletor. Dados: início a 0,40 m; trecho DN 75 com 6 m; trecho DN 100 com 18 m. O tubo desce no sentido do escoamento.</li><li>Montagem: declividade mínima de 2% para DN até 75 e de 1% para DN 100 ou maior (NBR 8160:1999). Queda = comprimento × declividade, trecho a trecho.</li><li>Ramal DN 75: 6 × 0,02 = 0,12 m.</li><li>Subcoletor DN 100: 18 × 0,01 = 0,18 m.</li><li>Profundidade final: 0,40 + 0,12 + 0,18 = 0,70 m. Conferência: a queda total (0,30 m em 24 m) fica entre 1% (0,24 m) e 2% (0,48 m).</li></ol><p><b>Erro típico:</b> 0,64 m aplica 1% nos dois trechos; 0,88 m aplica 2% nos dois; 0,82 m troca as declividades (1% no DN 75 e 2% no DN 100); 0,43 m converte 2% em 0,002 e 1% em 0,001.</p>",
+   "fonte": "NBR 8160:1999 (declividade mínima de 2% para DN ≤ 75 e de 1% para DN ≥ 100)"
+  },
+  {
+   "id": "ce18-q54",
+   "sub": "perda de carga admissível na rede de gás",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Num refeitório municipal, o trecho da rede de gás que alimenta diretamente um fogão opera a 2,0 kPa. Ele tem 15 m de tubo e conexões que somam 5 m de comprimento equivalente, com perda de carga unitária de 0,012 kPa/m. Pela regra da NBR 15526 para a perda de carga admissível nesse tipo de trecho, a perda calculada e a conclusão são",
+   "alternativas": [
+    "0,18 kPa; atende, pois fica abaixo de 0,20 kPa",
+    "0,24 kPa; atende, pois o limite é 0,60 kPa",
+    "0,24 kPa; não atende, pois o limite é 0,20 kPa",
+    "0,24 kPa; atende, pois o limite é 0,75 kPa",
+    "1,76 kPa; não atende, pois o limite é 0,20 kPa"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se a perda no trecho e a comparação com o limite. Dados: pressão de operação de 2,0 kPa; 15 m de tubo + 5 m equivalentes; J = 0,012 kPa/m.</li><li>Montagem: no trecho que alimenta diretamente um aparelho, a perda admitida é de até 10% da pressão de operação (NBR 15526). Perda = J × (L real + L equivalente).</li><li>Limite: 10% × 2,0 = 0,20 kPa.</li><li>Perda: 0,012 × (15 + 5) = 0,012 × 20 = 0,24 kPa.</li><li>Como 0,24 > 0,20, o trecho não atende. Conferência: o fogão receberia 2,0 − 0,24 = 1,76 kPa, 12% abaixo da pressão de operação.</li></ol><p><b>Erro típico:</b> 0,18 kPa esquece as conexões (0,012 × 15); o limite de 0,60 kPa usa os 30% do trecho que alimenta um regulador; 0,75 kPa aplica 10% sobre os 7,5 kPa da unidade habitacional, e não sobre a operação; 1,76 kPa toma a pressão que chega ao fogão como se fosse a perda.</p>",
+   "fonte": "NBR 15526 (perda de carga máxima de 10% da pressão de operação no trecho que alimenta diretamente um aparelho)"
+  },
+  {
+   "id": "ce18-q55",
+   "sub": "participação da reserva técnica de incêndio",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "O reservatório superior de uma escola municipal tem 36 m³, já incluída a reserva técnica de incêndio; o reservatório inferior tem 54 m³, só para consumo. Adote, para dimensionar a reserva, o uso simultâneo de 2 hidrantes de 150 L/min cada, durante 30 minutos. A reserva técnica de incêndio representa, do volume do reservatório superior,",
+   "alternativas": [
+    "25%",
+    "12,5%",
+    "33,3%",
+    "75%",
+    "10%"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se a porcentagem da reserva sobre o reservatório superior (36 m³). O inferior (54 m³) não entra nessa base.</li><li>Montagem: reserva = número de hidrantes × vazão × tempo; porcentagem = reserva ÷ base × 100.</li><li>Reserva: 2 × 150 L/min × 30 min = 9.000 L = 9 m³.</li><li>Porcentagem: 9 ÷ 36 = <span class=\"frac\"><span>1</span><span>4</span></span> = 25%. Conferência: sobram 27 m³ de consumo no superior, e 9 + 27 = 36 m³.</li></ol><p><b>Erro típico:</b> 12,5% esquece o segundo hidrante (4,5 m³); 33,3% divide pela parte de consumo (9 ÷ 27); 75% é a parcela de consumo, não a de incêndio; 10% usa como base os dois reservatórios juntos (9 ÷ 90).</p>",
+   "fonte": "Hidrantes: vazão e tempo dados no enunciado; porcentagem sobre a base pedida (reservatório superior)"
+  },
+  {
+   "id": "ce18-q56",
+   "sub": "NBR 5626: valores de projeto e ensaio",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na fiscalização da rede de água fria de uma creche municipal, a pressão de trabalho prevista no projeto é de 300 kPa. Conforme a NBR 5626:2020, o ensaio de estanqueidade dessa tubulação deve ser feito com pressão de",
+   "alternativas": [
+    "300 kPa",
+    "600 kPa",
+    "400 kPa",
+    "450 kPa",
+    "200 kPa"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se a pressão do ensaio de estanqueidade. Dado: pressão de trabalho de 300 kPa. Regra: ensaio a 1,5 vez a pressão de trabalho (NBR 5626:2020).</li><li>Conta: 1,5 × 300 = 300 + 150 = 450 kPa.</li><li>Conferência: o ensaio aperta mais que o uso normal, então o valor tem de ficar acima de 300 kPa, mas sem chegar ao dobro.</li></ol><p><b>Erro típico:</b> 300 kPa esquece o fator 1,5; 600 kPa usa o dobro; 200 kPa divide por 1,5 em vez de multiplicar; 400 kPa confunde com o limite de pressão estática no ponto de utilização, que é outra regra.</p>",
+   "fonte": "NBR 5626:2020 (ensaio de estanqueidade a 1,5 vez a pressão de trabalho)"
+  },
+  {
+   "id": "ce18-q57",
+   "sub": "gás: pressões da rede interna",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na análise do projeto da rede de gás de um conjunto habitacional municipal, considerando apenas os limites de pressão da NBR 15526 (pressão de operação da rede interna e pressão dentro da unidade habitacional), a única proposta aceitável é",
+   "alternativas": [
+    "prumada a 200 kPa e 2,0 kPa dentro dos apartamentos",
+    "prumada a 100 kPa e 2,0 kPa dentro dos apartamentos",
+    "prumada e apartamentos a 100 kPa, sem regulador",
+    "prumada a 50 kPa e 10 kPa dentro dos apartamentos",
+    "prumada a 150 kPa e 15 kPa dentro dos apartamentos"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se a proposta que respeita os dois limites de pressão da NBR 15526: o da rede interna (prumada) e o de dentro da unidade habitacional.</li><li>Regras: a rede interna opera com até 150 kPa; dentro da unidade habitacional, até 7,5 kPa. Logo, um regulador tem de baixar a pressão antes de o gás entrar no apartamento.</li><li>Teste da prumada: 200 kPa passa de 150 kPa e cai; 50, 100 e 150 kPa ficam dentro do teto.</li><li>Teste dentro do apartamento: 100 kPa (sem regulador), 10 kPa e 15 kPa passam de 7,5 kPa e caem.</li><li>Sobra a prumada a 100 kPa com 2,0 kPa dentro dos apartamentos: 100 ≤ 150 e 2,0 ≤ 7,5, atende aos dois limites.</li></ol><p><b>Erro típico:</b> olhar só a prumada (todas, menos a de 200 kPa, parecem boas) e esquecer o limite de 7,5 kPa dentro da unidade.</p>",
+   "fonte": "NBR 15526 (pressão de operação até 150 kPa; até 7,5 kPa dentro da unidade habitacional)"
+  },
+  {
+   "id": "ce18-q58",
+   "sub": "bombas em série e em paralelo",
+   "dif": 1,
+   "calc": "papel",
+   "enunciado": "Uma bomba, sozinha, enche o reservatório superior vazio de um ginásio, de 36 m³, em 4 h. Instala-se uma segunda bomba idêntica, ligada em paralelo com a primeira. Em condição ideal, mantida a mesma altura manométrica, a vazão do conjunto e o novo tempo de enchimento são",
+   "alternativas": [
+    "2,5 L/s e 4 h",
+    "5,0 L/s e 8 h",
+    "1,25 L/s e 8 h",
+    "18 L/s e 2 h",
+    "5,0 L/s e 2 h"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se a vazão do conjunto e o tempo para encher 36 m³. Dado: uma bomba sozinha enche em 4 h; a segunda, igual, entra em paralelo.</li><li>Vazão de uma bomba: 36 ÷ 4 = 9 m³/h; 9 ÷ 3,6 = 2,5 L/s.</li><li>Bombas iguais em paralelo somam a vazão, com a mesma altura: 2 × 2,5 = 5,0 L/s, ou seja, 18 m³/h.</li><li>Tempo: 36 ÷ 18 = 2 h. Conferência: com o dobro da vazão, o reservatório enche na metade do tempo.</li></ol><p><b>Erro típico:</b> 2,5 L/s e 4 h é o comportamento em série (soma a altura, não a vazão); 5,0 L/s e 8 h inverte a proporção do tempo; 1,25 L/s divide a vazão em vez de somar; 18 L/s deixa a vazão em m³/h com a unidade trocada.</p>",
+   "fonte": "Associação de bombas: em paralelo somam a vazão (mesma altura); m³/h ÷ 3,6 = L/s"
   }
  ],
  "mapa": {

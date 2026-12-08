@@ -1133,6 +1133,326 @@
    ],
    "correta": 2,
    "explicacao": "<b>1.</b> Área em m²: 5,6 ha × 10.000 = 56.000 m².<br><b>2.</b> Ritmo conjunto: 1.200 + 800 = 2.000 m² por hora; por dia: 2.000 × 6 = 12.000 m².<br><b>3.</b> Dias completos: 4 dias fazem 48.000 m² (5 dias passariam de 56.000).<br><b>4.</b> Sobra: 56.000 − 48.000 = 8.000 m².<br><b>5.</b> Último dia: 8.000 ÷ 2.000 = <b>4 h</b>.<br>De onde vêm os erros: 16 h é fazer 56.000 ÷ 12.000 = 4,666… dias e multiplicar a sobra 2/3 por 24 h, esquecendo que o dia de trabalho tem 6 h (2/3 × 6 = 4 h); 40 min é ler 0,666… como fração de hora; 6 h é supor um último dia completo; 2 h 48 min é usar 1 ha = 1.000 m² (5.600 ÷ 2.000 = 2,8 h)."
+  },
+  {
+   "id": "m09-q41",
+   "sub": "tempo médio por tarefa (min e s)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "No protocolo da prefeitura, um servidor cadastra dois tipos de processo: cada processo do tipo A leva 2 min 15 s e cada processo do tipo B leva 45 s. Em um turno de 2 h 30 min de trabalho contínuo, ele cadastrou 120 processos, entre os dois tipos. O tempo total gasto apenas com os processos do tipo A foi de",
+   "alternativas": [
+    "1 h",
+    "1 h 15 min",
+    "1 h 26 min",
+    "1 h 30 min",
+    "3 h"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede o tempo gasto só com o tipo A. Dados: A = 2 min 15 s, B = 45 s, 120 processos ao todo, turno de 2 h 30 min.</li><li>Passe tudo para segundos: A = 2 × 60 + 15 = 135 s; turno = 150 min × 60 = 9.000 s.</li><li>Monte o sistema com a = nº de A e b = nº de B: a + b = 120 e 135a + 45b = 9.000.</li><li>Troque b por 120 − a: 135a + 5.400 − 45a = 9.000 → 90a = 3.600 → a = 40 (e b = 80).</li><li>Tempo do tipo A: 40 × 135 = 5.400 s = 90 min.</li><li>Resposta: 90 min = 1 h 30 min. Conferência: tipo B = 80 × 45 = 3.600 s = 1 h; 1 h 30 + 1 h = 2 h 30 min.</li></ol><p><b>Erro típico:</b> 1 h é o tempo do tipo B; 3 h sai de trocar as quantidades (80 do tipo A); 1 h 26 min vem de ler 2 min 15 s como 2,15 min (40 × 2,15 = 86 min); 1 h 15 min é supor metade do turno para cada tipo.</p>"
+  },
+  {
+   "id": "m09-q42",
+   "sub": "volume em m³ e capacidade em L",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um caminhão-pipa da prefeitura saiu com 12 m³ de água para abastecer uma feira. Foram enchidos 42 tambores de 200 L e 30 galões de 20 L, sem desperdício. A água que restou no caminhão corresponde a que porcentagem da carga inicial?",
+   "alternativas": [
+    "3%",
+    "25%",
+    "30%",
+    "70%",
+    "75%"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede a porcentagem que RESTOU. Dados: carga de 12 m³; 42 tambores de 200 L; 30 galões de 20 L.</li><li>Converta a carga: 1 m³ = 1.000 L, então 12 m³ = 12.000 L.</li><li>Tambores: 42 × 200 = 8.400 L.</li><li>Galões: 30 × 20 = 600 L. Total retirado: 8.400 + 600 = 9.000 L.</li><li>Sobra: 12.000 − 9.000 = 3.000 L.</li><li>Porcentagem: <span class=\"frac\"><span>3.000</span><span>12.000</span></span> = <span class=\"frac\"><span>1</span><span>4</span></span> = 25%. Conferência: 75% usados + 25% restantes = 100%.</li></ol><p><b>Erro típico:</b> 75% é a parte usada, não a que restou; 30% (ou 70% usados) vem de esquecer os galões; 3% é confundir os 3.000 L (3 m³) com a porcentagem.</p>"
+  },
+  {
+   "id": "m09-q43",
+   "sub": "ritmo de trabalho e horário de término",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Três servidores, trabalhando juntos e no mesmo ritmo, digitalizam 540 documentos em 2 h 30 min. Cinco servidores, com esse mesmo ritmo individual, começaram às 13h40 a digitalizar 1.260 documentos, sem pausas. Eles terminarão o serviço às",
+   "alternativas": [
+    "15h50",
+    "16h10",
+    "17h10",
+    "17h30",
+    "19h30"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede o horário de término. Dados: 3 servidores → 540 documentos em 2 h 30 min; agora 5 servidores, 1.260 documentos, início 13h40.</li><li>Use minutos: 2 h 30 min = 150 min. Ache o ritmo de 1 servidor por minuto (regra de três composta).</li><li>Ritmo: 540 ÷ (3 × 150) = 540 ÷ 450 = 1,2 documento por servidor por minuto.</li><li>5 servidores fazem 5 × 1,2 = 6 documentos por minuto.</li><li>Tempo: 1.260 ÷ 6 = 210 min = 3 h 30 min.</li><li>Término: 13h40 + 3 h 30 min = 16h70 = 17h10. Conferência: 6 × 210 = 1.260.</li></ol><p><b>Erro típico:</b> 17h30 vem de ler 3,5 h como 3 h 50 min; 19h30 é ignorar o aumento de servidores (150 × 7/3 = 350 min); 15h50 é ler 210 min como 2 h 10 min; 16h10 é esquecer de levar 60 min para a hora (16h70 virou 16h10).</p>"
+  },
+  {
+   "id": "m09-q44",
+   "sub": "tempo médio por tarefa",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um fiscal fez 6 vistorias em um dia, e a duração média delas foi de 55 min. As cinco primeiras duraram 48 min, 1 h 05 min, 42 min, 1 h 12 min e 50 min. A sexta vistoria durou",
+   "alternativas": [
+    "13 min",
+    "53 min",
+    "55 min",
+    "1 h 13 min",
+    "1 h 35 min"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede a duração da 6ª vistoria. Dados: média de 6 vistorias = 55 min; as 5 primeiras são conhecidas.</li><li>Média = soma ÷ quantidade, então a soma das 6 é 6 × 55 = 330 min.</li><li>Passe as 5 primeiras para minutos: 48 + 65 + 42 + 72 + 50 = 277 min.</li><li>6ª vistoria: 330 − 277 = 53 min.</li><li>Conferência: (277 + 53) ÷ 6 = 330 ÷ 6 = 55 min, a média dada.</li></ol><p><b>Erro típico:</b> 55 min é responder a própria média; 1 h 13 min vem de ler 330 min (5,5 h) como 5 h 50 min = 350 min; 1 h 35 min é esquecer a vistoria de 42 min na soma; 13 min vem de ler 1 h 05 min como 105 min.</p>"
+  },
+  {
+   "id": "m09-q45",
+   "sub": "área em hectares",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "A prefeitura comprou um terreno em forma de trapézio retângulo, com bases de 180 m e 220 m e altura de 150 m, ao preço de R$ 80.000,00 por hectare. Pagou 25% do valor total de entrada e o restante em 12 parcelas mensais iguais, sem juros. O valor de cada parcela foi de",
+   "alternativas": [
+    "R$ 5.000,00",
+    "R$ 15.000,00",
+    "R$ 20.000,00",
+    "R$ 30.000,00",
+    "R$ 150.000,00"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede o valor de UMA parcela. Dados: trapézio com bases 180 m e 220 m, altura 150 m; R$ 80.000 por ha; entrada de 25%; 12 parcelas.</li><li>Área do trapézio = (base maior + base menor) × altura ÷ 2 = (220 + 180) × 150 ÷ 2 = 30.000 m².</li><li>Em hectares: 1 ha = 10.000 m², então 30.000 m² = 3 ha.</li><li>Valor total: 3 × 80.000 = R$ 240.000.</li><li>Restante após a entrada: 75% de 240.000 = R$ 180.000.</li><li>Parcela: 180.000 ÷ 12 = R$ 15.000. Conferência: entrada 60.000 + 12 × 15.000 = 240.000.</li></ol><p><b>Erro típico:</b> R$ 20.000,00 é esquecer de descontar a entrada; R$ 30.000,00 vem de não dividir a área do trapézio por 2; R$ 5.000,00 é dividir a entrada por 12; R$ 150.000,00 usa 1 ha = 1.000 m².</p>"
+  },
+  {
+   "id": "m09-q46",
+   "sub": "escada de volume: cm³ e m³",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma laje retangular de 8 m por 5 m, com 12 cm de espessura, será concretada com uma betoneira que produz 150 L de concreto por traço. Cada traço leva 4 min, contando carga, mistura e descarga, e os traços são feitos um após o outro, sem intervalos. O tempo necessário para produzir todo o concreto da laje é de",
+   "alternativas": [
+    "32 min",
+    "1 h 28 min",
+    "2 h 08 min",
+    "2 h 13 min",
+    "21 h 20 min"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede o TEMPO de produção. Dados: laje 8 m × 5 m × 12 cm; 150 L por traço; 4 min por traço.</li><li>Espessura em metros: 12 cm = 0,12 m. Volume = 8 × 5 × 0,12 = 4,8 m³.</li><li>Em litros: 1 m³ = 1.000 L, então 4,8 m³ = 4.800 L.</li><li>Número de traços: 4.800 ÷ 150 = 32 traços.</li><li>Tempo: 32 × 4 = 128 min.</li><li>Resposta: 128 min = 120 + 8 = 2 h 08 min. Conferência: 32 × 150 L = 4.800 L.</li></ol><p><b>Erro típico:</b> 2 h 13 min vem de fazer 128 ÷ 60 = 2,13… e ler a parte decimal como minutos; 1 h 28 min é ler 128 min como 1 h 28; 32 min é parar no número de traços; 21 h 20 min usa 12 cm = 1,2 m.</p>"
+  },
+  {
+   "id": "m09-q47",
+   "sub": "velocidade × tempo",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um ônibus de turismo fez uma viagem em 2 h 15 min. Nos primeiros 45 km, por causa do trânsito urbano, manteve velocidade média de 60 km/h; no restante do percurso, na rodovia, manteve 90 km/h. A distância total percorrida foi de",
+   "alternativas": [
+    "135 km",
+    "171 km",
+    "180 km",
+    "202,5 km",
+    "225 km"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede a distância TOTAL. Dados: tempo total 2 h 15 min; 1º trecho 45 km a 60 km/h; 2º trecho a 90 km/h.</li><li>Tempo = distância ÷ velocidade. 1º trecho: 45 ÷ 60 = 0,75 h = 45 min.</li><li>Tempo do 2º trecho: 2 h 15 min − 45 min = 1 h 30 min = 1,5 h.</li><li>Distância do 2º trecho: 90 × 1,5 = 135 km.</li><li>Total: 45 + 135 = 180 km. Conferência: 45 min + 135 ÷ 90 = 45 min + 1 h 30 min = 2 h 15 min.</li></ol><p><b>Erro típico:</b> 135 km é só o trecho de rodovia; 171 km vem de ler 2 h 15 min como 2,15 h (2,15 − 0,75 = 1,4 h → 126 km + 45); 202,5 km é usar 90 km/h na viagem toda (90 × 2,25); 225 km soma 45 km a 90 × 2 h, ignorando os 15 min e o tempo do 1º trecho.</p>"
+  },
+  {
+   "id": "m09-q48",
+   "sub": "massa: tonelada e quilograma",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Por segurança, um caminhão de 8 t de capacidade deve rodar com no máximo 90% dessa capacidade. Ele já foi carregado com 120 sacos de cimento de 50 kg e vai completar a carga com blocos de concreto de 12,5 kg cada. O número máximo de blocos que ainda podem ser colocados é",
+   "alternativas": [
+    "64",
+    "96",
+    "144",
+    "160",
+    "576"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede o número máximo de BLOCOS. Dados: capacidade 8 t; limite de 90%; 120 sacos de 50 kg; bloco de 12,5 kg.</li><li>Converta: 1 t = 1.000 kg, então 8 t = 8.000 kg. Limite: 90% de 8.000 = 7.200 kg.</li><li>Cimento já carregado: 120 × 50 = 6.000 kg.</li><li>Massa ainda disponível: 7.200 − 6.000 = 1.200 kg.</li><li>Blocos: 1.200 ÷ 12,5 = 96. Conferência: 96 × 12,5 = 1.200 kg; 6.000 + 1.200 = 7.200 kg.</li></ol><p><b>Erro típico:</b> 160 ignora o limite de 90% (2.000 ÷ 12,5); 144 aplica os 90% só sobre a sobra (0,9 × 2.000 = 1.800 kg); 576 esquece o cimento (7.200 ÷ 12,5); 64 usa os 10% de folga (800 kg) como se fossem o espaço livre.</p>"
+  },
+  {
+   "id": "m09-q49",
+   "sub": "superfície: m² e cm²",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Na planta de uma escola, desenhada na escala 1:250, uma sala retangular aparece com 4,8 cm por 3,2 cm. O piso será vendido em caixas que cobrem 2,5 m² cada, e deve-se comprar 10% a mais de piso por causa das perdas. O número mínimo de caixas que deve ser comprado é",
+   "alternativas": [
+    "18",
+    "38",
+    "39",
+    "42",
+    "43"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede o número de CAIXAS inteiras. Dados: escala 1:250; sala 4,8 cm × 3,2 cm no desenho; caixa de 2,5 m²; 10% de perda.</li><li>Escala 1:250: cada 1 cm do desenho vale 250 cm = 2,5 m reais.</li><li>Medidas reais: 4,8 × 2,5 = 12 m e 3,2 × 2,5 = 8 m. Área: 12 × 8 = 96 m².</li><li>Com 10% de perda: 96 × 1,1 = 105,6 m².</li><li>Caixas: 105,6 ÷ 2,5 = 42,24. Como 42 caixas não bastam, arredonde para cima.</li><li>Resposta: 43 caixas. Conferência: 43 × 2,5 = 107,5 m² ≥ 105,6 m²; 42 × 2,5 = 105 m² não basta.</li></ol><p><b>Erro típico:</b> 42 é arredondar para baixo; 39 esquece a perda (96 ÷ 2,5 = 38,4 → 39) e 38 ainda arredonda para baixo; 18 usa o perímetro (40 m × 1,1 ÷ 2,5 = 17,6) no lugar da área.</p>"
+  },
+  {
+   "id": "m09-q50",
+   "sub": "dose de remédio",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Em uma unidade de saúde, um medicamento infantil é uma suspensão com 250 mg do princípio ativo a cada 5 mL. Para uma criança de 18 kg, foram prescritos 30 mg por quilograma de peso POR DIA, divididos em 3 doses iguais. O volume de suspensão em cada dose deve ser de",
+   "alternativas": [
+    "0,72 mL",
+    "1,2 mL",
+    "3,6 mL",
+    "10,8 mL",
+    "36 mL"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede o VOLUME de uma dose, em mL. Dados: 250 mg em 5 mL; 30 mg/kg por dia; criança de 18 kg; 3 doses por dia.</li><li>Dose diária em massa: 30 × 18 = 540 mg por dia.</li><li>Dose única: 540 ÷ 3 = 180 mg.</li><li>Concentração: 250 mg ÷ 5 mL = 50 mg por mL.</li><li>Volume da dose: 180 ÷ 50 = 3,6 mL. Conferência: 3,6 mL × 50 mg/mL = 180 mg; 3 × 180 = 540 mg por dia.</li></ol><p><b>Erro típico:</b> 10,8 mL é o volume do dia inteiro (esquecer de dividir por 3); 1,2 mL divide por 3 duas vezes; 0,72 mL faz 180 ÷ 250, esquecendo que os 250 mg estão em 5 mL; 36 mL é erro de vírgula.</p>"
+  },
+  {
+   "id": "m09-q51",
+   "sub": "comprimento: m e mm",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na manutenção hidráulica dos prédios municipais, cada conexão rosqueada gasta 250 mm de fita veda-rosca. Com um rolo de 50 m dessa fita, o número máximo de conexões que podem ser vedadas é",
+   "alternativas": [
+    "2",
+    "5",
+    "20",
+    "200",
+    "2.000"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se quantas conexões cabem no rolo. Dados: rolo de 50 m; cada conexão usa 250 mm.</li><li>Montagem: deixe tudo na mesma unidade (mm) e divida o total pelo gasto de cada conexão.</li><li>Conversão: 1 m = 1.000 mm, então 50 m = 50 × 1.000 = 50.000 mm.</li><li>Divisão: 50.000 ÷ 250 = 200 conexões.</li><li>Conferência: 250 mm = 0,25 m; 4 conexões por metro × 50 m = 200. Resposta: 200.</li></ol><p><b>Erro típico:</b> usar 1 m = 100 mm dá 5.000 ÷ 250 = 20; usar 1 m = 10 mm dá 2; usar 1 m = 10.000 mm dá 2.000; dividir 250 por 50 (razão invertida) dá 5.</p>"
+  },
+  {
+   "id": "m09-q52",
+   "sub": "tempo médio por tarefa em segundos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na fábrica municipal de artefatos de concreto, uma vibroprensa produziu 400 blocos em 2 h 20 min de funcionamento contínuo, em ritmo constante. O tempo médio de produção de cada bloco foi de",
+   "alternativas": [
+    "18 s",
+    "19,8 s",
+    "21 s",
+    "33 s",
+    "35 s"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se o tempo de cada bloco, em segundos. Dados: 400 blocos em 2 h 20 min.</li><li>Montagem: tempo total em segundos ÷ número de blocos.</li><li>Em minutos: 2 h 20 min = 2 × 60 + 20 = 140 min.</li><li>Em segundos: 140 × 60 = 8.400 s.</li><li>Divisão: 8.400 ÷ 400 = 21 s por bloco.</li><li>Conferência: 21 s × 400 = 8.400 s = 140 min = 2 h 20 min. Resposta: 21 s.</li></ol><p><b>Erro típico:</b> fazer 140 ÷ 400 = 0,35 e ler como 35 s; esquecer os 20 min (7.200 ÷ 400) dá 18 s; ler 2 h 20 min como 2,2 h dá 19,8 s; ler como 220 min dá 33 s.</p>"
+  },
+  {
+   "id": "m09-q53",
+   "sub": "conversão com fator dado (bar → psi)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O projeto de uma rede de água da prefeitura exige ensaio de estanqueidade com pressão de 2,5 bar, mas o manômetro disponível na obra é graduado em psi. Considerando 1 bar = 14,5 psi, o manômetro deverá indicar",
+   "alternativas": [
+    "36,25 psi",
+    "5,8 psi",
+    "17 psi",
+    "29 psi",
+    "362,5 psi"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se a pressão em psi. Dados: 2,5 bar; fator 1 bar = 14,5 psi.</li><li>Montagem: cada bar vale 14,5 psi, então multiplique: 2,5 × 14,5.</li><li>Parte inteira: 2 × 14,5 = 29.</li><li>Meio bar: 0,5 × 14,5 = 7,25.</li><li>Soma: 29 + 7,25 = 36,25 psi.</li><li>Conferência: 2,5 bar é um pouco mais que 2 bar (29 psi) e menos que 3 bar (43,5 psi). Resposta: 36,25 psi.</li></ol><p><b>Erro típico:</b> dividir 14,5 por 2,5 dá 5,8; somar 14,5 + 2,5 dá 17; esquecer o meio bar dá 29; errar a vírgula dá 362,5.</p>"
+  },
+  {
+   "id": "m09-q54",
+   "sub": "comprimento cm em m e massa por metro",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para armar as vigas de uma creche municipal, um armador cortou 40 estribos de 75 cm cada, de barras de aço com massa de 0,6 kg por metro. A massa total de aço usada nesses estribos é de",
+   "alternativas": [
+    "1,8 kg",
+    "18 kg",
+    "24 kg",
+    "180 kg",
+    "1.800 kg"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se a massa total, em kg. Dados: 40 estribos de 75 cm; 0,6 kg por metro.</li><li>Montagem: comprimento total em metros × massa por metro.</li><li>Comprimento total: 40 × 75 = 3.000 cm.</li><li>Em metros: 3.000 cm ÷ 100 = 30 m.</li><li>Massa: 30 × 0,6 = 18 kg.</li><li>Conferência: cada estribo (0,75 m) tem 0,45 kg; 40 × 0,45 = 18 kg. Resposta: 18 kg.</li></ol><p><b>Erro típico:</b> dividir 3.000 cm por 1.000 dá 3 m e 1,8 kg; dividir por 10 dá 300 m e 180 kg; não converter dá 1.800 kg; esquecer o tamanho do estribo (40 × 0,6) dá 24 kg.</p>"
+  },
+  {
+   "id": "m09-q55",
+   "sub": "somar durações a um horário",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma avenida será interditada para o içamento de vigas pré-moldadas, feito em 3 etapas de 1 h 25 min cada, com 15 min de intervalo entre uma etapa e a seguinte. A via precisa ser liberada até as 17h10. O horário mais tarde em que a primeira etapa pode começar é",
+   "alternativas": [
+    "12h10",
+    "12h40",
+    "12h55",
+    "13h35",
+    "12h25"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se o horário de início, contando para trás a partir de 17h10. Dados: 3 etapas de 1 h 25 min e intervalos de 15 min.</li><li>Montagem: 3 etapas têm só 2 intervalos entre elas. Duração total = 3 etapas + 2 intervalos.</li><li>Etapas: 3 × 1 h 25 min = 3 h 75 min = 4 h 15 min.</li><li>Intervalos: 2 × 15 min = 30 min. Total: 4 h 15 min + 30 min = 4 h 45 min.</li><li>Início: 17h10 − 4 h 45 min. Tire 4 h: 13h10; tire 45 min: 12h25.</li><li>Conferência: 12h25 + 4 h 45 min = 16h70 = 17h10. Resposta: 12h25.</li></ol><p><b>Erro típico:</b> contar 3 intervalos dá 12h10; contar só 1 dá 12h40; esquecer os intervalos dá 12h55; subtrair os minutos ao contrário (45 − 10) dá 13h35.</p>"
+  },
+  {
+   "id": "m09-q56",
+   "sub": "ritmo de trabalho por tempo",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Em uma obra de pavimentação da prefeitura, 6 calceteiros, trabalhando 8 horas por dia durante 5 dias, assentaram 960 m² de piso intertravado. Mantido o mesmo ritmo de cada calceteiro, 4 deles deverão assentar 704 m² em 6 dias. Para isso, cada dia de trabalho deverá ter",
+   "alternativas": [
+    "7 h 33 min",
+    "8 h 48 min",
+    "7 h 20 min",
+    "10 h",
+    "29 h 20 min"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se quantas horas por dia, em h e min. Dados: 6 calceteiros, 8 h/dia, 5 dias → 960 m²; depois 4 calceteiros, 6 dias → 704 m².</li><li>Montagem: ache o ritmo de 1 calceteiro em 1 hora e use-o na nova situação.</li><li>Horas-calceteiro da 1ª fase: 6 × 8 × 5 = 240. Ritmo: 960 ÷ 240 = 4 m² por calceteiro por hora.</li><li>Horas-calceteiro para 704 m²: 704 ÷ 4 = 176.</li><li>Por dia: 176 ÷ (4 × 6) = 176 ÷ 24 = 7,333… h.</li><li>Converta: 0,333… h × 60 = 20 min. Resposta: 7 h 20 min. Prova: 4 × 6 × 7⅓ × 4 = 704 m².</li></ol><p><b>Erro típico:</b> ler 7,33 h como 7 h 33 min; manter 5 dias (176 ÷ 20) dá 8 h 48 min; usar a área antiga (960 ÷ 4 ÷ 24) dá 10 h; esquecer os 4 calceteiros (176 ÷ 6) dá 29 h 20 min.</p>"
+  },
+  {
+   "id": "m09-q57",
+   "sub": "volume em m³ e capacidade em L",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "A fundação de um posto de saúde tem 12 sapatas iguais, cada uma em forma de bloco retangular de 80 cm × 80 cm × 50 cm. A betoneira da obra produz 250 L de concreto por betonada, e o concreto de uma betonada pode ser usado em mais de uma sapata. O número mínimo de betonadas para concretar todas as sapatas é",
+   "alternativas": [
+    "2",
+    "15",
+    "24",
+    "16",
+    "154"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se o número mínimo de betonadas. Dados: 12 sapatas de 80 cm × 80 cm × 50 cm; 250 L por betonada.</li><li>Montagem: volume total em litros ÷ 250 L e arredonde para cima, pois a última betonada pode sair incompleta.</li><li>Volume de uma sapata, em metros: 0,8 × 0,8 × 0,5 = 0,32 m³.</li><li>Volume total: 12 × 0,32 = 3,84 m³ = 3.840 L (1 m³ = 1.000 L).</li><li>Betonadas: 3.840 ÷ 250 = 15,36. Com 15 faltaria concreto, então são 16.</li><li>Conferência: 16 × 250 = 4.000 L ≥ 3.840 L e 15 × 250 = 3.750 L &lt; 3.840 L. Resposta: 16.</li></ol><p><b>Erro típico:</b> truncar 15,36 dá 15; arredondar sapata por sapata (2 betonadas × 12) dá 24; usar 1 m³ = 10.000 L dá 154; esquecer as 12 sapatas (320 L ÷ 250) dá 2.</p>"
+  },
+  {
+   "id": "m09-q58",
+   "sub": "hora decimal x hora:minuto",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um operador de retroescavadeira contratado pela prefeitura recebe R$ 90,00 por hora trabalhada, pago proporcionalmente aos minutos. Em um dia, ele trabalhou das 7h20 às 11h50 e das 13h05 às 16h25. O valor a receber por esse dia é",
+   "alternativas": [
+    "R$ 675,00",
+    "R$ 702,00",
+    "R$ 720,00",
+    "R$ 817,50",
+    "R$ 705,00"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se o valor do dia. Dados: R$ 90,00 por hora; períodos 7h20–11h50 e 13h05–16h25.</li><li>Montagem: some as durações em h e min e só então multiplique pelo valor da hora.</li><li>Manhã: de 7h20 a 11h50 = 4 h 30 min. Tarde: de 13h05 a 16h25 = 3 h 20 min.</li><li>Total: 4 h 30 min + 3 h 20 min = 7 h 50 min.</li><li>Valor: 7 × 90 = 630; 50 min = <span class=\"frac\"><span>5</span><span>6</span></span> h, e <span class=\"frac\"><span>5</span><span>6</span></span> × 90 = 75. Total: 630 + 75 = 705.</li><li>Conferência: R$ 1,50 por minuto × 470 min = R$ 705,00. Resposta: R$ 705,00.</li></ol><p><b>Erro típico:</b> ler 7 h 50 min como 7,5 h dá R$ 675,00; como 7,8 h dá R$ 702,00; arredondar para 8 h dá R$ 720,00; não descontar o almoço (7h20 a 16h25) dá R$ 817,50.</p>"
+  },
+  {
+   "id": "m09-q59",
+   "sub": "dividir duração em partes iguais",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um treinamento da Defesa Civil municipal começou às 8h10 e terminou às 12h00. Ele foi formado por 6 palestras de mesma duração, uma após a outra, com um intervalo de 8 min entre cada palestra e a seguinte. Cada palestra durou",
+   "alternativas": [
+    "31 min 40 s",
+    "30 min 20 s",
+    "35 min",
+    "38 min",
+    "38 min 20 s"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se a duração de cada palestra. Dados: das 8h10 às 12h00; 6 palestras iguais; intervalos de 8 min.</li><li>Montagem: tempo total − intervalos, dividido por 6. Entre 6 palestras há só 5 intervalos.</li><li>Tempo total: de 8h10 a 12h00 = 3 h 50 min = 230 min.</li><li>Intervalos: 5 × 8 = 40 min. Tempo de palestras: 230 − 40 = 190 min.</li><li>Divisão: 190 ÷ 6 = 31 min e sobram 4 min; 4 min = 240 s, e 240 ÷ 6 = 40 s.</li><li>Conferência: 6 × 31 min 40 s = 190 min; + 40 min = 230 min. Resposta: 31 min 40 s.</li></ol><p><b>Erro típico:</b> não descontar os intervalos (230 ÷ 6) dá 38 min 20 s; contar 6 intervalos dá 30 min 20 s; achar 4 h 10 min de duração total dá 35 min; dividir 190 por 5 dá 38 min.</p>"
+  },
+  {
+   "id": "m09-q60",
+   "sub": "velocidade × tempo",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um rolo compactador, a 1,8 km/h constantes, deve percorrer 5 vezes um trecho de 360 m de uma rua municipal; cada passada é um percurso completo do trecho. Entre uma passada e a seguinte, ele gasta 2 min em manobra. Se a primeira passada começa às 7h45, a compactação termina às",
+   "alternativas": [
+    "8h45",
+    "8h55",
+    "8h53",
+    "9h33",
+    "8h05"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se o horário de término. Dados: 1,8 km/h; 5 passadas de 360 m; 2 min de manobra entre passadas; início às 7h45.</li><li>Montagem: tempo = distância ÷ velocidade, com a velocidade em metros por minuto; depois some as manobras.</li><li>Velocidade: 1,8 km/h = 1.800 m em 60 min = 30 m/min.</li><li>Percurso: 5 × 360 = 1.800 m; tempo: 1.800 ÷ 30 = 60 min.</li><li>Manobras: 5 passadas têm 4 intervalos; 4 × 2 = 8 min. Total: 68 min = 1 h 8 min.</li><li>Término: 7h45 + 1 h 8 min = 8h53. Conferência: 60 min rodando + 8 min parado. Resposta: 8h53.</li></ol><p><b>Erro típico:</b> esquecer as manobras dá 8h45; contar 5 manobras dá 8h55; converter 1,8 km/h em 18 m/min dá 108 min e 9h33; calcular uma só passada (12 + 8 min) dá 8h05.</p>"
   }
  ],
  "mapa": {

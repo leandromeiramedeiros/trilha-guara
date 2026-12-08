@@ -1194,6 +1194,176 @@
    "correta": 4,
    "explicacao": "A NBR 5410:2004 (Tabela 52) fixa a seção mínima do condutor de aterramento enterrado no solo conforme a proteção que ele tem:<br>• protegido contra corrosão e contra danos mecânicos: cobre 2,5 mm², aço 10 mm²;<br>• protegido contra corrosão, mas não contra danos mecânicos: cobre 16 mm², aço 16 mm²;<br>• <b>sem proteção contra corrosão: cobre 50 mm²</b> (solos ácidos ou alcalinos), aço 80 mm².<br>Distratores: 2,5 mm² e 16 mm² valem para o cobre protegido contra corrosão; 10 mm² é o aço protegido; 25 mm² não aparece na Tabela 52 da NBR 5410:2004. Quanto menos protegido, mais grosso o condutor, para compensar a corrosão.",
    "fonte": "ABNT NBR 5410:2004, Tabela 52"
+  },
+  {
+   "id": "ce17-q38",
+   "sub": "previsão de carga: iluminação + TUG",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Uma cozinha residencial retangular mede 3,0 m × 4,0 m. Aplicando os critérios mínimos da NBR 5410:2004 para a carga de iluminação e para as tomadas de uso geral, a carga total prevista para essa cozinha é de",
+   "alternativas": [
+    "1.900 VA.",
+    "2.060 VA.",
+    "2.160 VA.",
+    "2.560 VA.",
+    "560 VA."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se a carga total (iluminação + TUG) de uma cozinha de 3,0 m × 4,0 m. Dados úteis: área e perímetro.</li><li>Regras: iluminação = 100 VA nos primeiros 6 m² + 60 VA a cada 4 m² inteiros; cozinha = 1 tomada a cada 3,5 m de perímetro ou fração, 600 VA nas 3 primeiras e 100 VA nas demais.</li><li>Área = 3 × 4 = 12 m². Excesso: 12 − 6 = 6 m² → 1 bloco inteiro de 4 m². Iluminação = 100 + 60 = 160 VA.</li><li>Perímetro = 2 × (3 + 4) = 14 m. 14 ÷ 3,5 = 4 exatos → 4 tomadas (não sobra fração).</li><li>TUG = 3 × 600 + 1 × 100 = 1.900 VA.</li><li>Total = 1.900 + 160 = <b>2.060 VA</b>. Conferência: a cozinha fica perto de 2 kVA, como no exemplo de referência.</li></ol><p><b>Erro típico:</b> 1.900 VA esquece a iluminação; 2.160 VA arredonda 4 exatos para 5 tomadas; 2.560 VA dá 600 VA às 4 tomadas; 560 VA usa 100 VA por tomada, regra de sala.</p>",
+   "fonte": "NBR 5410:2004, itens 9.5.2.1.2, 9.5.2.2.1 e 9.5.2.2.2"
+  },
+  {
+   "id": "ce17-q39",
+   "sub": "corrente de projeto (TUE monofásica)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um aparelho de ar-condicionado de 1.980 W, com fator de potência 0,9, será ligado em circuito independente monofásico de 220 V. A corrente de projeto desse circuito é de, aproximadamente,",
+   "alternativas": [
+    "9,0 A.",
+    "8,1 A.",
+    "17,3 A.",
+    "10,0 A.",
+    "5,8 A."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se a corrente do circuito. Dados: P = 1.980 W, FP = 0,9, V = 220 V, monofásico.</li><li>Montagem: I = P ÷ (V × FP), ou seja, primeiro a potência aparente S = P ÷ FP, depois I = S ÷ V.</li><li>S = 1.980 ÷ 0,9 = 2.200 VA.</li><li>I = 2.200 ÷ 220 = <b>10,0 A</b>. Prova real: 220 × 10 × 0,9 = 1.980 W.</li></ol><p><b>Erro típico:</b> 9,0 A ignora o fator de potência (1.980 ÷ 220); 8,1 A multiplica pelo FP em vez de dividir; 17,3 A usa 127 V; 5,8 A divide também por √3, como se o circuito fosse trifásico.</p>",
+   "fonte": "Relação entre potências: S = V × I e P = S × FP (circuito monofásico)"
+  },
+  {
+   "id": "ce17-q40",
+   "sub": "corrente de projeto trifásica",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "A bomba de recalque trifásica de uma escola municipal absorve da rede potência ativa de 9,12 kW, com fator de potência 0,8, em 220 V (tensão de linha). Adotando √3 × 220 ≈ 380, a corrente de projeto do circuito é de, aproximadamente,",
+   "alternativas": [
+    "30,0 A.",
+    "24,0 A.",
+    "19,2 A.",
+    "51,8 A.",
+    "17,3 A."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se a corrente de linha. Dados: P = 9,12 kW = 9.120 W (já é a potência absorvida), FP = 0,8, V = 220 V de linha, trifásico.</li><li>Montagem: I = P ÷ (√3 × V × FP). Primeiro S = P ÷ FP; depois I = S ÷ (√3 × V).</li><li>S = 9.120 ÷ 0,8 = 11.400 VA.</li><li>I = 11.400 ÷ 380 = <b>30,0 A</b>. Prova real: 380 × 30 = 11.400 VA; × 0,8 = 9.120 W.</li></ol><p><b>Erro típico:</b> 24,0 A esquece o fator de potência; 19,2 A multiplica pelo FP; 51,8 A esquece o √3 (conta de monofásico); 17,3 A usa √3 × 380 ≈ 660, tensão que não é a da rede.</p>",
+   "fonte": "Corrente trifásica: I = P ÷ (√3 × V × FP), com V de linha"
+  },
+  {
+   "id": "ce17-q41",
+   "sub": "demanda e fator de demanda",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "O alimentador trifásico de uma unidade básica de saúde, em 220 V (tensão de linha), atende potência instalada de 38 kW. Considere fator de demanda 0,6, fator de potência unitário e √3 × 220 ≈ 380. A corrente de demanda do alimentador é de, aproximadamente,",
+   "alternativas": [
+    "100 A.",
+    "103,6 A.",
+    "34,5 A.",
+    "179,5 A.",
+    "60 A."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se a corrente da demanda (não da carga instalada). Dados: 38 kW instalados, FD = 0,6, FP = 1, 220 V de linha, trifásico.</li><li>Montagem: demanda = FD × potência instalada; depois I = demanda ÷ (√3 × V × FP).</li><li>Demanda = 0,6 × 38 = 22,8 kW = 22.800 W.</li><li>I = 22.800 ÷ 380 = <b>60 A</b>. Conferência: 380 × 60 = 22.800 W.</li></ol><p><b>Erro típico:</b> 100 A esquece o fator de demanda (38.000 ÷ 380); 103,6 A esquece o √3; 34,5 A divide por 660 (√3 × 380), tensão errada; 179,5 A divide por 127 V, a tensão de fase.</p>",
+   "fonte": "Fator de demanda = demanda máxima ÷ potência instalada; I = P ÷ (√3 × V × FP)"
+  },
+  {
+   "id": "ce17-q42",
+   "sub": "energia e consumo (kWh)",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Na casa de acolhimento municipal, um chuveiro de 6.000 W fica ligado, somando todos os banhos, 40 minutos por dia, durante 30 dias. Com tarifa de R$ 0,75 por kWh, o custo mensal da energia desse chuveiro é de",
+   "alternativas": [
+    "R$ 54,00.",
+    "R$ 22,50.",
+    "R$ 90,00.",
+    "R$ 3,00.",
+    "R$ 5.400,00."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se o custo mensal. Dados: P = 6.000 W, 40 min/dia, 30 dias, R$ 0,75/kWh.</li><li>Montagem: energia (kWh) = potência (kW) × tempo (h); custo = energia × tarifa.</li><li>Converter: 6.000 W = 6 kW; 40 min = <span class=\"frac\"><span>40</span><span>60</span></span> h = <span class=\"frac\"><span>2</span><span>3</span></span> h.</li><li>Energia por dia = 6 × <span class=\"frac\"><span>2</span><span>3</span></span> = 4 kWh. No mês: 4 × 30 = 120 kWh.</li><li>Custo = 120 × 0,75 = <b>R$ 90,00</b>. Conferência: 3 kWh por R$ 2,25 → 120 kWh = 40 × 2,25 = 90.</li></ol><p><b>Erro típico:</b> R$ 54,00 lê 40 min como 0,4 h; R$ 22,50 usa 10 min/dia (um banho só); R$ 3,00 é o custo de um dia; R$ 5.400,00 não converte minutos em horas.</p>",
+   "fonte": "Energia = potência × tempo (kWh)"
+  },
+  {
+   "id": "ce17-q43",
+   "sub": "método dos lúmens",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "O almoxarifado da Prefeitura, de 12 m × 15 m, deve ter iluminância média de 300 lux. Pelo método dos lúmens, adotaram-se fator de utilização 0,6 e fator de depreciação 0,75. Cada luminária tem 2 lâmpadas de 3.000 lm. O número mínimo de luminárias é",
+   "alternativas": [
+    "15.",
+    "20.",
+    "9.",
+    "40.",
+    "5."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se o número de luminárias. Dados: A = 12 × 15 = 180 m², E = 300 lux, u = 0,6, d = 0,75, luminária com 2 × 3.000 = 6.000 lm.</li><li>Montagem: Φ total = E × A ÷ (u × d); nº de luminárias = Φ total ÷ fluxo de uma luminária.</li><li>E × A = 300 × 180 = 54.000 lm.</li><li>u × d = 0,6 × 0,75 = 0,45. Φ total = 54.000 ÷ 0,45 = 120.000 lm.</li><li>Luminárias = 120.000 ÷ 6.000 = <b>20</b>. Conferência: 20 × 6.000 × 0,45 ÷ 180 = 300 lux.</li></ol><p><b>Erro típico:</b> 15 esquece o fator de depreciação; 9 esquece u e d; 40 divide pelo fluxo de uma lâmpada só (3.000 lm); 5 multiplica por u × d em vez de dividir.</p>",
+   "fonte": "Método dos lúmens: Φ = E × A ÷ (u × d)"
+  },
+  {
+   "id": "ce17-q44",
+   "sub": "eletroduto: taxa de ocupação",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Na obra de uma escola municipal, um eletroduto tem área interna útil de 350 mm². Cada condutor isolado a ser passado tem área de seção externa de 16 mm². Respeitada a taxa máxima de ocupação da NBR 5410:2004, o número máximo de condutores nesse eletroduto é",
+   "alternativas": [
+    "9.",
+    "11.",
+    "6.",
+    "8.",
+    "21."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se quantos condutores cabem. Dados: área útil 350 mm², cada condutor 16 mm².</li><li>Regra: com 3 ou mais condutores, a ocupação máxima é de 40% da área útil.</li><li>Área ocupável = 0,40 × 350 = 140 mm².</li><li>140 ÷ 16 = 8,75 condutores.</li><li>Arredonda-se para baixo: <b>8 condutores</b> (8 × 16 = 128 mm² ≤ 140; 9 × 16 = 144 mm² passa do limite). Como 8 ≥ 3, a taxa de 40% vale mesmo.</li></ol><p><b>Erro típico:</b> 9 arredonda 8,75 para cima; 11 usa 53%, taxa de 1 condutor; 6 usa 31%, taxa de 2 condutores; 21 usa a área inteira, sem taxa.</p>",
+   "fonte": "NBR 5410:2004, item 6.2.11.1.6"
+  },
+  {
+   "id": "ce17-q45",
+   "sub": "SPDA: condutores de descida (quantitativo)",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um prédio municipal tem planta retangular de 25 m × 40 m. No projeto de SPDA, considere que as descidas serão distribuídas uniformemente ao longo do perímetro da cobertura, com distância máxima de 15 m entre descidas vizinhas. O número mínimo de condutores de descida é",
+   "alternativas": [
+    "8.",
+    "5.",
+    "6.",
+    "10.",
+    "9."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se o número mínimo de descidas. Dados: planta 25 m × 40 m; espaçamento máximo de 15 m ao longo do perímetro (dado do enunciado).</li><li>Montagem: o perímetro é um contorno fechado, então nº de descidas = perímetro ÷ espaçamento, arredondado para cima (não se soma 1).</li><li>Perímetro = 2 × (25 + 40) = 130 m.</li><li>130 ÷ 15 ≈ 8,67 → arredonda para cima: <b>9 descidas</b>.</li><li>Conferência: 130 ÷ 9 ≈ 14,4 m ≤ 15 m (atende); com 8, daria 16,25 m (não atende).</li></ol><p><b>Erro típico:</b> 8 arredonda para baixo; 5 usa só o semiperímetro (65 m); 6 distribui descidas só nas duas fachadas de 40 m; 10 soma 1 como se o contorno fosse uma linha aberta.</p>",
+   "fonte": "Dado do enunciado; descidas do SPDA distribuídas ao longo do perímetro (NBR 5419-3)"
+  },
+  {
+   "id": "ce17-q46",
+   "sub": "TUG: demais cômodos (corredor)",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "O corredor de uma residência mede 1,0 m × 7,0 m. Pelos critérios mínimos da NBR 5410:2004 para tomadas de uso geral, a potência total a prever para as tomadas desse corredor é de",
+   "alternativas": [
+    "400 VA.",
+    "100 VA.",
+    "300 VA.",
+    "500 VA.",
+    "2.000 VA."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se a potência das TUG de um corredor de 1,0 m × 7,0 m (cômodo do grupo \"demais cômodos\").</li><li>Regra: até 6 m², 1 tomada; acima de 6 m², 1 tomada a cada 5 m de perímetro ou fração; 100 VA por tomada.</li><li>Área = 1 × 7 = 7 m² → passa de 6 m², então vale o critério do perímetro.</li><li>Perímetro = 2 × (1 + 7) = 16 m. 16 ÷ 5 = 3,2 → fração conta: 4 tomadas.</li><li>Potência = 4 × 100 = <b>400 VA</b>. Conferência: 4 tomadas cobrem até 20 m de perímetro ≥ 16 m.</li></ol><p><b>Erro típico:</b> 100 VA aplica a regra de \"até 6 m²\" (1 tomada); 300 VA arredonda 3,2 para baixo; 500 VA usa 3,5 m de perímetro, regra de cozinha; 2.000 VA usa também os 600 VA da cozinha.</p>",
+   "fonte": "NBR 5410:2004, itens 9.5.2.2.1 e 9.5.2.2.2"
+  },
+  {
+   "id": "ce17-q47",
+   "sub": "seção do condutor de proteção (PE)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na fiscalização do projeto elétrico de uma creche municipal, um circuito tem fases de cobre de 25 mm², e o projetista especificou condutor de proteção (PE), também de cobre, de 10 mm². Pelo critério simplificado da NBR 5410:2004, a especificação",
+   "alternativas": [
+    "atende, pois o PE pode ter metade da seção da fase.",
+    "não atende, pois o PE deve ser igual à fase, 25 mm².",
+    "não atende, pois com fase de 25 mm² o PE mínimo é 16 mm².",
+    "atende, pois 10 mm² é o mínimo para qualquer PE de cobre.",
+    "não atende, pois o PE deve ser metade da fase, 12,5 mm²."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se se o PE de 10 mm² atende, com fases de cobre de 25 mm² (PE do mesmo material da fase).</li><li>Regra da Tabela 58: fase até 16 mm² → PE igual à fase; fase acima de 16 até 35 mm² → PE de 16 mm²; fase acima de 35 mm² → PE com metade da seção da fase.</li><li>Onde cai 25 mm²? Está acima de 16 e abaixo de 35 → faixa do meio.</li><li>Logo, o PE mínimo é 16 mm².</li><li>Comparar: 10 mm² &lt; 16 mm² → <b>não atende; o PE mínimo é 16 mm²</b>.</li></ol><p><b>Erro típico:</b> usar metade da fase (12,5 mm² ou \"pode ser 10\"), que só vale acima de 35 mm²; exigir PE igual à fase, que só vale até 16 mm²; inventar um mínimo fixo de 10 mm², que não existe no critério.</p>",
+   "fonte": "NBR 5410:2004, Tabela 58"
   }
  ],
  "mapa": {

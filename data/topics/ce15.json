@@ -1131,6 +1131,176 @@
    "correta": 0,
    "explicacao": "Nega é a penetração permanente da estaca por golpe do martelo, medida numa série de 10 golpes (NBR 6122:2022, item 3.34). Repique é a parcela elástica do deslocamento: a estaca desce e volta (item 3.36).\n\nPassos:\n1. Penetração permanente na série: 30 mm.\n2. Número de golpes: 10.\n3. Nega: 30 ÷ 10 = 3 mm por golpe.\n4. Uso: comparar com a nega especificada para decidir quando parar a cravação.\n\nErros que levam aos distratores:\n- 30 mm por golpe: esqueceu de dividir pelos 10 golpes e trocou nega por repique;\n- repique de 3 mm: o repique é a parcela elástica, não a permanente;\n- 0,3 mm por golpe: dividiu por 100; além disso, nega não dispensa prova de carga;\n- nega como parcela elástica: inverteu os conceitos de nega e repique.",
    "fonte": "NBR 6122:2022, itens 3.34 e 3.36"
+  },
+  {
+   "id": "ce15-q38",
+   "sub": "dimensionamento geométrico de sapata (abas iguais)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um pilar de seção 20 cm × 70 cm transmite carga vertical permanente de 1.000 kN a uma sapata, em solo com tensão admissível de 0,35 MPa. Considere o peso próprio mínimo da sapata exigido pela NBR 6122:2022 e despreze outras ações. Para uma sapata retangular de área mínima, com abas (balanços) iguais nas duas direções, as dimensões em planta são:",
+   "alternativas": [
+    "1,20 m × 2,50 m.",
+    "1,75 m × 1,75 m.",
+    "1,50 m × 2,00 m.",
+    "1,40 m × 1,90 m.",
+    "1,00 m × 3,00 m."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se B × L da sapata. Dados: pilar 0,20 m × 0,70 m; carga permanente 1.000 kN; σ adm = 0,35 MPa; abas iguais.</li><li>Peso próprio mínimo de 5% (NBR 6122): carga total = 1.000 × 1,05 = <b>1.050 kN</b>.</li><li>Converta: 0,35 MPa = 350 kN/m². Área = 1.050 ÷ 350 = <b>3,0 m²</b>.</li><li>Abas iguais: L − B = 0,70 − 0,20 = <b>0,50 m</b>. Então B × (B + 0,50) = 3,0.</li><li>Testando B = 1,50: 1,50 × 2,00 = 3,0 m². Logo <b>1,50 m × 2,00 m</b>.</li><li>Conferência: abas (1,50 − 0,20) ÷ 2 = 0,65 m e (2,00 − 0,70) ÷ 2 = 0,65 m. Iguais, e a área fecha.</li></ol><p><b>Erro típico:</b> 1,20 × 2,50 e 1,00 × 3,00 têm os 3,0 m², mas abas desiguais (0,50 e 0,90; 0,40 e 1,15). 1,75 × 1,75 é a sapata quadrada: cobre a área, mas sob pilar retangular dá abas de 0,775 e 0,525 m. 1,40 × 1,90 tem abas iguais, porém só 2,66 m², menos que o necessário.</p>",
+   "fonte": "NBR 6122:2022 (peso próprio mínimo de 5%)"
+  },
+  {
+   "id": "ce15-q39",
+   "sub": "bloco sobre 3 estacas: método das bielas",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um bloco rígido sobre três estacas iguais recebe de um pilar centrado a carga de 1.800 kN, já incluído o peso próprio do bloco. Cada biela vai do eixo do pilar ao eixo de uma estaca: sobe 1,20 m na vertical e anda 0,50 m na horizontal. Pelo método das bielas, a força de compressão em cada biela é:",
+   "alternativas": [
+    "650 kN.",
+    "600 kN.",
+    "975 kN.",
+    "1.560 kN.",
+    "250 kN."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se a compressão C em uma biela. Dados: P = 1.800 kN; 3 estacas; projeções da biela 1,20 m (vertical) e 0,50 m (horizontal).</li><li>Carga por estaca: R = P ÷ 3 = 1.800 ÷ 3 = <b>600 kN</b>.</li><li>Comprimento da biela (triângulo 5-12-13): √(0,50² + 1,20²) = √1,69 = <b>1,30 m</b>.</li><li>sen α = vertical ÷ biela = 1,20 ÷ 1,30 = <span class=\"frac\"><span>12</span><span>13</span></span>.</li><li>C = R ÷ sen α = 600 × <span class=\"frac\"><span>13</span><span>12</span></span> = <b>650 kN</b>.</li><li>Conferência: a biela é inclinada, então C tem de ser um pouco maior que R = 600 kN. 650 kN está coerente.</li></ol><p><b>Erro típico:</b> 600 kN é a reação da estaca (parou antes). 975 kN dividiu a carga por 2 estacas. 1.560 kN dividiu por cos α (5/13) em vez de sen α. 250 kN é R ÷ tg α, a fórmula do tirante.</p>",
+   "fonte": "Método das bielas (equilíbrio do nó da estaca)"
+  },
+  {
+   "id": "ce15-q40",
+   "sub": "bloco sobre 2 estacas: método das bielas",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um bloco rígido sobre duas estacas recebe de um pilar centrado a carga de 2.400 kN, já incluído o peso próprio do bloco. Cada biela vai do eixo do pilar ao eixo de uma estaca: sobe 1,20 m na vertical e anda 0,90 m na horizontal. Pelo método das bielas, a força de tração no tirante é:",
+   "alternativas": [
+    "1.500 kN.",
+    "1.800 kN.",
+    "1.200 kN.",
+    "900 kN.",
+    "1.600 kN."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se a tração T no tirante. Dados: P = 2.400 kN; 2 estacas; biela com 1,20 m na vertical e 0,90 m na horizontal.</li><li>Carga por estaca: R = 2.400 ÷ 2 = <b>1.200 kN</b>.</li><li>tg α = vertical ÷ horizontal = 1,20 ÷ 0,90 = <span class=\"frac\"><span>4</span><span>3</span></span>.</li><li>T = R ÷ tg α = 1.200 × <span class=\"frac\"><span>3</span><span>4</span></span> = <b>900 kN</b>.</li><li>Conferência pelo triângulo 3-4-5: biela de 1,50 m, sen α = 0,8, C = 1.200 ÷ 0,8 = 1.500 kN; e 1.500² = 1.200² + 900². Fecha.</li></ol><p><b>Erro típico:</b> 1.500 kN é a força na biela, não no tirante. 1.200 kN é só a reação da estaca. 1.600 kN multiplicou R por tg α em vez de dividir. 1.800 kN usou como horizontal a distância de 1,80 m entre as estacas, e não a metade.</p>",
+   "fonte": "Método das bielas (equilíbrio do nó da estaca)"
+  },
+  {
+   "id": "ce15-q41",
+   "sub": "número de estacas com peso próprio e FS",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um pilar transmite 2.300 kN de carga vertical permanente a um bloco de coroamento. A carga de ruptura de cada estaca, 960 kN, foi obtida com provas de carga executadas na fase de projeto, em número que atende à NBR 6122:2022. Considerando o peso próprio mínimo do bloco e o fator de segurança global da norma para esse caso, o número mínimo de estacas é:",
+   "alternativas": [
+    "4.",
+    "5.",
+    "6.",
+    "3.",
+    "8."
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se o número de estacas. Dados: 2.300 kN permanentes; ruptura de 960 kN por estaca, com provas de carga.</li><li>Peso próprio mínimo do bloco, 5%: 2.300 × 1,05 = <b>2.415 kN</b>.</li><li>Fundação profunda com provas de carga: FS global = 1,6. Admissível = 960 ÷ 1,6 = <b>600 kN</b> por estaca.</li><li>Número: 2.415 ÷ 600 = <b>4,025</b>.</li><li>Arredonde sempre para cima: <b>5 estacas</b>. Conferência: 4 × 600 = 2.400 kN, menos que 2.415 kN.</li></ol><p><b>Erro típico:</b> 4 esqueceu os 5% (2.300 ÷ 600 = 3,83). 6 usou FS 2,0 de método semiempírico (2.415 ÷ 480 = 5,03). 8 usou FS 3,0, de fundação rasa (2.415 ÷ 320 = 7,5). 3 não aplicou FS (2.415 ÷ 960 = 2,5).</p>",
+   "fonte": "NBR 6122:2022 (peso próprio mínimo de 5%; FS 1,6 com provas de carga, item 6.2.1.2.2)"
+  },
+  {
+   "id": "ce15-q42",
+   "sub": "capacidade de carga de estaca (ponta + atrito)",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Uma estaca pré-moldada quadrada de 40 cm de lado tem 12 m de comprimento. Por método semiempírico, sem provas de carga, obteve-se atrito lateral unitário de 25 kPa nos 4 m superiores e de 50 kPa nos 8 m inferiores, e resistência de ponta unitária de 2.500 kPa. Com o fator de segurança global da NBR 6122:2022, a carga admissível da estaca é:",
+   "alternativas": [
+    "1.200 kN.",
+    "400 kN.",
+    "750 kN.",
+    "300 kN.",
+    "600 kN."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se a carga admissível. Dados: lado 0,40 m; camadas de 4 m (25 kPa) e 8 m (50 kPa); ponta 2.500 kPa; 1 kPa = 1 kN/m².</li><li>Geometria: perímetro = 4 × 0,40 = <b>1,6 m</b>; área da ponta = 0,40 × 0,40 = <b>0,16 m²</b>.</li><li>Atrito: Ql = 1,6 × (4 × 25 + 8 × 50) = 1,6 × 500 = <b>800 kN</b>.</li><li>Ponta: Qp = 0,16 × 2.500 = <b>400 kN</b>. Ruptura: Qu = 800 + 400 = <b>1.200 kN</b>.</li><li>Método semiempírico: FS = 2,0. Admissível = 1.200 ÷ 2 = <b>600 kN</b>. Conferência: metade da ruptura, como deve ser.</li></ol><p><b>Erro típico:</b> 1.200 kN é a ruptura, sem FS. 750 kN usou FS 1,6, que exige provas de carga. 400 kN usou FS 3,0, de fundação rasa. 300 kN tomou o lado (0,40 m) como perímetro: atrito de 200 kN, ruptura de 600 kN.</p>",
+   "fonte": "NBR 6122:2022, item 6.2.1.2.1"
+  },
+  {
+   "id": "ce15-q43",
+   "sub": "sapata com carga excêntrica: área comprimida",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma sapata de 2,0 m × 3,6 m recebe carga com excentricidade e numa só direção, a do lado de 3,6 m, com solicitações características. Considere que, para e maior que L/6, o comprimento comprimido da base vale 3 × (L/2 − e), sendo L = 3,6 m. Pela NBR 6122:2022, a maior excentricidade admissível é:",
+   "alternativas": [
+    "1,2 m.",
+    "0,6 m.",
+    "1,0 m.",
+    "1,4 m.",
+    "1,8 m."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se o e máximo. Dados: B = 2,0 m; L = 3,6 m; solicitações características; comprimido = 3 × (L/2 − e).</li><li>Regra (características): área comprimida ≥ <span class=\"frac\"><span>2</span><span>3</span></span> da total. Como B não muda, basta o comprimento comprimido ≥ <span class=\"frac\"><span>2</span><span>3</span></span> × 3,6 = <b>2,4 m</b>.</li><li>Equação: 3 × (1,8 − e) = 2,4 → 1,8 − e = <b>0,8</b>.</li><li>e = 1,8 − 0,8 = <b>1,0 m</b>.</li><li>Conferência: 1,0 m > L/6 = 0,6 m, então a expressão dada vale; e 3 × 0,8 = 2,4 m = <span class=\"frac\"><span>2</span><span>3</span></span> de 3,6 m.</li></ol><p><b>Erro típico:</b> 1,2 m usou 50%, que é o limite para solicitações de cálculo. 0,6 m é L/6, o limite para a base toda comprimida, mais rigoroso que a norma. 1,4 m aplicou 2/3 só à metade do lado (1,2 m). 1,8 m é L/2, com a carga na borda.</p>",
+   "fonte": "NBR 6122:2022 (sapata com carga excêntrica: área comprimida mínima)"
+  },
+  {
+   "id": "ce15-q44",
+   "sub": "viga alavanca: alívio de 50%",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um pilar de divisa com 900 kN e um pilar interno com 1.200 kN, ambos de cargas permanentes, são ligados por viga alavanca. A distância entre os eixos dos pilares é 4,0 m, e o centro da sapata de divisa fica 0,40 m para dentro do eixo do pilar de divisa. Considere a reação na sapata de divisa R = P × 4,0 ÷ (4,0 − 0,40). Pela NBR 6122:2022, a fundação do pilar interno deve ser dimensionada para:",
+   "alternativas": [
+    "1.150 kN.",
+    "1.100 kN.",
+    "1.200 kN.",
+    "1.250 kN.",
+    "1.000 kN."
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se a carga de projeto da fundação do pilar interno. Dados: 900 kN (divisa), 1.200 kN (interno), vão de 4,0 m, excentricidade de 0,40 m.</li><li>Reação na sapata de divisa: R = 900 × 4,0 ÷ 3,6 = <b>1.000 kN</b>.</li><li>Alívio no pilar interno (a viga alavanca transfere a diferença): 1.000 − 900 = <b>100 kN</b>.</li><li>NBR 6122: considerar só 50% do alívio: 0,5 × 100 = <b>50 kN</b>.</li><li>Carga de projeto: 1.200 − 50 = <b>1.150 kN</b>. Conferência: fica entre 1.100 (alívio total) e 1.200 (sem alívio).</li></ol><p><b>Erro típico:</b> 1.100 kN descontou o alívio inteiro. 1.200 kN ignorou o alívio. 1.250 kN somou os 50 kN em vez de subtrair. 1.000 kN é a reação na sapata de divisa, outra grandeza.</p>",
+   "fonte": "NBR 6122:2022 (alívio por viga alavanca: considerar 50%)"
+  },
+  {
+   "id": "ce15-q45",
+   "sub": "tubulão",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um tubulão a céu aberto com fuste de 0,80 m de diâmetro recebe 3.000 kN, já incluído o peso próprio, e apoia a base circular em solo com tensão admissível de 1,0 MPa. A parede da base alargada forma 60° com a horizontal. Considere π = 3 e tg 60° = 1,7, e despreze o rodapé. A altura da base alargada é:",
+   "alternativas": [
+    "0,60 m.",
+    "2,04 m.",
+    "0,35 m.",
+    "1,02 m.",
+    "0,17 m."
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se a altura H da base. Dados: 3.000 kN; 1,0 MPa = 1.000 kN/m²; fuste 0,80 m; ângulo de 60°; π = 3; tg 60° = 1,7.</li><li>Área da base: 3.000 ÷ 1.000 = <b>3,0 m²</b>.</li><li>Diâmetro: π × D² ÷ 4 = 3,0 → 3 × D² = 12 → D² = 4 → <b>D = 2,0 m</b>.</li><li>Aba do alargamento: (2,0 − 0,80) ÷ 2 = <b>0,60 m</b>.</li><li>Altura: H = aba × tg 60° = 0,60 × 1,7 = <b>1,02 m</b>.</li><li>Conferência: 1,02 m não passa de 1,8 m e o ângulo é 60°, os limites da NBR 6122 para base de tubulão.</li></ol><p><b>Erro típico:</b> 0,60 m é a aba, sem a tangente. 2,04 m usou a diferença inteira dos diâmetros (1,20 m), sem dividir por 2, e ainda passaria de 1,8 m. 0,35 m dividiu a aba pela tangente. 0,17 m usou área = π × D², o que dá D = 1,0 m.</p>",
+   "fonte": "NBR 6122:2022, item 8.2.3.6.1"
+  },
+  {
+   "id": "ce15-q46",
+   "sub": "estaca broca",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Para as fundações do muro de uma praça municipal, os licitantes propuseram estacas tipo broca. Pela definição da NBR 6122:2022, a única proposta compatível com esse tipo de estaca é:",
+   "alternativas": [
+    "trado manual, 2,5 m de comprimento e carga de 80 kN.",
+    "trado manual, 4,0 m de comprimento e carga de 150 kN.",
+    "trado manual, 4,0 m de comprimento e carga de 80 kN.",
+    "hélice com concreto bombeado, 4,0 m e carga de 80 kN.",
+    "trado manual, 2,0 m de comprimento e carga de 120 kN."
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se a única proposta que cabe na definição de estaca broca da NBR 6122:2022.</li><li>Definição: fundação profunda perfurada com <b>trado manual</b>, preenchida com concreto, com comprimento de <b>no mínimo 3,0 m</b> e para cargas de <b>até 100 kN</b>. São três filtros.</li><li>Filtro do comprimento: as propostas de 2,5 m e de 2,0 m ficam abaixo de 3,0 m e caem.</li><li>Filtro da carga: a proposta de 150 kN passa de 100 kN e cai (a de 2,0 m, com 120 kN, também falharia aqui).</li><li>Filtro da execução: a de hélice com concreto bombeado tem 4,0 m e 80 kN, mas não usa trado manual; é outra estaca, a hélice contínua.</li><li>Sobra só a de <b>trado manual, 4,0 m e 80 kN</b>: 4,0 ≥ 3,0 e 80 ≤ 100.</li></ol>",
+   "fonte": "NBR 6122:2022, item 3.5"
+  },
+  {
+   "id": "ce15-q47",
+   "sub": "valores da NBR 6122 para sapatas",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Ao analisar o projeto de um posto de saúde, o fiscal encontra uma sapata junto à divisa com o vizinho: 1,20 m × 2,40 m em planta, base a 1,20 m de profundidade em argila, sem rocha, sobre lastro de concreto magro de 5 cm. Pela NBR 6122:2022, é correto afirmar que",
+   "alternativas": [
+    "a menor dimensão deve passar a no mínimo 1,50 m.",
+    "o lastro deve passar a ter no mínimo 10 cm.",
+    "a profundidade deve passar a no mínimo 3,0 m.",
+    "o projeto atende à norma nesses três quesitos.",
+    "a profundidade deve passar a no mínimo 1,5 m."
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se o que o projeto da sapata de divisa precisa corrigir. Dados: menor dimensão 1,20 m; profundidade 1,20 m em argila, sem rocha; lastro de 5 cm.</li><li>Menor dimensão: a NBR 6122:2022 pede no mínimo <b>60 cm</b>. 1,20 m ≥ 0,60 m: atende.</li><li>Lastro de concreto magro: a norma pede no mínimo <b>5 cm</b>. 5 cm: atende.</li><li>Divisa com vizinho: profundidade não inferior a <b>1,5 m</b>, salvo sobre rocha. 1,20 m em argila é menor que 1,5 m: <b>não atende</b>.</li><li>Logo, a profundidade deve passar a no mínimo <b>1,5 m</b>.</li></ol><p><b>Erro típico:</b> 1,50 m de menor dimensão e 10 cm de lastro não são valores da norma; 3,0 m é o comprimento mínimo de fundação profunda, não a regra da divisa; dizer que o projeto atende esquece a regra da divisa.</p>",
+   "fonte": "NBR 6122:2022 (prescrições para sapatas)"
   }
  ],
  "mapa": {

@@ -1105,6 +1105,176 @@
    "correta": 2,
    "explicacao": "A NBR 16970-2:2022 limita o deslocamento horizontal do painel de parede, em relação à base, a <b>altura ÷ 400</b>.<br>1) Passe a altura para milímetros: 3,0 m = 3.000 mm.<br>2) 3.000 ÷ 400 = <b>7,5 mm</b>.<br>Checagem: 7,5 × 400 = 3.000.<br>Erros que levam aos distratores: 6,0 mm usa altura ÷ 500, que lembra o limite h/500 entre pavimentos de edifícios de aço; 10 mm usa altura ÷ 300; 12 mm usa altura ÷ 250; 15 mm usa altura ÷ 200. O mesmo H/400 aparece na NBR 8800 para o topo dos pilares de edifícios de aço de vários pavimentos, o que ajuda a memorizar.",
    "fonte": "NBR 16970-2:2022 (projeto estrutural: deslocamento horizontal dos painéis)"
+  },
+  {
+   "id": "ce12-q38",
+   "sub": "aço: ações e coeficientes de ponderação",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "A cobertura metálica de um galpão da prefeitura tem terças biapoiadas de 6,0 m de vão, espaçadas de 1,6 m em projeção horizontal. O peso próprio característico da estrutura metálica da cobertura é 0,20 kN/m². Adote a sobrecarga mínima de cobertura da NBR 8800:2008, o coeficiente de ponderação do peso próprio de estrutura metálica dessa norma e γq = 1,5 para a sobrecarga. Desprezando o vento, o momento fletor de cálculo máximo em cada terça é",
+   "alternativas": [
+    "3,24 kN·m",
+    "2,70 kN·m",
+    "4,50 kN·m",
+    "4,14 kN·m",
+    "9,00 kN·m"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se o momento de cálculo no meio da terça. Dados: vão L = 6,0 m; faixa de influência 1,6 m; peso próprio 0,20 kN/m²; sobrecarga mínima 0,25 kN/m².</li><li>Montagem: carga de cálculo por m² = 1,25 × peso próprio + 1,5 × sobrecarga; depois × 1,6 m vira kN/m; viga biapoiada: M = q·L² ÷ 8.</li><li>Peso próprio ponderado: 1,25 × 0,20 = 0,25 kN/m². Sobrecarga ponderada: 1,5 × 0,25 = 0,375 kN/m².</li><li>Soma: 0,25 + 0,375 = 0,625 kN/m². Na terça: 0,625 × 1,6 = 1,0 kN/m.</li><li>M = 1,0 × 6,0² ÷ 8 = 36 ÷ 8 = 4,5 kN·m. Conferência: carga total na terça 6 kN; 6 × 6 ÷ 8 = 4,5.</li></ol><p><b>Erro típico:</b> 3,24 kN·m esquece os coeficientes (0,45 × 1,6 = 0,72 kN/m); 2,70 kN·m usa só a sobrecarga; 4,14 kN·m pondera só a sobrecarga e deixa o peso próprio sem o 1,25; 9,00 kN·m divide por 4 em vez de 8.</p>",
+   "fonte": "NBR 8800:2008, Tabela 1 (γg = 1,25) e Anexo B (sobrecarga de cobertura 0,25 kN/m²)"
+  },
+  {
+   "id": "ce12-q39",
+   "sub": "aço: deslocamento máximo de viga de piso",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Ao analisar o projeto de uma escola municipal com estrutura de aço, o engenheiro encontra uma viga de piso biapoiada, com vão de 8,4 m, cuja flecha calculada para a combinação de serviço é de 22 mm. Pela Tabela C.1 da NBR 8800:2008, é correto concluir que a viga",
+   "alternativas": [
+    "atende, pois o limite é 24 mm",
+    "não atende, pois o limite é 21 mm",
+    "atende, pois o limite é 33,6 mm",
+    "não atende, pois o limite é 2,4 mm",
+    "atende, pois o limite é 28 mm"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se verificar a flecha da viga de piso. Dados: vão L = 8,4 m = 8.400 mm; flecha calculada 22 mm.</li><li>Regra: para vigas de piso, a Tabela C.1 da NBR 8800:2008 limita o deslocamento vertical a L/350.</li><li>Limite: 8.400 ÷ 350 = 24 mm. Conferência: 350 × 24 = 8.400.</li><li>Comparação: 22 mm ≤ 24 mm, então a viga atende, e o limite que justifica isso é 24 mm.</li></ol><p><b>Erro típico:</b> 21 mm sai de L/400 (confundir com o H/400 dos pilares); 33,6 mm sai de L/250 e 28 mm de L/300, divisores que não são o de viga de piso; 2,4 mm erra a conversão de metro para milímetro.</p>",
+   "fonte": "NBR 8800:2008, Anexo C, Tabela C.1 (vigas de piso: L/350)"
+  },
+  {
+   "id": "ce12-q40",
+   "sub": "aço: momento resistente de seção compacta",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Uma viga de aço biapoiada de um mercado municipal tem vão de 8,0 m, seção compacta e contenção lateral contínua (sem flambagem local nem lateral com torção). O perfil tem módulo plástico Z = 880 cm³ e o aço, fy = 250 MPa. Com γa1 = 1,10, a maior carga uniformemente distribuída de cálculo que a viga pode receber, só pelo momento fletor, é",
+   "alternativas": [
+    "27,5 kN/m",
+    "12,5 kN/m",
+    "22,7 kN/m",
+    "25,0 kN/m",
+    "200 kN/m"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se q de cálculo máxima. Dados: L = 8,0 m; Z = 880 cm³; fy = 250 MPa = 25 kN/cm²; γa1 = 1,10.</li><li>Montagem: MRd = Z · fy ÷ γa1 (seção compacta). Na viga biapoiada, Msd = q · L² ÷ 8. Impor Msd = MRd.</li><li>MRd = 880 × 25 ÷ 1,10 = 22.000 ÷ 1,10 = 20.000 kN·cm = 200 kN·m.</li><li>q = 8 × MRd ÷ L² = 8 × 200 ÷ 64 = 1.600 ÷ 64 = 25 kN/m.</li><li>Prova real: 25 × 64 ÷ 8 = 200 kN·m, igual ao MRd.</li></ol><p><b>Erro típico:</b> 27,5 kN/m esquece o γa1 (MRd = 220 kN·m); 22,7 kN/m divide por 1,10 duas vezes; 12,5 kN/m usa q·L²/4; 200 kN/m esquece de elevar o vão ao quadrado.</p>",
+   "fonte": "NBR 8800:2008, item 4.8.2.3 (γa1 = 1,10) e Anexo G (Mpl = Z · fy)"
+  },
+  {
+   "id": "ce12-q41",
+   "sub": "madeira: resistência de cálculo (kmod e γw)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Ensaios de compressão paralela às fibras de um lote de madeira para uma ponte de pedestres deram resistência média de 50 MPa, com 16% de umidade. Corrija o valor para 12% pela NBR 7190 e considere: resistência característica = 0,70 × média corrigida, kmod = 0,60 e γwc = 1,4. A resistência de cálculo à compressão é",
+   "alternativas": [
+    "15,0 MPa",
+    "16,8 MPa",
+    "24,0 MPa",
+    "23,5 MPa",
+    "13,2 MPa"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se fc0,d. Dados: fU = 50 MPa; U = 16%; fk = 0,70 × f12; kmod = 0,60; γwc = 1,4.</li><li>Montagem: corrigir para 12% (f12 = fU · [1 + 3(U − 12)/100]), passar a característica e aplicar fd = kmod · fk ÷ γw.</li><li>Correção: 1 + 3 × 4 ÷ 100 = 1,12. f12 = 50 × 1,12 = 56 MPa.</li><li>Característica: fk = 0,70 × 56 = 39,2 MPa.</li><li>Cálculo: fd = 0,60 × 39,2 ÷ 1,4 = 23,52 ÷ 1,4 = 16,8 MPa.</li><li>Atalho de conferência: 0,70 × 0,60 ÷ 1,4 = 0,30; 0,30 × 56 = 16,8 MPa.</li></ol><p><b>Erro típico:</b> 15,0 MPa pula a correção de umidade (0,30 × 50); 13,2 MPa corrige ao contrário (50 × 0,88); 24,0 MPa esquece o fator 0,70; 23,5 MPa para antes de dividir por γwc.</p>",
+   "fonte": "NBR 7190: correção de umidade para 12% e fd = kmod · fk ÷ γw"
+  },
+  {
+   "id": "ce12-q42",
+   "sub": "madeira: peça tracionada",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "O banzo inferior de uma tesoura de madeira de um barracão municipal é uma peça de 6 cm × 12 cm, tracionada paralelamente às fibras. Considere ft0,k = 60 MPa, kmod = 0,60 e γwt = 1,8 (NBR 7190:1997), e despreze os enfraquecimentos da ligação. A força de tração resistente de cálculo da peça é",
+   "alternativas": [
+    "185 kN",
+    "240 kN",
+    "259 kN",
+    "14,4 kN",
+    "144 kN"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se Nt,Rd. Dados: seção 6 × 12 cm; ft0,k = 60 MPa; kmod = 0,60; γwt = 1,8.</li><li>Montagem: ft0,d = kmod · ft0,k ÷ γwt; depois Nt,Rd = A · ft0,d, com MPa convertido para kN/cm² (÷ 10).</li><li>Área: A = 6 × 12 = 72 cm² (passa dos 50 cm² e dos 5 cm mínimos de peça principal).</li><li>ft0,d = 0,60 × 60 ÷ 1,8 = 36 ÷ 1,8 = 20 MPa = 2,0 kN/cm².</li><li>Nt,Rd = 72 × 2,0 = 144 kN. Conferência: 20 MPa × 7.200 mm² = 144.000 N.</li></ol><p><b>Erro típico:</b> 185 kN usa γw = 1,4 em vez do 1,8 dado; 240 kN esquece o kmod; 259 kN não divide pelo γwt; 14,4 kN erra a conversão de MPa para kN/cm².</p>",
+   "fonte": "NBR 7190:1997: fd = kmod · fk ÷ γw, com γwt = 1,8"
+  },
+  {
+   "id": "ce12-q43",
+   "sub": "pré-moldados: tolerâncias de montagem",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um galpão pré-fabricado de concreto da prefeitura tem 60 m de comprimento. Na montagem, o maior desvio em planta entre apoios consecutivos foi 0,8 cm, e o desvio acumulado na última linha de apoios chegou a 5,0 cm. Pela NBR 9062:2017 (±1,0 cm entre apoios consecutivos, com acumulado até 0,1% do comprimento), a montagem",
+   "alternativas": [
+    "não atende: o acumulado admitido é 0,6 cm",
+    "não atende: o acumulado admitido é 1,0 cm",
+    "atende: o acumulado admitido é 6,0 cm",
+    "não atende: o acumulado admitido é 3,0 cm",
+    "atende: o acumulado admitido é 60 cm"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se verificar a montagem em planta. Dados: comprimento 60 m = 6.000 cm; maior desvio entre apoios consecutivos 0,8 cm; desvio acumulado 5,0 cm.</li><li>Regra (NBR 9062:2017): entre apoios consecutivos, ±1,0 cm; acumulado ao longo da estrutura, até 0,1% do comprimento.</li><li>Acumulado admitido: 0,1% de 6.000 cm = 0,001 × 6.000 = 6,0 cm.</li><li>Entre apoios: 0,8 cm ≤ 1,0 cm, passa.</li><li>Acumulado: 5,0 cm ≤ 6,0 cm, passa. Logo, a montagem atende, com acumulado admitido de 6,0 cm.</li></ol><p><b>Erro típico:</b> 0,6 cm erra a conversão (60 m vira 600 cm); 1,0 cm aplica ao acumulado o limite de cada apoio; 3,0 cm é o acumulado do nível dos apoios, outra tolerância; 60 cm usa 1% em vez de 0,1%.</p>",
+   "fonte": "NBR 9062:2017, item 5.2.2.6 a"
+  },
+  {
+   "id": "ce12-q44",
+   "sub": "viga mista: conectores de cisalhamento",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma viga mista biapoiada, com carga distribuída, terá interação completa. O perfil tem Aa = 44 cm² e fy = 250 MPa (γa1 = 1,10). A laje tem largura efetiva de 150 cm e 10 cm de espessura; considere 0,85·fcd = 1,5 kN/cm². A força a transmitir entre o meio do vão e cada apoio é a menor entre Aa·fy/γa1 e 0,85·fcd·b·t. Com conectores de 100 kN cada, o total na viga é",
+   "alternativas": [
+    "20 conectores",
+    "10 conectores",
+    "22 conectores",
+    "46 conectores",
+    "23 conectores"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se o número total de conectores. Dados: Aa = 44 cm²; fy = 25 kN/cm²; γa1 = 1,10; b = 150 cm; t = 10 cm; 0,85·fcd = 1,5 kN/cm²; 100 kN por conector.</li><li>Montagem: a força em cada meia viga é a menor das duas resistências; conectores por meia viga = força ÷ 100; total = 2 × isso.</li><li>Aço: 44 × 25 ÷ 1,10 = 1.100 ÷ 1,10 = 1.000 kN.</li><li>Laje: 1,5 × 150 × 10 = 2.250 kN. A menor é a do aço: 1.000 kN.</li><li>Meia viga: 1.000 ÷ 100 = 10 conectores. Viga toda: 2 × 10 = 20 conectores.</li></ol><p><b>Erro típico:</b> 10 conta só uma metade do vão; 22 esquece o γa1 (1.100 kN por metade); 23 e 46 usam a força da laje (2.250 kN, que não é a menor) em uma ou nas duas metades.</p>",
+   "fonte": "NBR 8800:2008, estruturas mistas (vigas mistas), com os dados fornecidos no enunciado"
+  },
+  {
+   "id": "ce12-q45",
+   "sub": "aço: espaçamento máximo entre parafusos",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Numa passarela municipal, uma chapa pintada de 8 mm é ligada a outra de 12,5 mm por uma linha de parafusos de 2,4 m de comprimento, com parafusos nas duas pontas e espaçamento constante. Em peças pintadas, o espaçamento máximo é 24 vezes a espessura da parte ligada menos espessa, sem passar de 300 mm. O número mínimo de parafusos da linha é",
+   "alternativas": [
+    "13",
+    "12",
+    "9",
+    "14",
+    "8"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se o número mínimo de parafusos. Dados: chapas de 8 e 12,5 mm; linha de 2.400 mm; parafusos nas duas pontas.</li><li>Montagem: espaçamento máximo = 24 × t da chapa mais fina (≤ 300 mm). Nº de intervalos = comprimento ÷ espaçamento, arredondado para cima; parafusos = intervalos + 1.</li><li>Espaçamento máximo: 24 × 8 = 192 mm (menor que 300 mm, vale 192 mm).</li><li>Intervalos: 2.400 ÷ 192 = 12,5 → 13 intervalos (12 deixaria 200 mm, acima de 192).</li><li>Parafusos: 13 + 1 = 14. Conferência: 2.400 ÷ 13 ≈ 185 mm ≤ 192 mm.</li></ol><p><b>Erro típico:</b> 13 esquece o parafuso da ponta (ou arredonda os intervalos para baixo); 12 arredonda para baixo e esquece a ponta; 9 usa a chapa mais grossa (24 × 12,5 = 300 mm, 8 intervalos); 8 conta só esses intervalos.</p>",
+   "fonte": "NBR 8800:2008, espaçamento máximo entre parafusos em peças pintadas (24t ≤ 300 mm)"
+  },
+  {
+   "id": "ce12-q46",
+   "sub": "aço: deslocamento horizontal do edifício",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um prédio administrativo municipal em estrutura de aço tem cinco pavimentos de 3,2 m, totalizando 16 m de altura. A análise indica deslocamento horizontal de 36 mm no topo dos pilares em relação à base. Verificando apenas esse deslocamento do topo em relação à base, pela Tabela C.1 da NBR 8800:2008, é correto concluir que ele",
+   "alternativas": [
+    "não atende, pois o limite é 32 mm",
+    "atende, pois o limite é 40 mm",
+    "atende, pois o limite é 53 mm",
+    "não atende, pois o limite é 4,0 mm",
+    "não atende, pois o limite é 8,0 mm"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se verificar o deslocamento horizontal do topo dos pilares em relação à base. Dados: H = 16 m = 16.000 mm (altura total); deslocamento calculado 36 mm.</li><li>Regra: em edifícios de dois ou mais pavimentos, a NBR 8800:2008 limita esse deslocamento a H/400, com H = altura total do edifício (não a de um pavimento).</li><li>Limite: 16.000 ÷ 400 = 40 mm. Conferência: 400 × 40 = 16.000.</li><li>Comparação: 36 mm ≤ 40 mm, então atende, e o limite que justifica isso é 40 mm.</li></ol><p><b>Erro típico:</b> 32 mm divide por 500; 53 mm divide por 300; 4,0 mm erra a conversão de metro para milímetro; 8,0 mm aplica H/400 à altura de um só pavimento (3.200 ÷ 400).</p>",
+   "fonte": "NBR 8800:2008, Anexo C, Tabela C.1 (topo dos pilares em relação à base: H/400)"
+  },
+  {
+   "id": "ce12-q47",
+   "sub": "aço: barra tracionada (seção bruta × líquida)",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um tirante de aço da cobertura de um ginásio municipal recebe força axial de tração de cálculo de 400 kN. O aço tem fy = 250 MPa e fu = 400 MPa. Verificando apenas o escoamento da seção bruta pela NBR 8800:2008, com γa1 = 1,10, a área bruta mínima do tirante é",
+   "alternativas": [
+    "16,0 cm²",
+    "14,5 cm²",
+    "11,0 cm²",
+    "1,76 cm²",
+    "17,6 cm²"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se Ag mínima. Dados: Nt,Sd = 400 kN; fy = 250 MPa = 25 kN/cm²; γa1 = 1,10. O fu não entra: ele é da ruptura da seção líquida.</li><li>Montagem: escoamento da seção bruta, Nt,Rd = Ag · fy ÷ γa1 ≥ Nt,Sd. Isolando: Ag ≥ Nt,Sd · γa1 ÷ fy.</li><li>Conta: Ag ≥ 400 × 1,10 ÷ 25 = 440 ÷ 25 = 17,6 cm².</li><li>Prova real: 17,6 × 25 ÷ 1,10 = 440 ÷ 1,10 = 400 kN.</li></ol><p><b>Erro típico:</b> 16,0 cm² esquece o γa1; 14,5 cm² divide por 1,10 em vez de multiplicar; 11,0 cm² usa fu no lugar de fy; 1,76 cm² usa fy em MPa sem converter para kN/cm².</p>",
+   "fonte": "NBR 8800:2008, barras tracionadas (escoamento da seção bruta) e item 4.8.2.3 (γa1 = 1,10)"
   }
  ],
  "mapa": {

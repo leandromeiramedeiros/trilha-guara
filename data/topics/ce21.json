@@ -816,6 +816,176 @@
    "correta": 1,
    "explicacao": "Na estadimetria, a distância horizontal é proporcional ao intervalo lido entre os fios estadimétricos: DH = K × (FS − FI) × cos² α, em que α é o ângulo de inclinação da luneta. 1) Intervalo na mira: 1,620 − 1,270 = 0,350 m. 2) Luneta horizontal: α = 0°, cos² α = 1. 3) DH = 100 × 0,350 × 1 = 35 m. Conferência: o fio médio deve ser a média dos extremos, (1,620 + 1,270) ÷ 2 = 1,445 m, e é; ele serve para conferir a leitura e para o cálculo do desnível, não para a distância. Erros que geram os distratores: 3,5 m e 350 m erram a constante por um fator 10; 144,5 m multiplica o fio médio por 100; 17,5 m usa a metade do intervalo (FS − FM).",
    "fonte": "Taqueometria (estadimetria): DH = K · (FS − FI) · cos² α"
+  },
+  {
+   "id": "ce21-q25",
+   "sub": "azimute em poligonal por deflexão",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "No levantamento do eixo de uma nova rua, o alinhamento AB tem rumo de 35°20' SE. No vértice B, o caminhamento segue para C com deflexão de 48°50' à direita. O rumo do alinhamento BC é",
+   "alternativas": [
+    "84°10' SE",
+    "84°10' NE",
+    "13°30' SW",
+    "13°30' SE",
+    "76°30' SW"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se o rumo de BC. Dados: rumo de AB = 35°20' SE; deflexão em B = 48°50' à direita.</li><li>Deflexão se soma ao azimute, não ao rumo. Converta primeiro: no quadrante SE, Az = 180° − rumo. Escreva 180° como 179°60'.</li><li>Az AB = 179°60' − 35°20' = 144°40'.</li><li>Deflexão à direita soma: Az BC = 144°40' + 48°50' = 192°90' = 193°30'.</li><li>193°30' está entre 180° e 270°: quadrante SW. Rumo = Az − 180° = 13°30' SW.</li><li>Resultado: 13°30' SW. Conferência: quem segue para SE e vira à direita gira para o sul e passa ao sudoeste.</li></ol><p><b>Erro típico:</b> 84°10' SE sai de subtrair a deflexão, como se fosse à esquerda (144°40' − 48°50' = 95°50'); 84°10' NE sai de somar a deflexão direto ao rumo (35°20' + 48°50'); 13°30' SE é o ângulo certo com o quadrante errado; 76°30' SW é medir a partir do Oeste (270° − 193°30').</p>",
+   "fonte": "Conversão rumo/azimute; azimute do lado seguinte = azimute anterior ± deflexão"
+  },
+  {
+   "id": "ce21-q26",
+   "sub": "área por coordenadas (Gauss)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Para um processo de desapropriação, a prefeitura levantou um terreno por coordenadas planas, em metros, com os vértices percorridos nesta ordem: A (20; 10), B (80; 10), C (70; 50) e D (30; 40), sendo o primeiro valor a abscissa x e o segundo a ordenada y. A área do terreno, pela fórmula de Gauss, é, em m²,",
+   "alternativas": [
+    "1.750",
+    "3.500",
+    "5.550",
+    "2.400",
+    "3.650"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se a área. Dados: A (20; 10), B (80; 10), C (70; 50), D (30; 40), em metros, na ordem do contorno.</li><li>Gauss: A = ½ · |Σ x<sub>i</sub> · y<sub>i+1</sub> − Σ x<sub>i+1</sub> · y<sub>i</sub>|. Liste os vértices e repita A no fim.</li><li>Produtos ↘︎ (x de cima × y de baixo): 20·10 + 80·50 + 70·40 + 30·10 = 200 + 4.000 + 2.800 + 300 = 7.300.</li><li>Produtos ↙︎ (y de cima × x de baixo): 10·80 + 10·70 + 50·30 + 40·20 = 800 + 700 + 1.500 + 800 = 3.800.</li><li>Diferença: 7.300 − 3.800 = 3.500.</li><li>Metade: 3.500 ÷ 2 = 1.750 m². Conferência: retângulo envolvente 60 × 40 = 2.400, menos as sobras 200 + 200 + 250 = 650, dá 1.750.</li></ol><p><b>Erro típico:</b> 3.500 é esquecer de dividir por 2; 5.550 é somar as duas somas e dividir por 2; 3.650 é usar só a soma ↘︎ dividida por 2; 2.400 é a área do retângulo que envolve o terreno.</p>",
+   "fonte": "Fórmula de Gauss (área de polígono por coordenadas)"
+  },
+  {
+   "id": "ce21-q27",
+   "sub": "nivelamento geométrico",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Para fiscalizar a terraplenagem de um pátio, o nível foi instalado uma única vez. Ré numa RN de cota 612,500 m: 1,850 m. Vantes: ponto P1 = 0,620 m; ponto P2 = 2,975 m. A cota de projeto do pátio é 613,000 m. No ponto P2, o serviço necessário é",
+   "alternativas": [
+    "corte de 1,625 m",
+    "aterro de 3,475 m",
+    "corte de 0,730 m",
+    "aterro de 1,625 m",
+    "corte de 1,350 m"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se corte ou aterro em P2. Dados: cota da RN 612,500 m; ré 1,850 m; vante em P2 2,975 m; cota de projeto 613,000 m. A vante em P1 não entra.</li><li>Montagem: altura do instrumento = cota da RN + ré; cota do ponto = altura do instrumento − vante.</li><li>Altura do instrumento: 612,500 + 1,850 = 614,350 m.</li><li>Cota de P2: 614,350 − 2,975 = 611,375 m.</li><li>Projeto − terreno: 613,000 − 611,375 = 1,625 m. O terreno está abaixo do projeto: é aterro.</li><li>Resultado: aterro de 1,625 m. Conferência: vante grande (2,975 m) significa ponto baixo, coerente com aterro.</li></ol><p><b>Erro típico:</b> corte de 1,625 m é a conta certa com o sentido trocado; aterro de 3,475 m vem de subtrair a vante direto da cota da RN, sem somar a ré; corte de 0,730 m usa a vante de P1; corte de 1,350 m compara o projeto com a altura do instrumento, grandeza intermediária.</p>",
+   "fonte": "Nivelamento geométrico: altura do instrumento = cota + ré; cota = altura do instrumento − vante"
+  },
+  {
+   "id": "ce21-q28",
+   "sub": "declividade e distância horizontal",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Numa planta na escala 1:2.000, com curvas de nível de 2 m em 2 m, o projetista traça o eixo de uma estrada vicinal com declividade constante de 8%. A abertura do compasso, medida no papel, entre duas curvas consecutivas ao longo do eixo deve ser de",
+   "alternativas": [
+    "1,25 mm",
+    "12,5 mm",
+    "125 mm",
+    "0,125 mm",
+    "0,08 mm"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se uma distância no papel, em mm. Dados: desnível entre curvas 2 m; declividade 8% = 0,08; escala 1:2.000.</li><li>Montagem: distância horizontal = desnível ÷ declividade; depois, distância no papel = distância real ÷ 2.000.</li><li>No terreno: 2 ÷ 0,08 = 25 m.</li><li>Em mm: 25 m = 25.000 mm.</li><li>No papel: 25.000 ÷ 2.000 = 12,5 mm.</li><li>Resultado: 12,5 mm. Prova real: 12,5 mm × 2.000 = 25 m; 2 m em 25 m dá 8%.</li></ol><p><b>Erro típico:</b> 1,25 mm e 125 mm saem de errar a conversão de metro para milímetro por um fator 10; 0,125 mm é dividir 2 por 8 em vez de 0,08; 0,08 mm é multiplicar desnível por declividade (0,16 m) em vez de dividir.</p>",
+   "fonte": "Declividade = desnível ÷ distância horizontal; escala 1:M"
+  },
+  {
+   "id": "ce21-q29",
+   "sub": "área em escala",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Numa planta na escala 1:250, um lote com forma de trapézio tem, no papel, bases paralelas de 8 cm e 12 cm e altura de 10 cm. Para o lançamento cadastral, a área real do lote é",
+   "alternativas": [
+    "1.250 m²",
+    "2,5 m²",
+    "6.250 m²",
+    "62,5 m²",
+    "625 m²"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se a área real. Dados: bases 8 cm e 12 cm, altura 10 cm, no papel; escala 1:250.</li><li>Montagem: converta cada medida para o terreno (× 250) e só depois calcule a área do trapézio, (B + b) × h ÷ 2.</li><li>Medidas reais: 8 cm → 20 m; 12 cm → 30 m; 10 cm → 25 m.</li><li>Área: (30 + 20) × 25 ÷ 2 = 50 × 25 ÷ 2 = 625 m².</li><li>Conferência pela outra via: área no papel = 100 cm²; × 250² = 6.250.000 cm² = 625 m² (1 m² = 10.000 cm²).</li></ol><p><b>Erro típico:</b> 1.250 m² é esquecer o ÷ 2 do trapézio; 2,5 m² é multiplicar a área por 250, e não por 250²; 6.250 m² e 62,5 m² saem de errar a conversão de cm² para m² (usar 1.000 ou 100.000 em vez de 10.000).</p>",
+   "fonte": "Escala 1:M: área real = área no desenho × M²"
+  },
+  {
+   "id": "ce21-q30",
+   "sub": "coordenadas por azimute e distância",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Na locação de uma obra, o ponto A tem E = 1.000,0 m e N = 2.000,0 m. O ponto B está a 40 m de A, com azimute AB de 120°. Considere ΔE = d · sen(rumo) e ΔN = d · cos(rumo), com o sinal dado pelo quadrante, sen 60° = 0,87 e cos 60° = 0,50. As coordenadas de B são",
+   "alternativas": [
+    "E = 1.020,0 m e N = 1.965,2 m",
+    "E = 1.034,8 m e N = 2.020,0 m",
+    "E = 1.034,8 m e N = 1.980,0 m",
+    "E = 965,2 m e N = 1.980,0 m",
+    "E = 34,8 m e N = −20,0 m"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pede-se E e N de B. Dados: A (E 1.000,0; N 2.000,0); distância 40 m; azimute 120°.</li><li>Azimute entre 90° e 180°: quadrante SE, rumo = 180° − 120° = 60° SE. Leste soma em E; Sul subtrai em N.</li><li>ΔE = 40 × sen 60° = 40 × 0,87 = +34,8 m.</li><li>ΔN = 40 × cos 60° = 40 × 0,50 = 20,0 m, com sinal negativo (Sul): −20,0 m.</li><li>Coordenadas: E = 1.000,0 + 34,8 = 1.034,8 m; N = 2.000,0 − 20,0 = 1.980,0 m.</li><li>Conferência: 34,8² + 20² ≈ 1.211 + 400 ≈ 1.611 ≈ 40² = 1.600 (diferença só do arredondamento de sen 60°).</li></ol><p><b>Erro típico:</b> 1.020,0 e 1.965,2 vem de trocar seno e cosseno; N = 2.020,0 m esquece que o Sul diminui N; E = 965,2 m põe o ponto a Oeste; 34,8 e −20,0 são só as projeções, sem somar às coordenadas de A.</p>",
+   "fonte": "Conversão azimute → rumo; projeções dadas no enunciado"
+  },
+  {
+   "id": "ce21-q31",
+   "sub": "erro de fechamento angular e compensação",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Uma poligonal fechada de 5 vértices, levantada no perímetro de uma praça, teve os ângulos internos medidos: A = 108°15', B = 96°40', C = 121°05', D = 110°30' e E = 103°35'. Distribuindo o erro igualmente entre os ângulos, o valor compensado do ângulo em C é",
+   "alternativas": [
+    "121°06'",
+    "121°00'",
+    "121°03'45″",
+    "121°04'",
+    "121°04'59″"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pede-se o ângulo C já corrigido. Dados: 5 ângulos internos medidos; C = 121°05'.</li><li>Montagem: soma correta = 180° × (n − 2); erro = soma medida − soma correta; correção por ângulo = − erro ÷ n.</li><li>Soma correta: 180° × (5 − 2) = 540°.</li><li>Soma medida: graus 108 + 96 + 121 + 110 + 103 = 538°; minutos 15 + 40 + 5 + 30 + 35 = 125' = 2°05'. Total: 540°05'.</li><li>Erro = +5'. Correção = −5' ÷ 5 = −1' por ângulo.</li><li>C compensado: 121°05' − 1' = 121°04'. Conferência: a soma corrigida perde 5 × 1' = 5' e volta a 540°.</li></ol><p><b>Erro típico:</b> 121°06' soma a correção em vez de subtrair; 121°00' joga o erro todo num só ângulo; 121°03'45″ divide o erro por 4 (n − 1); 121°04'59″ confunde minuto com segundo (5″ ÷ 5 = 1″).</p>",
+   "fonte": "Soma dos ângulos internos de poligonal fechada = 180° × (n − 2)"
+  },
+  {
+   "id": "ce21-q32",
+   "sub": "precisão gráfica e erro de graficismo",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um cadastro municipal precisa mostrar, em planta, detalhes de 0,5 m no terreno. Adotando o erro de graficismo de 0,2 mm, a escala de menor detalhe (maior denominador) que ainda atende é",
+   "alternativas": [
+    "1:2.500",
+    "1:250",
+    "1:25.000",
+    "1:5.000",
+    "1:1.000"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Pede-se a escala de maior denominador M que ainda mostra 0,5 m. Dados: detalhe de 0,5 m; erro de graficismo 0,2 mm.</li><li>Montagem: a menor dimensão representável no terreno é 0,2 mm × M; ela precisa ser no máximo 0,5 m.</li><li>Ponha tudo em mm: 0,5 m = 500 mm. Então 0,2 × M ≤ 500.</li><li>M ≤ 500 ÷ 0,2 = 2.500.</li><li>Resultado: 1:2.500. Conferência: 0,2 mm × 2.500 = 500 mm = 0,5 m. Uma escala de denominador menor (como 1:1.000) também mostra o detalhe, mas não é a de maior denominador pedida.</li></ol><p><b>Erro típico:</b> 1:250 sai de converter 0,5 m como 50 mm; 1:25.000 sai de converter 0,5 m como 5.000 mm; 1:5.000 sai de usar 0,1 mm no lugar de 0,2 mm.</p>",
+   "fonte": "NBR 13133:2021, item 3.24 (erro de graficismo de 0,2 mm)"
+  },
+  {
+   "id": "ce21-q33",
+   "sub": "interpolação entre curvas de nível",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Dois pontos cotados de um terreno, A (cota 528,6 m) e B (cota 533,6 m), estão a 50 m de distância horizontal, com declividade uniforme entre eles. A curva de nível de 532 m cruza o segmento AB a uma distância de A igual a",
+   "alternativas": [
+    "16 m",
+    "14 m",
+    "25 m",
+    "20 m",
+    "34 m"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Pede-se a distância, a partir de A, onde passa a curva de 532 m. Dados: A = 528,6 m; B = 533,6 m; distância AB = 50 m; declividade uniforme.</li><li>Montagem: com declividade uniforme, a distância é proporcional ao desnível (regra de três).</li><li>Desnível total: 533,6 − 528,6 = 5,0 m em 50 m, isto é, 0,1 m de subida por metro.</li><li>Subida de A até a curva: 532 − 528,6 = 3,4 m.</li><li>Distância: 3,4 ÷ 0,1 = 34 m a partir de A.</li><li>Resultado: 34 m. Conferência: de B até a curva descem 1,6 m, isto é, 16 m; 34 + 16 = 50 m.</li></ol><p><b>Erro típico:</b> 16 m é a distância medida a partir de B; 14 m é a posição da curva 530; 25 m é o ponto médio, sem interpolar; 20 m sai de usar desnível de 2 m (532 − 530).</p>",
+   "fonte": "Interpolação linear entre pontos cotados (declividade uniforme)"
+  },
+  {
+   "id": "ce21-q34",
+   "sub": "ângulo horizontal e deflexão",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Num caminhamento A → B → C, o topógrafo estacionou em B e obteve: azimute de B para A = 310° e azimute de B para C = 95°. O ângulo entre os lados BA e BC e a deflexão em B valem, respectivamente,",
+   "alternativas": [
+    "145° e 35° à direita",
+    "145° e 35° à esquerda",
+    "35° e 145° à esquerda",
+    "215° e 35° à esquerda",
+    "35° e 145° à direita"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Pede-se o ângulo entre BA e BC e a deflexão em B. Dados: Az de B para A = 310°; Az de B para C = 95°.</li><li>O azimute de B para A é o contra-azimute do lado AB: Az AB = 310° − 180° = 130°.</li><li>Lado seguinte: Az BC = 95°. Diferença: 95° − 130° = −35°. O azimute diminuiu: deflexão de 35° à esquerda (giro anti-horário).</li><li>Ângulo entre os lados: 180° − deflexão = 180° − 35° = 145°.</li><li>Conferência: 310° − 95° = 215°; o menor ângulo entre as duas direções é 360° − 215° = 145°.</li><li>Resultado: 145° e 35° à esquerda.</li></ol><p><b>Erro típico:</b> 145° e 35° à direita troca o sentido do giro; 35° e 145° à esquerda troca ângulo e deflexão; 215° é o ângulo medido pelo outro lado; 35° e 145° à direita sai de usar 310° como azimute de chegada, sem tirar o contra-azimute.</p>",
+   "fonte": "Contra-azimute = Az ± 180°; deflexão = 180° − ângulo interno"
   }
  ],
  "mapa": {

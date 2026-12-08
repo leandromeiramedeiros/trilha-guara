@@ -34,7 +34,7 @@ const treinoDe = (id, t) => {
 // Tópicos publicados com valores de norma ainda não conferidos na fonte oficial (o app avisa o aluno).
 const conferir = new Set(existsSync(P('tools', 'conferir.json')) ? readJ(P('tools', 'conferir.json')) : []);
 const topics = plano.topicos.map(meta => {
-  const base = { id: meta.id, materia: meta.materia, titulo: meta.titulo, peso: meta.peso, ready: false, licoes: [], nQuestoes: 0, nFlash: 0 };
+  const base = { id: meta.id, materia: meta.materia, titulo: meta.titulo, peso: meta.peso, transversal: meta.transversal || undefined, ready: false, licoes: [], nQuestoes: 0, nFlash: 0 };
   if (!existsSync(topicFile(meta.id))) return base;
   let { errs } = validateTopic(meta.id);
   if (process.env.PARCIAL) errs = errs.filter(e => !/mínimo de \d+ questões/.test(e)); // só para testes locais
