@@ -11,7 +11,7 @@ export async function manifest() {
 }
 export const topicOf = id => id.split('-')[0];
 const plain = s => String(s || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
-/* dá para resolver só de ouvido? (critério automático, usado no modo ônibus) */
+/* questão curta, boa para o ônibus? (critério automático: sem texto-base, tabela, figura ou conta longa) */
 export function listenable(q) {
   if (q.texto || q.calc === 'papel' || /<table|<svg/i.test(q.enunciado)) return false;
   return plain(q.enunciado).length <= 380 && q.alternativas.every(a => plain(a).length <= 85);

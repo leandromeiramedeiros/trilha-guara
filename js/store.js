@@ -1,7 +1,7 @@
 import { dstr, addDays, diffDays } from './util.js';
 
 const KEY = 'gc.v1';
-const defSettings = () => ({ examDate: '2027-02-21', vacStart: null, vacDays: 15, busDays: [1, 2, 3, 4, 5], theme: 'auto', newCards: 20, voice: null, rate: 1, listen: true, autoRead: true, handsFree: true });
+const defSettings = () => ({ examDate: '2027-02-21', vacStart: null, vacDays: 15, busDays: [1, 2, 3, 4, 5], theme: 'auto', newCards: 20 });
 const def = () => ({ v: 1, settings: defSettings(), lessons: {}, unlocked: {}, cards: {}, q: {}, days: {}, sessions: {}, sims: [], seenIntro: false });
 
 function load() {

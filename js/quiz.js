@@ -1,7 +1,6 @@
 import { S, save, answerQ, today } from './store.js';
 import { question, manifest, topicOf } from './data.js';
 import { completeTask } from './plan.js';
-import { canSpeak, say, stop, toSpeech } from './speech.js';
 import { runNext, nextLabel } from './flow.js';
 import { h, $, shuffle, rng, hash, fmtMin, LETTERS, toast, pct, mount } from './util.js';
 
@@ -68,11 +67,9 @@ async function renderPractice(view) {
     class: 'alt', onclick: e => { if (Q.ans[qid] != null) return; sel = orig; alts.forEach(a => a.classList.remove('sel')); e.currentTarget.classList.add('sel'); confirm.disabled = false; }
   }, h('span', { class: 'lt' }, LETTERS[k]), h('span', { class: 'grow', html: item.alternativas[orig] })));
 
-  const voice = canSpeak && S.settings.autoRead !== false;
-  const speakQ = () => say(toSpeech(`${item.enunciado}. ${ord.map((orig, k) => `${LETTERS[k]}: ${item.alternativas[orig]}`).join('. ')}`));
   const fb = h('div');
   const confirm = h('button', { class: 'btn primary block', disabled: true, onclick: () => grade() }, 'Confirmar');
-  const next = h('button', { class: 'btn primary block', hidden: true, onclick: () => { stop(); Q.i++; Q.qStart = Date.now(); if (Q.i >= Q.ids.length) Q.done = true; persist(); renderQuiz(view, () => {}); window.scrollTo(0, 0); } }, Q.i + 1 >= Q.ids.length ? 'Ver resultado' : 'Próxima');
+  const next = h('button', { class: 'btn primary block', hidden: true, onclick: () => { Q.i++; Q.qStart = Date.now(); if (Q.i >= Q.ids.length) Q.done = true; persist(); renderQuiz(view, () => {}); window.scrollTo(0, 0); } }, Q.i + 1 >= Q.ids.length ? 'Ver resultado' : 'Próxima');
 
   function paint() {
     alts.forEach((a, k) => { a.disabled = true; const orig = ord[k]; if (orig === item.correta) a.classList.add('right'); else if (orig === Q.ans[qid]) a.classList.add('wrong'); a.classList.remove('sel'); });
@@ -88,18 +85,17 @@ async function renderPractice(view) {
     Q.ans[qid] = sel; persist();
     answerQ(qid, sel === item.correta);
     paint();
-    if (voice) { const ok = sel === item.correta; say(toSpeech(`${ok ? 'Correto.' : 'Errado. A resposta certa é: ' + item.alternativas[item.correta] + '.'} ${item.explicacao}`)); } else stop();
   }
 
   mount(view, 
     h('div', { class: 'bar mb' }, h('i', { style: { width: pct(Q.i, Q.ids.length) + '%' } })),
-    await qHeader(item, [h('span', { class: 'small muted' }, `${Q.i + 1}/${Q.ids.length}`), canSpeak ? h('button', { class: 'btn sm', 'aria-label': 'Ouvir a questão', onclick: speakQ }, '🔊') : null, clock]),
+    await qHeader(item, [h('span', { class: 'small muted' }, `${Q.i + 1}/${Q.ids.length}`), clock]),
     textoBase(item),
     h('div', { class: 'content', html: item.enunciado }),
     ...alts, fb,
     h('div', { class: 'sticky-actions' }, confirm, next),
     scratchBtn());
-  if (answered) paint(); else if (voice) speakQ();
+  if (answered) paint();
 }
 
 async function renderExam(view) {

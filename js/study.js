@@ -4,7 +4,6 @@ import { pickTopic, completeTask } from './plan.js';
 import { runNext, nextLabel } from './flow.js';
 import { provasPorTopico } from './provas.js';
 import { startQuiz } from './quiz.js';
-import { canSpeak, say, stop, wait, toSpeech, telaSpeech, setRate } from './speech.js';
 import { h, pct, diffDays, shuffle, rng, hash, LETTERS, toast, mount } from './util.js';
 
 const topicStats = (t, full) => {
@@ -58,7 +57,7 @@ export async function viewTopico(view, id, setTitle) {
     h('div', { class: 'card' },
       h('p', { class: 'small muted mb' }, `${st.seen} de ${t.questoes.length} questões já vistas` + (st.acc != null ? ` · ${Math.round(st.acc * 100)}% de acerto` : '')),
       h('div', { class: 'btnrow', style: { marginTop: 0 } },
-        h('button', { class: 'btn primary', onclick: () => practice(8, 'onibus') }, '8 faladas (ônibus)'),
+        h('button', { class: 'btn primary', onclick: () => practice(8, 'onibus') }, '8 curtas (ônibus)'),
         h('button', { class: 'btn', onclick: () => practice(10, 'todas') }, '10 com rascunho')),
       h('button', { class: 'btn block mt', onclick: () => { S.unlocked[id] = true; save(); location.hash = '#/cards/' + id; } }, `Flashcards do tópico (${nCards})`)),
     reais.length ? h('details', { class: 'card' }, h('summary', null, `Como caiu em provas reais (${reais.length} questões)`), h('p', { class: 'small muted mt' }, 'A lição que cada questão real da VUNESP deixou. Toque para abrir a prova comentada.'), h('div', { class: 'list' }, reais.map(r => h('a', { class: 'item', href: `#/prova/${r.slug}?ver=1&q=${r.n}` }, h('div', { class: 'grow' }, h('div', { html: r.dica }), h('div', { class: 'small muted' }, `${r.prova} · questão ${r.n}`)))))) : null,
@@ -66,9 +65,40 @@ export async function viewTopico(view, id, setTitle) {
     t.normas && t.normas.length ? h('details', { class: 'card' }, h('summary', null, 'Normas e leis de referência'), h('ul', { class: 'content' }, t.normas.map(n => h('li', { html: n })))) : null);
 }
 
-/* ---------- Lição (ouvir ou ler) ---------- */
-const figOf = s => s.fig || ((s.html || s.enunciado || s.pergunta || '').match(/<svg[\s\S]*?<\/svg>/i) || [])[0] || null;
-const RATES = [0.85, 1, 1.15, 1.3, 1.5];
+/* ---------- Lição: trechos curtos, um toque de cada vez ---------- */
+const plainLen = s => s.replace(/<[^>]+>/g, '').length;
+const balanced = s => { const x = s.replace(/<br\s*\/?>/gi, ''); return (x.match(/<[a-z][^>]*>/gi) || []).length === (x.match(/<\/[a-z0-9]+>/gi) || []).length; };
+/* um parágrafo vira frases; frases curtas vizinhas ficam juntas (até ~150 caracteres por trecho) */
+function frases(html) {
+  const sents = []; let buf = '';
+  for (const p of html.split(/(?<=[.!?])\s+(?=[A-ZÀ-Ý"“(<])/)) { buf = buf ? buf + ' ' + p : p; if (balanced(buf)) { sents.push(buf); buf = ''; } }
+  if (buf) sents.push(buf);
+  const out = [];
+  for (const s of sents) { const k = out.length - 1; if (k >= 0 && plainLen(out[k]) + plainLen(s) <= 150) out[k] += ' ' + s; else out.push(s); }
+  return out;
+}
+/* quebra o HTML de uma tela em blocos pequenos: frases, itens de lista, tabela, figura */
+function trechos(html) {
+  const tpl = document.createElement('template'); tpl.innerHTML = html || '';
+  const out = [];
+  for (const n of [...tpl.content.childNodes]) {
+    if (n.nodeType === 3) { if (n.textContent.trim()) out.push(h('p', null, n.textContent.trim())); continue; }
+    if (n.nodeType !== 1) continue;
+    const tag = n.tagName.toLowerCase();
+    if (tag === 'p' && !n.querySelector('svg,table')) for (const s of frases(n.innerHTML)) out.push(h('p', { html: s }));
+    else if ((tag === 'ul' || tag === 'ol') && n.children.length > 1) {
+      // itens curtos vizinhos ficam no mesmo trecho (até ~110 caracteres)
+      let cur = null, len = 0;
+      [...n.children].forEach((li, k) => {
+        const w = li.textContent.length;
+        if (!cur || len + w > 110) { cur = document.createElement(tag); if (tag === 'ol') cur.start = k + 1; out.push(cur); len = 0; }
+        cur.append(li); len += w;
+      });
+    }
+    else out.push(n);
+  }
+  return out;
+}
 
 export async function viewLicao(view, topicId, lessonId, setTitle, params) {
   const t = await topic(topicId);
@@ -78,29 +108,37 @@ export async function viewLicao(view, topicId, lessonId, setTitle, params) {
   const back = task ? '#/hoje' : '#/t/' + topicId;
   setTitle(l.titulo, back);
   document.body.classList.add('focus');
-  let i = 0, run = 0, playing = false;
-  const starters = { play: null };
-  let mode = canSpeak && S.settings.listen !== false ? 'ouvir' : 'ler';
+  let i = 0;
   const bar = h('i'), body = h('div'), actions = h('div', { class: 'sticky-actions' });
-  const modeBox = h('div', { class: 'chips mb' });
-  const drawMode = () => mount(modeBox, canSpeak ? [['ouvir', '🔊 Ouvir'], ['ler', 'Ler']].map(([k, lb]) => h('button', { class: 'chip' + (mode === k ? ' on' : ''), onclick: () => { if (mode === k) return; mode = k; S.settings.listen = k === 'ouvir'; save(); drawMode(); draw(); } }, lb)) : null);
   const nextBtn = (label, fn, disabled) => h('button', { class: 'btn primary block', disabled, onclick: fn }, label);
   const go = (k) => { i = Math.max(0, k); draw(); window.scrollTo(0, 0); };
   const TAG = { conceito: 'Conceito', exemplo: 'Exemplo resolvido', quiz: 'Teste rápido', dica: 'Olho na banca' };
-  const head = s => [h('div', { class: 'tag' }, `${TAG[s.t] || ''} · ${i + 1}/${l.telas.length}`), s.titulo ? h('h2', { style: { marginTop: '4px' } }, s.titulo) : null];
+  const head = s => [h('div', { class: 'row' }, i > 0 ? h('button', { class: 'btn sm ghost', 'aria-label': 'Tela anterior', onclick: () => go(i - 1) }, '‹') : null, h('div', { class: 'tag' }, `${TAG[s.t] || ''} · ${i + 1}/${l.telas.length}`)), s.titulo ? h('h2', { style: { marginTop: '4px' } }, s.titulo) : null];
+  const into = el => el.scrollIntoView({ block: 'center' });
 
   function draw() {
-    stop(); run++; playing = false;
     bar.style.width = pct(i, l.telas.length) + '%';
     if (i >= l.telas.length) return finish();
-    return mode === 'ouvir' ? drawListen(l.telas[i]) : drawRead(l.telas[i]);
-  }
-
-  /* --- modo ler --- */
-  function drawRead(s) {
+    const s = l.telas[i];
     if (s.t === 'conceito' || s.t === 'dica') {
-      mount(body, head(s), h('div', { class: 'content' + (s.t === 'dica' ? ' callout' : ''), html: s.html }), s.fig ? h('div', { class: 'content', html: s.fig }) : null);
-      mount(actions, nextBtn('Continuar', () => go(i + 1)));
+      const parts = trechos(s.html);
+      if (s.pontos && s.pontos.length) parts.push(h('div', { class: 'guarde' }, h('div', { class: 'tag' }, 'Guarde'), h('ul', { class: 'pontos' }, s.pontos.map(p => h('li', { html: p })))));
+      const box = h('div', { class: 'content trechos' + (s.t === 'dica' ? ' callout' : '') });
+      let k = 0;
+      const label = () => (k < parts.length ? `Toque para continuar · ${k}/${parts.length}` : 'Continuar');
+      const step = () => {
+        if (k >= parts.length) return go(i + 1);
+        box.querySelectorAll('.now').forEach(e => e.classList.remove('now'));
+        const el = parts[k++]; el.classList.add('trecho', 'now'); box.append(el);
+        if (k >= parts.length) box.classList.add('fim');
+        btn.textContent = label();
+        if (k > 1) into(el);
+      };
+      const btn = nextBtn('', step);
+      box.addEventListener('click', () => { if (k < parts.length) step(); });
+      mount(body, head(s), s.fig ? h('div', { class: 'content figbox', html: s.fig }) : null, box);
+      mount(actions, btn);
+      step();
     } else if (s.t === 'exemplo') {
       let k = 0;
       const steps = h('div');
@@ -110,9 +148,9 @@ export async function viewLicao(view, topicId, lessonId, setTitle, params) {
         else return go(i + 1);
         const leftSteps = s.passos.length - k;
         btn.textContent = leftSteps > 0 ? `Ver passo ${k + 1} de ${s.passos.length}` : (k === s.passos.length && s.resposta ? 'Ver resposta' : 'Continuar');
-        steps.lastChild.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        into(steps.lastChild);
       });
-      mount(body, head(s), h('div', { class: 'content card', html: s.enunciado }), s.fig ? h('div', { class: 'content', html: s.fig }) : null, steps);
+      mount(body, head(s), h('div', { class: 'content card big', html: s.enunciado }), s.fig && !/<svg/i.test(s.enunciado) ? h('div', { class: 'content figbox', html: s.fig }) : null, steps);
       mount(actions, btn);
     } else if (s.t === 'quiz') {
       const fb = h('div');
@@ -121,64 +159,13 @@ export async function viewLicao(view, topicId, lessonId, setTitle, params) {
         if (!cont.disabled) return;
         alts.forEach((b, j) => { b.disabled = true; if (j === s.correta) b.classList.add('right'); else if (j === k) b.classList.add('wrong'); });
         mount(fb, h('div', { class: 'explain content', html: (k === s.correta ? '<b>Isso.</b> ' : '<b>Quase.</b> ') + s.explicacao }));
-        cont.disabled = false;
+        cont.disabled = false; into(fb);
       } }, h('span', { class: 'lt' }, LETTERS[k]), h('span', { class: 'grow', html: a })));
-      mount(body, head(s), h('div', { class: 'content', html: s.pergunta }), alts, fb);
+      mount(body, head(s), h('div', { class: 'content big', html: s.pergunta }), alts, fb);
       mount(actions, cont);
-    }
-  }
-
-  /* --- modo ouvir: narração + palavras-chave grandes + figura; avança sozinho --- */
-  function drawListen(s) {
-    const fig = figOf(s);
-    const stage = h('div');
-    let reveal = () => {}, answered = null, onPick = null;
-    if (s.t === 'conceito' || s.t === 'dica') {
-      mount(stage, s.pontos && s.pontos.length ? h('ul', { class: 'pontos' }, s.pontos.map(p => h('li', { html: p }))) : (fig ? null : h('div', { class: 'content', html: s.html })), fig ? h('div', { class: 'content figbox', html: fig }) : null);
-    } else if (s.t === 'exemplo') {
-      const steps = h('div');
-      reveal = k => { if (k < s.passos.length) steps.append(h('div', { class: 'step' }, h('div', { class: 'n' }, `Passo ${k + 1}`), h('div', { class: 'content', html: s.passos[k] }))); else steps.append(h('div', { class: 'card hl' }, h('div', { class: 'tag' }, 'Resposta'), h('div', { class: 'content', html: s.resposta }))); steps.lastChild.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); };
-      mount(stage, h('div', { class: 'content card big', html: s.enunciado }), fig && !/<svg/i.test(s.enunciado) ? h('div', { class: 'content figbox', html: fig }) : null, steps);
-    } else if (s.t === 'quiz') {
-      const fb = h('div');
-      const alts = s.alternativas.map((a, k) => h('button', { class: 'alt', onclick: () => { if (answered != null) return; answered = k; onPick && onPick(); } }, h('span', { class: 'lt' }, LETTERS[k]), h('span', { class: 'grow', html: a })));
-      reveal = () => { alts.forEach((b, j) => { b.disabled = true; if (j === s.correta) b.classList.add('right'); else if (j === answered) b.classList.add('wrong'); }); mount(fb, h('div', { class: 'explain content', html: s.explicacao })); };
-      mount(stage, h('div', { class: 'content big', html: s.pergunta }), alts, fb);
-    }
-    const playBtn = h('button', { class: 'btn primary pp', onclick: () => (playing ? halt() : play()) }, '▶ Ouvir');
-    const upd = () => { playBtn.textContent = playing ? '❚❚ Pausar' : '▶ Ouvir'; };
-    const halt = () => { run++; playing = false; stop(); upd(); };
-    const rateBtn = h('button', { class: 'btn', onclick: () => { const r = RATES[(RATES.indexOf(S.settings.rate || 1) + 1) % RATES.length]; setRate(r); rateBtn.textContent = r + '×'; if (playing) { halt(); play(); } } }, (S.settings.rate || 1) + '×');
-    async function play() {
-      const my = ++run; playing = true; upd();
-      const alive = () => my === run;
-      let ok = true;
-      if (s.t === 'conceito' || s.t === 'dica') ok = await say(telaSpeech(s), { audio: s.audio });
-      else if (s.t === 'exemplo') {
-        ok = await say(s.fala || toSpeech(s.enunciado));
-        if (ok && alive()) ok = await wait(2500);
-        for (let k = 0; ok && alive() && k < s.passos.length; k++) { reveal(k); ok = await say((s.falaPassos && s.falaPassos[k]) || toSpeech(`Passo ${k + 1}. ${s.passos[k]}`)); }
-        if (ok && alive()) { reveal(s.passos.length); ok = await say(s.falaResposta || toSpeech('Resposta: ' + s.resposta)); }
-      } else if (s.t === 'quiz') {
-        ok = await say(s.fala || toSpeech(`${s.pergunta}. ${s.alternativas.map((a, k) => `${LETTERS[k]}: ${a}`).join('. ')}`));
-        if (ok && alive() && answered == null) ok = await Promise.race([wait(6000), new Promise(r => { onPick = () => r(true); })]);
-        if (ok && alive()) { reveal(); ok = await say(s.falaResposta || toSpeech(`A resposta é: ${s.alternativas[s.correta]}. ${s.explicacao}`)); }
-      }
-      if (!alive()) return;
-      playing = false; upd();
-      if (!ok) return;
-      if (!(await wait(700)) || !alive()) return;
-      i++; draw(); window.scrollTo(0, 0);
-      if (i < l.telas.length && mode === 'ouvir' && starters.play) starters.play();
-    }
-    mount(body, head(s), stage);
-    mount(actions, h('div', { class: 'player' },
-      h('button', { class: 'btn', 'aria-label': 'Tela anterior', disabled: i === 0, onclick: () => go(i - 1) }, '⏮'), playBtn,
-      h('button', { class: 'btn', 'aria-label': 'Próxima tela', onclick: () => go(i + 1) }, '⏭'), rateBtn));
-    starters.play = play;
+    } else go(i + 1);
   }
   async function finish() {
-    stop();
     doneLesson(topicId, lessonId);
     if (task) completeTask(task);
     const idx = t.licoes.indexOf(l), nx = t.licoes[idx + 1];
@@ -189,8 +176,8 @@ export async function viewLicao(view, topicId, lessonId, setTitle, params) {
         : h('button', { class: 'btn primary block', onclick: async () => startQuiz({ title: t.titulo, ids: await pickTopic(topicId, 8, 'onibus'), back: '#/t/' + topicId }) }, 'Fixar com 8 questões'),
       !task && nx ? h('a', { class: 'btn block mt', href: `#/l/${topicId}/${nx.id}` }, 'Próxima lição: ' + nx.titulo) : null);
   }
-  mount(view, modeBox, h('div', { class: 'bar mb' }, bar), body, actions);
-  drawMode(); draw();
+  mount(view, h('div', { class: 'licao' }, h('div', { class: 'bar mb' }, bar), body, actions));
+  draw();
 }
 
 /* ---------- Flashcards ---------- */
@@ -221,12 +208,9 @@ export async function viewCards(view, onlyTopic, setTitle, params) {
     return;
   }
   let i = 0, total = queue.length, doneN = 0, run = 0;
-  let hf = canSpeak && S.settings.handsFree !== false;
   const bar = h('i'), box = h('div');
-  const hfBox = h('div', { class: 'chips mb' });
-  const drawHf = () => mount(hfBox, canSpeak ? [[true, '🔊 Mãos livres'], [false, 'Manual']].map(([k, lb]) => h('button', { class: 'chip' + (hf === k ? ' on' : ''), onclick: () => { if (hf === k) return; hf = k; S.settings.handsFree = k; save(); drawHf(); draw(); } }, lb)) : null);
   function draw() {
-    stop(); const my = ++run;
+    const my = ++run;
     bar.style.width = pct(doneN, total) + '%';
     if (i >= queue.length) {
       if (task) completeTask(task);
@@ -247,24 +231,14 @@ export async function viewCards(view, onlyTopic, setTitle, params) {
       i++; draw();
     };
     const back = h('div', { class: 'back content', hidden: true, html: it.c.verso });
-    const grade = hf
-      ? h('div', { class: 'grade two', hidden: true }, h('button', { class: 'btn g0', onclick: () => doGrade(0) }, '✗ Não sabia'), h('button', { class: 'btn g3', onclick: () => doGrade(2) }, '✓ Sabia'))
-      : h('div', { class: 'grade', hidden: true }, [['Errei', 0], ['Difícil', 1], ['Bom', 2], ['Fácil', 3]].map(([lb, g]) => h('button', { class: 'btn g' + g, onclick: () => doGrade(g) }, lb)));
-    const hint = h('p', { class: 'muted small center mt' }, hf ? 'Ouça, responda de cabeça e toque em Sabia / Não sabia' : 'Responda de cabeça e toque para conferir');
+    const grade = h('div', { class: 'grade', hidden: true }, [['Errei', 0], ['Difícil', 1], ['Bom', 2], ['Fácil', 3]].map(([lb, g]) => h('button', { class: 'btn g' + g, onclick: () => doGrade(g) }, lb)));
+    const hint = h('p', { class: 'muted small center mt' }, 'Responda de cabeça e toque no cartão para conferir');
     const show = () => { if (open) return; open = true; back.hidden = false; grade.hidden = false; hint.hidden = true; };
     const card = h('div', { class: 'card flash', onclick: show }, h('div', { class: 'tag' }, it.tTitulo), h('div', { class: 'content', html: it.c.frente }), back);
     mount(box, card, hint, grade);
-    if (hf) (async () => {
-      if (!(await say(toSpeech(it.c.frente))) || my !== run) return;
-      if (!(await wait(3500)) || my !== run) return;
-      show();
-      if (!(await say(toSpeech(it.c.verso))) || my !== run) return;
-      if (!(await wait(7000)) || my !== run) return;
-      doGrade(1); // sem toque: conta como "difícil" e o cartão volta logo
-    })();
   }
-  mount(view, hfBox, h('div', { class: 'bar mb' }, bar), box);
-  drawHf(); draw();
+  mount(view, h('div', { class: 'bar mb' }, bar), box);
+  draw();
 }
 
 /* ---------- Revisão ---------- */

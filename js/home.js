@@ -2,7 +2,6 @@ import { S, save, today, streak, xp, exportData, importData, resetAll } from './
 import { manifest, warmAll } from './data.js';
 import { session, dayMode, MODE_LABEL, pace, pickMixed, pickSimulado, estimate, lessonQueue, nextTask, sessionProgress, xpGoal } from './plan.js';
 import { runTask, ICON } from './flow.js';
-import { canSpeak, voicesReady, ptVoices, say, stop, setRate, setVoice } from './speech.js';
 import { startQuiz, activeQuiz, clearQuiz } from './quiz.js';
 import { h, fmtDate, diffDays, addDays, pct, toast, dstr, mount } from './util.js';
 
@@ -19,8 +18,8 @@ export async function viewHoje(view) {
     h('h2', { style: { marginTop: 0 } }, 'Como funciona'),
     h('div', { class: 'content small' }, h('ul', null,
       h('li', null, h('b', null, 'Um botão só: '), 'toque em Continuar e o app escolhe o próximo passo.'),
-      h('li', null, h('b', null, 'No ônibus você ouve: '), 'aulas narradas com figuras, flashcards em áudio e questões faladas. Use os AirPods.'),
-      h('li', null, h('b', null, 'Voz melhor: '), 'no iPhone, Ajustes → Acessibilidade → Conteúdo Falado → Vozes → Português (Brasil) → baixe uma voz Aprimorada.'),
+      h('li', null, h('b', null, 'No ônibus: '), 'aulas em trechos curtos com letra grande e figuras, um toque por vez. Sem texto longo.'),
+      h('li', null, h('b', null, 'Nas férias: '), 'contas no papel, interpretação de texto e provas reais com cronômetro.'),
       h('li', null, h('b', null, 'Instale: '), 'Compartilhar → Adicionar à Tela de Início. Funciona sem internet.'))),
     h('button', { class: 'btn primary block mt', onclick: () => { S.seenIntro = true; save(); viewHoje(view); } }, 'Entendi')));
 
@@ -79,7 +78,7 @@ export async function viewPraticar(view) {
   mount(view, 
     h('div', { class: 'card' }, h('h2', { style: { marginTop: 0 } }, 'Monte um treino'),
       h('label', { class: 'f-row' }, 'Matérias'), chips(Object.entries(m.materias).map(([k, v]) => [k, v.curto]), k => sel.mats.has(k), k => { sel.mats.has(k) ? sel.mats.delete(k) : sel.mats.add(k); }),
-      h('label', { class: 'f-row' }, 'Onde você está'), chips([['onibus', 'No ônibus (ouvindo)'], ['mental', 'De cabeça'], ['todas', 'Com papel']], k => sel.calc === k, k => { sel.calc = k; }),
+      h('label', { class: 'f-row' }, 'Onde você está'), chips([['onibus', 'No ônibus (curtas)'], ['mental', 'De cabeça'], ['todas', 'Com papel']], k => sel.calc === k, k => { sel.calc = k; }),
       h('label', { class: 'f-row' }, 'Quantidade'), chips([[10, '10'], [20, '20'], [30, '30']], k => sel.n === k, k => { sel.n = k; }),
       h('label', { class: 'f-row' }, 'Tópicos'), chips([[true, 'Só os que já estudei'], [false, 'Todos']], k => sel.studied === k, k => { sel.studied = k; }),
       h('button', { class: 'btn primary block mt', onclick: async () => { if (!sel.mats.size) return toast('Escolha ao menos uma matéria.'); startQuiz({ title: 'Treino livre', ids: await pickMixed(sel.n, sel.calc, [...sel.mats], sel.studied), back: '#/praticar' }); } }, 'Começar')),
@@ -145,20 +144,8 @@ export async function viewAjustes(view, setTitle) {
   const drawBus = () => mount(bus, ...wd.map((l, i) => h('button', { class: 'chip' + (s.busDays.includes(i) ? ' on' : ''), onclick: () => { s.busDays = s.busDays.includes(i) ? s.busDays.filter(x => x !== i) : [...s.busDays, i]; redo(); drawBus(); } }, l)));
   drawBus();
   const off = h('span', { class: 'small muted' }, '');
-  await voicesReady();
-  const vs = ptVoices();
-  const voiceSel = h('select', { onchange: e => setVoice(e.target.value || null) }, h('option', { value: '' }, 'Automática (português)'), vs.map(v => h('option', { value: v.voiceURI, selected: v.voiceURI === s.voice }, `${v.name} (${v.lang})`)));
-  const toggle = (key, a, b) => h('div', { class: 'chips' }, [[true, a], [false, b]].map(([k, lb]) => h('button', { class: 'chip' + ((s[key] !== false) === k ? ' on' : ''), onclick: () => { s[key] = k; save(); viewAjustes(view, setTitle); } }, lb)));
-  const voz = !canSpeak ? h('div', { class: 'card' }, h('h2', { style: { marginTop: 0 } }, 'Voz'), h('p', { class: 'muted' }, 'Este navegador não oferece leitura em voz alta.')) : h('div', { class: 'card' }, h('h2', { style: { marginTop: 0 } }, 'Voz e modo ouvir'),
-    h('label', { class: 'f-row' }, 'Voz'), voiceSel,
-    h('p', { class: 'small muted' }, 'iPhone: baixe uma voz Aprimorada em Ajustes → Acessibilidade → Conteúdo Falado → Vozes → Português (Brasil); ela aparece nesta lista.'),
-    h('label', { class: 'f-row' }, 'Velocidade'), h('div', { class: 'chips' }, [0.85, 1, 1.15, 1.3, 1.5].map(r => h('button', { class: 'chip' + ((s.rate || 1) === r ? ' on' : ''), onclick: () => { setRate(r); viewAjustes(view, setTitle); } }, r + '×'))),
-    h('label', { class: 'f-row' }, 'Aulas'), toggle('listen', 'Narradas', 'Para ler'),
-    h('label', { class: 'f-row' }, 'Questões'), toggle('autoRead', 'Ler em voz alta', 'Silenciosas'),
-    h('label', { class: 'f-row' }, 'Flashcards'), toggle('handsFree', 'Mãos livres (áudio)', 'Manuais'),
-    h('button', { class: 'btn block mt', onclick: () => say('Olá. Esta é a voz das suas aulas. Regra de 3, 25 megapascais, N B R 6118.') }, '▶ Testar voz'));
   const file = h('input', { type: 'file', accept: 'application/json,.json', hidden: true, onchange: async e => { const f = e.target.files[0]; if (!f) return; try { importData(await f.text()); toast('Progresso restaurado.'); location.hash = '#/hoje'; } catch (err) { toast('Não consegui ler esse arquivo.'); } } });
-  mount(view, voz,
+  mount(view,
     h('div', { class: 'card' }, h('h2', { style: { marginTop: 0 } }, 'Plano'),
       h('label', { class: 'f-row' }, 'Início das férias'), vac,
       h('label', { class: 'f-row' }, 'Dias de férias'), vdays,

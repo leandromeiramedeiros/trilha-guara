@@ -64,11 +64,11 @@ export async function buildSession(date) {
   const L = queue.slice(0, quota);
   const blocks = [];
   if (mode === 'bus') {
-    // ônibus = ouvir e olhar: sprints curtos alternando aula narrada, flashcards em áudio e questões faladas
+    // ônibus = leitura mínima: sprints curtos alternando aula em trechos, flashcards e questões curtas
     const leg = (ls, extra) => { const out = []; ls.forEach((l, k) => { out.push(tLicao(l)); if (k === 0) out.push(tCards(12)); out.push(tQTop(l, 5, 'onibus')); }); return out.concat(extra); };
     const half = Math.ceil(L.length / 2);
-    blocks.push({ titulo: 'Ida', sub: 'ouvir · ≈ 45 min', tarefas: leg(L.slice(0, half), L.length ? [] : [tCards(20), tMisto(10, 'onibus')]) },
-      { titulo: 'Volta', sub: 'ouvir · ≈ 45 min', tarefas: leg(L.slice(half), [tErros(8), tMisto(8, 'onibus'), tCards(15)]) });
+    blocks.push({ titulo: 'Ida', sub: 'trechos curtos · ≈ 45 min', tarefas: leg(L.slice(0, half), L.length ? [] : [tCards(20), tMisto(10, 'onibus')]) },
+      { titulo: 'Volta', sub: 'trechos curtos · ≈ 45 min', tarefas: leg(L.slice(half), [tErros(8), tMisto(8, 'onibus'), tCards(15)]) });
   } else if (mode === 'ferias') {
     const vi = vacIndex(date);
     const sim = SIM_VAC_DAYS.includes(vi);
@@ -128,7 +128,7 @@ export function startTask(ref) { if (!ref) return; const s = S.sessions[ref.spli
 /* ---------- seleção de questões ---------- */
 const accOf = ids => { let n = 0, ok = 0; for (const id of ids) { const o = S.q[id]; if (o) { n += o.n; ok += o.ok; } } return n ? ok / n : null; };
 
-/* 'onibus' = dá para resolver de ouvido; 'mental' = sem rascunho; 'papel' = as que pedem leitura/rascunho; 'todas' */
+/* 'onibus' = curtas, sem texto-base nem conta longa; 'mental' = sem rascunho; 'papel' = as que pedem leitura/rascunho; 'todas' */
 function byCalc(qs, calc, min = 1) {
   if (calc === 'onibus') { const f = qs.filter(q => q._ouv); if (f.length >= min) return f; calc = 'mental'; }
   if (calc === 'mental') { const f = qs.filter(q => q.calc !== 'papel'); return f.length >= min ? f : qs; }

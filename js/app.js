@@ -5,7 +5,6 @@ import { viewTrilha, viewTopico, viewLicao, viewCards, viewRevisao, viewResumos 
 import { renderQuiz, initScratch } from './quiz.js';
 import { viewProvas, viewProva } from './provas.js';
 import { $, h, diffDays, mount } from './util.js';
-import { stop as stopSpeech } from './speech.js';
 
 const view = $('#view'), back = $('#back'), title = $('#title');
 let backTo = null;
@@ -19,7 +18,6 @@ async function route() {
   const [path, qs] = raw.split('?');
   const params = new URLSearchParams(qs || '');
   const p = path.split('/');
-  stopSpeech();
   document.body.classList.remove('focus');
   const tabOf = { t: 'trilha', l: 'trilha', provas: 'praticar', prova: 'praticar', simulado: 'praticar', quiz: 'praticar', cards: 'revisao', resumos: 'revisao', ajustes: 'progresso' }[p[0]] || p[0];
   document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tabOf));

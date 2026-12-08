@@ -5,7 +5,7 @@ import { session, dayMode, pickTopic, pickMixed, completeTask, startTask, nextTa
 import { startQuiz } from './quiz.js';
 import { toast } from './util.js';
 
-export const ICON = { licao: '🎧', cards: '🃏', qtopico: '🎯', misto: '🔀', erros: '♻️', simulado: '⏱️', resumos: '🗺️' };
+export const ICON = { licao: '📖', cards: '🃏', qtopico: '🎯', misto: '🔀', erros: '♻️', simulado: '⏱️', resumos: '🗺️' };
 
 export async function runTask(t, ref) {
   startTask(ref);
