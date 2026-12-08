@@ -4,7 +4,8 @@ import { pickTopic, completeTask } from './plan.js';
 import { runNext, nextLabel } from './flow.js';
 import { provasPorTopico } from './provas.js';
 import { startQuiz } from './quiz.js';
-import { h, pct, diffDays, shuffle, rng, hash, LETTERS, toast, mount } from './util.js';
+import { treino, roteirosBox } from './treino.js';
+import { h, pct, diffDays, shuffle, rng, hash, LETTERS, toast, mount, trechos } from './util.js';
 
 const topicStats = (t, full) => {
   const ids = full ? full.questoes.map(q => q.id) : Object.keys(S.q).filter(id => id.startsWith(t.id + '-'));
@@ -52,6 +53,7 @@ export async function viewTopico(view, id, setTitle) {
   const nCards = t.flashcards.length;
   const reais = await provasPorTopico(id);
   const sf = await semFonte(id);
+  const tr = await treino(id);
   const practice = async (n, calc) => startQuiz({ title: meta.titulo, ids: await pickTopic(id, n, calc), back: '#/t/' + id });
   mount(view, 
     h('div', { class: 'row wrap mb' }, h('span', { class: 'pill ' + meta.materia }, m.materias[meta.materia].nome), h('span', { class: 'pill' }, `~${meta.peso} questão(ões) na prova`)),
@@ -69,46 +71,18 @@ export async function viewTopico(view, id, setTitle) {
         h('button', { class: 'btn primary', onclick: () => practice(8, 'onibus') }, '8 curtas (ônibus)'),
         h('button', { class: 'btn', onclick: () => practice(10, 'todas') }, '10 com rascunho')),
       h('button', { class: 'btn block mt', onclick: () => { S.unlocked[id] = true; save(); location.hash = '#/cards/' + id; } }, `Flashcards do tópico (${nCards})`)),
+    tr && ((tr.guiadas || []).length || (tr.vf || []).length) ? h('div', { class: 'card' }, h('h2', { style: { marginTop: 0 } }, 'Treino interativo'),
+      (tr.guiadas || []).length ? [h('p', { class: 'small muted' }, 'Questões resolvidas com você, um passo por vez: você decide cada passo e confere na hora.'), h('a', { class: 'btn primary block', href: `#/g/${id}?n=3` }, `🧭 Passo a passo guiado (${tr.guiadas.length})`)] : null,
+      (tr.vf || []).length ? h('a', { class: 'btn block mt', href: `#/vf/${id}?n=10` }, `⚡ Certo ou errado (${tr.vf.length})`) : null) : null,
+    roteirosBox(tr),
+    h('details', { class: 'card' }, h('summary', null, 'Papel e caneta: folhas para imprimir'), h('p', { class: 'small muted mt' }, 'Abra no computador ou no iPhone e imprima (ou salve em PDF).'),
+      h('div', { class: 'btnrow' }, h('a', { class: 'btn', href: `#/imprimir/${id}?tipo=caderno` }, 'Caderno de treino'), h('a', { class: 'btn', href: `#/imprimir/${id}?tipo=resumo` }, 'Folha de revisão'), h('a', { class: 'btn', href: `#/imprimir/${id}?tipo=flashcards` }, 'Flashcards'))),
     reais.length ? h('details', { class: 'card' }, h('summary', null, `Como caiu em provas reais (${reais.length} questões)`), h('p', { class: 'small muted mt' }, 'A lição que cada questão real da VUNESP deixou. Toque para abrir a prova comentada.'), h('div', { class: 'list' }, reais.map(r => h('a', { class: 'item', href: `#/prova/${r.slug}?ver=1&q=${r.n}` }, h('div', { class: 'grow' }, h('div', { html: r.dica }), h('div', { class: 'small muted' }, `${r.prova} · questão ${r.n}`)))))) : null,
     t.videos && t.videos.length ? h('div', { class: 'card' }, h('h2', { style: { marginTop: 0 } }, 'Videoaulas (YouTube)'), h('p', { class: 'small muted' }, 'Abrem no YouTube e usam seus dados móveis.'), h('div', { class: 'list' }, t.videos.map(v => h('a', { class: 'item', href: v.url, target: '_blank', rel: 'noopener' }, h('span', { class: 'play' }, '▶'), h('div', { class: 'grow' }, h('div', { style: { fontWeight: 600 } }, v.titulo), h('div', { class: 'small muted' }, [v.canal, v.min ? `${v.min} min` : null, v.nota].filter(Boolean).join(' · '))))))) : null,
     t.normas && t.normas.length ? h('details', { class: 'card' }, h('summary', null, 'Normas e leis de referência'), h('ul', { class: 'content' }, t.normas.map(n => h('li', { html: n })))) : null);
 }
 
 /* ---------- Lição: trechos curtos, um toque de cada vez ---------- */
-const plainLen = s => s.replace(/<[^>]+>/g, '').length;
-const balanced = s => { const x = s.replace(/<br\s*\/?>/gi, ''); return (x.match(/<[a-z][^>]*>/gi) || []).length === (x.match(/<\/[a-z0-9]+>/gi) || []).length; };
-/* um parágrafo vira frases; frases curtas vizinhas ficam juntas (até ~150 caracteres por trecho) */
-function frases(html) {
-  const sents = []; let buf = '';
-  for (const p of html.split(/(?<=[.!?])\s+(?=[A-ZÀ-Ý"“(<])/)) { buf = buf ? buf + ' ' + p : p; if (balanced(buf)) { sents.push(buf); buf = ''; } }
-  if (buf) sents.push(buf);
-  const out = [];
-  for (const s of sents) { const k = out.length - 1; if (k >= 0 && plainLen(out[k]) + plainLen(s) <= 150) out[k] += ' ' + s; else out.push(s); }
-  return out;
-}
-/* quebra o HTML de uma tela em blocos pequenos: frases, itens de lista, tabela, figura */
-function trechos(html) {
-  const tpl = document.createElement('template'); tpl.innerHTML = html || '';
-  const out = [];
-  for (const n of [...tpl.content.childNodes]) {
-    if (n.nodeType === 3) { if (n.textContent.trim()) out.push(h('p', null, n.textContent.trim())); continue; }
-    if (n.nodeType !== 1) continue;
-    const tag = n.tagName.toLowerCase();
-    if (tag === 'p' && !n.querySelector('svg,table')) for (const s of frases(n.innerHTML)) out.push(h('p', { html: s }));
-    else if ((tag === 'ul' || tag === 'ol') && n.children.length > 1) {
-      // itens curtos vizinhos ficam no mesmo trecho (até ~110 caracteres)
-      let cur = null, len = 0;
-      [...n.children].forEach((li, k) => {
-        const w = li.textContent.length;
-        if (!cur || len + w > 110) { cur = document.createElement(tag); if (tag === 'ol') cur.start = k + 1; out.push(cur); len = 0; }
-        cur.append(li); len += w;
-      });
-    }
-    else out.push(n);
-  }
-  return out;
-}
-
 export async function viewLicao(view, topicId, lessonId, setTitle, params) {
   const t = await topic(topicId);
   const l = t.licoes.find(x => x.id === lessonId);

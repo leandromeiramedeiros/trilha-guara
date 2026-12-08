@@ -3,7 +3,7 @@ import { dstr, addDays, diffDays } from './util.js';
 const KEY = 'gc.v1';
 /* férias informadas pelo aluno: 11 a 25 de janeiro de 2027 (15 dias); dá para mudar em Ajustes */
 const defSettings = () => ({ examDate: '2027-02-21', vacStart: '2027-01-11', vacDays: 15, busDays: [1, 2, 3, 4, 5], theme: 'auto', newCards: 20 });
-const def = () => ({ v: 1, settings: defSettings(), lessons: {}, unlocked: {}, cards: {}, q: {}, days: {}, sessions: {}, sims: [], seenIntro: false });
+const def = () => ({ v: 1, settings: defSettings(), lessons: {}, unlocked: {}, cards: {}, q: {}, days: {}, sessions: {}, sims: [], err: {}, g: {}, vf: {}, mental: { best: 0, tipos: {} }, seenIntro: false });
 /* quem abriu o app antes de as férias serem definidas tem vacStart nulo salvo: vale o padrão */
 const mergeSettings = s => { const o = Object.assign(defSettings(), s); if (!o.vacStart) o.vacStart = defSettings().vacStart; return o; };
 
@@ -62,14 +62,14 @@ export function doneLesson(topicId, lessonId) {
 
 export function streak() {
   let n = 0, d = today();
-  const act = x => { const o = S.days[x]; return o && (o.q + o.cards + o.lessons) > 0; };
+  const act = x => { const o = S.days[x]; return o && ((o.q || 0) + (o.cards || 0) + (o.lessons || 0) + (o.g || 0) + (o.vf || 0) + (o.mental || 0)) > 0; };
   if (!act(d)) d = addDays(d, -1);
   while (act(d)) { n++; d = addDays(d, -1); }
   return n;
 }
 
-/* XP do dia: lição 20, flashcard 1, questão 2 (+2 se certa) */
-export function xp(d = today()) { const o = S.days[d]; return o ? (o.lessons || 0) * 20 + (o.cards || 0) + (o.q || 0) * 2 + (o.ok || 0) * 2 : 0; }
+/* XP do dia: lição 20, flashcard 1, questão 2 (+2 se certa), resolução guiada 8, certo/errado 1, cálculo mental certo 1 */
+export function xp(d = today()) { const o = S.days[d]; return o ? (o.lessons || 0) * 20 + (o.cards || 0) + (o.q || 0) * 2 + (o.ok || 0) * 2 + (o.g || 0) * 8 + (o.vf || 0) + (o.mental || 0) : 0; }
 
 export function exportData() { return JSON.stringify(S); }
 export function importData(text) {

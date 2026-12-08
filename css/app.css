@@ -164,3 +164,16 @@ details.card>summary{font-weight:700;cursor:pointer}
 .sheet-n{font-weight:700;color:var(--muted);text-align:center}
 .sheet-b{height:40px;border-radius:10px;border:1.5px solid var(--line);background:var(--card2);color:var(--text);font:inherit;font-weight:700;cursor:pointer}
 .sheet-b.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+/* resolução em passos e treino interativo */
+.passos{font-size:1.04rem;line-height:1.55;padding-bottom:0}
+.passos .trecho{margin:.6em 0;opacity:1}
+.step.redo{border-left-color:var(--warn)}
+.roteiro{border-top:1px solid var(--line);padding:12px 0 4px;margin-top:10px}
+.roteiro .rt{font-weight:700;font-size:1.05rem;margin-bottom:4px}
+.roteiro ol{margin:.5em 0;padding-left:1.4em}
+.numrow{gap:10px;margin:12px 0}
+input.num{flex:1;min-width:0;font:inherit;font-size:1.5rem;font-weight:700;padding:14px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--text);text-align:center}
+input.num:focus{outline:none;border-color:var(--accent)}
+.card.vf{padding:18px 16px;min-height:32vh;display:flex;flex-direction:column;justify-content:center}
+.card.vf.ok{border-color:var(--ok)} .card.vf.bad{border-color:var(--bad)}
+.grade.two{display:grid;grid-template-columns:1fr 1fr;gap:10px} .grade.two .btn{min-height:64px;font-size:1.15rem;font-weight:700}

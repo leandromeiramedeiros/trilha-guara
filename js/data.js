@@ -42,6 +42,10 @@ export async function warmAll(cb) {
   const m = await manifest();
   const ready = m.topics.filter(t => t.ready);
   let n = 0;
-  for (const t of ready) { try { await topic(t.id); } catch (e) { /* segue */ } n++; cb && cb(n, ready.length); }
+  for (const t of ready) {
+    try { await topic(t.id); } catch (e) { /* segue */ }
+    if (t.treino) { try { await fetch(`data/treino/${t.id}.json?v=${t.treino.hash}`); } catch (e) { /* segue */ } }
+    n++; cb && cb(n, ready.length);
+  }
   return n;
 }

@@ -2,7 +2,7 @@ import { S, save, answerQ, today } from './store.js';
 import { question, manifest, topicOf } from './data.js';
 import { completeTask } from './plan.js';
 import { runNext, nextLabel } from './flow.js';
-import { h, $, shuffle, rng, hash, fmtMin, LETTERS, toast, pct, mount } from './util.js';
+import { h, $, shuffle, rng, hash, fmtMin, LETTERS, toast, pct, mount, passoAPasso } from './util.js';
 
 const QK = 'gc.quiz';
 let Q = null, timer = null;
@@ -53,6 +53,15 @@ async function qHeader(item, extra) {
     extra);
 }
 
+/* depois de errar: o aluno marca ONDE errou; o perfil de erros aparece em Progresso */
+export const ERROS = [['leitura', 'Li errado o enunciado'], ['montagem', 'Não soube montar'], ['conta', 'Errei na conta'], ['unidade', 'Unidade ou conversão'], ['conteudo', 'Não sabia a regra'], ['pressa', 'Distração ou pressa']];
+function ondeErrei(qid) {
+  const box = h('div', { class: 'mt' });
+  const draw = () => mount(box, h('div', { class: 'small muted mb' }, 'Onde foi o erro?'), h('div', { class: 'chips' }, ERROS.map(([k, lb]) => h('button', { class: 'chip' + ((S.err[qid] || {}).t === k ? ' on' : ''), onclick: () => { S.err[qid] = { t: k, d: today() }; save(); draw(); } }, lb))));
+  draw();
+  return box;
+}
+
 async function renderPractice(view) {
   const qid = Q.ids[Q.i];
   const item = await question(qid);
@@ -76,7 +85,9 @@ async function renderPractice(view) {
     const ok = Q.ans[qid] === item.correta;
     mount(fb, h('div', { class: 'explain' },
       h('div', { class: 'row mb' }, h('span', { class: 'pill ' + (ok ? 'ok' : 'bad') }, ok ? 'Acertou' : 'Errou — volta em 2 dias'), item.fonte ? h('span', { class: 'small muted' }, item.fonte) : null),
-      h('div', { class: 'content', html: item.explicacao })));
+      // errou, ou é questão de rascunho: a resolução aparece um passo por vez, para comparar com o seu papel
+      !ok || item.calc === 'papel' ? passoAPasso(item.explicacao) : h('div', { class: 'content', html: item.explicacao }),
+      ok ? null : ondeErrei(qid)));
     confirm.hidden = true; next.hidden = false;
   }
   function grade() {

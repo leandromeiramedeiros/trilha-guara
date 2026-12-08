@@ -1,11 +1,11 @@
 /* Fluxo de "próximo passo": executa a tarefa do plano sem o usuário precisar escolher. */
 import { today, dueErrors } from './store.js';
 import { question } from './data.js';
-import { session, dayMode, pickTopic, pickMixed, completeTask, startTask, nextTask } from './plan.js';
+import { session, dayMode, pickTopic, pickMixed, pickTreino, completeTask, startTask, nextTask } from './plan.js';
 import { startQuiz } from './quiz.js';
 import { toast } from './util.js';
 
-export const ICON = { licao: '📖', cards: '🃏', qtopico: '🎯', misto: '🔀', erros: '♻️', simulado: '⏱️', resumos: '🗺️' };
+export const ICON = { licao: '📖', cards: '🃏', qtopico: '🎯', misto: '🔀', erros: '♻️', simulado: '⏱️', resumos: '🗺️', guiada: '🧭', vf: '⚡', mental: '🧮' };
 
 export async function runTask(t, ref) {
   startTask(ref);
@@ -14,6 +14,14 @@ export async function runTask(t, ref) {
   else if (t.tipo === 'licao') location.hash = `#/l/${t.topic}/${t.lesson}?task=${q}`;
   else if (t.tipo === 'simulado') location.hash = `#/simulado?task=${q}`;
   else if (t.tipo === 'resumos') location.hash = `#/resumos?task=${q}`;
+  else if (t.tipo === 'mental') location.hash = `#/mental?task=${q}&n=${t.n || 10}`;
+  else if (t.tipo === 'vf') location.hash = `#/vf/${t.topic || 'mix'}?task=${q}&n=${t.n || 10}`;
+  else if (t.tipo === 'guiada') {
+    // sem tópico definido: escolhe na hora o tópico mais fraco que tenha passo a passo
+    const id = t.topic || await pickTreino('g', t.materias || null);
+    if (!id) { completeTask(ref); toast('Sem passo a passo disponível ainda.'); return runNext(); }
+    location.hash = `#/g/${id}?task=${q}&n=${t.n || 3}`;
+  }
   else {
     let ids = [];
     if (t.tipo === 'qtopico') ids = await pickTopic(t.topic, t.n, t.calc);

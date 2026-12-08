@@ -3,7 +3,7 @@
 import { S, save, today } from './store.js';
 import { manifest } from './data.js';
 import { completeTask } from './plan.js';
-import { h, mount, pct, fmtDate, toast } from './util.js';
+import { h, mount, pct, fmtDate, toast, passoAPasso } from './util.js';
 
 let IDX = null;
 const cache = new Map();
@@ -57,7 +57,7 @@ export async function viewProva(view, slug, setTitle, params) {
     mount(view, h('p', { class: 'muted small' }, 'Modo consulta: gabarito oficial e resolução de cada questão, sem registrar nota. Para treinar de verdade, faça a prova com o cronômetro.'), links,
       h('a', { class: 'btn block mt mb', href: '#/prova/' + slug }, 'Fazer esta prova com cronômetro'),
       p.questoes.map(q => h('details', { class: 'card', open: q.n === alvo, id: 'q' + q.n }, h('summary', null, h('span', { class: 'pill' }, `Q${q.n}`), ' ', h('span', { class: 'small' }, q.anulada ? 'anulada' : `gabarito: ${q.gabarito}`), q.divergente ? h('span', { class: 'pill warn', style: { marginLeft: '6px' } }, 'gabarito discutível') : null),
-        h('div', { class: 'content mt', html: q.resolucao }), q.dica ? h('div', { class: 'callout small', html: '<b>Leve desta questão:</b> ' + q.dica }) : null)));
+        h('div', { class: 'mt' }, passoAPasso(q.resolucao)), q.dica ? h('div', { class: 'callout small', html: '<b>Leve desta questão:</b> ' + q.dica }) : null)));
     if (alvo) setTimeout(() => { const el = document.getElementById('q' + alvo); el && el.scrollIntoView({ block: 'start' }); }, 50);
     return;
   }
@@ -97,7 +97,7 @@ export async function viewProva(view, slug, setTitle, params) {
   const draw = () => mount(list, p.questoes.filter(q => !onlyWrong || !(q.anulada || s.ans[q.n] === q.gabarito)).map(q => {
     const ok = q.anulada || s.ans[q.n] === q.gabarito;
     return h('details', { class: 'card' }, h('summary', null, h('span', { class: 'pill ' + (ok ? 'ok' : 'bad') }, `Q${q.n}`), ' ', h('span', { class: 'small' }, q.anulada ? 'anulada' : `sua: ${s.ans[q.n] || '–'} · gabarito: ${q.gabarito}`), q.divergente ? h('span', { class: 'pill warn', style: { marginLeft: '6px' } }, 'gabarito discutível') : null),
-      h('div', { class: 'content mt', html: q.resolucao }), q.dica ? h('div', { class: 'callout small', html: '<b>Leve desta questão:</b> ' + q.dica }) : null,
+      h('div', { class: 'mt' }, passoAPasso(q.resolucao)), q.dica ? h('div', { class: 'callout small', html: '<b>Leve desta questão:</b> ' + q.dica }) : null,
       !ok && q.topico && !/99$/.test(q.topico) ? h('a', { class: 'btn sm mt', href: '#/t/' + q.topico }, 'Revisar o tópico') : null);
   }));
   const toggle = h('div', { class: 'chips mb' });

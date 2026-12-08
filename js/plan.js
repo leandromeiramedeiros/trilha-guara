@@ -54,6 +54,9 @@ const tLicao = l => T('licao', `Aula: ${l.titulo}`, l.min || 5, { topic: l.topic
 const tQTop = (l, n, calc) => T('qtopico', `${n} questões: ${l.tTitulo}`, Math.round(n * 1.6), { topic: l.topic, n, calc, materia: l.materia });
 const tCards = max => T('cards', `Flashcards (até ${max})`, Math.max(2, Math.round(max / 4)), { max });
 const tErros = max => T('erros', 'Refazer questões erradas', Math.round(max * 1.5), { max });
+const tGuiada = (l, n, materias) => T('guiada', l ? `Passo a passo: ${l.tTitulo}` : 'Passo a passo guiado', n * 4, l ? { topic: l.topic, n, materia: l.materia } : { n, materias });
+const tVF = (l, n) => T('vf', l ? `Certo ou errado: ${l.tTitulo}` : 'Certo ou errado (misto)', Math.max(2, Math.round(n / 3)), l ? { topic: l.topic, n, materia: l.materia } : { topic: 'mix', n });
+const tMental = n => T('mental', `Cálculo mental (${n} contas)`, Math.max(3, Math.round(n / 2.5)), { n });
 const tMisto = (n, calc, materias, titulo) => T('misto', titulo || `${n} questões misturadas`, Math.round(n * 1.8), { n, calc, materias });
 
 export async function buildSession(date) {
@@ -63,26 +66,35 @@ export async function buildSession(date) {
   const quota = lessonQuota(date, queue.length);
   const L = queue.slice(0, quota);
   const blocks = [];
+  const m = await manifest();
+  const anyG = m.topics.some(t => t.treino && t.treino.g && S.unlocked[t.id]), anyVF = m.topics.some(t => t.treino && t.treino.v && S.unlocked[t.id]);
   if (mode === 'bus') {
     // ônibus = leitura mínima: sprints curtos alternando aula em trechos, flashcards e questões curtas
-    const leg = (ls, extra) => { const out = []; ls.forEach((l, k) => { out.push(tLicao(l)); if (k === 0) out.push(tCards(12)); out.push(tQTop(l, 5, 'onibus')); }); return out.concat(extra); };
+    // por aula: aula → (1ª do trecho: flashcards) → passo a passo guiado e certo/errado do tópico, uma vez por tópico → questões curtas
+    const seen = new Set();
+    const leg = (ls, extra) => { const out = []; ls.forEach((l, k) => {
+      out.push(tLicao(l)); if (k === 0) out.push(tCards(12));
+      const tr = (m.byId[l.topic] || {}).treino;
+      if (tr && !seen.has(l.topic)) { seen.add(l.topic); if (tr.g) out.push(tGuiada(l, 2)); if (tr.v) out.push(tVF(l, 8)); }
+      out.push(tQTop(l, 5, 'onibus'));
+    }); return out.concat(extra); };
     const half = Math.ceil(L.length / 2);
-    blocks.push({ titulo: 'Ida', sub: 'trechos curtos · ≈ 45 min', tarefas: leg(L.slice(0, half), L.length ? [] : [tCards(20), tMisto(10, 'onibus')]) },
-      { titulo: 'Volta', sub: 'trechos curtos · ≈ 45 min', tarefas: leg(L.slice(half), [tErros(8), tMisto(8, 'onibus'), tCards(15)]) });
+    blocks.push({ titulo: 'Ida', sub: 'trechos curtos · ≈ 45 min', tarefas: leg(L.slice(0, half), L.length ? [] : [tCards(20), ...(anyVF ? [tVF(null, 12)] : []), tMisto(10, 'onibus')]) },
+      { titulo: 'Volta', sub: 'trechos curtos · ≈ 45 min', tarefas: leg(L.slice(half), [tMental(10), tErros(8), ...(anyG && !L.length ? [tGuiada(null, 2)] : []), tMisto(8, 'onibus'), tCards(15)]) });
   } else if (mode === 'ferias') {
     const vi = vacIndex(date);
     const sim = SIM_VAC_DAYS.includes(vi);
     const first = L.slice(0, sim ? 3 : Math.ceil(L.length / 2)), rest = sim ? [] : L.slice(first.length);
-    const withQ = (ls, n) => { const out = []; const seen = new Set(); for (const l of ls) { out.push(tLicao(l)); } for (const l of ls) if (!seen.has(l.topic)) { seen.add(l.topic); out.push(tQTop(l, n, 'papel')); } return out; };
+    const withQ = (ls, n) => { const out = []; const seen = new Set(); for (const l of ls) { out.push(tLicao(l)); } for (const l of ls) if (!seen.has(l.topic)) { seen.add(l.topic); const tr = (m.byId[l.topic] || {}).treino; if (tr && tr.g) out.push(tGuiada(l, 3)); if (tr && tr.v) out.push(tVF(l, 10)); out.push(tQTop(l, n, 'papel')); } return out; };
     blocks.push({ titulo: 'Bloco 1 · Teoria com papel e caneta', sub: '≈ 90 min', tarefas: withQ(first, 10) });
     if (sim) blocks.push({ titulo: 'Bloco 2 · Simulado completo', sub: '3 h cronometradas · 50 questões', tarefas: [T('simulado', 'Simulado no formato da prova', 180)] });
     else {
-      blocks.push({ titulo: 'Bloco 2 · Matemática intensiva', sub: '≈ 60 min', tarefas: [tMisto(25, 'papel', ['mat'], '25 questões de Matemática')] });
-      blocks.push({ titulo: 'Bloco 3 · Específicas', sub: '≈ 70 min', tarefas: [...withQ(rest, 8), tMisto(20, 'papel', ['ce'], '20 questões de Específicas')] });
+      blocks.push({ titulo: 'Bloco 2 · Matemática intensiva', sub: '≈ 60 min', tarefas: [tMental(15), ...(anyG ? [tGuiada(null, 4, ['mat'])] : []), tMisto(25, 'papel', ['mat'], '25 questões de Matemática')] });
+      blocks.push({ titulo: 'Bloco 3 · Específicas', sub: '≈ 70 min', tarefas: [...withQ(rest, 8), ...(anyVF ? [tVF(null, 20)] : []), tMisto(20, 'papel', ['ce'], '20 questões de Específicas')] });
     }
     blocks.push({ titulo: `Bloco ${sim ? 3 : 4} · Revisão`, sub: '≈ 40 min', tarefas: [tCards(60), tErros(20), tMisto(12, 'papel', ['pt', 'info'], '12 questões: Português e Informática')] });
   } else if (mode === 'livre') {
-    blocks.push({ titulo: 'Manutenção leve', sub: 'opcional · 20–30 min', tarefas: [tCards(30), tErros(10), tMisto(12, 'onibus')] });
+    blocks.push({ titulo: 'Manutenção leve', sub: 'opcional · 20–30 min', tarefas: [tCards(30), tMental(10), tErros(10), tMisto(12, 'onibus')] });
   } else if (mode === 'reta') {
     const left = diffDays(date, S.settings.examDate);
     const t = [tCards(80), tErros(30)];
@@ -175,6 +187,20 @@ export async function pickMixed(n, calc = 'todas', materias = null, onlyStudied 
     out.push(pk.qs.shift().id); last = pk;
   }
   return out;
+}
+
+/* tópico para treino guiado ('g') ou certo/errado ('v') quando a tarefa não fixa um: já estudado, pesado na prova e fraco */
+export async function pickTreino(kind, materias = null) {
+  const m = await manifest();
+  let cand = m.topics.filter(t => t.ready && t.treino && t.treino[kind] && (!materias || materias.includes(t.materia)));
+  const st = cand.filter(t => S.unlocked[t.id]);
+  if (st.length) cand = st;
+  if (!cand.length) return null;
+  const r = rng(hash('treino' + kind + today() + Object.keys(kind === 'g' ? S.g : S.vf).length));
+  const w = cand.map(t => { const acc = accOf(Object.keys(S.q).filter(id => id.startsWith(t.id + '-'))); return (t.peso || 0.5) * (1.6 - (acc == null ? 0.5 : acc)); });
+  let x = r() * w.reduce((a, b) => a + b, 0);
+  for (let i = 0; i < cand.length; i++) { x -= w[i]; if (x <= 0) return cand[i].id; }
+  return cand[0].id;
 }
 
 /* simulado no formato da prova: distribuição por matéria e, nas específicas, por peso do tópico */

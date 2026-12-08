@@ -1,8 +1,8 @@
 import { S, save, today, streak, xp, exportData, importData, resetAll } from './store.js';
 import { manifest, warmAll } from './data.js';
-import { session, dayMode, MODE_LABEL, pace, pickMixed, pickSimulado, estimate, lessonQueue, nextTask, sessionProgress, xpGoal } from './plan.js';
+import { session, dayMode, MODE_LABEL, pace, pickMixed, pickSimulado, pickTreino, estimate, lessonQueue, nextTask, sessionProgress, xpGoal } from './plan.js';
 import { runTask, ICON } from './flow.js';
-import { startQuiz, activeQuiz, clearQuiz } from './quiz.js';
+import { startQuiz, activeQuiz, clearQuiz, ERROS } from './quiz.js';
 import { h, fmtDate, diffDays, addDays, pct, toast, dstr, mount } from './util.js';
 
 const META = 42; // alvo de acertos em 50 (cadastro reserva: o que vale é a colocação)
@@ -82,6 +82,11 @@ export async function viewPraticar(view) {
       h('label', { class: 'f-row' }, 'Quantidade'), chips([[10, '10'], [20, '20'], [30, '30']], k => sel.n === k, k => { sel.n = k; }),
       h('label', { class: 'f-row' }, 'Tópicos'), chips([[true, 'Só os que já estudei'], [false, 'Todos']], k => sel.studied === k, k => { sel.studied = k; }),
       h('button', { class: 'btn primary block mt', onclick: async () => { if (!sel.mats.size) return toast('Escolha ao menos uma matéria.'); startQuiz({ title: 'Treino livre', ids: await pickMixed(sel.n, sel.calc, [...sel.mats], sel.studied), back: '#/praticar' }); } }, 'Começar')),
+    h('div', { class: 'card' }, h('h2', { style: { marginTop: 0 } }, 'Treino rápido'),
+      h('p', { class: 'muted small' }, 'Sem calculadora na prova: 5 minutos de conta de cabeça por dia fazem diferença.'),
+      h('a', { class: 'btn primary block', href: '#/mental' }, '🧮 Cálculo mental'),
+      h('a', { class: 'btn block mt', href: '#/vf/mix?n=15' }, '⚡ Certo ou errado (tópicos estudados)'),
+      h('button', { class: 'btn block mt', onclick: async () => { const id = await pickTreino('g'); if (id) location.hash = `#/g/${id}?n=3`; else toast('Sem passo a passo disponível ainda.'); } }, '🧭 Passo a passo guiado')),
     h('div', { class: 'card' }, h('h2', { style: { marginTop: 0 } }, 'Simulado no formato da prova'),
       h('p', { class: 'muted' }, '50 questões inéditas, 3 horas, sem correção até o fim: 25 Específicas, 10 Português, 10 Matemática, 5 Informática.'),
       h('a', { class: 'btn block mt', href: '#/simulado' }, 'Abrir simulado')),
@@ -115,6 +120,9 @@ export async function viewProgresso(view) {
     return { t, n, acc, pri: (t.peso || .5) * (1 - (acc == null ? 0.2 : acc)) * (n ? 1 : 0.6) };
   });
   const weak = rows.filter(r => r.n >= 4).sort((a, b) => b.pri - a.pri).slice(0, 8);
+  const errCount = {}; for (const e of Object.values(S.err || {})) errCount[e.t] = (errCount[e.t] || 0) + 1;
+  const errRows = ERROS.map(([k, lb]) => [k, lb, errCount[k] || 0]).filter(r => r[2]).sort((a, b) => b[2] - a[2]), errTot = errRows.reduce((a, r) => a + r[2], 0);
+  const CONSELHO = { leitura: 'Maior causa: leitura. Sublinhe o que a questão PEDE antes de fazer conta e confira no fim se respondeu isso.', montagem: 'Maior causa: montagem. Use os roteiros de resolução e o passo a passo guiado do tópico antes das questões.', conta: 'Maior causa: conta. Faça o sprint de cálculo mental todo dia e escreva cada passo no papel, sem pular.', unidade: 'Maior causa: unidade. Escreva a unidade ao lado de cada número e converta tudo antes de calcular.', conteudo: 'Maior causa: regra que faltou. Releia o resumo e faça o certo/errado do tópico antes de voltar às questões.', pressa: 'Maior causa: pressa. Na prova são 3,6 min por questão: releia a pergunta antes de marcar.' };
   const days = Array.from({ length: 14 }, (_, i) => addDays(today(), i - 13)).map(d => (S.days[d] || {}).q || 0), mx = Math.max(10, ...days);
   mount(view, 
     h('div', { class: 'card' },
@@ -127,6 +135,8 @@ export async function viewProgresso(view) {
     h('h2', null, 'Onde está o seu próximo ponto'),
     weak.length ? h('div', { class: 'card tight list' }, weak.map(r => h('a', { class: 'item', href: '#/t/' + r.t.id }, h('span', { class: 'dot ' + r.t.materia }), h('div', { class: 'grow' }, r.t.titulo, h('div', { class: 'small muted' }, `~${r.t.peso} questão(ões) na prova · ${r.n} respostas`)), h('span', { class: 'pill ' + (r.acc >= .8 ? 'ok' : r.acc >= .6 ? 'warn' : 'bad') }, Math.round(r.acc * 100) + '%'))))
       : h('p', { class: 'muted' }, 'Aparece aqui depois de algumas questões respondidas por tópico.'),
+    errRows.length ? [h('h2', null, 'Por que você erra'), h('div', { class: 'card' }, errRows.map(([k, lb, n]) => h('div', { style: { margin: '8px 0' } }, h('div', { class: 'row' }, h('span', { class: 'grow' }, lb), h('b', null, n)), h('div', { class: 'bar', style: { marginTop: '4px' } }, h('i', { style: { width: pct(n, errTot) + '%' } })))),
+      h('p', { class: 'small muted mt' }, CONSELHO[errRows[0][0]]))] : null,
     h('h2', null, 'Questões por dia (14 dias)'),
     h('div', { class: 'card' }, h('div', { class: 'heat' }, days.map(q => h('i', { class: q ? '' : 'z', style: { height: Math.max(3, Math.round(100 * q / mx)) + '%' }, title: q })))),
     h('a', { class: 'btn block mt', href: '#/ajustes' }, 'Ajustes, férias e backup'));

@@ -1,8 +1,8 @@
 /* Offline-first simples.
    - Arquivos de conteúdo versionados (?v=hash): cache primeiro (imutáveis).
    - Todo o resto (shell, manifest de conteúdo): rede primeiro com retorno ao cache. */
-const CACHE = 'trilha-v5';
-const SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/util.js', 'js/store.js', 'js/data.js', 'js/plan.js', 'js/quiz.js', 'js/study.js', 'js/home.js', 'js/flow.js', 'js/provas.js', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'data/manifest.json', 'data/conferir.json'];
+const CACHE = 'trilha-v6';
+const SHELL = ['./', 'index.html', 'css/app.css', 'css/mod-mental.css', 'css/mod-imprimir.css', 'js/app.js', 'js/treino.js', 'js/mental.js', 'js/mental-gen.js', 'js/imprimir.js', 'js/util.js', 'js/store.js', 'js/data.js', 'js/plan.js', 'js/quiz.js', 'js/study.js', 'js/home.js', 'js/flow.js', 'js/provas.js', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'data/manifest.json', 'data/conferir.json'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));

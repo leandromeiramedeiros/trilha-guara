@@ -1,0 +1,102 @@
+/* Folhas para imprimir (js/imprimir.js). A folha é sempre branca com texto preto, em qualquer tema. */
+.pr-barra .btn.primary{min-height:54px;font-size:1.05rem}
+.pr-folha{background:#fff;color:#000;max-width:210mm;margin:0 auto 24px;padding:14mm 12mm;border:1px solid var(--line);border-radius:4px;
+  font:11pt/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-wrap:break-word}
+.pr-folha{--bg:#fff;--card:#fff;--card2:#f0f0f0;--text:#000;--muted:#444;--line:#999;--accent:#000;--accent-ink:#fff;
+  --ok:#000;--ok-bg:#f0f0f0;--bad:#000;--bad-bg:#f0f0f0;--warn:#000;--warn-bg:#f3f3f3;--ce:#000;--mat:#000;--pt:#000;--info:#000}
+.pr-folha *{color:inherit}
+.pr-folha .formula{display:block;border:1px solid #999;border-radius:3px;padding:4px 8px;margin:4px 0;font-family:ui-monospace,Menlo,Consolas,monospace;white-space:normal}
+.pr-folha .callout{border-left:3px solid #000;background:#f3f3f3;padding:5px 8px;border-radius:2px;margin:5px 0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pr-folha a{color:#000}
+.pr-folha h1,.pr-folha h2,.pr-folha h3{color:#000;margin:0}
+.pr-folha h2{font-size:13pt;margin:16px 0 6px;padding-bottom:3px;border-bottom:1.5px solid #000}
+.pr-folha h3{font-size:11.5pt;margin:10px 0 4px}
+.pr-folha ul,.pr-folha ol{margin:4px 0;padding-left:22px}
+.pr-folha li{margin:2px 0}
+.pr-folha table{border-collapse:collapse;margin:6px 0;max-width:100%}
+.pr-folha th,.pr-folha td{border:1px solid #555;padding:3px 6px;text-align:left;vertical-align:top}
+.pr-folha svg{color:#000;max-width:100%;height:auto}
+.pr-folha img{max-width:100%}
+
+.pr-cab{border-bottom:2px solid #000;padding-bottom:6px;margin-bottom:8px}
+.pr-sub{font-size:9pt;text-transform:uppercase;letter-spacing:.06em;color:#444}
+.pr-tit{font-size:16pt;line-height:1.25}
+.pr-campos{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:6px;font-size:10pt}
+.pr-linha{display:inline-block;width:32mm;border-bottom:1px solid #000;vertical-align:bottom}
+.pr-nota{font-size:9.5pt;color:#444;margin:2px 0 6px}
+
+.pr-rot{border:1px solid #888;border-radius:3px;padding:6px 9px;margin:6px 0;break-inside:avoid;page-break-inside:avoid}
+.pr-rot-t{font-weight:700}
+.pr-arm{font-size:10pt;border-left:3px solid #000;padding-left:7px;margin-top:4px}
+
+.pr-texto{border:1px solid #888;border-radius:3px;padding:8px 10px;margin:8px 0;background:#f6f6f6;
+  -webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pr-q{margin:10px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.pr-qn{font-weight:700;font-size:10.5pt;display:flex;gap:8px;align-items:center}
+.pr-selo{font-weight:600;font-size:8.5pt;border:1px solid #000;border-radius:99px;padding:0 7px}
+.pr-enun{margin:3px 0}
+.pr-enun p{margin:0 0 4px}
+.pr-folha ol.pr-alts{list-style:none;padding-left:4px;margin:4px 0 6px}
+.pr-alts li{margin:3px 0}
+/* área quadriculada para a conta: quadrados de 5 mm */
+.pr-conta,.pr-conta.curta{border:1px solid #999;border-radius:2px;background-color:#fff;
+  background-image:linear-gradient(#d4d4d4 1px,transparent 1px),linear-gradient(90deg,#d4d4d4 1px,transparent 1px);
+  background-size:5mm 5mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pr-conta{height:55mm}
+.pr-conta.curta{height:20mm}
+
+.pr-chave{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:700;font-size:10.5pt;margin:4px 0 10px;padding:6px 8px;border:1px dashed #000}
+.pr-gq{margin:8px 0 12px;padding-bottom:8px;border-bottom:1px solid #ccc;break-inside:avoid;page-break-inside:avoid}
+.pr-certa{margin:2px 0 4px}
+.pr-exp{font-size:10.5pt}
+.pr-exp p{margin:0 0 4px}
+.pr-exp ol>li{margin:3px 0}
+
+.pr-erros{break-inside:avoid;page-break-inside:avoid}
+.pr-folha .pr-tab{width:100%;font-size:10pt}
+.pr-tab th{text-align:center;background:#eee;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pr-tab td{height:7mm;text-align:center}
+
+.pr-mapa-c{font-weight:700;text-align:center;border:2px solid #000;border-radius:6px;padding:5px 8px;margin:6px auto 8px;max-width:120mm}
+.pr-mapa{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}
+.pr-ramo{border:1px solid #888;border-radius:4px;padding:5px 8px;font-size:10pt;break-inside:avoid;page-break-inside:avoid}
+.pr-ramo ul{padding-left:16px}
+.pr-aula{break-inside:avoid-page}
+/* folha de revisão mais compacta, para caber em 1 a 2 páginas */
+.pr-t-resumo{font-size:10pt;line-height:1.35}
+.pr-t-resumo .pr-pontos{columns:2;column-gap:8mm}
+.pr-t-resumo .pr-aula h3{margin-top:6px}
+.pr-t-resumo li{break-inside:avoid;page-break-inside:avoid}
+.pr-aula li{font-size:10.5pt}
+
+.pr-cards{border-top:1px dashed #000}
+.pr-card{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px dashed #000;break-inside:avoid;page-break-inside:avoid}
+.pr-frente,.pr-verso{padding:8px 10px;min-height:28mm;font-size:10.5pt}
+.pr-frente{border-right:1px dashed #000;display:flex;gap:8px;font-weight:600}
+.pr-cn{font-size:8.5pt;font-weight:400;color:#555;min-width:16px}
+
+.pr-quebra{break-before:page;page-break-before:always}
+
+@media (max-width:480px){
+  .pr-folha{padding:6mm 4mm;font-size:10pt;overflow-x:auto}
+  .pr-mapa{grid-template-columns:1fr}
+  .pr-t-resumo .pr-pontos{columns:1}
+  .pr-folha .pr-tab{font-size:8pt}
+  .pr-tab th,.pr-tab td{padding:2px 1px}
+}
+
+@page{size:A4;margin:12mm}
+@media print{
+  #top,#tabs,.pr-barra,.fab,#scratch,#toast{display:none!important}
+  html,body{background:#fff!important;color:#000!important}
+  body{padding:0!important;min-height:0;font-size:11pt}
+  #view{max-width:none;margin:0;padding:0}
+  .pr-folha{max-width:none;margin:0;padding:0;border:0;border-radius:0;font-size:11pt;overflow:visible}
+  .pr-folha.pr-t-resumo{font-size:10pt}
+  .pr-t-resumo .pr-pontos{columns:2}
+  .pr-folha .pr-tab{font-size:10pt}
+  .pr-mapa{grid-template-columns:1fr 1fr}
+  .pr-folha svg{color:#000}
+  .pr-q,.pr-gq,.pr-card,.pr-rot,.pr-ramo{break-inside:avoid;page-break-inside:avoid}
+  .pr-quebra{break-before:page;page-break-before:always}
+}

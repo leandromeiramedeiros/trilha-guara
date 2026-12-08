@@ -48,3 +48,68 @@ export function toast(msg) {
 }
 export function fmtMin(sec) { const m = Math.floor(sec / 60), s = sec % 60; return `${m}:${pad(s)}`; }
 export const LETTERS = ['A', 'B', 'C', 'D', 'E'];
+
+/* ---------- texto em trechos curtos (uma ideia por toque) ---------- */
+const plainLen = s => s.replace(/<[^>]+>/g, '').length;
+const balanced = s => { const x = s.replace(/<br\s*\/?>/gi, ''); return (x.match(/<[a-z][^>]*>/gi) || []).length === (x.match(/<\/[a-z0-9]+>/gi) || []).length; };
+/* um parágrafo vira frases; frases curtas vizinhas ficam juntas (até ~150 caracteres por trecho) */
+export function frases(html, max = 150) {
+  const sents = []; let buf = '';
+  for (const p of html.split(/(?<=[.!?])\s+(?=[A-ZÀ-Ý"“(<])/)) { buf = buf ? buf + ' ' + p : p; if (balanced(buf)) { sents.push(buf); buf = ''; } }
+  if (buf) sents.push(buf);
+  const out = [];
+  for (const s of sents) { const k = out.length - 1; if (k >= 0 && plainLen(out[k]) + plainLen(s) <= max) out[k] += ' ' + s; else out.push(s); }
+  return out;
+}
+/* quebra o HTML de uma tela em blocos pequenos: frases, itens de lista, tabela, figura */
+export function trechos(html, max = 150) {
+  const tpl = document.createElement('template'); tpl.innerHTML = html || '';
+  const out = [];
+  for (const n of [...tpl.content.childNodes]) {
+    if (n.nodeType === 3) { if (n.textContent.trim()) out.push(h('p', null, n.textContent.trim())); continue; }
+    if (n.nodeType !== 1) continue;
+    const tag = n.tagName.toLowerCase();
+    if (tag === 'p' && !n.querySelector('svg,table')) for (const s of frases(n.innerHTML, max)) out.push(h('p', { html: s }));
+    else if ((tag === 'ul' || tag === 'ol') && n.children.length > 1) {
+      // itens curtos vizinhos ficam no mesmo trecho (até ~110 caracteres)
+      let cur = null, len = 0;
+      [...n.children].forEach((li, k) => {
+        const w = li.textContent.length;
+        if (!cur || len + w > Math.max(110, max - 40)) { cur = document.createElement(tag); if (tag === 'ol') cur.start = k + 1; out.push(cur); len = 0; }
+        cur.append(li); len += w;
+      });
+    }
+    else out.push(n);
+  }
+  return out;
+}
+
+/* resolução em passos: cada item de lista numerada é um passo; o resto vira trechos curtos */
+export function blocos(html) {
+  const tpl = document.createElement('template'); tpl.innerHTML = html || '';
+  const out = [];
+  for (const n of [...tpl.content.childNodes]) {
+    if (n.nodeType === 1 && n.tagName === 'OL' && n.children.length > 1) {
+      [...n.children].forEach((li, k) => out.push(h('div', { class: 'step' }, h('div', { class: 'n' }, `Passo ${k + 1}`), h('div', { class: 'content', html: li.innerHTML }))));
+    } else { const d = document.createElement('div'); d.append(n.cloneNode(true)); out.push(...trechos(d.innerHTML, 260)); }
+  }
+  return out;
+}
+/* mostra um bloco por toque; "mostrar tudo" abre o resto */
+export function passoAPasso(html) {
+  const parts = blocos(html);
+  const box = h('div', { class: 'content trechos passos' });
+  if (parts.length <= 1) { box.classList.add('fim'); parts.forEach(p => { p.classList.add('trecho'); box.append(p); }); return box; }
+  let k = 0;
+  const btn = h('button', { class: 'btn block mt', onclick: () => step(false) });
+  const all = h('button', { class: 'btn ghost sm', onclick: () => { while (k < parts.length) step(true); } }, 'mostrar tudo');
+  const foot = h('div', null, btn, h('div', { class: 'center mt' }, all));
+  function step(quiet) {
+    box.querySelectorAll('.now').forEach(e => e.classList.remove('now'));
+    const el = parts[k++]; el.classList.add('trecho', 'now'); box.append(el);
+    if (k >= parts.length) { box.classList.add('fim'); foot.remove(); } else btn.textContent = `Ver próximo passo · ${k}/${parts.length}`;
+    if (!quiet && k > 1) el.scrollIntoView({ block: 'center' });
+  }
+  step(true);
+  return h('div', null, box, foot);
+}

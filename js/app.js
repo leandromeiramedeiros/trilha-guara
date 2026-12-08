@@ -4,6 +4,9 @@ import { viewHoje, viewPraticar, viewSimulado, viewProgresso, viewAjustes, apply
 import { viewTrilha, viewTopico, viewLicao, viewCards, viewRevisao, viewResumos } from './study.js';
 import { renderQuiz, initScratch } from './quiz.js';
 import { viewProvas, viewProva } from './provas.js';
+import { viewGuiada, viewVF } from './treino.js';
+import { viewMental } from './mental.js';
+import { viewImprimir } from './imprimir.js';
 import { $, h, diffDays, mount } from './util.js';
 
 const view = $('#view'), back = $('#back'), title = $('#title');
@@ -19,7 +22,7 @@ async function route() {
   const params = new URLSearchParams(qs || '');
   const p = path.split('/');
   document.body.classList.remove('focus');
-  const tabOf = { t: 'trilha', l: 'trilha', provas: 'praticar', prova: 'praticar', simulado: 'praticar', quiz: 'praticar', cards: 'revisao', resumos: 'revisao', ajustes: 'progresso' }[p[0]] || p[0];
+  const tabOf = { t: 'trilha', l: 'trilha', g: 'trilha', imprimir: 'trilha', vf: 'praticar', mental: 'praticar', provas: 'praticar', prova: 'praticar', simulado: 'praticar', quiz: 'praticar', cards: 'revisao', resumos: 'revisao', ajustes: 'progresso' }[p[0]] || p[0];
   document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tabOf));
   setTitle(TABS[p[0]] || '', null);
   const left = diffDays(today(), S.settings.examDate);
@@ -31,6 +34,10 @@ async function route() {
       case 'trilha': await viewTrilha(view); break;
       case 't': await viewTopico(view, p[1], setTitle); break;
       case 'l': await viewLicao(view, p[1], p[2], setTitle, params); break;
+      case 'g': await viewGuiada(view, p[1], setTitle, params); break;
+      case 'vf': await viewVF(view, p[1] || 'mix', setTitle, params); break;
+      case 'mental': await viewMental(view, setTitle, params); break;
+      case 'imprimir': await viewImprimir(view, p[1], setTitle, params); break;
       case 'cards': await viewCards(view, p[1] || null, setTitle, params); break;
       case 'quiz': await renderQuiz(view, setTitle); break;
       case 'praticar': await viewPraticar(view); break;
