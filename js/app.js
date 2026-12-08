@@ -52,7 +52,7 @@ async function route() {
     }
   } catch (e) {
     console.error(e);
-    mount(view, h('div', { class: 'card' }, h('b', null, 'Não foi possível carregar.'), h('p', { class: 'muted small' }, navigator.onLine ? String(e.message || e) : 'Você está sem internet e este conteúdo ainda não foi baixado. Em Ajustes, use “Baixar tudo agora” quando tiver conexão.'), h('a', { class: 'btn block mt', href: '#/hoje' }, 'Voltar ao início')));
+    mount(view, h('div', { class: 'card' }, h('b', null, 'Não foi possível carregar.'), h('p', { class: 'muted small' }, navigator.onLine && !/failed to fetch|load failed|networkerror|sem conexão/i.test(String(e.message || e)) ? String(e.message || e) : 'Você está sem internet e este conteúdo ainda não foi baixado. Em Ajustes, use “Baixar tudo agora” quando tiver conexão.'), h('a', { class: 'btn block mt', href: '#/hoje' }, 'Voltar ao início')));
   }
   window.scrollTo(0, 0);
 }
