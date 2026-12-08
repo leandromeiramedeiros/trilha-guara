@@ -1,0 +1,997 @@
+{
+ "id": "ce22",
+ "materia": "ce",
+ "titulo": "Sustentabilidade, reúso de água e resíduos",
+ "resumo": [
+  "<b>Água de chuva para usos não potáveis</b> (NBR 15527:2019): pH de <b>6,0 a 9,0</b>, turbidez abaixo de <b>5,0 uT</b> e <i>E. coli</i> abaixo de 200 NMP/100 mL. As fontes alternativas não potáveis (NBR 16783:2019) usam a mesma faixa de pH e o mesmo limite de turbidez, e acrescentam DBO, cloro residual livre e condutividade.",
+  "<b>Descarte do escoamento inicial</b>: na falta de dados, a NBR 15527:2019 recomenda descartar <b>2 mm</b> da chuva. 1 mm sobre 1 m² = 1 L; 2 mm em 400 m² = 800 L.",
+  "<b>Separação potável × não potável</b>: tubulações enterradas a no mínimo <b>30 cm na horizontal e 30 cm na vertical</b> com a água mais nobre sempre em cima (NBR 16783:2019). Reservatório de água de chuva ao lado do potável: no mínimo <b>60 cm</b>; um sobre o outro: o potável em cima (NBR 15527:2019).",
+  "<b>CONAMA 307/2002, art. 3º</b>: <b>A</b> = reciclável como agregado (tijolo, bloco, telha cerâmica, argamassa, concreto, solo de terraplenagem); <b>B</b> = reciclável para outras destinações (plástico, papel, metal, vidro, madeira, <b>gesso</b>, embalagem vazia de tinta imobiliária); <b>C</b> = sem tecnologia economicamente viável de reciclagem; <b>D</b> = perigoso (tinta, solvente, óleo, <b>amianto</b>).",
+  "<b>RCC não pode ir</b> para aterro de resíduos sólidos urbanos, bota-fora, encosta, corpo d'água, lote vago nem área protegida por lei (CONAMA 307/2002, art. 4º, § 1º). Classe A vai para reciclagem como agregado ou para aterro de resíduos classe A de reservação para usos futuros (art. 10). O município faz o Plano Municipal de Gestão de RCC; o grande gerador, o Plano de Gerenciamento de RCC.",
+  "<b>NBR 10004:2004</b>: Classe I = perigosos (corrosividade, reatividade, inflamabilidade, toxicidade, patogenicidade); Classe II A = não inertes; Classe II B = inertes. <b>Teratogênico</b> afeta embrião ou feto; <b>mutagênico</b>, o material genético; <b>carcinogênico</b> causa câncer. A NBR 10004 foi revista em 2024 (partes 1 e 2); as provas da VUNESP cobraram até hoje a edição de 2004 (classes I, II A e II B). Confira se a questão cita a edição nova.",
+  "<b>PNRS, Lei 12.305/2010, art. 9º</b>: não geração → redução → reutilização → reciclagem → tratamento → disposição final ambientalmente adequada dos <b>rejeitos</b>. Logística reversa obrigatória (art. 33): agrotóxicos, pilhas e baterias, pneus, óleos lubrificantes, lâmpadas fluorescentes, de vapor de sódio e de mercúrio e de luz mista, eletroeletrônicos.",
+  "<b>Aterro sanitário</b> tem impermeabilização de base, drenagem e tratamento de chorume, drenagem de gases e cobertura diária; o aterro controlado só cobre com terra; o lixão é despejo a céu aberto, proibido (Lei 12.305/2010, art. 47).",
+  "<b>Energia</b>: Lei 14.300/2022: microgeração distribuída até 75 kW; minigeração acima disso; créditos expiram em 60 meses. Aquecimento solar por <b>termossifão</b> dispensa bomba, porque o reservatório fica acima do coletor; se não der, usa-se circulação forçada."
+ ],
+ "normas": [
+  "ABNT NBR 15527:2019 – Aproveitamento de água de chuva de coberturas para fins não potáveis – Requisitos",
+  "ABNT NBR 16783:2019 – Uso de fontes alternativas de água não potável em edificações",
+  "Resolução CONAMA 307/2002 – Gestão dos resíduos da construção civil (alterada pelas Resoluções 348/2004, 431/2011, 448/2012 e 469/2015)",
+  "ABNT NBR 10004:2004 – Resíduos sólidos – Classificação (revisada em 2024 como NBR 10004-1 e NBR 10004-2)",
+  "Lei 12.305/2010 – Política Nacional de Resíduos Sólidos (art. 54 alterado pela Lei 14.026/2020)",
+  "ABNT NBR 15112, 15113, 15114, 15115 e 15116 – Resíduos da construção civil: transbordo e triagem, aterros, reciclagem e agregados reciclados",
+  "Resolução CONAMA 275/2001 – Código de cores da coleta seletiva",
+  "Lei 14.300/2022 – Marco legal da microgeração e minigeração distribuída",
+  "ABNT NBR 15220-3 – Desempenho térmico de edificações: zoneamento bioclimático brasileiro"
+ ],
+ "licoes": [
+  {
+   "id": "ce22-l1",
+   "titulo": "Água de chuva e água não potável: os números da prova",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Água de chuva na descarga: pH até quanto?",
+     "html": "<p>Um prédio capta a chuva do telhado e usa na descarga do vaso. A VUNESP pergunta: qual faixa de pH essa água precisa ter? Quem chuta \"6 a 8\" perde o ponto.</p><svg viewBox=\"0 0 320 150\"><polyline points=\"10,60 60,20 110,60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"110\" y1=\"60\" x2=\"128\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"125\" y1=\"60\" x2=\"125\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"105\" y=\"100\" width=\"40\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"125\" y=\"145\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">descarte inicial</text><line x1=\"145\" y1=\"110\" x2=\"185\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"185\" y=\"85\" width=\"50\" height=\"45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"210\" y=\"145\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">cisterna</text><line x1=\"235\" y1=\"100\" x2=\"265\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"265,95 275,100 265,105\" fill=\"currentColor\"/><text x=\"278\" y=\"96\" font-size=\"12\" fill=\"currentColor\">vaso,</text><text x=\"278\" y=\"110\" font-size=\"12\" fill=\"currentColor\">rega</text><text x=\"60\" y=\"14\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">telhado</text><text x=\"132\" y=\"54\" font-size=\"12\" fill=\"currentColor\">calha</text></svg><p>Água de chuva de cobertura: <b>NBR 15527:2019</b>. Água cinza e outras fontes não potáveis: <b>NBR 16783:2019</b>. Nas duas, <b>pH de 6,0 a 9,0</b>.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "A tabela de qualidade",
+     "html": "<table><thead><tr><th>Parâmetro</th><th>Chuva (15527)</th><th>Outras (16783)</th></tr></thead><tbody><tr><td>pH</td><td>6,0 a 9,0</td><td>6,0 a 9,0</td></tr><tr><td>Turbidez</td><td>&lt; 5,0 uT</td><td>≤ 5 uT</td></tr><tr><td><i>E. coli</i></td><td>&lt; 200 NMP/100 mL</td><td>≤ 200 NMP/100 mL</td></tr><tr><td>Extras</td><td>—</td><td>DBO, cloro residual, condutividade</td></tr></tbody></table><div class=\"callout\">Ausência de <i>E. coli</i> na amostra dispensa a contagem. Amostragem: no mínimo semestral (NBR 15527:2019).</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Pela NBR 15527:2019, a água de chuva para usos não potáveis deve ter pH:",
+     "alternativas": [
+      "de 5,0 a 8,0",
+      "de 6,0 a 8,0",
+      "de 6,0 a 9,0",
+      "de 6,5 a 9,5",
+      "de 7,0 a 9,0"
+     ],
+     "correta": 2,
+     "explicacao": "A faixa é de 6,0 a 9,0, a mesma da NBR 16783:2019. A VUNESP já cobrou a faixa inteira e também só o máximo, 9,0. As outras faixas parecem razoáveis, mas não são as da norma."
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Quanto vai fora no descarte inicial?",
+     "enunciado": "Um telhado de <b>400 m²</b> tem dispositivo de descarte do escoamento inicial. Sem dados locais, o projetista adota o valor recomendado pela NBR 15527:2019, <b>2 mm</b>. Quantos litros são descartados a cada chuva?",
+     "passos": [
+      "<b>Por que descartar.</b> A primeira chuva lava o telhado e arrasta folhas, poeira e fezes de aves. Esse volume sujo não entra na cisterna.",
+      "<b>Atalho de unidade.</b> 1 mm de chuva sobre 1 m² = 1 m² × 0,001 m = 0,001 m³ = <b>1 L</b>.",
+      "<b>Conta.</b> 2 mm × 400 m² = <b>800 L</b>."
+     ],
+     "resposta": "<b>800 L</b> (0,8 m³) por evento de chuva. Checagem: 1 L por mm por m², logo 2 × 400 = 800."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Potável em cima, sempre",
+     "html": "<svg viewBox=\"0 0 320 200\"><line x1=\"10\" y1=\"20\" x2=\"310\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"14\" y=\"14\" font-size=\"12\" fill=\"currentColor\">nível do terreno</text><circle cx=\"90\" cy=\"50\" r=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"108\" y=\"54\" font-size=\"12\" fill=\"currentColor\">água potável (em cima)</text><circle cx=\"90\" cy=\"110\" r=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"108\" y=\"114\" font-size=\"12\" fill=\"currentColor\">água não potável</text><circle cx=\"90\" cy=\"170\" r=\"10\" fill=\"currentColor\"/><text x=\"108\" y=\"174\" font-size=\"12\" fill=\"currentColor\">esgoto (embaixo)</text><line x1=\"60\" y1=\"60\" x2=\"60\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"54\" y1=\"60\" x2=\"66\" y2=\"60\" stroke=\"currentColor\"/><line x1=\"54\" y1=\"100\" x2=\"66\" y2=\"100\" stroke=\"currentColor\"/><text x=\"10\" y=\"84\" font-size=\"12\" fill=\"currentColor\">30 cm</text></svg><ul><li>Tubulações enterradas: no mínimo <b>30 cm na horizontal e 30 cm na vertical</b>.</li><li>Reservatório de chuva ao lado do potável: no mínimo <b>60 cm</b>. Um sobre o outro: o <b>potável em cima</b>.</li></ul><p>Tubos: NBR 16783:2019. Reservatórios: NBR 15527:2019. Valores conforme o guia da CBIC (2019).</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um reservatório de água de chuva será instalado <b>ao lado</b> do reservatório de água potável, no mesmo pavimento. Qual é a distância mínima entre eles?",
+     "alternativas": [
+      "30 cm",
+      "1,0 m",
+      "15 cm",
+      "60 cm"
+     ],
+     "correta": 3,
+     "explicacao": "Reservatórios lado a lado: no mínimo 60 cm, para segurança sanitária e acesso à manutenção. 30 cm é a distância entre tubulações enterradas, o distrator preferido da banca. Se ficarem um sobre o outro, o potável vai em cima."
+    },
+    {
+     "t": "conceito",
+     "titulo": "De onde vem cada água",
+     "html": "<table><thead><tr><th>Água</th><th>Origem</th></tr></thead><tbody><tr><td>Chuva</td><td>cobertura não transitada (telhado)</td></tr><tr><td>Pluvial</td><td>superfície transitada (pátio)</td></tr><tr><td>Cinza clara</td><td>chuveiro, lavatório, tanque, máquina de lavar roupa</td></tr><tr><td>Cinza escura</td><td>pia de cozinha, lava-louça</td></tr><tr><td>Negra</td><td>vaso sanitário e mictório</td></tr></tbody></table><p>Toda tubulação não potável leva <b>cor diferenciada e aviso</b> \"água não potável\". Ducha higiênica nunca recebe água não potável.</p>"
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra",
+     "html": "<ul><li>É o molde que mais cai no tópico: 7 das 16 questões.</li><li><b>pH de 6,0 a 9,0</b>: pede a faixa ou só o máximo, 9,0.</li><li><b>Turbidez de 5,0 uT</b>: vem junto com o pH máximo.</li><li><b>30 cm e 30 cm</b>: tubulações enterradas (horizontal e vertical).</li><li><b>60 cm</b>: reservatórios lado a lado.</li></ul><div class=\"callout\">Distrator clássico: trocar 30 cm por 60 cm ou colocar o potável embaixo. Grave: tubo 30, caixa 60, potável em cima.</div>"
+    }
+   ]
+  },
+  {
+   "id": "ce22-l2",
+   "titulo": "Resíduos da construção: as classes A, B, C e D",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Telha de amianto vai em qual caçamba?",
+     "html": "<p>Na reforma de um galpão saem blocos quebrados, madeira, placas de gesso e telhas de fibrocimento com amianto. Cada um vai para uma caçamba diferente. A VUNESP dá o resíduo e pede a classe, ou dá a definição e pede a letra.</p><svg viewBox=\"0 0 320 135\"><polygon points=\"5,40 75,40 65,90 15,90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"40\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">A</text><text x=\"40\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">bloco,</text><text x=\"40\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">concreto</text><polygon points=\"83,40 153,40 143,90 93,90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"118\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">B</text><text x=\"118\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">madeira,</text><text x=\"118\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">gesso, vidro</text><polygon points=\"161,40 231,40 221,90 171,90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"196\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">C</text><text x=\"196\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">sem tecnologia</text><text x=\"196\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">viável</text><polygon points=\"239,40 309,40 299,90 249,90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"274\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">D</text><text x=\"274\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">amianto,</text><text x=\"274\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">tinta</text><text x=\"160\" y=\"24\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Uma caçamba por classe (CONAMA 307/2002)</text></svg><p>Regra: <b>Resolução CONAMA 307/2002, art. 3º</b>, com as alterações posteriores.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "As quatro classes",
+     "html": "<table><thead><tr><th>Classe</th><th>Definição</th><th>Exemplos</th></tr></thead><tbody><tr><td><b>A</b></td><td>reciclável como <b>agregado</b></td><td>tijolo, bloco, telha cerâmica, argamassa, concreto, solo de terraplenagem</td></tr><tr><td><b>B</b></td><td>reciclável para <b>outras destinações</b></td><td>plástico, papel, metal, vidro, madeira, gesso</td></tr><tr><td><b>C</b></td><td><b>sem tecnologia</b> viável de reciclagem</td><td>(o que não tem reciclagem viável)</td></tr><tr><td><b>D</b></td><td><b>perigoso</b></td><td>tinta, solvente, óleo, amianto</td></tr></tbody></table><div class=\"callout\">A = Agregado. D = Danoso.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Pela Resolução CONAMA 307/2002, telhas e demais materiais que contenham <b>amianto</b> são resíduos de classe:",
+     "alternativas": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "correta": 3,
+     "explicacao": "Classe D, a dos perigosos, desde a Resolução CONAMA 348/2004. Quem marca A pensa em \"telha\" e esquece o amianto. A telha cerâmica é A; a que contém amianto é D."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Para onde vai cada classe",
+     "html": "<table><thead><tr><th>Classe</th><th>Destino (art. 10)</th></tr></thead><tbody><tr><td>A</td><td>reutilizar ou reciclar como agregado, ou aterro de resíduos classe A de reservação para usos futuros</td></tr><tr><td>B</td><td>reutilizar, reciclar ou armazenamento temporário</td></tr><tr><td>C e D</td><td>armazenar, transportar e destinar conforme normas técnicas específicas</td></tr></tbody></table><div class=\"callout\"><b>Proibido</b> (art. 4º, § 1º): aterro de resíduos sólidos urbanos, bota-fora, encosta, corpo d'água, lote vago e área protegida por lei.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma construtora pretende mandar o concreto de uma demolição para o aterro sanitário da cidade. Pela CONAMA 307/2002:",
+     "alternativas": [
+      "pode, desde que o concreto esteja triado",
+      "não pode; o concreto, classe A, deve ser reciclado como agregado ou ir para aterro de resíduos classe A",
+      "pode, porque concreto é resíduo inerte",
+      "não pode; o concreto é classe D e exige aterro de perigosos"
+     ],
+     "correta": 1,
+     "explicacao": "RCC não pode ser disposto em aterro de resíduos sólidos urbanos (art. 4º, § 1º). Concreto é classe A: reciclagem como agregado ou aterro classe A de reservação (art. 10). Ser inerte não libera o aterro sanitário; e concreto não é perigoso."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Quem faz o quê",
+     "html": "<table><thead><tr><th>Quem</th><th>Faz</th></tr></thead><tbody><tr><td>Município</td><td>Plano Municipal de Gestão de RCC (art. 5º)</td></tr><tr><td>Grande gerador</td><td>Plano de Gerenciamento de RCC, apresentado com o projeto da obra (art. 8º)</td></tr><tr><td>Todo gerador</td><td>prioriza a não geração; depois redução, reutilização, reciclagem, tratamento e disposição dos rejeitos (art. 4º)</td></tr></tbody></table><p>Normas: <b>NBR 15112</b> (transbordo e triagem), <b>15113</b> (aterro classe A), <b>15114</b> (reciclagem), <b>15115 e 15116</b> (agregado reciclado).</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Pela CONAMA 307/2002, quem elabora o <b>Plano de Gerenciamento de Resíduos da Construção Civil</b>?",
+     "alternativas": [
+      "O grande gerador, junto com o projeto do empreendimento",
+      "O município, para todos os geradores",
+      "O transportador de entulho",
+      "O órgão ambiental estadual"
+     ],
+     "correta": 0,
+     "explicacao": "O Plano de Gerenciamento é do grande gerador e acompanha o projeto do empreendimento (art. 8º). O município elabora outro documento, o Plano Municipal de Gestão de RCC (art. 5º). A banca troca \"gestão\" por \"gerenciamento\" para confundir."
+    },
+    {
+     "t": "dica",
+     "titulo": "Pegadinhas das classes",
+     "html": "<ul><li><b>Gesso</b> era classe C até 2011. Desde a Resolução CONAMA 431/2011 é <b>classe B</b>. Questão antiga com gesso em C segue o texto revogado.</li><li><b>Embalagem vazia de tinta imobiliária</b> (só filme seco) é <b>B</b> (Res. 469/2015). Tinta líquida é D.</li><li><b>Amianto</b> é <b>D</b> (Res. 348/2004).</li><li>Distrator comum: a letra certa com a definição de outra classe. Confira o par.</li><li>Aterro de RCC classe A (NBR 15113): já caiu o volume a partir do qual se exige monitoramento de água subterrânea, <b>10.000 m³</b>.</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "ce22-l3",
+   "titulo": "Resíduos sólidos: perigo, PNRS e aterro",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Afeta o feto: qual é o termo?",
+     "html": "<p>A VUNESP dá a definição e pede o nome. Os quatro termos vêm da NBR 10004:</p><table><thead><tr><th>Termo</th><th>Efeito</th></tr></thead><tbody><tr><td><b>Carcinogênico</b></td><td>causa câncer ou aumenta sua frequência</td></tr><tr><td><b>Mutagênico</b></td><td>danifica o material genético (DNA)</td></tr><tr><td><b>Teratogênico</b></td><td>altera embrião ou feto</td></tr><tr><td><b>Ecotóxico</b></td><td>traz risco ao meio ambiente</td></tr></tbody></table><div class=\"callout\"><b>Teras</b>, em grego, é monstro: malformação. <b>Muta</b> é mudar o gene. <b>Eco</b> é ambiente.</div>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "As classes da NBR 10004:2004",
+     "html": "<table><thead><tr><th>Classe</th><th>O que é</th></tr></thead><tbody><tr><td><b>I</b></td><td>perigoso</td></tr><tr><td><b>II A</b></td><td>não perigoso e <b>não inerte</b> (pode ser biodegradável, combustível, solúvel)</td></tr><tr><td><b>II B</b></td><td>não perigoso e <b>inerte</b>: no ensaio de solubilização, nada acima do padrão de potabilidade, exceto aspecto, cor, turbidez, dureza e sabor</td></tr></tbody></table><p>Perigo da Classe I: <b>CRIT-P</b>, ou seja, Corrosividade, Reatividade, Inflamabilidade, Toxicidade, Patogenicidade.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Substância que, presente durante a vida embrionária ou fetal, altera a estrutura ou a função do indivíduo resultante. O termo é:",
+     "alternativas": [
+      "mutagênico",
+      "carcinogênico",
+      "ecotóxico",
+      "patogênico",
+      "teratogênico"
+     ],
+     "correta": 4,
+     "explicacao": "Embrião ou feto: teratogênico. Mutagênico atinge o material genético; carcinogênico causa câncer; ecotóxico ameaça o ambiente; patogênico tem a ver com microrganismos que causam doença."
+    },
+    {
+     "t": "conceito",
+     "titulo": "A escada da PNRS",
+     "html": "<p>Lei 12.305/2010, art. 9º: siga a ordem de cima para baixo.</p><svg viewBox=\"0 0 320 200\"><rect x=\"10\" y=\"8\" width=\"300\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">1 Não geração</text><rect x=\"25\" y=\"39\" width=\"270\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"57\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">2 Redução</text><rect x=\"40\" y=\"70\" width=\"240\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">3 Reutilização</text><rect x=\"55\" y=\"101\" width=\"210\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"119\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">4 Reciclagem</text><rect x=\"70\" y=\"132\" width=\"180\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">5 Tratamento</text><rect x=\"85\" y=\"163\" width=\"150\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"181\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">6 Disposição (rejeitos)</text></svg><p><b>Destinação</b> inclui reutilização, reciclagem, compostagem e aproveitamento energético. <b>Disposição</b> é pôr <b>rejeito</b> em aterro (art. 3º). Logística reversa obrigatória (art. 33): agrotóxicos, pilhas e baterias, pneus, óleos lubrificantes, lâmpadas e eletroeletrônicos.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Pela Lei 12.305/2010, qual etapa vem <b>logo depois da reutilização</b> na ordem de prioridade?",
+     "alternativas": [
+      "Redução",
+      "Tratamento",
+      "Disposição final",
+      "Reciclagem"
+     ],
+     "correta": 3,
+     "explicacao": "A ordem é não geração, redução, reutilização, reciclagem, tratamento e disposição final dos rejeitos. Reutilizar vem antes de reciclar porque não gasta energia para transformar o material."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Lixão, aterro controlado e aterro sanitário",
+     "html": "<svg viewBox=\"0 0 320 190\"><polyline points=\"10,40 40,150 140,150 170,40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><line x1=\"10\" y1=\"40\" x2=\"170\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"5\"/><line x1=\"45\" y1=\"140\" x2=\"135\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"90\" y1=\"20\" x2=\"90\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"3 3\"/><text x=\"180\" y=\"44\" font-size=\"12\" fill=\"currentColor\">1 cobertura diária</text><text x=\"98\" y=\"18\" font-size=\"12\" fill=\"currentColor\">2 dreno de gases</text><text x=\"180\" y=\"96\" font-size=\"12\" fill=\"currentColor\">3 manta na base</text><text x=\"180\" y=\"110\" font-size=\"12\" fill=\"currentColor\">(impermeabiliza)</text><text x=\"180\" y=\"150\" font-size=\"12\" fill=\"currentColor\">4 dreno de chorume</text><text x=\"180\" y=\"164\" font-size=\"12\" fill=\"currentColor\">→ tratamento</text><text x=\"90\" y=\"95\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">resíduos</text></svg><ul><li><b>Lixão</b>: despejo a céu aberto, proibido (Lei 12.305/2010, art. 47).</li><li><b>Aterro controlado</b>: cobre com terra, sem impermeabilização nem tratamento de chorume.</li><li><b>Aterro sanitário</b>: tem os 4 itens do desenho.</li></ul>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "O que <b>distingue</b> o aterro sanitário do aterro controlado?",
+     "alternativas": [
+      "A cobertura dos resíduos com terra",
+      "O cercamento da área",
+      "A presença de balança na entrada",
+      "A impermeabilização da base e a drenagem e o tratamento de chorume e gases"
+     ],
+     "correta": 3,
+     "explicacao": "Os dois cobrem o lixo com terra. Só o sanitário impermeabiliza a base e capta e trata chorume e gases. Cerca e balança não definem o tipo de aterro."
+    },
+    {
+     "t": "dica",
+     "titulo": "Cores da coleta seletiva e outras pegadinhas",
+     "html": "<table><thead><tr><th>Cor</th><th>Resíduo</th></tr></thead><tbody><tr><td>Azul</td><td>papel e papelão</td></tr><tr><td>Vermelho</td><td>plástico</td></tr><tr><td>Verde</td><td>vidro</td></tr><tr><td>Amarelo</td><td>metal</td></tr><tr><td>Preto</td><td>madeira</td></tr><tr><td>Laranja</td><td>perigosos</td></tr><tr><td>Marrom</td><td>orgânicos</td></tr><tr><td>Cinza</td><td>não reciclável</td></tr></tbody></table><p>CONAMA 275/2001. Branco: serviço de saúde; roxo: radioativo.</p><div class=\"callout\">A ABNT publicou em 2024 a nova NBR 10004, em duas partes. As provas já aplicadas usam as classes I, II A e II B da edição de 2004.</div>"
+    }
+   ]
+  },
+  {
+   "id": "ce22-l4",
+   "titulo": "Eficiência e energia: o que pode aparecer",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Placa solar sem bateria: e quando falta luz?",
+     "html": "<p>Uma casa tem placas fotovoltaicas ligadas à rede, sem bateria. Faltou energia na rua. A casa fica sem luz? Fica: o sistema <b>on-grid</b> se desliga por segurança, para não energizar a rede onde o eletricista trabalha.</p><p>Este bloco (eficiência, energia, selos) ainda não caiu nas provas analisadas da VUNESP. Estude o conceito e guarde poucos números.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Projetar com o clima",
+     "html": "<table><thead><tr><th>Estratégia</th><th>Ideia</th></tr></thead><tbody><tr><td>Orientação solar</td><td>no Sudeste, a fachada norte pega sol quase o ano todo; a oeste, o sol forte da tarde</td></tr><tr><td>Ventilação cruzada</td><td>aberturas em paredes opostas: o ar entra por uma e sai pela outra</td></tr><tr><td>Sombreamento</td><td>beiral, brise, vegetação</td></tr><tr><td>Inércia térmica</td><td>parede pesada atrasa e amortece o calor</td></tr><tr><td>Iluminação natural</td><td>janela e abertura zenital</td></tr></tbody></table><p>A <b>NBR 15220-3</b> divide o Brasil em zonas bioclimáticas e indica estratégias para cada uma.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Em um dormitório, o projetista põe uma janela na parede que recebe o vento e outra na parede oposta. A estratégia é:",
+     "alternativas": [
+      "inércia térmica",
+      "sombreamento",
+      "isolamento térmico",
+      "ventilação cruzada"
+     ],
+     "correta": 3,
+     "explicacao": "Duas aberturas em paredes opostas criam um caminho de entrada e saída do ar: ventilação cruzada. Inércia e isolamento tratam da parede; sombreamento bloqueia o sol."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Fotovoltaica e a Lei 14.300/2022",
+     "html": "<ul><li><b>On-grid</b>: módulos → inversor (corrente contínua em alternada) → rede, com medidor bidirecional. A sobra vira crédito.</li><li><b>Off-grid</b>: acrescenta baterias e controlador de carga; não depende da rede.</li></ul><table><tbody><tr><td>Microgeração</td><td>até 75 kW</td></tr><tr><td>Minigeração</td><td>acima de 75 kW</td></tr><tr><td>Validade do crédito</td><td>60 meses</td></tr></tbody></table><p>Fonte: Lei 14.300/2022, arts. 1º e 13.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Aquecimento solar de água",
+     "html": "<svg viewBox=\"0 0 320 190\"><polygon points=\"20,170 90,100 120,120 50,190\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"10\" y=\"92\" font-size=\"12\" fill=\"currentColor\">coletor solar</text><rect x=\"190\" y=\"20\" width=\"110\" height=\"45\" rx=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"245\" y=\"47\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">reserv. térmico</text><polyline points=\"105,110 160,30 190,30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"150\" y=\"22\" font-size=\"12\" fill=\"currentColor\">quente sobe</text><polyline points=\"190,58 175,58 85,180\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/><text x=\"150\" y=\"150\" font-size=\"12\" fill=\"currentColor\">fria desce</text><text x=\"200\" y=\"90\" font-size=\"12\" fill=\"currentColor\">reservatório</text><text x=\"200\" y=\"104\" font-size=\"12\" fill=\"currentColor\">ACIMA do coletor</text><text x=\"200\" y=\"118\" font-size=\"12\" fill=\"currentColor\">e sem bomba</text></svg><ul><li><b>Termossifão</b>: a água quente, mais leve, sobe sozinha. O reservatório térmico fica <b>acima</b> do coletor. Sem bomba.</li><li><b>Circulação forçada</b>: bomba, quando o reservatório não pode ficar acima.</li></ul>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Em um sobrado, o reservatório térmico precisou ficar <b>abaixo</b> dos coletores solares. A solução é:",
+     "alternativas": [
+      "adotar circulação forçada, com bomba",
+      "manter o termossifão, que funciona em qualquer posição",
+      "eliminar o reservatório térmico",
+      "trocar os coletores por módulos fotovoltaicos"
+     ],
+     "correta": 0,
+     "explicacao": "O termossifão depende de a água quente subir até o reservatório; com o reservatório abaixo, a circulação natural não acontece. Então é preciso bomba: circulação forçada."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Etiquetas, selos e equipamentos",
+     "html": "<table><thead><tr><th>Nome</th><th>O que é</th></tr></thead><tbody><tr><td>PBE Edifica</td><td>etiqueta de eficiência energética do Inmetro, com níveis de A (mais eficiente) a E</td></tr><tr><td>LEED</td><td>certificação americana</td></tr><tr><td>AQUA-HQE</td><td>certificação de origem francesa</td></tr><tr><td>Selo Casa Azul</td><td>selo da Caixa para habitação</td></tr><tr><td>EDGE</td><td>certificação do IFC (Banco Mundial)</td></tr></tbody></table><p>Equipamentos: LED, sensor de presença, ar-condicionado inverter, arejador, descarga de duplo acionamento e medição individualizada de água.</p>"
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar do tópico",
+     "html": "<ul><li><b>pH 6,0 a 9,0</b> e <b>turbidez 5,0 uT</b> (NBR 15527 e 16783).</li><li><b>30 cm</b> entre tubulações enterradas; <b>60 cm</b> entre reservatórios; potável em cima.</li><li>Descarte inicial: <b>2 mm</b>; 1 mm × 1 m² = 1 L.</li><li>CONAMA 307: A agregado; B outras reciclagens, com gesso; C sem tecnologia; D perigoso, com amianto.</li><li>NBR 15113: <b>10.000 m³</b> e monitoramento de água subterrânea.</li><li>Teratogênico = feto; mutagênico = gene.</li><li>PNRS: não gerar, reduzir, reutilizar, reciclar, tratar, dispor rejeito.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "ce22-f1",
+   "frente": "Faixa de pH da água de chuva para usos não potáveis (NBR 15527:2019)?",
+   "verso": "6,0 a 9,0. A NBR 16783:2019 (fontes alternativas não potáveis) usa a mesma faixa."
+  },
+  {
+   "id": "ce22-f2",
+   "frente": "Turbidez máxima da água de chuva para usos não potáveis (NBR 15527:2019)?",
+   "verso": "Menor que 5,0 uT. Na NBR 16783:2019, até 5 uT."
+  },
+  {
+   "id": "ce22-f3",
+   "frente": "Limite de E. coli na água de chuva (NBR 15527:2019)?",
+   "verso": "Menos de 200 NMP/100 mL. Se a amostra der ausência de E. coli, a contagem é dispensada."
+  },
+  {
+   "id": "ce22-f4",
+   "frente": "Descarte do escoamento inicial recomendado na falta de dados (NBR 15527:2019)?",
+   "verso": "2 mm da chuva. Como 1 mm sobre 1 m² dá 1 L, um telhado de 400 m² descarta 800 L."
+  },
+  {
+   "id": "ce22-f5",
+   "frente": "Distância mínima entre tubulações enterradas de água potável e não potável (NBR 16783:2019)?",
+   "verso": "30 cm na horizontal e 30 cm na vertical. A água mais nobre fica em cima."
+  },
+  {
+   "id": "ce22-f6",
+   "frente": "Reservatório de água de chuva e reservatório de água potável: como dispor (NBR 15527:2019)?",
+   "verso": "Lado a lado: no mínimo 60 cm entre eles. Um sobre o outro: o potável em cima."
+  },
+  {
+   "id": "ce22-f7",
+   "frente": "Água cinza clara × água cinza escura?",
+   "verso": "Clara: chuveiro, banheira, lavatório, tanque e máquina de lavar roupa. Escura: pia de cozinha e lava-louça. Vaso e mictório geram água negra."
+  },
+  {
+   "id": "ce22-f8",
+   "frente": "RCC classe A (CONAMA 307/2002)?",
+   "verso": "Reutilizável ou reciclável como agregado: tijolo, bloco, telha cerâmica, revestimento cerâmico, argamassa, concreto, solo de terraplenagem e pré-moldado de concreto feito no canteiro."
+  },
+  {
+   "id": "ce22-f9",
+   "frente": "RCC classe B (CONAMA 307/2002)?",
+   "verso": "Reciclável para outras destinações: plástico, papel, papelão, metal, vidro, madeira, gesso e embalagem vazia de tinta imobiliária."
+  },
+  {
+   "id": "ce22-f10",
+   "frente": "RCC classe C (CONAMA 307/2002)?",
+   "verso": "Resíduo sem tecnologia ou aplicação economicamente viável para reciclagem ou recuperação. O gesso saiu da C e foi para a B em 2011 (Res. 431/2011)."
+  },
+  {
+   "id": "ce22-f11",
+   "frente": "RCC classe D (CONAMA 307/2002)?",
+   "verso": "Perigoso: tinta, solvente, óleo; resíduos contaminados de clínicas radiológicas e instalações industriais; telhas e materiais com amianto."
+  },
+  {
+   "id": "ce22-f12",
+   "frente": "Destino do RCC classe A (CONAMA 307/2002, art. 10)?",
+   "verso": "Reutilizar ou reciclar como agregado, ou levar a aterro de resíduos classe A de reservação de material para usos futuros."
+  },
+  {
+   "id": "ce22-f13",
+   "frente": "Onde o RCC não pode ser disposto (CONAMA 307/2002, art. 4º, § 1º)?",
+   "verso": "Aterro de resíduos sólidos urbanos, bota-fora, encosta, corpo d'água, lote vago e área protegida por lei."
+  },
+  {
+   "id": "ce22-f14",
+   "frente": "Plano Municipal de Gestão × Plano de Gerenciamento de RCC?",
+   "verso": "O Plano Municipal de Gestão é do município (art. 5º). O Plano de Gerenciamento é do grande gerador e acompanha o projeto da obra (art. 8º)."
+  },
+  {
+   "id": "ce22-f15",
+   "frente": "Aterro de RCC classe A (NBR 15113): a partir de que volume se exige monitoramento de água subterrânea?",
+   "verso": "10.000 m³ (valor já cobrado pela VUNESP)."
+  },
+  {
+   "id": "ce22-f16",
+   "frente": "Propriedades que tornam um resíduo Classe I, perigoso (NBR 10004:2004)?",
+   "verso": "CRIT-P: corrosividade, reatividade, inflamabilidade, toxicidade e patogenicidade."
+  },
+  {
+   "id": "ce22-f17",
+   "frente": "Resíduo Classe II B, inerte (NBR 10004:2004)?",
+   "verso": "Não perigoso que, no ensaio de solubilização, não solta nada acima do padrão de potabilidade, exceto aspecto, cor, turbidez, dureza e sabor."
+  },
+  {
+   "id": "ce22-f18",
+   "frente": "Teratogênico × mutagênico?",
+   "verso": "Teratogênico altera o embrião ou o feto durante a gestação. Mutagênico danifica o material genético e provoca defeitos genéticos."
+  },
+  {
+   "id": "ce22-f19",
+   "frente": "Ordem de prioridade da PNRS (Lei 12.305/2010, art. 9º)?",
+   "verso": "Não geração, redução, reutilização, reciclagem, tratamento e disposição final ambientalmente adequada dos rejeitos."
+  },
+  {
+   "id": "ce22-f20",
+   "frente": "Destinação × disposição final (Lei 12.305/2010, art. 3º)?",
+   "verso": "Destinação inclui reutilização, reciclagem, compostagem, recuperação e aproveitamento energético. Disposição é a distribuição ordenada de rejeitos em aterro."
+  },
+  {
+   "id": "ce22-f21",
+   "frente": "Produtos com logística reversa obrigatória (Lei 12.305/2010, art. 33)?",
+   "verso": "Agrotóxicos e embalagens; pilhas e baterias; pneus; óleos lubrificantes e embalagens; lâmpadas fluorescentes, de vapor de sódio e mercúrio e de luz mista; eletroeletrônicos."
+  },
+  {
+   "id": "ce22-f22",
+   "frente": "O que o aterro sanitário tem e o controlado não?",
+   "verso": "Impermeabilização da base, drenagem e tratamento de chorume e drenagem de gases. Os dois cobrem o lixo com terra."
+  },
+  {
+   "id": "ce22-f23",
+   "frente": "Cores da coleta seletiva (CONAMA 275/2001)?",
+   "verso": "Azul papel; vermelho plástico; verde vidro; amarelo metal; preto madeira; laranja perigosos; branco saúde; roxo radioativos; marrom orgânicos; cinza não reciclável."
+  },
+  {
+   "id": "ce22-f24",
+   "frente": "Microgeração distribuída e validade dos créditos (Lei 14.300/2022)?",
+   "verso": "Microgeração: até 75 kW. Minigeração: acima de 75 kW. Créditos de energia expiram em 60 meses (art. 13)."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "ce22-q1",
+   "sub": "água de chuva: pH",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um condomínio vai aproveitar a água de chuva do telhado para descarga de bacias sanitárias. Segundo a NBR 15527:2019, o pH dessa água, para usos não potáveis, deve ficar na faixa de",
+   "alternativas": [
+    "5,0 a 8,0.",
+    "6,5 a 8,5.",
+    "6,0 a 9,0.",
+    "7,0 a 10,0.",
+    "5,5 a 9,5."
+   ],
+   "correta": 2,
+   "explicacao": "A NBR 15527:2019 fixa, para a água de chuva destinada a usos não potáveis, pH de 6,0 a 9,0, turbidez abaixo de 5,0 uT e E. coli abaixo de 200 NMP/100 mL. A mesma faixa de pH aparece na NBR 16783:2019, para as demais fontes alternativas não potáveis, o que ajuda a memorizar: 6 a 9 vale para as duas normas. Os distratores são faixas parecidas que circulam em outros contextos: 6,5 a 8,5 é uma faixa comum em textos sobre lançamento e potabilidade de outros países e engana quem decorou 'faixa estreita'; 5,0 a 8,0 e 5,5 a 9,5 deslocam o intervalo meio ponto ou um ponto; 7,0 a 10,0 parte da ideia errada de que a água deve ser neutra ou alcalina. A VUNESP já cobrou tanto a faixa inteira quanto só o limite superior, 9,0.",
+   "fonte": "NBR 15527:2019 (tabela de parâmetros de qualidade), conforme Guia CBIC 2019"
+  },
+  {
+   "id": "ce22-q2",
+   "sub": "água de chuva: pH e turbidez",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na análise semestral da água de chuva de um reservatório usado para lavagem de veículos, o engenheiro confere dois limites da NBR 15527:2019. Assinale a alternativa que apresenta corretamente o pH máximo e a turbidez admitidos.",
+   "alternativas": [
+    "pH até 9,0 e turbidez abaixo de 5,0 uT.",
+    "pH até 8,5 e turbidez abaixo de 5,0 uT.",
+    "pH até 9,0 e turbidez abaixo de 1,0 uT.",
+    "pH até 9,5 e turbidez abaixo de 10 uT.",
+    "pH até 7,0 e turbidez abaixo de 5,0 uT."
+   ],
+   "correta": 0,
+   "explicacao": "Pela NBR 15527:2019, a água de chuva para usos não potáveis deve ter pH de 6,0 a 9,0 (máximo 9,0) e turbidez inferior a 5,0 uT, além de E. coli abaixo de 200 NMP/100 mL. A amostragem mínima é semestral. Por que os outros estão errados: pH até 8,5 vem da faixa 6,5 a 8,5, que não é a da norma; turbidez abaixo de 1,0 uT é um valor típico de água tratada para consumo humano, muito mais exigente que o de uso não potável; pH 9,5 e 10 uT afrouxam os dois limites; pH até 7,0 confunde 'limite máximo' com 'neutro'. Observe que as alternativas trocam um número de cada vez: a técnica é conferir primeiro o pH (9,0) e depois a turbidez (5,0), eliminando quem erra qualquer um dos dois.",
+   "fonte": "NBR 15527:2019 (parâmetros de qualidade), conforme Guia CBIC 2019"
+  },
+  {
+   "id": "ce22-q3",
+   "sub": "separação de redes enterradas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em um loteamento, tubulações enterradas de água potável e de água não potável correrão paralelas. Pela NBR 16783:2019, é correto afirmar que elas devem guardar distância mínima de",
+   "alternativas": [
+    "15 cm na horizontal e 15 cm na vertical, com a não potável por cima.",
+    "60 cm na horizontal e 30 cm na vertical, com a não potável por cima.",
+    "30 cm na horizontal e 30 cm na vertical, com a não potável por cima.",
+    "60 cm na horizontal e 60 cm na vertical, com a potável por cima.",
+    "30 cm na horizontal e 30 cm na vertical, com a potável por cima."
+   ],
+   "correta": 4,
+   "explicacao": "A NBR 16783:2019 exige que tubulações enterradas de água potável e não potável fiquem a pelo menos 30 cm uma da outra na horizontal e 30 cm na vertical. A regra de posição é: a água mais nobre vai em cima (potável, depois não potável, depois esgoto). Assim, um vazamento na linha de baixo não contamina a de cima por infiltração. Erros que geram os distratores: colocar a não potável por cima inverte a lógica de proteção, mesmo com os 30 cm corretos (é a pegadinha mais perigosa, porque o número está certo); 60 cm é a distância entre reservatórios de chuva e potável lado a lado, valor de outra situação; 15 cm é metade do exigido. A VUNESP já cobrou os 30 cm e 30 cm duas vezes.",
+   "fonte": "NBR 16783:2019, conforme Guia CBIC (2019)"
+  },
+  {
+   "id": "ce22-q4",
+   "sub": "reservatórios: potável x chuva",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No projeto de uma escola, o reservatório de água de chuva ficará junto ao reservatório de água potável. Considerando a NBR 15527:2019, assinale a alternativa correta.",
+   "alternativas": [
+    "Lado a lado, basta 30 cm entre eles; sobrepostos, o de chuva fica em cima.",
+    "Lado a lado, no mínimo 60 cm entre eles; sobrepostos, o potável fica em cima.",
+    "Lado a lado, no mínimo 60 cm entre eles; sobrepostos, o de chuva fica em cima.",
+    "Podem ser contíguos se a tubulação potável cruzar o de chuva embutida.",
+    "Lado a lado, no mínimo 1,0 m entre eles; sobrepostos, o potável fica em cima."
+   ],
+   "correta": 1,
+   "explicacao": "A NBR 15527:2019 pede que o reservatório de água de chuva instalado ao lado do reservatório de água potável fique a no mínimo 60 cm de distância. Se forem sobrepostos, o não potável fica embaixo e o potável em cima, e a tubulação de um não pode passar por dentro do outro. A lógica é sempre proteger a água mais nobre: o que está embaixo não pode gotejar nem transbordar sobre o que está em cima. Os distratores: 30 cm é a distância das tubulações enterradas, não dos reservatórios; pôr o de chuva em cima inverte a regra de proteção; 1,0 m não é o valor da norma; e a passagem de tubulação potável por dentro do reservatório de chuva é expressamente vedada, ainda que embutida. A VUNESP já cobrou os 60 cm.",
+   "fonte": "NBR 15527:2019, conforme Guia CBIC (2019)"
+  },
+  {
+   "id": "ce22-q5",
+   "sub": "descarte do escoamento inicial",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma cobertura de 250 m² terá sistema de aproveitamento de água de chuva. Na falta de dados locais, adota-se o descarte inicial recomendado pela NBR 15527:2019, de 2 mm da precipitação. O volume descartado em cada chuva é de",
+   "alternativas": [
+    "50 L.",
+    "250 L.",
+    "5.000 L.",
+    "500 L.",
+    "125 L."
+   ],
+   "correta": 3,
+   "explicacao": "Passo 1: lembre que 1 mm de chuva sobre 1 m² equivale a 1 L (0,001 m × 1 m² = 0,001 m³ = 1 L). Passo 2: 2 mm sobre 1 m² = 2 L. Passo 3: 2 L/m² × 250 m² = 500 L. O descarte dos primeiros milímetros remove a sujeira acumulada no telhado (poeira, folhas, fezes de animais), e essa perda entra no cálculo do potencial de aproveitamento. Erros que levam aos distratores: 250 L usa 1 mm em vez de 2 mm; 125 L divide por 2 em vez de multiplicar; 50 L e 5.000 L vêm de errar a conversão de mm para metro por um fator 10 (usar 0,0002 m ou 0,02 m). Confira sempre: 1 mm em 1 m² é 1 L.",
+   "fonte": "NBR 15527:2019 (descarte do escoamento inicial), conforme Guia CBIC 2019, item 3.1.1"
+  },
+  {
+   "id": "ce22-q6",
+   "sub": "volume aproveitável de chuva",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um galpão tem área de captação de 120 m². Em um mês choveram 150 mm. O coeficiente de escoamento da cobertura é 0,80 e a eficiência do sistema de descarte e filtração é 0,90. Pela expressão V = P × A × C × η, o volume de água de chuva aproveitável no mês é de, aproximadamente,",
+   "alternativas": [
+    "18,0 m³.",
+    "14,4 m³.",
+    "13,0 m³.",
+    "16,2 m³.",
+    "1,3 m³."
+   ],
+   "correta": 2,
+   "explicacao": "Passo 1: converta a precipitação: 150 mm = 0,15 m. Passo 2: volume bruto = P × A = 0,15 × 120 = 18 m³. Passo 3: aplique o coeficiente de escoamento (perdas por evaporação, absorção e respingos): 18 × 0,80 = 14,4 m³. Passo 4: aplique a eficiência do descarte e da filtração: 14,4 × 0,90 = 12,96 m³ ≈ 13,0 m³. Os distratores correspondem a etapas esquecidas: 18,0 m³ ignora C e η; 14,4 m³ aplica só C; 16,2 m³ aplica só η (18 × 0,9); 1,3 m³ resulta de converter 150 mm como 0,015 m. Para coberturas em geral o coeficiente de escoamento fica entre 0,80 e 0,95; aqui o enunciado fixou 0,80.",
+   "fonte": "NBR 15527:2019 (potencial de aproveitamento), conforme Guia CBIC 2019, item 3.1.1"
+  },
+  {
+   "id": "ce22-q7",
+   "sub": "tipos de água: cinza, negra",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "A NBR 16783:2019 classifica os efluentes que podem ser fontes alternativas não potáveis. Assinale a alternativa que contém um efluente classificado como água cinza escura.",
+   "alternativas": [
+    "Efluente da pia de cozinha.",
+    "Efluente do chuveiro e da banheira.",
+    "Efluente do lavatório do banheiro.",
+    "Efluente da máquina de lavar roupa.",
+    "Efluente do vaso sanitário."
+   ],
+   "correta": 0,
+   "explicacao": "Pela NBR 16783:2019: água cinza clara é a do chuveiro, banheira, lavatório, tanque e máquina de lavar roupa; água cinza escura é a da pia de cozinha e da máquina de lavar louça, porque carrega gordura e restos de alimento e tem carga orgânica bem maior; água negra é a do vaso sanitário e do mictório. A norma ainda separa água de chuva (escoa em superfície não transitada, como telhado), água pluvial (superfície transitada, como pátio) e água de rebaixamento de lençol. Os distratores exploram a confusão mais comum: achar que a máquina de lavar roupa, por usar sabão em pó, gera água 'escura'. Ela é cinza clara, assim como o tanque. O vaso sanitário não é cinza: é água negra. Dica de memória: cozinha = gordura = escura.",
+   "fonte": "NBR 16783:2019, conforme Guia CBIC 2019, cap. 2.1"
+  },
+  {
+   "id": "ce22-q8",
+   "sub": "bacia com água não potável",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em um edifício, as bacias sanitárias serão abastecidas com água não potável. Sobre os pontos de utilização nos banheiros, conforme a NBR 16783:2019, é correto afirmar que",
+   "alternativas": [
+    "a ducha higiênica pode usar a mesma água não potável da descarga.",
+    "a ducha pode usar água não potável se houver cloro residual livre.",
+    "basta identificar a tubulação por cor; o ponto de uso dispensa aviso.",
+    "deve haver ponto potável junto à bacia, e a ducha higiênica é potável.",
+    "os pontos dispensam aviso se a água for de chuva, por ser mais limpa."
+   ],
+   "correta": 3,
+   "explicacao": "A NBR 16783:2019 determina que, junto à bacia sanitária abastecida com água não potável, exista um ponto de água potável, e que a ducha higiênica nunca seja ligada à rede não potável, porque há contato direto com o corpo. Além disso, tubulações e componentes não potáveis levam aviso e cor diferenciada, e os pontos de uso têm sinal de advertência; torneiras não potáveis em áreas comuns devem ter acesso restrito (chave, cadeado). Os distratores trazem justificativas falsas: a presença de cloro residual não transforma a água em potável nem libera o uso em higiene íntima; a identificação da tubulação não substitui a advertência no ponto de uso; e a água de chuva continua sendo fonte não potável, sujeita às mesmas regras de identificação.",
+   "fonte": "NBR 16783:2019, conforme Guia CBIC 2019, itens 2.2.3.6 C e 2.5.2"
+  },
+  {
+   "id": "ce22-q9",
+   "sub": "usos da água de chuva",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "A NBR 15527:2019 trata do aproveitamento de água de chuva de coberturas para fins não potáveis. Assinale o uso que NÃO é admitido para essa água.",
+   "alternativas": [
+    "Descarga de bacias sanitárias e mictórios.",
+    "Irrigação paisagística de jardins.",
+    "Lavagem de veículos.",
+    "Reserva técnica de incêndio.",
+    "Chuveiros e lavatórios de higiene."
+   ],
+   "correta": 4,
+   "explicacao": "O título da NBR 15527:2019 já resolve a questão: aproveitamento de água de chuva de coberturas para fins não potáveis. Entre os usos previstos estão descarga de bacias sanitárias e mictórios, irrigação paisagística, lavagem de veículos, uso ornamental, sistemas de resfriamento a água e reserva técnica de incêndio. Chuveiros e lavatórios exigem água potável, porque há contato direto com o corpo e risco de ingestão; por isso não estão entre os usos da norma. O erro que a banca explora é achar que, depois de filtrada e clorada, a água de chuva vira água para consumo humano. Ela continua sendo fonte alternativa não potável, com rede separada e identificada. Note que a reserva técnica de incêndio é um uso admitido, o que surpreende muitos candidatos.",
+   "fonte": "NBR 15527:2019 (usos não potáveis), conforme Guia CBIC 2019, cap. 3"
+  },
+  {
+   "id": "ce22-q11",
+   "sub": "RCC classe A",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na demolição de uma casa foram gerados restos de tijolos, telhas cerâmicas, argamassa e concreto. Segundo a Resolução CONAMA 307/2002, esses resíduos pertencem à",
+   "alternativas": [
+    "Classe A: reutilizáveis ou recicláveis como agregados.",
+    "Classe B: recicláveis para outras destinações.",
+    "Classe C: sem tecnologia viável de reciclagem.",
+    "Classe D: perigosos, oriundos da construção.",
+    "Classe B: reutilizáveis ou recicláveis como agregados."
+   ],
+   "correta": 0,
+   "explicacao": "Pela CONAMA 307/2002, art. 3º, I, a Classe A reúne os resíduos reutilizáveis ou recicláveis como agregados: de pavimentação e infraestrutura (incluindo solo de terraplenagem), componentes cerâmicos (tijolos, blocos, telhas, placas de revestimento), argamassa e concreto, e peças pré-moldadas de concreto produzidas no canteiro. Moídos, viram agregado reciclado para base de pavimento, contrapiso e concreto não estrutural. Os distratores seguem o molde da VUNESP, que troca a letra ou a definição: Classe B é para outras destinações (plástico, papel, metal, vidro, madeira, gesso); Classe C é a que não tem tecnologia economicamente viável de reciclagem; Classe D é a perigosa (tintas, solventes, óleos, amianto). A opção que chama de Classe B a definição da Classe A traz o erro típico de quem decorou só uma das duas.",
+   "fonte": "Resolução CONAMA 307/2002, art. 3º, I"
+  },
+  {
+   "id": "ce22-q12",
+   "sub": "RCC: gesso",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma reforma de escritórios gerou grande quantidade de sobras de placas de gesso acartonado. De acordo com a Resolução CONAMA 307/2002, com suas alterações em vigor, esse resíduo é classificado como",
+   "alternativas": [
+    "Classe A, por ser reciclável como agregado.",
+    "Classe C, por não ter reciclagem viável.",
+    "Classe B, reciclável para outras destinações.",
+    "Classe D, por ser resíduo perigoso.",
+    "Classe II B, por ser resíduo inerte."
+   ],
+   "correta": 2,
+   "explicacao": "Na redação original de 2002, os 'produtos oriundos do gesso' estavam na Classe C, sem tecnologia economicamente viável de reciclagem. A Resolução CONAMA 431/2011 alterou o art. 3º: o gesso passou para a Classe B, ao lado de plástico, papel, papelão, metal, vidro, madeira e, depois da Resolução 469/2015, embalagens vazias de tinta imobiliária. A Classe C manteve só a definição genérica. Por isso, quem estudou por material antigo marca Classe C, que é a pegadinha principal. Classe A é para resíduos que viram agregado (cerâmicos, concreto, argamassa); Classe D é para perigosos (tintas, solventes, óleos, amianto). 'Classe II B' é nomenclatura da NBR 10004 (resíduos inertes), não da CONAMA 307, e o enunciado pediu a classificação da resolução.",
+   "fonte": "Resolução CONAMA 307/2002, art. 3º, II, redação da Resolução CONAMA 431/2011"
+  },
+  {
+   "id": "ce22-q13",
+   "sub": "RCC: triagem por classe",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Na triagem de uma obra de reforma foram separados: I. madeira de fôrmas; II. telhas de fibrocimento com amianto; III. blocos de concreto quebrados; IV. embalagens vazias de tinta imobiliária, só com filme seco. Pela CONAMA 307/2002 e alterações, a classificação correta é:",
+   "alternativas": [
+    "I-B; II-A; III-A; IV-D.",
+    "I-C; II-D; III-A; IV-D.",
+    "I-A; II-D; III-B; IV-B.",
+    "I-B; II-D; III-A; IV-B.",
+    "I-B; II-D; III-A; IV-D."
+   ],
+   "correta": 3,
+   "explicacao": "Item a item: I. madeira é Classe B (reciclável para outras destinações). II. telhas e demais materiais com amianto são Classe D, perigosos (redação da Resolução 348/2004), mesmo sendo 'telhas'. III. blocos de concreto são Classe A (recicláveis como agregado). IV. a Resolução 469/2015 incluiu na Classe B as embalagens vazias de tinta imobiliária, definidas como as que têm apenas filme seco, sem tinta líquida acumulada; elas seguem para logística reversa. Gabarito: I-B; II-D; III-A; IV-B. A pegadinha principal é a opção que classifica a embalagem como D por associá-la à tinta (a tinta em si é Classe D; a embalagem vazia, não). Outros erros: pôr o amianto na Classe A por pensar em 'telha'; pôr madeira na C; trocar concreto para B.",
+   "fonte": "Resolução CONAMA 307/2002, art. 3º, II e IV, e §§ 1º e 2º (Res. 348/2004 e 469/2015)"
+  },
+  {
+   "id": "ce22-q14",
+   "sub": "aquecimento solar: termossifão",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em um sistema de aquecimento solar de água por termossifão, sem bomba, é correto afirmar que",
+   "alternativas": [
+    "o reservatório fica abaixo dos coletores e a água quente desce por gravidade.",
+    "a bomba circuladora é acionada por termostato quando o coletor esquenta.",
+    "os coletores ficam acima do reservatório para a água quente subir até eles.",
+    "o reservatório pode ficar no nível dos coletores, com válvula de retenção.",
+    "o reservatório fica acima dos coletores e a água circula por densidade."
+   ],
+   "correta": 4,
+   "explicacao": "No termossifão, a água aquecida no coletor fica menos densa e sobe naturalmente para o reservatório térmico, enquanto a água fria, mais densa, desce do reservatório para o coletor. Para esse ciclo funcionar sem bomba, o reservatório térmico precisa ficar acima dos coletores. Quando isso não é possível (por exemplo, coletores no telhado e reservatório no forro, abaixo deles), usa-se circulação forçada, com bomba comandada por um controlador diferencial de temperatura. Distratores: reservatório abaixo dos coletores inverte o arranjo; bomba acionada por termostato descreve a circulação forçada, não o termossifão; coletores acima do reservatório é o mesmo erro com outras palavras; e a válvula de retenção não cria o desnível que a convecção natural exige.",
+   "fonte": "Conceito de instalações de aquecimento solar (circulação natural x forçada)"
+  },
+  {
+   "id": "ce22-q15",
+   "sub": "geração distribuída: Lei 14.300",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um condomínio vai instalar, na cobertura, um sistema fotovoltaico de 100 kW de potência instalada em corrente alternada, conectado à rede da distribuidora. Pela Lei 14.300/2022, esse sistema é classificado como",
+   "alternativas": [
+    "microgeração distribuída, por não passar de 100 kW.",
+    "microgeração distribuída, por não passar de 1 MW.",
+    "geração centralizada, sem direito a compensação.",
+    "autoconsumo local, modalidade que dispensa limite de potência.",
+    "minigeração distribuída, por passar de 75 kW."
+   ],
+   "correta": 4,
+   "explicacao": "A Lei 14.300/2022, art. 1º, define microgeração distribuída como a central com potência instalada em corrente alternada de até 75 kW. Minigeração distribuída é a de potência maior que 75 kW e até 5 MW para fontes despacháveis ou até 3 MW para fontes não despacháveis, como a solar fotovoltaica comum. Como 100 kW passa de 75 kW e fica muito abaixo de 3 MW, o sistema é minigeração distribuída e participa do sistema de compensação de energia (os créditos valem por 60 meses). Distratores: 100 kW e 1 MW são limites inventados para a microgeração; 'geração centralizada' ignora que a central está na unidade consumidora, ligada à rede de distribuição; e nenhuma modalidade de compensação dispensa os limites de potência.",
+   "fonte": "Lei 14.300/2022, art. 1º"
+  },
+  {
+   "id": "ce22-q16",
+   "sub": "fotovoltaico on-grid",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma residência tem sistema fotovoltaico conectado à rede (on-grid), sem baterias. Em um dia de sol, ocorre falta de energia na rede da distribuidora. O comportamento esperado do sistema é:",
+   "alternativas": [
+    "o inversor desliga por segurança e a casa fica sem energia.",
+    "a casa segue alimentada pelos módulos enquanto houver sol.",
+    "o sistema injeta toda a geração na rede para reenergizar a rua.",
+    "a casa usa os créditos acumulados até a rede ser restabelecida.",
+    "o inversor passa a operar como off-grid, sem nenhuma restrição."
+   ],
+   "correta": 0,
+   "explicacao": "Inversores de sistemas on-grid têm proteção anti-ilhamento: quando a rede cai, eles se desligam e param de injetar energia. O objetivo é proteger os eletricistas que trabalham na rede, que poderiam ser energizados pela geração da residência, e evitar ilhas elétricas sem controle de tensão e frequência. Sem bateria, a casa fica sem energia mesmo com sol. Para manter cargas durante a falta, é preciso sistema off-grid (com baterias e controlador de carga) ou híbrido. Distratores: alimentar a casa com sol pressupõe operação ilhada, que o anti-ilhamento impede; reenergizar a rua é justamente o risco que a proteção evita; créditos de energia (Lei 14.300/2022) são um registro contábil na fatura, não energia armazenada; e um inversor on-grid não vira off-grid sem banco de baterias.",
+   "fonte": "Conceito de sistemas fotovoltaicos conectados à rede (proteção anti-ilhamento)"
+  },
+  {
+   "id": "ce22-q17",
+   "sub": "estratégias bioclimáticas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em um edifício em Guaratinguetá (hemisfério Sul), o projetista quer sombrear as janelas da fachada voltada para o norte. A solução de sombreamento mais eficiente para essa fachada é",
+   "alternativas": [
+    "brise vertical, pois ali o sol chega rasante só no fim da tarde.",
+    "nenhuma, pois a fachada norte não recebe sol direto no hemisfério Sul.",
+    "brise vertical, pois a fachada norte só recebe o sol nascente.",
+    "brise horizontal ou beiral, pois o sol incide de cima nessa fachada.",
+    "película refletiva apenas, pois brise não atua na fachada norte."
+   ],
+   "correta": 3,
+   "explicacao": "Em latitudes como a de Guaratinguetá, perto do trópico de Capricórnio, o sol percorre o céu pelo lado norte durante a maior parte do ano. Na fachada norte, a radiação chega de cima, com o sol alto perto do meio-dia; por isso brises horizontais, marquises e beirais bloqueiam o sol de verão e ainda deixam entrar parte do sol mais baixo de inverno, que é desejável. Nas fachadas leste e oeste o sol chega baixo, quase rasante, de manhã e à tarde; ali funcionam melhor brises verticais (de preferência móveis). A fachada que quase não recebe sol direto no hemisfério Sul é a sul, não a norte: essa inversão é o erro de quem raciocina com referências do hemisfério Norte. Película refletiva reduz ganho de calor, mas não é a solução mais eficiente nem impede o uso de brises.",
+   "fonte": "Conceito de conforto ambiental e arquitetura bioclimática (geometria solar)"
+  },
+  {
+   "id": "ce22-q18",
+   "sub": "construção sustentável",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "O conceito de construção sustentável costuma ser apresentado pelo chamado tripé da sustentabilidade. As três dimensões que devem ser equilibradas são:",
+   "alternativas": [
+    "ambiental, estética e tecnológica.",
+    "ambiental, estrutural e econômica.",
+    "ambiental, social e econômica.",
+    "energética, hídrica e de resíduos.",
+    "social, política e cultural."
+   ],
+   "correta": 2,
+   "explicacao": "O tripé da sustentabilidade (em inglês, triple bottom line) exige equilíbrio entre três dimensões: ambiental (uso racional de recursos, energia, água e materiais, redução de resíduos e emissões), social (saúde, conforto e segurança dos usuários e trabalhadores, impacto na vizinhança) e econômica (viabilidade do empreendimento considerando o custo ao longo de todo o ciclo de vida, não só o custo da obra). Os distratores misturam uma dimensão correta com aspectos de projeto, como estética, estrutura e tecnologia, que são meios, e não pilares do conceito. A opção 'energética, hídrica e de resíduos' lista critérios de eficiência dentro da dimensão ambiental, e não as três dimensões. Social, política e cultural deixa de fora justamente a ambiental e a econômica.",
+   "fonte": "Conceito de desenvolvimento sustentável (tripé ambiental-social-econômico)"
+  },
+  {
+   "id": "ce22-q19",
+   "sub": "micro e minigeração distribuída (Lei 14.300/2022)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "A prefeitura vai instalar, na cobertura de uma escola municipal, um sistema fotovoltaico conectado à rede com potência instalada de 90 kW em corrente alternada. De acordo com a Lei 14.300/2022, esse sistema é classificado como",
+   "alternativas": [
+    "microgeração distribuída, por não superar 100 kW.",
+    "geração centralizada, por superar 75 kW.",
+    "minigeração distribuída, por superar 75 kW.",
+    "microgeração distribuída, por não superar 5 MW.",
+    "geração compartilhada, por atender órgão público."
+   ],
+   "correta": 2,
+   "explicacao": "A Lei 14.300/2022, art. 1º, separa as duas faixas pela potência instalada em corrente alternada: <b>microgeração</b> vai até 75 kW; <b>minigeração</b> fica acima de 75 kW, com teto de 5 MW para fontes despacháveis e de 3 MW para não despacháveis (caso da solar). Como 90 kW passa de 75 kW e fica bem abaixo de 3 MW, o sistema é minigeração distribuída.<br>Erros que levam aos distratores: inventar o limite de 100 kW para a microgeração; usar o teto da minigeração (5 MW) como se fosse o da microgeração; chamar de \"centralizada\" uma usina que está na própria unidade consumidora; confundir a faixa de potência com a modalidade \"geração compartilhada\", que trata de consórcios e cooperativas, e não do tipo de consumidor.",
+   "fonte": "Lei 14.300/2022, art. 1º"
+  },
+  {
+   "id": "ce22-q20",
+   "sub": "autoconsumo remoto e créditos (Lei 14.300/2022)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A prefeitura gera energia solar no telhado do galpão de obras e quer abater o excedente na conta do posto de saúde, outra unidade consumidora da própria prefeitura, na mesma área da distribuidora. Pela Lei 14.300/2022, essa modalidade é o",
+   "alternativas": [
+    "autoconsumo remoto, por ser a mesma titularidade.",
+    "geração compartilhada, por reunir duas unidades.",
+    "sistema off-grid, por levar energia a outro prédio.",
+    "autoconsumo local, por ser o mesmo município.",
+    "regime de venda direta do excedente à distribuidora."
+   ],
+   "correta": 0,
+   "explicacao": "Pela Lei 14.300/2022, art. 1º, o <b>autoconsumo remoto</b> é a modalidade em que a energia excedente gerada em uma unidade é compensada em outras unidades consumidoras do <b>mesmo titular</b> (a mesma pessoa jurídica), na mesma área de concessão. É exatamente o caso: galpão e posto de saúde pertencem à prefeitura.<br>Por que as outras falham: a <b>geração compartilhada</b> reúne consumidores diferentes em consórcio, cooperativa ou forma semelhante; <b>off-grid</b> é o sistema isolado, com bateria, que não injeta na rede e, portanto, não gera crédito; \"autoconsumo local\" é a compensação na própria unidade onde está a geração, e não num prédio vizinho; e o sistema de compensação não é venda: o excedente vira <b>crédito de energia</b>, válido por 60 meses (art. 13).",
+   "fonte": "Lei 14.300/2022, arts. 1º e 13"
+  },
+  {
+   "id": "ce22-q21",
+   "sub": "fotovoltaica on-grid x off-grid",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Ao analisar propostas de energia solar fotovoltaica para creches municipais, o engenheiro da prefeitura anotou as afirmações a seguir.<br>I. No sistema on-grid, o inversor converte a corrente contínua dos módulos em corrente alternada.<br>II. Num sistema on-grid sem bateria, se faltar energia na rede, a creche continua alimentada pelos módulos.<br>III. O sistema off-grid usa baterias e controlador de carga.<br>Está correto o que se afirma em",
+   "alternativas": [
+    "I e II, apenas.",
+    "II e III, apenas.",
+    "I, apenas.",
+    "I e III, apenas.",
+    "I, II e III."
+   ],
+   "correta": 3,
+   "explicacao": "1. Afirmação I, correta: os módulos geram corrente contínua; o inversor a transforma em corrente alternada, compatível com a rede e com os aparelhos.<br>2. Afirmação II, errada: o sistema on-grid sem bateria <b>desliga quando a rede cai</b> (proteção anti-ilhamento), para não energizar a rede enquanto a distribuidora faz manutenção. Sem rede, a creche fica sem energia, mesmo com sol.<br>3. Afirmação III, correta: o sistema off-grid é isolado da rede e precisa de baterias para guardar energia e de controlador de carga para protegê-las.<br>Quem marca as opções com II cai no erro intuitivo de achar que \"quem tem placa não fica sem luz\". Quem marca só I esquece que o off-grid depende de baterias.",
+   "fonte": "Conceito de sistemas fotovoltaicos conectados e isolados; Lei 14.300/2022 (sistema de compensação)"
+  },
+  {
+   "id": "ce22-q22",
+   "sub": "descarte do escoamento inicial (NBR 15527)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O projeto de aproveitamento de água de chuva de um galpão da prefeitura tem 600 m² de cobertura e, sem dados locais, adota o descarte do escoamento inicial recomendado pela NBR 15527:2019. O volume descartado a cada chuva é de",
+   "alternativas": [
+    "600 L.",
+    "1.200 L.",
+    "3.000 L.",
+    "12.000 L.",
+    "120 L."
+   ],
+   "correta": 1,
+   "explicacao": "1. Na falta de dados, a NBR 15527:2019 recomenda descartar os <b>2 mm</b> iniciais da precipitação, que lavam a sujeira do telhado.<br>2. Conversão-chave: 1 mm de chuva sobre 1 m² = 1 L.<br>3. Volume: 2 mm × 600 m² = <b>1.200 L</b>.<br>Erros que geram os distratores: usar 1 mm (600 L); confundir o descarte com a turbidez máxima de 5 uT e usar 5 mm (3.000 L); errar a vírgula e usar 20 mm (12.000 L) ou 0,2 mm (120 L). Lembre que esse volume descartado é perda e entra no cálculo do potencial de aproveitamento.",
+   "fonte": "NBR 15527:2019 (descarte do escoamento inicial), conforme Guia CBIC (2019), item 3.1.1"
+  },
+  {
+   "id": "ce22-q23",
+   "sub": "volume disponível de água de chuva",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Para dimensionar a cisterna de um centro esportivo municipal, a equipe dispõe dos seguintes dados: precipitação média do mês de 120 mm; área de captação da cobertura de 500 m²; coeficiente de escoamento superficial da cobertura de 0,80; e eficiência do sistema de captação, que considera o descarte inicial e as perdas, de 0,85. Usando V = P × A × C × η, o volume de água de chuva disponível no mês é de",
+   "alternativas": [
+    "48,0 m³.",
+    "51,0 m³.",
+    "60,0 m³.",
+    "4,08 m³.",
+    "40,8 m³."
+   ],
+   "correta": 4,
+   "explicacao": "1. P × A = 120 mm × 500 m² = 60.000 L (1 mm sobre 1 m² dá 1 L).<br>2. Aplicando o coeficiente de escoamento: 60.000 × 0,80 = 48.000 L.<br>3. Aplicando a eficiência: 48.000 × 0,85 = 40.800 L.<br>4. Em metros cúbicos (1 m³ = 1.000 L): <b>40,8 m³</b>.<br>Atalho mental: 0,80 × 0,85 = 0,68; 60 × 0,68 = 40,8.<br>Distratores: 48,0 m³ esquece a eficiência; 51,0 m³ usa só a eficiência e esquece o coeficiente de escoamento; 60,0 m³ ignora os dois redutores; 4,08 m³ erra a conversão de litros para metros cúbicos. O coeficiente de escoamento de coberturas costuma ficar entre 0,80 e 0,95.",
+   "fonte": "NBR 15527:2019 (volume de água de chuva aproveitável), conforme Guia CBIC (2019), item 3.1.1"
+  },
+  {
+   "id": "ce22-q24",
+   "sub": "tipos de água (NBR 16783)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No projeto de reúso de uma creche municipal, o sistema deve coletar apenas água cinza clara, conforme a NBR 16783:2019. Entre os pontos de coleta previstos, o único que NÃO fornece água cinza clara é",
+   "alternativas": [
+    "o chuveiro dos vestiários.",
+    "o lavatório dos banheiros.",
+    "o tanque da lavanderia.",
+    "a pia da cozinha.",
+    "a máquina de lavar roupa."
+   ],
+   "correta": 3,
+   "explicacao": "A NBR 16783:2019 separa as águas cinzas pela carga de matéria orgânica:<br>• <b>cinza clara</b>: chuveiro, banheira, lavatório, tanque e máquina de lavar roupa;<br>• <b>cinza escura</b>: pia de cozinha e máquina de lavar louça, com restos de comida e gordura;<br>• <b>negra</b>: vaso sanitário e mictório.<br>Portanto a pia da cozinha é a exceção: fornece água cinza escura, que tem muita gordura e matéria orgânica e exige tratamento mais pesado. O erro comum é pensar que \"tudo que não é vaso é cinza clara\". Tanque e máquina de lavar roupa costumam enganar, mas estão na lista da cinza clara.",
+   "fonte": "NBR 16783:2019 (definições), conforme Guia CBIC (2019), cap. 2.1"
+  },
+  {
+   "id": "ce22-q25",
+   "sub": "parâmetros de qualidade da água não potável",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um prédio administrativo da prefeitura reúsa água cinza nas descargas das bacias sanitárias. O laudo de uma amostra da água tratada trouxe: pH 9,4; turbidez 3,0 uT; <i>Escherichia coli</i> ausente; DBO<sub>5,20</sub> de 8 mg O<sub>2</sub>/L; cloro residual livre de 1,0 mg/L. Comparando com os parâmetros da NBR 16783:2019, o laudo indica",
+   "alternativas": [
+    "não conformidade na turbidez, acima do máximo de 2 uT.",
+    "não conformidade na DBO, acima do máximo de 5 mg/L.",
+    "não conformidade só no pH, acima do máximo de 9,0.",
+    "não conformidade no cloro, abaixo do mínimo de 2,0 mg/L.",
+    "conformidade total, pois o pH admitido vai até 10,0."
+   ],
+   "correta": 2,
+   "explicacao": "Parâmetros da NBR 16783:2019 para usos não potáveis, comparados com o laudo:<br>1. pH de 6,0 a 9,0 → 9,4 está <b>fora</b>.<br>2. Turbidez ≤ 5 uT → 3,0 uT atende.<br>3. <i>E. coli</i> ≤ 200 NMP/100 mL → ausente, atende.<br>4. DBO<sub>5,20</sub> ≤ 20 mg O<sub>2</sub>/L → 8 atende.<br>5. Cloro residual livre de 0,5 a 5,0 mg/L → 1,0 atende.<br>Só o pH reprova.<br>Distratores: o de turbidez inventa um limite de 2 uT; o de DBO inventa um limite de 5 mg/L, abaixo do real; o de cloro inventa um mínimo de 2,0 mg/L, mas 1,0 mg/L já está dentro da faixa; o último estica a faixa de pH até 10. A faixa de pH de 6,0 a 9,0 é a mesma da água de chuva (NBR 15527:2019) e é o número que a VUNESP mais cobra.",
+   "fonte": "NBR 16783:2019 (parâmetros de qualidade), conforme Guia CBIC (2019), Tabela 9"
+  },
+  {
+   "id": "ce22-q27",
+   "sub": "segurança nos pontos de uso não potável",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em um banheiro público de parque municipal, as bacias sanitárias serão abastecidas com água de chuva. Segundo os critérios de segurança das normas de água não potável (NBR 15527:2019 e NBR 16783:2019), é correto afirmar que",
+   "alternativas": [
+    "a ducha higiênica pode usar a água de chuva clorada.",
+    "o lavatório pode usar água de chuva, sem aviso.",
+    "a torneira de área comum dispensa acesso restrito.",
+    "a tubulação não potável dispensa identificação.",
+    "a ducha higiênica deve ser ligada à água potável."
+   ],
+   "correta": 4,
+   "explicacao": "As regras de segurança para água não potável buscam impedir contato humano e conexão cruzada:<br>• a <b>ducha higiênica nunca pode ser ligada à água não potável</b>, mesmo tratada ou clorada, porque há contato direto com o corpo; junto da bacia abastecida com água não potável deve existir um ponto de água potável;<br>• tubulações e componentes não potáveis recebem identificação e cor diferenciada, e os pontos de uso, sinal de advertência;<br>• torneira de água não potável em área comum deve ter acesso restrito (chave ou cadeado).<br>O lavatório é uso de higiene pessoal, não previsto entre os usos não potáveis. O distrator da \"água clorada\" pega quem acha que o tratamento libera qualquer uso.",
+   "fonte": "NBR 16783:2019, conforme Guia CBIC (2019), itens 2.2.3.6 e 2.5.2"
+  },
+  {
+   "id": "ce22-q28",
+   "sub": "destinação de RCC classe A",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A demolição de uma escola municipal gerou grande volume de concreto, argamassa e blocos cerâmicos, já triados. Pela Resolução CONAMA 307/2002, uma destinação adequada para esse material é",
+   "alternativas": [
+    "o aterro sanitário municipal, com cobertura diária.",
+    "o aterro de resíduos classe A, para uso futuro.",
+    "o bota-fora em uma encosta de área pública.",
+    "o armazenamento temporário, como classe B.",
+    "o aterro industrial para resíduos perigosos."
+   ],
+   "correta": 1,
+   "explicacao": "1. Concreto, argamassa e componentes cerâmicos são <b>classe A</b> (art. 3º, I): recicláveis como agregado.<br>2. Destinação da classe A (art. 10, I): reutilizar ou reciclar como agregado, ou encaminhar a <b>aterro de resíduos classe A de reservação de material para usos futuros</b>.<br>Por que as outras estão erradas: o art. 4º, § 1º, proíbe dispor RCC em aterro de resíduos sólidos urbanos (o aterro sanitário do lixo doméstico), em bota-fora, em encostas, corpos d'água, lotes vagos e áreas protegidas; o \"armazenamento temporário\" é previsto para a classe B, não para a A; o aterro de perigosos é destino de resíduo classe D, e mandar entulho inerte para lá é tecnicamente injustificável e caro.",
+   "fonte": "Resolução CONAMA 307/2002, arts. 3º, 4º e 10 (redação da Res. 448/2012)"
+  },
+  {
+   "id": "ce22-q29",
+   "sub": "embalagem vazia de tinta (exceção)",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Na triagem da reforma de um prédio público, separaram-se latas de tinta imobiliária vazias, apenas com filme seco de tinta no revestimento interno, sem tinta líquida acumulada. Pela Resolução CONAMA 307/2002, essas latas são resíduos da classe",
+   "alternativas": [
+    "D, perigosos, por conterem tinta.",
+    "A, recicláveis como agregado.",
+    "C, sem tecnologia viável de reciclagem.",
+    "B, recicláveis para outras destinações.",
+    "II B, inertes, pela NBR 10004."
+   ],
+   "correta": 3,
+   "explicacao": "Regra geral: tintas, solventes e óleos são <b>classe D</b> (perigosos). A exceção que derruba candidatos: a Resolução CONAMA 469/2015 incluiu na <b>classe B</b> as <b>embalagens vazias de tinta imobiliária</b>, definidas como aquelas que têm apenas filme seco de tinta no revestimento interno, sem acúmulo de resíduo líquido. Essas embalagens seguem para logística reversa e reciclagem.<br>Distratores: quem decorou só \"tinta = D\" erra; classe A é de material que vira agregado (concreto, tijolo, argamassa); classe C é a de material sem tecnologia viável de reciclagem; II B é uma classe da NBR 10004, outro sistema de classificação, e não da CONAMA 307. Se a lata tivesse tinta líquida acumulada, voltaria a ser classe D.",
+   "fonte": "Resolução CONAMA 307/2002, art. 3º, II e §§ 1º e 2º (redação da Res. 469/2015)"
+  },
+  {
+   "id": "ce22-q30",
+   "sub": "plano municipal e PGRCC (responsabilidades)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A Secretaria de Obras revisa seus procedimentos à luz da Resolução CONAMA 307/2002. Considere as afirmações.<br>I. O Plano Municipal de Gestão de Resíduos da Construção Civil é elaborado pelo município, em consonância com o plano municipal de gestão integrada de resíduos sólidos.<br>II. Os Planos de Gerenciamento de Resíduos da Construção Civil são elaborados pelos grandes geradores.<br>III. O plano de gerenciamento de empreendimento não sujeito a licenciamento ambiental dispensa análise e só é entregue ao fim da obra.<br>Está correto o que se afirma em",
+   "alternativas": [
+    "I e II, apenas.",
+    "I, apenas.",
+    "II e III, apenas.",
+    "I e III, apenas.",
+    "I, II e III."
+   ],
+   "correta": 0,
+   "explicacao": "1. Afirmação I, correta: o art. 5º atribui aos municípios e ao Distrito Federal o Plano Municipal de Gestão de RCC, em consonância com o plano municipal de gestão integrada de resíduos sólidos.<br>2. Afirmação II, correta: o art. 8º manda os grandes geradores elaborarem o Plano de Gerenciamento de RCC (PGRCC).<br>3. Afirmação III, errada: pelo art. 8º, § 1º, o PGRCC de empreendimento não sujeito a licenciamento ambiental deve ser apresentado <b>junto com o projeto</b> para análise do órgão municipal competente. Se houver licenciamento, ele é analisado dentro desse processo (§ 2º). Em nenhum caso fica para o fim da obra.<br>Quem marca \"I, apenas\" confunde o gerador com o poder público e acha que só a prefeitura planeja.",
+   "fonte": "Resolução CONAMA 307/2002, arts. 5º e 8º (redação da Res. 448/2012)"
+  },
+  {
+   "id": "ce22-q31",
+   "sub": "etapas do PGRCC",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "O Plano de Gerenciamento de Resíduos da Construção Civil de uma construtora contratada pela prefeitura deve contemplar, segundo a Resolução CONAMA 307/2002, as etapas de",
+   "alternativas": [
+    "licenciamento, coleta, incineração, transporte e aterro.",
+    "caracterização, compostagem, transporte, queima e aterro.",
+    "caracterização, triagem, acondicionamento, transporte e destinação.",
+    "levantamento, triagem, trituração, coprocessamento, transporte e aterro.",
+    "inventário, estocagem, transporte e disposição em bota-fora."
+   ],
+   "correta": 2,
+   "explicacao": "O art. 9º da Resolução CONAMA 307/2002 lista as cinco etapas do plano de gerenciamento, na ordem em que acontecem no canteiro:<br>1. <b>caracterização</b>: identificar e quantificar os resíduos;<br>2. <b>triagem</b>: separar por classe, de preferência na origem;<br>3. <b>acondicionamento</b>: guardar até o transporte, preservando a reciclagem;<br>4. <b>transporte</b>;<br>5. <b>destinação</b>, conforme a classe (art. 10).<br>Mnemônico: \"Cada Tijolo Acaba Tendo Destino\".<br>Distratores: queima e incineração não são etapas do plano, e a queima a céu aberto é proibida pela Lei 12.305/2010; compostagem é tratamento de resíduo orgânico; bota-fora é destino proibido para RCC.",
+   "fonte": "Resolução CONAMA 307/2002, art. 9º"
+  },
+  {
+   "id": "ce22-q32",
+   "sub": "NBR 15112 a 15116 (áreas e agregados)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O município quer implantar uma área para receber resíduos da construção civil e resíduos volumosos, separá-los por tipo e enviá-los ao destino adequado, sem reciclá-los no local. A norma que traz diretrizes para projeto, implantação e operação desse tipo de área é a",
+   "alternativas": [
+    "NBR 15113, de aterros de resíduos classe A e inertes.",
+    "NBR 15114, de áreas de reciclagem.",
+    "NBR 15116, de agregados reciclados.",
+    "NBR 10004, de classificação de resíduos.",
+    "NBR 15112, de áreas de transbordo e triagem."
+   ],
+   "correta": 4,
+   "explicacao": "A família de normas de resíduos da construção divide as instalações pela função:<br>• <b>NBR 15112</b>: áreas de transbordo e triagem (ATT), onde o resíduo é recebido, separado e enviado adiante, sem processamento;<br>• <b>NBR 15113</b>: aterros de resíduos classe A e de inertes;<br>• <b>NBR 15114</b>: áreas de reciclagem, onde o resíduo classe A é britado e vira agregado;<br>• <b>NBR 15115 e 15116</b>: uso do agregado reciclado (pavimentação e concreto/argamassa).<br>A NBR 10004 classifica resíduos sólidos quanto à periculosidade; não trata de instalações.<br>A palavra-chave do enunciado é \"separá-los e enviá-los\" sem reciclar: isso é transbordo e triagem. Quem marca a NBR 15114 confunde triagem com reciclagem.",
+   "fonte": "ABNT NBR 15112 a 15116 (resíduos da construção civil); Resolução CONAMA 307/2002, art. 2º (ATT)"
+  },
+  {
+   "id": "ce22-q33",
+   "sub": "aterro classe A: monitoramento (NBR 15113)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A prefeitura analisa três projetos de aterro de resíduos da construção civil classe A e de resíduos inertes, com capacidades totais de 6.000 m³, 9.500 m³ e 25.000 m³. Pelo critério da NBR 15113 para exigir monitoramento das águas subterrâneas, esse monitoramento é exigido",
+   "alternativas": [
+    "nos aterros de 9.500 m³ e de 25.000 m³.",
+    "apenas no aterro de 25.000 m³.",
+    "nos três aterros, qualquer que seja o volume.",
+    "em nenhum deles, por receberem só inertes.",
+    "em nenhum deles, pois o limite é de 50.000 m³."
+   ],
+   "correta": 1,
+   "explicacao": "A NBR 15113 (aterros de resíduos classe A e inertes) exige monitoramento das águas subterrâneas a partir de <b>10.000 m³</b> de volume. É o número que a VUNESP já cobrou.<br>Passo a passo: 6.000 m³ e 9.500 m³ ficam abaixo de 10.000 m³; só o aterro de 25.000 m³ atinge o critério.<br>Distratores: o de 9.500 m³ \"arredonda\" para 10.000, mas está abaixo do limite; \"nos três\" ignora que a norma usa um porte mínimo; \"nenhum, por serem inertes\" esquece que a própria NBR 15113 trata de aterros de inertes e, mesmo assim, fixa o critério de 10.000 m³; o limite de 50.000 m³ é inventado.",
+   "fonte": "ABNT NBR 15113 (aterros de resíduos da construção civil classe A e inertes), critério de monitoramento"
+  },
+  {
+   "id": "ce22-q34",
+   "sub": "logística reversa (PNRS)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No retrofit da iluminação de um prédio da prefeitura, foram retiradas centenas de lâmpadas fluorescentes. Pela Lei 12.305/2010, esse resíduo",
+   "alternativas": [
+    "é classe A da CONAMA 307, reciclável como agregado.",
+    "pode ir ao aterro sanitário junto com o lixo comum.",
+    "deve ser triturado e usado como agregado reciclado.",
+    "está sujeito ao sistema de logística reversa.",
+    "é rejeito, sem outra destinação além do aterro."
+   ],
+   "correta": 3,
+   "explicacao": "O art. 33 da Lei 12.305/2010 obriga fabricantes, importadores, distribuidores e comerciantes a estruturar a <b>logística reversa</b> de: agrotóxicos e suas embalagens; pilhas e baterias; pneus; óleos lubrificantes e embalagens; <b>lâmpadas fluorescentes, de vapor de sódio e mercúrio e de luz mista</b>; e eletroeletrônicos. A lâmpada usada volta ao fabricante pelos pontos de entrega, porque contém mercúrio.<br>Distratores: lâmpada não é resíduo classe A (que é concreto, tijolo, argamassa); triturá-la como agregado espalharia mercúrio; mandá-la ao aterro com o lixo comum ignora a obrigação legal; e ela não é rejeito, pois tem destinação ambientalmente adequada pela própria logística reversa.",
+   "fonte": "Lei 12.305/2010, art. 33, V"
+  },
+  {
+   "id": "ce22-q35",
+   "sub": "NBR 10004: inerte x não inerte",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Um resíduo não perigoso de obra foi submetido ao ensaio de solubilização. No extrato, apenas a cor e a turbidez ficaram acima dos padrões de potabilidade; todos os demais constituintes ficaram abaixo. Pela NBR 10004:2004, o resíduo é classificado como",
+   "alternativas": [
+    "classe II B, inerte.",
+    "classe II A, não inerte.",
+    "classe I, perigoso.",
+    "classe III, inerte.",
+    "classe II B, não inerte."
+   ],
+   "correta": 0,
+   "explicacao": "1. O resíduo já é não perigoso, então é classe II. Resta decidir entre II A (não inerte) e II B (inerte).<br>2. Critério do <b>inerte (II B)</b>: no ensaio de solubilização, nenhum constituinte solubilizado acima dos padrões de potabilidade da água, <b>exceto aspecto, cor, turbidez, dureza e sabor</b>.<br>3. Cor e turbidez estão justamente na lista de exceções, então o resíduo continua <b>inerte: classe II B</b>.<br>Distratores: II A pega quem esquece a exceção e acha que qualquer excedente torna o resíduo não inerte; classe I seria perigoso, o que o enunciado já afastou; \"classe III\" era o nome do inerte na edição antiga da norma; \"II B, não inerte\" mistura os rótulos. Atenção: a NBR 10004 foi revista em 2024 (partes 1 e 2); a VUNESP cobrou até hoje a edição de 2004, citada no enunciado.",
+   "fonte": "ABNT NBR 10004:2004 (classificação de resíduos sólidos), definição de resíduo classe II B"
+  },
+  {
+   "id": "ce22-q36",
+   "sub": "aterro sanitário x controlado x lixão",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Ao fiscalizar a área de disposição final de rejeitos do município, o engenheiro constata impermeabilização da base, drenagem e tratamento do chorume, drenagem de gases e cobertura diária dos rejeitos. Essa instalação é um(a)",
+   "alternativas": [
+    "aterro controlado.",
+    "lixão.",
+    "aterro sanitário.",
+    "aterro de resíduos classe A.",
+    "área de transbordo e triagem."
+   ],
+   "correta": 2,
+   "explicacao": "Os quatro itens descritos são os componentes do <b>aterro sanitário</b>, a forma de disposição final ambientalmente adequada dos rejeitos:<br>• impermeabilização da base: protege solo e lençol freático;<br>• drenagem e tratamento do chorume: o líquido escuro da decomposição;<br>• drenagem de gases: principalmente metano, que pode ser queimado ou aproveitado como biogás;<br>• cobertura diária: reduz odor, vetores e entrada de chuva.<br>O <b>aterro controlado</b> só cobre o lixo com terra, sem impermeabilizar nem tratar chorume. O <b>lixão</b> é despejo a céu aberto, proibido pela Lei 12.305/2010, art. 47. O aterro classe A recebe só RCC classe A e inertes, e a ATT apenas separa resíduos, sem disposição final.",
+   "fonte": "Lei 12.305/2010, arts. 3º, VIII, e 47; conceito de aterro sanitário (saneamento)"
+  }
+ ]
+}

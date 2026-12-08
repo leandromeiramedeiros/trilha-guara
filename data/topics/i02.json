@@ -1,0 +1,626 @@
+{
+ "id": "i02",
+ "materia": "info",
+ "titulo": "Word 2016",
+ "resumo": [
+  "<b>Tabela</b>: <code>TAB</code> anda uma célula; <code>Shift+TAB</code> volta uma. <code>TAB</code> na <b>última célula</b> cria uma <b>linha nova</b> com a mesma estrutura da última linha. <code>Enter</code> dentro da célula só cria um parágrafo novo nela, <b>não cria célula</b>. Converter Texto em Tabela: Inserir > Tabela. Repetir Linhas de Cabeçalho e Fórmula: Ferramentas de Tabela > Layout, grupo Dados.",
+  "<b>Marcas de formatação</b> (botão <code>¶</code> Mostrar Tudo, guia Página Inicial, grupo Parágrafo; atalho <code>Ctrl+Shift+8</code>, o <code>Ctrl+*</code>): <code>¶</code> fim de parágrafo, <code>·</code> espaço, <code>→</code> tabulação. Texto que só <b>parece</b> centralizado por espaços ou tabulações não é parágrafo centralizado.",
+  "<b>Atalhos do Word em português</b>: <code>Ctrl+N</code> negrito, <code>Ctrl+I</code> itálico, <code>Ctrl+S</code> sublinhado, <code>Ctrl+B</code> salvar, <code>F12</code> salvar como, <code>Ctrl+O</code> novo, <code>Ctrl+A</code> abrir, <code>Ctrl+P</code> imprimir, <code>Ctrl+K</code> hiperlink, <code>Ctrl+Z</code> desfazer, <code>Ctrl+L</code> localizar, <code>Ctrl+U</code> substituir, <code>Ctrl+T</code> selecionar tudo.",
+  "<b>Alinhamento</b>: <code>Ctrl+Q</code> esquerda, <code>Ctrl+E</code> centralizar, <code>Ctrl+G</code> direita, <code>Ctrl+J</code> justificar. <code>Shift+F3</code> alterna maiúsculas e minúsculas; <code>F7</code> verifica ortografia e gramática; <code>Ctrl+Barra de espaços</code> tira a formatação de caractere.",
+  "<b>Negrito, Itálico e Sublinhado são botões de alternância</b>: clicar liga se está desligado e desliga se está ligado. Para deixar só sublinhada uma palavra em negrito e itálico, desligue os dois e ligue o sublinhado. Aplicado a uma seleção com formatos misturados, o comando vale para tudo. <b>Pincel de Formatação</b> (Página Inicial, grupo Área de Transferência): um clique copia o formato para <b>um</b> trecho; dois cliques deixam o pincel ativo até o <code>Esc</code>.",
+  "<b>Quebras</b> (guia Layout, grupo Configurar Página, botão Quebras): <b>Página</b> <code>Ctrl+Enter</code>; <b>Coluna</b> <code>Ctrl+Shift+Enter</code>; quebras de <b>seção</b> Próxima Página, Contínua, Página Par e Página Ímpar. Seção permite mudar orientação, margens, colunas e cabeçalho só num trecho.",
+  "<b>Onde fica</b>: Inserir = tabela, imagem, formas, SmartArt, gráfico, hiperlink, cabeçalho, rodapé, número de página, caixa de texto, WordArt, símbolo, equação. <b>Referências</b> = sumário, notas de rodapé, legendas, índice (Marcar Entrada, Inserir Índice). <b>Revisão</b> = ortografia, contar palavras, comentários, controlar alterações. <b>Correspondências</b> = mala direta.",
+  "<b>Layout</b> = margens, orientação, tamanho, colunas, quebras. <b>Design</b> = temas, marca d'água, cor e bordas da página. <b>Exibir</b> = modos (Modo de Leitura, Layout de Impressão, Layout da Web, Estrutura de Tópicos, Rascunho), régua, zoom, dividir janela. <b>Página Inicial</b> = Fonte, Parágrafo, Estilos, Pincel de Formatação, Localizar e Substituir.",
+  "<b>Cabeçalho</b> é a área acima da margem superior e se repete em todas as páginas da seção; <b>rodapé</b>, abaixo da margem inferior. Opções: Primeira Página Diferente, Páginas Pares e Ímpares Diferentes, Vincular ao Anterior (entre seções).",
+  "<b>Impressão</b> (<code>Ctrl+P</code>): no campo Páginas, vírgula separa e hífen indica intervalo: <code>1,3,5-8</code> imprime 1, 3, 5, 6, 7 e 8 (6 páginas). <b>Arquivos</b>: <code>.docx</code> documento, <code>.dotx</code> modelo, <code>.docm</code> com macros, <code>.doc</code> Word 97-2003; também salva em <code>.pdf</code>, <code>.rtf</code>, <code>.odt</code> e <code>.txt</code>."
+ ],
+ "normas": [],
+ "licoes": [
+  {
+   "id": "i02-l1",
+   "titulo": "Tabelas, marcas ¶ e botões de alternância",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Quantas células depois de 6 TABs?",
+     "html": "<p>A tabela tem 2 linhas e 3 colunas. O cursor está na célula 1. Você aperta <code>TAB</code> 6 vezes e depois <code>Enter</code>. Quem chuta 6 ou 10 erra.</p><svg viewBox=\"0 0 320 130\"><rect x=\"10\" y=\"10\" width=\"300\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"50\" x2=\"310\" y2=\"50\" stroke=\"currentColor\"/><line x1=\"110\" y1=\"10\" x2=\"110\" y2=\"90\" stroke=\"currentColor\"/><line x1=\"210\" y1=\"10\" x2=\"210\" y2=\"90\" stroke=\"currentColor\"/><text x=\"60\" y=\"35\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">1</text><text x=\"160\" y=\"35\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">2</text><text x=\"260\" y=\"35\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">3</text><text x=\"60\" y=\"75\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">4</text><text x=\"160\" y=\"75\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">5</text><text x=\"260\" y=\"75\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">6</text><rect x=\"10\" y=\"90\" width=\"300\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"160\" y=\"110\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">TAB na célula 6 = linha nova</text></svg><ul><li><code>TAB</code>: anda uma célula.</li><li><code>TAB</code> na <b>última</b> célula: cria uma linha nova.</li><li><code>Enter</code>: novo parágrafo <b>dentro</b> da célula, sem célula nova.</li></ul>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Na tabela de 2 linhas por 3 colunas, cursor na célula 1, você pressiona TAB 6 vezes e depois Enter. Quantas células a tabela passa a ter?",
+     "alternativas": [
+      "6",
+      "7",
+      "9",
+      "10"
+     ],
+     "correta": 2,
+     "explicacao": "Da célula 1 à 6 são 5 TABs. O 6º TAB, dado na última célula, cria uma linha nova com 3 células: 6 + 3 = 9. O Enter só abre um parágrafo dentro da célula. Quem esquece a linha nova marca 6; quem conta o Enter como célula marca 10."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Linha nova copia a ÚLTIMA linha",
+     "html": "<p>Em tabela irregular, a VUNESP divide células antes de mandar apertar <code>TAB</code>. A regra: a linha criada pelo <code>TAB</code> repete a estrutura da <b>última linha</b>, não a da primeira.</p><table><thead><tr><th>Última linha</th><th>Linha nova</th></tr></thead><tbody><tr><td>3 células</td><td>3 células</td></tr><tr><td>dividida em 4</td><td>4 células</td></tr><tr><td>mesclada em 1</td><td>1 célula</td></tr></tbody></table><div class=\"callout\">Dividir células: guia Layout das Ferramentas de Tabela, grupo Mesclar. Lá também ficam Mesclar Células e Dividir Tabela.</div>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Marcas de formatação: ¶ · →",
+     "html": "<p>O botão <code>¶</code> (Mostrar Tudo, Página Inicial, grupo Parágrafo; <code>Ctrl+Shift+8</code>) mostra o que não se imprime.</p><svg viewBox=\"0 0 320 110\"><rect x=\"4\" y=\"4\" width=\"312\" height=\"102\" rx=\"4\" fill=\"none\" stroke=\"currentColor\"/><text x=\"14\" y=\"32\" font-size=\"13\" fill=\"currentColor\">→ → → Relatório de obra¶</text><text x=\"14\" y=\"60\" font-size=\"13\" fill=\"currentColor\">Laje·de·cobertura·concluída¶</text><text x=\"14\" y=\"90\" font-size=\"12\" fill=\"currentColor\">→ tabulação   · espaço   ¶ fim de parágrafo</text></svg><p>A 1ª linha parece centralizada, mas foi empurrada por <b>3 tabulações</b>. O alinhamento real é à esquerda.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Com as marcas de formatação ativas, um título aparece no meio da linha, precedido de quatro setas (→). Sobre esse parágrafo, é correto afirmar:",
+     "alternativas": [
+      "Está centralizado, porque o texto aparece no meio da linha.",
+      "Tem quatro espaços antes do título.",
+      "O título foi deslocado por quatro tabulações; o parágrafo não está necessariamente centralizado.",
+      "Tem quatro quebras de linha antes do título."
+     ],
+     "correta": 2,
+     "explicacao": "A seta é a marca de tabulação; o ponto é o espaço; o ¶ é o fim de parágrafo. A posição visual veio das tabulações, então não dá para dizer que o parágrafo está centralizado. Quem olha só o resultado na tela cai no distrator da centralização."
+    },
+    {
+     "t": "conceito",
+     "titulo": "N, I, S: botões que ligam e desligam",
+     "html": "<table><thead><tr><th>Botão</th><th>Atalho</th></tr></thead><tbody><tr><td>Negrito</td><td><code>Ctrl+N</code></td></tr><tr><td>Itálico</td><td><code>Ctrl+I</code></td></tr><tr><td>Sublinhado</td><td><code>Ctrl+S</code></td></tr></tbody></table><p>Cada clique <b>inverte</b> o estado. Palavra em negrito e itálico que deve ficar <b>só sublinhada</b>: clique em Negrito (desliga), Itálico (desliga) e Sublinhado (liga).</p><div class=\"callout\"><code>Ctrl+S</code> no Word em português é sublinhado. Salvar é <code>Ctrl+B</code>.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "A palavra “concreto” está em negrito e itálico. Com ela selecionada, qual sequência a deixa somente sublinhada?",
+     "alternativas": [
+      "Clicar apenas em Sublinhado.",
+      "Clicar em Negrito, em Itálico e em Sublinhado.",
+      "Clicar em Sublinhado duas vezes.",
+      "Clicar em Sublinhado e depois em Itálico."
+     ],
+     "correta": 1,
+     "explicacao": "São botões de alternância: Negrito e Itálico, que estavam ligados, desligam com um clique; Sublinhado liga. Clicar só em Sublinhado deixaria os três ativos. Dois cliques em Sublinhado voltam ao estado inicial. Sublinhado e Itálico juntos deixariam o negrito ligado e o itálico desligado: a palavra ficaria em negrito e sublinhada."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra",
+     "html": "<ul><li><b>Contagem de células</b>: some a linha criada pelo <code>TAB</code> na última célula; não conte o <code>Enter</code>.</li><li>Tabela irregular: a linha nova copia a <b>última</b> linha.</li><li><b>Marcas ¶</b>: a resposta costuma ser “1” ou “nenhum”, porque o efeito foi feito com espaços ou tabulações.</li><li><b>Sobrescrito</b> numa seleção com palavras de formatos diferentes vale para <b>todas</b>.</li><li>Alternativas em escada (10, 9, 8, 7, 6): refaça a conta célula por célula.</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "i02-l2",
+   "titulo": "Guias, quebras, cabeçalho e impressão",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Legenda: Inserir ou Referências?",
+     "html": "<p>A pergunta clássica: “a guia e o grupo, correta e respectivamente”. Erra quem acha que tudo que se “insere” está em Inserir.</p><table><thead><tr><th>Guia</th><th>Recursos</th></tr></thead><tbody><tr><td>Inserir</td><td>tabela, imagem, formas, SmartArt, gráfico, hiperlink, cabeçalho, número de página, caixa de texto, WordArt, símbolo, equação</td></tr><tr><td>Referências</td><td>sumário, nota de rodapé, <b>legendas</b>, <b>índice</b>, citações</td></tr><tr><td>Layout</td><td>margens, orientação, colunas, quebras</td></tr><tr><td>Revisão</td><td>ortografia, contar palavras, comentários, controlar alterações</td></tr></tbody></table>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Para criar um índice remissivo ao final do memorial, depois de marcar as entradas, usa-se o botão Inserir Índice, que fica, correta e respectivamente, na guia e no grupo:",
+     "alternativas": [
+      "Inserir e Texto.",
+      "Referências e Legendas.",
+      "Referências e Índice.",
+      "Inserir e Links.",
+      "Layout e Configurar Página."
+     ],
+     "correta": 2,
+     "explicacao": "Na guia Referências, o grupo Índice reúne Marcar Entrada e Inserir Índice. O grupo Legendas, na mesma guia, tem Inserir Legenda, Inserir Índice de Ilustrações e Referência Cruzada; é o distrator mais perigoso. A guia Inserir não tem índice remissivo."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Três quebras, três efeitos",
+     "html": "<svg viewBox=\"0 0 320 120\"><rect x=\"10\" y=\"10\" width=\"90\" height=\"100\" fill=\"none\" stroke=\"currentColor\"/><line x1=\"20\" y1=\"30\" x2=\"90\" y2=\"30\" stroke=\"currentColor\"/><line x1=\"20\" y1=\"45\" x2=\"70\" y2=\"45\" stroke=\"currentColor\"/><text x=\"55\" y=\"75\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Página</text><text x=\"55\" y=\"90\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">salta p/ a</text><text x=\"55\" y=\"104\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">próxima</text><rect x=\"115\" y=\"10\" width=\"90\" height=\"100\" fill=\"none\" stroke=\"currentColor\"/><line x1=\"160\" y1=\"15\" x2=\"160\" y2=\"105\" stroke=\"currentColor\" stroke-dasharray=\"3 3\"/><line x1=\"122\" y1=\"30\" x2=\"153\" y2=\"30\" stroke=\"currentColor\"/><line x1=\"167\" y1=\"30\" x2=\"198\" y2=\"30\" stroke=\"currentColor\"/><text x=\"160\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Coluna</text><rect x=\"220\" y=\"10\" width=\"90\" height=\"100\" fill=\"none\" stroke=\"currentColor\"/><line x1=\"228\" y1=\"30\" x2=\"302\" y2=\"30\" stroke=\"currentColor\"/><line x1=\"220\" y1=\"55\" x2=\"310\" y2=\"55\" stroke=\"currentColor\" stroke-dasharray=\"5 3\"/><line x1=\"265\" y1=\"62\" x2=\"265\" y2=\"105\" stroke=\"currentColor\"/><text x=\"265\" y=\"48\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Seção</text><text x=\"265\" y=\"76\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\">contínua</text></svg><ul><li><b>Página</b> <code>Ctrl+Enter</code>: o texto segue na próxima página.</li><li><b>Coluna</b> <code>Ctrl+Shift+Enter</code>: o texto pula para a próxima coluna.</li><li><b>Seção</b> (Próxima Página, Contínua, Página Par, Página Ímpar): divide o documento em partes com margens, orientação, colunas ou cabeçalho próprios.</li></ul><p>Botão Quebras: guia Layout, grupo Configurar Página.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Num memorial em uma coluna, você quer que só a lista de materiais, no meio da mesma página, fique em duas colunas. Que quebra usar antes e depois da lista?",
+     "alternativas": [
+      "Quebra de página.",
+      "Quebra de coluna.",
+      "Quebra de seção contínua.",
+      "Quebra de seção próxima página."
+     ],
+     "correta": 2,
+     "explicacao": "Número de colunas é configuração de seção. A quebra de seção contínua cria a nova seção sem mudar de página. Próxima página também cria seção, mas joga a lista para outra folha. Quebra de coluna só empurra o texto para a próxima coluna, e quebra de página só muda de folha."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Cabeçalho, rodapé e caixa de texto",
+     "html": "<svg viewBox=\"0 0 320 170\"><rect x=\"90\" y=\"5\" width=\"140\" height=\"160\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"90\" y1=\"35\" x2=\"230\" y2=\"35\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><line x1=\"90\" y1=\"135\" x2=\"230\" y2=\"135\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"160\" y=\"24\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Cabeçalho</text><text x=\"160\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Rodapé</text><line x1=\"105\" y1=\"55\" x2=\"215\" y2=\"55\" stroke=\"currentColor\"/><line x1=\"105\" y1=\"70\" x2=\"215\" y2=\"70\" stroke=\"currentColor\"/><line x1=\"105\" y1=\"85\" x2=\"215\" y2=\"85\" stroke=\"currentColor\"/><line x1=\"105\" y1=\"100\" x2=\"190\" y2=\"100\" stroke=\"currentColor\"/><text x=\"10\" y=\"40\" font-size=\"11\" fill=\"currentColor\">margem</text><text x=\"10\" y=\"54\" font-size=\"11\" fill=\"currentColor\">superior</text><text x=\"240\" y=\"90\" font-size=\"11\" fill=\"currentColor\">corpo do</text><text x=\"240\" y=\"104\" font-size=\"11\" fill=\"currentColor\">texto</text></svg><ul><li>Texto <b>acima da margem superior</b> e repetido em cada página: cabeçalho.</li><li>Opções: Primeira Página Diferente; Pares e Ímpares Diferentes; Vincular ao Anterior (entre seções).</li><li>Apagar uma <b>caixa de texto</b> faz o texto em volta voltar a ocupar a largura toda.</li></ul>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um parágrafo recebeu a opção “Todas as Bordas”. Ao pressionar Enter no fim dele e digitar mais linhas, o que se vê?",
+     "alternativas": [
+      "Só o primeiro parágrafo fica com borda.",
+      "Os parágrafos ficam dentro da borda, separados por linhas divisórias.",
+      "Os parágrafos ficam numa caixa única, sem divisórias.",
+      "A borda passa para o rodapé."
+     ],
+     "correta": 1,
+     "explicacao": "O parágrafo novo herda a formatação, inclusive a borda. “Todas as Bordas” inclui as bordas internas, que aparecem como divisórias entre os parágrafos. “Bordas Externas” daria uma caixa só, sem divisórias, e é o distrator que a banca usa."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Imprimir e salvar",
+     "html": "<p><code>Ctrl+P</code> abre Imprimir. No campo Páginas, vírgula separa e hífen faz intervalo:</p><div class=\"formula\">1,3,5-8 → 1, 3, 5, 6, 7, 8 = 6 páginas</div><table><thead><tr><th>Extensão</th><th>Arquivo</th></tr></thead><tbody><tr><td><code>.docx</code></td><td>documento padrão</td></tr><tr><td><code>.dotx</code></td><td>modelo</td></tr><tr><td><code>.docm</code></td><td>com macros</td></tr><tr><td><code>.doc</code></td><td>Word 97-2003</td></tr></tbody></table><p>Também salva em <code>.pdf</code>, <code>.rtf</code>, <code>.odt</code> e <code>.txt</code>. <code>F12</code> = Salvar Como.</p>"
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar",
+     "html": "<ul><li><code>Ctrl+N</code> negrito, <code>Ctrl+I</code> itálico, <code>Ctrl+S</code> sublinhado, <code>Ctrl+B</code> salvar.</li><li><code>Ctrl+Q/E/G/J</code>: esquerda, centro, direita, justificado.</li><li><code>Ctrl+Enter</code> página; <code>Ctrl+Shift+Enter</code> coluna.</li><li><code>Shift+F3</code> maiúsculas; <code>F7</code> ortografia; <code>F12</code> salvar como; <code>Ctrl+K</code> hiperlink.</li><li>Legenda e índice: <b>Referências</b>. Colunas e quebras: <b>Layout</b>. Marca d'água: <b>Design</b>. Mala direta: <b>Correspondências</b>.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "i02-f1",
+   "frente": "TAB na última célula de uma tabela faz o quê?",
+   "verso": "Cria uma linha nova, com a mesma estrutura (número de células) da última linha."
+  },
+  {
+   "id": "i02-f2",
+   "frente": "Enter dentro de uma célula cria célula nova?",
+   "verso": "Não. Cria um parágrafo novo dentro da mesma célula."
+  },
+  {
+   "id": "i02-f3",
+   "frente": "Tabela 2 × 3, cursor na célula 1, 6 TABs: quantas células?",
+   "verso": "9. Cinco TABs chegam à última célula; o sexto cria uma linha de 3 células."
+  },
+  {
+   "id": "i02-f4",
+   "frente": "Marcas de formatação: o que significam ¶, · e →?",
+   "verso": "¶ fim de parágrafo; · espaço; → tabulação."
+  },
+  {
+   "id": "i02-f5",
+   "frente": "Atalho para mostrar/ocultar marcas de formatação?",
+   "verso": "<code>Ctrl+Shift+8</code> (o <code>Ctrl+*</code>), botão ¶ Mostrar Tudo, guia Página Inicial, grupo Parágrafo."
+  },
+  {
+   "id": "i02-f6",
+   "frente": "Negrito, itálico e sublinhado no Word em português?",
+   "verso": "<code>Ctrl+N</code>, <code>Ctrl+I</code> e <code>Ctrl+S</code>."
+  },
+  {
+   "id": "i02-f7",
+   "frente": "Salvar e Salvar Como no Word em português?",
+   "verso": "Salvar: <code>Ctrl+B</code>. Salvar Como: <code>F12</code>."
+  },
+  {
+   "id": "i02-f8",
+   "frente": "Atalhos de alinhamento (esquerda, centro, direita, justificado)?",
+   "verso": "<code>Ctrl+Q</code>, <code>Ctrl+E</code>, <code>Ctrl+G</code>, <code>Ctrl+J</code>."
+  },
+  {
+   "id": "i02-f9",
+   "frente": "Shift+F3 faz o quê?",
+   "verso": "Alterna o texto selecionado entre maiúsculas, minúsculas e iniciais maiúsculas."
+  },
+  {
+   "id": "i02-f10",
+   "frente": "F7 no Word?",
+   "verso": "Verifica ortografia e gramática."
+  },
+  {
+   "id": "i02-f11",
+   "frente": "Quebra de página e quebra de coluna: atalhos?",
+   "verso": "Página: <code>Ctrl+Enter</code>. Coluna: <code>Ctrl+Shift+Enter</code>."
+  },
+  {
+   "id": "i02-f12",
+   "frente": "Onde fica o botão Quebras no Word 2016?",
+   "verso": "Guia Layout, grupo Configurar Página."
+  },
+  {
+   "id": "i02-f13",
+   "frente": "Quebra de seção contínua serve para quê?",
+   "verso": "Começar nova seção na mesma página, por exemplo para mudar o número de colunas só de um trecho."
+  },
+  {
+   "id": "i02-f14",
+   "frente": "Guia e grupo de Inserir Legenda?",
+   "verso": "Guia Referências, grupo Legendas (com Inserir Índice de Ilustrações e Referência Cruzada)."
+  },
+  {
+   "id": "i02-f15",
+   "frente": "Guia e grupo de Inserir Índice (remissivo)?",
+   "verso": "Guia Referências, grupo Índice (com Marcar Entrada)."
+  },
+  {
+   "id": "i02-f16",
+   "frente": "Em que guia ficam cabeçalho, rodapé e número de página?",
+   "verso": "Inserir, grupo Cabeçalho e Rodapé."
+  },
+  {
+   "id": "i02-f17",
+   "frente": "Em que guia ficam ortografia, contar palavras e controlar alterações?",
+   "verso": "Revisão."
+  },
+  {
+   "id": "i02-f18",
+   "frente": "Mala direta fica em qual guia?",
+   "verso": "Correspondências."
+  },
+  {
+   "id": "i02-f19",
+   "frente": "Campo Páginas “1,3,5-8” imprime quais páginas?",
+   "verso": "1, 3, 5, 6, 7 e 8: seis páginas."
+  },
+  {
+   "id": "i02-f20",
+   "frente": "Diferença entre .docx, .dotx e .docm?",
+   "verso": ".docx documento; .dotx modelo; .docm documento com macros."
+  },
+  {
+   "id": "i02-f21",
+   "frente": "Localizar e Substituir no Word em português: atalhos?",
+   "verso": "Localizar: <code>Ctrl+L</code>. Substituir: <code>Ctrl+U</code>. (Ctrl+F e Ctrl+H são os do Word em inglês.)"
+  },
+  {
+   "id": "i02-f22",
+   "frente": "Selecionar tudo no Word em português?",
+   "verso": "<code>Ctrl+T</code>."
+  },
+  {
+   "id": "i02-f23",
+   "frente": "Pincel de Formatação: um clique ou dois cliques?",
+   "verso": "Um clique: aplica a formatação copiada a um único trecho. Dois cliques: o pincel fica ativo para vários trechos, até pressionar Esc. Fica em Página Inicial, grupo Área de Transferência."
+  },
+  {
+   "id": "i02-f24",
+   "frente": "Como fazer a linha de títulos de uma tabela longa se repetir em cada página?",
+   "verso": "Selecionar a 1ª linha e usar Repetir Linhas de Cabeçalho (Ferramentas de Tabela > Layout, grupo Dados)."
+  },
+  {
+   "id": "i02-f25",
+   "frente": "Onde fica Converter Texto em Tabela?",
+   "verso": "Guia Inserir, botão Tabela, opção Converter Texto em Tabela (o texto precisa estar separado por tabulações, vírgulas ou outro separador)."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "i02-q1",
+   "sub": "tabelas: TAB e Enter",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-Word 2016, em sua configuração padrão, um engenheiro tem uma tabela de 3 linhas por 2 colunas, com o cursor na primeira célula. Ele pressiona TAB 7 vezes e, em seguida, Enter 3 vezes. Ao final, a tabela terá quantas células?",
+   "alternativas": [
+    "11",
+    "10",
+    "8",
+    "7",
+    "6"
+   ],
+   "correta": 2,
+   "explicacao": "1) A tabela começa com 3 × 2 = 6 células e o cursor na célula 1.<br>2) Cada TAB anda uma célula: os 5 primeiros TABs levam o cursor da célula 1 até a célula 6, a última.<br>3) O 6º TAB, pressionado na última célula, cria uma linha nova com a mesma estrutura da última linha (2 células): a tabela passa a 8 células e o cursor vai para a célula 7.<br>4) O 7º TAB apenas leva o cursor à célula 8; nenhuma linha nova é criada, porque o cursor estava na célula 7, que não é a última.<br>5) Enter dentro de uma célula cria um parágrafo novo na mesma célula, sem criar célula.<br>Total: 8 células. Quem conta cada Enter como célula nova chega a 11; quem acha que o 7º TAB criou outra linha chega a 10; quem pensa que o TAB na última célula cria uma única célula chega a 7; quem esquece a linha criada pelo TAB fica com 6.",
+   "fonte": "Microsoft Support – Atalhos de teclado no Word (TAB em tabelas)"
+  },
+  {
+   "id": "i02-q2",
+   "sub": "tabelas: dividir células e TAB",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "No MS-Word 2016, em sua configuração padrão, há uma tabela de 2 linhas por 2 colunas. O usuário divide a célula da linha 2, coluna 2, em 1 linha e 3 colunas. Depois, com o cursor na primeira célula da tabela, pressiona TAB 6 vezes. Quantas células a tabela passa a ter?",
+   "alternativas": [
+    "12",
+    "10",
+    "8",
+    "7",
+    "6"
+   ],
+   "correta": 1,
+   "explicacao": "1) Antes da divisão: 2 × 2 = 4 células.<br>2) A célula da linha 2, coluna 2, vira 3 células: a linha 2 passa a ter 1 + 3 = 4 células, e a tabela fica com 2 + 4 = 6 células.<br>3) Do cursor na célula 1, os 5 primeiros TABs percorrem as células 2, 3, 4, 5 e 6 (a última).<br>4) O 6º TAB, na última célula, cria uma linha nova copiando a estrutura da <b>última</b> linha, que agora tem 4 células. Total: 6 + 4 = 10.<br>Erros que levam aos distratores: copiar a estrutura da primeira linha (2 células) dá 8; esquecer a divisão (4 células) e somar uma linha nova de 2 dá 6; achar que o TAB na última célula cria uma única célula dá 6 + 1 = 7; somar duas linhas novas por engano (6 + 4 + 2) dá 12. A pegadinha é a tabela irregular: a linha criada pelo TAB imita a última linha, não a primeira.",
+   "fonte": "Microsoft Support – Atalhos de teclado no Word (TAB em tabelas)"
+  },
+  {
+   "id": "i02-q3",
+   "sub": "marcas de formatação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-Word 2016, com as marcas de formatação exibidas, uma linha do memorial aparece assim: Laje, duas setas, Viga, um ponto no meio da linha, Pilar e o símbolo ¶ ao final. Sobre esse trecho, é correto afirmar que há",
+   "alternativas": [
+    "dois espaços, uma tabulação e um único parágrafo.",
+    "duas tabulações, um espaço e dois parágrafos.",
+    "duas quebras de linha, um espaço e um parágrafo.",
+    "duas tabulações, um espaço e um único parágrafo.",
+    "duas tabulações, nenhum espaço e três parágrafos."
+   ],
+   "correta": 3,
+   "explicacao": "Com o botão Mostrar Tudo (¶), da guia Página Inicial, grupo Parágrafo, o Word exibe caracteres que não são impressos:<br>• seta (→) = uma tabulação;<br>• ponto no meio da linha (·) = um espaço;<br>• ¶ = fim de parágrafo.<br>Na linha descrita há duas setas (duas tabulações), um ponto (um espaço) e um único ¶, ou seja, um só parágrafo. Quem troca os símbolos de espaço e tabulação marca a opção com dois espaços e uma tabulação. Quem conta cada palavra ou cada bloco separado como parágrafo marca dois ou três parágrafos; mas só existe parágrafo novo onde há a marca ¶. A quebra de linha manual (Shift+Enter) tem outro símbolo, uma seta curvada para a esquerda, que não aparece no trecho.",
+   "fonte": "Microsoft Support – Mostrar ou ocultar marcas de formatação no Word"
+  },
+  {
+   "id": "i02-q4",
+   "sub": "botões de alternância",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "No MS-Word 2016, em sua configuração padrão, num parágrafo apenas a palavra “aço” está em negrito. O usuário seleciona o parágrafo inteiro e clica uma única vez no botão Negrito. Qual é o resultado?",
+   "alternativas": [
+    "Só “aço” perde o negrito; o resto fica igual.",
+    "Todo o parágrafo fica sem negrito.",
+    "Nada muda, pois a seleção tem formatos mistos.",
+    "O negrito se inverte palavra por palavra.",
+    "O parágrafo inteiro fica em negrito."
+   ],
+   "correta": 4,
+   "explicacao": "Negrito, Itálico e Sublinhado são botões de alternância, mas a decisão é tomada para a seleção inteira, não palavra por palavra. Com seleção mista, o botão Negrito aparece desligado; como a seleção não está toda em negrito (só “aço” está), o primeiro clique aplica negrito a tudo; um segundo clique tiraria o negrito de tudo.<br>Erros que levam aos distratores:<br>• imaginar que o clique inverte cada palavra separadamente (“aço” perde e as outras ganham);<br>• supor que o botão só age sobre o que já estava formatado (“aço” perde o negrito);<br>• achar que formatos mistos bloqueiam o comando.<br>É o mesmo comportamento que a VUNESP cobrou com Sobrescrito: aplicado a uma seleção com formatos diferentes, o comando passa a valer para toda a seleção.",
+   "fonte": "Microsoft Support – Aplicar negrito, itálico ou sublinhado no Word"
+  },
+  {
+   "id": "i02-q5",
+   "sub": "limpar formatação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-Word 2016, a palavra “fck” está em negrito. O usuário a seleciona, clica em Sublinhado e, em seguida, em Limpar Toda a Formatação, da guia Página Inicial. Como a palavra fica?",
+   "alternativas": [
+    "Em negrito, sem sublinhado.",
+    "Sublinhada, sem negrito.",
+    "Em negrito e sublinhada.",
+    "Sem negrito e sem sublinhado.",
+    "Em itálico, no lugar do negrito."
+   ],
+   "correta": 3,
+   "explicacao": "1) Depois do clique em Sublinhado, a palavra está em negrito e sublinhada (o botão liga o sublinhado sem desligar o negrito).<br>2) Limpar Toda a Formatação, no grupo Fonte da guia Página Inicial, remove toda a formatação aplicada à seleção e devolve o texto ao estilo padrão (Normal).<br>3) Logo, saem o negrito e o sublinhado.<br>Quem acha que o comando desfaz só a última ação marca “em negrito, sem sublinhado” — isso seria o Desfazer (Ctrl+Z), não o Limpar Toda a Formatação. Quem acha que o comando remove só a formatação antiga marca “sublinhada, sem negrito”. Quem esquece o segundo clique marca negrito e sublinhado. Pegadinha da VUNESP: Limpar Toda a Formatação apaga também o formato que acabou de ser aplicado.",
+   "fonte": "Microsoft Support – Limpar a formatação no Word"
+  },
+  {
+   "id": "i02-q6",
+   "sub": "guia e grupo: notas de rodapé",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Usando o MS-Word 2016, em sua configuração padrão, um engenheiro quer inserir no laudo uma nota de rodapé com a fonte de um dado. O botão Inserir Nota de Rodapé fica, correta e respectivamente, na guia e no grupo:",
+   "alternativas": [
+    "Inserir; Notas de Rodapé.",
+    "Referências; Notas de Rodapé.",
+    "Inserir; Cabeçalho e Rodapé.",
+    "Referências; Legendas.",
+    "Layout; Configurar Página."
+   ],
+   "correta": 1,
+   "explicacao": "No Word 2016, tudo o que é referência acadêmica fica na guia <b>Referências</b>: Sumário, Notas de Rodapé, Citações e Bibliografia, Legendas e Índice. O botão Inserir Nota de Rodapé está no grupo <b>Notas de Rodapé</b>, ao lado de Inserir Nota de Fim.<br>Por que os distratores atraem:<br>• “Inserir; Notas de Rodapé” combina o grupo certo com a guia errada, só porque o nome do botão começa com “Inserir”;<br>• “Inserir; Cabeçalho e Rodapé” confunde nota de rodapé (texto numerado ligado a um ponto do texto) com rodapé de página (área que se repete em todas as páginas);<br>• “Referências; Legendas” acerta a guia e erra o grupo;<br>• Layout trata de margens, orientação, colunas e quebras.<br>É o molde “guia certa com grupo errado” cobrado pela VUNESP.",
+   "fonte": "Microsoft Support – Inserir notas de rodapé e notas de fim no Word"
+  },
+  {
+   "id": "i02-q7",
+   "sub": "em qual guia fica cada recurso",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-Word 2016, em sua configuração padrão, assinale a alternativa que associa corretamente o recurso à guia da faixa de opções em que ele se encontra.",
+   "alternativas": [
+    "Marca d'Água – guia Layout.",
+    "Colunas – guia Design.",
+    "Sumário – guia Inserir.",
+    "Contar Palavras – guia Exibir.",
+    "Caixa de Texto – guia Inserir."
+   ],
+   "correta": 4,
+   "explicacao": "Caixa de Texto fica na guia <b>Inserir</b>, grupo Texto (junto de WordArt, Letra Capitular e Data e Hora). Os demais pares estão trocados:<br>• Marca d'Água está na guia <b>Design</b> (no Word 2010 ficava em Layout da Página; quem estudou versão antiga erra aqui);<br>• Colunas está na guia <b>Layout</b>, grupo Configurar Página, com Margens, Orientação, Tamanho e Quebras;<br>• Contar Palavras está na guia <b>Revisão</b>, junto de Ortografia e Gramática; a contagem também aparece na barra de status;<br>• Sumário está na guia <b>Referências</b>, e não em Inserir.<br>Dica de memória: Inserir = coisas que entram no texto (tabela, imagem, forma, caixa de texto, símbolo); Design = aparência da página inteira; Layout = papel e colunas; Referências = sumário, notas, legendas, índice; Revisão = conferir o texto.",
+   "fonte": "Interface do Word 2016 em português (faixa de opções)"
+  },
+  {
+   "id": "i02-q8",
+   "sub": "quebra de seção",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-Word 2016, um memorial em retrato tem, no meio, um anexo de uma página com planta que deve ficar em paisagem, sem alterar as demais páginas. O recurso a inserir antes e depois do anexo é a quebra",
+   "alternativas": [
+    "de página, com Ctrl+Enter.",
+    "de coluna.",
+    "de disposição do texto.",
+    "de seção Próxima Página.",
+    "de linha, com Shift+Enter."
+   ],
+   "correta": 3,
+   "explicacao": "Orientação, margens, colunas e cabeçalho valem para uma <b>seção</b> inteira. Sem seções, mudar a orientação muda o documento todo. Por isso:<br>1) insira uma quebra de seção Próxima Página antes do anexo e outra depois (guia Layout, grupo Configurar Página, botão Quebras);<br>2) com o cursor no anexo, escolha Orientação: Paisagem; só aquela seção muda.<br>Os distratores são quebras que não criam seção: a quebra de página (Ctrl+Enter) só leva o texto à página seguinte, e a orientação continua valendo para todas as páginas; a quebra de coluna leva o texto à próxima coluna; a quebra de disposição do texto separa o texto que contorna uma figura; Shift+Enter apenas inicia uma linha nova no mesmo parágrafo.",
+   "fonte": "Microsoft Support – Inserir uma quebra de seção; Alterar a orientação de uma página"
+  },
+  {
+   "id": "i02-q9",
+   "sub": "atalho de quebra de página",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No MS-Word 2016, em sua configuração padrão, um engenheiro quer que o capítulo seguinte do relatório comece no topo da próxima página, sem pressionar Enter várias vezes. O atalho que insere uma quebra de página é",
+   "alternativas": [
+    "Ctrl+Shift+Enter.",
+    "Ctrl+Enter.",
+    "Shift+Enter.",
+    "Alt+Enter.",
+    "Ctrl+Alt+Enter."
+   ],
+   "correta": 1,
+   "explicacao": "<b>Ctrl+Enter</b> insere uma quebra de página: o texto que vem depois do cursor passa para o topo da página seguinte, e continua lá mesmo que você acrescente ou apague linhas antes. Encher a página de Enter funciona só até a primeira edição, quando tudo se desloca.<br>Distratores vizinhos:<br>• Ctrl+Shift+Enter insere quebra de <b>coluna</b> (útil em texto com duas colunas);<br>• Shift+Enter insere quebra de <b>linha</b>, sem criar parágrafo novo;<br>• Alt+Enter e Ctrl+Alt+Enter não são atalhos de quebra de página.<br>O mesmo comando fica em Inserir > Páginas > Quebra de Página e em Layout > Quebras > Página.",
+   "fonte": "Microsoft Support – Atalhos de teclado no Word"
+  },
+  {
+   "id": "i02-q10",
+   "sub": "cabeçalho: Vincular ao Anterior",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "No MS-Word 2016, um documento tem duas seções. O usuário quer que o cabeçalho da seção 2 tenha outro texto, mas, ao editá-lo, o da seção 1 muda junto. Para separá-los, deve, no cabeçalho da seção 2,",
+   "alternativas": [
+    "desmarcar a opção Vincular ao Anterior.",
+    "marcar Primeira Página Diferente.",
+    "marcar Páginas Pares e Ímpares Diferentes.",
+    "trocar a quebra de seção por uma de página.",
+    "inserir uma caixa de texto sobre o cabeçalho."
+   ],
+   "correta": 0,
+   "explicacao": "Quando se cria uma seção nova, o cabeçalho dela nasce <b>vinculado ao anterior</b>: o Word mostra uma etiqueta indicando que o cabeçalho é igual ao da seção anterior, e qualquer edição vale para as duas seções. O caminho é:<br>1) dar dois cliques no cabeçalho da seção 2;<br>2) em Ferramentas de Cabeçalho e Rodapé, guia Design, grupo Navegação, desligar <b>Vincular ao Anterior</b>;<br>3) digitar o novo texto; a seção 1 fica intacta.<br>Distratores: Primeira Página Diferente só trata a primeira página da seção (capa sem número, por exemplo); Páginas Pares e Ímpares Diferentes separa páginas pares de ímpares, não seções; trocar a quebra de seção por quebra de página elimina a seção 2, e o cabeçalho volta a ser único; caixa de texto por cima é gambiarra que não separa os cabeçalhos.",
+   "fonte": "Microsoft Support – Cabeçalhos e rodapés diferentes em seções diferentes"
+  },
+  {
+   "id": "i02-q11",
+   "sub": "impressão: intervalo de páginas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-Word 2016, na tela Imprimir (Ctrl+P), o usuário digita 2,4,6-9 no campo Páginas de um documento de 12 páginas. Quantas páginas serão impressas em cada cópia?",
+   "alternativas": [
+    "4",
+    "5",
+    "6",
+    "7",
+    "9"
+   ],
+   "correta": 2,
+   "explicacao": "No campo Páginas, a <b>vírgula separa</b> páginas avulsas e o <b>hífen indica intervalo</b>, incluindo as duas pontas.<br>1) “2” = página 2.<br>2) “4” = página 4.<br>3) “6-9” = páginas 6, 7, 8 e 9 (4 páginas).<br>Total: 1 + 1 + 4 = 6 páginas.<br>Erros que geram os distratores: ler “6-9” como só as páginas 6 e 9 dá 4; contar 9 − 6 = 3 páginas no intervalo, esquecendo uma das pontas, dá 5; incluir a página 5 por achar que o intervalo começa depois do 4 dá 7; somar todos os números da lista como se fossem páginas de 1 a 9 dá 9.",
+   "fonte": "Microsoft Support – Imprimir páginas específicas no Word"
+  },
+  {
+   "id": "i02-q12",
+   "sub": "extensões de arquivo",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No MS-Word 2016, o engenheiro quer salvar o memorial padrão da prefeitura como modelo, para criar novos documentos a partir dele, sem macros. A extensão do arquivo será",
+   "alternativas": [
+    ".docx",
+    ".docm",
+    ".odt",
+    ".rtf",
+    ".dotx"
+   ],
+   "correta": 4,
+   "explicacao": "No Word 2016, o tipo Modelo do Word gera a extensão <b>.dotx</b> (o “t” vem de template, modelo). Ao abrir um .dotx com dois cliques, o Word cria um documento novo baseado nele, e o modelo original fica intacto.<br>Os outros formatos:<br>• .docx é o documento comum, padrão do Word 2007 em diante;<br>• .docm é o documento habilitado para macros (o “m” indica macro);<br>• .rtf é o Rich Text Format, formato de troca entre editores;<br>• .odt é o formato de texto do OpenDocument (LibreOffice), que o Word também salva.<br>Mnemônico: doc + x = documento; do + t + x = modelo; terminação “m” = tem macro.",
+   "fonte": "Microsoft Support – Formatos de arquivo com suporte no Word"
+  },
+  {
+   "id": "i02-q13",
+   "sub": "recuos de parágrafo",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-Word 2016, nas referências bibliográficas de um laudo, a primeira linha de cada parágrafo começa na margem e as demais linhas ficam mais à direita. Esse efeito é obtido com o recuo especial",
+   "alternativas": [
+    "deslocado (deslocamento).",
+    "à direita.",
+    "de primeira linha.",
+    "espelhado.",
+    "de espaçamento antes."
+   ],
+   "correta": 0,
+   "explicacao": "No Word, o recuo especial tem dois tipos (Página Inicial ou Layout, grupo Parágrafo, caixa Parágrafo, campo Especial):<br>• <b>Primeira linha</b>: só a primeira linha entra para a direita; é o recuo de início de parágrafo de redação;<br>• <b>Deslocamento</b> (recuo deslocado): a primeira linha fica na margem e as outras entram para a direita, como nas listas de referências.<br>O enunciado descreve exatamente o segundo caso. Quem inverte os conceitos marca primeira linha. Recuo à direita afasta o texto da margem direita em todas as linhas. Recuo espelhado é opção para impressão frente e verso (interno e externo), não altera só a primeira linha. Espaçamento antes é distância vertical entre parágrafos, não recuo horizontal.",
+   "fonte": "Microsoft Support – Ajustar recuos e espaçamento no Word"
+  },
+  {
+   "id": "i02-q14",
+   "sub": "listas numeradas e de vários níveis",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-Word 2016, numa lista numerada 1, 2, 3, o usuário põe o cursor no início do texto do item 3 e pressiona TAB. O que acontece, na configuração padrão?",
+   "alternativas": [
+    "O item 3 é apagado e a lista termina no 2.",
+    "Inserem-se espaços e o item segue numerado 3.",
+    "O item vira 4, pois a lista é renumerada.",
+    "A numeração da lista inteira é removida.",
+    "O item desce para o nível seguinte da lista."
+   ],
+   "correta": 4,
+   "explicacao": "Em uma lista com marcadores ou numeração, TAB no início do item <b>rebaixa o nível</b>: o item ganha recuo maior e passa a usar a numeração do segundo nível (por exemplo, “a.” em vez de “3.”). <b>Shift+TAB</b> faz o caminho inverso, promovendo o item de volta ao nível de cima. É assim que se monta uma lista de vários níveis sem abrir menu.<br>Erros dos distratores:<br>• pensar que TAB, como em texto comum, só insere espaço de tabulação e mantém o número;<br>• achar que a lista pula para 4 ou é renumerada inteira;<br>• confundir com apagar o número: quem remove a numeração é pressionar Backspace no início do item ou Enter num item vazio, que encerra a lista.",
+   "fonte": "Microsoft Support – Alterar o nível de uma lista no Word"
+  },
+  {
+   "id": "i02-q15",
+   "sub": "colunas",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "No MS-Word 2016, num texto em uma coluna, o usuário seleciona só três parágrafos do meio de uma página e aplica Layout > Colunas > Dois. Com as marcas de formatação exibidas, o que o Word inseriu automaticamente?",
+   "alternativas": [
+    "Quebras de página antes e depois do trecho.",
+    "Quebras de seção contínuas antes e depois do trecho.",
+    "Quebras de coluna entre cada parágrafo.",
+    "Quebras de seção Próxima Página antes e depois.",
+    "Nenhuma quebra; apenas tabulações nos parágrafos."
+   ],
+   "correta": 1,
+   "explicacao": "O número de colunas é uma propriedade da <b>seção</b>. Para que só o trecho selecionado fique em duas colunas, o Word cria uma seção própria para ele, inserindo automaticamente uma <b>quebra de seção (contínua)</b> antes e outra depois. Como as quebras são contínuas, o trecho continua na mesma página, entre os parágrafos de uma coluna.<br>Por que os distratores erram:<br>• quebra de página e quebra de seção Próxima Página mandariam o trecho para outra página, o que não acontece;<br>• quebra de coluna é manual (Ctrl+Shift+Enter) e não é inserida ao aplicar colunas;<br>• tabulações não criam colunas de jornal.<br>Com as marcas ativas, aparece a linha pontilhada “Quebra de seção (contínua)” nos dois pontos.",
+   "fonte": "Microsoft Support – Adicionar colunas a um documento no Word"
+  },
+  {
+   "id": "i02-q16",
+   "sub": "sumário automático e estilos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-Word 2016, o engenheiro formatou os títulos do relatório só com negrito e fonte 14 e usou Referências > Sumário > Sumário Automático. O Word avisou que nenhuma entrada foi encontrada. Para o sumário funcionar, ele deve",
+   "alternativas": [
+    "aplicar aos títulos os estilos Título 1 e Título 2.",
+    "inserir uma legenda em cada título.",
+    "marcar cada título com Marcar Entrada do Índice.",
+    "inserir uma quebra de seção antes de cada título.",
+    "sublinhar os títulos e atualizar o sumário."
+   ],
+   "correta": 0,
+   "explicacao": "O sumário automático é montado a partir dos <b>estilos de título</b> (Título 1, Título 2, Título 3…), aplicados pela galeria Estilos da guia Página Inicial. Negrito e tamanho de fonte só mudam a aparência; o Word não sabe que aquilo é título. Depois de aplicar os estilos, basta inserir o sumário de novo ou usar Atualizar Sumário quando o texto mudar.<br>Distratores:<br>• legenda (Referências > Inserir Legenda) numera figuras e tabelas e alimenta o Índice de Ilustrações, não o sumário;<br>• Marcar Entrada é do <b>índice remissivo</b>, lista alfabética de termos no fim do documento;<br>• quebra de seção controla layout, não sumário;<br>• sublinhar é só mais uma formatação de fonte, com o mesmo problema do negrito.",
+   "fonte": "Microsoft Support – Inserir um sumário no Word"
+  },
+  {
+   "id": "i02-q17",
+   "sub": "atalhos do Word em português",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-Word 2016, em português e em sua configuração padrão, assinale a alternativa que associa corretamente o atalho de teclado à sua função.",
+   "alternativas": [
+    "F7 – Salvar Como.",
+    "Ctrl+B – Negrito.",
+    "F12 – Ortografia e Gramática.",
+    "Ctrl+K – Inserir hiperlink.",
+    "Ctrl+N – Novo documento."
+   ],
+   "correta": 3,
+   "explicacao": "<b>Ctrl+K</b> abre a caixa Inserir Hiperlink, a mesma de Inserir > Links > Hiperlink.<br>Os outros pares trocam funções vizinhas, e várias pegadinhas vêm do Word em inglês:<br>• F7 abre Ortografia e Gramática, e F12 abre Salvar Como (as duas opções inverteram as teclas);<br>• no Word em português, Ctrl+B é <b>Salvar</b> (B de “baixar” para o disco, para memorizar); Negrito é Ctrl+N;<br>• justamente por isso, Ctrl+N não é Novo documento no Word em português; Novo é Ctrl+O.<br>Quem vem do Word em inglês (Ctrl+B bold, Ctrl+N new) cai em duas alternativas de uma vez. Na prova, considere sempre o Word em português.",
+   "fonte": "Microsoft Support – Atalhos de teclado no Word"
+  },
+  {
+   "id": "i02-q18",
+   "sub": "mala direta (noções)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No MS-Word 2016, o setor de obras precisa enviar o mesmo ofício a 40 proprietários, mudando apenas nome e endereço, que estão numa planilha. O recurso indicado e a guia em que ele fica são, respectivamente,",
+   "alternativas": [
+    "Mala Direta; guia Correspondências.",
+    "Mala Direta; guia Revisão.",
+    "Controlar Alterações; guia Revisão.",
+    "Referência Cruzada; guia Referências.",
+    "Inserir Campo; guia Inserir."
+   ],
+   "correta": 0,
+   "explicacao": "A <b>Mala Direta</b> junta um documento principal (o ofício) com uma lista de destinatários (a planilha) e gera uma cópia personalizada para cada linha da lista. Tudo fica na guia <b>Correspondências</b>:<br>1) Iniciar Mala Direta (escolher Cartas);<br>2) Selecionar Destinatários (usar lista existente: a planilha);<br>3) Inserir Campo de Mesclagem (Nome, Endereço) no ofício;<br>4) Concluir e Mesclar (imprimir ou gerar documento novo).<br>Distratores: Revisão serve para conferir o texto (ortografia, comentários, controlar alterações), não para gerar cópias; Controlar Alterações registra o que cada revisor mudou; Referência Cruzada aponta para figura, tabela ou título do próprio documento; o comando Campo (Inserir > Texto > Partes Rápidas > Campo) insere campos como data e número de página, mas não percorre uma lista de destinatários.",
+   "fonte": "Microsoft Support – Usar a mala direta para enviar cartas em massa"
+  },
+  {
+   "id": "i02-q19",
+   "sub": "atalhos: localizar e substituir",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-Word 2016, em português e em sua configuração padrão, o engenheiro quer trocar, de uma só vez, todas as ocorrências de “fck” por “fck” em itálico no memorial. O atalho que abre a caixa com a guia Substituir é",
+   "alternativas": [
+    "Ctrl+L.",
+    "Ctrl+T.",
+    "Ctrl+U.",
+    "Ctrl+K.",
+    "Ctrl+B."
+   ],
+   "correta": 2,
+   "explicacao": "No Word em português, <b>Ctrl+U</b> abre Localizar e Substituir já na guia Substituir; lá se digita o termo, o novo texto e clica-se em Substituir Tudo.<br>Distratores, todos atalhos reais do Word em português:<br>• Ctrl+L abre Localizar (só procura, não troca);<br>• Ctrl+T seleciona o documento inteiro;<br>• Ctrl+K insere hiperlink;<br>• Ctrl+B salva o documento.<br>Quem estudou pelo Word em inglês procura Ctrl+H (replace) e Ctrl+F (find), que não estão entre as opções.",
+   "fonte": "Microsoft Support – Atalhos de teclado no Word (versão em português)"
+  },
+  {
+   "id": "i02-q20",
+   "sub": "pincel de formatação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No MS-Word 2016, o engenheiro quer copiar a formatação de um título já pronto para cinco títulos espalhados pelo relatório, sem voltar ao botão a cada título. Com o cursor no título formatado, ele deve",
+   "alternativas": [
+    "clicar uma vez no Pincel de Formatação; o pincel fica ativo até pressionar Esc.",
+    "copiar o título com Ctrl+C e colá-lo com Ctrl+V sobre cada título.",
+    "clicar em Limpar Toda a Formatação e depois em cada título.",
+    "dar dois cliques no Pincel de Formatação, aplicar nos títulos e pressionar Esc.",
+    "pressionar Ctrl+T e depois clicar em cada título."
+   ],
+   "correta": 3,
+   "explicacao": "O <b>Pincel de Formatação</b> fica na guia Página Inicial, grupo Área de Transferência, e copia só a aparência, não o texto.<br>• Um clique: o pincel vale para <b>um</b> trecho e se desliga sozinho.<br>• Dois cliques: o pincel fica ligado e pode ser aplicado a vários trechos; Esc (ou novo clique no botão) o desliga.<br>Distratores: com um clique o pincel não fica ativo até o Esc; Ctrl+C e Ctrl+V copiam o texto e substituiriam os títulos; Limpar Toda a Formatação apaga formatos; Ctrl+T seleciona o documento inteiro.",
+   "fonte": "Microsoft Support – Usar o Pincel de Formatação"
+  }
+ ]
+}

@@ -1,0 +1,1042 @@
+{
+ "id": "m08",
+ "materia": "mat",
+ "titulo": "Sistemas de equações",
+ "resumo": [
+  "<b>Sistema</b> = duas ou mais equações que valem ao mesmo tempo. Resolver é achar os valores que tornam <b>todas</b> verdadeiras. Duas incógnitas pedem duas informações do enunciado.",
+  "<b>Montagem</b>: dê nome às incógnitas e transforme cada frase com um total em uma equação. Molde mais repetido pela VUNESP, o dos <b>dois tipos</b>: <code>x + y = total de unidades</code> e <code>p₁x + p₂y = total de valor</code>.",
+  "<b>Substituição</b>: isole uma letra em uma equação (x = 50 − y), troque-a na outra, resolva e volte para achar a segunda letra.",
+  "<b>Adição</b>: deixe uma letra com o mesmo número nas duas linhas. Sinais opostos: some as linhas. Sinais iguais: subtraia. Ao multiplicar uma linha, multiplique <b>todos</b> os termos, inclusive o que vem depois do igual.",
+  "<b>Soma e diferença</b>: maior = (soma + diferença) ÷ 2; menor = (soma − diferença) ÷ 2. Armadilha da banca: fazer soma − diferença e esquecer de dividir por 2.",
+  "<b>Atalho da suposição</b> (dois tipos): finja que é tudo do tipo mais barato; (total real − total suposto) ÷ (diferença entre os valores unitários) = quantidade do tipo mais caro.",
+  "<b>Unidades</b>: antes de montar, ponha tudo na menor unidade. 1 min 30 s = 90 s = 1,5 min, nunca 1,30 min. Só volte para horas e minutos no fim.",
+  "<b>Acertos e erros</b>: se o erro tira pontos, ele entra com sinal de menos (<code>5a − 2e</code>). Pelo atalho, cada erro custa o que deixou de ganhar mais o que perdeu.",
+  "<b>Três incógnitas</b>: use as relações do enunciado (5 a mais, o dobro) para escrever tudo em função de uma letra; ou subtraia duas equações quase iguais para isolar uma letra de uma vez.",
+  "<b>Pergunta final</b>: a VUNESP quase nunca pede o x cru. Pede a diferença, a soma, o percentual de um sobre o outro ou um algarismo do resultado. Releia a última linha e teste os valores nas duas equações."
+ ],
+ "normas": [],
+ "licoes": [
+  {
+   "id": "m08-l1",
+   "titulo": "Dois tipos: unidades e valor",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Duas frases, duas equações",
+     "html": "<p>Um evento vendeu <b>50 ingressos</b>, meias a 10 reais e inteiras a 20 reais, e arrecadou <b>700 reais</b>. Quantos de cada?</p><p>Uma frase só não resolve. As duas juntas, sim: isso é um <b>sistema</b>.</p><table><thead><tr><th>frase do enunciado</th><th>equação</th></tr></thead><tbody><tr><td>50 ingressos ao todo</td><td>x + y = 50</td></tr><tr><td>arrecadou 700 reais</td><td>10x + 20y = 700</td></tr></tbody></table><p>x = meias; y = inteiras. Uma linha conta <b>unidades</b>, a outra conta <b>reais</b>. É o molde de sistema que a VUNESP mais repete.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Substituição, passo a passo",
+     "enunciado": "Um evento vendeu 50 ingressos, meias a 10 reais e inteiras a 20 reais, e arrecadou 700 reais. Quantos ingressos de cada tipo foram vendidos?",
+     "passos": [
+      "Dê nome às incógnitas: <b>x</b> = meias (10 reais) e <b>y</b> = inteiras (20 reais).",
+      "Equação das unidades: <code>x + y = 50</code>. Equação do dinheiro: <code>10x + 20y = 700</code>.",
+      "Simplifique a do dinheiro dividindo tudo por 10: <code>x + 2y = 70</code>. Números menores, mesma informação.",
+      "Isole o x na primeira: <code>x = 50 − y</code>. É só passar o y para o outro lado.",
+      "Substitua na outra: (50 − y) + 2y = 70 → 50 + y = 70 → <b>y = 20</b>.",
+      "Volte para o x: x = 50 − 20 = <b>30</b>."
+     ],
+     "resposta": "<b>30 meias e 20 inteiras.</b> Checagem nas duas frases: 30 + 20 = 50 ingressos; 30 × 10 + 20 × 20 = 300 + 400 = 700 reais."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma papelaria vendeu 20 itens, entre canetas de 3 reais e cadernos de 8 reais, por 100 reais no total. Com x = canetas e y = cadernos, qual é o sistema?",
+     "alternativas": [
+      "x + y = 100 e 3x + 8y = 20",
+      "x + y = 20 e 3x + 8y = 100",
+      "x + y = 20 e 8x + 3y = 100",
+      "x − y = 20 e 3x + 8y = 100"
+     ],
+     "correta": 1,
+     "explicacao": "Uma linha conta unidades: x + y = 20. A outra conta reais: 3x + 8y = 100, cada quantidade vezes o seu preço. Trocar 20 com 100 mistura itens com reais. Escrever 8x + 3y troca os preços de lugar. O sinal de menos não aparece: o enunciado dá o total, não a diferença. Resolvendo, são 12 canetas e 8 cadernos."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Atalho: finja que é tudo do mais barato",
+     "html": "<p>Dá para resolver sem letras. Suponha que os 50 ingressos fossem todos de R$ 10.</p><svg viewBox=\"0 0 320 92\"><text x=\"160\" y=\"16\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">arrecadado: 700</text><rect x=\"10\" y=\"26\" width=\"214\" height=\"30\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"224\" y=\"26\" width=\"86\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"117\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">50 × 10 = 500</text><text x=\"267\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">faltam 200</text><text x=\"160\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">200 ÷ 10 por troca = 20 trocas</text></svg><ul><li>Tudo barato: 50 × 10 = <b>500</b>.</li><li>Faltam: 700 − 500 = <b>200</b>.</li><li>Cada troca de um ingresso de 10 por um de 20 acrescenta <b>10</b>.</li><li>Trocas: 200 ÷ 10 = <b>20</b> ingressos de R$ 20.</li></ul><div class=\"callout\">A conta entrega a quantidade do tipo <b>mais caro</b>. O outro é o resto: 50 − 20 = 30.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Cédulas de dois valores, pelo atalho",
+     "enunciado": "Um caixa tem 30 cédulas, umas de 20 reais e outras de 50 reais, que somam 840 reais. Quantas cédulas de 20 reais há a mais do que cédulas de 50 reais?",
+     "passos": [
+      "Suponha que todas sejam de R$ 20: 30 × 20 = <b>600</b>.",
+      "Compare com o total real: 840 − 600 = <b>240</b> faltando.",
+      "Cada troca de uma cédula de 20 por uma de 50 acrescenta 50 − 20 = <b>30</b>.",
+      "Número de trocas: 240 ÷ 30 = <b>8</b>. São 8 cédulas de R$ 50.",
+      "O resto é de R$ 20: 30 − 8 = <b>22</b> cédulas.",
+      "Agora a pergunta: quantas de 20 a mais? 22 − 8 = <b>14</b>."
+     ],
+     "resposta": "<b>14 cédulas a mais.</b> Checagem: 22 × 20 + 8 × 50 = 440 + 400 = 840. O 8 e o 22 são valores do meio do caminho; a pergunta pedia a diferença."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma prova tem 20 questões: umas valem 2 pontos e as outras valem 5 pontos. O total é de 64 pontos. Quantas questões valem 5 pontos?",
+     "alternativas": [
+      "8",
+      "12",
+      "4",
+      "24"
+     ],
+     "correta": 0,
+     "explicacao": "Tudo de 2 pontos: 20 × 2 = 40. Faltam 64 − 40 = 24. Cada troca de uma questão de 2 por uma de 5 acrescenta 3. Então 24 ÷ 3 = 8 questões de 5 pontos. O 12 é a quantidade de questões de 2 pontos; o 4 é a diferença entre 12 e 8; o 24 é o que faltava, valor do meio da conta. Checagem: 12 × 2 + 8 × 5 = 24 + 40 = 64."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra: a última linha",
+     "html": "<p>No molde dos dois tipos, a banca raramente pergunta \"quantos de cada\". A última linha costuma pedir a <b>diferença entre as quantidades</b> ou outra conta feita com elas.</p><ul><li>As alternativas erradas são os valores do meio do caminho: o x, o y, o total.</li><li>Achou um número que já está nas alternativas? Desconfie e <b>releia a última linha</b>.</li><li>Antes de marcar, teste os dois valores nas <b>duas</b> equações.</li></ul><div class=\"callout\">Ingressos: 30 e 20. Se a pergunta é a diferença, a resposta é 10, e o 30 e o 20 estarão lá como armadilha.</div>"
+    }
+   ]
+  },
+  {
+   "id": "m08-l2",
+   "titulo": "Soma e diferença e o método da adição",
+   "min": 6,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Soma 100, diferença 20: e o maior?",
+     "html": "<p>Dois lotes somam <b>100 m</b> de frente. Um tem <b>20 m a mais</b> que o outro. Quanto mede cada um?</p><svg viewBox=\"0 0 320 104\"><text x=\"8\" y=\"31\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">maior</text><rect x=\"70\" y=\"12\" width=\"150\" height=\"28\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"220\" y=\"12\" width=\"75\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"145\" y=\"31\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">?</text><text x=\"257\" y=\"31\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+20</text><text x=\"8\" y=\"71\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">menor</text><rect x=\"70\" y=\"52\" width=\"150\" height=\"28\" fill=\"none\" stroke=\"currentColor\"/><text x=\"145\" y=\"71\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">?</text><text x=\"160\" y=\"98\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">juntos: 100 m</text></svg><p>Tire os 20 m que sobram: ficam 80 m em duas partes iguais. Menor = 80 ÷ 2 = <b>40 m</b>. Maior = 40 + 20 = <b>60 m</b>.</p><div class=\"callout\">Quem para no 80 erra. A VUNESP já colocou \"soma menos diferença, sem dividir por 2\" entre as alternativas.</div>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Método da adição: some as duas linhas",
+     "html": "<p>Em letras: x é o maior, y é o menor.</p><table><tbody><tr><td>x + y = 100</td><td>soma</td></tr><tr><td>x − y = 20</td><td>diferença</td></tr><tr><td><b>2x = 120</b></td><td>somando as linhas, +y e −y se cancelam</td></tr></tbody></table><p>x = 120 ÷ 2 = <b>60</b> e y = 100 − 60 = <b>40</b>.</p><div class=\"formula\">maior = (soma + diferença) ÷ 2</div><div class=\"formula\">menor = (soma − diferença) ÷ 2</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Pai e filho têm, juntos, 50 anos. O pai é 30 anos mais velho que o filho. Qual é a idade do filho?",
+     "alternativas": [
+      "10 anos",
+      "20 anos",
+      "25 anos",
+      "40 anos"
+     ],
+     "correta": 0,
+     "explicacao": "O filho é o menor: (50 − 30) ÷ 2 = 20 ÷ 2 = 10 anos. Quem marca 20 fez 50 − 30 e esqueceu de dividir por 2. Quem marca 25 dividiu a soma ao meio e ignorou a diferença. O 40 é a idade do pai: (50 + 30) ÷ 2. Checagem: 40 + 10 = 50 e 40 − 10 = 30."
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Soma e diferença com segunda pergunta",
+     "enunciado": "Ana e Bruno vistoriaram, juntos, 180 imóveis. Ana vistoriou 20 imóveis a mais que Bruno. O número de imóveis vistoriados por Bruno corresponde a quantos por cento do número de Ana?",
+     "passos": [
+      "Monte: <code>A + B = 180</code> (juntos) e <code>A − B = 20</code> (Ana tem 20 a mais).",
+      "Some as duas linhas: o +B e o −B se cancelam. 2A = 200 → <b>A = 100</b>.",
+      "Ache o Bruno pela soma: B = 180 − 100 = <b>80</b>.",
+      "Agora a pergunta de verdade: Bruno sobre Ana. 80 ÷ 100 = 0,80 = <b>80%</b>."
+     ],
+     "resposta": "<b>80%.</b> Checagem: 100 + 80 = 180 e 100 − 80 = 20. Os valores 100 e 80 são só o meio do caminho; a pergunta era o percentual."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Nada cancela? Multiplique uma linha",
+     "html": "<p>Quando somar não elimina nenhuma letra, iguale o número de uma delas.</p><table><tbody><tr><td>x + y = 10</td><td>linha 1</td></tr><tr><td>3x + 2y = 26</td><td>linha 2</td></tr><tr><td>2x + 2y = 20</td><td>linha 1 vezes 2</td></tr><tr><td><b>x = 6</b></td><td>linha 2 menos a linha de cima</td></tr></tbody></table><p>Depois: y = 10 − 6 = <b>4</b>.</p><ul><li>Sinais <b>opostos</b> (+2y e −2y): some as linhas.</li><li>Sinais <b>iguais</b>: subtraia uma da outra.</li></ul><div class=\"callout\">Multiplique <b>todos</b> os termos da linha, inclusive o número depois do igual.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Dois produtos em duas compras",
+     "enunciado": "Numa compra, 2 sacos de cimento e 1 saco de cal custaram 90 reais. Em outra, com os mesmos preços, 1 saco de cimento e 3 sacos de cal custaram 70 reais. Quanto custam, juntos, 1 saco de cimento e 1 saco de cal?",
+     "passos": [
+      "Nomeie os preços: <b>c</b> = cimento, <b>k</b> = cal. Compra 1: <code>2c + k = 90</code>. Compra 2: <code>c + 3k = 70</code>.",
+      "Iguale o k: multiplique a compra 1 inteira por 3. Fica <code>6c + 3k = 270</code>.",
+      "As duas linhas têm +3k (sinais iguais): subtraia a compra 2. 6c − c = 5c e 270 − 70 = 200. Então <code>5c = 200</code>.",
+      "Divida: c = 200 ÷ 5 = <b>40</b>.",
+      "Volte à compra 1 para achar a cal: 2 × 40 + k = 90 → k = <b>10</b>.",
+      "Responda o que foi pedido: c + k = 40 + 10 = <b>50</b>."
+     ],
+     "resposta": "<b>R$ 50.</b> Checagem na compra 2, que ainda não foi usada para conferir: 40 + 3 × 10 = 70."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "No sistema 3x + y = 17 e x − y = 3, somando as duas linhas, quanto vale x?",
+     "alternativas": [
+      "2",
+      "5",
+      "7",
+      "10"
+     ],
+     "correta": 1,
+     "explicacao": "Somando: 3x + x = 4x; o +y e o −y se cancelam; 17 + 3 = 20. Então 4x = 20 e x = 5. O 2 é o valor de y (17 − 15). O 10 aparece para quem divide 20 por 2, esquecendo que são 4x. O 7 é (17 − 3) ÷ 2, de quem aplicou a fórmula de soma e diferença onde ela não cabe."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra soma e diferença",
+     "html": "<p>Três armadilhas da banca neste molde:</p><ol><li><b>Esquecer o ÷ 2</b>: marcar soma − diferença.</li><li><b>Responder o outro</b>: pedem o menor e você marca o maior.</li><li><b>Parar antes da segunda pergunta</b>: achados os dois valores, a banca pede o percentual de um sobre o outro, ou quanto um deve perder para chegar a certa fração do outro.</li></ol><div class=\"callout\">Para <b>igualar</b> os dois, o maior cede <b>metade da diferença</b>. Com 60 e 40: cede 10 e ficam 50 e 50.</div><p>Checagem: maior + menor tem de dar a soma do enunciado.</p>"
+    }
+   ]
+  },
+  {
+   "id": "m08-l3",
+   "titulo": "Tempos misturados, rodas e pontos",
+   "min": 6,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "1 min 30 s não é 1,30",
+     "html": "<p>Um fiscal conferiu <b>40 documentos</b> em <b>30 min</b>. Cada simples leva <b>30 s</b>; cada completo, <b>1 min 30 s</b>. Quantos eram completos?</p><p>Quem escreve <code>30x + 1,30y = 30</code> errou duas vezes: misturou segundo com minuto e leu 1 min 30 s como 1,30.</p><table><thead><tr><th>dado</th><th>em segundos</th></tr></thead><tbody><tr><td>30 s</td><td>30</td></tr><tr><td>1 min 30 s</td><td>60 + 30 = 90</td></tr><tr><td>30 min</td><td>30 × 60 = 1.800</td></tr></tbody></table><div class=\"callout\">Antes de montar o sistema, ponha <b>tudo na menor unidade</b>.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Tarefas com dois tempos",
+     "enunciado": "Um fiscal conferiu 40 documentos em 30 minutos, sem pausas. Cada documento simples leva 30 s e cada documento completo leva 1 min 30 s. Quantos documentos completos ele conferiu?",
+     "passos": [
+      "Converta tudo para segundos: 1 min 30 s = 60 + 30 = <b>90 s</b>; 30 min = 30 × 60 = <b>1.800 s</b>.",
+      "Nomeie: <b>x</b> = simples, <b>y</b> = completos. Unidades: <code>x + y = 40</code>.",
+      "Tempo: <code>30x + 90y = 1.800</code>. Divida tudo por 30: <code>x + 3y = 60</code>.",
+      "As duas linhas têm um x (sinais iguais): subtraia a de unidades. 3y − y = 2y e 60 − 40 = 20. Então 2y = 20 → <b>y = 10</b>.",
+      "Os simples: x = 40 − 10 = <b>30</b>."
+     ],
+     "resposta": "<b>10 documentos completos.</b> Checagem: 30 × 30 s = 900 s e 10 × 90 s = 900 s; soma 1.800 s, que são 30 min."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma tarefa leva 2 min 15 s. Quanto é isso em segundos?",
+     "alternativas": [
+      "215 s",
+      "150 s",
+      "135 s",
+      "75 s"
+     ],
+     "correta": 2,
+     "explicacao": "2 min = 2 × 60 = 120 s; mais 15 s dá 135 s. Quem marca 215 só juntou os algarismos. Quem marca 150 leu 2 min 15 s como 2,5 min. Quem marca 75 contou só um minuto (60 + 15)."
+    },
+    {
+     "t": "conceito",
+     "titulo": "O mesmo molde, quatro disfarces",
+     "html": "<p>É sempre o molde dos dois tipos. Muda só o que cada linha conta.</p><table><thead><tr><th>problema</th><th>linha 1 conta</th><th>linha 2 conta</th></tr></thead><tbody><tr><td>carros e motos</td><td>veículos</td><td>rodas (4 e 2)</td></tr><tr><td>acertos e erros</td><td>questões</td><td>pontos</td></tr><tr><td>mistura de preços</td><td>quilos</td><td>reais</td></tr><tr><td>dois tempos</td><td>tarefas</td><td>segundos</td></tr></tbody></table><p>Exemplo: 20 veículos e 56 rodas → <code>c + m = 20</code> e <code>4c + 2m = 56</code>. Tudo moto daria 40 rodas; faltam 16; cada carro acrescenta 2: <b>8 carros</b>.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Num pátio há 15 veículos, entre carros e motos, e 50 rodas no total. Quantos são os carros?",
+     "alternativas": [
+      "5",
+      "10",
+      "20",
+      "25"
+     ],
+     "correta": 1,
+     "explicacao": "Tudo moto: 15 × 2 = 30 rodas. Faltam 50 − 30 = 20. Cada carro no lugar de uma moto acrescenta 2 rodas: 20 ÷ 2 = 10 carros. O 5 é o número de motos. O 20 é o que faltava, sem dividir por 2. O 25 é 50 ÷ 2, de quem tratou tudo como moto. Checagem: 10 × 4 + 5 × 2 = 50."
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Acertos e erros com perda de pontos",
+     "enunciado": "Num teste de 20 questões, cada acerto vale 5 pontos e cada erro tira 2 pontos. Um candidato respondeu todas as questões e fez 65 pontos. Quantas questões ele errou?",
+     "passos": [
+      "Nomeie: <b>a</b> = acertos, <b>e</b> = erros. Questões: <code>a + e = 20</code>.",
+      "Pontos: <code>5a − 2e = 65</code>. O erro <b>tira</b> pontos, então entra com sinal de menos.",
+      "Iguale o e: multiplique a primeira linha por 2. Fica <code>2a + 2e = 40</code>.",
+      "Agora há +2e e −2e (sinais opostos): some as linhas. 2a + 5a = 7a e 40 + 65 = 105. Então 7a = 105 → <b>a = 15</b>.",
+      "Erros: e = 20 − 15 = <b>5</b>."
+     ],
+     "resposta": "<b>5 erros.</b> Checagem: 15 × 5 = 75; 5 × 2 = 10; 75 − 10 = 65. Pelo atalho: tudo certo daria 100; ele perdeu 35; cada erro custa 5 + 2 = 7; 35 ÷ 7 = 5."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um comerciante mistura café de 20 reais o quilo com café de 30 reais o quilo e obtém 10 kg de uma mistura que vale 24 reais o quilo. Quantos quilos do café mais caro ele usou?",
+     "alternativas": [
+      "4 kg",
+      "5 kg",
+      "6 kg",
+      "8 kg"
+     ],
+     "correta": 0,
+     "explicacao": "A mistura vale 10 × 24 = 240 reais. Tudo do café de 20 reais: 10 × 20 = 200. Faltam 40. Cada quilo trocado pelo de 30 reais acrescenta 10: 40 ÷ 10 = 4 kg do mais caro. O 6 é a quantidade do café barato. O 5 seria meio a meio, o que daria 25 reais o quilo. O 8 é 240 ÷ 30, de quem ignorou o café barato."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra: tempo e pontos",
+     "html": "<ul><li><b>Minutos e segundos no mesmo enunciado</b>: converta tudo para segundos antes de montar. Só volte para horas e minutos no fim.</li><li><b>Tempo decimal não é relógio</b>: 1,5 min é 1 min 30 s. A banca já pôs a leitura errada entre as alternativas.</li><li><b>Erro que tira pontos</b>: na equação, sinal de menos. No atalho, cada erro custa o que deixou de ganhar mais o que perdeu.</li><li><b>Placar com dois valores de pontuação</b> (versão difícil): mesma montagem, com mais frases. Traduza uma frase por vez.</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "m08-l4",
+   "titulo": "Três incógnitas e a pergunta final",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Três letras? Fique com uma só",
+     "html": "<p>Três setores têm, juntos, <b>65 funcionários</b>. B tem <b>5 a mais</b> que A. C tem o <b>dobro</b> de A.</p><p>Parece sistema de três incógnitas, mas duas frases já escrevem B e C usando A.</p><svg viewBox=\"0 0 320 112\"><text x=\"14\" y=\"27\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">A</text><rect x=\"40\" y=\"8\" width=\"80\" height=\"28\" fill=\"none\" stroke=\"currentColor\"/><text x=\"14\" y=\"63\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">B</text><rect x=\"40\" y=\"44\" width=\"80\" height=\"28\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"120\" y=\"44\" width=\"34\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"137\" y=\"63\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+5</text><text x=\"14\" y=\"99\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">C</text><rect x=\"40\" y=\"80\" width=\"80\" height=\"28\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"120\" y=\"80\" width=\"80\" height=\"28\" fill=\"none\" stroke=\"currentColor\"/><text x=\"262\" y=\"63\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">soma: 65</text></svg><div class=\"formula\">A + (A + 5) + 2A = 65</div><p>4A + 5 = 65 → 4A = 60 → <b>A = 15</b>. Então B = 20 e C = 30.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Três grupos, uma relação e um total com pesos",
+     "enunciado": "Num treinamento de segurança, as perguntas valiam 1, 2 ou 3 pontos. Um engenheiro acertou 20 perguntas e fez 33 pontos. Das que acertou, as de 2 pontos foram 4 a mais do que as de 3 pontos. Quantas perguntas de 1 ponto ele acertou?",
+     "passos": [
+      "Nomeie: <b>x</b> = de 1 ponto, <b>y</b> = de 2 pontos, <b>z</b> = de 3 pontos.",
+      "Use a relação para eliminar uma letra: <code>y = z + 4</code>. Onde houver y, escreva z + 4.",
+      "Unidades: x + (z + 4) + z = 20 → <code>x + 2z = 16</code>.",
+      "Pontos: x + 2(z + 4) + 3z = 33 → x + 5z + 8 = 33 → <code>x + 5z = 25</code>.",
+      "Sobrou um sistema de duas linhas com um x em cada: subtraia. 5z − 2z = 3z e 25 − 16 = 9. Então 3z = 9 → <b>z = 3</b>.",
+      "Volte: y = 3 + 4 = <b>7</b> e x = 16 − 2 × 3 = <b>10</b>."
+     ],
+     "resposta": "<b>10 perguntas de 1 ponto.</b> Checagem: 10 + 7 + 3 = 20 perguntas; 10 × 1 + 7 × 2 + 3 × 3 = 10 + 14 + 9 = 33 pontos."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Três lotes somam 900 m². O segundo tem o dobro da área do primeiro, e o terceiro tem o triplo da área do primeiro. Qual é a área do maior lote?",
+     "alternativas": [
+      "150 m²",
+      "300 m²",
+      "450 m²",
+      "600 m²"
+     ],
+     "correta": 2,
+     "explicacao": "Tudo em função do primeiro: A + 2A + 3A = 900 → 6A = 900 → A = 150. O maior é o terceiro: 3 × 150 = 450 m². O 150 é o menor lote, valor do meio da conta. O 300 é o segundo. O 600 aparece para quem divide 900 por 3 lotes e dobra, sem contar as 6 partes."
+    },
+    {
+     "t": "conceito",
+     "titulo": "A pergunta final quase nunca é o x",
+     "html": "<p>Na VUNESP, achar x e y é o meio do caminho. Veja o que a última linha costuma pedir:</p><table><thead><tr><th>a prova pede</th><th>você faz</th></tr></thead><tbody><tr><td>diferença entre as quantidades</td><td>maior − menor</td></tr><tr><td>total dos dois</td><td>x + y</td></tr><tr><td>o dobro de um deles</td><td>2 vezes o valor</td></tr><tr><td>percentual de um sobre o outro</td><td>parte ÷ base × 100 (a base vem depois de \"de\" ou \"em relação a\")</td></tr><tr><td>algarismo das unidades</td><td>último dígito</td></tr></tbody></table><div class=\"callout\">Pedem x + y? Tente somar as equações: <code>2x + 3y = 31</code> mais <code>3x + 2y = 29</code> dá 5x + 5y = 60, logo <b>x + y = 12</b>.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Três preços e duas equações quase iguais",
+     "enunciado": "Um capacete, um par de luvas e um par de botas custam, juntos, 150 reais. Se o preço do capacete dobrasse, os três custariam 190 reais. As botas custam 50 reais a mais que as luvas. Quanto custam, juntos, o capacete e as luvas?",
+     "passos": [
+      "Monte: <code>c + l + b = 150</code> e, com o capacete em dobro, <code>2c + l + b = 190</code>.",
+      "As duas linhas só diferem em um capacete: subtraia a primeira da segunda. c = 190 − 150 = <b>40</b>.",
+      "Tire o capacete do total: l + b = 150 − 40 = <b>110</b>. Com b − l = 50, virou soma e diferença.",
+      "Maior (botas) = (110 + 50) ÷ 2 = <b>80</b>. Menor (luvas) = 110 − 80 = <b>30</b>.",
+      "Responda o que foi pedido: capacete + luvas = 40 + 30 = <b>70</b>."
+     ],
+     "resposta": "<b>R$ 70.</b> Checagem: 40 + 30 + 80 = 150; 2 × 40 + 30 + 80 = 190; 80 − 30 = 50."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Se x + 2y = 20 e 2x + y = 16, quanto vale x + y?",
+     "alternativas": [
+      "36",
+      "12",
+      "8",
+      "4"
+     ],
+     "correta": 1,
+     "explicacao": "Some as duas equações: 3x + 3y = 36. Divida tudo por 3: x + y = 12. Não foi preciso achar x nem y. O 36 é a soma sem dividir por 3. O 8 é o valor de y e o 4 é o valor de x, armadilhas para quem resolve tudo e esquece a pergunta."
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar",
+     "html": "<ul><li><b>Dois tipos</b>: uma linha conta unidades, a outra conta valor.</li><li><b>Substituição</b>: isole e troque. <b>Adição</b>: iguale uma letra; sinais opostos, some; sinais iguais, subtraia.</li><li><b>Soma e diferença</b>: maior = (S + D) ÷ 2; menor = (S − D) ÷ 2.</li><li><b>Atalho</b>: tudo do mais barato; o que falta ÷ diferença unitária = quantidade do mais caro.</li><li><b>Tempo</b>: tudo em segundos antes de montar.</li><li><b>Três letras</b>: escreva tudo em função de uma.</li><li><b>Fim</b>: releia a última linha e teste os valores nas duas equações.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "m08-f1",
+   "frente": "Molde dos \"dois tipos\": quais são as duas equações?",
+   "verso": "Unidades: x + y = total de itens. Valor: p₁·x + p₂·y = total em reais (ou pontos, rodas, segundos). Ex.: x + y = 50 e 10x + 20y = 700."
+  },
+  {
+   "id": "m08-f2",
+   "frente": "Método da substituição em três movimentos.",
+   "verso": "Isole uma letra em uma equação; troque-a na outra; resolva e volte para achar a segunda letra."
+  },
+  {
+   "id": "m08-f3",
+   "frente": "No método da adição, quando somar as linhas elimina uma letra?",
+   "verso": "Quando a letra tem o mesmo número com sinais opostos (+y e −y). Se os sinais forem iguais, subtraia uma linha da outra."
+  },
+  {
+   "id": "m08-f4",
+   "frente": "Qual é o cuidado ao multiplicar uma equação por um número?",
+   "verso": "Multiplicar todos os termos, inclusive o que está depois do igual. Ex.: 2c + k = 90, vezes 3, vira 6c + 3k = 270."
+  },
+  {
+   "id": "m08-f5",
+   "frente": "Conhecidas a soma S e a diferença D de dois números, quanto vale o maior?",
+   "verso": "(S + D) ÷ 2. Ex.: soma 100 e diferença 20 → maior = 120 ÷ 2 = 60."
+  },
+  {
+   "id": "m08-f6",
+   "frente": "Conhecidas a soma S e a diferença D de dois números, quanto vale o menor?",
+   "verso": "(S − D) ÷ 2. Ex.: soma 100 e diferença 20 → menor = 80 ÷ 2 = 40."
+  },
+  {
+   "id": "m08-f7",
+   "frente": "Qual é a armadilha clássica da VUNESP em soma e diferença?",
+   "verso": "Fazer soma − diferença e esquecer de dividir por 2 (marcar 80 em vez de 40). A outra: responder o maior quando pedem o menor."
+  },
+  {
+   "id": "m08-f8",
+   "frente": "Atalho do \"tudo do mais barato\": qual é a conta?",
+   "verso": "(total real − total se tudo fosse do barato) ÷ (diferença entre os valores unitários) = quantidade do tipo mais caro."
+  },
+  {
+   "id": "m08-f9",
+   "frente": "Quanto vale 1 min 30 s em segundos? E em minutos decimais?",
+   "verso": "90 s, ou 1,5 min. Nunca 1,30 min."
+  },
+  {
+   "id": "m08-f10",
+   "frente": "Carros e motos: quais são as duas equações?",
+   "verso": "c + m = número de veículos; 4c + 2m = número de rodas."
+  },
+  {
+   "id": "m08-f11",
+   "frente": "Acerto vale 5 e erro tira 2: como fica a equação dos pontos? E quanto \"custa\" cada erro?",
+   "verso": "5a − 2e = total de pontos. Em relação a acertar tudo, cada erro custa 5 + 2 = 7 pontos."
+  },
+  {
+   "id": "m08-f12",
+   "frente": "Três incógnitas com relações do tipo B = A + 5 e C = 2A: o que fazer?",
+   "verso": "Escrever tudo em função de uma letra e trocar na equação do total: A + (A + 5) + 2A = total."
+  },
+  {
+   "id": "m08-f13",
+   "frente": "Duas equações quase iguais (c + l + b = 150 e 2c + l + b = 190): qual é o caminho curto?",
+   "verso": "Subtrair uma da outra. Tudo o que é igual se cancela e sobra c = 190 − 150 = 40."
+  },
+  {
+   "id": "m08-f14",
+   "frente": "Achou x e y. O que conferir antes de marcar a alternativa?",
+   "verso": "Reler a última linha (pede a diferença? a soma? o percentual de um sobre o outro?) e testar os dois valores nas duas equações."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "m08-q1",
+   "sub": "montagem do sistema e método da adição",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em uma papelaria, 3 canetas e 2 cadernos custam, juntos, R$ 26,00. Já 1 caneta e 2 cadernos, dos mesmos modelos, custam R$ 18,00. O preço de uma caneta é",
+   "alternativas": [
+    "R$ 4,00.",
+    "R$ 7,00.",
+    "R$ 8,00.",
+    "R$ 11,00.",
+    "R$ 6,00."
+   ],
+   "correta": 0,
+   "explicacao": "Chame de c o preço da caneta e de k o do caderno. 1) Montagem: 3c + 2k = 26 e c + 2k = 18. 2) As duas equações têm o mesmo termo 2k; subtraindo a segunda da primeira, ele some: 2c = 8. 3) Logo c = 4 reais. 4) Volta na segunda: 4 + 2k = 18, então 2k = 14 e k = 7. Conferência: 3 × 4 + 2 × 7 = 12 + 14 = 26. Distratores: R$ 7,00 é o preço do caderno (respondeu a outra incógnita); R$ 8,00 é a diferença 26 − 18, que vale 2 canetas, sem dividir por 2; R$ 11,00 é o preço de uma caneta mais um caderno; R$ 6,00 vem de dividir 18 por 3 itens da segunda compra, como se caneta e caderno custassem o mesmo."
+  },
+  {
+   "id": "m08-q2",
+   "sub": "soma e diferença",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Dois setores de uma prefeitura têm, juntos, 84 servidores. O setor de obras tem 16 servidores a mais que o setor de compras. O número de servidores do setor de obras é",
+   "alternativas": [
+    "34.",
+    "50.",
+    "68.",
+    "42.",
+    "58."
+   ],
+   "correta": 1,
+   "explicacao": "Molde de soma e diferença: o maior é (soma + diferença) ÷ 2. 1) Obras + compras = 84 e obras − compras = 16. 2) Somando as duas equações: 2 × obras = 100, logo obras = 50. 3) Compras = 84 − 50 = 34. Conferência: 50 − 34 = 16. Pensando em barras: tire os 16 a mais do total (84 − 16 = 68); sobram duas partes iguais de 34, que é o setor de compras; obras tem 34 + 16 = 50. Distratores: 34 é o setor de compras (respondeu o outro número); 68 é 84 − 16 sem dividir por 2; 42 é só a metade do total, ignorando a diferença; 58 é 42 + 16, somando a diferença inteira à metade em vez de metade dela."
+  },
+  {
+   "id": "m08-q3",
+   "sub": "cédulas de dois valores",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "O caixa de uma feira tinha 25 cédulas, umas de R$ 10,00 e outras de R$ 20,00, totalizando R$ 360,00. Quantas cédulas de R$ 20,00 havia no caixa?",
+   "alternativas": [
+    "14",
+    "3",
+    "11",
+    "18",
+    "7"
+   ],
+   "correta": 2,
+   "explicacao": "Sistema: d + v = 25 (cédulas de 10 e de 20) e 10d + 20v = 360. Atalho da suposição: 1) finja que as 25 cédulas são de R$ 10,00: daria 250 reais. 2) Faltam 360 − 250 = 110 reais. 3) Cada troca de uma cédula de 10 por uma de 20 acrescenta 10 reais: 110 ÷ 10 = 11 cédulas de R$ 20,00. 4) As de R$ 10,00 são 25 − 11 = 14. Conferência: 11 × 20 + 14 × 10 = 220 + 140 = 360. Distratores: 14 é a quantidade de cédulas de R$ 10,00; 3 é a diferença entre as quantidades; 18 é 360 ÷ 20, como se todo o dinheiro estivesse em cédulas de 20; 7 aparece quando se supõe tudo de R$ 20,00 (500 reais, sobram 140) e se divide 140 por 20 em vez de dividir pela diferença de valor, que é 10."
+  },
+  {
+   "id": "m08-q4",
+   "sub": "pés e cabeças (carros e motos)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No estacionamento de uma obra há 30 veículos, entre carros e motos, totalizando 96 rodas. O número de motos nesse estacionamento é",
+   "alternativas": [
+    "18.",
+    "36.",
+    "6.",
+    "12.",
+    "24."
+   ],
+   "correta": 3,
+   "explicacao": "Sistema: c + m = 30 e 4c + 2m = 96. Atalho \"tudo moto\": 1) se os 30 veículos fossem motos, haveria 30 × 2 = 60 rodas. 2) Sobram 96 − 60 = 36 rodas. 3) Cada carro tem 2 rodas a mais que uma moto, então carros = 36 ÷ 2 = 18. 4) Motos = 30 − 18 = 12. Conferência: 18 × 4 + 12 × 2 = 72 + 24 = 96. Distratores: 18 é o número de carros, e o atalho \"tudo moto\" entrega justamente os carros, por isso é preciso o último passo; 36 é a sobra de rodas sem dividir por 2; 6 é a diferença entre carros e motos; 24 é 96 ÷ 4, como se todos fossem carros."
+  },
+  {
+   "id": "m08-q5",
+   "sub": "ingressos inteira e meia",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em uma apresentação no teatro municipal, a inteira custava R$ 40,00 e a meia-entrada, R$ 20,00. Foram vendidos 120 ingressos, com arrecadação de R$ 3.800,00. Quantas meias-entradas foram vendidas?",
+   "alternativas": [
+    "70",
+    "20",
+    "95",
+    "60",
+    "50"
+   ],
+   "correta": 4,
+   "explicacao": "Sistema: i + m = 120 e 40i + 20m = 3.800. 1) Simplifique a segunda dividindo por 20: 2i + m = 190. 2) Subtraia a primeira: (2i + m) − (i + m) = 190 − 120, logo i = 70 inteiras. 3) Meias: m = 120 − 70 = 50. Pelo atalho: se tudo fosse meia, seriam 120 × 20 = 2.400 reais; faltam 1.400, e cada inteira acrescenta 20, então 1.400 ÷ 20 = 70 inteiras. Conferência: 70 × 40 + 50 × 20 = 2.800 + 1.000 = 3.800. Distratores: 70 é o número de inteiras (o atalho \"tudo meia\" entrega as inteiras); 20 é a diferença entre inteiras e meias; 95 é 3.800 ÷ 40, como se todas fossem inteiras; 60 é a metade de 120, ignorando a arrecadação."
+  },
+  {
+   "id": "m08-q6",
+   "sub": "acertos e erros com pontuação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em uma prova de 40 questões, cada acerto vale 3 pontos e cada erro desconta 1 ponto. Um candidato respondeu a todas as questões e obteve 84 pontos. Quantas questões ele errou?",
+   "alternativas": [
+    "9",
+    "31",
+    "12",
+    "18",
+    "36"
+   ],
+   "correta": 0,
+   "explicacao": "Sistema: a + e = 40 e 3a − e = 84 (o erro entra com sinal de menos). 1) Somando as equações: 4a = 124, logo a = 31 acertos. 2) Erros: 40 − 31 = 9. Atalho: acertando tudo ele faria 40 × 3 = 120 pontos; perdeu 120 − 84 = 36. Cada erro custa 3 (o ponto que deixou de ganhar) + 1 (o desconto) = 4 pontos, então 36 ÷ 4 = 9 erros. Conferência: 31 × 3 − 9 = 93 − 9 = 84. Distratores: 31 é o número de acertos; 12 é 36 ÷ 3, esquecendo que o erro também desconta 1 ponto; 36 é a perda total sem dividir; 18 sai de escrever 3a + e = 84 (somando o erro em vez de subtrair), o que dá a = 22 e e = 18."
+  },
+  {
+   "id": "m08-q7",
+   "sub": "questões de 2 e de 5 pontos; pergunta final",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em uma gincana, havia 18 tarefas: algumas valiam 2 pontos e as demais, 5 pontos. Uma equipe cumpriu todas as tarefas e somou 66 pontos. Quantos desses pontos vieram das tarefas de 5 pontos?",
+   "alternativas": [
+    "10",
+    "50",
+    "16",
+    "40",
+    "30"
+   ],
+   "correta": 1,
+   "explicacao": "Sistema: d + c = 18 (tarefas de 2 e de 5) e 2d + 5c = 66. 1) Supondo todas de 2 pontos: 18 × 2 = 36. 2) Faltam 66 − 36 = 30 pontos. 3) Cada tarefa de 5 rende 3 a mais que uma de 2: 30 ÷ 3 = 10 tarefas de 5 pontos. 4) Tarefas de 2: 18 − 10 = 8. 5) A pergunta não é o número de tarefas, e sim os pontos: 10 × 5 = 50. Conferência: 50 + 8 × 2 = 50 + 16 = 66. Distratores: 10 é o número de tarefas de 5 pontos (parou um passo antes); 16 são os pontos das tarefas de 2; 40 sai de trocar as quantidades (8 tarefas × 5 pontos); 30 é a sobra do passo 2, que ainda precisava ser dividida por 3."
+  },
+  {
+   "id": "m08-q8",
+   "sub": "idades",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Hoje, a soma das idades de um pai e de seu filho é 52 anos. Há 4 anos, a idade do pai era o triplo da idade do filho. A idade atual do filho é",
+   "alternativas": [
+    "11 anos.",
+    "13 anos.",
+    "15 anos.",
+    "37 anos.",
+    "19 anos."
+   ],
+   "correta": 2,
+   "explicacao": "Seja f a idade atual do filho; o pai tem 52 − f. 1) Há 4 anos: filho f − 4 e pai 52 − f − 4 = 48 − f. 2) Condição: 48 − f = 3(f − 4) = 3f − 12. 3) 48 + 12 = 4f, logo f = 15 e o pai tem 37. Conferência: há 4 anos, 33 e 11, e 33 = 3 × 11. Distratores: 11 é a idade do filho há 4 anos (resposta a um valor intermediário); 13 sai de ignorar o \"há 4 anos\" e escrever pai = 3 × filho hoje (4f = 52); 37 é a idade do pai; 19 é a idade do filho daqui a 4 anos, errando o sentido do tempo."
+  },
+  {
+   "id": "m08-q9",
+   "sub": "método da adição; pergunta x + y",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em um depósito, 2 sacos de argamassa e 3 de rejunte custam R$ 37,00, e 3 sacos de argamassa e 2 de rejunte custam R$ 33,00. Quanto custam, juntos, 1 saco de argamassa e 1 de rejunte?",
+   "alternativas": [
+    "R$ 70,00",
+    "R$ 4,00",
+    "R$ 9,00",
+    "R$ 14,00",
+    "R$ 5,00"
+   ],
+   "correta": 3,
+   "explicacao": "Sistema: 2a + 3r = 37 e 3a + 2r = 33. A pergunta é a + r, e há um atalho. 1) Somando as equações membro a membro: 5a + 5r = 70. 2) Dividindo por 5: a + r = 14 reais. Para conferir, subtraia a segunda da primeira: r − a = 4; com a + r = 14, sai r = 9 e a = 5. Teste: 2 × 5 + 3 × 9 = 10 + 27 = 37 e 3 × 5 + 2 × 9 = 15 + 18 = 33. Distratores: R$ 70,00 é a soma 5a + 5r sem dividir por 5; R$ 4,00 é a diferença r − a; R$ 9,00 e R$ 5,00 são os preços isolados do rejunte e da argamassa, valores intermediários que não respondem à pergunta."
+  },
+  {
+   "id": "m08-q10",
+   "sub": "soma e diferença; igualar quantidades",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Dois almoxarifados guardam, juntos, 260 caixas de piso. O almoxarifado A tem 40 caixas a mais que o B. Quantas caixas A deve transferir para B para que os dois fiquem com a mesma quantidade?",
+   "alternativas": [
+    "40",
+    "130",
+    "110",
+    "150",
+    "20"
+   ],
+   "correta": 4,
+   "explicacao": "1) Soma e diferença: A = (260 + 40) ÷ 2 = 150 e B = 260 − 150 = 110. 2) Para ficarem iguais, cada um deve ter 260 ÷ 2 = 130. 3) A precisa entregar 150 − 130 = 20 caixas, e B passa de 110 para 130. Regra rápida: para igualar duas quantidades que diferem de D, a maior cede D ÷ 2 (aqui, 40 ÷ 2 = 20), porque cada caixa transferida diminui A em 1 e aumenta B em 1, reduzindo a diferença em 2. Distratores: 40 é a diferença inteira (transferindo 40, A ficaria com 110 e B com 150, invertendo a situação); 130 é a quantidade final de cada um; 110 e 150 são as quantidades iniciais de B e de A."
+  },
+  {
+   "id": "m08-q11",
+   "sub": "dois tempos unitários em min e s",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um setor de arquivo digitalizou 150 plantas de dois tipos. Cada planta do tipo A levou 2 minutos para ser digitalizada, e cada uma do tipo B, 40 segundos. O trabalho todo durou 3 horas. Quantas plantas do tipo A foram digitalizadas?",
+   "alternativas": [
+    "60",
+    "90",
+    "75",
+    "40",
+    "30"
+   ],
+   "correta": 0,
+   "explicacao": "Converta tudo para segundos antes de montar: 2 min = 120 s e 3 h = 3 × 3.600 = 10.800 s. 1) Sistema: a + b = 150 e 120a + 40b = 10.800. 2) Dividindo a segunda por 40: 3a + b = 270. 3) Subtraindo a primeira: 2a = 120, logo a = 60 e b = 90. Conferência: 60 × 120 + 90 × 40 = 7.200 + 3.600 = 10.800 s. Distratores: 90 é a quantidade do tipo B; 75 aparece quando se lê 40 segundos como 0,40 minuto (2a + 0,4b = 180 dá a = 75), erro de tratar segundos como decimal de minuto; 40 vem de, no atalho \"tudo do tipo B\" (6.000 s, sobram 4.800 s), dividir a sobra por 120 em vez de dividir pela diferença 120 − 40 = 80; 30 é a diferença entre as quantidades."
+  },
+  {
+   "id": "m08-q12",
+   "sub": "mistura de dois preços",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para a copa da prefeitura, um fornecedor misturou café de R$ 30,00 o quilo com café de R$ 45,00 o quilo e obteve 15 kg de mistura ao preço de R$ 36,00 o quilo, sem lucro nem prejuízo. Quantos quilos do café de R$ 30,00 foram usados?",
+   "alternativas": [
+    "6 kg",
+    "9 kg",
+    "7,5 kg",
+    "3 kg",
+    "12 kg"
+   ],
+   "correta": 1,
+   "explicacao": "O valor total da mistura é a quantidade vezes o preço médio: 15 × 36 = 540 reais. 1) Sistema: x + y = 15 e 30x + 45y = 540. 2) Supondo tudo do café de 30: 15 × 30 = 450; faltam 540 − 450 = 90. 3) Cada quilo de 45 acrescenta 15 reais: 90 ÷ 15 = 6 kg de café de R$ 45,00. 4) Café de R$ 30,00: 15 − 6 = 9 kg. Conferência: 9 × 30 + 6 × 45 = 270 + 270 = 540. Distratores: 6 kg é a quantidade do café caro (o atalho \"tudo do barato\" entrega o caro); 7,5 kg é a metade, que só valeria se o preço médio fosse a média simples, 37,50; 3 kg é a diferença entre as quantidades; 12 kg sai de dividir 540 por 45, como se toda a mistura fosse do café caro."
+  },
+  {
+   "id": "m08-q13",
+   "sub": "dois tipos: diferença entre as quantidades",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Uma prefeitura comprou 64 luminárias de dois modelos para praças: um custou R$ 45,00 a unidade e o outro, R$ 70,00. O total pago foi R$ 3.630,00. A diferença entre as quantidades compradas dos dois modelos é",
+   "alternativas": [
+    "30.",
+    "34.",
+    "4.",
+    "2.",
+    "6."
+   ],
+   "correta": 2,
+   "explicacao": "Sistema: x + y = 64 (x do modelo de 45, y do de 70) e 45x + 70y = 3.630. 1) Supondo todas de R$ 45,00: 64 × 45 = 2.880. 2) Faltam 3.630 − 2.880 = 750. 3) Cada luminária de 70 custa 25 a mais: 750 ÷ 25 = 30 luminárias de R$ 70,00. 4) Do modelo de 45: 64 − 30 = 34. 5) A pergunta é a diferença: 34 − 30 = 4. Conferência: 34 × 45 + 30 × 70 = 1.530 + 2.100 = 3.630. Distratores: 30 e 34 são as quantidades de cada modelo, valores intermediários que a banca sempre coloca entre as alternativas; 2 é a metade da diferença, que responderia \"quantas trocar de um modelo para o outro para igualar\"; 6 é valor vizinho, típico de erro na subtração do passo 2."
+  },
+  {
+   "id": "m08-q14",
+   "sub": "método da substituição",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma caixa-d'água tem o triplo da capacidade de outra, e a diferença entre as capacidades das duas é de 1.200 litros. A capacidade das duas caixas, juntas, é",
+   "alternativas": [
+    "1.800 litros.",
+    "600 litros.",
+    "1.600 litros.",
+    "2.400 litros.",
+    "3.600 litros."
+   ],
+   "correta": 3,
+   "explicacao": "Sejam x a caixa maior e y a menor. 1) Sistema: x = 3y e x − y = 1.200. 2) Substituição: troque x por 3y na segunda equação: 3y − y = 1.200, ou seja, 2y = 1.200 e y = 600 litros. 3) x = 3 × 600 = 1.800 litros. 4) A pergunta é o total: 1.800 + 600 = 2.400 litros. Conferência: 1.800 − 600 = 1.200 e 1.800 = 3 × 600. Distratores: 1.800 e 600 são as capacidades de cada caixa, valores intermediários; 1.600 aparece quando se escreve 3y − y = 3y, erro de simplificação que dá y = 400 e x = 1.200; 3.600 é 3 × 1.200, aplicando o triplo à diferença."
+  },
+  {
+   "id": "m08-q15",
+   "sub": "montagem de sistemas 2×2 a partir de enunciado",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em um bazar beneficente, foram vendidas x camisetas a R$ 25,00 cada e y bonés a R$ 15,00 cada, num total de 40 peças e R$ 760,00 arrecadados. O sistema que representa essa situação é",
+   "alternativas": [
+    "x + y = 760 e 25x + 15y = 40",
+    "x + y = 40 e 15x + 25y = 760",
+    "x + y = 40 e 25x − 15y = 760",
+    "25x + 15y = 40 e 40x = 760",
+    "x + y = 40 e 25x + 15y = 760"
+   ],
+   "correta": 4,
+   "explicacao": "Cada informação do enunciado vira uma equação. 1) Total de peças: as quantidades somam 40, logo x + y = 40. 2) Total arrecadado: cada camiseta (x) rende 25 e cada boné (y) rende 15, logo 25x + 15y = 760. Regra: a equação das unidades soma quantidades; a do valor soma quantidade vezes preço. Não se mistura peça com real na mesma equação. Distratores: trocar 40 e 760 de lugar põe reais na equação de peças; 15x + 25y troca os preços entre os produtos (x são camisetas, que custam 25); o sinal de menos não tem sentido, pois os dois produtos aumentam a arrecadação; a última opção mistura total de peças com preço e não representa nenhuma frase do enunciado. Resolvendo, para conferir: x = 16 camisetas e y = 24 bonés, pois 16 × 25 + 24 × 15 = 400 + 360 = 760."
+  },
+  {
+   "id": "m08-q16",
+   "sub": "dois produtos em duas compras (adição com multiplicação)",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Para uma reforma, foram comprados 3 sacos de cimento e 5 de cal por R$ 155,00. Numa segunda compra, na mesma loja e com os mesmos preços, 2 sacos de cimento e 3 de cal saíram por R$ 100,00. O preço de um saco de cal é",
+   "alternativas": [
+    "R$ 10,00.",
+    "R$ 35,00.",
+    "R$ 45,00.",
+    "R$ 55,00.",
+    "R$ 25,00."
+   ],
+   "correta": 0,
+   "explicacao": "Sistema: 3c + 5k = 155 e 2c + 3k = 100. Para eliminar c pelo método da adição, iguale os coeficientes de c: 1) multiplique a primeira por 2: 6c + 10k = 310 (todos os termos, dos dois lados). 2) Multiplique a segunda por 3: 6c + 9k = 300. 3) Subtraia: k = 10 reais. 4) Volte na segunda: 2c + 30 = 100, então c = 35. Conferência: 3 × 35 + 5 × 10 = 105 + 50 = 155. Distratores: R$ 35,00 é o preço do cimento (outra incógnita); R$ 45,00 é cimento mais cal; R$ 55,00 é 155 − 100, subtração das compras sem igualar coeficientes (isso vale 1 cimento e 2 cales, não um saco de cal); R$ 25,00 é a diferença entre os preços do cimento e da cal."
+  },
+  {
+   "id": "m08-q17",
+   "sub": "tempos em min e s; pergunta final diferença",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma plotadora imprime cada planta A1 em 1 min 15 s e cada planta A3 em 25 s. Em um dia, ela imprimiu 240 plantas desses dois formatos, funcionando por 2 h 30 min no total, sem pausas. O número de plantas A3 impressas superou o de plantas A1 em",
+   "alternativas": [
+    "60.",
+    "120.",
+    "180.",
+    "40.",
+    "100."
+   ],
+   "correta": 1,
+   "explicacao": "1) Converta tudo para segundos: 1 min 15 s = 75 s e 2 h 30 min = 7.200 + 1.800 = 9.000 s. 2) Sistema: a + b = 240 (A1 e A3) e 75a + 25b = 9.000. 3) Dividindo a segunda por 25: 3a + b = 360. 4) Subtraindo a primeira: 2a = 120, logo a = 60 plantas A1 e b = 180 plantas A3. 5) A pergunta é a diferença: 180 − 60 = 120. Conferência: 60 × 75 + 180 × 25 = 4.500 + 4.500 = 9.000 s. Distratores: 60 e 180 são as quantidades de cada formato (pararam antes da pergunta final); 40 e 100 vêm do erro de ler 1 min 15 s como 1,15 min e 25 s como 0,25 min, com 150 min de trabalho: 1,15a + 0,25b = 150 e a + b = 240 dão a = 100 e b = 140, com diferença 40. Segundos não são décimos de minuto: 15 s é 0,25 min."
+  },
+  {
+   "id": "m08-q18",
+   "sub": "acertos, erros e questões em branco",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Em uma avaliação de 50 questões, cada acerto vale 2 pontos, cada erro desconta 1 ponto e questão em branco vale zero. Um servidor deixou 6 questões em branco e obteve 61 pontos. Quantas questões ele acertou?",
+   "alternativas": [
+    "9",
+    "37",
+    "35",
+    "17",
+    "26"
+   ],
+   "correta": 2,
+   "explicacao": "As questões em branco não entram na conta de acertos e erros. 1) Respondidas: 50 − 6 = 44, logo a + e = 44. 2) Pontos: 2a − e = 61. 3) Somando as equações: 3a = 105, então a = 35 acertos e e = 44 − 35 = 9 erros. Conferência: 35 × 2 − 9 = 70 − 9 = 61, e 35 + 9 + 6 = 50. Distratores: 9 é o número de erros; 37 sai de ignorar as questões em branco e usar a + e = 50 (3a = 111); 17 vem de somar o erro em vez de subtrair (2a + e = 61 com a + e = 44 dá a = 17); 26 é a diferença entre acertos e erros."
+  },
+  {
+   "id": "m08-q19",
+   "sub": "soma e diferença; percentual de um sobre o outro",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Em 2025 e 2026, uma prefeitura emitiu, juntas, 1.440 licenças de obra, sendo 160 a mais em 2026 do que em 2025. O número de licenças de 2026 corresponde, do número de 2025, a",
+   "alternativas": [
+    "80%.",
+    "25%.",
+    "20%.",
+    "125%.",
+    "120%."
+   ],
+   "correta": 3,
+   "explicacao": "1) Soma e diferença: 2026 = (1.440 + 160) ÷ 2 = 800 e 2025 = 1.440 − 800 = 640. 2) A pergunta compara 2026 com 2025, então a base é 2025: 800 ÷ 640 = 1,25 = 125%. Conta de cabeça: 640 × 1,25 = 640 + 160 = 800. Distratores: 80% é a razão invertida, 640 ÷ 800 (base errada); 25% é o aumento de 2025 para 2026, não a comparação pedida; 20% é 160 ÷ 800, o aumento calculado sobre a base errada; 120% sai de somar 100% a esses 20%, mesmo erro de base."
+  },
+  {
+   "id": "m08-q20",
+   "sub": "idades com condição futura",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Hoje, a soma das idades de Ana e de seu sobrinho Bruno é 48 anos. Daqui a 6 anos, a idade de Ana será o dobro da idade de Bruno. Daqui a 10 anos, a diferença entre as idades dos dois será de",
+   "alternativas": [
+    "14 anos.",
+    "34 anos.",
+    "40 anos.",
+    "30 anos.",
+    "20 anos."
+   ],
+   "correta": 4,
+   "explicacao": "Seja b a idade atual de Bruno; Ana tem 48 − b. 1) Daqui a 6 anos: Bruno b + 6 e Ana 54 − b. 2) Condição: 54 − b = 2(b + 6) = 2b + 12, então 42 = 3b e b = 14; Ana tem 34. Conferência: daqui a 6 anos, 40 = 2 × 20. 3) A diferença de idades não muda com o tempo: 34 − 14 = 20 hoje e também daqui a 10 anos (44 − 24 = 20). Distratores: 14 e 34 são as idades atuais (valores intermediários); 40 é a idade de Ana daqui a 6 anos; 30 sai de somar os 10 anos à diferença, como se ela crescesse com o tempo."
+  },
+  {
+   "id": "m08-q21",
+   "sub": "ingressos inteira e meia",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Para uma apresentação no teatro municipal, a prefeitura vendeu 120 ingressos: a inteira custava R$ 30,00 e a meia-entrada, R$ 15,00. A arrecadação total foi de R$ 2.850,00. O número de meias-entradas vendidas foi",
+   "alternativas": [
+    "20",
+    "50",
+    "60",
+    "70",
+    "95"
+   ],
+   "correta": 1,
+   "explicacao": "<b>1.</b> Monte o sistema: i + m = 120 e 30i + 15m = 2.850.<br><b>2.</b> Atalho da suposição: se os 120 fossem meia, a arrecadação seria 120 × 15 = 1.800 reais.<br><b>3.</b> Sobram 2.850 − 1.800 = 1.050 reais. Cada inteira no lugar de uma meia acrescenta 30 − 15 = 15 reais: 1.050 ÷ 15 = 70 inteiras.<br><b>4.</b> Meias: 120 − 70 = <b>50</b>.<br><b>Conferência:</b> 70 × 30 + 50 × 15 = 2.100 + 750 = 2.850.<br>De onde vêm os erros: 70 é o número de inteiras (o atalho entrega o tipo mais caro quando se supõe tudo do mais barato); 20 é a diferença entre inteiras e meias; 60 é dividir 120 ao meio sem usar o valor arrecadado; 95 é dividir 2.850 por 30, como se todos fossem inteira."
+  },
+  {
+   "id": "m08-q22",
+   "sub": "questões de 2 e de 5 pontos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma prova de seleção de fiscais da prefeitura tem 30 questões: algumas valem 2 pontos e as demais valem 5 pontos, somando 90 pontos no total. Juntas, as questões de 2 pontos valem",
+   "alternativas": [
+    "20 pontos",
+    "30 pontos",
+    "40 pontos",
+    "50 pontos",
+    "60 pontos"
+   ],
+   "correta": 2,
+   "explicacao": "<b>1.</b> Sistema: d + c = 30 (quantidade) e 2d + 5c = 90 (pontos).<br><b>2.</b> Suponha todas de 2 pontos: 30 × 2 = 60 pontos. Faltam 90 − 60 = 30 pontos.<br><b>3.</b> Cada questão de 5 no lugar de uma de 2 acrescenta 3 pontos: 30 ÷ 3 = 10 questões de 5 pontos; logo, 20 questões de 2 pontos.<br><b>4.</b> A pergunta não é quantas questões, e sim quanto elas valem juntas: 20 × 2 = <b>40 pontos</b>.<br><b>Conferência:</b> 40 + 10 × 5 = 40 + 50 = 90.<br>De onde vêm os erros: 20 é o número de questões de 2 pontos (parar antes da última linha); 50 é o valor do grupo de 5 pontos; 60 é a pontuação da suposição; 30 é a sobra de pontos do passo 2."
+  },
+  {
+   "id": "m08-q23",
+   "sub": "soma e diferença",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Duas equipes da prefeitura pavimentaram, juntas, 1.200 metros de rua em um mês. A equipe A pavimentou 200 metros a mais que a equipe B. A equipe B pavimentou",
+   "alternativas": [
+    "400 m",
+    "500 m",
+    "600 m",
+    "700 m",
+    "1.000 m"
+   ],
+   "correta": 1,
+   "explicacao": "<b>1.</b> Sistema: A + B = 1.200 e A − B = 200.<br><b>2.</b> Somando as equações (método da adição): 2A = 1.400, então A = 700 m.<br><b>3.</b> B = 1.200 − 700 = <b>500 m</b>. Atalho direto: menor = (soma − diferença) ÷ 2 = (1.200 − 200) ÷ 2 = 500.<br><b>Conferência:</b> 700 + 500 = 1.200 e 700 − 500 = 200.<br>De onde vêm os erros: 700 m é a equipe A (responder o outro número); 1.000 m é fazer soma menos diferença e esquecer de dividir por 2, pegadinha já usada pela banca; 600 m é dividir 1.200 ao meio ignorando a diferença; 400 m é dividir ao meio e depois tirar os 200 m inteiros de B, quando a diferença deveria ser repartida entre as duas equipes."
+  },
+  {
+   "id": "m08-q24",
+   "sub": "carros e motos (rodas)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No pátio municipal de veículos apreendidos há apenas carros e motos, num total de 35 veículos e 110 rodas. O número de carros supera o número de motos em",
+   "alternativas": [
+    "5",
+    "10",
+    "15",
+    "20",
+    "40"
+   ],
+   "correta": 0,
+   "explicacao": "<b>1.</b> Sistema: c + m = 35 e 4c + 2m = 110.<br><b>2.</b> Suponha que todos fossem motos: 35 × 2 = 70 rodas.<br><b>3.</b> Sobram 110 − 70 = 40 rodas. Cada carro no lugar de uma moto acrescenta 2 rodas: 40 ÷ 2 = 20 carros.<br><b>4.</b> Motos: 35 − 20 = 15. Diferença pedida: 20 − 15 = <b>5</b>.<br><b>Conferência:</b> 20 × 4 + 15 × 2 = 80 + 30 = 110.<br>De onde vêm os erros: 20 é o número de carros e 15 o de motos (a pergunta é a diferença); 40 é a sobra de rodas sem dividir por 2; 10 é dividir a sobra por 4 (as rodas de um carro) em vez de por 2 (a diferença entre carro e moto)."
+  },
+  {
+   "id": "m08-q25",
+   "sub": "mistura de dois preços",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Para replantar canteiros, a prefeitura comprou 50 kg de uma mistura de duas sementes de grama: uma custa R$ 12,00 o quilo e a outra, R$ 20,00 o quilo. O preço médio da mistura saiu a R$ 15,20 o quilo. A quantidade da semente mais barata na mistura é",
+   "alternativas": [
+    "20 kg",
+    "25 kg",
+    "30 kg",
+    "35 kg",
+    "38 kg"
+   ],
+   "correta": 2,
+   "explicacao": "<b>1.</b> Valor total da mistura: 50 × 15,20 = 760 reais.<br><b>2.</b> Sistema: b + c = 50 e 12b + 20c = 760.<br><b>3.</b> Suponha tudo da barata: 50 × 12 = 600 reais. Sobram 760 − 600 = 160 reais; cada quilo da cara no lugar da barata acrescenta 8 reais: 160 ÷ 8 = 20 kg da cara.<br><b>4.</b> Barata: 50 − 20 = <b>30 kg</b>.<br><b>Conferência:</b> 30 × 12 + 20 × 20 = 360 + 400 = 760.<br>De onde vêm os erros: 20 kg é a semente mais cara (o atalho entrega a cara); 25 kg é supor mistura meio a meio, que daria preço médio de 16 reais, e não 15,20; 38 kg é dividir 760 por 20, como se tudo fosse da semente cara; 35 kg é vizinho numérico. Preço médio abaixo da média simples indica mais semente barata, o que confirma 30 kg."
+  },
+  {
+   "id": "m08-q26",
+   "sub": "acertos e erros com perda",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Num teste de capacitação de fiscais de obras, cada acerto vale 3 pontos e cada erro desconta 1 ponto. Um fiscal respondeu todas as 40 questões e obteve 88 pontos. O número de questões que ele errou foi",
+   "alternativas": [
+    "8",
+    "12",
+    "16",
+    "24",
+    "32"
+   ],
+   "correta": 0,
+   "explicacao": "<b>1.</b> Sistema: a + e = 40 e 3a − e = 88 (o erro entra com sinal de menos).<br><b>2.</b> Somando as equações: 4a = 128, logo a = 32 acertos e e = 40 − 32 = <b>8</b> erros.<br><b>Atalho:</b> acertando tudo, seriam 40 × 3 = 120 pontos. Faltaram 120 − 88 = 32. Cada erro custa 3 (o que deixou de ganhar) + 1 (o desconto) = 4 pontos: 32 ÷ 4 = 8.<br><b>Conferência:</b> 32 × 3 − 8 = 96 − 8 = 88.<br>De onde vêm os erros: 32 é o número de acertos; 16 aparece quando se escreve 3a + e = 88, somando o erro em vez de descontar (daria 24 acertos e 16 erros, e 24 também está entre as opções); 12 é vizinho numérico."
+  },
+  {
+   "id": "m08-q27",
+   "sub": "dois produtos em duas compras; pergunta x + y",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O almoxarifado de obras pagou R$ 340,00 por 3 sacos de cimento e 2 latas de tinta e, em outra compra com os mesmos preços, R$ 360,00 por 2 sacos de cimento e 3 latas de tinta. O preço de 1 saco de cimento mais 1 lata de tinta é",
+   "alternativas": [
+    "R$ 20,00",
+    "R$ 60,00",
+    "R$ 70,00",
+    "R$ 80,00",
+    "R$ 140,00"
+   ],
+   "correta": 4,
+   "explicacao": "<b>1.</b> Sistema: 3c + 2t = 340 e 2c + 3t = 360.<br><b>2.</b> A pergunta é c + t. Somando as duas equações: 5c + 5t = 700. Dividindo tudo por 5: c + t = <b>140 reais</b>. Não é preciso achar cada preço.<br><b>3.</b> Para conferir: subtraindo, c − t = 340 − 360 = −20, ou seja, a tinta custa 20 a mais. Com c + t = 140: t = 80 e c = 60.<br><b>Conferência:</b> 3 × 60 + 2 × 80 = 180 + 160 = 340; 2 × 60 + 3 × 80 = 120 + 240 = 360.<br>De onde vêm os erros: 60 e 80 são os preços isolados (resposta intermediária); 20 é a diferença entre eles; 70 é dividir 700 por 10, somando todos os itens das duas compras em vez de perceber que cada produto aparece 5 vezes."
+  },
+  {
+   "id": "m08-q28",
+   "sub": "tempos em minutos e segundos",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um fiscal da prefeitura analisou 60 processos de alvará em 1 hora e 15 minutos de trabalho. Cada processo simples levou 45 segundos e cada processo complexo, 2 minutos e 15 segundos. O tempo total que ele dedicou aos processos complexos foi de",
+   "alternativas": [
+    "30 minutos",
+    "37 minutos e 30 segundos",
+    "40 minutos",
+    "43 minutos",
+    "45 minutos"
+   ],
+   "correta": 4,
+   "explicacao": "<b>1.</b> Converta tudo para segundos: 1 h 15 min = 75 × 60 = 4.500 s; 2 min 15 s = 135 s.<br><b>2.</b> Sistema: s + c = 60 e 45s + 135c = 4.500.<br><b>3.</b> Suponha todos simples: 60 × 45 = 2.700 s. Sobram 4.500 − 2.700 = 1.800 s; cada complexo acrescenta 135 − 45 = 90 s: 1.800 ÷ 90 = 20 complexos (e 40 simples).<br><b>4.</b> Tempo nos complexos: 20 × 135 = 2.700 s = <b>45 minutos</b>.<br><b>Conferência:</b> simples 40 × 45 = 1.800 s = 30 min; 30 + 45 = 75 min.<br>De onde vêm os erros: 30 minutos é o tempo dos simples; 43 minutos é ler 2 min 15 s como 2,15 min (20 × 2,15); 40 minutos é ignorar os 15 segundos (20 × 2); 37 min 30 s é dividir o tempo total ao meio."
+  },
+  {
+   "id": "m08-q29",
+   "sub": "idades",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na Secretaria de Obras, a soma das idades de um engenheiro e de seu estagiário é 70 anos. Daqui a 4 anos, o engenheiro terá o dobro da idade do estagiário. A diferença entre as idades dos dois é de",
+   "alternativas": [
+    "22 anos",
+    "26 anos",
+    "30 anos",
+    "44 anos",
+    "48 anos"
+   ],
+   "correta": 1,
+   "explicacao": "<b>1.</b> Hoje: E + S = 70.<br><b>2.</b> Daqui a 4 anos os DOIS envelhecem: E + 4 = 2(S + 4), logo E + 4 = 2S + 8 e E = 2S + 4.<br><b>3.</b> Substituindo na primeira: 2S + 4 + S = 70, então 3S = 66 e S = 22. E = 70 − 22 = 48.<br><b>4.</b> Diferença: 48 − 22 = <b>26 anos</b>.<br><b>Conferência:</b> daqui a 4 anos, 52 e 26, e 52 é o dobro de 26.<br>De onde vêm os erros: 22 e 48 são as idades isoladas (a pergunta é a diferença); 44 é o dobro da idade atual do estagiário; 30 é somar os 4 anos à diferença, como se ela mudasse com o tempo. A diferença de idades é sempre a mesma: hoje 26, daqui a 4 anos também 26."
+  },
+  {
+   "id": "m08-q30",
+   "sub": "três incógnitas com relação e total ponderado",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Para a iluminação de praças, a prefeitura comprou 60 luminárias de três modelos: o modelo A custa R$ 80,00, o modelo B, R$ 150,00 e o modelo C, R$ 200,00. Foram compradas 10 luminárias do modelo B a mais que do modelo C, e o gasto total foi de R$ 7.400,00. O valor gasto somente com as luminárias do modelo B foi",
+   "alternativas": [
+    "R$ 1.500,00",
+    "R$ 2.000,00",
+    "R$ 2.400,00",
+    "R$ 3.000,00",
+    "R$ 4.500,00"
+   ],
+   "correta": 3,
+   "explicacao": "<b>1.</b> Escreva tudo em função de C = z: B = z + 10 e A = 60 − z − (z + 10) = 50 − 2z.<br><b>2.</b> Gasto: 80(50 − 2z) + 150(z + 10) + 200z = 7.400.<br><b>3.</b> Distribua: 4.000 − 160z + 150z + 1.500 + 200z = 7.400, ou seja, 5.500 + 190z = 7.400, logo 190z = 1.900 e z = 10.<br><b>4.</b> C = 10, B = 20, A = 30. Gasto com B: 20 × 150 = <b>R$ 3.000,00</b>.<br><b>Conferência:</b> 30 × 80 + 20 × 150 + 10 × 200 = 2.400 + 3.000 + 2.000 = 7.400; 30 + 20 + 10 = 60.<br>De onde vêm os erros: 2.400 e 2.000 são os gastos com A e com C; 1.500 é multiplicar só os 10 a mais por 150; 4.500 é usar 30 luminárias (a quantidade de A) com o preço de B."
+  },
+  {
+   "id": "m08-q31",
+   "sub": "três preços: soma, um dobrado, diferença",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um kit de segurança para a obra tem capacete, luvas e botas e custa R$ 180,00. Se as botas custassem o dobro, o kit sairia por R$ 280,00. As luvas custam R$ 30,00 a menos que o capacete. O preço do capacete é",
+   "alternativas": [
+    "R$ 25,00",
+    "R$ 40,00",
+    "R$ 50,00",
+    "R$ 55,00",
+    "R$ 100,00"
+   ],
+   "correta": 3,
+   "explicacao": "<b>1.</b> Equações: c + l + b = 180 e c + l + 2b = 280. Elas só diferem em um b.<br><b>2.</b> Subtraindo: b = 280 − 180 = 100 reais (botas).<br><b>3.</b> Sobra c + l = 180 − 100 = 80, com c − l = 30: é soma e diferença.<br><b>4.</b> Capacete (o maior) = (80 + 30) ÷ 2 = <b>55 reais</b>; luvas = 80 − 55 = 25.<br><b>Conferência:</b> 55 + 25 + 100 = 180; 55 + 25 + 200 = 280; 55 − 25 = 30.<br>De onde vêm os erros: 100 é o preço das botas (primeiro valor achado); 25 é o preço das luvas (o outro número); 40 é dividir 80 ao meio ignorando a diferença; 50 é fazer 80 − 30 sem dividir por 2."
+  },
+  {
+   "id": "m08-q32",
+   "sub": "cédulas de dois valores",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Ao fim de uma feira municipal, o caixa da taxa de ocupação tinha apenas cédulas de R$ 10,00 e de R$ 50,00: eram 26 cédulas, totalizando R$ 620,00. O número de cédulas de R$ 10,00 era",
+   "alternativas": [
+    "8",
+    "9",
+    "13",
+    "17",
+    "26"
+   ],
+   "correta": 3,
+   "explicacao": "<b>1.</b> Sistema: d + c = 26 e 10d + 50c = 620.<br><b>2.</b> Suponha todas de 10 reais: 26 × 10 = 260 reais.<br><b>3.</b> Sobram 620 − 260 = 360 reais. Cada cédula de 50 no lugar de uma de 10 acrescenta 40 reais: 360 ÷ 40 = 9 cédulas de 50.<br><b>4.</b> Cédulas de 10: 26 − 9 = <b>17</b>.<br><b>Conferência:</b> 17 × 10 + 9 × 50 = 170 + 450 = 620.<br>De onde vêm os erros: 9 é o número de cédulas de 50 (o atalho entrega a cédula de maior valor quando se supõe tudo da menor); 8 é a diferença entre as quantidades; 13 é dividir as 26 cédulas ao meio sem usar o valor total; 26 é o total de cédulas."
+  },
+  {
+   "id": "m08-q33",
+   "sub": "substituição com relação dada; passos encadeados",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Uma frente de obra da prefeitura tem 34 trabalhadores, entre pedreiros e serventes. O número de serventes é igual ao dobro do número de pedreiros, menos 5. A diária de um pedreiro é R$ 250,00 e a de um servente, R$ 150,00. O custo de um dia de trabalho de toda a equipe é",
+   "alternativas": [
+    "R$ 3.150,00",
+    "R$ 3.250,00",
+    "R$ 6.400,00",
+    "R$ 6.800,00",
+    "R$ 7.200,00"
+   ],
+   "correta": 2,
+   "explicacao": "<b>1.</b> Sistema: p + s = 34 e s = 2p − 5.<br><b>2.</b> Substituição: p + 2p − 5 = 34, então 3p = 39 e p = 13 pedreiros; s = 2 × 13 − 5 = 21 serventes.<br><b>3.</b> Custo diário: 13 × 250 + 21 × 150 = 3.250 + 3.150 = <b>R$ 6.400,00</b>.<br><b>Conferência:</b> 13 + 21 = 34 e 21 = 26 − 5.<br>De onde vêm os erros: 3.250 é só o custo dos pedreiros e 3.150 só o dos serventes (parar num valor intermediário); 7.200 é trocar as diárias (13 × 150 + 21 × 250); 6.800 é multiplicar os 34 trabalhadores pela média simples das diárias, 200 reais, o que só valeria se as quantidades fossem iguais."
+  },
+  {
+   "id": "m08-q34",
+   "sub": "placar com pontuações e relações encadeadas",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Num torneio de futsal entre secretarias, vitória vale 3 pontos, empate vale 1 e derrota não pontua. A equipe de Obras disputou 15 jogos, perdeu 3 e somou 28 pontos. A equipe de Fiscalização venceu 2 jogos a mais que a de Obras e empatou a metade dos jogos que Obras empatou. A pontuação da equipe de Fiscalização foi",
+   "alternativas": [
+    "28 pontos",
+    "30 pontos",
+    "32 pontos",
+    "34 pontos",
+    "36 pontos"
+   ],
+   "correta": 2,
+   "explicacao": "<b>1.</b> Obras: jogos sem derrota = 15 − 3 = 12, então v + e = 12 e 3v + e = 28.<br><b>2.</b> Subtraindo: 2v = 16, logo v = 8 vitórias e e = 4 empates (conferência: 24 + 4 = 28).<br><b>3.</b> Fiscalização: vitórias = 8 + 2 = 10; empates = 4 ÷ 2 = 2.<br><b>4.</b> Pontos: 10 × 3 + 2 × 1 = <b>32 pontos</b>.<br>De onde vêm os erros: 28 é a pontuação de Obras (responder a equipe errada); 30 é contar só as vitórias e esquecer os empates; 34 é manter os 4 empates de Obras sem tomar a metade; 36 é somar 2 aos empates em vez de dividir por 2 (10 vitórias e 6 empates). Usar v + e = 15, esquecendo as 3 derrotas, não dá número inteiro: sinal de que a montagem está errada."
+  },
+  {
+   "id": "m08-q35",
+   "sub": "soma e diferença; percentual de um sobre o outro",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Dois lotes de tubos de PVC entregues numa obra somam 450 unidades, e um lote tem 50 tubos a mais que o outro. O número de tubos do lote menor corresponde, em relação ao do lote maior, a",
+   "alternativas": [
+    "20%",
+    "25%",
+    "75%",
+    "80%",
+    "125%"
+   ],
+   "correta": 3,
+   "explicacao": "<b>1.</b> Soma e diferença: maior = (450 + 50) ÷ 2 = 250; menor = 450 − 250 = 200.<br><b>2.</b> Menor em relação ao maior: 200 ÷ 250 = 0,8 = <b>80%</b>.<br><b>Conferência:</b> 250 + 200 = 450 e 250 − 200 = 50.<br>De onde vêm os erros: 125% é inverter a razão (250 ÷ 200, o maior em relação ao menor); 20% é 50 ÷ 250, a diferença em relação ao maior; 25% é 50 ÷ 200, a diferença em relação ao menor; 75% é tirar 25% de 100%, misturando a diferença sobre o menor com a comparação pedida. Leia quem é a parte (o menor) e quem é a base (o maior, que vem depois de \"em relação a\")."
+  },
+  {
+   "id": "m08-q36",
+   "sub": "soma e diferença; igualar quantidades",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Dois depósitos da prefeitura guardam, juntos, 900 sacos de cimento, e o depósito A tem 140 sacos a mais que o depósito B. Para que os dois fiquem com a mesma quantidade, o número de sacos que deve ser transferido de A para B é",
+   "alternativas": [
+    "70",
+    "140",
+    "380",
+    "450",
+    "520"
+   ],
+   "correta": 0,
+   "explicacao": "<b>1.</b> Soma e diferença: A = (900 + 140) ÷ 2 = 520 e B = 900 − 520 = 380.<br><b>2.</b> Cada um deve ficar com 900 ÷ 2 = 450.<br><b>3.</b> A deve ceder 520 − 450 = <b>70 sacos</b>. Atalho: quem tem D a mais cede D ÷ 2, porque cada saco transferido diminui A em 1 e aumenta B em 1, fechando a diferença de 2 em 2.<br><b>Conferência:</b> 520 − 70 = 450 e 380 + 70 = 450.<br>De onde vêm os erros: 140 é transferir a diferença inteira, o que inverteria a situação (B ficaria com 140 a mais); 450 é a quantidade final de cada depósito; 520 e 380 são os estoques atuais de A e de B."
+  },
+  {
+   "id": "m08-q37",
+   "sub": "fórmula dada e duas máquinas",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "O custo de locação de uma máquina por dia é dado por C = F + t × h, em que F é uma taxa fixa, t é o valor por hora e h é o número de horas trabalhadas. Para uma retroescavadeira e um rolo compactador, a soma das taxas fixas é R$ 500,00 e a soma dos valores por hora é R$ 220,00. Num dia, a retroescavadeira trabalhou 4 horas e custou R$ 780,00, e o rolo trabalhou 6 horas e custou R$ 800,00. A diferença entre os valores por hora das duas máquinas é",
+   "alternativas": [
+    "R$ 20,00",
+    "R$ 40,00",
+    "R$ 100,00",
+    "R$ 120,00",
+    "R$ 240,00"
+   ],
+   "correta": 0,
+   "explicacao": "<b>1.</b> Chame de F e t os valores da retroescavadeira. Os do rolo são 500 − F e 220 − t.<br><b>2.</b> Retroescavadeira: F + 4t = 780.<br><b>3.</b> Rolo: (500 − F) + 6(220 − t) = 800, então 500 − F + 1.320 − 6t = 800, ou seja, F + 6t = 1.020.<br><b>4.</b> Subtraindo a equação do passo 2: 2t = 240, logo t = 120 e F = 780 − 480 = 300.<br><b>5.</b> Rolo: valor por hora 220 − 120 = 100 (taxa fixa 200). Diferença: 120 − 100 = <b>R$ 20,00</b>.<br><b>Conferência:</b> 300 + 4 × 120 = 780; 200 + 6 × 100 = 800.<br>De onde vêm os erros: 120 e 100 são os valores por hora isolados; 240 é parar em 2t sem dividir por 2; 40 é dobrar a diferença por engano."
+  },
+  {
+   "id": "m08-q38",
+   "sub": "acertos e erros com questões em branco",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Numa prova de 50 questões, cada acerto vale 2 pontos, cada erro desconta 1 ponto e questão em branco vale zero. Um candidato deixou 5 questões em branco e fez 63 pontos. O número de questões que ele acertou foi",
+   "alternativas": [
+    "9",
+    "27",
+    "36",
+    "41",
+    "45"
+   ],
+   "correta": 2,
+   "explicacao": "<b>1.</b> Exceção à regra: as brancas não entram na conta. Respondidas = 50 − 5 = 45, então a + e = 45.<br><b>2.</b> Pontos: 2a − e = 63.<br><b>3.</b> Somando as equações: 3a = 108, logo a = <b>36</b> e e = 9.<br><b>Conferência:</b> 36 × 2 − 9 = 72 − 9 = 63; 36 + 9 + 5 = 50.<br>De onde vêm os erros: usar a + e = 50, esquecendo as brancas, leva a 3a = 113, que não dá inteiro (sinal de montagem errada); 9 é o número de erros; 45 é o número de questões respondidas; 27 é a diferença entre acertos e erros; 41 é somar as 5 brancas aos acertos."
+  },
+  {
+   "id": "m08-q39",
+   "sub": "substituição com relação de triplo; pergunta a diferença",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No setor de fiscalização de uma prefeitura, há 24 servidores entre engenheiros e arquitetos. O número de engenheiros é o triplo do número de arquitetos. A diferença entre o número de engenheiros e o de arquitetos é",
+   "alternativas": [
+    "6",
+    "12",
+    "16",
+    "18",
+    "24"
+   ],
+   "correta": 1,
+   "explicacao": "<b>1.</b> Sistema: e + a = 24 e e = 3a.<br><b>2.</b> Substituição: 3a + a = 24, então 4a = 24 e a = 6 arquitetos.<br><b>3.</b> Engenheiros: 3 × 6 = 18. Diferença: 18 − 6 = <b>12</b>.<br><b>Conferência:</b> 18 + 6 = 24 e 18 é o triplo de 6.<br>De onde vêm os erros: 6 e 18 são as quantidades isoladas (a pergunta é a diferença); 16 vem de dividir 24 por 3 (8, contando o triplo como se fosse o total de partes) e fazer 24 − 8; 24 é o total. O triplo de a junto com o próprio a formam 4 partes iguais, não 3."
+  },
+  {
+   "id": "m08-q40",
+   "sub": "dados em texto de tabela; produção diária",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Duas frentes de trabalho constroem calçadas, cada uma com produção diária constante. Na primeira semana, a frente A trabalhou 3 dias e a frente B, 2 dias, e juntas fizeram 1.300 m². Na segunda semana, a frente A trabalhou 2 dias e a frente B, 4 dias, e juntas fizeram 1.400 m². Trabalhando as duas ao mesmo tempo durante 5 dias, a área total de calçada construída será de",
+   "alternativas": [
+    "500 m²",
+    "1.000 m²",
+    "1.500 m²",
+    "2.500 m²",
+    "2.700 m²"
+   ],
+   "correta": 3,
+   "explicacao": "<b>1.</b> Seja a e b a produção diária de cada frente: 3a + 2b = 1.300 e 2a + 4b = 1.400.<br><b>2.</b> Simplifique a segunda dividindo por 2: a + 2b = 700, então a = 700 − 2b.<br><b>3.</b> Substitua na primeira: 3(700 − 2b) + 2b = 1.300, então 2.100 − 4b = 1.300 e b = 200 m² por dia; a = 700 − 400 = 300 m² por dia.<br><b>4.</b> Juntas: 300 + 200 = 500 m² por dia; em 5 dias: 5 × 500 = <b>2.500 m²</b>.<br><b>Conferência:</b> 900 + 400 = 1.300; 600 + 800 = 1.400.<br>De onde vêm os erros: 500 m² é a produção de um dia só (parar antes da última linha); 1.500 m² e 1.000 m² são as frentes A e B isoladas em 5 dias; 2.700 m² é somar as produções das duas semanas, que não correspondem a 5 dias de trabalho conjunto."
+  }
+ ]
+}

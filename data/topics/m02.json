@@ -1,0 +1,1042 @@
+{
+ "id": "m02",
+ "materia": "mat",
+ "titulo": "MMC e MDC",
+ "resumo": [
+  "<b>MDC</b> (máximo divisor comum) é o maior número que divide todos ao mesmo tempo. Use para <b>repartir sem sobra</b>: maior número de kits ou equipes iguais, maior pedaço, maior ladrilho quadrado.",
+  "<b>MMC</b> (mínimo múltiplo comum) é o menor número, diferente de zero, que é múltiplo de todos. Use para <b>eventos que voltam a coincidir</b>: \"a cada 12 e a cada 16 min; quando juntos de novo?\".",
+  "<b>Decomposição simultânea</b>: no MDC, divida só pelos primos que dividem todos e pare; no MMC, divida enquanto algum dividir, até tudo virar 1. Nos dois, multiplique os primos usados.",
+  "<b>MMC de cabeça</b>: percorra a tabuada do maior número até todos dividirem. Para 12, 16 e 24: o 24 não serve, o 48 serve.",
+  "<b>Kits e grupos</b>: o MDC é o número de grupos; a banca pede a composição (cada quantidade ÷ MDC). Com 36 e 60: 12 kits de 3 + 5 = 8 itens. O próprio MDC costuma estar entre as alternativas.",
+  "<b>Medidas</b>: converta para centímetros. Barras: pedaço = MDC e total = soma dos quocientes. Piso: lado do ladrilho = MDC e total = produto dos quocientes (240 × 400 cm → 80 cm → 3 × 5 = 15).",
+  "<b>Horário de reencontro</b>: some o MMC ao instante inicial e converta (48 min depois das 7h30 = 8h18). Dia da semana: tire os múltiplos de 7 e conte a sobra.",
+  "<b>Sobra comum</b>: se sempre sobra r, N = múltiplo do MMC + r; a faixa do enunciado escolhe o múltiplo (sobra 1 de 4 em 4, de 5 em 5 e de 6 em 6 → 61).",
+  "<b>Contagem</b>: ocorrências = tempo ÷ intervalo + 1, porque o instante zero conta. Sem o +1 quando o instante inicial não conta (\"depois das 18h\") ou o contorno é fechado (cerca em volta do terreno: estacas = vãos). Ciclo com pausa = trabalho + pausa.",
+  "<b>Ferramentas</b>: critérios de divisibilidade (2: par; 3 e 9: soma dos algarismos; 5: final 0 ou 5); algoritmo de Euclides (divisões sucessivas até resto zero); para dois números, MMC × MDC = a × b."
+ ],
+ "normas": [],
+ "licoes": [
+  {
+   "id": "m02-l1",
+   "titulo": "MDC: o maior número de kits iguais",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "O erro que derruba: marcar o próprio MDC",
+     "html": "<p>Almoxarifado da obra: <b>36 capacetes</b> e <b>60 pares de luvas</b>. Monte o <b>maior número de kits iguais</b>, sem sobrar nada. Quantos itens tem cada kit?</p><svg viewBox=\"0 0 320 96\"><rect x=\"8\" y=\"8\" width=\"150\" height=\"80\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"83\" y=\"30\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">1 kit</text><text x=\"83\" y=\"52\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">3 capacetes</text><text x=\"83\" y=\"72\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">5 pares de luvas</text><text x=\"240\" y=\"40\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">× 12 kits</text><text x=\"240\" y=\"62\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">= 36 capacetes</text><text x=\"240\" y=\"80\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">e 60 pares de luvas</text></svg><p>O candidato acha 12 e marca 12. Errou: 12 é o <b>número de kits</b>. Cada kit leva 3 capacetes + 5 pares de luvas = <b>8 itens</b>.</p><div class=\"callout\"><b>Frase-gatilho:</b> \"maior número de grupos iguais, sem sobra\" → <b>MDC</b>, o maior número que divide todos ao mesmo tempo.</div>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Como achar o MDC: só divida quando todos dividem",
+     "html": "<p>Escreva os números lado a lado. Divida pelos números <b>primos</b> (2, 3, 5, 7…), mas só quando o primo divide <b>todos</b>. Não dá mais? Pare.</p><table><thead><tr><th>capacetes</th><th>luvas</th><th>dividi por</th></tr></thead><tbody><tr><td>36</td><td>60</td><td>2</td></tr><tr><td>18</td><td>30</td><td>2</td></tr><tr><td>9</td><td>15</td><td>3</td></tr><tr><td>3</td><td>5</td><td>nada divide os dois: pare</td></tr></tbody></table><p><b>MDC</b> = 2 × 2 × 3 = <b>12</b> (multiplique a coluna da direita).</p><div class=\"callout\">Bônus: a última linha, <b>3 e 5</b>, já é o que vai em cada kit.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Saquinhos de parafusos e buchas",
+     "enunciado": "Um encarregado tem 48 parafusos e 72 buchas e quer montar o maior número possível de saquinhos iguais, sem sobrar peça. Quantas peças vão em cada saquinho?",
+     "passos": [
+      "Reconheça a frase: \"maior número de saquinhos iguais, sem sobra\" pede o <b>MDC</b> de 48 e 72.",
+      "Divida os dois por 2, porque os dois são pares: 48 ÷ 2 = 24 e 72 ÷ 2 = 36.",
+      "Divida por 2 de novo, porque continuam pares: 24 ÷ 2 = 12 e 36 ÷ 2 = 18.",
+      "Mais uma vez por 2: 12 ÷ 2 = 6 e 18 ÷ 2 = 9. Agora o 9 é ímpar: o 2 não serve mais.",
+      "Tente o 3: 6 ÷ 3 = 2 e 9 ÷ 3 = 3. Entre 2 e 3, nenhum primo divide os dois: pare.",
+      "Multiplique os divisores usados: 2 × 2 × 2 × 3 = <b>24</b>. O MDC é 24: são 24 saquinhos.",
+      "Leia a última linha: sobrou 2 e 3. Cada saquinho leva 2 parafusos e 3 buchas: 2 + 3 = <b>5 peças</b>."
+     ],
+     "resposta": "<b>5 peças por saquinho</b> (2 parafusos + 3 buchas), em 24 saquinhos. Checagem: 24 × 2 = 48 e 24 × 3 = 72. O 24 é o número de saquinhos, não a resposta."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma escola tem 40 cadernos e 60 lápis e vai montar o maior número possível de kits iguais, sem sobra. Quantos itens tem cada kit?",
+     "alternativas": [
+      "5",
+      "10",
+      "20",
+      "100"
+     ],
+     "correta": 0,
+     "explicacao": "O MDC de 40 e 60 é 20: são 20 kits. Cada kit leva 40 ÷ 20 = 2 cadernos e 60 ÷ 20 = 3 lápis, total de 5 itens. Quem marca 20 respondeu o número de kits; o 10 sai de quem dividiu só por 10 e parou (10 kits de 4 + 6 itens), mas 10 não é o maior número de kits; 100 é a soma de tudo."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Primos e testes rápidos: qual divisor tentar",
+     "html": "<p><b>Primo</b> é o número que só se divide por 1 e por ele mesmo: 2, 3, 5, 7, 11, 13… O 1 não é primo. O 2 é o único primo par.</p><p>Para saber se a divisão é exata sem fazer a conta:</p><table><thead><tr><th>divide por</th><th>quando</th></tr></thead><tbody><tr><td>2</td><td>termina em 0, 2, 4, 6 ou 8</td></tr><tr><td>3</td><td>a soma dos algarismos divide por 3</td></tr><tr><td>5</td><td>termina em 0 ou 5</td></tr><tr><td>9</td><td>a soma dos algarismos divide por 9</td></tr><tr><td>10</td><td>termina em 0</td></tr></tbody></table><p>Exemplo: 84 → 8 + 4 = 12, e 12 divide por 3. Então 84 divide por 3.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Três quantidades, a mesma receita",
+     "enunciado": "Uma prefeitura recebeu 30 canetas, 45 lápis e 75 borrachas e vai montar o maior número possível de kits iguais, sem sobra. Quantos itens terá cada kit?",
+     "passos": [
+      "\"Maior número de kits iguais, sem sobra\": é o <b>MDC</b> de 30, 45 e 75.",
+      "O 2 serve? Não: 45 e 75 são ímpares. Só vale o primo que divide os três. Pule o 2.",
+      "O 3 serve? As somas dos algarismos são 3, 9 e 12, e todas dividem por 3. Então: 30 ÷ 3 = 10, 45 ÷ 3 = 15 e 75 ÷ 3 = 25.",
+      "O 5 serve? 10, 15 e 25 terminam em 0 ou 5. Então: 10 ÷ 5 = 2, 15 ÷ 5 = 3 e 25 ÷ 5 = 5.",
+      "Entre 2, 3 e 5 nenhum primo divide os três: pare. MDC = 3 × 5 = <b>15 kits</b>.",
+      "Leia a última linha: 2, 3 e 5. Cada kit tem 2 + 3 + 5 = <b>10 itens</b>."
+     ],
+     "resposta": "<b>10 itens por kit</b> (2 canetas, 3 lápis e 5 borrachas), em 15 kits. Checagem: 15 × 10 = 150, que é 30 + 45 + 75."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Para um treinamento de segurança, 42 pedreiros e 70 serventes serão divididos no maior número possível de equipes de mesma composição, sem sobrar ninguém. Quantas pessoas terá cada equipe?",
+     "alternativas": [
+      "7",
+      "8",
+      "14",
+      "16"
+     ],
+     "correta": 1,
+     "explicacao": "MDC de 42 e 70: dividindo por 2 fica 21 e 35; dividindo por 7 fica 3 e 5. MDC = 2 × 7 = 14 equipes, cada uma com 3 pedreiros + 5 serventes = 8 pessoas. O 14 é o número de equipes, a pegadinha clássica. O 16 aparece para quem dividiu só por 7 e parou: 7 equipes de 6 + 10 pessoas não é o maior número de equipes."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra o MDC de grupos",
+     "html": "<ul><li><b>O MDC costuma vir entre as alternativas</b>, mas raramente é a resposta. A pergunta costuma ser: itens por kit, pessoas por grupo ou a diferença entre dois tipos dentro do kit.</li><li><b>Releia a última linha</b> antes de marcar. Desconfie quando o primeiro número que você achou já está nas alternativas.</li><li><b>Disfarces:</b> as quantidades podem vir numa tabela ou como fração de um total. Ache as quantidades primeiro; depois, o MDC.</li></ul><div class=\"callout\">Roteiro: MDC = número de grupos → divida cada quantidade pelo MDC → responda o que foi pedido.</div>"
+    }
+   ]
+  },
+  {
+   "id": "m02-l2",
+   "titulo": "MMC: quando os ciclos se encontram de novo",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Quando as duas luzes piscam juntas de novo?",
+     "html": "<p>Uma luz de sinalização da obra pisca a cada <b>4 s</b>; outra, a cada <b>6 s</b>. Piscaram juntas agora. Quando piscam juntas de novo?</p><svg viewBox=\"0 0 320 112\"><text x=\"20\" y=\"16\" font-size=\"12\" fill=\"currentColor\">Luz A: a cada 4 s</text><line x1=\"20\" y1=\"30\" x2=\"300\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"20\" cy=\"30\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"113\" cy=\"30\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"207\" cy=\"30\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"300\" cy=\"30\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"20\" y=\"48\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">0</text><text x=\"113\" y=\"48\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">4</text><text x=\"207\" y=\"48\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">8</text><text x=\"300\" y=\"48\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">12</text><text x=\"20\" y=\"66\" font-size=\"12\" fill=\"currentColor\">Luz B: a cada 6 s</text><line x1=\"20\" y1=\"80\" x2=\"300\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"20\" cy=\"80\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"160\" cy=\"80\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"300\" cy=\"80\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"20\" y=\"98\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">0</text><text x=\"160\" y=\"98\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">6</text><text x=\"300\" y=\"98\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">12</text><line x1=\"300\" y1=\"20\" x2=\"300\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"292\" y=\"110\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\" font-weight=\"bold\">juntas no 12</text></svg><p>Só no <b>12</b>: é o menor número que está na tabuada do 4 <b>e</b> na do 6. Esse é o <b>MMC</b>, o mínimo múltiplo comum.</p><div class=\"callout\"><b>Frase-gatilho:</b> \"a cada… e a cada…; quando coincidem de novo?\" → <b>MMC</b>.</div>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Como achar o MMC: dois jeitos",
+     "html": "<p><b>De cabeça:</b> percorra a tabuada do <b>maior</b> até achar um número que os outros também dividem. Para 6 e 8: 8 não, 16 não, <b>24</b> sim.</p><p><b>No papel:</b> divida por primos enquanto <b>pelo menos um</b> dividir; quem não divide é só copiado. Vá até tudo virar 1.</p><table><thead><tr><th>1º número</th><th>2º número</th><th>dividi por</th></tr></thead><tbody><tr><td>6</td><td>8</td><td>2</td></tr><tr><td>3</td><td>4</td><td>2</td></tr><tr><td>3</td><td>2</td><td>2</td></tr><tr><td>3</td><td>1</td><td>3</td></tr><tr><td>1</td><td>1</td><td>fim</td></tr></tbody></table><p><b>MMC</b> = 2 × 2 × 2 × 3 = <b>24</b>.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Horário do reencontro",
+     "enunciado": "Três caminhões-betoneira saem da usina a cada 12, 16 e 24 minutos. Os três saíram juntos às 7h30. A que horas voltam a sair juntos pela primeira vez?",
+     "passos": [
+      "\"A cada… a cada… juntos de novo\": é o <b>MMC</b> de 12, 16 e 24.",
+      "Use a tabuada do maior, o 24. O próprio 24 serve? 24 ÷ 12 é exato, mas 24 ÷ 16 não é. Não serve.",
+      "Próximo da tabuada: 48. 48 ÷ 12 = 4 e 48 ÷ 16 = 3, os dois exatos. <b>MMC = 48 minutos</b>.",
+      "Some ao horário em duas etapas: 7h30 + 30 min = 8h00; dos 48 min ainda faltam 18. Então 8h00 + 18 min = <b>8h18</b>."
+     ],
+     "resposta": "<b>8h18</b>. Checagem: em 48 min o primeiro caminhão fez 4 ciclos, o segundo fez 3 e o terceiro fez 2, todos inteiros. O 48 sozinho não é a resposta: a pergunta pede o horário."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Dois vigias fazem a ronda a cada 20 min e a cada 30 min. Passaram juntos pela portaria às 22h. Quando passam juntos de novo pela primeira vez?",
+     "alternativas": [
+      "22h10",
+      "22h50",
+      "23h",
+      "8h do dia seguinte"
+     ],
+     "correta": 2,
+     "explicacao": "MMC de 20 e 30 pela tabuada do 30: o 30 não serve (20 não divide), o 60 serve. 60 min depois das 22h são 23h. Quem marca 22h10 usou o MDC, que é 10; 22h50 é a soma dos intervalos (20 + 30); 8h do dia seguinte vem de 20 × 30 = 600 min, que é múltiplo comum, mas não é o menor."
+    },
+    {
+     "t": "conceito",
+     "titulo": "MMC ou MDC? A frase entrega",
+     "html": "<table><thead><tr><th></th><th>MMC</th><th>MDC</th></tr></thead><tbody><tr><td>ideia</td><td>repetir até coincidir</td><td>repartir sem sobra</td></tr><tr><td>frase</td><td>\"a cada…\", \"juntos de novo\"</td><td>\"maior número de grupos iguais\", \"maior tamanho possível\"</td></tr><tr><td>cenário</td><td>ônibus, plantões, luzes, remédios, engrenagens</td><td>kits, equipes, cortar barras, ladrilhos</td></tr><tr><td>tamanho</td><td>igual ou maior que o maior número</td><td>igual ou menor que o menor número</td></tr></tbody></table><p>Teste de sanidade com 12 e 18: o MDC é <b>6</b> (ele cabe nos dois) e o MMC é <b>36</b> (os dois cabem nele). Resposta fora desse tamanho? Você trocou as ferramentas.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Dia da semana do reencontro",
+     "enunciado": "Uma equipe vistoria a obra A a cada 4 dias e a obra B a cada 6 dias. Numa segunda-feira, vistoriou as duas. Em que dia da semana as duas vistorias voltam a cair no mesmo dia pela primeira vez?",
+     "passos": [
+      "Coincidir de novo: <b>MMC</b> de 4 e 6. Tabuada do 6: o 6 não serve (4 não divide), o 12 serve. <b>MMC = 12 dias</b>.",
+      "A semana tem 7 dias, e a cada 7 dias o dia da semana se repete. Tire o 7 de dentro do 12: 12 − 7 = <b>5 dias</b> de sobra.",
+      "Conte 5 dias depois de segunda: terça (1), quarta (2), quinta (3), sexta (4), <b>sábado</b> (5)."
+     ],
+     "resposta": "<b>Sábado</b>, 12 dias depois. Checagem: 7 dias depois é segunda de novo; mais 5 dias, sábado. Erro comum: contar a própria segunda como dia 1 e parar na sexta."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma bomba trabalha 50 min e descansa 10 min. Outra trabalha 80 min e descansa 10 min. As duas foram ligadas juntas às 8h. A que horas voltam a ser ligadas juntas?",
+     "alternativas": [
+      "8h30",
+      "10h30",
+      "11h",
+      "14h40"
+     ],
+     "correta": 2,
+     "explicacao": "O ciclo completo é trabalho + pausa: 50 + 10 = 60 min e 80 + 10 = 90 min. MMC de 60 e 90 pela tabuada do 90: o 90 não serve (60 não divide), o 180 serve. 180 min = 3 h, então 11h. Quem marca 14h40 usou só os tempos de trabalho (MMC de 50 e 80 = 400 min); 10h30 é a soma dos ciclos; 8h30 usa o MDC, que é 30."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra o MMC",
+     "html": "<ul><li><b>A resposta é um horário ou um dia</b>, não o MMC. Some o MMC ao instante inicial.</li><li><b>Passou de 60 minutos?</b> Converta: 72 min = 1 h 12 min.</li><li><b>Dia da semana:</b> tire os múltiplos de 7 e conte só a sobra.</li><li><b>Ciclo com pausa:</b> ciclo = trabalho + pausa. Se a pergunta for sobre o início da pausa, liste os instantes de cada um e ache o primeiro em comum.</li><li><b>Datas (nível difícil):</b> conte os dias atravessando os meses, lembrando quantos dias cada mês tem.</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "m02-l3",
+   "titulo": "MDC em medidas: cortar barras e assentar ladrilhos",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Duas barras, pedaços iguais, sem perda",
+     "html": "<p>Uma barra de <b>180 cm</b> e outra de <b>300 cm</b>. Corte tudo em pedaços <b>iguais, do maior tamanho possível</b>, sem sobra.</p><svg viewBox=\"0 0 320 104\"><text x=\"10\" y=\"14\" font-size=\"12\" fill=\"currentColor\">180 cm: 3 pedaços</text><rect x=\"10\" y=\"20\" width=\"180\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"70\" y1=\"20\" x2=\"70\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"20\" x2=\"130\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"10\" y=\"58\" font-size=\"12\" fill=\"currentColor\">300 cm: 5 pedaços</text><rect x=\"10\" y=\"64\" width=\"300\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"70\" y1=\"64\" x2=\"70\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"64\" x2=\"130\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"190\" y1=\"64\" x2=\"190\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"250\" y1=\"64\" x2=\"250\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"40\" y=\"98\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">60 cm</text><text x=\"100\" y=\"98\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">60 cm</text><text x=\"160\" y=\"98\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">60 cm</text></svg><p>O tamanho do pedaço tem de dividir 180 e 300: é o <b>MDC = 60 cm</b>. São 3 + 5 = <b>8 pedaços</b>.</p><div class=\"callout\"><b>Frase-gatilho:</b> \"pedaços iguais do maior tamanho possível\" → <b>MDC</b>. E a pergunta costuma ser <b>quantos pedaços</b>.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Dois rolos de cabo",
+     "enunciado": "Dois rolos de cabo, um de 240 m e outro de 360 m, serão cortados em pedaços iguais, do maior comprimento possível, sem sobra. Quantos pedaços serão obtidos ao todo?",
+     "passos": [
+      "\"Pedaços iguais, maior comprimento, sem sobra\": é o <b>MDC</b> de 240 e 360.",
+      "Os dois terminam em zero: divida os dois por 10 e guarde esse 10. Fica 24 e 36.",
+      "MDC de 24 e 36: por 2 fica 12 e 18; por 2 fica 6 e 9; por 3 fica 2 e 3. Parou. 2 × 2 × 3 = 12.",
+      "Devolva o 10 guardado: 12 × 10 = <b>120 m</b>. Esse é o comprimento de cada pedaço.",
+      "Conte os pedaços de cada rolo: 240 ÷ 120 = 2 e 360 ÷ 120 = 3.",
+      "Barras e cabos: some. 2 + 3 = <b>5 pedaços</b>."
+     ],
+     "resposta": "<b>5 pedaços</b> de 120 m. Checagem: 5 × 120 = 600, que é 240 + 360. O 120 é o tamanho do pedaço, não a quantidade pedida."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Duas tábuas, de 90 cm e de 126 cm, serão cortadas em pedaços iguais, do maior tamanho possível, sem sobra. Quantos pedaços serão obtidos ao todo?",
+     "alternativas": [
+      "12",
+      "18",
+      "36",
+      "216"
+     ],
+     "correta": 0,
+     "explicacao": "MDC de 90 e 126: por 2 fica 45 e 63; por 3 fica 15 e 21; por 3 fica 5 e 7. MDC = 2 × 3 × 3 = 18 cm. Pedaços: 5 + 7 = 12. Quem marca 18 respondeu o tamanho do pedaço; 36 é a contagem com pedaços de 6 cm, que não é o maior tamanho; 216 é a soma das duas tábuas."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Ladrilho quadrado: o maior que cabe sem cortar",
+     "html": "<p>Piso de <b>2,40 m × 4,00 m</b>, ladrilhos <b>quadrados</b>, inteiros, do <b>maior tamanho possível</b>.</p><ol><li>Passe para centímetros: 240 e 400.</li><li>Lado do ladrilho = <b>MDC</b> = 80 cm.</li><li>Conte por lado: 240 ÷ 80 = 3 e 400 ÷ 80 = 5.</li><li>Multiplique: 3 × 5 = <b>15 ladrilhos</b>.</li></ol><svg viewBox=\"0 0 320 150\"><text x=\"170\" y=\"14\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">400 cm = 5 × 80 cm</text><rect x=\"70\" y=\"22\" width=\"200\" height=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"110\" y1=\"22\" x2=\"110\" y2=\"142\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"150\" y1=\"22\" x2=\"150\" y2=\"142\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"190\" y1=\"22\" x2=\"190\" y2=\"142\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"230\" y1=\"22\" x2=\"230\" y2=\"142\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"70\" y1=\"62\" x2=\"270\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"70\" y1=\"102\" x2=\"270\" y2=\"102\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"34\" y=\"78\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">240 cm</text><text x=\"34\" y=\"94\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">= 3 × 80</text><text x=\"90\" y=\"46\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">80</text></svg><div class=\"callout\">Barra: <b>some</b> os pedaços. Piso: <b>multiplique</b> fileiras por colunas.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Duas salas, o mesmo ladrilho",
+     "enunciado": "Duas salas retangulares, uma de 2,40 m × 3,60 m e outra de 1,20 m × 4,80 m, receberão ladrilhos quadrados iguais, inteiros, do maior tamanho possível. Quantos ladrilhos serão usados ao todo?",
+     "passos": [
+      "Converta tudo para centímetros: 240 e 360 na primeira sala; 120 e 480 na segunda.",
+      "O mesmo ladrilho tem de caber nas quatro medidas: é o <b>MDC</b> dos quatro números.",
+      "Atalho: teste o menor número, 120. 240 ÷ 120 = 2, 360 ÷ 120 = 3 e 480 ÷ 120 = 4. Ele divide todos, então o MDC é <b>120 cm</b>.",
+      "Primeira sala: 2 ladrilhos numa direção e 3 na outra. Piso multiplica: 2 × 3 = <b>6</b>.",
+      "Segunda sala: 120 ÷ 120 = 1 e 480 ÷ 120 = 4. 1 × 4 = <b>4</b>.",
+      "Some as duas salas: 6 + 4 = <b>10 ladrilhos</b>."
+     ],
+     "resposta": "<b>10 ladrilhos</b> de 120 cm de lado: 6 na primeira sala e 4 na segunda. O 120 é o lado do ladrilho; a pergunta pede a quantidade."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma calçada de 3,00 m × 4,50 m receberá placas quadradas iguais, inteiras, do maior tamanho possível. Quantas placas serão usadas?",
+     "alternativas": [
+      "5",
+      "6",
+      "54",
+      "150"
+     ],
+     "correta": 1,
+     "explicacao": "Em centímetros: 300 e 450. Corte um zero e guarde o 10: o MDC de 30 e 45 é 15; devolvendo o 10, MDC = 150 cm. Por lado: 300 ÷ 150 = 2 e 450 ÷ 150 = 3. Piso multiplica: 2 × 3 = 6 placas. Quem marca 5 somou em vez de multiplicar; 150 é o lado da placa em centímetros; 54 é a conta com placas de 50 cm, que não são as maiores."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Números grandes? Algoritmo de Euclides",
+     "html": "<p>Atalho para o MDC de <b>dois</b> números, sem fatorar. Divida o maior pelo menor e olhe o <b>resto</b>. Depois divida o divisor pelo resto. Repita até o resto dar <b>zero</b>.</p><table><thead><tr><th>divisão</th><th>resto</th></tr></thead><tbody><tr><td>84 ÷ 60</td><td>24</td></tr><tr><td>60 ÷ 24</td><td>12</td></tr><tr><td>24 ÷ 12</td><td>0: fim</td></tr></tbody></table><p>O último divisor é o MDC: <b>12</b>.</p><div class=\"callout\">Resto zero logo na primeira divisão? O menor número já é o MDC.</div>"
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra o MDC em medidas",
+     "html": "<ul><li><b>Converta antes:</b> medida com vírgula vira centímetro (3,60 m = 360 cm). O MDC trabalha com números inteiros.</li><li><b>O MDC é o tamanho</b> do pedaço ou o lado do ladrilho. A pergunta quase sempre é a <b>quantidade</b>.</li><li><b>Barras e cordas:</b> some os pedaços de cada uma.</li><li><b>Pisos:</b> multiplique as peças do comprimento pelas da largura. Duas salas: MDC das quatro medidas e some as peças das duas.</li></ul><div class=\"callout\">\"Menor número de pedaços\" também é MDC: pedaço maior, menos pedaços.</div>"
+    }
+   ]
+  },
+  {
+   "id": "m02-l4",
+   "titulo": "Variantes de prova: sobra, contagem e atalhos",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Sempre sobra 1: e agora?",
+     "html": "<p>Um lote de tubos, arrumado de <b>4 em 4</b>, de <b>5 em 5</b> ou de <b>6 em 6</b>, sempre <b>sobra 1</b>. São mais de 50 e menos de 100 tubos. Quantos?</p><p>Tire a sobra: sem esse 1, a quantidade divide por 4, 5 e 6. Então é múltiplo do <b>MMC</b>, que é 60.</p><div class=\"formula\">N = múltiplo do MMC + sobra</div><table><thead><tr><th>múltiplo de 60</th><th>+ 1</th><th>está na faixa?</th></tr></thead><tbody><tr><td>60</td><td>61</td><td>sim</td></tr><tr><td>120</td><td>121</td><td>não</td></tr></tbody></table><p>Resposta: <b>61 tubos</b>.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Sobra igual e faixa de valores",
+     "enunciado": "Um lote de parafusos, separado em caixas de 4, de 6 ou de 9 unidades, deixa sempre 3 parafusos de sobra. O lote tem mais de 100 e menos de 130 parafusos. Quantos parafusos tem o lote?",
+     "passos": [
+      "Tire a sobra: (lote − 3) divide por 4, por 6 e por 9. Então é múltiplo do <b>MMC</b> dos três.",
+      "MMC de 4, 6 e 9 pela tabuada do 9: 9, 18 e 27 não servem (4 não divide). O <b>36</b> serve: 36 ÷ 4 = 9 e 36 ÷ 6 = 6. MMC = 36.",
+      "Liste os múltiplos de 36 perto da faixa: 36, 72, <b>108</b>, 144.",
+      "Devolva a sobra: 108 + 3 = <b>111</b>, que está entre 100 e 130. Os vizinhos ficam fora: 72 + 3 = 75 e 144 + 3 = 147."
+     ],
+     "resposta": "<b>111 parafusos</b>. Checagem: 111 ÷ 4 = 27 e sobram 3; 111 ÷ 6 = 18 e sobram 3; 111 ÷ 9 = 12 e sobram 3."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um número maior que 40 e menor que 60 deixa resto 3 quando dividido por 6 e também quando dividido por 8. Que número é esse?",
+     "alternativas": [
+      "43",
+      "45",
+      "48",
+      "51"
+     ],
+     "correta": 3,
+     "explicacao": "Tire o resto: (N − 3) é múltiplo de 6 e de 8, logo do MMC, que é 24. Múltiplos de 24: 24, 48, 72. Com o resto: 27, 51, 75. Na faixa, só 51. Quem marca 48 esqueceu de devolver o resto; 45 deixa resto 3 só na divisão por 6; 43 deixa resto 3 só na divisão por 8."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Contagem: a dose do instante zero",
+     "html": "<p>Remédio de <b>6 em 6 horas</b>, primeira dose agora. Quantas doses até completar <b>24 horas</b>, contando a última?</p><svg viewBox=\"0 0 320 84\"><text x=\"160\" y=\"16\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">5 doses, 4 intervalos</text><line x1=\"30\" y1=\"40\" x2=\"290\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"40\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"30\" y=\"62\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">0 h</text><circle cx=\"95\" cy=\"40\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"95\" y=\"62\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">6 h</text><circle cx=\"160\" cy=\"40\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"160\" y=\"62\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">12 h</text><circle cx=\"225\" cy=\"40\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"225\" y=\"62\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">18 h</text><circle cx=\"290\" cy=\"40\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"290\" y=\"62\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">24 h</text><text x=\"62\" y=\"34\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">6 h</text><text x=\"127\" y=\"34\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">6 h</text><text x=\"192\" y=\"34\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">6 h</text><text x=\"257\" y=\"34\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">6 h</text><text x=\"30\" y=\"80\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">dose 1</text><text x=\"290\" y=\"80\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">dose 5</text></svg><p>24 ÷ 6 = 4 é o número de <b>intervalos</b>. As doses são <b>5</b>: há uma em cada ponta.</p><div class=\"formula\">ocorrências = tempo total ÷ intervalo + 1</div><div class=\"callout\">É o erro do poste e da cerca: 4 vãos pedem 5 postes. Sem o +1 quando o instante inicial não conta (\"depois das 18h\") ou o contorno é fechado (cerca em volta do terreno: estacas = vãos).</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Doses até a próxima coincidência",
+     "enunciado": "Um paciente toma o remédio A de 6 em 6 horas e o remédio B de 8 em 8 horas. Tomou os dois juntos às 8h de segunda-feira. Contando dessa primeira tomada até a próxima vez em que tomar os dois juntos, inclusive, quantas doses ele terá tomado, somando os dois remédios?",
+     "passos": [
+      "Próxima vez juntos: <b>MMC</b> de 6 e 8. Tabuada do 8: 8 e 16 não servem, <b>24</b> serve. São 24 horas.",
+      "Remédio A: 24 ÷ 6 = 4 intervalos. Doses = 4 + 1 = <b>5</b> (nas horas 0, 6, 12, 18 e 24).",
+      "Remédio B: 24 ÷ 8 = 3 intervalos. Doses = 3 + 1 = <b>4</b> (nas horas 0, 8, 16 e 24).",
+      "Some os dois remédios: 5 + 4 = <b>9 doses</b>."
+     ],
+     "resposta": "<b>9 doses</b>; a coincidência cai às 8h de terça-feira. Quem esquece a dose do instante zero de cada remédio chega a 7: é o erro que a banca coloca entre as alternativas."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Dois alarmes tocam a cada 10 min e a cada 15 min. Tocaram juntos às 9h. A que horas tocam juntos pela terceira vez, contando a das 9h como a primeira?",
+     "alternativas": [
+      "9h30",
+      "9h45",
+      "10h",
+      "10h30"
+     ],
+     "correta": 2,
+     "explicacao": "O MMC de 10 e 15 é 30 min. A primeira vez é a das 9h; a segunda, 9h30; a terceira, 10h. A terceira coincidência vem depois de 2 intervalos de 30 min, não de 3. Quem marca 10h30 multiplicou 3 × 30 e esqueceu que a das 9h já conta; 9h30 é só a segunda vez; 9h45 soma 3 × 15."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Fatoração e o atalho MMC × MDC",
+     "html": "<p><b>Fatorar</b> é escrever o número como produto de primos: 12 = 2<sup>2</sup> × 3 e 18 = 2 × 3<sup>2</sup>.</p><table><thead><tr><th></th><th>regra</th><th>com 12 e 18</th></tr></thead><tbody><tr><td>MDC</td><td>só os primos comuns, com o menor expoente</td><td>2 × 3 = 6</td></tr><tr><td>MMC</td><td>todos os primos, com o maior expoente</td><td>2<sup>2</sup> × 3<sup>2</sup> = 36</td></tr></tbody></table><p>Juntos, o MDC e o MMC usam todos os fatores dos dois números. Por isso:</p><div class=\"formula\">MMC × MDC = a × b</div><p>Confira: 36 × 6 = 216 e 12 × 18 = 216. Vale só para <b>dois</b> números.</p>"
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar de MMC e MDC",
+     "html": "<ul><li><b>MDC</b> = repartir sem sobra: maior número de grupos, maior pedaço, maior ladrilho. Divida só quando <b>todos</b> dividem.</li><li><b>MMC</b> = coincidir de novo: \"a cada… juntos novamente\". Tabuada do maior.</li><li><b>Responda o que foi pedido:</b> itens por kit, total de pedaços, horário, dia da semana. O MDC ou o MMC puro costuma ser distrator.</li><li><b>Sobra r:</b> N = múltiplo do MMC + r.</li><li><b>Contagem:</b> tempo ÷ intervalo + 1 (sem o +1 se o início não conta ou o contorno é fechado).</li><li><b>Medidas:</b> converta para centímetros antes.</li><li><b>Dois números:</b> MMC × MDC = a × b.</li></ul><div class=\"callout\">Mnemônico: <b>D</b> de MDC = <b>D</b>ividir em partes. <b>M</b> de MMC = <b>M</b>arcar reencontro.</div>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "m02-f1",
+   "frente": "Que tipo de frase no enunciado pede MDC?",
+   "verso": "Repartir sem sobra: \"maior número de grupos iguais\", \"pedaços iguais do maior tamanho possível\", \"maior ladrilho quadrado\". Cenários: kits, equipes, cortar barras, pisos."
+  },
+  {
+   "id": "m02-f2",
+   "frente": "Que tipo de frase no enunciado pede MMC?",
+   "verso": "Eventos periódicos que voltam a coincidir: \"a cada 12 e a cada 16 min; quando juntos de novo?\". Cenários: ônibus, plantões, luzes, remédios, engrenagens."
+  },
+  {
+   "id": "m02-f3",
+   "frente": "Na decomposição simultânea, o que muda entre MDC e MMC?",
+   "verso": "MDC: só divida pelo primo que divide TODOS e pare quando não houver. MMC: divida enquanto pelo menos UM dividir, até tudo virar 1. Nos dois casos, multiplique os primos usados."
+  },
+  {
+   "id": "m02-f4",
+   "frente": "Em problema de kits, o que é o MDC e o que a banca costuma pedir?",
+   "verso": "O MDC é o número de kits. A banca pede a composição: cada quantidade ÷ MDC. Ex.: 36 e 60 → 12 kits, cada um com 3 + 5 = 8 itens."
+  },
+  {
+   "id": "m02-f5",
+   "frente": "Como achar o MMC de cabeça?",
+   "verso": "Percorra a tabuada do maior número até achar um valor que todos os outros dividem. Ex.: 12, 16 e 24 → o 24 não serve, o 48 serve."
+  },
+  {
+   "id": "m02-f6",
+   "frente": "Ladrilho quadrado máximo num piso retangular: qual é o lado e quantas peças?",
+   "verso": "Lado = MDC das duas medidas, em centímetros. Peças = (comprimento ÷ lado) × (largura ÷ lado). Ex.: 240 × 400 cm → lado 80 cm → 3 × 5 = 15 ladrilhos."
+  },
+  {
+   "id": "m02-f7",
+   "frente": "Duas barras cortadas em pedaços iguais do maior tamanho: como contar os pedaços?",
+   "verso": "Tamanho do pedaço = MDC. Total de pedaços = soma de cada barra ÷ MDC. Ex.: 180 cm e 300 cm → pedaço de 60 cm → 3 + 5 = 8 pedaços."
+  },
+  {
+   "id": "m02-f8",
+   "frente": "Um número deixa sempre a mesma sobra r ao ser dividido por a, b e c. Como achá-lo?",
+   "verso": "N = múltiplo do MMC + r. Ex.: sobra 1 de 4 em 4, de 5 em 5 e de 6 em 6 → MMC 60 → 61. A faixa do enunciado escolhe qual múltiplo usar."
+  },
+  {
+   "id": "m02-f9",
+   "frente": "Doses de 6 em 6 horas durante 24 horas, com a primeira na hora zero: quantas doses?",
+   "verso": "5 doses. Ocorrências = tempo ÷ intervalo + 1: 24 ÷ 6 = 4 intervalos, 5 doses. Esquecer a dose do instante zero é erro clássico."
+  },
+  {
+   "id": "m02-f10",
+   "frente": "Qual é a relação entre MMC, MDC e o produto de dois números?",
+   "verso": "MMC × MDC = a × b. Ex.: 12 e 18 → 36 × 6 = 216 = 12 × 18. Vale só para dois números."
+  },
+  {
+   "id": "m02-f11",
+   "frente": "Como funciona o algoritmo de Euclides para o MDC?",
+   "verso": "Divida o maior pelo menor; depois, o divisor pelo resto; repita até resto zero. O último divisor é o MDC. Ex.: 84 ÷ 60 resto 24; 60 ÷ 24 resto 12; 24 ÷ 12 resto 0 → MDC 12."
+  },
+  {
+   "id": "m02-f12",
+   "frente": "Como saber, sem dividir, se um número é divisível por 3 ou por 9?",
+   "verso": "Some os algarismos: se a soma divide por 3 (ou por 9), o número também divide. Ex.: 126 → 1 + 2 + 6 = 9 → divide por 3 e por 9."
+  },
+  {
+   "id": "m02-f13",
+   "frente": "O que é número primo? O 1 é primo?",
+   "verso": "Primo é o número que tem exatamente dois divisores: 1 e ele mesmo. Os primeiros são 2, 3, 5, 7, 11 e 13. O 1 não é primo; o 2 é o único primo par."
+  },
+  {
+   "id": "m02-f14",
+   "frente": "Reencontro daqui a 12 dias, contados a partir de uma segunda-feira: que dia da semana?",
+   "verso": "Sábado. Tire os múltiplos de 7 (12 − 7 = 5) e conte 5 dias depois de segunda: terça, quarta, quinta, sexta, sábado."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "m02-q1",
+   "sub": "critérios de divisibilidade",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "O almoxarifado da prefeitura codifica lotes com números de quatro algarismos. O código 5.37x, em que x é o algarismo das unidades, é divisível por 3 e também por 5. Assinale a alternativa que apresenta o valor de x.",
+   "alternativas": [
+    "3",
+    "5",
+    "0",
+    "6",
+    "9"
+   ],
+   "correta": 2,
+   "explicacao": "Use os dois critérios, um de cada vez.<br>1. Divisível por 5: o número termina em 0 ou em 5. Logo, x só pode ser 0 ou 5.<br>2. Divisível por 3: a soma dos algarismos é múltiplo de 3. Sem o x, a soma é 5 + 3 + 7 = 15.<br>3. Com x = 0, a soma fica 15, múltiplo de 3. Serve.<br>4. Com x = 5, a soma fica 20, que não é múltiplo de 3. Não serve.<br>Portanto, x = 0 e o código é 5.370.<br>Erros que levam aos distratores: 3, 6 e 9 deixam a soma múltipla de 3 (18, 21 e 24), mas o número não termina em 0 nem em 5, então falha no critério do 5. Já o 5 passa no critério do 5, mas a soma 20 não é múltipla de 3. Só o 0 atende às duas exigências ao mesmo tempo."
+  },
+  {
+   "id": "m02-q2",
+   "sub": "fatoração em primos",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um técnico precisa decompor o número 180 em fatores primos para calcular um MMC. A decomposição correta de 180 em fatores primos é:",
+   "alternativas": [
+    "2² × 3² × 5",
+    "2² × 3 × 15",
+    "2 × 3² × 10",
+    "2³ × 3 × 5",
+    "2 × 3 × 5 × 6"
+   ],
+   "correta": 0,
+   "explicacao": "Divida 180 sempre pelo menor primo possível:<br>1. 180 ÷ 2 = 90<br>2. 90 ÷ 2 = 45<br>3. 45 ÷ 3 = 15<br>4. 15 ÷ 3 = 5<br>5. 5 ÷ 5 = 1<br>Primos usados: 2, 2, 3, 3, 5. Logo, 180 = 2² × 3² × 5 (confira: 4 × 9 × 5 = 180).<br>Pegadinha dos distratores: três deles também resultam em 180, mas não são fatoração em primos. Em 2² × 3 × 15, o 15 não é primo (15 = 3 × 5). Em 2 × 3² × 10, o 10 não é primo (10 = 2 × 5). Em 2 × 3 × 5 × 6, o 6 não é primo (6 = 2 × 3). Já 2³ × 3 × 5 só tem primos, mas vale 8 × 3 × 5 = 120, e não 180. Na fatoração, todos os fatores devem ser primos e o produto deve dar o número original."
+  },
+  {
+   "id": "m02-q3",
+   "sub": "reconhecer MMC: plantões",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na portaria de uma obra, o vigia A dá plantão a cada 6 dias e o vigia B, a cada 8 dias. Hoje os dois estão de plantão juntos. O número mínimo de dias até que voltem a dar plantão no mesmo dia é:",
+   "alternativas": [
+    "48",
+    "14",
+    "2",
+    "12",
+    "24"
+   ],
+   "correta": 4,
+   "explicacao": "\"Voltar a coincidir\" pede o MMC, o menor múltiplo comum dos intervalos.<br>1. Múltiplos de 8: 8, 16, 24, 32…<br>2. O primeiro que também é múltiplo de 6 é 24 (24 ÷ 6 = 4).<br>Portanto, MMC(6, 8) = 24: os vigias voltam a coincidir daqui a 24 dias.<br>Erros que levam aos distratores:<br>• 48 é o produto 6 × 8. É um múltiplo comum, mas não o menor, porque 6 e 8 têm o fator 2 em comum.<br>• 14 é a soma dos intervalos, que não tem significado aqui.<br>• 2 é o MDC(6, 8), a ferramenta errada para \"coincidir de novo\".<br>• 12 é múltiplo de 6, mas não de 8 (12 ÷ 8 não é exato).<br>Teste rápido: o MMC nunca é menor que o maior dos números; 2 já estaria descartado."
+  },
+  {
+   "id": "m02-q4",
+   "sub": "reconhecer MDC: cortar barras",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um serralheiro tem duas barras de alumínio, uma com 180 cm e outra com 252 cm. Ele quer cortá-las em pedaços de mesmo comprimento, o maior possível, sem sobra. O comprimento de cada pedaço será de:",
+   "alternativas": [
+    "18 cm",
+    "36 cm",
+    "12 cm",
+    "9 cm",
+    "1.260 cm"
+   ],
+   "correta": 1,
+   "explicacao": "\"Pedaços iguais, do maior tamanho possível, sem sobra\" pede o MDC.<br>1. 180 = 2² × 3² × 5<br>2. 252 = 2² × 3² × 7<br>3. Primos comuns com o menor expoente: 2² × 3² = 36.<br>Logo, cada pedaço mede 36 cm (180 ÷ 36 = 5 e 252 ÷ 36 = 7).<br>Erros que levam aos distratores:<br>• 18 cm, 12 cm e 9 cm também dividem as duas barras, mas não são o maior divisor comum; quem para a fatoração no meio chega a um deles.<br>• 1.260 cm é o MMC (2² × 3² × 5 × 7), ferramenta trocada. Além disso, um pedaço não pode ser maior que a própria barra.<br>Teste de sanidade: o MDC nunca é maior que o menor dos números (180)."
+  },
+  {
+   "id": "m02-q5",
+   "sub": "relação MMC × MDC = a × b",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Dois números inteiros positivos têm produto igual a 432 e máximo divisor comum igual a 6. O mínimo múltiplo comum desses dois números é:",
+   "alternativas": [
+    "2.592",
+    "426",
+    "36",
+    "72",
+    "144"
+   ],
+   "correta": 3,
+   "explicacao": "Para dois números vale: MMC × MDC = a × b.<br>1. MMC × 6 = 432<br>2. MMC = 432 ÷ 6 = 72<br>Conferência com um par possível: 18 e 24 têm produto 432, MDC 6 e MMC 72.<br>Erros que levam aos distratores:<br>• 2.592 vem de multiplicar 432 por 6 em vez de dividir.<br>• 426 subtrai o MDC do produto (432 − 6), operação sem sentido aqui.<br>• 36 é o quadrado do MDC (6 × 6), conta sem relação com a fórmula MMC × MDC = a × b.<br>• 144 é o dobro de 72, resultado de dividir por 3 em vez de por 6.<br>Atenção: essa relação vale para dois números. Para três ou mais, não se pode usar o produto assim."
+  },
+  {
+   "id": "m02-q6",
+   "sub": "MDC: kits iguais",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A prefeitura recebeu 48 capacetes, 72 pares de luvas e 120 óculos de proteção e vai montar o maior número possível de kits idênticos, usando todos os itens. Cada kit terá, ao todo, quantos itens?",
+   "alternativas": [
+    "10",
+    "24",
+    "5",
+    "12",
+    "240"
+   ],
+   "correta": 0,
+   "explicacao": "\"Maior número de kits idênticos, sem sobra\" pede o MDC; a pergunta, porém, é a composição do kit.<br>1. Decomposição simultânea dividindo pelos primos que dividem os três: 48, 72, 120 → ÷2 → 24, 36, 60 → ÷2 → 12, 18, 30 → ÷2 → 6, 9, 15 → ÷3 → 2, 3, 5. Nenhum primo divide 2, 3 e 5 ao mesmo tempo.<br>2. MDC = 2 × 2 × 2 × 3 = 24 kits.<br>3. A última linha dá a composição: 2 capacetes, 3 pares de luvas e 5 óculos.<br>4. Itens por kit: 2 + 3 + 5 = 10.<br>Erros que levam aos distratores:<br>• 24 é o número de kits (o MDC), não o de itens; é a pegadinha mais comum.<br>• 5 é só a quantidade de óculos por kit.<br>• 12 é um divisor comum que não é o maior.<br>• 240 é o total de itens (48 + 72 + 120)."
+  },
+  {
+   "id": "m02-q7",
+   "sub": "MMC: coincidência com horário",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Numa usina de concreto, três caminhões partem a cada 10, 15 e 25 minutos, respectivamente. Às 7h20 os três partiram juntos. Eles voltarão a partir juntos, pela primeira vez, às:",
+   "alternativas": [
+    "8h10",
+    "8h50",
+    "9h50",
+    "7h25",
+    "9h20"
+   ],
+   "correta": 2,
+   "explicacao": "\"Partir juntos de novo\" pede o MMC dos intervalos.<br>1. 10 = 2 × 5; 15 = 3 × 5; 25 = 5².<br>2. MMC = 2 × 3 × 5² = 150 minutos.<br>3. Converta: 150 min = 120 min + 30 min = 2 h 30 min.<br>4. 7h20 + 2h30 = 9h50.<br>Erros que levam aos distratores:<br>• 8h10 soma os intervalos (10 + 15 + 25 = 50 min).<br>• 8h50 converte 150 min como se fossem 1 h 30 min.<br>• 7h25 usa o MDC (5 min), ferramenta errada para coincidência.<br>• 9h20 converte 150 min como 2 h exatas, esquecendo os 30 min restantes.<br>Dica: o MMC sozinho (150) não responde à pergunta; é preciso somá-lo ao horário inicial."
+  },
+  {
+   "id": "m02-q8",
+   "sub": "MMC: dia da semana",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em um bairro, a coleta de entulho passa a cada 4 dias e a coleta de recicláveis, a cada 6 dias. Numa terça-feira, as duas coletas passaram no mesmo dia. A próxima vez em que passarão juntas será num(a):",
+   "alternativas": [
+    "sábado",
+    "segunda-feira",
+    "quinta-feira",
+    "sexta-feira",
+    "domingo"
+   ],
+   "correta": 4,
+   "explicacao": "1. Coincidência pede MMC: MMC(4, 6) = 12 dias.<br>2. Retire as semanas completas: 12 = 7 + 5. Uma semana inteira volta à terça; sobram 5 dias.<br>3. Conte 5 dias a partir do dia seguinte: quarta (1), quinta (2), sexta (3), sábado (4), domingo (5).<br>Resposta: domingo.<br>Erros que levam aos distratores:<br>• Sábado: contar a própria terça como dia 1.<br>• Segunda-feira: contar 6 dias em vez de 5.<br>• Quinta-feira: usar o MDC (2 dias).<br>• Sexta-feira: somar os intervalos (4 + 6 = 10 dias = 7 + 3).<br>Lembre: 7 dias depois de uma terça é terça de novo; por isso só a sobra da divisão por 7 importa."
+  },
+  {
+   "id": "m02-q9",
+   "sub": "MDC: ladrilho quadrado máximo",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um piso retangular de 3,00 m por 4,20 m será coberto com ladrilhos quadrados iguais, do maior tamanho possível, com lado em número inteiro de centímetros e sem cortes. O número de ladrilhos necessários é:",
+   "alternativas": [
+    "12",
+    "35",
+    "60",
+    "140",
+    "315"
+   ],
+   "correta": 1,
+   "explicacao": "1. Converta para centímetros: 300 cm e 420 cm (assim se evita trabalhar com vírgula).<br>2. Maior ladrilho quadrado sem cortes: lado = MDC(300, 420). 300 = 2² × 3 × 5²; 420 = 2² × 3 × 5 × 7. MDC = 2² × 3 × 5 = 60 cm.<br>3. Ladrilhos em cada direção: 300 ÷ 60 = 5 e 420 ÷ 60 = 7.<br>4. Total: 5 × 7 = 35 ladrilhos (área se cobre por linhas × colunas).<br>Erros que levam aos distratores:<br>• 12 soma 5 + 7 em vez de multiplicar.<br>• 60 é o lado do ladrilho, não a quantidade.<br>• 140 usa um ladrilho de 30 cm (10 × 14), divisor comum que não é o maior.<br>• 315 usa um ladrilho de 20 cm (15 × 21)."
+  },
+  {
+   "id": "m02-q10",
+   "sub": "MDC: número de pedaços",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um eletricista tem três rolos de cabo com 90 m, 150 m e 210 m. Ele vai cortar todos em pedaços de mesmo comprimento, o maior possível, sem sobra. O total de pedaços obtidos será:",
+   "alternativas": [
+    "30",
+    "105",
+    "45",
+    "15",
+    "7"
+   ],
+   "correta": 3,
+   "explicacao": "1. Pedaço máximo sem sobra = MDC(90, 150, 210).<br>2. Retire o zero comum: MDC = 10 × MDC(9, 15, 21) = 10 × 3 = 30 m.<br>3. Pedaços de cada rolo: 90 ÷ 30 = 3; 150 ÷ 30 = 5; 210 ÷ 30 = 7.<br>4. Total: 3 + 5 + 7 = 15 pedaços (os rolos são separados, por isso se soma).<br>Erros que levam aos distratores:<br>• 30 é o comprimento de cada pedaço, não a quantidade.<br>• 105 multiplica 3 × 5 × 7 em vez de somar.<br>• 45 usa pedaços de 10 m (9 + 15 + 21), divisor comum que não é o maior.<br>• 7 é só o número de pedaços do maior rolo."
+  },
+  {
+   "id": "m02-q11",
+   "sub": "algoritmo de Euclides",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Um engenheiro precisa do máximo divisor comum entre 391 e 299 e decide usar o algoritmo de Euclides (divisões sucessivas). O MDC(391, 299) é:",
+   "alternativas": [
+    "23",
+    "92",
+    "13",
+    "17",
+    "1"
+   ],
+   "correta": 0,
+   "explicacao": "Algoritmo de Euclides: MDC(a, b) = MDC(b, r), em que r é o resto de a ÷ b. Repete-se até o resto ser zero.<br>1. 391 ÷ 299 = 1, resto 92.<br>2. 299 ÷ 92 = 3, resto 23 (3 × 92 = 276; 299 − 276 = 23).<br>3. 92 ÷ 23 = 4, resto 0.<br>O último divisor (com resto zero) é o MDC: 23.<br>Conferência: 391 = 17 × 23 e 299 = 13 × 23.<br>Erros que levam aos distratores:<br>• 92 é o primeiro resto; quem para cedo marca esse valor.<br>• 13 e 17 são os quocientes finais (299 ÷ 23 e 391 ÷ 23), não o MDC.<br>• 1 é o palpite de quem acha que os números são primos entre si porque não são divisíveis por 2, 3 ou 5. Quando os critérios simples falham, Euclides é o caminho mais seguro."
+  },
+  {
+   "id": "m02-q12",
+   "sub": "MDC pela fatoração",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Sabe-se que A = 2³ × 3² × 5 e B = 2² × 3³ × 7. O máximo divisor comum de A e B é:",
+   "alternativas": [
+    "2³ × 3³",
+    "2² × 3² × 5 × 7",
+    "2² × 3²",
+    "2³ × 3³ × 5 × 7",
+    "2⁵ × 3⁵"
+   ],
+   "correta": 2,
+   "explicacao": "Regra do MDC pela fatoração: produto dos primos <b>comuns</b>, cada um com o <b>menor</b> expoente.<br>1. Primos comuns a A e B: 2 e 3 (o 5 só aparece em A; o 7 só em B).<br>2. Menor expoente do 2: entre 2³ e 2², fica 2².<br>3. Menor expoente do 3: entre 3² e 3³, fica 3².<br>MDC = 2² × 3² = 36.<br>Erros que levam aos distratores:<br>• 2³ × 3³ pega os primos comuns com o maior expoente.<br>• 2² × 3² × 5 × 7 inclui primos que não são comuns.<br>• 2³ × 3³ × 5 × 7 é o MMC (todos os primos, maior expoente).<br>• 2⁵ × 3⁵ soma os expoentes, como se multiplicasse A por B.<br>Mnemônico: MDC = comuns, menor; MMC = todos, maior."
+  },
+  {
+   "id": "m02-q13",
+   "sub": "propriedades de primos, MMC e MDC",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Considere as afirmações: I. O número 1 é primo. II. Se dois números são primos entre si, o MMC deles é igual ao produto deles. III. O MDC de dois números positivos nunca é maior que o menor deles. Está correto o que se afirma em:",
+   "alternativas": [
+    "I e II, apenas",
+    "I e III, apenas",
+    "III, apenas",
+    "I, II e III",
+    "II e III, apenas"
+   ],
+   "correta": 4,
+   "explicacao": "Analise cada afirmação.<br>I. Falsa. Número primo tem exatamente dois divisores: 1 e ele mesmo. O 1 tem um só divisor, então não é primo. O menor primo é 2.<br>II. Verdadeira. Primos entre si têm MDC = 1. Como MMC × MDC = a × b, o MMC é o produto. Exemplo: 8 e 15 → MMC = 120 = 8 × 15.<br>III. Verdadeira. O MDC precisa dividir os dois números; nenhum número maior que o menor deles consegue dividi-lo. Exemplo: MDC(12, 36) = 12, que é o próprio menor.<br>Corretas: II e III.<br>Erros que levam aos distratores: quem acha que 1 é primo marca as opções com I; quem confunde MDC = 1 com \"não há MMC simples\" descarta a II e marca só a III.<br>Teste útil: MDC ≤ menor número ≤ maior número ≤ MMC."
+  },
+  {
+   "id": "m02-q14",
+   "sub": "MMC com resto comum",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um lote tem entre 200 e 300 tijolos. Ao empilhar os tijolos em grupos de 6, de 8 ou de 10, sobram sempre 3 tijolos. O número de tijolos do lote é:",
+   "alternativas": [
+    "240",
+    "243",
+    "237",
+    "123",
+    "246"
+   ],
+   "correta": 1,
+   "explicacao": "Se sobram sempre 3, então (total − 3) é divisível por 6, por 8 e por 10 ao mesmo tempo, ou seja, é múltiplo do MMC.<br>1. MMC(6, 8, 10): 6 = 2 × 3; 8 = 2³; 10 = 2 × 5 → MMC = 2³ × 3 × 5 = 120.<br>2. Múltiplos de 120: 120, 240, 360…<br>3. Somando o resto: 123, 243, 363…<br>4. Entre 200 e 300, só serve 243.<br>Conferência: 243 = 6 × 40 + 3 = 8 × 30 + 3 = 10 × 24 + 3.<br>Erros que levam aos distratores:<br>• 240 esquece de somar o resto (dá divisão exata, sem sobra).<br>• 237 subtrai o resto em vez de somar.<br>• 123 tem o resto certo, mas está fora da faixa dada.<br>• 246 soma 6; ao dividir por 8, sobram 6, e não 3."
+  },
+  {
+   "id": "m02-q15",
+   "sub": "MMC: coincidência com horário",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Duas linhas de ônibus saem do mesmo terminal: uma a cada 18 minutos e a outra a cada 24 minutos. Às 6h40 saíram juntas. A próxima saída simultânea das duas linhas ocorrerá às:",
+   "alternativas": [
+    "7h22",
+    "6h46",
+    "13h52",
+    "7h52",
+    "9h04"
+   ],
+   "correta": 3,
+   "explicacao": "1. Saída simultânea pede o MMC(18, 24).<br>2. Tabuada do maior: 24, 48, 72. O 72 é o primeiro também divisível por 18 (72 ÷ 18 = 4). MMC = 72 min.<br>3. Converta: 72 min = 60 min + 12 min = 1 h 12 min.<br>4. 6h40 + 1h12 = 7h52.<br>Erros que levam aos distratores:<br>• 7h22 soma os intervalos (18 + 24 = 42 min).<br>• 6h46 usa o MDC (6 min).<br>• 13h52 multiplica os intervalos (18 × 24 = 432 min = 7 h 12 min): é múltiplo comum, mas não o menor.<br>• 9h04 é a segunda coincidência (2 × 72 = 144 min), e não a próxima.<br>Cuidado ao somar horários: 40 min + 12 min = 52 min; não passou de 60, então a hora só aumenta 1."
+  },
+  {
+   "id": "m02-q16",
+   "sub": "MDC: equipes iguais",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma secretaria tem 36 engenheiros e 60 técnicos e vai formar o maior número possível de equipes iguais, usando todos. Em cada equipe, o número de técnicos supera o de engenheiros em:",
+   "alternativas": [
+    "2",
+    "3",
+    "5",
+    "12",
+    "24"
+   ],
+   "correta": 0,
+   "explicacao": "\"Maior número de equipes iguais, usando todos\" pede o MDC.<br>1. 36 = 2² × 3²; 60 = 2² × 3 × 5. MDC = 2² × 3 = 12 equipes.<br>2. Composição de cada equipe: 36 ÷ 12 = 3 engenheiros e 60 ÷ 12 = 5 técnicos.<br>3. Diferença por equipe: 5 − 3 = 2.<br>Erros que levam aos distratores:<br>• 12 é o número de equipes (o MDC), não a diferença pedida.<br>• 3 e 5 são as quantidades de engenheiros e de técnicos por equipe; quem não lê a última linha do enunciado para nelas.<br>• 24 é a diferença no total (60 − 36), e não em cada equipe.<br>Regra de prova: depois de achar o MDC, releia a pergunta. A VUNESP quase sempre pede a composição do grupo, e o MDC aparece como distrator."
+  },
+  {
+   "id": "m02-q17",
+   "sub": "MDC: ladrilhos em dois ambientes",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Dois ambientes retangulares, um de 2,70 m × 4,50 m e outro de 1,80 m × 3,60 m, serão revestidos com placas quadradas, todas iguais, do maior tamanho possível, com lado em número inteiro de centímetros e sem cortes. O total de placas usadas nos dois ambientes é:",
+   "alternativas": [
+    "14",
+    "90",
+    "23",
+    "120",
+    "92"
+   ],
+   "correta": 2,
+   "explicacao": "1. Converta para centímetros: 270 × 450 e 180 × 360.<br>2. A placa é a mesma nos dois ambientes, então o lado é o MDC das quatro medidas. Retirando o zero: MDC(27, 45, 18, 36) = 9, logo MDC = 90 cm.<br>3. Ambiente 1: 270 ÷ 90 = 3 e 450 ÷ 90 = 5 → 3 × 5 = 15 placas.<br>4. Ambiente 2: 180 ÷ 90 = 2 e 360 ÷ 90 = 4 → 2 × 4 = 8 placas.<br>5. Total: 15 + 8 = 23 placas.<br>Erros que levam aos distratores:<br>• 14 soma todos os quocientes (3 + 5 + 2 + 4) em vez de multiplicar dentro de cada ambiente.<br>• 90 é o lado da placa em centímetros.<br>• 120 multiplica as quantidades dos dois ambientes (15 × 8) em vez de somar.<br>• 92 usa placa de 45 cm (6 × 10 + 4 × 8), divisor comum que não é o maior."
+  },
+  {
+   "id": "m02-q18",
+   "sub": "MMC: ciclo com pausa",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "A bomba A funciona 30 min e para 10 min, repetindo o ciclo. A bomba B funciona 50 min e para 10 min. Às 6h30 as duas foram ligadas juntas. Elas voltarão a ser ligadas no mesmo instante, pela primeira vez, às:",
+   "alternativas": [
+    "9h00",
+    "8h10",
+    "10h30",
+    "7h30",
+    "8h30"
+   ],
+   "correta": 4,
+   "explicacao": "O ciclo completo de cada bomba é trabalho + pausa.<br>1. Ciclo de A: 30 + 10 = 40 min. A é religada aos 40, 80, 120… min.<br>2. Ciclo de B: 50 + 10 = 60 min. B é religada aos 60, 120… min.<br>3. Primeiro instante comum: MMC(40, 60) = 120 min = 2 h.<br>4. 6h30 + 2h = 8h30.<br>Erros que levam aos distratores:<br>• 9h00 usa só os tempos de funcionamento: MMC(30, 50) = 150 min. A pausa faz parte do ciclo e não pode ser ignorada.<br>• 8h10 soma os ciclos (40 + 60 = 100 min).<br>• 10h30 é a segunda coincidência (240 min).<br>• 7h30 usa apenas o ciclo da bomba B (60 min); nesse instante a bomba A ainda está em funcionamento, no seu segundo ciclo."
+  },
+  {
+   "id": "m02-q19",
+   "sub": "MMC: contagem de doses",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Um paciente toma três remédios: um a cada 6 h, outro a cada 8 h e outro a cada 12 h. Ele tomou os três juntos às 8h de segunda (1ª coincidência). Do início até a 3ª coincidência, inclusive, o total de doses tomadas será:",
+   "alternativas": [
+    "18",
+    "21",
+    "30",
+    "27",
+    "48"
+   ],
+   "correta": 1,
+   "explicacao": "1. As coincidências se repetem a cada MMC(6, 8, 12) = 24 h.<br>2. Contando o início como 1ª, a 3ª coincidência ocorre após (3 − 1) × 24 = 48 h.<br>3. Doses de cada remédio em 48 h, contando a do instante zero: quociente + 1.<br>• 6 h: 48 ÷ 6 + 1 = 9<br>• 8 h: 48 ÷ 8 + 1 = 7<br>• 12 h: 48 ÷ 12 + 1 = 5<br>4. Total: 9 + 7 + 5 = 21 doses.<br>Erros que levam aos distratores:<br>• 18 esquece a dose inicial (8 + 6 + 4).<br>• 30 multiplica o MMC por 3 (72 h), como se a 1ª coincidência fosse depois de 24 h.<br>• 27 junta os dois erros: 72 h e sem a dose inicial.<br>• 48 é o tempo em horas, não o número de doses.<br>É o mesmo raciocínio de postes numa cerca: o primeiro também conta."
+  },
+  {
+   "id": "m02-q20",
+   "sub": "MMC × MDC: achar os números",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Dois números inteiros positivos têm MDC igual a 15 e MMC igual a 90. Sabendo que nenhum deles é múltiplo do outro, a soma desses dois números é:",
+   "alternativas": [
+    "105",
+    "60",
+    "1.350",
+    "75",
+    "120"
+   ],
+   "correta": 3,
+   "explicacao": "1. Como o MDC é 15, os números são 15 × p e 15 × q, com p e q primos entre si.<br>2. Pela relação MMC × MDC = a × b: a × b = 90 × 15 = 1.350. Então 225 × p × q = 1.350, logo p × q = 6.<br>3. Pares de primos entre si com produto 6: (1, 6) e (2, 3).<br>4. O par (1, 6) dá 15 e 90; mas 90 é múltiplo de 15, o que o enunciado proíbe.<br>5. Resta (2, 3): os números são 30 e 45.<br>Conferência: MDC(30, 45) = 15 e MMC(30, 45) = 90. Soma: 30 + 45 = 75.<br>Erros que levam aos distratores:<br>• 105 é 15 + 90, o par descartado pela condição.<br>• 1.350 é o produto dos números, não a soma.<br>• 60 (15 + 45) e 120 (30 + 90) são pares que não têm MDC 15 e MMC 90 ao mesmo tempo."
+  },
+  {
+   "id": "m02-q21",
+   "sub": "MMC – engrenagens",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na betoneira de uma obra da prefeitura, a engrenagem A, de 12 dentes, está acoplada à engrenagem B, de 18 dentes. Um mecânico marcou o ponto de contato entre as duas. Quantas voltas completas a engrenagem A dará até que as duas marcas voltem a se encontrar pela primeira vez?",
+   "alternativas": [
+    "3 voltas",
+    "2 voltas",
+    "6 voltas",
+    "18 voltas",
+    "36 voltas"
+   ],
+   "correta": 0,
+   "explicacao": "Engrenagem é problema de MMC: as marcas se reencontram quando passou pelo ponto de contato um número de dentes que é múltiplo dos dois totais ao mesmo tempo.<br>1) MMC(12, 18): 12 = 2² × 3 e 18 = 2 × 3² → MMC = 2² × 3² = 36 dentes.<br>2) A engrenagem A gira 36 ÷ 12 = <b>3 voltas</b>; a B gira 36 ÷ 18 = 2 voltas.<br>Erros que viram alternativa: 2 voltas é a resposta da engrenagem B (respondeu a pergunta da outra peça); 36 é o próprio MMC, em dentes, e não em voltas; 6 é o MDC(12, 18), ferramenta trocada; 18 é o número de dentes de B, achando que A precisa dar uma volta para cada dente da outra. Confira sempre: a engrenagem menor dá mais voltas."
+  },
+  {
+   "id": "m02-q22",
+   "sub": "algoritmo de Euclides",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Para a iluminação de uma praça, a prefeitura dispõe de dois rolos de cabo, um com 221 m e outro com 323 m. Os dois serão cortados em pedaços de mesmo comprimento, o maior possível, sem sobra. O número total de pedaços obtidos será",
+   "alternativas": [
+    "13.",
+    "17.",
+    "19.",
+    "544.",
+    "32."
+   ],
+   "correta": 4,
+   "explicacao": "\"Pedaços iguais do maior tamanho possível, sem sobra\" pede MDC. Os números não são divisíveis por 2, 3 nem 5, e a fatoração \"não aparece\" de cabeça: é a hora do algoritmo de Euclides (dividir o maior pelo menor e repetir com o resto).<br>1) 323 ÷ 221 = 1, resto 102.<br>2) 221 ÷ 102 = 2, resto 17.<br>3) 102 ÷ 17 = 6, resto 0. O último divisor, 17, é o MDC: cada pedaço terá 17 m.<br>4) Pedaços: 221 ÷ 17 = 13 e 323 ÷ 17 = 19 → 13 + 19 = <b>32 pedaços</b>.<br>Distratores: 17 é o comprimento do pedaço (parou no MDC); 13 e 19 são os pedaços de um só rolo; 544 = 221 + 323 sai de quem conclui, sem testar, que os números são \"primos entre si\" (MDC = 1) e cortaria pedaços de 1 m. Na verdade 221 = 13 × 17 e 323 = 17 × 19."
+  },
+  {
+   "id": "m02-q23",
+   "sub": "MMC × MDC = a × b (exceção)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Três equipamentos de uma estação de tratamento passam por manutenção a cada 4, 6 e 10 dias. Um técnico calculou de quantos em quantos dias as três manutenções coincidem usando \"produto ÷ MDC\": 240 ÷ 2 = 120 dias. O intervalo correto é de",
+   "alternativas": [
+    "2 dias.",
+    "30 dias.",
+    "60 dias.",
+    "120 dias.",
+    "240 dias."
+   ],
+   "correta": 2,
+   "explicacao": "A relação MMC × MDC = a × b vale só para <b>dois</b> números. Com três ou mais, ela falha, e o técnico caiu nessa exceção.<br>1) Fatore: 4 = 2², 6 = 2 × 3, 10 = 2 × 5.<br>2) MMC = todos os primos com o maior expoente = 2² × 3 × 5 = <b>60 dias</b>.<br>3) Conferência pela tabuada do maior: 10, 20, 30, 40, 50, 60; o 60 é o primeiro que 4 e 6 também dividem.<br>Distratores: 120 é o resultado do técnico (múltiplo comum, mas não o menor); 240 é o produto 4 × 6 × 10; 30 é o MMC(6, 10), esquecendo o 4 (30 não é múltiplo de 4); 2 é o MDC, ferramenta trocada. \"Coincidem de novo\" é sempre MMC."
+  },
+  {
+   "id": "m02-q24",
+   "sub": "critérios de divisibilidade",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na nota fiscal de um lote de blocos de concreto, o algarismo das dezenas da quantidade ficou ilegível: 2.0_4 blocos. Sabe-se que o lote foi dividido igualmente em 9 paletes, sem sobra. O algarismo ilegível é",
+   "alternativas": [
+    "0.",
+    "3.",
+    "6.",
+    "8.",
+    "9."
+   ],
+   "correta": 1,
+   "explicacao": "Critério de divisibilidade por 9: a soma dos algarismos tem de ser múltiplo de 9.<br>1) Soma conhecida: 2 + 0 + 4 = 6; com o algarismo x: 6 + x.<br>2) Como x vai de 0 a 9, 6 + x fica entre 6 e 15; o único múltiplo de 9 nessa faixa é 9 → x = <b>3</b>.<br>3) Conferência: 2.034 ÷ 9 = 226, sem resto.<br>Distratores: 0, 6 e 9 deixam a soma em 6, 12 e 15, que são múltiplos de 3, mas não de 9 (quem usa o critério do 3 no lugar do 9 marca uma delas); 8 vem de quem tenta o critério do 4 (84 é múltiplo de 4), que não tem relação com a divisão por 9."
+  },
+  {
+   "id": "m02-q25",
+   "sub": "fatoração: MDC e MMC",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em um curso para servidores, foram dados os números A = 2⁴ × 3 × 5² e B = 2² × 3² × 5 × 11, já fatorados. O máximo divisor comum de A e B é",
+   "alternativas": [
+    "12.",
+    "30.",
+    "60.",
+    "3.600.",
+    "39.600."
+   ],
+   "correta": 2,
+   "explicacao": "Regra do MDC pela fatoração: produto dos primos <b>comuns</b>, cada um com o <b>menor</b> expoente.<br>1) Primos comuns a A e B: 2, 3 e 5 (o 11 só aparece em B, então fica de fora).<br>2) Menores expoentes: entre 2⁴ e 2², fica 2²; entre 3 e 3², fica 3; entre 5² e 5, fica 5.<br>3) MDC = 2² × 3 × 5 = 4 × 3 × 5 = <b>60</b>.<br>Distratores: 39.600 = 2⁴ × 3² × 5² × 11 é o MMC (todos os primos, maior expoente); 3.600 = 2⁴ × 3² × 5² pega os primos comuns com o maior expoente; 30 = 2 × 3 × 5 ignora os expoentes; 12 = 2² × 3 esquece o primo comum 5. Sanidade: o MDC divide A = 1.200 e B = 1.980 (1.200 ÷ 60 = 20; 1.980 ÷ 60 = 33)."
+  },
+  {
+   "id": "m02-q26",
+   "sub": "resto comum (sobram 2)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O almoxarifado de obras tem entre 200 e 300 cones de sinalização. Separando-os em grupos de 6, de 8 ou de 10 cones, sempre sobram 2. Quantos grupos completos de 8 cones podem ser formados com esse estoque?",
+   "alternativas": [
+    "15",
+    "24",
+    "30",
+    "31",
+    "40"
+   ],
+   "correta": 2,
+   "explicacao": "Se sobram sempre 2, o total menos 2 é múltiplo de 6, de 8 e de 10 ao mesmo tempo.<br>1) MMC(6, 8, 10): 6 = 2 × 3, 8 = 2³, 10 = 2 × 5 → MMC = 2³ × 3 × 5 = 120.<br>2) Total = múltiplo de 120 + 2: 122, 242, 362… Entre 200 e 300, só 242 cones.<br>3) A pergunta não é o total: 242 ÷ 8 = 30, resto 2 → <b>30 grupos completos</b>.<br>Distratores: 31 arredonda para cima e conta um grupo que não fecha; 15 sai de usar 122 (primeiro múltiplo, fora da faixa); 40 e 24 são os grupos de 6 e de 10 (242 ÷ 6 = 40 e 242 ÷ 10 = 24), respostas de outra pergunta. Releia a última linha: a VUNESP desloca a pergunta para algo calculado a partir do número achado."
+  },
+  {
+   "id": "m02-q27",
+   "sub": "resto comum (faltam para completar)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um fiscal contou entre 300 e 400 lajotas num canteiro. Se empilhasse de 12 em 12, de 15 em 15 ou de 18 em 18, faltariam sempre 3 lajotas para completar a última pilha. Quantas lajotas há no canteiro?",
+   "alternativas": [
+    "357",
+    "354",
+    "360",
+    "363",
+    "366"
+   ],
+   "correta": 0,
+   "explicacao": "\"Faltam 3 para completar\" é o espelho de \"sobram\": somando 3 lajotas, todas as pilhas fechariam. Então N + 3 é múltiplo comum de 12, 15 e 18.<br>1) MMC(12, 15, 18): 12 = 2² × 3, 15 = 3 × 5, 18 = 2 × 3² → MMC = 2² × 3² × 5 = 180.<br>2) N + 3 = 180, 360, 540… Para N entre 300 e 400, N + 3 = 360.<br>3) N = 360 − 3 = <b>357</b>. Conferência: 357 = 12 × 29 + 9 (faltam 3 para 12 × 30); o mesmo ocorre com 15 e 18.<br>Distratores: 363 soma o 3 em vez de subtrair (trata \"faltam\" como \"sobram\"); 360 esquece o ajuste; 354 subtrai 6 (3 de cada lado); 366 soma 6. A diferença entre \"sobram r\" (N = múltiplo + r) e \"faltam r\" (N = múltiplo − r) é o ponto da questão."
+  },
+  {
+   "id": "m02-q28",
+   "sub": "MDC – estacas em perímetro",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um terreno retangular da prefeitura, de 84 m por 60 m, será cercado com estacas igualmente espaçadas, com uma estaca em cada canto e o maior espaçamento possível entre estacas vizinhas. O número de estacas necessárias é",
+   "alternativas": [
+    "12.",
+    "48.",
+    "25.",
+    "28.",
+    "24."
+   ],
+   "correta": 4,
+   "explicacao": "O espaçamento tem de \"caber\" exatamente nos dois lados e ser o maior possível: MDC.<br>1) MDC(84, 60) = 12 m (84 = 12 × 7; 60 = 12 × 5).<br>2) Perímetro = 2 × (84 + 60) = 288 m.<br>3) Em um contorno fechado, o número de estacas é igual ao número de vãos: 288 ÷ 12 = <b>24 estacas</b> (a última estaca coincide com a primeira).<br>Distratores: 25 aplica o \"+1\" de cerca aberta, que não vale em contorno fechado; 28 = (7 + 1) + (5 + 1) + (7 + 1) + (5 + 1) conta duas vezes as 4 estacas dos cantos; 12 é o próprio espaçamento (ou 7 + 5, só meio contorno); 48 usa 6 m, divisor comum que não é o maior."
+  },
+  {
+   "id": "m02-q29",
+   "sub": "MMC – contagem de coincidências (semáforos)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em um cruzamento reformado pela prefeitura, três semáforos ficam verdes a cada 40 s, 60 s e 90 s, respectivamente. Às 18h, os três ficaram verdes juntos. Depois das 18h e até as 18h30, inclusive, quantas vezes os três ficarão verdes juntos?",
+   "alternativas": [
+    "4",
+    "10",
+    "6",
+    "5",
+    "15"
+   ],
+   "correta": 3,
+   "explicacao": "1) MMC(40, 60, 90): 40 = 2³ × 5, 60 = 2² × 3 × 5, 90 = 2 × 3² × 5 → MMC = 2³ × 3² × 5 = 360 s = 6 min.<br>2) Coincidências depois das 18h: 18h06, 18h12, 18h18, 18h24 e 18h30 → 30 ÷ 6 = <b>5 vezes</b>.<br>3) O enunciado exclui a das 18h (\"depois das 18h\") e inclui a das 18h30 (\"inclusive\").<br>Distratores: 6 conta também a das 18h (o \"+1\" que aqui não se aplica); 4 esquece a das 18h30; 15 usa MMC(40, 60) = 120 s = 2 min, esquecendo o semáforo de 90 s; 10 usa MMC(60, 90) = 180 s = 3 min, esquecendo o de 40 s. Converta segundos em minutos antes de dividir."
+  },
+  {
+   "id": "m02-q30",
+   "sub": "MMC – ciclo composto (trabalho + pausa)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Na drenagem de uma vala, a bomba A funciona 35 minutos e fica desligada 10 minutos, repetindo esse ciclo; a bomba B funciona 50 minutos e fica desligada 10 minutos, também em ciclo. As duas foram ligadas juntas às 7h. Elas serão desligadas ao mesmo tempo, pela primeira vez, às",
+   "alternativas": [
+    "9h40.",
+    "9h50.",
+    "10h00.",
+    "10h50.",
+    "12h50."
+   ],
+   "correta": 1,
+   "explicacao": "O ciclo de cada bomba é trabalho + pausa: A = 35 + 10 = 45 min; B = 50 + 10 = 60 min.<br>1) A desliga aos 35, 80, 125, 170… min (35 + 45k).<br>2) B desliga aos 50, 110, 170… min (50 + 60k).<br>3) Primeiro instante comum: 170 min = 2 h 50 min → 7h + 2h50 = <b>9h50</b>.<br>Atalho: as duas voltam a ligar juntas após MMC(45, 60) = 180 min; como as pausas têm a mesma duração (10 min), elas começam juntas 10 min antes: 180 − 10 = 170.<br>Distratores: 10h00 é quando voltam a <i>ligar</i> juntas (MMC dos ciclos, pergunta trocada); 12h50 usa só os tempos de trabalho, MMC(35, 50) = 350 min; 9h40 desconta as duas pausas (180 − 20); 10h50 soma ao MMC o tempo de trabalho de B (180 + 50)."
+  },
+  {
+   "id": "m02-q31",
+   "sub": "MMC – data e dia da semana",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O fiscal A faz plantão a cada 6 dias e o fiscal B, a cada 10 dias. Ambos estiveram de plantão no sábado, 3 de abril. A próxima vez em que os dois estarão de plantão no mesmo dia será",
+   "alternativas": [
+    "sábado, 3 de maio.",
+    "domingo, 3 de maio.",
+    "segunda-feira, 2 de maio.",
+    "quarta-feira, 2 de junho.",
+    "segunda-feira, 3 de maio."
+   ],
+   "correta": 4,
+   "explicacao": "1) MMC(6, 10) = 30 dias.<br>2) Data: abril tem 30 dias. De 3 de abril até 30 de abril são 27 dias; faltam 3 → <b>3 de maio</b>.<br>3) Dia da semana: 30 = 4 × 7 + 2. Quatro semanas cheias voltam ao sábado; os 2 dias que sobram, contados a partir do dia seguinte, levam a domingo e depois a <b>segunda-feira</b>.<br>Distratores: \"sábado, 3 de maio\" supõe que 30 dias fecham semanas inteiras; \"domingo\" conta o próprio sábado como primeiro dia; \"2 de maio\" trata abril como mês de 31 dias; \"quarta-feira, 2 de junho\" usa o produto 6 × 10 = 60 dias, que é múltiplo comum, mas não o mínimo. Decore: abril, junho, setembro e novembro têm 30 dias."
+  },
+  {
+   "id": "m02-q32",
+   "sub": "MDC – quantidades dadas por frações",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A prefeitura recebeu 180 mudas: 2/5 são de ipê, 1/3 é de quaresmeira e as demais são de manacá. Serão montados lotes iguais, cada um com a mesma quantidade de cada espécie, no maior número possível de lotes, sem sobrar muda, para doação às escolas. Cada lote terá",
+   "alternativas": [
+    "6 mudas.",
+    "12 mudas.",
+    "15 mudas.",
+    "24 mudas.",
+    "30 mudas."
+   ],
+   "correta": 2,
+   "explicacao": "Primeiro ache as quantidades; só depois aplique o MDC.<br>1) Ipê: 2/5 de 180 = 72. Quaresmeira: 1/3 de 180 = 60. Manacá: 180 − 72 − 60 = 48.<br>2) MDC(72, 60, 48) = 12 → 12 lotes.<br>3) Cada lote: 72 ÷ 12 = 6 ipês, 60 ÷ 12 = 5 quaresmeiras e 48 ÷ 12 = 4 manacás → 6 + 5 + 4 = <b>15 mudas</b> (conferência: 180 ÷ 12 = 15).<br>Distratores: 12 é o número de lotes (parou no MDC, o erro mais cobrado pela banca); 6 é só a quantidade de ipês por lote, esquecendo as outras espécies; 24 é o MDC(72, 48), ignorando as quaresmeiras (e 60 não se divide em 24 lotes); 30 = 180 ÷ 6, com 6 lotes, divisor comum que não é o maior."
+  },
+  {
+   "id": "m02-q33",
+   "sub": "MDC – equipes por bairro (dados em lista)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para um recadastramento, a prefeitura listou os imóveis de três bairros: bairro A, 126; bairro B, 168; bairro C, 210. Cada equipe atuará em um só bairro, todas as equipes terão o mesmo número de imóveis e esse número deve ser o maior possível. O total de equipes será",
+   "alternativas": [
+    "12.",
+    "24.",
+    "36.",
+    "42.",
+    "72."
+   ],
+   "correta": 0,
+   "explicacao": "\"Mesmo número de imóveis por equipe, o maior possível\" é MDC das três quantidades.<br>1) MDC(126, 168, 210): os três são divisíveis por 42 (126 = 42 × 3; 168 = 42 × 4; 210 = 42 × 5), e 3, 4 e 5 não têm divisor comum além de 1 → MDC = 42 imóveis por equipe.<br>2) Equipes: 3 + 4 + 5 = <b>12</b>.<br>Distratores: 42 é o número de imóveis por equipe, e não o de equipes; 24, 36 e 72 saem de divisores comuns que não são o maior: com 21 imóveis por equipe seriam 6 + 8 + 10 = 24; com 14, 9 + 12 + 15 = 36; com 7, 18 + 24 + 30 = 72. Quanto maior o grupo, menos equipes; se o candidato achou um divisor comum, precisa conferir se não há um maior."
+  },
+  {
+   "id": "m02-q34",
+   "sub": "múltiplos com razão (caixas de tamanhos diferentes)",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Placas \"Pare\" vêm em caixas com 8 unidades e placas \"Proibido estacionar\", em caixas com 12. O setor de trânsito quer comprar caixas fechadas de modo a ter exatamente 5 placas \"Pare\" para cada 3 de \"Proibido estacionar\". O menor número total de caixas é",
+   "alternativas": [
+    "5.",
+    "8.",
+    "14.",
+    "19.",
+    "7."
+   ],
+   "correta": 4,
+   "explicacao": "Sejam a caixas de \"Pare\" (8a placas) e b caixas de \"Proibido\" (12b placas).<br>1) A razão exige 8a / 12b = 5 / 3 → 24a = 60b → 2a = 5b.<br>2) Menores inteiros: a = 5 e b = 2 → 40 placas \"Pare\" e 24 \"Proibido\" (40 : 24 = 5 : 3).<br>3) Total: 5 + 2 = <b>7 caixas</b>.<br>Distratores: 8 = 5 + 3 confunde a razão entre placas com a razão entre caixas (5 caixas de 8 = 40 e 3 de 12 = 36, razão errada); 5 sai do MMC(8, 12) = 24, comprando 24 de cada (3 + 2 caixas), o que ignora a razão; 14 = 10 + 4 cumpre a razão, mas não é o menor; 19 inverte a razão (8a / 12b = 3 / 5 → a = 9, b = 10)."
+  },
+  {
+   "id": "m02-q35",
+   "sub": "MDC – número de cortes",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma barra de aço de 4,80 m e outra de 7,20 m serão cortadas em pedaços iguais, do maior comprimento possível, sem sobra. Quantos cortes serão feitos ao todo?",
+   "alternativas": [
+    "2 cortes",
+    "3 cortes",
+    "4 cortes",
+    "5 cortes",
+    "6 cortes"
+   ],
+   "correta": 1,
+   "explicacao": "A pergunta é sobre cortes, não sobre pedaços.<br>1) Em centímetros: MDC(480, 720) = 240 cm (480 = 240 × 2; 720 = 240 × 3).<br>2) Pedaços: 2 na primeira barra e 3 na segunda, 5 no total.<br>3) Cada barra precisa de (pedaços − 1) cortes: 1 + 2 = <b>3 cortes</b>.<br>Distratores: 5 é o número de pedaços (resposta à pergunta habitual, não a esta); 4 = 5 − 1 trata as duas barras como se fossem uma só, quando o \"−1\" vale para cada barra; 2 são os cortes de uma barra; 6 = 2 × 3 multiplica os quocientes, regra de ladrilho, não de barra. Desenhe: uma barra em 3 pedaços tem 2 cortes."
+  },
+  {
+   "id": "m02-q36",
+   "sub": "MMC – horário de reencontro",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No terminal municipal, os ônibus da linha 1 partem a cada 15 minutos e os da linha 2, a cada 25 minutos. Às 6h40, partiram juntos. Eles voltarão a partir juntos, pela primeira vez, às",
+   "alternativas": [
+    "6h45.",
+    "7h20.",
+    "9h10.",
+    "7h55.",
+    "12h55."
+   ],
+   "correta": 3,
+   "explicacao": "\"Voltar a partir juntos\" é MMC.<br>1) MMC(15, 25): 15 = 3 × 5 e 25 = 5² → MMC = 3 × 5² = 75 minutos.<br>2) 75 min = 1 h 15 min.<br>3) 6h40 + 1h15 = <b>7h55</b>.<br>Distratores: 7h20 soma os intervalos (15 + 25 = 40 min); 6h45 usa o MDC (5 min); 12h55 usa o produto 15 × 25 = 375 min = 6 h 15 min, que é múltiplo comum, mas não o menor; 9h10 é a segunda coincidência (150 min depois), não a primeira. Converta os minutos em horas antes de somar ao horário."
+  },
+  {
+   "id": "m02-q37",
+   "sub": "MMC – contagem até a k-ésima coincidência",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "A fiscalização vistoria a obra A a cada 4 dias, a obra B a cada 6 dias e a obra C a cada 10 dias. As três foram vistoriadas no dia 1, que é a 1ª coincidência. Contando a do dia 1, quantas vistorias a obra C terá recebido até o dia da 3ª coincidência das três, inclusive?",
+   "alternativas": [
+    "13",
+    "3",
+    "12",
+    "18",
+    "19"
+   ],
+   "correta": 0,
+   "explicacao": "1) MMC(4, 6, 10) = 60 dias: as três coincidem nos dias 1, 61 e 121.<br>2) Se o dia 1 é a 1ª coincidência, a 3ª ocorre (3 − 1) × 60 = 120 dias depois, no dia 121.<br>3) Vistorias de C: dias 1, 11, 21… 121 → 120 ÷ 10 + 1 = <b>13 vistorias</b> (o \"+1\" conta a do dia 1).<br>Distratores: 12 esquece a vistoria inicial (erro de \"poste e cerca\"); 18 usa 3 × 60 = 180 dias (multiplica por k em vez de k − 1) e esquece o +1; 19 faz a mesma multiplicação e soma 1; 3 é o número de coincidências, não de vistorias de C."
+  },
+  {
+   "id": "m02-q38",
+   "sub": "MDC – placas quadradas em área retangular",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "O piso de uma praça retangular de 4,20 m por 7,80 m será coberto por placas quadradas de concreto, todas iguais, inteiras e do maior tamanho possível. O número de placas necessárias é",
+   "alternativas": [
+    "20.",
+    "60.",
+    "91.",
+    "364.",
+    "819."
+   ],
+   "correta": 2,
+   "explicacao": "Maior placa quadrada que cabe inteira nos dois lados: MDC das medidas, em centímetros.<br>1) 4,20 m = 420 cm; 7,80 m = 780 cm.<br>2) MDC(420, 780): 420 = 2² × 3 × 5 × 7 e 780 = 2² × 3 × 5 × 13 → MDC = 60 cm.<br>3) Placas: 420 ÷ 60 = 7 e 780 ÷ 60 = 13 → 7 × 13 = <b>91 placas</b> (área: multiplica).<br>Distratores: 20 = 7 + 13 soma os quocientes (regra de barra, não de área); 60 é o lado da placa, em cm; 364 = 14 × 26 usa placas de 30 cm; 819 = 21 × 39 usa placas de 20 cm. 30 e 20 são divisores comuns, mas não o maior, e geram mais placas."
+  },
+  {
+   "id": "m02-q39",
+   "sub": "relação MMC × MDC = a × b",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Dois tipos de inspeção de uma ponte ocorrem a cada 72 dias e a cada x dias. O MDC entre 72 e x é 12, e as duas inspeções coincidem a cada 360 dias, que é o MMC dos dois intervalos. O valor de x é",
+   "alternativas": [
+    "5.",
+    "30.",
+    "432.",
+    "60.",
+    "4.320."
+   ],
+   "correta": 3,
+   "explicacao": "Para <b>dois</b> números vale: MMC × MDC = a × b.<br>1) 360 × 12 = 72 × x → 4.320 = 72 × x.<br>2) x = 4.320 ÷ 72 = <b>60 dias</b>.<br>3) Conferência: 72 = 2³ × 3² e 60 = 2² × 3 × 5 → MDC = 2² × 3 = 12 e MMC = 2³ × 3² × 5 = 360. Confere.<br>Distratores: 4.320 é o produto MMC × MDC, esquecendo de dividir por 72; 30 = 360 ÷ 12 (dividiu o MMC pelo MDC, sem usar o 72); 5 = 360 ÷ 72 (quociente sem o MDC); 432 = 360 + 72 soma os números."
+  },
+  {
+   "id": "m02-q40",
+   "sub": "restos diferentes com a mesma falta",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "O número N de fichas de fiscalização arquivadas está entre 400 e 500. Separando-as em pacotes de 8, sobram 5; em pacotes de 12, sobram 9; em pacotes de 15, sobram 12. A soma dos algarismos de N é",
+   "alternativas": [
+    "9.",
+    "12.",
+    "15.",
+    "18.",
+    "21."
+   ],
+   "correta": 3,
+   "explicacao": "Os restos são diferentes (5, 9 e 12), mas a falta para completar o pacote é a mesma: 8 − 5 = 12 − 9 = 15 − 12 = 3. Logo, N + 3 é múltiplo de 8, 12 e 15.<br>1) MMC(8, 12, 15) = 2³ × 3 × 5 = 120.<br>2) N + 3 = 120, 240, 360, 480, 600… Entre 400 e 500 para N: N + 3 = 480 → N = 477.<br>3) Conferência: 477 = 8 × 59 + 5 = 12 × 39 + 9 = 15 × 31 + 12.<br>4) Soma dos algarismos: 4 + 7 + 7 = <b>18</b>.<br>Distratores: 12 vem de 480 (esqueceu de subtrair 3); 15 vem de 483 (somou 3) ou de 357 (múltiplo errado, 360 − 3); 21 vem de 597 (600 − 3, fora da faixa); 9 vem de 360 (múltiplo errado e sem ajuste)."
+  }
+ ]
+}

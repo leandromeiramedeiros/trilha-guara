@@ -1,0 +1,1030 @@
+{
+ "id": "m05",
+ "materia": "mat",
+ "titulo": "Regra de três simples e composta",
+ "resumo": [
+  "<b>Direta</b>: dobrou um, o outro dobra; a <b>razão</b> é constante (mais área → mais argamassa).",
+  "<b>Inversa</b>: dobrou um, o outro cai à metade; o <b>produto</b> é constante (mais operários → menos dias).",
+  "Composta pelo produto: <b>taxa</b> = produção ÷ (máquinas × h/dia × dias); esforço novo = produção nova ÷ taxa; divida pelo que é conhecido.",
+  "Método das setas: compare cada grandeza <b>só com a coluna do x</b>; as inversas entram com a razão invertida.",
+  "Decimal de hora × 60 = minutos: 0,25 h = 15 min; 0,75 h = 45 min; <b>6,25 h = 6 h 15 min</b>.",
+  "\"Quanto tempo <b>a mais</b>\" pede a diferença; \"diminui em\" ≠ \"passa a ser\" (4 válvulas no lugar de 3: passa a ¾, diminui ¼).",
+  "Equipe mudou no meio: <b>total − já feito = resto</b>; resto ÷ nova equipe.",
+  "Produtividade diferente: \"rende 50% a mais\" vale <b>1,5</b> trabalhador; para comprar o necessário, sacos e pacotes se arredondam <b>para cima</b>; para contar embalagens cheias que dá para montar, <b>para baixo</b>."
+ ],
+ "normas": [],
+ "licoes": [
+  {
+   "id": "m05-l1",
+   "titulo": "Composta: conte o trabalho em máquina-horas",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "3 betoneiras fazem 96 m³. E 4 betoneiras?",
+     "html": "<p>3 betoneiras, trabalhando <b>8 h por dia</b> durante <b>2 dias</b>, produzem <b>96 m³</b> de concreto. Quantas horas por dia 4 betoneiras precisam trabalhar para fazer <b>150 m³ em 3 dias</b>?</p><svg viewBox=\"0 0 320 110\"><rect x=\"8\" y=\"20\" width=\"170\" height=\"44\" fill=\"none\" stroke=\"currentColor\"/><text x=\"93\" y=\"38\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">3 × 8 h × 2 dias</text><text x=\"93\" y=\"56\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" font-weight=\"bold\">= 48 betoneira-horas</text><line x1=\"182\" y1=\"42\" x2=\"222\" y2=\"42\" stroke=\"currentColor\"/><polygon points=\"228,42 220,37 220,47\" fill=\"currentColor\"/><rect x=\"232\" y=\"20\" width=\"80\" height=\"44\" fill=\"none\" stroke=\"currentColor\"/><text x=\"272\" y=\"47\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" font-weight=\"bold\">96 m³</text><text x=\"160\" y=\"92\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">1 betoneira-hora = 96 ÷ 48 = 2 m³</text></svg><p>É o molde de regra de três que a VUNESP mais repete. O segredo: contar o trabalho numa unidade só, a <b>betoneira-hora</b>.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "A receita em 3 passos",
+     "html": "<div class=\"formula\">produção = máquinas × h/dia × dias × taxa</div><table><thead><tr><th>Passo</th><th>O que fazer</th></tr></thead><tbody><tr><td>1</td><td><b>Taxa</b> = produção ÷ (máquinas × h/dia × dias)</td></tr><tr><td>2</td><td><b>Esforço novo</b> = produção nova ÷ taxa</td></tr><tr><td>3</td><td>Divida o esforço novo pelo que já é conhecido</td></tr></tbody></table><p>Não precisa decidir se é direta ou inversa: a conta já respeita isso.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Betoneiras: horas por dia",
+     "enunciado": "3 betoneiras, trabalhando 8 h por dia durante 2 dias, produzem 96 m³ de concreto. Quantas horas por dia 4 betoneiras iguais precisam trabalhar para produzir 150 m³ em 3 dias?",
+     "passos": [
+      "Esforço do caso conhecido: 3 × 8 × 2 = <b>48 betoneira-horas</b>. Por quê: equipe × horas × dias mede o trabalho gasto.",
+      "Taxa: 96 ÷ 48 = <b>2 m³ por betoneira-hora</b>. Por quê: é o que 1 betoneira faz em 1 hora.",
+      "Esforço necessário para 150 m³: 150 ÷ 2 = <b>75 betoneira-horas</b>.",
+      "No caso novo você conhece 4 betoneiras e 3 dias: 4 × 3 = 12. Então 75 ÷ 12 = <b>6,25 h por dia</b>.",
+      "Converta o decimal: 0,25 h = ¼ de 60 min = <b>15 min</b>."
+     ],
+     "resposta": "<b>6 h 15 min por dia</b>. Checagem: 4 × 6,25 × 3 = 75 betoneira-horas, e 75 × 2 = 150 m³."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "2 impressoras, ligadas 5 h por dia, imprimem 4.000 páginas em 4 dias. Quantas páginas 3 impressoras iguais imprimem em 2 dias, ligadas 6 h por dia?",
+     "alternativas": [
+      "2.400",
+      "3.000",
+      "3.600",
+      "7.200"
+     ],
+     "correta": 2,
+     "explicacao": "Esforço conhecido: 2 × 5 × 4 = 40 impressora-horas; taxa = 4.000 ÷ 40 = 100 páginas por impressora-hora. Esforço novo: 3 × 6 × 2 = 36; 36 × 100 = 3.600. Quem marca 3.000 ignorou as horas por dia; 2.400 esqueceu que agora são 3 impressoras; 7.200 esqueceu que os dias caíram de 4 para 2."
+    },
+    {
+     "t": "conceito",
+     "titulo": "6,25 h não é 6 h 25 min",
+     "html": "<p>A hora tem <b>60 minutos</b>, não 100. Multiplique a parte decimal por 60.</p><table><thead><tr><th>Decimal</th><th>Minutos</th></tr></thead><tbody><tr><td>0,1 h</td><td>6 min</td></tr><tr><td>0,2 h</td><td>12 min</td></tr><tr><td>0,25 h</td><td>15 min</td></tr><tr><td>0,5 h</td><td>30 min</td></tr><tr><td>0,75 h</td><td>45 min</td></tr><tr><td>⅓ h</td><td>20 min</td></tr></tbody></table><div class=\"callout\">Ler o decimal como minutos é um erro que a VUNESP já colocou em alternativa.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma regra de três deu 7,75 h. Em horas e minutos, isso é:",
+     "alternativas": [
+      "7 h 45 min",
+      "7 h 75 min",
+      "8 h 15 min",
+      "7 h 7 min"
+     ],
+     "correta": 0,
+     "explicacao": "A parte decimal vezes 60: 0,75 × 60 = 45 min. Então 7,75 h = 7 h 45 min. \"7 h 75 min\" leu o decimal como minutos; \"8 h 15 min\" é o que sai quando se transforma esses 75 min errados em 1 h 15 min."
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Só 3 grandezas: pedreiros",
+     "enunciado": "5 pedreiros levantam 60 m² de alvenaria em 4 dias. No mesmo ritmo, quantos pedreiros são necessários para levantar 90 m² em 3 dias?",
+     "passos": [
+      "Esforço conhecido: 5 × 4 = <b>20 pedreiro-dias</b>. Por quê: aqui não há horas por dia, então só entram pedreiros e dias.",
+      "Taxa: 60 ÷ 20 = <b>3 m² por pedreiro-dia</b>.",
+      "Esforço para 90 m²: 90 ÷ 3 = <b>30 pedreiro-dias</b>.",
+      "Divida pelo que é conhecido, os 3 dias: 30 ÷ 3 = <b>10 pedreiros</b>."
+     ],
+     "resposta": "<b>10 pedreiros</b>. Checagem: 10 × 3 dias × 3 m² = 90 m²."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra a composta",
+     "html": "<ul><li>Caiu nas <b>4 provas mais recentes</b> analisadas (2025–26): é ponto quase certo.</li><li>A resposta costuma vir em <b>h e min</b>: decimal × 60.</li><li>Valores do meio do caminho (a taxa, o total de máquina-horas) aparecem como alternativas. Releia o que a pergunta pede.</li><li>Grandeza que não aparece no enunciado (por exemplo, horas por dia) simplesmente não entra no produto.</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "m05-l2",
+   "titulo": "Inversa: mais gente, menos tempo",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Com menos máquinas, quanto tempo A MAIS?",
+     "html": "<p>4 máquinas fazem um serviço em <b>6 h</b>. Se só 3 trabalharem, quanto tempo <b>a mais</b> o serviço leva?</p><svg viewBox=\"0 0 320 150\"><rect x=\"50\" y=\"10\" width=\"56\" height=\"84\" fill=\"none\" stroke=\"currentColor\"/><line x1=\"64\" y1=\"10\" x2=\"64\" y2=\"94\" stroke=\"currentColor\"/><line x1=\"78\" y1=\"10\" x2=\"78\" y2=\"94\" stroke=\"currentColor\"/><line x1=\"92\" y1=\"10\" x2=\"92\" y2=\"94\" stroke=\"currentColor\"/><line x1=\"50\" y1=\"24\" x2=\"106\" y2=\"24\" stroke=\"currentColor\"/><line x1=\"50\" y1=\"38\" x2=\"106\" y2=\"38\" stroke=\"currentColor\"/><line x1=\"50\" y1=\"52\" x2=\"106\" y2=\"52\" stroke=\"currentColor\"/><line x1=\"50\" y1=\"66\" x2=\"106\" y2=\"66\" stroke=\"currentColor\"/><line x1=\"50\" y1=\"80\" x2=\"106\" y2=\"80\" stroke=\"currentColor\"/><text x=\"78\" y=\"112\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">4 máquinas</text><text x=\"78\" y=\"127\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">× 6 h = 24</text><rect x=\"210\" y=\"10\" width=\"36\" height=\"96\" fill=\"none\" stroke=\"currentColor\"/><line x1=\"222\" y1=\"10\" x2=\"222\" y2=\"106\" stroke=\"currentColor\"/><line x1=\"234\" y1=\"10\" x2=\"234\" y2=\"106\" stroke=\"currentColor\"/><line x1=\"210\" y1=\"22\" x2=\"246\" y2=\"22\" stroke=\"currentColor\"/><line x1=\"210\" y1=\"34\" x2=\"246\" y2=\"34\" stroke=\"currentColor\"/><line x1=\"210\" y1=\"46\" x2=\"246\" y2=\"46\" stroke=\"currentColor\"/><line x1=\"210\" y1=\"58\" x2=\"246\" y2=\"58\" stroke=\"currentColor\"/><line x1=\"210\" y1=\"70\" x2=\"246\" y2=\"70\" stroke=\"currentColor\"/><line x1=\"210\" y1=\"82\" x2=\"246\" y2=\"82\" stroke=\"currentColor\"/><line x1=\"210\" y1=\"94\" x2=\"246\" y2=\"94\" stroke=\"currentColor\"/><text x=\"228\" y=\"124\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">3 máquinas</text><text x=\"228\" y=\"139\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">× ? h = 24</text><text x=\"160\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" font-weight=\"bold\">mesmo</text><text x=\"160\" y=\"76\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" font-weight=\"bold\">trabalho</text></svg><p>O trabalho é o mesmo: 4 × 6 = <b>24 máquina-horas</b>. Com 3 máquinas: 24 ÷ 3 = 8 h. A mais: <b>2 h</b>. Quem marca 8 h respondeu outra pergunta.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Direta ou inversa? Pergunte: se eu dobro um…",
+     "html": "<table><thead><tr><th>O outro…</th><th>Tipo</th><th>O que fica fixo</th></tr></thead><tbody><tr><td>dobra</td><td><b>direta</b></td><td>a razão (÷)</td></tr><tr><td>cai à metade</td><td><b>inversa</b></td><td>o produto (×)</td></tr></tbody></table><ul><li>Mais metros de muro → mais tijolos: direta.</li><li>Mais pedreiros → menos dias: inversa.</li><li>Mais velocidade → menos tempo: inversa.</li></ul><div class=\"callout\">Crescer junto não basta: idade e altura crescem juntas, mas não são proporcionais.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um caminhão faz sempre o mesmo trajeto. Velocidade média e tempo de viagem são grandezas:",
+     "alternativas": [
+      "diretamente proporcionais",
+      "inversamente proporcionais",
+      "não proporcionais"
+     ],
+     "correta": 1,
+     "explicacao": "Dobrando a velocidade, o tempo cai à metade: velocidade × tempo = distância, que é fixa. Produto constante é a marca da inversa. Marcar \"direta\" é achar que toda grandeza ligada a outra cresce junto com ela."
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Bombas e hora quebrada",
+     "enunciado": "5 bombas iguais esvaziam um reservatório em 2 h 24 min. Se uma bomba quebrar, quanto tempo a mais as 4 restantes vão levar?",
+     "passos": [
+      "Passe para minutos: 2 h 24 min = 120 + 24 = <b>144 min</b>. Por quê: evita conta com hora quebrada.",
+      "Menos bombas, mais tempo: é inversa, o produto fica fixo. Trabalho: 5 × 144 = <b>720 bomba-minutos</b>.",
+      "Com 4 bombas: 720 ÷ 4 = <b>180 min</b> = 3 h.",
+      "A pergunta é \"a mais\": 180 − 144 = <b>36 min</b>."
+     ],
+     "resposta": "<b>36 min a mais</b>. Checagem: 4 × 180 = 720 = 5 × 144. Quem para em 3 h deu o novo tempo, não o acréscimo."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "6 pintores pintam um galpão em 12 dias. Com 4 pintores, no mesmo ritmo, em quantos dias o galpão fica pintado?",
+     "alternativas": [
+      "6",
+      "8",
+      "18",
+      "72"
+     ],
+     "correta": 2,
+     "explicacao": "Inversa: 6 × 12 = 72 pintor-dias; 72 ÷ 4 = 18 dias. Quem marca 8 tratou como direta (12 × 4 ÷ 6); 6 é quanto tempo a mais, que não foi perguntado; 72 parou no produto."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Três jeitos de perguntar a mesma coisa",
+     "html": "<p>3 válvulas esvaziam um tanque. Se abrirem <b>4</b> válvulas iguais, o tempo fica multiplicado por <span class=\"frac\"><span>3</span><span>4</span></span>.</p><svg viewBox=\"0 0 320 100\"><rect x=\"70\" y=\"10\" width=\"60\" height=\"22\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"130\" y=\"10\" width=\"60\" height=\"22\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"190\" y=\"10\" width=\"60\" height=\"22\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"250\" y=\"10\" width=\"60\" height=\"22\" fill=\"none\" stroke=\"currentColor\"/><text x=\"62\" y=\"26\" text-anchor=\"end\" font-size=\"12\" fill=\"currentColor\">3 válvulas</text><rect x=\"70\" y=\"46\" width=\"60\" height=\"22\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"130\" y=\"46\" width=\"60\" height=\"22\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"190\" y=\"46\" width=\"60\" height=\"22\" fill=\"none\" stroke=\"currentColor\"/><text x=\"62\" y=\"62\" text-anchor=\"end\" font-size=\"12\" fill=\"currentColor\">4 válvulas</text><rect x=\"250\" y=\"46\" width=\"60\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"280\" y=\"61\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" font-weight=\"bold\">−1/4</text><text x=\"160\" y=\"90\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">o tempo passa a ser 3/4 e cai 1/4</text></svg><ul><li><b>Passa a ser</b> que fração? <span class=\"frac\"><span>3</span><span>4</span></span></li><li><b>Diminui em</b> que fração? <span class=\"frac\"><span>1</span><span>4</span></span></li><li><b>Quanto a menos?</b> A diferença, em minutos.</li></ul>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Diminui em que fração?",
+     "enunciado": "Uma caixa-d'água é enchida por 4 torneiras iguais. Se forem abertas 6 torneiras iguais a essas, o tempo para encher a caixa diminui em que fração?",
+     "passos": [
+      "Mais torneiras, menos tempo: inversa. O produto fica fixo: 4 × T = 6 × T<sub>novo</sub>.",
+      "T<sub>novo</sub> = <span class=\"frac\"><span>4</span><span>6</span></span> de T = <span class=\"frac\"><span>2</span><span>3</span></span> de T. Por quê: dividi os dois lados por 6.",
+      "A pergunta é \"diminui em\": 1 − <span class=\"frac\"><span>2</span><span>3</span></span> = <span class=\"frac\"><span>1</span><span>3</span></span>."
+     ],
+     "resposta": "<b>Diminui <span class=\"frac\"><span>1</span><span>3</span></span></b> (passa a ser <span class=\"frac\"><span>2</span><span>3</span></span>). Checagem: se T = 60 min, o novo tempo é 40 min; caiu 20 min, que é <span class=\"frac\"><span>1</span><span>3</span></span> de 60."
+    },
+    {
+     "t": "dica",
+     "titulo": "Olho na banca: o que a pergunta quer?",
+     "html": "<ul><li>\"Quanto tempo <b>a mais</b> / a menos\" pede a <b>diferença</b>, não o novo tempo.</li><li>\"<b>Diminuiu em</b>\" pede o que saiu; \"<b>passou a ser</b>\" pede o que ficou. As duas frações costumam estar nas alternativas.</li><li>Inversa tratada como direta também cai em alternativa: faça sempre o teste \"se dobro um, o outro…\".</li><li>Tempo em h e min? Passe tudo para minutos antes.</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "m05-l3",
+   "titulo": "Mudança no meio do serviço",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Duas torneiras fecharam no meio. Quanto atrasou?",
+     "html": "<p>6 torneiras iguais enchem um tanque em <b>4 h</b>. Depois de <b>2 h</b>, 2 torneiras são fechadas. Em quanto tempo o tanque fica cheio?</p><svg viewBox=\"0 0 320 100\"><line x1=\"20\" y1=\"50\" x2=\"300\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"42\" x2=\"20\" y2=\"58\" stroke=\"currentColor\"/><line x1=\"120\" y1=\"42\" x2=\"120\" y2=\"58\" stroke=\"currentColor\"/><line x1=\"220\" y1=\"42\" x2=\"220\" y2=\"58\" stroke=\"currentColor\" stroke-dasharray=\"3 3\"/><text x=\"20\" y=\"74\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">0 h</text><text x=\"120\" y=\"74\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">2 h</text><text x=\"220\" y=\"74\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">4 h</text><text x=\"70\" y=\"34\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">6 torneiras</text><text x=\"210\" y=\"34\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">4 torneiras</text><text x=\"220\" y=\"92\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">previsto</text><text x=\"290\" y=\"74\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" font-weight=\"bold\">?</text></svg><p>Erro clássico: refazer a conta inteira com 4 torneiras, como se nada tivesse sido feito. O que já entrou no tanque <b>não sai</b>.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Receita: desconte o que já foi feito",
+     "html": "<ol><li><b>Total</b> = equipe × tempo previsto (em torneira-hora, operário-dia…).</li><li><b>Já feito</b> = equipe inicial × tempo decorrido.</li><li><b>Resto</b> = total − já feito.</li><li><b>Tempo do resto</b> = resto ÷ nova equipe.</li></ol><div class=\"formula\">tempo total = decorrido + tempo do resto</div><p>Atraso = tempo total − previsto.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Torneiras: resolvendo",
+     "enunciado": "6 torneiras iguais enchem um tanque em 4 h. Depois de 2 h, 2 torneiras são fechadas. Em quanto tempo, desde o início, o tanque fica cheio? Quanto isso atrasa?",
+     "passos": [
+      "Total: 6 × 4 = <b>24 torneira-horas</b>.",
+      "Já feito nas 2 primeiras horas: 6 × 2 = <b>12 torneira-horas</b>.",
+      "Resto: 24 − 12 = <b>12 torneira-horas</b>.",
+      "Agora são 4 torneiras: 12 ÷ 4 = <b>3 h</b>.",
+      "Desde o início: 2 + 3 = <b>5 h</b>. Previsto eram 4 h, então o atraso é de 1 h."
+     ],
+     "resposta": "<b>5 h no total, 1 h de atraso</b>. Checagem: 6 × 2 + 4 × 3 = 12 + 12 = 24."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "8 operários fariam uma obra em 15 dias. Depois de 5 dias de trabalho, 4 operários foram transferidos. Contando desde o início, em quantos dias a obra ficou pronta?",
+     "alternativas": [
+      "15",
+      "20",
+      "25",
+      "30"
+     ],
+     "correta": 2,
+     "explicacao": "Total: 8 × 15 = 120 operário-dias. Feito: 8 × 5 = 40. Resto: 80. Com 4 operários: 80 ÷ 4 = 20 dias. Desde o início: 5 + 20 = 25. Quem marca 20 deu só o resto; 30 aplicou os 4 operários à obra inteira (120 ÷ 4); 15 é o prazo original."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Quem rende mais vale por mais de um",
+     "html": "<p>Converta todo mundo para um <b>trabalhador-padrão</b> e use o mesmo método.</p><table><thead><tr><th>O enunciado diz</th><th>Vale</th></tr></thead><tbody><tr><td>rende o dobro</td><td>2</td></tr><tr><td>rende 50% a mais</td><td>1,5</td></tr><tr><td>rende 25% a menos</td><td>0,75</td></tr><tr><td>rende a metade</td><td>0,5</td></tr></tbody></table><p>Depois: trabalho total ÷ equipe convertida = tempo.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Máquinas novas e antigas",
+     "enunciado": "3 máquinas antigas fazem um serviço em 10 h. Uma máquina nova rende o dobro de uma antiga. Em quanto tempo 2 máquinas novas e 1 antiga, juntas, fazem o mesmo serviço?",
+     "passos": [
+      "Trabalho total, contado em máquinas antigas: 3 × 10 = <b>30 máquina-horas</b>.",
+      "Converta a equipe: 2 novas valem 2 × 2 = 4 antigas; mais 1 antiga = <b>5 antigas</b>.",
+      "Tempo: 30 ÷ 5 = <b>6 h</b>."
+     ],
+     "resposta": "<b>6 h</b>. Checagem: 5 × 6 = 30 máquina-horas, o mesmo trabalho."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma equipe de 6 pedreiros faria um serviço em 10 dias. Contratou-se outra equipe, de 4 pedreiros, cada um 50% mais produtivo que os da primeira. Em quantos dias a nova equipe faz o serviço?",
+     "alternativas": [
+      "10",
+      "15",
+      "22,5"
+     ],
+     "correta": 0,
+     "explicacao": "Trabalho: 6 × 10 = 60 pedreiro-dias. Nova equipe convertida: 4 × 1,5 = 6 pedreiros-padrão. Tempo: 60 ÷ 6 = 10 dias. Quem marca 15 ignorou a produtividade (60 ÷ 4); 22,5 multiplicou 15 por 1,5 em vez de converter a equipe."
+    },
+    {
+     "t": "dica",
+     "titulo": "Olho na banca: mudança no meio",
+     "html": "<ul><li>Versão de <b>três dias com equipes diferentes</b>: tire a taxa do dia 1, desconte o que os dias 1 e 2 fizeram e divida o resto pela equipe do dia 3.</li><li>\"Em quantos dias <b>no total</b>\" soma o tempo já passado; \"quanto <b>atrasou</b>\" é só a diferença.</li><li>Nunca aplique a nova equipe à obra inteira: o que foi feito não se refaz.</li><li>Produtividade diferente: converta a <b>equipe</b>, não o tempo.</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "m05-l4",
+   "titulo": "Direta, método das setas e o que decorar",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Comprou 9 sacos e faltou argamassa",
+     "html": "<p>Em 5 m² de piso gastaram-se <b>30 kg</b> de argamassa. Ela vem em sacos de <b>20 kg</b>. Quantos sacos comprar para <b>33 m²</b>?</p><svg viewBox=\"0 0 320 110\"><line x1=\"20\" y1=\"30\" x2=\"300\" y2=\"30\" stroke=\"currentColor\"/><line x1=\"20\" y1=\"80\" x2=\"300\" y2=\"80\" stroke=\"currentColor\"/><line x1=\"20\" y1=\"24\" x2=\"20\" y2=\"86\" stroke=\"currentColor\"/><line x1=\"62\" y1=\"24\" x2=\"62\" y2=\"86\" stroke=\"currentColor\"/><line x1=\"296\" y1=\"24\" x2=\"296\" y2=\"86\" stroke=\"currentColor\"/><text x=\"20\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">0</text><text x=\"62\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">5</text><text x=\"296\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">33</text><text x=\"20\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">0</text><text x=\"62\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">30</text><text x=\"296\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" font-weight=\"bold\">?</text><text x=\"180\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">área (m²)</text><text x=\"180\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">argamassa (kg)</text><text x=\"180\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" font-weight=\"bold\">× 6 kg por m²</text></svg><p>Mais área, mais argamassa, na mesma proporção: é <b>direta</b>. Mas a conta não termina no quilo.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Direta: ache o valor de 1",
+     "html": "<p>Uma retroescavadeira gasta 18 L de diesel em 4 h. Quanto gasta em 10 h?</p><table><thead><tr><th>Horas ↑</th><th>Diesel ↑</th></tr></thead><tbody><tr><td>4</td><td>18 L</td></tr><tr><td>10</td><td>x</td></tr></tbody></table><p>Setas no mesmo sentido: direta, a razão é fixa.</p><div class=\"formula\">1 h → 18 ÷ 4 = 4,5 L; 10 h → 45 L</div><p>É o mesmo que multiplicar em cruz: 4x = 18 × 10.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Argamassa em sacos",
+     "enunciado": "Em 5 m² de piso gastaram-se 30 kg de argamassa, vendida em sacos de 20 kg. Quantos sacos são necessários para 33 m² do mesmo piso?",
+     "passos": [
+      "Valor de 1: 30 ÷ 5 = <b>6 kg por m²</b>.",
+      "Para 33 m²: 33 × 6 = <b>198 kg</b>.",
+      "Em sacos: 198 ÷ 20 = <b>9,9 sacos</b>.",
+      "Não se compra 9,9 saco: arredonde <b>para cima</b>. Com 9 sacos (180 kg) faltariam 18 kg."
+     ],
+     "resposta": "<b>10 sacos</b>. Checagem: 10 × 20 = 200 kg, que cobre os 198 kg."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Cada animal de um abrigo come 250 g de ração por dia. Quantos quilogramas de ração são necessários para 12 animais durante 30 dias?",
+     "alternativas": [
+      "9 kg",
+      "90 kg",
+      "900 kg",
+      "9.000 kg"
+     ],
+     "correta": 1,
+     "explicacao": "Por dia: 250 × 12 = 3.000 g = 3 kg. Em 30 dias: 3 × 30 = 90 kg. As outras alternativas erram a conversão: 1 kg = 1.000 g, então 90.000 g = 90 kg."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Método das setas (composta)",
+     "html": "<table><thead><tr><th>Sacos</th><th>Animais</th><th>Dias</th></tr></thead><tbody><tr><td>6</td><td>20</td><td>9</td></tr><tr><td>10</td><td>25</td><td>x</td></tr></tbody></table><ol><li>Compare cada coluna <b>só com a do x</b>.</li><li>Mais sacos → mais dias: <b>direta</b>, a razão entra como está.</li><li>Mais animais → menos dias: <b>inversa</b>, a razão entra <b>de cabeça para baixo</b>.</li></ol><div class=\"formula\">x = 9 × (10 ÷ 6) × (20 ÷ 25)</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Ração: resolvendo com setas",
+     "enunciado": "6 sacos de ração alimentam 20 animais por 9 dias. Por quantos dias 10 sacos iguais alimentam 25 animais?",
+     "passos": [
+      "A coluna do x é a dos dias. Tudo será comparado com ela.",
+      "Sacos: mais sacos, mais dias. Direta: fator <span class=\"frac\"><span>10</span><span>6</span></span> = <span class=\"frac\"><span>5</span><span>3</span></span>.",
+      "Animais: mais animais, menos dias. Inversa: fator invertido, <span class=\"frac\"><span>20</span><span>25</span></span> = <span class=\"frac\"><span>4</span><span>5</span></span>.",
+      "x = 9 × <span class=\"frac\"><span>5</span><span>3</span></span> × <span class=\"frac\"><span>4</span><span>5</span></span>. Corte o 5 com o 5: 9 × <span class=\"frac\"><span>4</span><span>3</span></span> = <b>12</b>."
+     ],
+     "resposta": "<b>12 dias</b>. Checagem pelo produto: 6 sacos dão para 20 × 9 = 180 animal-dias, ou seja, 1 saco = 30 animal-dias; 10 sacos = 300; 300 ÷ 25 = 12."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Numa regra de três com máquinas, horas por dia, dias e peças produzidas, a incógnita é o número de dias. Quais razões entram invertidas?",
+     "alternativas": [
+      "Só a de peças",
+      "Máquinas e horas por dia",
+      "Peças e máquinas",
+      "Nenhuma: todas são diretas"
+     ],
+     "correta": 1,
+     "explicacao": "Compare cada uma com os dias: mais máquinas → menos dias (inversa); mais horas por dia → menos dias (inversa); mais peças → mais dias (direta). Inverter as peças é o erro de comparar as grandezas entre si e não com a coluna do x."
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar",
+     "html": "<ul><li>Direta: razão fixa. Inversa: <b>produto</b> fixo.</li><li>Composta: taxa de 1 (por máquina-hora) → esforço novo → divida pelo conhecido.</li><li>Decimal de hora × 60 = minutos.</li><li>\"A mais\" = diferença; \"diminui em\" ≠ \"passa a ser\".</li><li>Mudou a equipe no meio: desconte o feito.</li><li>Rende 50% a mais = vale 1,5.</li><li>Comprar sacos/pacotes: arredonde para cima. Quantas embalagens cheias dá para montar: para baixo.</li><li>Incógnita no dado: iguale as taxas. Ex.: n sacos para 20 animais por 9 dias e n + 4 para 25 por 12 dias → n ÷ 180 = (n + 4) ÷ 300 → n = 6.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "m05-f1",
+   "frente": "Quando duas grandezas são diretamente proporcionais?",
+   "verso": "Quando, dobrando uma, a outra dobra: a <b>razão</b> entre elas é constante (y ÷ x fixo)."
+  },
+  {
+   "id": "m05-f2",
+   "frente": "Quando duas grandezas são inversamente proporcionais?",
+   "verso": "Quando, dobrando uma, a outra cai à metade: o <b>produto</b> é constante (x × y fixo)."
+  },
+  {
+   "id": "m05-f3",
+   "frente": "Qual é o teste rápido para decidir direta ou inversa?",
+   "verso": "Pergunte \"se eu dobro um, o outro…\": dobra → direta; cai à metade → inversa."
+  },
+  {
+   "id": "m05-f4",
+   "frente": "Duas grandezas que crescem juntas são sempre diretamente proporcionais?",
+   "verso": "Não. É preciso a razão ser constante. Idade e altura crescem juntas e não são proporcionais."
+  },
+  {
+   "id": "m05-f5",
+   "frente": "Método do produto na composta: quais são os 3 passos?",
+   "verso": "1) taxa = produção ÷ (máquinas × h/dia × dias); 2) esforço novo = produção nova ÷ taxa; 3) divida pelo que é conhecido."
+  },
+  {
+   "id": "m05-f6",
+   "frente": "Quanto é 0,25 h e 0,75 h em minutos?",
+   "verso": "0,25 h = 15 min; 0,75 h = 45 min (decimal × 60)."
+  },
+  {
+   "id": "m05-f7",
+   "frente": "Quanto é ⅓ h e 0,2 h em minutos?",
+   "verso": "⅓ h = 20 min; 0,2 h = 12 min."
+  },
+  {
+   "id": "m05-f8",
+   "frente": "No método das setas, que razão entra invertida?",
+   "verso": "A de toda grandeza <b>inversamente</b> proporcional à grandeza do x (comparada só com a coluna do x)."
+  },
+  {
+   "id": "m05-f9",
+   "frente": "Trocar 3 válvulas por 4 iguais: o tempo passa a ser e diminui em que fração?",
+   "verso": "Passa a ser ¾ do tempo; diminui em ¼."
+  },
+  {
+   "id": "m05-f10",
+   "frente": "\"Quanto tempo a mais\" pede o quê?",
+   "verso": "A <b>diferença</b> entre o novo tempo e o antigo, não o novo tempo."
+  },
+  {
+   "id": "m05-f11",
+   "frente": "Equipe mudou no meio do serviço: como resolver?",
+   "verso": "Total − já feito = resto; tempo do resto = resto ÷ nova equipe; some o tempo já decorrido se pedirem o total."
+  },
+  {
+   "id": "m05-f12",
+   "frente": "\"Cada um rende 50% a mais\": quanto vale cada trabalhador?",
+   "verso": "1,5 trabalhador-padrão. Converta a equipe e divida o trabalho total por ela."
+  },
+  {
+   "id": "m05-f13",
+   "frente": "Deu 9,9 sacos (ou pacotes). Quantos comprar?",
+   "verso": "10: para comprar o necessário, arredonde <b>para cima</b>, senão falta material. (Se a pergunta fosse quantas embalagens cheias dá para montar, seria para baixo.)"
+  },
+  {
+   "id": "m05-f14",
+   "frente": "n sacos para 20 animais por 9 dias; n + 4 para 25 animais por 12 dias. Quanto é n?",
+   "verso": "Iguale as taxas: n ÷ 180 = (n + 4) ÷ 300 → 120n = 720 → n = 6."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "m05-q1",
+   "sub": "simples direta (consumo de combustível)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um caminhão da prefeitura consome 18 litros de diesel para percorrer 120 km. Mantido o mesmo consumo por quilômetro, para percorrer 200 km esse caminhão consumirá",
+   "alternativas": [
+    "10,8 litros",
+    "24 litros",
+    "27 litros",
+    "30 litros",
+    "33 litros"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Pergunta-chave: se a distância aumenta, o consumo aumenta na mesma proporção? Sim: grandezas <b>diretamente</b> proporcionais.</li><li>Valor de 1: 18 ÷ 120 = 0,15 litro por km.</li><li>Para 200 km: 200 × 0,15 = <b>30 litros</b>.</li></ol>Outro caminho: 200 km é 120 km multiplicado por 5/3; então o consumo também fica multiplicado por 5/3: 18 × 5/3 = 30.<br>Distratores: 10,8 litros sai de tratar a regra como inversa (120 × 18 ÷ 200), o que daria menos diesel para andar mais, absurdo que serve de checagem; 24, 27 e 33 litros são valores vizinhos de quem tenta estimar sem fazer a conta da taxa unitária."
+  },
+  {
+   "id": "m05-q2",
+   "sub": "identificar direta x inversa",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Assinale a alternativa que apresenta duas grandezas inversamente proporcionais.",
+   "alternativas": [
+    "Torneiras iguais abertas e tempo para encher o mesmo tanque",
+    "Quantidade de sacos de cimento comprados e valor total pago",
+    "Velocidade de um caminhão e distância percorrida em 2 horas",
+    "Metros de muro levantados e horas trabalhadas pela equipe",
+    "Idade de uma criança e sua altura, em centímetros"
+   ],
+   "correta": 0,
+   "explicacao": "Use o teste do dobro: \"se eu dobro uma grandeza, o que acontece com a outra?\". Se a outra dobra, é direta; se cai à metade, é inversa.<ol><li>Torneiras × tempo: com o dobro de torneiras iguais, o tanque enche na <b>metade</b> do tempo. Inversa: o produto torneiras × tempo é constante.</li><li>Sacos × valor pago: o dobro de sacos custa o dobro. Direta.</li><li>Velocidade × distância em 2 horas: com o tempo fixo, o dobro da velocidade percorre o dobro da distância. Direta. A pegadinha é lembrar que velocidade é inversa ao <i>tempo</i>, não à distância.</li><li>Metros de muro × horas trabalhadas: mais horas, mais muro, na mesma proporção. Direta.</li><li>Idade × altura: crescem juntas, mas a razão não é constante (uma criança de 10 anos não tem o dobro da altura que tinha aos 5). Não é proporcional nem direta nem inversamente.</li></ol>"
+  },
+  {
+   "id": "m05-q3",
+   "sub": "simples inversa (tempo a mais)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Cinco bombas iguais, funcionando juntas, esvaziam um reservatório em 2 horas e 40 minutos. Se apenas 4 dessas bombas forem ligadas, o tempo necessário para esvaziar o mesmo reservatório será maior em",
+   "alternativas": [
+    "32 minutos",
+    "40 minutos",
+    "48 minutos",
+    "2 horas e 8 minutos",
+    "3 horas e 20 minutos"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Passe o tempo para minutos: 2 h 40 min = 120 + 40 = 160 min.</li><li>Menos bombas, mais tempo: grandezas <b>inversas</b>. O produto bombas × tempo é constante: 5 × 160 = 800 bomba-minutos.</li><li>Com 4 bombas: 800 ÷ 4 = 200 min = 3 h 20 min.</li><li>A pergunta é o acréscimo: 200 − 160 = <b>40 minutos</b>.</li></ol>Distratores: 3 horas e 20 minutos é o novo tempo, e não quanto ele aumentou (a VUNESP adora pedir a diferença); 2 horas e 8 minutos vem de tratar como direta (160 × 4 ÷ 5 = 128 min), e 32 minutos é a diferença 160 − 128 desse mesmo erro; 48 minutos é um valor vizinho, sem conta que o sustente."
+  },
+  {
+   "id": "m05-q4",
+   "sub": "composta 4 grandezas (resposta em h e min)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Quatro máquinas iguais, trabalhando 6 horas por dia, produzem 1.200 peças em 5 dias. Para produzir 1.740 peças em 4 dias com 6 dessas máquinas, cada máquina deverá trabalhar, por dia,",
+   "alternativas": [
+    "6 horas e 45 minutos",
+    "7 horas e 25 minutos",
+    "7 horas e 15 minutos",
+    "7 horas e 45 minutos",
+    "8 horas e 15 minutos"
+   ],
+   "correta": 2,
+   "explicacao": "Método da taxa por máquina-hora:<ol><li>Esforço da situação conhecida: 4 máquinas × 6 h × 5 dias = 120 máquina-horas.</li><li>Taxa: 1.200 ÷ 120 = 10 peças por máquina-hora.</li><li>Esforço necessário: 1.740 ÷ 10 = 174 máquina-horas.</li><li>Divida pelo que já se sabe da nova situação: 6 máquinas × 4 dias = 24. Então 174 ÷ 24 = 7,25 h por dia.</li><li>Converta: 0,25 h × 60 = 15 min. Resposta: <b>7 horas e 15 minutos</b>.</li></ol>Distratores: 7 horas e 25 minutos é a pegadinha de ler o decimal como minutos (7,25 h não é 7 h 25 min); as demais são horários vizinhos de quem erra a taxa ou a divisão final. Confira: 6 × 4 × 7,25 × 10 = 1.740 peças."
+  },
+  {
+   "id": "m05-q5",
+   "sub": "inversa com mudança no meio (torneiras)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Seis torneiras iguais, abertas juntas, enchem uma caixa-d'água em 4 horas. Passada 1 hora do início, 2 torneiras foram fechadas e as demais continuaram abertas até encher a caixa. Em relação ao previsto, o enchimento atrasou",
+   "alternativas": [
+    "1 hora e 30 minutos",
+    "1 hora e 50 minutos",
+    "2 horas",
+    "4 horas e 30 minutos",
+    "5 horas e 30 minutos"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Trabalho total: 6 torneiras × 4 h = 24 torneira-horas.</li><li>Já feito na 1ª hora: 6 × 1 = 6 torneira-horas. Falta: 24 − 6 = 18.</li><li>Restam 4 torneiras: 18 ÷ 4 = 4,5 h = 4 h 30 min.</li><li>Tempo total: 1 h + 4 h 30 min = 5 h 30 min.</li><li>Atraso: 5 h 30 min − 4 h = <b>1 hora e 30 minutos</b>.</li></ol>Distratores: 2 horas vem de aplicar as 4 torneiras à caixa inteira (24 ÷ 4 = 6 h), ignorando a hora já feita com 6; 4 horas e 30 minutos é só o tempo depois do fechamento; 5 horas e 30 minutos é o tempo total, não o atraso; 1 hora e 50 minutos é ler 1,5 h como 1 h 50 min."
+  },
+  {
+   "id": "m05-q6",
+   "sub": "inversa em fração (redução do tempo)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um tanque é esvaziado por 5 registros iguais abertos juntos. Se forem abertos 8 registros iguais a esses, o tempo para esvaziar o mesmo tanque diminuirá em",
+   "alternativas": [
+    "5/8",
+    "3/5",
+    "2/5",
+    "1/3",
+    "3/8"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Registros e tempo são <b>inversos</b>: registros × tempo = constante.</li><li>Se o tempo original é T, com 8 registros o novo tempo é T × 5/8.</li><li>Redução: T − 5/8 T = <b>3/8</b> de T.</li></ol>Exemplo numérico para conferir: se 5 registros levam 40 min, o trabalho vale 200 registro-minutos; com 8, levam 25 min. Diminuiu 15 min, e 15/40 = 3/8.<br>Distratores: 5/8 é quanto o tempo <i>passou a ser</i>, não quanto <i>diminuiu</i> (pegadinha clássica da banca); 3/5 vem de dividir os 3 registros a mais pelos 5 originais, como se fosse direta; 2/5 é 1 − 3/5, mesmo erro de base; 1/3 é um valor solto, sem conta que o sustente."
+  },
+  {
+   "id": "m05-q7",
+   "sub": "direta com conversão g→kg e embalagens",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A cozinha de uma escola municipal usa 120 g de arroz por refeição e serve 340 refeições por dia. O arroz é comprado em pacotes de 5 kg. Para 5 dias de funcionamento, o menor número de pacotes que deve ser comprado é",
+   "alternativas": [
+    "40",
+    "41",
+    "42",
+    "204",
+    "408"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Arroz por dia: 120 g × 340 = 40.800 g.</li><li>Em 5 dias: 40.800 × 5 = 204.000 g = 204 kg (divida por 1.000).</li><li>Pacotes: 204 ÷ 5 = 40,8.</li><li>40 pacotes dão só 200 kg e faltariam 4 kg. Embalagem se arredonda <b>para cima</b>: <b>41 pacotes</b>.</li></ol>Distratores: 40 é o arredondamento para baixo, que deixa a cozinha sem arroz no último dia; 42 é exagero sem justificativa; 204 é a quantidade em quilogramas, confundida com número de pacotes; 408 vem de errar a conversão (dividir 204.000 g por 100 e depois por 5). Sempre que a resposta for número de pacotes, sacos ou latas, a conta termina com arredondamento para cima."
+  },
+  {
+   "id": "m05-q8",
+   "sub": "simples inversa (operários × dias)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Quatro operários, trabalhando no mesmo ritmo, pavimentam um trecho de rua em 15 dias. Se forem 6 operários com o mesmo ritmo, o mesmo trecho será pavimentado em",
+   "alternativas": [
+    "9 dias",
+    "13 dias",
+    "10 dias",
+    "12 dias",
+    "22,5 dias"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Pergunta-chave: com mais operários, o serviço leva mais ou menos dias? Menos: grandezas <b>inversas</b>.</li><li>Na inversa, o produto é constante: 4 operários × 15 dias = 60 operário-dias.</li><li>Com 6 operários: 60 ÷ 6 = <b>10 dias</b>.</li></ol>Checagem: 6 × 10 = 60, o mesmo trabalho.<br>Distratores: 22,5 dias vem de montar como direta (15 × 6 ÷ 4), resultado absurdo, pois com mais gente o serviço não pode demorar mais; 13 dias é o raciocínio aditivo (2 operários a mais, 2 dias a menos), que não é proporcional; 9 dias é 15 − 6, outra subtração sem sentido; 12 dias é valor vizinho."
+  },
+  {
+   "id": "m05-q9",
+   "sub": "simples direta (valor por dia)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um prestador de serviço recebeu R$ 1.260,00 por 21 dias trabalhados em uma obra da prefeitura. Mantido o mesmo valor por dia, por 30 dias trabalhados ele receberá",
+   "alternativas": [
+    "R$ 882,00",
+    "R$ 1.740,00",
+    "R$ 1.890,00",
+    "R$ 1.800,00",
+    "R$ 1.860,00"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Mais dias, mais dinheiro, na mesma proporção: <b>direta</b>.</li><li>Valor de 1 dia: 1.260 ÷ 21 = R$ 60,00 (21 × 60 = 1.260).</li><li>Para 30 dias: 30 × 60 = <b>R$ 1.800,00</b>.</li></ol>Distratores: R$ 882,00 vem de tratar como inversa (1.260 × 21 ÷ 30), o que faria ganhar menos trabalhando mais; R$ 1.740,00 e R$ 1.860,00 correspondem a 29 e 31 dias, erro de contagem; R$ 1.890,00 é 30 × 63, com a diária calculada errado (1.260 ÷ 20). Atalho da taxa unitária: ache o valor de 1 e multiplique."
+  },
+  {
+   "id": "m05-q10",
+   "sub": "composta 3 grandezas (operários, horas, dias)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Dez operários, trabalhando 8 horas por dia, concluem um serviço em 6 dias. Com 12 operários de mesmo ritmo trabalhando 5 horas por dia, o mesmo serviço será concluído em",
+   "alternativas": [
+    "4,5 dias",
+    "5 dias",
+    "9,6 dias",
+    "10 dias",
+    "8 dias"
+   ],
+   "correta": 4,
+   "explicacao": "Método do produto:<ol><li>Trabalho do serviço: 10 operários × 8 h × 6 dias = 480 operário-horas.</li><li>Por dia, a nova equipe faz 12 × 5 = 60 operário-horas.</li><li>Dias: 480 ÷ 60 = <b>8 dias</b>.</li></ol>Pelas setas: mais operários → menos dias (inversa); menos horas por dia → mais dias (inversa). x = 6 × 10/12 × 8/5 = 8.<br>Distratores: 4,5 dias vem de tratar as duas grandezas como diretas (6 × 12/10 × 5/8); 5 dias esquece a mudança das horas (só 6 × 10/12); 9,6 dias esquece a mudança de operários (só 6 × 8/5); 10 dias é valor vizinho."
+  },
+  {
+   "id": "m05-q11",
+   "sub": "composta 4 grandezas (impressoras)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Três impressoras iguais, funcionando 4 horas por dia, imprimem 9.000 páginas em 5 dias. Quatro dessas impressoras, funcionando 6 horas por dia durante 3 dias, imprimirão",
+   "alternativas": [
+    "10.800 páginas",
+    "2.700 páginas",
+    "3.600 páginas",
+    "9.000 páginas",
+    "13.500 páginas"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Esforço conhecido: 3 × 4 × 5 = 60 impressora-horas.</li><li>Taxa: 9.000 ÷ 60 = 150 páginas por impressora-hora.</li><li>Novo esforço: 4 × 6 × 3 = 72 impressora-horas.</li><li>Produção: 72 × 150 = <b>10.800 páginas</b>.</li></ol>Pelas setas (todas diretas em relação à produção): 9.000 × 4/3 × 6/4 × 3/5 = 10.800.<br>Distratores: 3.600 esquece os 3 dias (4 × 6 × 150); 2.700 esquece as 4 impressoras (6 × 3 × 150); 13.500 aplica só a razão das horas (9.000 × 6/4); 9.000 é supor que as mudanças se compensam sem fazer a conta."
+  },
+  {
+   "id": "m05-q12",
+   "sub": "composta com incógnita no dado (ração)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "O canil municipal comprou certo número de sacos de ração, suficiente para alimentar 15 cães por 8 dias. Numa segunda compra, foram adquiridos 4 sacos a mais do que na primeira, quantidade suficiente para alimentar 12 cães por 15 dias. Considerando que todos os cães comem a mesma quantidade por dia, o número de sacos da segunda compra foi",
+   "alternativas": [
+    "6",
+    "8",
+    "10",
+    "12",
+    "16"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Chame de n os sacos da 1ª compra; a 2ª tem n + 4.</li><li>Ração é direta ao número de cães e ao número de dias. Consumo em cão-dias: 1ª compra = 15 × 8 = 120; 2ª compra = 12 × 15 = 180.</li><li>Sacos por cão-dia é o mesmo nas duas: n/120 = (n + 4)/180.</li><li>Multiplique em cruz: 180n = 120n + 480 → 60n = 480 → n = 8.</li><li>A pergunta é a 2ª compra: 8 + 4 = <b>12 sacos</b>.</li></ol>Checagem: 8/120 = 12/180 = 1/15 de saco por cão-dia.<br>Distratores: 8 é a primeira compra (parar na incógnita, sem responder o que foi pedido); 16 é o dobro da primeira compra, chute de quem não monta a equação; 6 e 10 são vizinhos que não satisfazem n/120 = (n + 4)/180."
+  },
+  {
+   "id": "m05-q13",
+   "sub": "composta 4 grandezas (consumo de diesel)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Três retroescavadeiras iguais, operando 8 horas por dia, consomem juntas 1.440 litros de diesel em 5 dias. Cinco dessas máquinas, operando 6 horas por dia durante 3 dias, consumirão juntas",
+   "alternativas": [
+    "648 litros",
+    "1.080 litros",
+    "1.440 litros",
+    "1.800 litros",
+    "1.920 litros"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Esforço conhecido: 3 × 8 × 5 = 120 máquina-horas.</li><li>Consumo por máquina-hora: 1.440 ÷ 120 = 12 litros.</li><li>Novo esforço: 5 × 6 × 3 = 90 máquina-horas.</li><li>Consumo: 90 × 12 = <b>1.080 litros</b>.</li></ol>Todas as grandezas (máquinas, horas por dia, dias) são diretas em relação ao consumo.<br>Distratores: 1.440 litros sai de esquecer a redução das horas (5 × 8 × 3 × 12); 1.800 litros esquece a mudança dos dias (5 × 6 × 5 × 12); 648 litros esquece a mudança no número de máquinas (3 × 6 × 3 × 12); 1.920 litros vem de inverter só a razão das horas (1.440 × 5/3 × 8/6 × 3/5), como se menos horas por dia gastassem mais diesel."
+  },
+  {
+   "id": "m05-q14",
+   "sub": "produtividade diferente (eficiência)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Nove operários levariam 10 dias para concluir um serviço. A empresa trocou essa equipe por 5 operários mais experientes, e cada um deles rende o dobro de um dos operários anteriores. A nova equipe concluirá o serviço em",
+   "alternativas": [
+    "4,5 dias",
+    "18 dias",
+    "9 dias",
+    "12 dias",
+    "36 dias"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Trabalho total em \"operário-padrão\": 9 × 10 = 90 operário-dias.</li><li>Converta a nova equipe: cada experiente vale 2 operários-padrão, então 5 × 2 = 10 operários-padrão.</li><li>Dias: 90 ÷ 10 = <b>9 dias</b>.</li></ol>Distratores: 18 dias ignora a eficiência (90 ÷ 5), como se os 5 rendessem igual aos antigos; 36 dias multiplica pelo rendimento em vez de dividir (18 × 2), como se render o dobro deixasse o serviço mais lento; 4,5 dias divide pelo rendimento duas vezes (9 ÷ 2); 12 dias é valor vizinho. A regra: transforme a equipe em operários-padrão antes da conta (\"o dobro\" = 2; \"50% a mais\" = 1,5; \"metade\" = 0,5)."
+  },
+  {
+   "id": "m05-q15",
+   "sub": "composta: equipes diferentes em dias diferentes",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma calçada de 420 m será construída em três dias. No 1º dia, 4 operários trabalharam 8 horas e fizeram 96 m. No 2º dia, 5 operários trabalharam 6 horas. No 3º dia, 12 operários terminarão o que falta. Considerando que todos os operários trabalham no mesmo ritmo, no 3º dia cada um deles precisará trabalhar",
+   "alternativas": [
+    "6 horas e 50 minutos",
+    "7 horas e 30 minutos",
+    "8 horas",
+    "9 horas",
+    "6 horas e 30 minutos"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Taxa tirada do 1º dia: 4 × 8 = 32 operário-horas para 96 m → 96 ÷ 32 = 3 m por operário-hora.</li><li>2º dia: 5 × 6 = 30 operário-horas → 30 × 3 = 90 m.</li><li>Falta: 420 − 96 − 90 = 234 m.</li><li>Esforço do 3º dia: 234 ÷ 3 = 78 operário-horas.</li><li>Com 12 operários: 78 ÷ 12 = 6,5 h = <b>6 horas e 30 minutos</b>.</li></ol>Distratores: 9 horas sai de esquecer de descontar o 2º dia (420 − 96 = 324 m → 108 ÷ 12); 6 horas e 50 minutos é ler 6,5 h como 6 h 50 min; 7 horas e 30 minutos e 8 horas são valores vizinhos de quem erra a taxa ou a subtração. Esse é o formato \"versão B\" do molde de regra de três composta: a taxa vem de um dia e o resto é descontado aos poucos."
+  },
+  {
+   "id": "m05-q16",
+   "sub": "composta 4 grandezas (resposta em h e min)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Em uma fábrica de blocos de concreto, 6 máquinas iguais, operando 8 horas por dia, produzem 14.400 blocos em 5 dias. Uma das máquinas foi para manutenção e a fábrica precisa entregar 7.680 blocos em 4 dias usando as máquinas restantes. Para isso, cada máquina deverá operar, por dia,",
+   "alternativas": [
+    "5 horas e 20 minutos",
+    "6 horas e 4 minutos",
+    "6 horas e 24 minutos",
+    "6 horas e 40 minutos",
+    "7 horas e 12 minutos"
+   ],
+   "correta": 2,
+   "explicacao": "<ol><li>Esforço conhecido: 6 × 8 × 5 = 240 máquina-horas.</li><li>Taxa: 14.400 ÷ 240 = 60 blocos por máquina-hora.</li><li>Esforço necessário: 7.680 ÷ 60 = 128 máquina-horas.</li><li>Restam 6 − 1 = 5 máquinas, por 4 dias: 5 × 4 = 20. Horas por dia: 128 ÷ 20 = 6,4 h.</li><li>Converta: 0,4 h × 60 = 24 min. Resposta: <b>6 horas e 24 minutos</b>.</li></ol>Distratores: 6 horas e 40 minutos lê o decimal 6,4 como minutos; 6 horas e 4 minutos confunde 0,4 h com 4 min; 5 horas e 20 minutos esquece que uma máquina saiu (128 ÷ 24 = 5,33 h); 7 horas e 12 minutos é valor vizinho. Conferência: 5 × 4 × 6,4 × 60 = 7.680 blocos."
+  },
+  {
+   "id": "m05-q17",
+   "sub": "mudança de equipe e de jornada no meio",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Doze operários, trabalhando 8 horas por dia, concluiriam uma obra em 20 dias. Após 5 dias de trabalho, 3 operários foram transferidos para outra obra, e os que ficaram passaram a trabalhar 10 horas por dia, mantendo o mesmo ritmo por hora. Em relação ao prazo previsto, a obra terminou com atraso de",
+   "alternativas": [
+    "1 dia",
+    "3 dias",
+    "5 dias",
+    "16 dias",
+    "21 dias"
+   ],
+   "correta": 0,
+   "explicacao": "<ol><li>Trabalho total: 12 × 8 × 20 = 1.920 operário-horas.</li><li>Feito nos 5 primeiros dias: 12 × 8 × 5 = 480. Falta: 1.920 − 480 = 1.440.</li><li>Nova equipe por dia: 9 operários × 10 h = 90 operário-horas.</li><li>Dias restantes: 1.440 ÷ 90 = 16 dias.</li><li>Duração total: 5 + 16 = 21 dias. Atraso: 21 − 20 = <b>1 dia</b>.</li></ol>Distratores: 5 dias de atraso vem de esquecer o aumento da jornada (1.440 ÷ 72 = 20 dias restantes, total 25); 16 dias é só o tempo depois da mudança; 21 dias é a duração total, não o atraso; 3 dias é valor vizinho. O erro de aplicar a nova equipe à obra inteira (1.920 ÷ 90 ≈ 21,3) não fecha, sinal de que a parte já feita precisa ser descontada."
+  },
+  {
+   "id": "m05-q18",
+   "sub": "composta 4 grandezas (bombas e reservatório)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Três bombas iguais, funcionando 4 horas por dia, enchem um reservatório de 72.000 litros em 5 dias. Cinco dessas bombas, funcionando 6 horas por dia, enchem um reservatório de 108.000 litros em",
+   "alternativas": [
+    "2 dias",
+    "4 dias",
+    "4,5 dias",
+    "3 dias",
+    "7,5 dias"
+   ],
+   "correta": 3,
+   "explicacao": "<ol><li>Esforço conhecido: 3 × 4 × 5 = 60 bomba-horas.</li><li>Vazão: 72.000 ÷ 60 = 1.200 litros por bomba-hora.</li><li>Esforço necessário: 108.000 ÷ 1.200 = 90 bomba-horas.</li><li>Por dia, a nova situação faz 5 × 6 = 30 bomba-horas. Dias: 90 ÷ 30 = <b>3 dias</b>.</li></ol>Pelas setas: volume maior → mais dias (direta); mais bombas e mais horas → menos dias (inversas). x = 5 × 108/72 × 3/5 × 4/6 = 3.<br>Distratores: 7,5 dias aplica só a razão do volume (5 × 1,5); 4,5 dias corrige o volume e as bombas mas esquece as horas por dia; 2 e 4 dias são vizinhos de quem inverte alguma razão."
+  },
+  {
+   "id": "m05-q19",
+   "sub": "composta: quantas máquinas a mais (arredondar)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma construtora tem 4 betoneiras iguais que, operando 6 horas por dia, produzem 288 m³ de concreto em 6 dias. Para produzir 500 m³ em 5 dias, operando 8 horas por dia, a construtora precisará alugar betoneiras iguais às suas. O menor número de betoneiras que ela deverá alugar é",
+   "alternativas": [
+    "2",
+    "3",
+    "4",
+    "6",
+    "7"
+   ],
+   "correta": 1,
+   "explicacao": "<ol><li>Esforço conhecido: 4 × 6 × 6 = 144 betoneira-horas.</li><li>Taxa: 288 ÷ 144 = 2 m³ por betoneira-hora.</li><li>Esforço necessário: 500 ÷ 2 = 250 betoneira-horas.</li><li>Por betoneira, no novo prazo: 5 dias × 8 h = 40 horas. Betoneiras: 250 ÷ 40 = 6,25.</li><li>Com 6 não dá (6 × 40 × 2 = 480 m³). São necessárias 7 betoneiras; como já tem 4, deve alugar 7 − 4 = <b>3</b>.</li></ol>Distratores: 7 é o total de betoneiras, não as alugadas; 6 é o total arredondado para baixo; 2 é alugar a partir desse total arredondado para baixo (6 − 4), insuficiente; 4 vem de confundir com as betoneiras que a empresa já possui. Máquinas, como embalagens, arredondam para cima."
+  },
+  {
+   "id": "m05-q20",
+   "sub": "simples inversa (velocidade × tempo)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um caminhão faz o trajeto entre a usina de asfalto e uma obra em 2 horas e 30 minutos, a uma velocidade média de 60 km/h. Se a velocidade média passar a ser 75 km/h, o tempo desse trajeto diminuirá em",
+   "alternativas": [
+    "15 minutos",
+    "25 minutos",
+    "37 minutos e 30 segundos",
+    "2 horas",
+    "30 minutos"
+   ],
+   "correta": 4,
+   "explicacao": "<ol><li>Mais velocidade, menos tempo: grandezas <b>inversas</b>.</li><li>Produto constante (é a distância): 60 × 2,5 = 150 km.</li><li>Novo tempo: 150 ÷ 75 = 2 h.</li><li>Redução: 2 h 30 min − 2 h = <b>30 minutos</b>.</li></ol>Outro caminho: a velocidade fica multiplicada por 75/60 = 5/4, então o tempo fica multiplicado por 4/5: 150 min × 4/5 = 120 min.<br>Distratores: 2 horas é o novo tempo, não a redução; 37 minutos e 30 segundos vem do erro de achar que um aumento de 25% na velocidade reduz o tempo em 25% (0,25 × 150 min); 15 minutos é a diferença das velocidades (15 km/h) lida como minutos; 25 minutos usa o percentual 25 como se fosse minutos."
+  },
+  {
+   "id": "m05-q21",
+   "sub": "regra de três simples direta: consumo de combustível",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma retroescavadeira da prefeitura consumiu 36 litros de diesel em 3 horas de trabalho numa obra de drenagem. Mantido o mesmo ritmo de consumo, quantos litros ela consumirá em 7 horas de trabalho?",
+   "alternativas": [
+    "84 litros",
+    "48 litros",
+    "120 litros",
+    "108 litros",
+    "252 litros"
+   ],
+   "correta": 0,
+   "explicacao": "Mais horas de trabalho, mais diesel: grandezas diretamente proporcionais.<br>1) Consumo por hora: 36 ÷ 3 = 12 litros por hora.<br>2) Em 7 horas: 12 × 7 = <b>84 litros</b>.<br>Conferência pela razão: 36/3 = 84/7 = 12.<br>Erros que levam aos distratores: 48 litros é o consumo <b>a mais</b> (84 − 36), que não foi perguntado; 120 litros soma o consumo das 3 h com o das 7 h; 108 litros multiplica 36 por 3 em vez de dividir; 252 litros multiplica 36 por 7 e esquece de dividir pelas 3 horas, isto é, trata 36 litros como consumo de 1 hora."
+  },
+  {
+   "id": "m05-q22",
+   "sub": "regra de três simples inversa: equipe x tempo",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma equipe de 12 garis varre todas as ruas de um bairro em 5 horas. Num dia em que apenas 10 garis, com o mesmo ritmo, estão disponíveis, o tempo necessário para varrer o mesmo bairro será de",
+   "alternativas": [
+    "4 h 10 min.",
+    "6 h.",
+    "4 h 17 min.",
+    "7 h.",
+    "1 h."
+   ],
+   "correta": 1,
+   "explicacao": "Menos garis, mais tempo: grandezas inversamente proporcionais, então o produto garis × horas é constante.<br>1) Trabalho total: 12 × 5 = 60 garis-hora.<br>2) Com 10 garis: 60 ÷ 10 = <b>6 h</b>.<br>Erros que levam aos distratores: tratar como direta dá 5 × 10/12 ≈ 4,17 h, que é 4 h 10 min (e quem lê o decimal como minutos marca 4 h 17 min); somar 2 horas porque saíram 2 garis dá 7 h, mas não existe essa relação de 1 para 1; 1 h é o acréscimo (6 − 5), e a pergunta pede o tempo total."
+  },
+  {
+   "id": "m05-q23",
+   "sub": "inversa: variação percentual do prazo",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Cinco fiscais de obras, trabalhando no mesmo ritmo, vistoriam todos os alvarás pendentes em 16 dias. Se um dos fiscais for afastado e os demais mantiverem o ritmo, o prazo para concluir as vistorias aumentará em",
+   "alternativas": [
+    "20%.",
+    "125%.",
+    "25%.",
+    "80%.",
+    "4%."
+   ],
+   "correta": 2,
+   "explicacao": "Menos fiscais, mais dias: inversa. O produto fiscais × dias é constante.<br>1) Trabalho total: 5 × 16 = 80 fiscais-dia.<br>2) Com 4 fiscais: 80 ÷ 4 = 20 dias.<br>3) Aumento: 20 − 16 = 4 dias; 4 ÷ 16 = 0,25 = <b>25%</b>.<br>Atalho: na inversa, o novo prazo é 5/4 do antigo, ou seja, aumenta 1/4.<br>Erros que levam aos distratores: 20% é a redução da equipe (1 em 5), copiada para o prazo; 125% é quanto o novo prazo <b>passa a ser</b> do antigo, não quanto aumenta; 80% vem de tratar como direta (4/5); 4% confunde os 4 dias a mais com a porcentagem."
+  },
+  {
+   "id": "m05-q24",
+   "sub": "bombas: parte do serviço feita e redução da equipe",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Três bombas iguais esvaziam um reservatório de uma estação da prefeitura em 8 horas. Depois de 2 horas com as três ligadas, uma delas quebra e o serviço continua só com as outras duas. O tempo total para esvaziar o reservatório será de",
+   "alternativas": [
+    "12 h.",
+    "9 h.",
+    "14 h.",
+    "11 h.",
+    "3 h."
+   ],
+   "correta": 3,
+   "explicacao": "Conte o serviço em bomba-horas.<br>1) Serviço total: 3 × 8 = 24 bomba-horas.<br>2) Feito nas 2 primeiras horas: 3 × 2 = 6 bomba-horas.<br>3) Resto: 24 − 6 = 18 bomba-horas.<br>4) Com 2 bombas: 18 ÷ 2 = 9 h.<br>5) Tempo total: 2 + 9 = <b>11 h</b>.<br>Erros que levam aos distratores: 12 h aplica as 2 bombas ao serviço inteiro (24 ÷ 2), ignorando o que já foi feito; 14 h faz esse mesmo erro e ainda soma as 2 h iniciais; 9 h é só o tempo depois da quebra; 3 h é o atraso em relação às 8 h previstas, e a pergunta pede o tempo total."
+  },
+  {
+   "id": "m05-q25",
+   "sub": "composta com 4 grandezas: máquinas (pergunta deslocada)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Na pavimentação de um loteamento, 4 rolos compactadores iguais, trabalhando 6 horas por dia, compactaram 7.200 m² em 3 dias. A prefeitura precisa compactar 12.000 m² em 4 dias, com jornada de 5 horas por dia. Mantido o rendimento de cada rolo, quantos rolos será preciso acrescentar aos 4 existentes?",
+   "alternativas": [
+    "6",
+    "4",
+    "1",
+    "3",
+    "2"
+   ],
+   "correta": 4,
+   "explicacao": "Método do produto (rendimento por rolo-hora).<br>1) Rolos-hora da 1ª situação: 4 × 6 × 3 = 72.<br>2) Rendimento: 7.200 ÷ 72 = 100 m² por rolo-hora.<br>3) Para 12.000 m²: 12.000 ÷ 100 = 120 rolos-hora.<br>4) Horas disponíveis por rolo: 4 dias × 5 h = 20 h; rolos: 120 ÷ 20 = 6.<br>5) A pergunta é quantos <b>acrescentar</b>: 6 − 4 = <b>2</b>.<br>Erros que levam aos distratores: 6 é o total de rolos, não o acréscimo; 4 vem de esquecer a mudança de dias (4 × 5/3 × 6/5 = 8 rolos, 4 a mais); 1 vem de esquecer a mudança de jornada (4 × 5/3 × 3/4 = 5 rolos, 1 a mais); 3 vem de considerar só a área (4 × 5/3 ≈ 6,7, arredondado para 7, 3 a mais)."
+  },
+  {
+   "id": "m05-q26",
+   "sub": "ração/animais/dias: inversa",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "O estoque de ração do canil municipal alimenta 24 cães por 15 dias. Chegaram mais 6 cães resgatados e cada cão continua comendo a mesma quantidade por dia. O estoque passará a durar",
+   "alternativas": [
+    "9 dias.",
+    "3 dias.",
+    "12 dias.",
+    "18 dias e 18 horas.",
+    "18 dias."
+   ],
+   "correta": 2,
+   "explicacao": "Mais cães, menos dias: inversa. O produto cães × dias é constante (é o estoque, em porções diárias).<br>1) Estoque: 24 × 15 = 360 porções.<br>2) Agora são 24 + 6 = 30 cães: 360 ÷ 30 = <b>12 dias</b>.<br>Erros que levam aos distratores: 9 dias subtrai os 6 cães diretamente dos 15 dias, misturando grandezas diferentes; 3 dias é quanto o estoque <b>diminuiu</b> de duração, não quanto dura; 18 dias e 18 horas trata como direta (15 × 30/24 = 18,75 dias); 18 dias soma a redução de 3 dias em vez de subtraí-la."
+  },
+  {
+   "id": "m05-q27",
+   "sub": "mudança de equipe no meio e produtividade diferente",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Dez operários, de mesmo rendimento, concluiriam a reforma de uma unidade de saúde em 18 dias. Após 6 dias de trabalho, 4 desses operários foram remanejados para outra obra e foi contratado 1 operário que rende o dobro de cada um dos anteriores. Em relação ao prazo inicial, a reforma terminou com um atraso de",
+   "alternativas": [
+    "3 dias.",
+    "4 dias e meio.",
+    "8 dias.",
+    "15 dias.",
+    "21 dias."
+   ],
+   "correta": 0,
+   "explicacao": "Conte o serviço em operário-dia de rendimento padrão.<br>1) Serviço total: 10 × 18 = 180 operário-dia.<br>2) Feito em 6 dias: 10 × 6 = 60; resto: 180 − 60 = 120.<br>3) Nova equipe em operários-padrão: 6 que ficaram + 1 que vale 2 = 8.<br>4) Dias restantes: 120 ÷ 8 = 15; total: 6 + 15 = 21 dias.<br>5) Atraso: 21 − 18 = <b>3 dias</b>.<br>Erros que levam aos distratores: 15 dias é o tempo depois da troca e 21 dias é o prazo total, mas a pergunta pede o atraso; 4 dias e meio aplica a nova equipe à obra inteira (180 ÷ 8 = 22,5 dias); 8 dias esquece o operário contratado (120 ÷ 6 = 20, total 26)."
+  },
+  {
+   "id": "m05-q28",
+   "sub": "composta com dados descritos em texto (impressoras)",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "O setor de cópias da prefeitura registrou: na segunda-feira, 3 impressoras iguais funcionaram por 4 horas e imprimiram 3.600 páginas; na terça-feira, 2 dessas impressoras funcionaram por 6 horas e também imprimiram 3.600 páginas. Na quarta-feira, é preciso imprimir 7.500 páginas usando 4 impressoras iguais a essas. Mantido o ritmo, o tempo necessário será de",
+   "alternativas": [
+    "6 h 25 min.",
+    "8 h 20 min.",
+    "12 h 30 min.",
+    "6 h 15 min.",
+    "25 h."
+   ],
+   "correta": 3,
+   "explicacao": "Os dois registros dão o mesmo rendimento; use qualquer um.<br>1) Segunda: 3 × 4 = 12 impressora-hora para 3.600 páginas → 300 páginas por impressora-hora (terça: 3.600 ÷ 12 = 300, confere).<br>2) Para 7.500 páginas: 7.500 ÷ 300 = 25 impressora-hora.<br>3) Com 4 impressoras: 25 ÷ 4 = 6,25 h.<br>4) 0,25 h × 60 = 15 min → <b>6 h 15 min</b>.<br>Erros que levam aos distratores: 6 h 25 min lê o decimal 0,25 como minutos; 8 h 20 min esquece as impressoras usando a segunda-feira (4 × 7.500/3.600 ≈ 8,33 h); 12 h 30 min comete o mesmo esquecimento usando a terça-feira (6 × 7.500/3.600 = 12,5 h); 25 h para no valor intermediário (impressora-hora), sem dividir pelas 4 impressoras."
+  },
+  {
+   "id": "m05-q29",
+   "sub": "identificar grandezas inversamente proporcionais",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em qual dos pares abaixo, considerando todas as demais condições fixas, as grandezas são inversamente proporcionais?",
+   "alternativas": [
+    "Área de calçada executada e sacos de cimento consumidos.",
+    "Caminhões iguais e tempo para retirar o mesmo entulho.",
+    "Horas extras trabalhadas e valor total pago por elas.",
+    "Distância percorrida por um caminhão e diesel consumido.",
+    "Idade de um servidor e o valor do salário que ele recebe."
+   ],
+   "correta": 1,
+   "explicacao": "Use o teste \"se eu dobro um, o outro…\".<br>• Caminhões iguais × tempo para o mesmo volume: dobrando os caminhões, o tempo cai à metade. O produto é constante: <b>inversa</b>.<br>• Área de calçada × cimento: dobra a área, dobra o cimento. Direta.<br>• Horas extras × valor recebido: dobra as horas, dobra o valor. Direta (o valor por hora é a constante).<br>• Distância × diesel: dobra a distância, dobra o consumo. Direta.<br>• Idade × salário: os dois podem crescer juntos, mas não há razão nem produto constante; não são proporcionais. Crescer junto não basta para ser direta."
+  },
+  {
+   "id": "m05-q30",
+   "sub": "exceção: grandezas que não são proporcionais",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um caminhão da prefeitura leva 40 minutos para ir do pátio de máquinas até uma obra. Se 3 caminhões iguais saírem juntos do pátio, pelo mesmo caminho e na mesma velocidade, o tempo que eles levarão para chegar à obra será de",
+   "alternativas": [
+    "2 h.",
+    "13 min 20 s.",
+    "1 h 20 min.",
+    "20 min.",
+    "40 min."
+   ],
+   "correta": 4,
+   "explicacao": "Antes de montar a regra de três, pergunte se as grandezas são mesmo proporcionais. Aqui não são: o número de caminhões não altera o tempo de viagem de cada um. Cada caminhão percorre a mesma distância na mesma velocidade; saindo juntos, chegam juntos, em <b>40 min</b>.<br>Por que os distratores enganam: 2 h aplica regra de três direta (40 × 3), como se cada caminhão a mais acrescentasse uma viagem; 13 min 20 s aplica inversa (40 ÷ 3), como se 3 caminhões dividissem o caminho entre si, mas não dá para dividir a viagem; 1 h 20 min e 20 min aplicam regras de três com os 2 caminhões acrescentados (40 × 2 e 40 ÷ 2). Regra de três só vale quando há razão ou produto constante entre as grandezas."
+  },
+  {
+   "id": "m05-q31",
+   "sub": "composta com incógnita no dado (ração)",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Na cavalaria da guarda municipal, n sacos de ração alimentam 12 cavalos por 10 dias, e n + 5 sacos alimentam 15 cavalos por 12 dias, com o mesmo consumo diário por cavalo. O valor de n é",
+   "alternativas": [
+    "15.",
+    "20.",
+    "25.",
+    "10.",
+    "5."
+   ],
+   "correta": 3,
+   "explicacao": "Sacos são diretamente proporcionais a cavalos × dias, então a razão sacos ÷ (cavalos × dias) é a mesma nas duas situações.<br>1) Cavalo-dia: 12 × 10 = 120 e 15 × 12 = 180.<br>2) n/120 = (n + 5)/180.<br>3) Multiplicando em cruz: 180n = 120n + 600 → 60n = 600 → <b>n = 10</b>.<br>Conferência: 10/120 = 15/180 = 1/12 de saco por cavalo-dia.<br>Erros que levam aos distratores: 15 é n + 5, a outra quantidade de sacos; 20 vem de esquecer os dias (n/12 = (n + 5)/15 → n = 20); 25 vem de esquecer os cavalos (n/10 = (n + 5)/12 → n = 25); 5 confunde o acréscimo de sacos com o valor de n."
+  },
+  {
+   "id": "m05-q32",
+   "sub": "composta: operários, horas por dia e dias (setas)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na reforma de uma praça, 6 operários, trabalhando 5 horas por dia, concluem o serviço em 24 dias. Com 9 operários de mesmo rendimento, trabalhando 10 horas por dia, o mesmo serviço será concluído em",
+   "alternativas": [
+    "8 dias.",
+    "16 dias.",
+    "12 dias.",
+    "72 dias.",
+    "32 dias."
+   ],
+   "correta": 0,
+   "explicacao": "Mais operários → menos dias (inversa); mais horas por dia → menos dias (inversa).<br>Pelo produto: 1) serviço = 6 × 5 × 24 = 720 operário-hora. 2) Por dia, a nova equipe faz 9 × 10 = 90 operário-hora. 3) 720 ÷ 90 = <b>8 dias</b>.<br>Pelas setas: x = 24 × 6/9 × 5/10 = 24 × 2/3 × 1/2 = 8.<br>Erros que levam aos distratores: 16 dias esquece a mudança de jornada (24 × 6/9); 12 dias esquece a mudança de equipe (24 × 5/10); 72 dias trata as duas grandezas como diretas (24 × 9/6 × 10/5); 32 dias inverte só os operários e deixa as horas como direta (24 × 6/9 × 10/5)."
+  },
+  {
+   "id": "m05-q33",
+   "sub": "direta com conversão g→kg e embalagens",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na merenda de uma escola municipal, cada um dos 360 alunos recebe 80 g de arroz por dia letivo. O arroz é comprado em pacotes de 5 kg. Para 20 dias letivos, o número mínimo de pacotes a comprar é",
+   "alternativas": [
+    "115.",
+    "6.",
+    "5.",
+    "576.",
+    "116."
+   ],
+   "correta": 4,
+   "explicacao": "Consumo é diretamente proporcional a alunos e a dias.<br>1) Por dia: 360 × 80 g = 28.800 g = 28,8 kg.<br>2) Em 20 dias: 28,8 × 20 = 576 kg.<br>3) Pacotes: 576 ÷ 5 = 115,2.<br>4) Com 115 pacotes (575 kg) faltaria 1 kg de arroz; por isso arredonde <b>para cima</b>: <b>116 pacotes</b>.<br>Erros que levam aos distratores: 115 arredonda para baixo e deixa os alunos sem arroz no fim do período; 6 esquece os 20 dias (28,8 ÷ 5 = 5,76, arredondado para cima) e 5 comete o mesmo esquecimento arredondando para baixo; 576 é a massa em quilogramas, valor intermediário, e não o número de pacotes."
+  },
+  {
+   "id": "m05-q34",
+   "sub": "três etapas com equipes diferentes (resposta em h e min)",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Para recuperar 740 m² de calçadas, a prefeitura usou equipes de mesmo rendimento por operário. No 1º dia, 6 operários trabalharam 8 horas e recuperaram 240 m². No 2º dia, 5 operários trabalharam 8 horas. No 3º dia, 8 operários terminaram o serviço. O tempo de trabalho no 3º dia foi de",
+   "alternativas": [
+    "7 h 50 min.",
+    "7 h 30 min.",
+    "12 h 30 min.",
+    "18 h 30 min.",
+    "60 h."
+   ],
+   "correta": 1,
+   "explicacao": "Tire o rendimento do 1º dia, desconte o que já foi feito e divida o resto.<br>1) Rendimento: 240 ÷ (6 × 8) = 240 ÷ 48 = 5 m² por operário-hora.<br>2) 2º dia: 5 × 8 × 5 = 200 m².<br>3) Feito nos dois dias: 240 + 200 = 440 m²; resto: 740 − 440 = 300 m².<br>4) Operário-hora necessários: 300 ÷ 5 = 60.<br>5) Com 8 operários: 60 ÷ 8 = 7,5 h = <b>7 h 30 min</b> (0,5 h = 30 min).<br>Erros que levam aos distratores: 7 h 50 min lê o decimal 0,5 como 50 minutos; 12 h 30 min esquece de descontar o 2º dia ((740 − 240) ÷ 5 ÷ 8 = 12,5 h); 18 h 30 min não desconta nenhum dia (740 ÷ 5 ÷ 8 = 18,5 h); 60 h para no total de operário-hora, sem dividir pelos 8 operários."
+  },
+  {
+   "id": "m05-q35",
+   "sub": "produtividade diferente: máquinas trabalhando juntas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma máquina antiga pinta as faixas de uma avenida em 12 horas. A prefeitura comprou uma máquina nova que rende 50% a mais que a antiga. Trabalhando juntas, no mesmo ritmo de cada uma, as duas pintarão as faixas dessa avenida em",
+   "alternativas": [
+    "6 h.",
+    "8 h.",
+    "4 h 48 min.",
+    "18 h.",
+    "4 h 8 min."
+   ],
+   "correta": 2,
+   "explicacao": "Converta tudo em \"máquinas antigas\".<br>1) A nova rende 50% a mais: vale 1,5 máquina antiga.<br>2) Juntas: 1 + 1,5 = 2,5 máquinas antigas.<br>3) Serviço: 1 máquina antiga × 12 h = 12 máquina-hora; tempo = 12 ÷ 2,5 = 4,8 h.<br>4) 0,8 h × 60 = 48 min → <b>4 h 48 min</b>.<br>Erros que levam aos distratores: 6 h trata as duas máquinas como iguais (12 ÷ 2); 8 h é o tempo da máquina nova sozinha (12 ÷ 1,5); 18 h multiplica o tempo por 1,5 em vez de dividir, como se render mais fosse demorar mais; 4 h 8 min lê o decimal 0,8 como 8 minutos."
+  },
+  {
+   "id": "m05-q36",
+   "sub": "inversa simples: quanto tempo a mais",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Seis caminhões iguais retiram o entulho de uma demolição em 3 h 20 min. Dois deles foram desviados para outra obra antes do início, e o serviço será feito pelos demais, no mesmo ritmo. O serviço levará, a mais do que o previsto,",
+   "alternativas": [
+    "5 h.",
+    "1 h 6 min 40 s.",
+    "2 h 13 min 20 s.",
+    "1 h 40 min.",
+    "50 min."
+   ],
+   "correta": 3,
+   "explicacao": "Menos caminhões, mais tempo: inversa. Passe o tempo para minutos.<br>1) 3 h 20 min = 200 min.<br>2) Serviço: 6 × 200 = 1.200 caminhão-minuto.<br>3) Com 4 caminhões: 1.200 ÷ 4 = 300 min = 5 h.<br>4) A mais: 300 − 200 = 100 min = <b>1 h 40 min</b>.<br>Erros que levam aos distratores: 5 h é o novo tempo, mas a pergunta pede o acréscimo; 1 h 6 min 40 s aplica ao tempo a fração da frota perdida (1/3 de 200 min), quando na inversa o tempo passa a 6/4 e aumenta 1/2; 2 h 13 min 20 s trata como direta (200 × 4/6 ≈ 133,3 min); 50 min divide os 200 min pelos 4 caminhões restantes."
+  },
+  {
+   "id": "m05-q37",
+   "sub": "composta: consumo de combustível de máquinas",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Em uma obra de terraplenagem, 4 retroescavadeiras iguais, trabalhando 6 horas por dia durante 5 dias, consumiram 1.440 litros de diesel. Para a etapa seguinte, serão usadas 3 dessas retroescavadeiras, 8 horas por dia, durante 7 dias. O consumo previsto de diesel nessa etapa é de",
+   "alternativas": [
+    "1.512 litros.",
+    "1.440 litros.",
+    "2.688 litros.",
+    "3.584 litros.",
+    "2.016 litros."
+   ],
+   "correta": 4,
+   "explicacao": "Consumo é diretamente proporcional a máquinas, a horas por dia e a dias.<br>1) Máquina-hora da 1ª etapa: 4 × 6 × 5 = 120.<br>2) Consumo por máquina-hora: 1.440 ÷ 120 = 12 litros.<br>3) Máquina-hora da nova etapa: 3 × 8 × 7 = 168.<br>4) Consumo: 168 × 12 = <b>2.016 litros</b>.<br>Erros que levam aos distratores: 1.512 litros esquece a mudança de jornada (1.440 × 3/4 × 7/5); 1.440 litros esquece a mudança de dias (1.440 × 3/4 × 8/6), e coincide com o consumo anterior; 2.688 litros esquece a redução de máquinas (1.440 × 8/6 × 7/5); 3.584 litros trata as máquinas como inversas ao consumo (1.440 × 4/3 × 8/6 × 7/5), mas menos máquinas gastam menos diesel."
+  },
+  {
+   "id": "m05-q38",
+   "sub": "inversa simples: velocidade x tempo",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um caminhão de coleta de lixo completa sua rota em 45 minutos, a uma velocidade média de 40 km/h. Se, por causa de obras na via, a velocidade média cair para 30 km/h, o tempo para completar a mesma rota será de",
+   "alternativas": [
+    "33 min 45 s.",
+    "55 min.",
+    "1 h.",
+    "15 min.",
+    "35 min."
+   ],
+   "correta": 2,
+   "explicacao": "A distância da rota é a mesma; velocidade menor, mais tempo: inversa. O produto velocidade × tempo (a distância) é constante.<br>1) Distância: 40 km/h × 45 min = 40 × 0,75 h = 30 km.<br>2) A 30 km/h: 30 ÷ 30 = 1 h. Ou, direto: 45 × 40/30 = 60 min = <b>1 h</b>.<br>Erros que levam aos distratores: 33 min 45 s trata como direta (45 × 30/40 = 33,75 min); 55 min soma 10 minutos porque a velocidade caiu 10 km/h, relação que não existe; 15 min é só o acréscimo de tempo, não o tempo total; 35 min subtrai os 10 km/h dos 45 minutos."
+  },
+  {
+   "id": "m05-q39",
+   "sub": "inversa em fração: torneira acrescentada",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Três torneiras iguais enchem a caixa-d'água de uma escola municipal em 2 horas. Se, desde o início, for aberta também uma quarta torneira igual às outras, o tempo para encher a caixa diminuirá em",
+   "alternativas": [
+    "40 min.",
+    "30 min.",
+    "90 min.",
+    "160 min.",
+    "60 min."
+   ],
+   "correta": 1,
+   "explicacao": "Mais torneiras, menos tempo: inversa.<br>1) 2 h = 120 min; serviço: 3 × 120 = 360 torneira-minuto.<br>2) Com 4 torneiras: 360 ÷ 4 = 90 min.<br>3) Diminuição: 120 − 90 = <b>30 min</b>.<br>Atalho: com 4 torneiras no lugar de 3, o tempo passa a 3/4 do original e diminui 1/4 (1/4 de 120 = 30).<br>Erros que levam aos distratores: 40 min aplica 1/3 (aumento do número de torneiras) ao tempo, mas na inversa a redução é 1/4; 90 min é o novo tempo, isto é, quanto o tempo passa a ser, e não quanto diminui; 160 min trata como direta (120 × 4/3); 60 min supõe que o tempo cai à metade, o que só ocorreria com 6 torneiras."
+  },
+  {
+   "id": "m05-q40",
+   "sub": "mudança de equipe e de jornada no meio da obra",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Doze operários, trabalhando 8 horas por dia, concluiriam a reforma de uma escola em 20 dias. Após 5 dias de trabalho, a jornada foi reduzida para 6 horas por dia e foram contratados mais 3 operários de mesmo rendimento. Contando desde o início, a reforma foi concluída em",
+   "alternativas": [
+    "21 dias.",
+    "16 dias.",
+    "17 dias.",
+    "25 dias.",
+    "20 dias."
+   ],
+   "correta": 0,
+   "explicacao": "Conte o serviço em operário-hora.<br>1) Serviço total: 12 × 8 × 20 = 1.920 operário-hora.<br>2) Feito em 5 dias: 12 × 8 × 5 = 480; resto: 1.920 − 480 = 1.440.<br>3) Nova capacidade diária: (12 + 3) × 6 = 90 operário-hora por dia.<br>4) Dias restantes: 1.440 ÷ 90 = 16.<br>5) Total: 5 + 16 = <b>21 dias</b>.<br>Erros que levam aos distratores: 16 dias é só o trecho depois da mudança, sem somar os 5 dias iniciais; 17 dias esquece a redução da jornada (1.440 ÷ (15 × 8) = 12, mais 5); 25 dias esquece os 3 contratados (1.440 ÷ (12 × 6) = 20, mais 5); 20 dias supõe que os operários extras compensam exatamente a jornada menor, mas 15 × 6 = 90 é menor que 12 × 8 = 96."
+  }
+ ]
+}

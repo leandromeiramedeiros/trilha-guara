@@ -1,0 +1,1022 @@
+{
+ "id": "ce03",
+ "materia": "ce",
+ "titulo": "Cronograma, Curva ABC e PERT-CPM",
+ "resumo": [
+  "<b>Prazo da obra</b> numa rede PERT-CPM = duração do <b>caminho mais longo</b>. A soma de todas as atividades, o caminho mais curto e o caminho com mais atividades são os distratores.",
+  "<b>Caminho crítico</b>: o mais longo; suas atividades têm folga total <b>zero</b> e são as que \"não podem atrasar\".",
+  "<b>Folga de um caminho</b> = duração crítica − duração do caminho; para uma atividade, use o caminho <b>mais longo</b> que passa por ela. <b>Folga total</b> = início tarde − início cedo; <b>folga livre</b> = menor início cedo das sucessoras − término cedo.",
+  "Cálculo das datas: na <b>ida</b> pegue o <b>maior</b> término das predecessoras; na <b>volta</b>, o <b>menor</b> início tarde das sucessoras.",
+  "<b>Cronograma físico-financeiro</b>: % da obra no mês = soma de (% do serviço × peso). \"Até o mês N\" é o <b>acumulado</b>; usar só o mês N é o distrator.",
+  "<b>Curva S</b>: avanço acumulado; realizado abaixo do previsto = atraso. <b>Histograma</b> de mão de obra + folgas = <b>nivelamento de recursos</b>. <b>Linha de balanço</b>: obras repetitivas, inclinação = ritmo.",
+  "<b>Curva ABC</b> (Pareto): ordena insumos ou serviços pelo custo; <b>poucos itens (A) concentram a maior parte do custo</b>. Não tem nada a ver com caminho crítico ou folga.",
+  "<b>Método das flechas (ADM)</b>: atividade na seta, só término-início, atividade fantasma sem duração. <b>Blocos (PDM)</b>: atividade no nó, relações TI, II, TT e IT.",
+  "<b>PERT probabilístico</b>: tempo esperado = (a + 4m + b) ÷ 6; desvio = (b − a) ÷ 6. <b>Aceleração</b>: encurte a atividade crítica de menor custo por dia.",
+  "<b>Valor agregado</b>: IDP = VA ÷ VP (prazo) e IDC = VA ÷ CR (custo); menor que 1 indica atraso ou estouro de custo."
+ ],
+ "licoes": [
+  {
+   "id": "ce03-l1",
+   "titulo": "Prazo da obra: o caminho mais longo",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Quantos dias dura esta obra?",
+     "html": "<svg viewBox=\"0 0 320 162\"><line x1=\"51.1\" y1=\"74.6\" x2=\"136.3\" y2=\"46\" stroke=\"currentColor\"/><polygon points=\"143.9,43.4 137.6,49.8 135,42.2\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"50.4\" y1=\"87.2\" x2=\"97.4\" y2=\"109.4\" stroke=\"currentColor\"/><polygon points=\"104.6,112.8 95.7,113 99.1,105.7\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"137\" y1=\"120\" x2=\"180\" y2=\"120\" stroke=\"currentColor\"/><polygon points=\"188,120 180,124 180,116\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"176.1\" y1=\"43.4\" x2=\"261.3\" y2=\"72\" stroke=\"currentColor\"/><polygon points=\"268.9,74.6 260,75.8 262.6,68.2\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"220.2\" y1=\"112.4\" x2=\"262.6\" y2=\"91.2\" stroke=\"currentColor\"/><polygon points=\"269.8,87.6 264.4,94.8 260.9,87.6\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"35\" cy=\"80\" r=\"17\" fill=\"none\" stroke=\"currentColor\"/><text x=\"35\" y=\"85\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">A</text><text x=\"35\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2 dias</text><circle cx=\"160\" cy=\"38\" r=\"17\" fill=\"none\" stroke=\"currentColor\"/><text x=\"160\" y=\"43\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">B</text><text x=\"160\" y=\"14\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">6 dias</text><circle cx=\"120\" cy=\"120\" r=\"17\" fill=\"none\" stroke=\"currentColor\"/><text x=\"120\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">C</text><text x=\"120\" y=\"154\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2 dias</text><circle cx=\"205\" cy=\"120\" r=\"17\" fill=\"none\" stroke=\"currentColor\"/><text x=\"205\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">D</text><text x=\"205\" y=\"154\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3 dias</text><circle cx=\"285\" cy=\"80\" r=\"17\" fill=\"none\" stroke=\"currentColor\"/><text x=\"285\" y=\"85\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">E</text><text x=\"285\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2 dias</text></svg><p>A (2 dias) inicia a obra; B (6 dias) e C (2 dias) dependem de A; D (3 dias) depende de C; E (2 dias) depende de B e de D.</p><p>Somar tudo dá 2 + 6 + 2 + 3 + 2 = <b>15 dias</b>. Errado: B e o trecho C-D andam <b>ao mesmo tempo</b>, com equipes diferentes.</p><div class=\"callout\">A soma de todas as durações é o distrator preferido da VUNESP.</div>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Prazo = caminho mais longo",
+     "html": "<p>Caminho é uma sequência de setas do início ao fim. Liste todos e some cada um:</p><table><thead><tr><th>caminho</th><th>soma</th><th>dias</th></tr></thead><tbody><tr><td><b>A-B-E</b></td><td>2 + 6 + 2</td><td><b>10</b></td></tr><tr><td>A-C-D-E</td><td>2 + 2 + 3 + 2</td><td>9</td></tr></tbody></table><p>E só começa quando <b>B e D</b> acabam, então a obra espera o caminho mais demorado.</p><div class=\"formula\">prazo = maior caminho = 10 dias</div><p>Esse é o <b>caminho crítico</b>: A, B e E não podem atrasar.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Na rede: A (2 dias) inicia a obra; B (6 dias) e C (2 dias) dependem de A; D (3 dias) depende de C; E (2 dias) depende de B e de D. Qual é o prazo mínimo da obra?",
+     "alternativas": [
+      "6 dias",
+      "9 dias",
+      "10 dias",
+      "15 dias"
+     ],
+     "correta": 2,
+     "explicacao": "O prazo é o caminho mais longo: A-B-E = 2 + 6 + 2 = 10 dias. 15 é a soma de todas as atividades (ignora que B corre junto com C e D). 9 é o caminho A-C-D-E, o mais curto, que tem mais atividades mas não manda no prazo. 6 é só a maior atividade isolada."
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Rede dada em tabela, sem desenho",
+     "enunciado": "Atividades e durações: A (4 dias), sem predecessora; B (3) depende de A; C (5) depende de A; D (2) depende de B; E (4) depende de C; F (3) depende de D e de E. Qual o prazo da obra e quais atividades não podem atrasar?",
+     "passos": [
+      "Ache o início: A é a única sem predecessora. Ache o fim: F, que não é predecessora de ninguém.",
+      "De A saem dois ramos, porque B e C dependem de A. Siga cada um até F.",
+      "Ramo 1: A-B-D-F = 4 + 3 + 2 + 3 = <b>12 dias</b>.",
+      "Ramo 2: A-C-E-F = 4 + 5 + 4 + 3 = <b>16 dias</b>.",
+      "F só começa quando D e E acabam; vale o maior ramo: <b>16 dias</b>."
+     ],
+     "resposta": "<b>Prazo de 16 dias</b>; caminho crítico <b>A-C-E-F</b>, as atividades que não podem atrasar. Conferência: a soma de todas é 21, que seria o distrator; 12 é o caminho mais curto."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Na rede do exemplo (A 4, B 3, C 5, D 2, E 4, F 3; B e C dependem de A, D de B, E de C, F de D e E), quais atividades não podem sofrer atraso sem atrasar a obra?",
+     "alternativas": [
+      "A, B, D e F",
+      "A, C, E e F",
+      "C e E, apenas",
+      "Todas as seis atividades"
+     ],
+     "correta": 1,
+     "explicacao": "As atividades que não podem atrasar formam o caminho crítico, o mais longo: A-C-E-F, com 16 dias. A-B-D-F tem só 12 dias, então B e D têm folga. A e F são críticas também: estão em todos os caminhos. Por isso a opção \"C e E, apenas\" está incompleta."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Acelerar a obra: só no caminho crítico",
+     "html": "<svg viewBox=\"0 0 320 162\"><line x1=\"51.1\" y1=\"74.6\" x2=\"136.3\" y2=\"46\" stroke=\"currentColor\"/><polygon points=\"143.9,43.4 137.6,49.8 135,42.2\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"50.4\" y1=\"87.2\" x2=\"97.4\" y2=\"109.4\" stroke=\"currentColor\"/><polygon points=\"104.6,112.8 95.7,113 99.1,105.7\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"137\" y1=\"120\" x2=\"180\" y2=\"120\" stroke=\"currentColor\"/><polygon points=\"188,120 180,124 180,116\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"176.1\" y1=\"43.4\" x2=\"261.3\" y2=\"72\" stroke=\"currentColor\"/><polygon points=\"268.9,74.6 260,75.8 262.6,68.2\" fill=\"currentColor\" stroke=\"currentColor\"/><line x1=\"220.2\" y1=\"112.4\" x2=\"262.6\" y2=\"91.2\" stroke=\"currentColor\"/><polygon points=\"269.8,87.6 264.4,94.8 260.9,87.6\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"35\" cy=\"80\" r=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"35\" y=\"85\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">A</text><text x=\"35\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2 dias</text><circle cx=\"160\" cy=\"38\" r=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"160\" y=\"43\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">B</text><text x=\"160\" y=\"14\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">6 dias</text><circle cx=\"120\" cy=\"120\" r=\"17\" fill=\"none\" stroke=\"currentColor\"/><text x=\"120\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">C</text><text x=\"120\" y=\"154\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2 dias</text><circle cx=\"205\" cy=\"120\" r=\"17\" fill=\"none\" stroke=\"currentColor\"/><text x=\"205\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">D</text><text x=\"205\" y=\"154\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3 dias</text><circle cx=\"285\" cy=\"80\" r=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"285\" y=\"85\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">E</text><text x=\"285\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2 dias</text></svg><p>Na rede da primeira tela, encurtar C ou D <b>não muda nada</b>: eles não estão no caminho crítico (círculos grossos).</p><p>Encurtar B em 1 dia: A-B-E cai para 9, mas A-C-D-E também tem 9. Prazo: <b>9 dias</b>, com <b>dois caminhos críticos</b>.</p><p>Daí em diante, encurtar só B não adianta: é preciso reduzir os dois caminhos juntos, ou uma atividade comum a ambos (A ou E).</p><div class=\"formula\">custo por dia = acréscimo de custo ÷ dias ganhos</div><p>Na aceleração (crashing), comece pela atividade crítica de <b>menor custo por dia</b>.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Na rede: A (2 dias) inicia a obra; B (6 dias) e C (2 dias) dependem de A; D (3 dias) depende de C; E (2 dias) depende de B e de D. Se B for reduzida de 6 para 3 dias, o novo prazo da obra será:",
+     "alternativas": [
+      "7 dias",
+      "8 dias",
+      "9 dias",
+      "10 dias"
+     ],
+     "correta": 2,
+     "explicacao": "Com B = 3, o caminho A-B-E passa a 2 + 3 + 2 = 7 dias. Mas A-C-D-E continua com 2 + 2 + 3 + 2 = 9 dias e virou o mais longo. Prazo: 9 dias. Quem marca 7 esqueceu que o outro caminho vira crítico; quem marca 10 achou que nada muda."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra a rede",
+     "html": "<ul><li>Atividades por letra, \"seguidas de suas durações\", em figura ou em tabela de precedência.</li><li>Pede o <b>prazo</b> (o mais comum), as atividades que <b>não podem atrasar</b> ou a folga de um caminho.</li><li>Distratores: <b>soma de todas</b> as durações, <b>caminho mais curto</b> e <b>caminho com mais atividades</b>.</li><li>Método: liste todos os caminhos, some cada um, fique com o <b>maior</b>.</li></ul><div class=\"callout\">Ter mais atividades não faz um caminho ser crítico. Só a soma dos dias decide.</div>"
+    }
+   ]
+  },
+  {
+   "id": "ce03-l2",
+   "titulo": "Folgas: quanto cada atividade pode atrasar",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "A atividade C pode atrasar?",
+     "html": "<p>Mesma rede: A-B-E leva 10 dias; A-C-D-E leva 9.</p><svg viewBox=\"0 0 320 120\"><text x=\"5\" y=\"22\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" font-weight=\"bold\">A-B-E</text><rect x=\"60\" y=\"10\" width=\"250\" height=\"18\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"185\" y=\"45\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">10 dias (crítico)</text><text x=\"5\" y=\"82\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" font-weight=\"bold\">A-C-D-E</text><rect x=\"60\" y=\"70\" width=\"225\" height=\"18\" fill=\"none\" stroke=\"currentColor\"/><text x=\"172\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">9 dias</text><rect x=\"285\" y=\"70\" width=\"25\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"3 3\"/><text x=\"298\" y=\"63\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">folga 1</text></svg><p>O caminho de C sobra <b>1 dia</b> antes de alcançar o prazo. Esse é o atraso que ele aguenta.</p><div class=\"formula\">folga do caminho = crítico − caminho</div><p>10 − 9 = <b>1 dia</b>. No caminho crítico a folga é <b>zero</b>.</p><p>Folga total de uma atividade: use o caminho <b>mais longo</b> que passa por ela.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Numa rede, o caminho crítico dura 20 dias. O caminho formado pelas atividades X e Y dura 14 dias. Qual é a folga desse caminho?",
+     "alternativas": [
+      "0 dias",
+      "6 dias",
+      "14 dias",
+      "34 dias"
+     ],
+     "correta": 1,
+     "explicacao": "Folga do caminho = duração crítica − duração do caminho = 20 − 14 = 6 dias. Zero é a folga do caminho crítico; 14 é só a duração do caminho; 34 soma as durações em vez de subtrair."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Ida e volta na rede",
+     "html": "<p><b>Ida</b> (datas mais cedo): início cedo = <b>maior</b> término cedo das predecessoras. Término cedo = início cedo + duração.</p><p><b>Volta</b> (datas mais tarde): parte do prazo, de trás para frente. Término tarde = <b>menor</b> início tarde das sucessoras. Início tarde = término tarde − duração.</p><div class=\"formula\">folga total = início tarde − início cedo</div><div class=\"callout\">Ida: pega o maior. Volta: pega o menor.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Datas e folgas da rede de 10 dias",
+     "enunciado": "A (2 dias) inicia a obra; B (6 dias) e C (2 dias) dependem de A; D (3 dias) depende de C; E (2 dias) depende de B e de D. Calcule as datas e a folga total de cada atividade.",
+     "passos": [
+      "Ida: A começa em 0 e termina em 2. B: 2 a 8. C: 2 a 4. D começa quando C acaba: 4 a 7.",
+      "E depende de B (termina em 8) e de D (termina em 7). Pega o maior: E vai de 8 a 10. Prazo: 10.",
+      "Volta: E deve terminar em 10, então começa no máximo em 8. B e D devem terminar até 8.",
+      "B: término tarde 8, início tarde 8 − 6 = 2. D: término tarde 8, início tarde 8 − 3 = 5.",
+      "C precisa acabar até o início tarde de D, 5; então começa até 5 − 2 = 3. A: menor entre 2 (de B) e 3 (de C) = 2; começa em 0.",
+      "Folga total = início tarde − início cedo: A 0, B 0, C 3 − 2 = 1, D 5 − 4 = 1, E 0."
+     ],
+     "resposta": "<table><thead><tr><th>ativ.</th><th>cedo</th><th>tarde</th><th>folga</th></tr></thead><tbody><tr><td>A</td><td>0 a 2</td><td>0 a 2</td><td>0</td></tr><tr><td>B</td><td>2 a 8</td><td>2 a 8</td><td>0</td></tr><tr><td>C</td><td>2 a 4</td><td>3 a 5</td><td>1</td></tr><tr><td>D</td><td>4 a 7</td><td>5 a 8</td><td>1</td></tr><tr><td>E</td><td>8 a 10</td><td>8 a 10</td><td>0</td></tr></tbody></table>Folga zero em A, B e E: é o caminho crítico. Bate com a conta de caminhos: 10 − 9 = 1."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma atividade tem início mais cedo no dia 4 e início mais tarde no dia 9. Qual é a sua folga total?",
+     "alternativas": [
+      "4 dias",
+      "5 dias",
+      "9 dias",
+      "13 dias"
+     ],
+     "correta": 1,
+     "explicacao": "Folga total = início mais tarde − início mais cedo = 9 − 4 = 5 dias. Ela pode começar até 5 dias depois do mais cedo sem atrasar a obra. 13 soma as datas; 4 e 9 são as próprias datas."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Folga total x folga livre",
+     "html": "<table><thead><tr><th></th><th>não atrasa…</th></tr></thead><tbody><tr><td><b>folga total</b></td><td>a <b>obra</b></td></tr><tr><td><b>folga livre</b></td><td>nenhuma <b>sucessora</b></td></tr></tbody></table><div class=\"formula\">folga livre = menor início cedo das sucessoras − término cedo</div><p>Na rede de 10 dias: C termina cedo em 4, e D começa cedo em 4. Folga livre de C = 4 − 4 = <b>0</b>. Se C atrasar 1 dia, empurra D, mas não a obra (folga total 1).</p><p>D termina em 7; E começa em 8: folga livre de D = <b>1</b>.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Na rede de 10 dias, C tem folga total de 1 dia e folga livre zero; sua única sucessora é D. Se C atrasar 1 dia, o que acontece?",
+     "alternativas": [
+      "A obra atrasa 1 dia",
+      "D começa 1 dia depois, mas a obra não atrasa",
+      "Nada muda, nem em D",
+      "B passa a ter folga"
+     ],
+     "correta": 1,
+     "explicacao": "Folga livre zero: qualquer atraso de C empurra a sucessora D. Folga total 1: o atraso de 1 dia ainda cabe no prazo, porque o caminho C-D tinha 1 dia de sobra. A obra só atrasaria se C atrasasse mais de 1 dia. B continua crítica."
+    },
+    {
+     "t": "dica",
+     "titulo": "Folga na prova",
+     "html": "<ul><li>Folga de um caminho dado: <b>duração crítica − duração do caminho</b>. É o jeito mais rápido.</li><li>Atividade crítica: folga total <b>zero</b>.</li><li>Folga livre é sempre <b>menor ou igual</b> à folga total.</li><li>Na ida, pegue o <b>maior</b>; na volta, o <b>menor</b>.</li></ul><div class=\"callout\">Atividade com folga pode atrasar até a folga sem mudar o prazo. Passou disso, o caminho dela vira o crítico.</div>"
+    }
+   ]
+  },
+  {
+   "id": "ce03-l3",
+   "titulo": "Cronograma físico-financeiro",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Quanto a obra mediu até o mês 2?",
+     "html": "<p>Obra de <b>R$ 400.000</b>. O <b>peso</b> é a fatia do custo total de cada serviço. Os percentuais dos meses dizem quanto <b>do serviço</b> foi feito naquele mês.</p><table><thead><tr><th>serviço</th><th>peso</th><th>M1</th><th>M2</th><th>M3</th><th>M4</th></tr></thead><tbody><tr><td>Fundação</td><td>20%</td><td>100%</td><td></td><td></td><td></td></tr><tr><td>Estrutura</td><td>40%</td><td>25%</td><td>50%</td><td>25%</td><td></td></tr><tr><td>Acabamento</td><td>40%</td><td></td><td>25%</td><td>25%</td><td>50%</td></tr></tbody></table><p>Quanto foi medido até o fim do mês 2?</p><div class=\"callout\">Não some as porcentagens da tabela direto: cada uma é do <b>serviço</b>, não da obra.</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Percentual do mês e acumulado",
+     "enunciado": "Use a tabela da tela anterior: Fundação (peso 20%) 100% no mês 1; Estrutura (peso 40%) 25%, 50% e 25% nos meses 1 a 3; Acabamento (peso 40%) 25%, 25% e 50% nos meses 2 a 4. Obra de R$ 400.000.",
+     "passos": [
+      "Regra: % da obra no mês = soma de (% do serviço no mês × peso do serviço).",
+      "Mês 1: 100% × 20% = 20%; 25% × 40% = 10%. Total: <b>30%</b>.",
+      "Mês 2: 50% × 40% = 20%; 25% × 40% = 10%. Total: <b>30%</b>.",
+      "Acumulado até o mês 2: 30% + 30% = <b>60%</b>.",
+      "Em reais: 60% de 400.000 = <b>240.000</b>."
+     ],
+     "resposta": "<b>R$ 240.000</b> medidos até o mês 2 (60%). Meses 3 e 4 dão 20% cada: acumulados 80% e 100%. Conferência: a última coluna acumulada tem de fechar em 100%. Distrator: só o mês 2, 30% = R$ 120.000."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "No mesmo cronograma (mês 1: 30%; mês 2: 30%; mês 3: 20%; mês 4: 20% da obra), qual o percentual acumulado ao fim do mês 3?",
+     "alternativas": [
+      "20%",
+      "60%",
+      "80%",
+      "100%"
+     ],
+     "correta": 2,
+     "explicacao": "Acumulado = soma dos meses até a data: 30 + 30 + 20 = 80%. 20% é só o mês 3 (o distrator da banca); 60% para no mês 2; 100% é o fim da obra."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra o cronograma",
+     "html": "<ul><li>Tabela serviço × mês com percentuais e coluna de <b>peso</b>.</li><li>Pede o <b>acumulado até o mês N</b>, em % ou em reais, ou o valor da <b>primeira medição</b>.</li><li>Resposta = soma de (% executado × peso), mês a mês, <b>até a data</b>.</li><li>Distrator: usar <b>só o mês pedido</b> em vez do acumulado.</li></ul><div class=\"callout\">\"Até o mês 3\" = meses 1 + 2 + 3. \"No mês 3\" = só o mês 3.</div>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "De onde vem o cronograma",
+     "html": "<ol><li><b>EAP</b> (estrutura analítica do projeto): quebra a obra em serviços.</li><li><b>Gantt</b> (cronograma de barras): cada serviço vira uma barra no tempo.</li><li><b>Físico-financeiro</b>: põe nas barras o percentual por mês e o peso (custo); dá o desembolso mensal e o acumulado.</li></ol><div class=\"formula\">peso = custo do serviço ÷ custo total</div><p>A <b>medição</b> de cada mês paga o que foi executado: % da obra no mês × valor da obra.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Obra de 200 mil reais. Serviço X tem peso 60% e executa 50% dele no mês 1; serviço Y tem peso 40% e executa 25% dele no mês 1. Qual é o valor da primeira medição?",
+     "alternativas": [
+      "20 mil reais",
+      "60 mil reais",
+      "80 mil reais",
+      "150 mil reais"
+     ],
+     "correta": 2,
+     "explicacao": "Percentual da obra no mês 1 = 50% × 60% + 25% × 40% = 30% + 10% = 40%. Medição: 40% de 200 mil = 80 mil reais. 150 mil soma 50% e 25% direto, sem os pesos (75%); 60 mil e 20 mil usam um serviço só."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Curva S: previsto x realizado",
+     "html": "<svg viewBox=\"0 0 320 170\"><line x1=\"40\" y1=\"140\" x2=\"305\" y2=\"140\" stroke=\"currentColor\"/><line x1=\"40\" y1=\"140\" x2=\"40\" y2=\"12\" stroke=\"currentColor\"/><text x=\"172\" y=\"162\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">tempo</text><text x=\"14\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">% acum.</text><path d=\"M40,138 C120,136 140,30 300,22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><path d=\"M40,138 C120,137 150,70 210,62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"262\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">previsto</text><text x=\"232\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">realizado</text><text x=\"232\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(atrasado)</text></svg><p>Plote o <b>acumulado</b> mês a mês. Começa devagar (canteiro), acelera no meio e desacelera no acabamento: forma de <b>S</b>.</p><p>Controle: realizado <b>abaixo</b> do previsto = obra <b>atrasada</b>.</p><p>O <b>histograma de mão de obra</b> mostra, em barras, quantos operários por período. Usar as folgas para tirar picos e vales é o <b>nivelamento de recursos</b>.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Na fiscalização de uma obra, a curva S do realizado está abaixo da curva S do previsto. Isso indica que:",
+     "alternativas": [
+      "a obra está adiantada",
+      "a obra está atrasada",
+      "o caminho crítico mudou para a Curva ABC",
+      "a mão de obra está nivelada"
+     ],
+     "correta": 1,
+     "explicacao": "A curva S mostra o avanço acumulado. Se o realizado está abaixo do previsto, executou-se menos do que o planejado até a data: atraso físico. Adiantada seria o realizado acima. As outras opções misturam ferramentas que não medem avanço."
+    }
+   ]
+  },
+  {
+   "id": "ce03-l4",
+   "titulo": "Curva ABC, PERT probabilístico e valor agregado",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Onde está o dinheiro da obra?",
+     "html": "<svg viewBox=\"0 0 320 160\"><line x1=\"20\" y1=\"130\" x2=\"310\" y2=\"130\" stroke=\"currentColor\"/><rect x=\"28\" y=\"30\" width=\"20\" height=\"100\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"56\" y=\"70\" width=\"20\" height=\"60\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"84\" y=\"114\" width=\"20\" height=\"16\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"112\" y=\"116\" width=\"20\" height=\"14\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"140\" y=\"127\" width=\"20\" height=\"3\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"168\" y=\"128\" width=\"20\" height=\"2\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"196\" y=\"128\" width=\"20\" height=\"2\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"224\" y=\"128.8\" width=\"20\" height=\"1.2\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"252\" y=\"129\" width=\"20\" height=\"1\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"280\" y=\"129.2\" width=\"20\" height=\"0.8\" fill=\"none\" stroke=\"currentColor\"/><text x=\"56\" y=\"148\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">A</text><text x=\"140\" y=\"148\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">B</text><text x=\"238\" y=\"148\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">C</text><text x=\"200\" y=\"40\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">poucos itens,</text><text x=\"200\" y=\"56\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">muito dinheiro</text></svg><p>Numa obra com 10 insumos, aço e concreto sozinhos somam 80% do custo. Os outros 8 juntos, só 20%.</p><p>É o <b>princípio de Pareto</b>: <b>poucos itens concentram a maior parte do custo</b>. A <b>Curva ABC</b> mostra quais são, para negociar e controlar primeiro o que pesa mais.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Como montar a Curva ABC",
+     "html": "<ol><li>Calcule o custo de cada insumo (ou serviço).</li><li>Ordene do <b>maior para o menor</b>.</li><li>Some os percentuais <b>acumulados</b>.</li><li>Corte em faixas.</li></ol><table><thead><tr><th>insumo</th><th>custo</th><th>acum.</th><th>classe</th></tr></thead><tbody><tr><td>Aço</td><td>50%</td><td>50%</td><td><b>A</b></td></tr><tr><td>Concreto</td><td>30%</td><td>80%</td><td><b>A</b></td></tr><tr><td>Esquadrias</td><td>8%</td><td>88%</td><td>B</td></tr><tr><td>Cerâmica</td><td>7%</td><td>95%</td><td>B</td></tr><tr><td>outros 6 itens</td><td>5%</td><td>100%</td><td>C</td></tr></tbody></table><p>Faixas típicas, que variam conforme o autor: A ≈ 20% dos itens e 80% do custo; B ≈ 15% do custo; C = o resto, muitos itens baratos.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Qual é a principal finalidade da Curva ABC no planejamento de uma obra?",
+     "alternativas": [
+      "Determinar o caminho crítico da obra",
+      "Identificar os poucos itens que concentram a maior parte do custo",
+      "Calcular a folga de cada atividade",
+      "Definir a ordem de execução dos serviços"
+     ],
+     "correta": 1,
+     "explicacao": "A Curva ABC ordena insumos ou serviços pelo custo e mostra que poucos itens (classe A) concentram a maior parte do valor; é neles que se concentram compras, negociação e controle. Caminho crítico, folgas e sequência de execução são assuntos da rede PERT-CPM, o distrator previsto."
+    },
+    {
+     "t": "conceito",
+     "titulo": "PERT com três estimativas",
+     "html": "<p>Quando a duração é incerta, estime três valores: <b>otimista</b> (a), <b>mais provável</b> (m) e <b>pessimista</b> (b).</p><div class=\"formula\">tempo esperado = (a + 4m + b) ÷ 6</div><div class=\"formula\">desvio-padrão = (b − a) ÷ 6; variância = desvio²</div><p>Ex.: a = 4, m = 7, b = 16 dias. (4 + 28 + 16) ÷ 6 = 48 ÷ 6 = <b>8 dias</b>. Desvio = 12 ÷ 6 = 2; variância = <b>4</b>.</p><p>Variância do caminho crítico = <b>soma</b> das variâncias das atividades dele.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma atividade tem duração otimista de 2 dias, mais provável de 4 dias e pessimista de 12 dias. Pelo PERT, o tempo esperado é:",
+     "alternativas": [
+      "4 dias",
+      "5 dias",
+      "6 dias",
+      "7 dias"
+     ],
+     "correta": 1,
+     "explicacao": "Tempo esperado = (a + 4m + b) ÷ 6 = (2 + 16 + 12) ÷ 6 = 30 ÷ 6 = 5 dias. 6 é a média simples dos três, (2 + 4 + 12) ÷ 3; 7 é a média do otimista com o pessimista; 4 é só o mais provável."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Valor agregado: atraso e custo numa conta",
+     "html": "<table><thead><tr><th>sigla</th><th>significa</th></tr></thead><tbody><tr><td><b>VP</b></td><td>valor planejado até a data</td></tr><tr><td><b>VA</b></td><td>valor agregado: o executado, pelo orçamento</td></tr><tr><td><b>CR</b></td><td>custo real gasto</td></tr></tbody></table><div class=\"formula\">IDP = VA ÷ VP  |  IDC = VA ÷ CR</div><p>Menor que 1 é ruim: IDP &lt; 1, <b>atrasada</b>; IDC &lt; 1, <b>gastando mais</b> que o orçado. Ex.: VP 100, VA 80, CR 100: IDP = IDC = 0,8.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Até certa data, o valor planejado é 200 mil reais, o valor agregado é 150 mil e o custo real é 120 mil. A obra está:",
+     "alternativas": [
+      "adiantada e acima do custo",
+      "atrasada e abaixo do custo",
+      "atrasada e acima do custo",
+      "em dia e no custo"
+     ],
+     "correta": 1,
+     "explicacao": "IDP = VA ÷ VP = 150 ÷ 200 = 0,75, menor que 1: atrasada. IDC = VA ÷ CR = 150 ÷ 120 = 1,25, maior que 1: gastou menos do que o orçado para o que fez. Quem divide ao contrário (VP ÷ VA) inverte as conclusões."
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar",
+     "html": "<ul><li><b>Prazo</b> = caminho mais longo; nunca a soma de todas.</li><li><b>Caminho crítico</b>: folga zero; são as atividades que não podem atrasar.</li><li><b>Folga do caminho</b> = crítico − caminho. Folga total = início tarde − início cedo.</li><li><b>Cronograma</b>: % da obra = soma de (% do serviço × peso); \"até o mês N\" é acumulado.</li><li><b>Curva ABC</b>: poucos itens, maior parte do custo.</li><li><b>PERT</b>: (a + 4m + b) ÷ 6.</li><li><b>IDP</b> = VA ÷ VP; <b>IDC</b> = VA ÷ CR; menor que 1 é ruim.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "ce03-f1",
+   "frente": "Numa rede PERT-CPM, qual é o prazo mínimo da obra?",
+   "verso": "A duração do caminho mais longo do início ao fim (caminho crítico). Não é a soma de todas as atividades."
+  },
+  {
+   "id": "ce03-f2",
+   "frente": "O que é o caminho crítico?",
+   "verso": "O caminho de maior duração da rede. Suas atividades têm folga total zero: qualquer atraso nelas atrasa a obra."
+  },
+  {
+   "id": "ce03-f3",
+   "frente": "Como achar o prazo com a rede dada em tabela de precedência?",
+   "verso": "Identifique início e fim, liste todos os caminhos seguindo as dependências, some as durações de cada um e fique com o maior."
+  },
+  {
+   "id": "ce03-f4",
+   "frente": "Folga de um caminho não crítico?",
+   "verso": "Duração do caminho crítico − duração do caminho. Ex.: 20 − 14 = 6 dias."
+  },
+  {
+   "id": "ce03-f5",
+   "frente": "Na ida (datas mais cedo), qual valor se usa quando há várias predecessoras?",
+   "verso": "O maior término cedo entre as predecessoras."
+  },
+  {
+   "id": "ce03-f6",
+   "frente": "Na volta (datas mais tarde), qual valor se usa quando há várias sucessoras?",
+   "verso": "O menor início tarde entre as sucessoras."
+  },
+  {
+   "id": "ce03-f7",
+   "frente": "Fórmula da folga total?",
+   "verso": "Início mais tarde − início mais cedo (ou término mais tarde − término mais cedo)."
+  },
+  {
+   "id": "ce03-f8",
+   "frente": "Fórmula da folga livre?",
+   "verso": "Menor início cedo das sucessoras − término cedo da atividade."
+  },
+  {
+   "id": "ce03-f9",
+   "frente": "Folga total x folga livre?",
+   "verso": "Folga total: atraso que não atrasa a obra. Folga livre: atraso que não atrasa nenhuma sucessora. A livre é sempre menor ou igual à total."
+  },
+  {
+   "id": "ce03-f10",
+   "frente": "Método das flechas (ADM) x método dos blocos (PDM)?",
+   "verso": "ADM: atividade na seta, eventos nos nós; só relação término-início. PDM: atividade no bloco (nó), setas são dependências."
+  },
+  {
+   "id": "ce03-f11",
+   "frente": "O que é atividade fantasma?",
+   "verso": "No método das flechas, atividade fictícia, sem duração nem recurso, que só representa uma dependência."
+  },
+  {
+   "id": "ce03-f12",
+   "frente": "Quais são as 4 relações do método dos blocos (PDM)?",
+   "verso": "Término-início (a mais comum), início-início, término-término e início-término."
+  },
+  {
+   "id": "ce03-f13",
+   "frente": "Tempo esperado no PERT probabilístico?",
+   "verso": "(a + 4m + b) ÷ 6, com a = otimista, m = mais provável, b = pessimista."
+  },
+  {
+   "id": "ce03-f14",
+   "frente": "Desvio-padrão e variância de uma atividade no PERT?",
+   "verso": "Desvio = (b − a) ÷ 6; variância = desvio². A variância do caminho é a soma das variâncias das suas atividades."
+  },
+  {
+   "id": "ce03-f15",
+   "frente": "Na aceleração (crashing), qual atividade encurtar primeiro?",
+   "verso": "Uma atividade do caminho crítico, a de menor custo por dia ganho. Encurtar atividade com folga não reduz o prazo."
+  },
+  {
+   "id": "ce03-f16",
+   "frente": "Qual o cuidado ao acelerar o caminho crítico?",
+   "verso": "Outro caminho pode virar crítico. Encurtando só atividades exclusivas do caminho crítico, o prazo não cai abaixo do segundo caminho mais longo; com dois caminhos críticos, é preciso encurtar os dois ou uma atividade comum a ambos."
+  },
+  {
+   "id": "ce03-f17",
+   "frente": "O que é EAP?",
+   "verso": "Estrutura analítica do projeto: decomposição da obra em serviços e pacotes de trabalho, base do cronograma e do orçamento."
+  },
+  {
+   "id": "ce03-f18",
+   "frente": "Histograma de mão de obra e nivelamento de recursos?",
+   "verso": "Histograma: barras com a quantidade de operários por período. Nivelamento: usar as folgas para tirar picos e vales do histograma."
+  },
+  {
+   "id": "ce03-f19",
+   "frente": "Percentual da obra executado num mês (cronograma físico-financeiro)?",
+   "verso": "Soma de (% do serviço executado no mês × peso do serviço)."
+  },
+  {
+   "id": "ce03-f20",
+   "frente": "\"Acumulado até o mês 3\" no cronograma?",
+   "verso": "Soma dos percentuais da obra dos meses 1, 2 e 3. Usar só o mês 3 é o distrator."
+  },
+  {
+   "id": "ce03-f21",
+   "frente": "Curva S: o que mostra e como ler o atraso?",
+   "verso": "O avanço (ou desembolso) acumulado no tempo. Realizado abaixo do previsto indica atraso."
+  },
+  {
+   "id": "ce03-f22",
+   "frente": "Finalidade da Curva ABC?",
+   "verso": "Mostrar que poucos itens (classe A) concentram a maior parte do custo, para priorizar compras, negociação e controle."
+  },
+  {
+   "id": "ce03-f23",
+   "frente": "Linha de balanço?",
+   "verso": "Técnica para obras repetitivas (casas, andares-tipo): cada serviço é uma linha inclinada; a inclinação é o ritmo de produção."
+  },
+  {
+   "id": "ce03-f24",
+   "frente": "IDP e IDC no valor agregado?",
+   "verso": "IDP = VA ÷ VP (prazo); IDC = VA ÷ CR (custo). Menor que 1: atrasada ou acima do custo."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "ce03-q1",
+   "sub": "EAP",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No planejamento de uma obra pública, a primeira etapa costuma ser a elaboração da EAP (estrutura analítica do projeto). Assinale a alternativa que define corretamente a EAP.",
+   "alternativas": [
+    "Gráfico do avanço físico acumulado da obra ao longo dos meses.",
+    "Decomposição hierárquica da obra em pacotes de serviço.",
+    "Sequência de atividades da rede que têm folga total igual a zero.",
+    "Rateio mensal dos custos de cada serviço ao longo do prazo da obra.",
+    "Relação dos insumos ordenada do maior para o menor custo total."
+   ],
+   "correta": 1,
+   "explicacao": "A EAP (estrutura analítica do projeto) quebra a obra, de cima para baixo, em partes cada vez menores: obra → etapas (fundação, estrutura, vedação, acabamento) → serviços → pacotes de trabalho que se consegue orçar, programar e medir. Ela é a base de tudo o que vem depois: a lista de atividades da rede PERT-CPM, as barras do Gantt e as linhas do cronograma físico-financeiro saem dela.<br>Os distratores descrevem outras ferramentas do mesmo tópico: o gráfico do avanço acumulado é a curva S; a sequência de atividades com folga nula é o caminho crítico; o rateio mensal dos custos é o cronograma físico-financeiro; e a relação de insumos ordenada pelo custo total é a curva ABC. A banca costuma misturar essas definições, por isso associe cada nome à sua pergunta: EAP responde \"o que será feito\"; rede responde \"em que ordem\"; cronograma responde \"quando e quanto\"; curva ABC responde \"onde está o dinheiro\"."
+  },
+  {
+   "id": "ce03-q2",
+   "sub": "cronograma de barras (Gantt)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O cronograma de barras (gráfico de Gantt) é muito usado em obras pela facilidade de leitura. Em comparação com uma rede PERT-CPM, uma limitação do Gantt simples é que ele",
+   "alternativas": [
+    "não representa a duração de cada uma das atividades da obra.",
+    "não permite ver as datas de início e de término dos serviços.",
+    "não evidencia as dependências nem o caminho crítico.",
+    "só pode ser usado em obras com unidades repetitivas, como conjuntos.",
+    "exige três estimativas de duração: otimista, provável e pessimista."
+   ],
+   "correta": 2,
+   "explicacao": "No Gantt, cada atividade é uma barra horizontal desenhada numa escala de tempo: o comprimento da barra é a duração, e as pontas mostram as datas de início e de término. Por isso as opções que dizem que ele não mostra a duração ou as datas estão erradas: é justamente isso que ele mostra melhor.<br>A fraqueza clássica do Gantt simples é não deixar claro quem depende de quem. Olhando só as barras, você não sabe se um atraso numa atividade empurra outra, nem quais atividades formam o caminho crítico (folga zero). É isso que a rede PERT-CPM resolve.<br>Os outros distratores trocam de ferramenta: obras repetitivas (casas de um conjunto, andares de um prédio) são o campo da linha de balanço, e o Gantt serve para qualquer obra; as três estimativas (otimista, mais provável e pessimista) pertencem ao PERT probabilístico, não ao Gantt."
+  },
+  {
+   "id": "ce03-q3",
+   "sub": "Curva ABC: finalidade",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na gestão de suprimentos de uma obra, o engenheiro elaborou a curva ABC dos insumos do orçamento. Essa ferramenta serve, principalmente, para",
+   "alternativas": [
+    "apontar as atividades que não podem atrasar sem atrasar a obra.",
+    "calcular a folga disponível nas atividades não críticas da rede.",
+    "distribuir o desembolso mensal da obra ao longo do seu prazo.",
+    "apontar os poucos insumos que somam a maior parte do custo.",
+    "representar o ritmo de produção de unidades repetitivas da obra."
+   ],
+   "correta": 3,
+   "explicacao": "A curva ABC aplica o princípio de Pareto ao orçamento: poucos itens concentram a maior parte do valor. Ordenando os insumos (ou serviços) pelo custo total, do maior para o menor, e acumulando os percentuais, separam-se as classes A (poucos itens, grande parte do custo), B (intermediários) e C (muitos itens, pequena parte do custo). O uso prático é priorizar: negociar, cotar com mais fornecedores e controlar de perto os itens da classe A, onde qualquer economia pesa no total.<br>Os distratores são as confusões que a banca explora: atividades que não podem atrasar formam o caminho crítico (PERT-CPM); folga é conceito de rede, não de custo; o desembolso mensal é o cronograma físico-financeiro; e o ritmo de unidades repetitivas é a linha de balanço. Note que a curva ABC não tem eixo de tempo: ela olha só para \"quanto custa cada item\".",
+   "fonte": "Princípio de Pareto aplicado a estoques e orçamentos (curva ABC)"
+  },
+  {
+   "id": "ce03-q4",
+   "sub": "Curva ABC: faixas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na classificação usual da curva ABC aplicada aos insumos de uma obra, os itens da classe A correspondem, aproximadamente, a",
+   "alternativas": [
+    "80% da quantidade de itens e 20% do custo total da obra.",
+    "50% da quantidade de itens e 5% do custo total da obra.",
+    "30% da quantidade de itens e 15% do custo total da obra.",
+    "todos os itens cujo preço unitário fica acima da média.",
+    "20% da quantidade de itens e 80% do custo total da obra."
+   ],
+   "correta": 4,
+   "explicacao": "As faixas típicas da curva ABC (os cortes variam um pouco conforme o autor) são:<br>1. Classe A: cerca de 20% dos itens, somando cerca de 80% do valor.<br>2. Classe B: cerca de 30% dos itens, somando cerca de 15% do valor (acumulado de 80% a 95%).<br>3. Classe C: cerca de 50% dos itens, somando só cerca de 5% do valor.<br>A opção com 80% dos itens com 20% do custo inverte a regra de Pareto. As opções com 50% e 5% e com 30% e 15% descrevem as classes C e B, respectivamente. A opção do preço unitário acima da média erra o critério: a curva ABC ordena pelo custo total de cada item no orçamento (quantidade × preço unitário). Um insumo barato, como o cimento, pode ser classe A porque é usado em enorme quantidade, enquanto uma louça cara, comprada em poucas unidades, pode ficar na classe C.",
+   "fonte": "Princípio de Pareto; faixas usuais 80/15/5 do valor (variam conforme o autor)"
+  },
+  {
+   "id": "ce03-q5",
+   "sub": "Curva ABC: classificação de itens",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O orçamento de insumos de uma obra soma R$ 1.000 mil, assim distribuídos: concreto, R$ 350 mil; aço, R$ 250 mil; esquadrias, R$ 150 mil; revestimentos, R$ 100 mil; pintura, R$ 60 mil; louças, R$ 50 mil; outros, R$ 40 mil. Adotando-se como classe A os itens cujo percentual acumulado, em ordem decrescente de custo, não ultrapassa 80%, pertencem à classe A apenas",
+   "alternativas": [
+    "concreto e aço.",
+    "concreto, aço e esquadrias.",
+    "concreto, aço, esquadrias e revestimentos.",
+    "concreto, aço, esquadrias, revestimentos e pintura.",
+    "pintura, louças e outros."
+   ],
+   "correta": 1,
+   "explicacao": "Monte a curva ABC passo a passo:<br>1. Ordene do maior para o menor custo (já está em ordem) e calcule a participação sobre R$ 1.000 mil: 35%, 25%, 15%, 10%, 6%, 5% e 4%.<br>2. Acumule: concreto 35%; + aço = 60%; + esquadrias = 75%; + revestimentos = 85%; + pintura = 91%; + louças = 96%; + outros = 100%.<br>3. Corte em 80%: o acumulado só não ultrapassa 80% até as esquadrias (75%). Classe A = concreto, aço e esquadrias.<br>Os distratores: incluir revestimentos é o erro de colocar na classe A o item que faz o acumulado passar de 80% (vai a 85%); parar em concreto e aço é cortar cedo demais (60%); a lista até a pintura (91%) mistura as classes A e B; e pintura, louças e outros são justamente os itens de menor custo, ou seja, classe C. Repare que 3 de 7 itens (cerca de 40%) já somam 75% do custo: é o efeito Pareto."
+  },
+  {
+   "id": "ce03-q6",
+   "sub": "caminho crítico: conceito",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em uma rede PERT-CPM de uma obra, as atividades que pertencem ao caminho crítico são aquelas que",
+   "alternativas": [
+    "têm folga total nula: qualquer atraso nelas atrasa a obra.",
+    "têm, cada uma, a maior duração individual entre as atividades.",
+    "pertencem ao caminho com o maior número de atividades da rede.",
+    "pertencem ao caminho de menor duração entre o início e o fim.",
+    "têm o maior custo, segundo a classificação da curva ABC."
+   ],
+   "correta": 0,
+   "explicacao": "O caminho crítico é o caminho de maior duração entre o início e o fim da rede. Como ele é o mais longo, define o prazo mínimo da obra e não sobra tempo em nenhuma de suas atividades: todas têm folga total igual a zero. Qualquer dia de atraso numa atividade crítica vira um dia de atraso na entrega.<br>Os distratores repetem erros clássicos que a VUNESP usa: (1) olhar a atividade mais longa isoladamente, quando o que importa é a soma do caminho; (2) escolher o caminho com mais atividades, mas muitas atividades curtas podem somar menos que poucas longas; (3) escolher o caminho mais curto, que é justamente o que tem mais folga; (4) confundir com custo, já que \"crítico\" na rede é sobre tempo, e a importância por custo é assunto da curva ABC."
+  },
+  {
+   "id": "ce03-q7",
+   "sub": "prazo da obra (tabela de precedência)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma obra tem as atividades, com durações em dias: A (3) inicia a obra; B (5) e C (4) dependem de A; D (6) depende de B; E (2) depende de C; F (3) depende de D e de E e encerra a obra. O prazo mínimo para executar a obra é de",
+   "alternativas": [
+    "12 dias.",
+    "14 dias.",
+    "17 dias.",
+    "19 dias.",
+    "23 dias."
+   ],
+   "correta": 2,
+   "explicacao": "O prazo mínimo é a duração do caminho mais longo entre o início e o fim.<br>1. Liste os caminhos: A-B-D-F e A-C-E-F.<br>2. Some: A-B-D-F = 3 + 5 + 6 + 3 = 17 dias; A-C-E-F = 3 + 4 + 2 + 3 = 12 dias.<br>3. O maior é 17 dias: esse é o caminho crítico e o prazo da obra. O caminho A-C-E-F tem 17 − 12 = 5 dias de folga.<br>Os distratores: 12 dias é o caminho mais curto (erro de achar que o prazo é o menor caminho); 23 dias é a soma de todas as durações, como se nada pudesse ser feito em paralelo; 14 dias esquece a atividade final F (3 + 5 + 6); 19 dias soma E ao caminho crítico, como se D e E fossem em série. Lembre: F só começa quando D e E terminam, e D termina depois (dia 14), então F vai do dia 14 ao dia 17."
+  },
+  {
+   "id": "ce03-q8",
+   "sub": "atividades críticas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Numa reforma, as atividades e durações, em dias, são: A (2) inicia a obra; B (4) e C (7) dependem de A; D (5) depende de B; E (3) depende de C e de D e encerra a obra. As atividades que não podem sofrer atraso sem atrasar a obra são",
+   "alternativas": [
+    "A, C e E.",
+    "A e E, apenas.",
+    "B e D, apenas.",
+    "A, B, D e E.",
+    "A, B, C, D e E."
+   ],
+   "correta": 3,
+   "explicacao": "\"Não podem atrasar\" = atividades do caminho crítico.<br>1. Caminhos: A-B-D-E e A-C-E.<br>2. Durações: A-B-D-E = 2 + 4 + 5 + 3 = 14 dias; A-C-E = 2 + 7 + 3 = 12 dias.<br>3. O caminho crítico é A-B-D-E (14 dias). A atividade C tem folga de 14 − 12 = 2 dias.<br>Por que os distratores atraem: A, C e E é o caminho que contém a atividade mais longa (C, com 7 dias), mas o critério é a soma do caminho, não a maior atividade; A e E, apenas, pega só as atividades comuns aos dois caminhos e esquece que B e D também estão no caminho mais longo; B e D, apenas, esquece que as atividades comuns (A e E) também pertencem ao caminho crítico; e a lista com todas as atividades ignora que C tem folga."
+  },
+  {
+   "id": "ce03-q9",
+   "sub": "folga de caminho não crítico",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em uma obra, a atividade A (8 dias) é seguida por B (10 dias) e por D (7 dias), executadas em paralelo. A atividade C (6 dias) só começa após o término de B e de D e encerra a obra. A folga total da atividade D é de",
+   "alternativas": [
+    "0 dia.",
+    "3 dias.",
+    "7 dias.",
+    "21 dias.",
+    "24 dias."
+   ],
+   "correta": 1,
+   "explicacao": "Folga de um caminho não crítico = duração do caminho crítico − duração do caminho.<br>1. Caminhos: A-B-C = 8 + 10 + 6 = 24 dias (crítico) e A-D-C = 8 + 7 + 6 = 21 dias.<br>2. Folga de D = 24 − 21 = 3 dias. Pensando só no trecho em paralelo, dá o mesmo: B (10) − D (7) = 3 dias.<br>3. Confira pelas datas: D pode começar no dia 8 e terminar no dia 15; C só começa no dia 18 (quando B termina). D pode terminar até o dia 18 sem atrasar nada: 18 − 15 = 3 dias.<br>Os distratores: 0 é achar que toda atividade tem folga nula; 7 é a própria duração de D; 21 é a duração do caminho A-D-C; 24 é o prazo da obra. Nenhum deles é a diferença entre o caminho crítico e o caminho de D."
+  },
+  {
+   "id": "ce03-q10",
+   "sub": "folga total x folga livre",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Considere a rede de uma obra, com durações em dias: A (3) inicia a obra; B (4) e C (2) dependem de A; D (5) depende de B; E (1) depende de C; F (2) depende de D e de E e encerra a obra. A folga total e a folga livre da atividade C são, respectivamente,",
+   "alternativas": [
+    "6 dias e 6 dias.",
+    "0 dia e 0 dia.",
+    "6 dias e 0 dia.",
+    "0 dia e 6 dias.",
+    "11 dias e 5 dias."
+   ],
+   "correta": 2,
+   "explicacao": "1. Ida (datas mais cedo): A 0–3; B 3–7; C 3–5; D 7–12; E 5–6; F começa no maior término das predecessoras, max(12, 6) = 12, e termina em 14. Prazo = 14 dias; caminho crítico A-B-D-F.<br>2. Volta (datas mais tarde): F 12–14; D 7–12; E deve terminar até 12, logo começa até 11; C deve terminar até o início mais tarde de E, ou seja, 11.<br>3. Folga total de C = término mais tarde − término mais cedo = 11 − 5 = 6 dias.<br>4. Folga livre de C = início mais cedo da sucessora − término mais cedo de C = 5 − 5 = 0. Se C atrasar 1 dia, E já atrasa (sem atrasar a obra).<br>A folga de 6 dias é do caminho C-E inteiro: quem a \"guarda\" no fim é E (folga livre de E = 12 − 6 = 6). Distratores: 6 e 6 supõe livre = total; 0 e 6 inverte; 0 e 0 trata C como crítica; 11 e 5 usa as datas em vez das diferenças."
+  },
+  {
+   "id": "ce03-q11",
+   "sub": "caminho crítico com vários caminhos",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma obra tem as atividades (durações em dias e predecessoras): A (4; nenhuma); B (6; A); C (3; A); D (5; B); E (7; B e C); F (2; C); G (4; D e E); H (6; F). As atividades G e H encerram a obra. O caminho crítico e o prazo mínimo da obra são",
+   "alternativas": [
+    "A-B-D-G, com 19 dias.",
+    "A-C-E-G, com 18 dias.",
+    "A-C-F-H, com 15 dias.",
+    "A-B-D-E-G, com 26 dias.",
+    "A-B-E-G, com 21 dias."
+   ],
+   "correta": 4,
+   "explicacao": "Liste todos os caminhos do início ao fim, sem esquecer que E tem duas predecessoras (B e C) e que há dois finais (G e H):<br>1. A-B-D-G = 4 + 6 + 5 + 4 = 19 dias.<br>2. A-B-E-G = 4 + 6 + 7 + 4 = 21 dias.<br>3. A-C-E-G = 4 + 3 + 7 + 4 = 18 dias.<br>4. A-C-F-H = 4 + 3 + 2 + 6 = 15 dias.<br>O maior é A-B-E-G, com 21 dias: caminho crítico e prazo mínimo. Confira pela ida: E começa em max(10, 7) = 10 e termina em 17; G começa em max(15, 17) = 17 e termina em 21; H termina em 15.<br>Distratores: A-B-D-G (19) é o caminho que o candidato acha quando esquece a ligação B→E; A-C-E-G (18) esquece que E espera B; A-C-F-H (15) é o mais curto; e A-B-D-E-G (26) põe D e E em série, mas eles correm em paralelo, ambos após B. A soma de todas as atividades daria 37 dias."
+  },
+  {
+   "id": "ce03-q12",
+   "sub": "cronograma físico-financeiro: acumulado",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Uma obra de R$ 500.000,00, com prazo de 4 meses, tem os serviços e pesos: fundação (20% do custo), executada 100% no mês 1; estrutura (40%), executada 25% no mês 1, 50% no mês 2 e 25% no mês 3; alvenaria (30%), executada 50% no mês 2 e 50% no mês 3; acabamento (10%), executado 100% no mês 4. O valor acumulado previsto até o fim do mês 2 é de",
+   "alternativas": [
+    "R$ 150.000,00.",
+    "R$ 175.000,00.",
+    "R$ 250.000,00.",
+    "R$ 281.250,00.",
+    "R$ 325.000,00."
+   ],
+   "correta": 4,
+   "explicacao": "O percentual da obra num mês é a soma de (% do serviço executado no mês × peso do serviço).<br>1. Mês 1: fundação 100% × 20% = 20%; estrutura 25% × 40% = 10%. Total = 30%.<br>2. Mês 2: estrutura 50% × 40% = 20%; alvenaria 50% × 30% = 15%. Total = 35%.<br>3. Acumulado até o mês 2 = 30% + 35% = 65%.<br>4. Valor = 65% × R$ 500.000,00 = R$ 325.000,00.<br>Os distratores: R$ 150.000,00 é só o mês 1 (30%); R$ 175.000,00 é só o mês 2 (35%), o erro mais comum, de usar o mês pedido em vez do acumulado; R$ 250.000,00 supõe avanço linear (2 de 4 meses = 50%); R$ 281.250,00 tira a média simples dos percentuais acumulados dos serviços (100%, 75%, 50% e 0%, média 56,25%), ignorando os pesos."
+  },
+  {
+   "id": "ce03-q13",
+   "sub": "primeira medição",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma obra de R$ 800 mil tem dois serviços: terraplenagem, que representa 25% do custo, e estrutura, que representa 75%. No primeiro mês, executam-se 100% da terraplenagem e 20% da estrutura. O valor da primeira medição é de",
+   "alternativas": [
+    "R$ 120 mil.",
+    "R$ 160 mil.",
+    "R$ 200 mil.",
+    "R$ 320 mil.",
+    "R$ 480 mil."
+   ],
+   "correta": 3,
+   "explicacao": "Cada serviço entra na medição pelo seu peso.<br>1. Terraplenagem: 100% × 25% = 25% da obra.<br>2. Estrutura: 20% × 75% = 15% da obra.<br>3. Total medido: 25% + 15% = 40% da obra.<br>4. Valor: 40% × R$ 800 mil = R$ 320 mil.<br>Conferência por valores: terraplenagem vale 25% de 800 = R$ 200 mil (toda executada); estrutura vale 75% de 800 = R$ 600 mil, e 20% disso são R$ 120 mil; somando, R$ 320 mil.<br>Os distratores: R$ 200 mil e R$ 120 mil consideram só um dos serviços; R$ 160 mil aplica os 20% da estrutura sobre a obra inteira; R$ 480 mil tira a média simples dos percentuais executados ((100% + 20%) ÷ 2 = 60%), ignorando que a estrutura pesa três vezes mais que a terraplenagem."
+  },
+  {
+   "id": "ce03-q14",
+   "sub": "curva S",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No acompanhamento de obras, a chamada curva S é o gráfico que representa",
+   "alternativas": [
+    "a quantidade de operários alocados em cada período da obra.",
+    "a classificação dos insumos por participação no custo total.",
+    "o avanço físico ou financeiro acumulado ao longo do tempo.",
+    "a sequência de dependências entre as atividades da obra.",
+    "o desembolso de cada mês isoladamente, sem acumular valores."
+   ],
+   "correta": 2,
+   "explicacao": "A curva S é o gráfico do avanço acumulado (físico, em %, ou financeiro, em R$) em função do tempo. Ela tem forma de S porque a obra começa devagar (mobilização, fundações), acelera no meio (estrutura, vedações, várias frentes ao mesmo tempo) e desacelera no fim (acabamentos e arremates). Ela sai diretamente do cronograma físico-financeiro: cada ponto é o percentual acumulado até aquele mês.<br>Os distratores trocam a ferramenta: operários por período é o histograma de mão de obra; classificação dos insumos pelo custo é a curva ABC; dependências entre atividades são a rede PERT-CPM; e o desembolso de cada mês isolado são as colunas mensais do cronograma, que formam um gráfico de barras \"em sino\". A curva S é a soma acumulada desses valores mensais."
+  },
+  {
+   "id": "ce03-q15",
+   "sub": "controle: previsto x realizado",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No controle de uma obra, ao fim do sexto mês, a curva S prevista indica 55% de avanço físico acumulado, e a curva S do realizado, 45%. Com base apenas nesses dados, é correto concluir que a obra",
+   "alternativas": [
+    "está adiantada: executou 10 pontos percentuais a mais que o previsto.",
+    "está atrasada: executou 10 pontos percentuais a menos que o previsto.",
+    "tem custo 10% acima do orçado, pois o realizado ficou abaixo.",
+    "está em dia, pois a curva S só pode ser comparada no fim da obra.",
+    "terminará, necessariamente, com prazo 10% maior que o contratado."
+   ],
+   "correta": 1,
+   "explicacao": "A comparação é direta: o previsto para o fim do sexto mês era ter 55% da obra executada; foram executados só 45%. Faltam 55 − 45 = 10 pontos percentuais de serviço, ou seja, a obra está atrasada em relação ao planejado (a curva do realizado está abaixo da prevista).<br>Por que os distratores estão errados:<br>1. Adiantada seria realizado acima do previsto; aqui é o contrário.<br>2. Custo: a curva S é de avanço físico; só com o custo real é possível dizer algo sobre custo. É a ideia do valor agregado: IDC compara valor agregado com custo real, não com o planejado.<br>3. A curva S serve justamente para o acompanhamento mês a mês, não só no fim.<br>4. \"Necessariamente\" é exagero: o atraso pode ser recuperado (mais equipes, turnos extras) ou estar em atividades com folga; e 10 pontos de avanço não equivalem a 10% de prazo."
+  },
+  {
+   "id": "ce03-q16",
+   "sub": "método das flechas (ADM)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na representação de redes pelo método das flechas (ADM, também chamado de atividades nas setas), as atividades são representadas",
+   "alternativas": [
+    "por setas, e os nós representam os eventos.",
+    "por nós, e as setas indicam as dependências.",
+    "por barras horizontais em escala de tempo.",
+    "por linhas inclinadas, que indicam o ritmo.",
+    "por setas, e os nós representam os recursos."
+   ],
+   "correta": 0,
+   "explicacao": "Há duas formas de desenhar uma rede:<br>1. Método das flechas (ADM, arrow diagramming method): cada atividade é uma seta; os nós (círculos) são eventos, isto é, instantes de início e de fim de atividades. Ele só representa a relação término-início e, às vezes, precisa de atividades fantasmas (setas tracejadas, sem duração) para mostrar uma dependência.<br>2. Método dos blocos (PDM, diagrama de precedência): cada atividade é um bloco (nó), e as setas apenas ligam uma atividade à seguinte, indicando dependência.<br>A opção \"por nós, e as setas indicam as dependências\" descreve o PDM, o inverso do que se pergunta. Barras em escala de tempo são o Gantt; linhas inclinadas cujo ângulo é o ritmo de produção são a linha de balanço. E os nós do ADM não representam recursos: representam eventos.",
+   "fonte": "Arrow diagramming method (ADM) x Precedence diagramming method (PDM)"
+  },
+  {
+   "id": "ce03-q17",
+   "sub": "ADM x PDM e atividade fantasma",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Sobre a representação de redes pelo método das flechas (ADM) e pelo método dos blocos (PDM), assinale a alternativa correta.",
+   "alternativas": [
+    "O ADM admite os quatro tipos de relação, sem precisar de fantasmas.",
+    "No ADM, a atividade fantasma consome tempo, mas não usa recursos.",
+    "No PDM, as atividades ficam nas setas e os eventos ficam nos nós.",
+    "O PDM admite, além de término-início, a relação início-início.",
+    "O PDM exige atividades fantasmas para representar as dependências."
+   ],
+   "correta": 3,
+   "explicacao": "1. O PDM (método dos blocos, atividade no nó) aceita quatro relações: término-início (a mais comum), início-início, término-término e início-término. Por isso é o formato dos softwares de planejamento. Esta é a afirmação correta.<br>2. O ADM (atividade na seta) só representa término-início; não admite os quatro tipos.<br>3. A atividade fantasma do ADM é uma seta tracejada que mostra uma dependência que nenhuma atividade real expressa. Ela não consome tempo nem recurso: duração zero.<br>4. No PDM é o inverso do que diz o distrator: a atividade fica no nó (bloco), e a seta só indica a ligação.<br>5. O PDM não precisa de fantasmas: qualquer dependência é uma seta direta entre dois blocos. A atividade fantasma é recurso exclusivo do ADM.",
+   "fonte": "Precedence diagramming method: relações FS, SS, FF e SF"
+  },
+  {
+   "id": "ce03-q18",
+   "sub": "histograma e nivelamento de recursos",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Numa obra de 6 dias, a atividade X ocupa os dias 1 a 4 com 6 operários, e a atividade Z, os dias 5 e 6 com 2 operários; ambas são críticas. A atividade Y dura 2 dias, usa 4 operários e pode ser feita em quaisquer 2 dias seguidos da obra. Nivelando os recursos, o menor pico possível do histograma é de",
+   "alternativas": [
+    "4 operários.",
+    "6 operários.",
+    "8 operários.",
+    "10 operários.",
+    "12 operários."
+   ],
+   "correta": 1,
+   "explicacao": "O histograma de mão de obra mostra quantos operários há em cada dia; nivelar é usar a folga das atividades não críticas para tirar picos.<br>1. Sem nivelar (Y nas datas mais cedo, dias 1 e 2): dias 1 e 2 = 6 + 4 = 10; dias 3 e 4 = 6; dias 5 e 6 = 2. Pico de 10.<br>2. Teste Y nos dias 5 e 6: dias 1 a 4 = 6; dias 5 e 6 = 2 + 4 = 6. Pico de 6.<br>3. Qualquer posição de Y que toque os dias 1 a 4 soma 6 + 4 = 10. Logo, o menor pico é 6.<br>Conferência: o total é 6 × 4 + 2 × 2 + 4 × 2 = 36 operários-dia em 6 dias, média de 6. Nenhum pico pode ser menor que a média, e aqui ele a iguala (histograma plano).<br>Distratores: 10 é o pico sem nivelar; 12 soma as três equipes como se trabalhassem juntas; 4 é só a equipe de Y; 8 soma X e Z, que nunca trabalham no mesmo dia."
+  },
+  {
+   "id": "ce03-q19",
+   "sub": "curva ABC: finalidade",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "A fiscalização de uma obra de ampliação de escola municipal pediu à contratada a curva ABC dos insumos, para orientar a negociação e o controle das compras. Na faixa A dessa curva encontram-se, tipicamente,",
+   "alternativas": [
+    "os itens de maior quantidade física, independentemente do preço.",
+    "as atividades do caminho crítico, que não admitem folga.",
+    "poucos itens que concentram a maior parte do custo da obra.",
+    "muitos itens que, somados, representam pequena parte do custo.",
+    "os insumos de menor preço unitário, comprados em grande volume."
+   ],
+   "correta": 2,
+   "explicacao": "A curva ABC aplica o princípio de Pareto: ordenam-se os insumos (ou serviços) pelo custo total, do maior para o menor, e acumulam-se os percentuais. A faixa A reúne <b>poucos itens</b> (cerca de 20% deles) que somam a <b>maior parte do custo</b> (cerca de 80%). É neles que vale concentrar negociação de preço, cotações e controle de estoque, porque qualquer ganho ali pesa no total da obra.<br>Erros que levam aos distratores: descrever a faixa C (muitos itens, pequena parte do custo) no lugar da A; confundir a curva ABC com o caminho crítico do PERT-CPM, que trata de prazo e folgas, não de custo; ordenar pela quantidade física ou pelo preço unitário, quando o critério é o custo total (quantidade × preço). Os cortes exatos das faixas variam conforme o autor."
+  },
+  {
+   "id": "ce03-q20",
+   "sub": "curva ABC: faixas A/B/C",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para planejar as compras de uma unidade básica de saúde, a prefeitura levantou o custo total previsto de oito insumos, que somam R$ 1.000.000: blocos, R$ 60 mil; aço, R$ 250 mil; pregos, R$ 20 mil; concreto usinado, R$ 400 mil; tintas, R$ 40 mil; fôrmas, R$ 150 mil; ferragens, R$ 30 mil; argamassa, R$ 50 mil. Adotando faixa A até 80% do custo acumulado, B acima de 80% até 95% e C acima de 95%, os insumos da classe B são",
+   "alternativas": [
+    "blocos, argamassa e tintas.",
+    "fôrmas, blocos e argamassa.",
+    "ferragens e pregos.",
+    "blocos e argamassa, apenas.",
+    "tintas, ferragens e pregos."
+   ],
+   "correta": 0,
+   "explicacao": "1) Ordene do maior para o menor custo e acumule (em % de R$ 1.000.000): concreto 40% (acumulado 40%); aço 25% (65%); fôrmas 15% (80%); blocos 6% (86%); argamassa 5% (91%); tintas 4% (95%); ferragens 3% (98%); pregos 2% (100%).<br>2) Classe A, até 80%: concreto, aço e fôrmas.<br>3) Classe B, acima de 80% até 95%: blocos, argamassa e tintas.<br>4) Classe C, acima de 95%: ferragens e pregos.<br>Erros que levam aos distratores: cortar pelo número de itens (20% de 8 itens para A e 30% para B), o que joga fôrmas na classe B; excluir as tintas, cujo acumulado cai exatamente em 95%, que pertence a B pelo enunciado; responder a classe C; ou colocar tintas na C. Repare que a lista veio fora de ordem de propósito: sem ordenar, não há curva ABC."
+  },
+  {
+   "id": "ce03-q21",
+   "sub": "curva ABC: critério de ordenação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na curva ABC de insumos da reforma de um prédio público constam: cimento, 2.000 sacos a R$ 40; esquadrias de alumínio, 10 unidades a R$ 3.000; aço, 6.000 kg a R$ 10; porcelanato, 500 m² a R$ 100; areia, 100 m³ a R$ 150. O insumo que ocupa o topo da curva é",
+   "alternativas": [
+    "esquadrias de alumínio.",
+    "aço.",
+    "porcelanato.",
+    "cimento.",
+    "areia."
+   ],
+   "correta": 3,
+   "explicacao": "A curva ABC ordena os insumos pelo <b>custo total</b> (quantidade × preço unitário), do maior para o menor.<br>1) Cimento: 2.000 × 40 = R$ 80.000.<br>2) Aço: 6.000 × 10 = R$ 60.000.<br>3) Porcelanato: 500 × 100 = R$ 50.000.<br>4) Esquadrias: 10 × 3.000 = R$ 30.000.<br>5) Areia: 100 × 150 = R$ 15.000.<br>O topo é o cimento, com R$ 80 mil.<br>Erros que levam aos distratores: escolher pelo maior preço unitário (esquadrias, R$ 3.000 cada, mas só 10 unidades); escolher pela maior quantidade física (aço, 6.000 kg); ou confundir o porcelanato, de preço intermediário, com item de maior peso. A pegadinha é justamente o item caro e pouco usado: ele não está no topo da curva, porque o que importa para compras é quanto dinheiro o item consome no total."
+  },
+  {
+   "id": "ce03-q22",
+   "sub": "método das flechas (ADM) e atividade fantasma",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em rede pelo método das flechas para a reforma de uma praça, as atividades ligam eventos: A, do evento 1 ao 2, 5 dias; B, do 1 ao 3, 2 dias; C, do 2 ao 4, 4 dias; D, do 3 ao 4, 6 dias; e uma atividade fantasma liga o evento 2 ao 3. O prazo mínimo da obra, em dias, é",
+   "alternativas": [
+    "9.",
+    "11.",
+    "17.",
+    "8.",
+    "12."
+   ],
+   "correta": 1,
+   "explicacao": "No método das flechas (ADM), cada atividade é uma seta entre eventos, e a <b>atividade fantasma</b> só transmite dependência: não consome tempo nem recurso (duração zero). Aqui ela diz que D (que sai do evento 3) também depende de A (que chega ao evento 2).<br>1) Caminho A-C (1-2-4): 5 + 4 = 9.<br>2) Caminho B-D (1-3-4): 2 + 6 = 8.<br>3) Caminho A-fantasma-D (1-2-3-4): 5 + 0 + 6 = 11.<br>4) Prazo = caminho mais longo = 11 dias.<br>Erros que levam aos distratores: ignorar a fantasma e ficar com 9 (A-C) ou 8 (B-D); somar todas as durações (5 + 2 + 4 + 6 = 17); atribuir 1 dia à fantasma (12). A fantasma é o detalhe que muda o caminho crítico nesta rede."
+  },
+  {
+   "id": "ce03-q23",
+   "sub": "método dos blocos (PDM): tipos de relação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No recapeamento de uma avenida, a fiscalização determinou que a pintura da sinalização pode começar antes, mas só pode terminar depois do término da aplicação do asfalto. Essa dependência e o método de rede que a representa diretamente são, respectivamente,",
+   "alternativas": [
+    "término-início; método das flechas (ADM).",
+    "início-início; método dos blocos (PDM).",
+    "término-término; método das flechas (ADM).",
+    "início-término; método dos blocos (PDM).",
+    "término-término; método dos blocos (PDM)."
+   ],
+   "correta": 4,
+   "explicacao": "A condição liga o <b>término</b> do asfalto ao <b>término</b> da sinalização: é uma relação <b>término-término</b>. O início da sinalização fica livre.<br>Qual método representa isso diretamente? O <b>método dos blocos</b> (PDM, diagrama de precedência), em que as atividades ficam nos nós e as setas indicam as quatro relações possíveis: término-início (a mais comum), início-início, término-término e início-término.<br>O <b>método das flechas</b> (ADM) só representa término-início; para outras relações seria preciso quebrar atividades e criar fantasmas.<br>Erros que levam aos distratores: tratar como término-início (a sinalização teria de esperar o asfalto acabar para começar, o que o enunciado não exige); confundir com início-início, que liga os inícios; inverter os papéis e chamar de início-término; ou atribuir a relação término-término ao método das flechas."
+  },
+  {
+   "id": "ce03-q24",
+   "sub": "folga total por tabela de precedência",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A tabela de precedência da construção de um vestiário municipal traz: A, 3 dias, sem predecessora; B, 5 dias, após A; C, 2 dias, após A; D, 4 dias, após C; E, 3 dias, após B e D. A folga total da atividade B, em dias, é",
+   "alternativas": [
+    "0.",
+    "7.",
+    "1.",
+    "11.",
+    "12."
+   ],
+   "correta": 2,
+   "explicacao": "1) Monte os caminhos: A-B-E = 3 + 5 + 3 = 11 dias; A-C-D-E = 3 + 2 + 4 + 3 = 12 dias.<br>2) Caminho crítico = o mais longo: A-C-D-E, prazo de 12 dias.<br>3) B só está no caminho A-B-E, de 11 dias. Folga total de B = 12 − 11 = 1 dia. Pela ida e volta: B começa cedo no dia 3 e, como E pode começar no dia 9 no mais tarde, B pode começar até o dia 9 − 5 = 4; folga = 4 − 3 = 1.<br>Erros que levam aos distratores: achar que B é crítica por ser a atividade mais longa (0); subtrair a duração de B do prazo (12 − 5 = 7); responder a duração do caminho de B (11) ou o prazo da obra (12). A pergunta não é o prazo: leia o comando até o fim."
+  },
+  {
+   "id": "ce03-q25",
+   "sub": "folga livre x folga total",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Na rede da construção de uma creche (precedência término-início), as durações em dias são: A = 4, inicial; B = 6 e C = 2, ambas após A; D = 3, após C; E = 5, após B; F = 2, após D; G = 3, após E e F. A folga livre e a folga total da atividade C valem, respectivamente,",
+   "alternativas": [
+    "0 e 4 dias.",
+    "4 e 4 dias.",
+    "4 e 0 dias.",
+    "0 e 0 dias.",
+    "2 e 4 dias."
+   ],
+   "correta": 0,
+   "explicacao": "1) Caminhos: A-B-E-G = 4 + 6 + 5 + 3 = 18; A-C-D-F-G = 4 + 2 + 3 + 2 + 3 = 14. Prazo = 18.<br>2) Ida: C começa no dia 4 e termina no 6; D começa no 6 e termina no 9; F vai de 9 a 11; G começa no maior término das predecessoras, max(15; 11) = 15.<br>3) Volta: G pode começar até 15; F termina até 15, começa até 13; D termina até 13, começa até 10; C termina até 10, começa até 8.<br>4) Folga total de C = 8 − 4 = 4 dias (o caminho tem 18 − 14 = 4 de folga).<br>5) Folga livre de C = início cedo da sucessora D − término cedo de C = 6 − 6 = 0.<br>A folga de 4 dias é <b>compartilhada</b> pelo ramo C-D-F e só aparece como folga livre em F (15 − 11 = 4). Se C atrasar, empurra D, embora não atrase a obra. Erros: tomar a folga livre igual à total (4 e 4), inverter a ordem pedida (4 e 0) achar C crítica (0 e 0) ou tomar a duração de C como folga livre (2 e 4)."
+  },
+  {
+   "id": "ce03-q26",
+   "sub": "datas mais tarde (cálculo de volta)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No cálculo de volta da rede de uma obra de drenagem urbana, a atividade X, de 3 dias, tem duas sucessoras, cujos inícios mais tarde são os dias 10 e 14. O início mais tarde de X é o dia",
+   "alternativas": [
+    "11.",
+    "10.",
+    "13.",
+    "7.",
+    "9."
+   ],
+   "correta": 3,
+   "explicacao": "Na volta (datas mais tarde), parte-se do fim da obra para trás.<br>1) Término mais tarde de X = <b>menor</b> início mais tarde entre as sucessoras = min(10; 14) = dia 10. Se X terminasse depois do dia 10, a sucessora que precisa começar no dia 10 atrasaria a obra.<br>2) Início mais tarde de X = término mais tarde − duração = 10 − 3 = dia 7.<br>Erros que levam aos distratores: usar o maior valor, que é a regra da ida (14 − 3 = 11); parar no término mais tarde e não descontar a duração (10); somar a duração em vez de subtrair (10 + 3 = 13); tirar a média das sucessoras (12 − 3 = 9).<br>Mnemônico: na ida, o <b>maior</b> término das predecessoras; na volta, o <b>menor</b> início das sucessoras."
+  },
+  {
+   "id": "ce03-q27",
+   "sub": "PERT: tempo esperado",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No cronograma de uma ponte em área rural, a concretagem do tabuleiro foi estimada pelo PERT: duração otimista de 3 dias, mais provável de 6 dias e pessimista de 15 dias. O tempo esperado dessa atividade é de",
+   "alternativas": [
+    "8 dias.",
+    "7 dias.",
+    "6 dias.",
+    "9 dias.",
+    "2 dias."
+   ],
+   "correta": 1,
+   "explicacao": "O PERT probabilístico usa a média ponderada da distribuição beta, com peso 4 para o valor mais provável:<br>te = (a + 4m + b) ÷ 6.<br>1) 4m = 4 × 6 = 24.<br>2) a + 4m + b = 3 + 24 + 15 = 42.<br>3) te = 42 ÷ 6 = 7 dias.<br>Erros que levam aos distratores: média simples dos três valores ((3 + 6 + 15) ÷ 3 = 8); adotar só o mais provável (6); média entre otimista e pessimista ((3 + 15) ÷ 2 = 9); confundir com o desvio-padrão ((15 − 3) ÷ 6 = 2). Note que o tempo esperado ficou acima do mais provável porque a estimativa pessimista está bem mais distante dele do que a otimista."
+  },
+  {
+   "id": "ce03-q28",
+   "sub": "PERT: variância do caminho",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "O caminho crítico da drenagem de um loteamento popular tem três atividades estimadas pelo PERT (otimista, mais provável e pessimista, em dias): A (2, 5, 14); B (3, 6, 9); C (1, 4, 13). Considerando as atividades independentes, o tempo esperado e o desvio-padrão da duração desse caminho são, respectivamente,",
+   "alternativas": [
+    "17 e 5 dias.",
+    "17 e 9 dias.",
+    "15 e 3 dias.",
+    "19 e 3 dias.",
+    "17 e 3 dias."
+   ],
+   "correta": 4,
+   "explicacao": "1) Tempos esperados, te = (a + 4m + b) ÷ 6: A = (2 + 20 + 14) ÷ 6 = 6; B = (3 + 24 + 9) ÷ 6 = 6; C = (1 + 16 + 13) ÷ 6 = 5. Caminho = 6 + 6 + 5 = 17 dias.<br>2) Desvios, (b − a) ÷ 6: A = 12 ÷ 6 = 2; B = 6 ÷ 6 = 1; C = 12 ÷ 6 = 2.<br>3) Variâncias (desvio ao quadrado): 4, 1 e 4. Variância do caminho = soma = 9.<br>4) Desvio-padrão do caminho = √9 = 3 dias.<br>Erros que levam aos distratores: somar os desvios-padrão (2 + 1 + 2 = 5), o que é errado, pois só as variâncias se somam; responder a variância (9) como desvio; somar os valores mais prováveis (5 + 6 + 4 = 15); usar a média simples de cada atividade (7 + 6 + 6 = 19)."
+  },
+  {
+   "id": "ce03-q29",
+   "sub": "aceleração (crashing): custo por dia",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para antecipar a entrega de um ginásio municipal, avalia-se acelerar uma atividade. X e Y são críticas; Z tem 6 dias de folga. X: 10 dias por R$ 20 mil, ou 9 dias por R$ 25 mil. Y: 9 dias por R$ 15 mil, ou 6 dias por R$ 21 mil. Z: 5 dias por R$ 5 mil, ou 4 dias por R$ 6 mil. Para reduzir o prazo ao menor custo por dia ganho, deve-se acelerar primeiro",
+   "alternativas": [
+    "Z, que tem o menor custo por dia ganho da rede.",
+    "X, que tem o menor acréscimo de custo total.",
+    "Y, que tem o menor custo por dia entre as críticas.",
+    "X, que é a atividade crítica de maior duração normal.",
+    "X, que tem o menor custo por dia entre as críticas."
+   ],
+   "correta": 2,
+   "explicacao": "Custo de aceleração por dia = (custo acelerado − custo normal) ÷ (duração normal − duração acelerada).<br>1) X: (25 − 20) ÷ (10 − 9) = R$ 5 mil por dia.<br>2) Y: (21 − 15) ÷ (9 − 6) = R$ 2 mil por dia.<br>3) Z: (6 − 5) ÷ (5 − 4) = R$ 1 mil por dia.<br>4) Só encurtar atividade <b>crítica</b> reduz o prazo; Z tem folga, então acelerá-la gasta dinheiro sem ganhar nenhum dia. Entre as críticas, a mais barata por dia é Y.<br>Erros que levam aos distratores: escolher Z pelo menor custo por dia, sem notar a folga; escolher X pelo menor acréscimo total (R$ 5 mil contra R$ 6 mil de Y), comparando valores que compram quantidades diferentes de dias; escolher pela maior duração; ou achar que X é a crítica mais barata por dia sem fazer a conta (R$ 5 mil contra R$ 2 mil de Y). Depois de cada redução, recalcule os caminhos: outro caminho pode virar crítico."
+  },
+  {
+   "id": "ce03-q30",
+   "sub": "aceleração: novo caminho crítico",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Uma obra de contenção de encosta tem a rede: A = 4 dias, inicial; B = 10 e C = 4, ambas após A; D = 5, após C; E = 6, após B e D. Para ganhar prazo, a prefeitura aprovou reduzir B de 10 para 6 dias. Com essa mudança, o prazo mínimo da obra passa a ser de",
+   "alternativas": [
+    "19 dias.",
+    "16 dias.",
+    "20 dias.",
+    "25 dias.",
+    "15 dias."
+   ],
+   "correta": 0,
+   "explicacao": "1) Antes da mudança: A-B-E = 4 + 10 + 6 = 20; A-C-D-E = 4 + 4 + 5 + 6 = 19. Prazo de 20 dias, crítico A-B-E.<br>2) Com B = 6: A-B-E = 4 + 6 + 6 = 16; A-C-D-E continua 19.<br>3) Novo prazo = caminho mais longo = 19 dias. O caminho crítico passou a ser A-C-D-E.<br>Dos 4 dias cortados em B, só 1 virou ganho de prazo; os outros 3 viraram folga de B. É o efeito clássico da aceleração: ao encurtar o caminho crítico, outro caminho pode se tornar crítico.<br>Erros que levam aos distratores: descontar os 4 dias direto do prazo (20 − 4 = 16); achar que nada muda (20); somar todas as durações já reduzidas (4 + 6 + 4 + 5 + 6 = 25); descontar 4 dias também do novo caminho crítico (15)."
+  },
+  {
+   "id": "ce03-q31",
+   "sub": "histograma e nivelamento de recursos",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "O histograma de mão de obra de uma creche municipal mostra pico de 40 operários no mês 3 e apenas 10 no mês 5. Para suavizar essa variação sem alterar o prazo final, a medida adequada é",
+   "alternativas": [
+    "antecipar atividades críticas para o mês 3, usando a folga delas.",
+    "acelerar o caminho crítico, contratando mais equipes no mês 3.",
+    "reordenar a curva ABC, priorizando a compra dos insumos A.",
+    "deslocar atividades não críticas dentro de suas folgas.",
+    "estender as atividades críticas até o mês 5, reduzindo equipes."
+   ],
+   "correta": 3,
+   "explicacao": "O histograma de mão de obra mostra, em barras, quantos operários cada período exige. Picos e vales fortes encarecem a obra (contratar e dispensar gente, alojamento ocioso). O <b>nivelamento de recursos</b> suaviza o histograma deslocando atividades <b>não críticas</b> dentro de suas <b>folgas</b>: tira-se serviço do pico (mês 3) e leva-se para o vale (mês 5) sem mexer no caminho crítico, logo sem mudar o prazo.<br>Erros que levam aos distratores: atividades críticas têm folga zero, então não há folga delas para usar; estender atividades críticas atrasa a obra; acelerar o caminho crítico com mais equipes aumenta o pico em vez de reduzi-lo; e a curva ABC trata de custo de insumos, não de distribuição de mão de obra no tempo."
+  },
+  {
+   "id": "ce03-q32",
+   "sub": "linha de balanço",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Num conjunto de 40 casas populares, a linha de balanço tem o tempo no eixo horizontal e o número de casas concluídas no eixo vertical. A linha do reboco é mais íngreme que a da alvenaria, que a precede, e as duas se aproximam. Isso indica que",
+   "alternativas": [
+    "o reboco está mais lento e vai se afastar da alvenaria.",
+    "o reboco está mais rápido e vai alcançar a alvenaria.",
+    "as duas equipes trabalham no mesmo ritmo de produção.",
+    "a alvenaria está mais rápida e alcançará o reboco.",
+    "o reboco ganhou folga livre em relação à alvenaria."
+   ],
+   "correta": 1,
+   "explicacao": "A linha de balanço é usada em obras repetitivas (casas, andares, trechos de rede). Cada serviço vira uma linha oblíqua; com o tempo no eixo horizontal e as unidades no vertical, a <b>inclinação é o ritmo de produção</b> (casas por semana).<br>1) Reboco mais inclinado = mais casas por semana = equipe mais rápida.<br>2) Como o reboco vem depois da alvenaria e anda mais rápido, a distância entre as linhas diminui: o reboco vai alcançar a alvenaria e ficar sem frente de trabalho. O planejador deve igualar os ritmos (reduzir a equipe do reboco ou reforçar a alvenaria) ou começar o reboco mais tarde.<br>Erros que levam aos distratores: ler maior inclinação como lentidão; achar que linhas que se aproximam têm o mesmo ritmo (linhas paralelas é que indicam ritmos iguais); inverter quem alcança quem; ou trazer o conceito de folga livre, que é da rede PERT-CPM."
+  },
+  {
+   "id": "ce03-q33",
+   "sub": "valor agregado: IDC",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na medição de uma escola municipal, o valor planejado até a data é R$ 500 mil, o valor agregado (serviço executado a preço de orçamento) é R$ 400 mil e o custo real é R$ 500 mil. Sobre o índice de desempenho de custo (IDC), é correto afirmar que vale",
+   "alternativas": [
+    "1,25, indicando custo abaixo do orçado.",
+    "1,0, indicando custo dentro do previsto.",
+    "0,8, indicando obra adiantada no prazo.",
+    "0,8, indicando custo abaixo do orçado.",
+    "0,8, indicando custo acima do orçado."
+   ],
+   "correta": 4,
+   "explicacao": "1) IDC = valor agregado ÷ custo real = 400 ÷ 500 = 0,8.<br>2) IDC menor que 1: para cada R$ 1,00 gasto, a obra entregou só R$ 0,80 de serviço a preço de orçamento. O custo está <b>acima</b> do orçado para o que foi feito.<br>Repare que o custo real (500) é igual ao valor planejado (500): quem compara só gasto com planejado conclui, erradamente, que está tudo em ordem (IDC = 1,0). A comparação certa é com o valor agregado.<br>Erros que levam aos distratores: inverter a razão (500 ÷ 400 = 1,25); usar custo real ÷ valor planejado (1,0); acertar o número mas ler o sinal ao contrário (abaixo do orçado); ou misturar com prazo, que é medido pelo IDP = VA ÷ VP = 400 ÷ 500 = 0,8, indicando atraso, e não adiantamento.",
+   "fonte": "PMBOK 6, análise do valor agregado (IDC = VA ÷ CR; IDP = VA ÷ VP)"
+  },
+  {
+   "id": "ce03-q34",
+   "sub": "valor agregado: IDP e IDC",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma obra de pavimentação foi orçada em R$ 1.200.000. Até o mês 4, o cronograma previa 50% de avanço físico; a medição apurou 40% executados, e o custo real até então foi de R$ 400.000. Considerando valor agregado = percentual executado × orçamento, o IDP e o IDC são, respectivamente,",
+   "alternativas": [
+    "1,25 e 0,83.",
+    "1,2 e 0,8.",
+    "0,8 e 1,2.",
+    "0,8 e 0,67.",
+    "0,4 e 1,2."
+   ],
+   "correta": 2,
+   "explicacao": "1) Valor planejado (VP) = 50% × 1.200.000 = R$ 600.000.<br>2) Valor agregado (VA) = 40% × 1.200.000 = R$ 480.000.<br>3) Custo real (CR) = R$ 400.000.<br>4) IDP = VA ÷ VP = 480 ÷ 600 = 0,8: a obra está atrasada (executou 80% do que deveria).<br>5) IDC = VA ÷ CR = 480 ÷ 400 = 1,2: a obra está gastando menos que o orçado para o que executou.<br>Leitura: atrasada, mas econômica até aqui.<br>Erros que levam aos distratores: inverter as duas razões (VP ÷ VA = 1,25 e CR ÷ VA ≈ 0,83); trocar a ordem pedida (1,2 e 0,8); calcular o IDC como CR ÷ VP (400 ÷ 600 ≈ 0,67); dividir o VA pelo orçamento total em vez do VP (480 ÷ 1.200 = 0,4).",
+   "fonte": "PMBOK 6, análise do valor agregado (IDP = VA ÷ VP; IDC = VA ÷ CR)"
+  },
+  {
+   "id": "ce03-q35",
+   "sub": "cronograma físico-financeiro: medição do mês",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "O cronograma físico-financeiro de uma obra pública de R$ 800.000 prevê: fundações (peso 25%): 60% no mês 1 e 40% no mês 2; estrutura (peso 40%): 25% no mês 2, 50% no mês 3 e 25% no mês 4; alvenaria (peso 20%): 50% no mês 3 e 50% no mês 4; cobertura (peso 15%): 100% no mês 4. O valor a medir referente apenas ao mês 3 é de",
+   "alternativas": [
+    "R$ 240.000.",
+    "R$ 520.000.",
+    "R$ 160.000.",
+    "R$ 400.000.",
+    "R$ 280.000."
+   ],
+   "correta": 0,
+   "explicacao": "% da obra no mês = soma de (% do serviço executado no mês × peso do serviço).<br>1) No mês 3 trabalham só estrutura e alvenaria.<br>2) Estrutura: 50% × 40% = 20% da obra.<br>3) Alvenaria: 50% × 20% = 10% da obra.<br>4) Mês 3 = 20% + 10% = 30% da obra = 0,30 × 800.000 = R$ 240.000.<br>Conferência do acumulado: mês 1 = 60% × 25% = 15%; mês 2 = 40% × 25% + 25% × 40% = 20%; até o mês 3 = 15 + 20 + 30 = 65% = R$ 520.000.<br>Erros que levam aos distratores: responder o acumulado até o mês 3 (520 mil) quando o comando pede só o mês; esquecer a alvenaria (160 mil); usar os 50% do serviço como se fossem 50% da obra (400 mil); responder o acumulado até o mês 2 (35% = 280 mil). Aqui a pegadinha é a inversa da usual: o comando diz \"apenas\"."
+  },
+  {
+   "id": "ce03-q36",
+   "sub": "curva S",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Ao acompanhar a construção de um centro de saúde, o fiscal nota que a curva do avanço físico acumulado (tempo no eixo horizontal, percentual acumulado no vertical) tem a forma típica de S. Essa forma ocorre porque",
+   "alternativas": [
+    "a obra é medida em parcelas mensais iguais do início ao fim.",
+    "o avanço mensal cresce sempre, do primeiro ao último mês.",
+    "as atividades críticas se concentram no último mês da obra.",
+    "o ritmo é lento no início, máximo no meio e lento no fim.",
+    "os insumos da classe A são comprados todos no primeiro mês."
+   ],
+   "correta": 3,
+   "explicacao": "A curva S soma, mês a mês, o avanço físico (ou o desembolso) da obra. A inclinação da curva em cada trecho é o avanço daquele mês.<br>1) No início, a obra mobiliza canteiro e faz serviços preliminares e fundações: pouco avanço por mês, curva quase plana.<br>2) No meio, estrutura, alvenaria e instalações correm em paralelo: avanço mensal máximo, curva íngreme.<br>3) No fim, restam acabamentos, limpeza e entrega: o ritmo cai e a curva volta a achatar até 100%.<br>Erros que levam aos distratores: parcelas iguais gerariam uma reta, não um S; avanço mensal sempre crescente daria uma curva só côncava para cima, sem o achatamento final; caminho crítico e curva ABC não definem a forma da curva. No controle, a curva realizada abaixo da prevista indica atraso."
+  }
+ ]
+}

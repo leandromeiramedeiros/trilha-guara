@@ -1,0 +1,1105 @@
+{
+ "id": "ce20",
+ "materia": "ce",
+ "titulo": "Estradas e pavimentação",
+ "resumo": [
+  "<b>Concreto asfáltico (DNIT 031/2006-ES)</b>: agregado miúdo com equivalente de areia ≥ 55%; teor de ligante com tolerância de ± 0,3, uma extração a cada 700 m² de pista; CAP entre 107 °C e 177 °C; agregados 10 °C a 15 °C acima do ligante; não executar com chuva nem com temperatura ambiente de 10 °C ou menos.",
+  "<b>Aceitação do CBUQ (2006)</b>: grau de compactação de 97% a 101%; espessura ± 5% da de projeto, verificada a cada 20 m; em cada estaca, réguas de 3,00 m (transversal) e 1,20 m (longitudinal) com folga máxima de 0,5 cm. A DNIT 031/2024-ES revisou os critérios de aceitação; as provas analisadas cobraram os de 2006.",
+  "<b>Camadas de solo e brita</b> (reforço, base granular, solo-cimento, base com agregado siderúrgico): espessura compactada entre 10 cm e 20 cm; acima de 20 cm, subdividir, com mínimo de 10 cm por camada. Reforço: umidade e densidade a cada 100 m, umidade ± 2% da ótima. Base de solo-cimento: umidade antes da compactação a cada 40 m.",
+  "<b>Camadas</b>: subleito (fundação) → regularização (ajuste, não é camada) → reforço (melhor que o subleito) → sub-base (complementa a base) → base (resiste e distribui os esforços) → revestimento (recebe o rolamento, impermeável, resiste ao desgaste).",
+  "<b>Tipos</b>: flexível (todas as camadas deformam e dividem a carga), semirrígido (base cimentada sob asfalto), rígido (placa de concreto absorve quase toda a tensão). <b>Pavimento urbano de concreto armado</b>: placa mínima de 12 cm com armadura dupla e de 15 cm com armadura simples ou fibras. <b>Reperfilamento</b>: camada de nivelamento (CBUQ) aplicada antes do novo revestimento no recapeamento.",
+  "<b>CBR (ISC)</b>: compactar, imergir medindo a expansão, penetrar com pistão. Mínimos: subleito CBR ≥ 2% e expansão ≤ 2%; reforço CBR maior que o do subleito e expansão ≤ 1%; sub-base CBR ≥ 20%, IG = 0, expansão ≤ 1%; base CBR ≥ 80% (60% se N ≤ 5 × 10<sup>6</sup>), expansão ≤ 0,5%, LL ≤ 25%, IP ≤ 6%.",
+  "<b>Método do DNER</b>: N = repetições do eixo-padrão de 8,2 t; K = 2,00 para concreto betuminoso e 1,00 para granular; R·K<sub>R</sub> + B·K<sub>B</sub> ≥ H<sub>20</sub>. Revestimento mínimo: tratamento superficial (N ≤ 10<sup>6</sup>), 5,0 cm, 7,5 cm, 10,0 cm e 12,5 cm (N > 5 × 10<sup>7</sup>).",
+  "<b>Curva horizontal</b>: v² = g·R·(e + f), com v em m/s (km/h ÷ 3,6). T = R·tg(AC/2); D = π·R·AC/180°. Estaca = 20 m. Fluxo: veículos/h = 3.600 ÷ intervalo em segundos.",
+  "<b>Ligantes</b>: CAP por penetração (30/45, 50/70, 85/100); diluídos CR e CM; emulsões RR, RM, RL. Imprimação na base granular (CM-30 ou EAI); pintura de ligação com RR-1C diluída 1:1 (0,3 a 0,4 l/m² residual); pintura obrigatória se passar de 7 dias da imprimação.",
+  "<b>CTB (Lei 9.503/1997)</b>: vias urbanas de trânsito rápido (80 km/h), arterial (60), coletora (40) e local (30); vias rurais: rodovia (pavimentada) e estrada (não pavimentada)."
+ ],
+ "normas": [
+  "DNIT 031/2006-ES – Pavimentos flexíveis – Concreto asfáltico (revogada pela DNIT 031/2024-ES, mas é a cobrada nas provas analisadas)",
+  "DNIT 031/2024-ES – Pavimentação – Concreto asfáltico – Especificação de serviço (vigente)",
+  "DNIT 138/2010-ES – Reforço do subleito",
+  "DNIT 141-ES – Base estabilizada granulometricamente",
+  "DNIT 143-ES – Base de solo-cimento",
+  "Especificação do DNIT de base estabilizada granulometricamente com agregado siderúrgico (Açobrita)",
+  "DNIT 144/2014-ES – Imprimação com ligante asfáltico; DNIT 145/2012-ES – Pintura de ligação",
+  "DNIT IPR-719 – Manual de Pavimentação (3ª ed., 2006)",
+  "Lei 9.503/1997 – Código de Trânsito Brasileiro, arts. 60 e 61 e Anexo I"
+ ],
+ "licoes": [
+  {
+   "id": "ce20-l1",
+   "titulo": "Controle de execução: os números do DNIT que mais caem",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Nove de 15 questões foram \"letra de especificação\"",
+     "html": "<p>Na VUNESP, Estradas quase não cobra teoria: cobra <b>o número da especificação de serviço do DNIT</b>. \"Na execução do concreto asfáltico, o teor de ligante é verificado a cada quantos metros quadrados?\"</p><table><thead><tr><th>Molde</th><th>Vezes</th></tr></thead><tbody><tr><td>Controle de execução (frequência, espessura, tolerância)</td><td><b>9</b></td></tr><tr><td>Conceito (camada, ensaio CBR)</td><td>3</td></tr><tr><td>Conta curta (curva, tráfego)</td><td>3</td></tr></tbody></table><div class=\"callout\">Esta aula é a lista de números. Ouça duas vezes.</div>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Concreto asfáltico (CBUQ): a ficha da DNIT 031/2006-ES",
+     "html": "<table><tbody><tr><td>Agregado miúdo</td><td>equivalente de areia <b>≥ 55%</b></td></tr><tr><td>Teor de ligante</td><td>tolerância <b>± 0,3</b>; uma extração a cada <b>700 m²</b> de pista</td></tr><tr><td>Temperatura do CAP</td><td>entre <b>107 °C</b> e <b>177 °C</b></td></tr><tr><td>Agregados</td><td><b>10 °C a 15 °C</b> acima do ligante, sem passar de 177 °C</td></tr><tr><td>Grau de compactação</td><td><b>97% a 101%</b></td></tr><tr><td>Espessura</td><td><b>± 5%</b> da de projeto, verificada a cada <b>20 m</b></td></tr><tr><td>Não executar</td><td>em dia de chuva ou com temperatura ambiente de <b>10 °C ou menos</b></td></tr></tbody></table><p>Fonte: itens 4, 5.1.2.2, 5.4.2, 5.4.3, 7.2 e 7.3.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Na execução de concreto asfáltico (DNIT 031/2006-ES), a determinação do teor de ligante por extração deve ser feita, no mínimo, a cada:",
+     "alternativas": [
+      "100 m de pista",
+      "700 m² de pista",
+      "4.000 m² de pista",
+      "jornada de 8 horas, só na usina"
+     ],
+     "correta": 1,
+     "explicacao": "Item 7.2.1: uma determinação, no mínimo, a cada 700 m² de pista, com tolerância de ± 0,3 no teor de ligante. \"100 m de pista\" é a frequência de umidade e massa específica do reforço do subleito. A jornada de 8 horas vale para ensaios de agregado e Marshall."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Acabamento: as duas réguas",
+     "html": "<svg viewBox=\"0 0 320 170\"><rect x=\"20\" y=\"20\" width=\"280\" height=\"110\" fill=\"none\" stroke=\"currentColor\"/><line x1=\"20\" y1=\"75\" x2=\"300\" y2=\"75\" stroke=\"currentColor\" stroke-dasharray=\"8 6\"/><text x=\"250\" y=\"70\" font-size=\"12\" fill=\"currentColor\">eixo</text><line x1=\"100\" y1=\"25\" x2=\"100\" y2=\"125\" stroke=\"currentColor\" stroke-width=\"4\"/><text x=\"106\" y=\"45\" font-size=\"12\" fill=\"currentColor\">régua de 3,00 m</text><text x=\"106\" y=\"59\" font-size=\"12\" fill=\"currentColor\">(transversal)</text><line x1=\"160\" y1=\"100\" x2=\"240\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"4\"/><text x=\"160\" y=\"118\" font-size=\"12\" fill=\"currentColor\">régua de 1,20 m (paralela ao eixo)</text><text x=\"160\" y=\"152\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">em cada estaca: folga máxima de 0,5 cm</text></svg><p>Em <b>cada estaca</b> (a cada 20 m), duas réguas: uma de <b>3,00 m</b> em ângulo reto com o eixo e outra de <b>1,20 m</b> paralela a ele. A folga entre a régua e o asfalto não pode passar de <b>0,5 cm</b> (5 mm) em nenhuma das duas (DNIT 031/2006-ES, item 7.3).</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Pela DNIT 031/2006-ES, a variação máxima da superfície do concreto asfáltico, verificada com a régua de 3,00 m, é de:",
+     "alternativas": [
+      "0,5 cm",
+      "1,0 cm",
+      "1,5 cm",
+      "2,0 cm"
+     ],
+     "correta": 0,
+     "explicacao": "Item 7.3: a variação entre dois pontos de contato não deve exceder 0,5 cm (5 mm), com qualquer das réguas (3,00 m e 1,20 m). 0,5 cm é o mesmo que 5 mm. Não confunda com o desvio de alinhamento do eixo e dos bordos, que admite ± 5 cm (item 7.3, alínea b)."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Camadas de solo e brita: a regra 10 a 20",
+     "html": "<div class=\"formula\">camada compactada: 10 cm ≤ e ≤ 20 cm</div><p>Mais de 20 cm? Divida em camadas parciais, cada uma com <b>no mínimo 10 cm</b> depois de compactada. Vale para:</p><ul><li>reforço do subleito (DNIT 138/2010-ES, item 5.3);</li><li>base granular (DNIT 141-ES);</li><li>base de solo-cimento (DNIT 143-ES);</li><li>base com agregado siderúrgico (especificação do DNIT).</li></ul><p>Reforço do subleito: umidade e massa específica <b>a cada 100 m</b> de pista, por camada; umidade em <b>± 2%</b> da ótima (DNIT 138/2010-ES, item 7.2).</p><p>Base de solo-cimento: umidade determinada imediatamente antes da compactação <b>a cada 40 m</b>. Não generalize os 100 m para todas as camadas.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma base de solo-cimento terá 30 cm de espessura final. Segundo a especificação do DNIT, a execução correta é:",
+     "alternativas": [
+      "uma única camada de 30 cm",
+      "duas camadas, de 22 cm e 8 cm",
+      "três camadas de 10 cm ou duas de 15 cm, ambas aceitas",
+      "cinco camadas de 6 cm"
+     ],
+     "correta": 2,
+     "explicacao": "Acima de 20 cm, a camada é subdividida, e cada parcial deve ter entre 10 cm e 20 cm compactada. Duas de 15 cm ou três de 10 cm atendem. Uma de 30 cm passa do máximo; a divisão em 22 cm e 8 cm fura os dois limites; camadas de 6 cm ficam abaixo do mínimo de 10 cm."
+    },
+    {
+     "t": "dica",
+     "titulo": "Olho na banca: edição antiga x nova",
+     "html": "<ul><li>A DNIT 031/2006-ES foi substituída pela <b>DNIT 031/2024-ES</b>, que revisou os critérios de aceitação. As provas analisadas cobraram os números de 2006: decore esses e leia a edição citada no enunciado.</li><li>Solo-cimento: grau de compactação <b>≥ 100%</b> e resistência à compressão aos 7 dias <b>≥ 2,1 MPa</b> (especificação do DNIT de base de solo-cimento). Umidade: a cada 40 m.</li><li>Pegadinha: \"camada mínima de 15 cm\". O mínimo após compactação é 10 cm.</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "ce20-l2",
+   "titulo": "Camadas do pavimento, CBR e o método do DNER",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Qual camada \"resiste e distribui os esforços do tráfego\"?",
+     "html": "<p>A VUNESP dá a definição e pede o nome. Quem responde \"revestimento\" erra: é a <b>base</b>.</p><svg viewBox=\"0 0 320 200\"><rect x=\"40\" y=\"10\" width=\"200\" height=\"22\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\"/><rect x=\"40\" y=\"32\" width=\"200\" height=\"34\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"40\" y=\"66\" width=\"200\" height=\"34\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"5 3\"/><rect x=\"40\" y=\"100\" width=\"200\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"2 3\"/><rect x=\"40\" y=\"130\" width=\"200\" height=\"12\" fill=\"none\" stroke=\"currentColor\"/><line x1=\"40\" y1=\"142\" x2=\"240\" y2=\"142\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"140\" y=\"25\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Revestimento</text><text x=\"140\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Base</text><text x=\"140\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Sub-base</text><text x=\"140\" y=\"120\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Reforço do subleito</text><text x=\"140\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Subleito (terreno de fundação)</text><text x=\"246\" y=\"25\" font-size=\"12\" fill=\"currentColor\">rolamento</text><text x=\"246\" y=\"54\" font-size=\"12\" fill=\"currentColor\">resiste e</text><text x=\"246\" y=\"68\" font-size=\"12\" fill=\"currentColor\">distribui</text><text x=\"246\" y=\"88\" font-size=\"12\" fill=\"currentColor\">complementa</text><text x=\"246\" y=\"120\" font-size=\"12\" fill=\"currentColor\">melhor que</text><text x=\"246\" y=\"134\" font-size=\"12\" fill=\"currentColor\">o subleito</text><text x=\"140\" y=\"185\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">regularização: ajuste do leito, não é camada</text></svg><p>Revestimento: recebe o rolamento, impermeabiliza e resiste ao desgaste. Sub-base: complementa a base. Reforço: melhor que o subleito, pior que a camada de cima (Manual de Pavimentação DNIT, IPR-719).</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Flexível, semirrígido e rígido",
+     "html": "<svg viewBox=\"0 0 320 170\"><line x1=\"80\" y1=\"8\" x2=\"80\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"2.5\"/><polygon points=\"74,24 86,24 80,34\" fill=\"currentColor\"/><rect x=\"10\" y=\"34\" width=\"140\" height=\"12\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\"/><rect x=\"10\" y=\"46\" width=\"140\" height=\"70\" fill=\"none\" stroke=\"currentColor\"/><path d=\"M74 46 L40 116 M86 46 L120 116\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"80\" y=\"134\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Flexível</text><text x=\"80\" y=\"150\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">carga em área pequena</text><text x=\"80\" y=\"164\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">camadas dividem o esforço</text><line x1=\"240\" y1=\"8\" x2=\"240\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"2.5\"/><polygon points=\"234,24 246,24 240,34\" fill=\"currentColor\"/><rect x=\"170\" y=\"34\" width=\"140\" height=\"22\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\"/><rect x=\"170\" y=\"56\" width=\"140\" height=\"60\" fill=\"none\" stroke=\"currentColor\"/><path d=\"M234 56 L176 116 M246 56 L304 116\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"240\" y=\"134\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Rígido</text><text x=\"240\" y=\"150\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">placa de concreto</text><text x=\"240\" y=\"164\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">espalha a carga numa área grande</text></svg><ul><li><b>Flexível</b>: todas as camadas deformam; a carga se divide entre elas. Ex.: base de brita com revestimento asfáltico.</li><li><b>Semirrígido</b>: base cimentada (solo-cimento, BGTC) sob revestimento asfáltico.</li><li><b>Rígido</b>: placa de concreto absorve quase toda a tensão.</li></ul>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um pavimento com base de solo-cimento e revestimento de concreto asfáltico é classificado como:",
+     "alternativas": [
+      "flexível",
+      "semirrígido",
+      "rígido",
+      "intertravado"
+     ],
+     "correta": 1,
+     "explicacao": "Semirrígido é o que tem base cimentada (solo-cimento, brita graduada tratada com cimento) sob revestimento asfáltico. Flexível teria base granular; rígido teria placa de concreto de cimento Portland como revestimento."
+    },
+    {
+     "t": "conceito",
+     "titulo": "CBR (ISC): o ensaio e o mínimo de cada camada",
+     "html": "<p>Etapas do ensaio: <b>compactar</b> o solo na umidade ótima → <b>imergir</b> medindo a <b>expansão</b> → <b>penetrar</b> com pistão e comparar com a brita-padrão.</p><table><thead><tr><th>Camada</th><th>CBR</th><th>Expansão</th></tr></thead><tbody><tr><td>Subleito</td><td>≥ 2%</td><td>≤ 2%</td></tr><tr><td>Reforço</td><td>&gt; subleito</td><td>≤ 1%</td></tr><tr><td>Sub-base</td><td>≥ 20% (IG = 0)</td><td>≤ 1%</td></tr><tr><td>Base</td><td>≥ 80%*</td><td>≤ 0,5%</td></tr></tbody></table><p>*≥ 60% se N ≤ 5 × 10<sup>6</sup>. Base: LL ≤ 25% e IP ≤ 6% (IPR-719; especificação do DNIT de base granular).</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Pelo Manual de Pavimentação do DNIT, o material de sub-base deve ter, no mínimo:",
+     "alternativas": [
+      "CBR ≥ 2% e expansão ≤ 2%",
+      "CBR ≥ 20%, IG = 0 e expansão ≤ 1%",
+      "CBR ≥ 60% e expansão ≤ 0,5%",
+      "CBR ≥ 80% e expansão ≤ 0,5%"
+     ],
+     "correta": 1,
+     "explicacao": "Sub-base: CBR ≥ 20%, índice de grupo zero e expansão ≤ 1%. A opção com 2% e 2% é o subleito; 80% e 0,5% é a base; 60% é a base admitida quando N ≤ 5 × 10⁶."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Método do DNER em uma linha",
+     "html": "<p>O gráfico dá a espessura total em \"material granular\" (K = 1). Cada material vale K vezes a brita:</p><table><tbody><tr><td>Concreto betuminoso</td><td><b>K = 2,00</b></td></tr><tr><td>Camada granular</td><td>K = 1,00</td></tr></tbody></table><div class=\"formula\">R·K<sub>R</sub> + B·K<sub>B</sub> ≥ H<sub>20</sub></div><p>Revestimento mínimo por N (eixo-padrão de 8,2 t): N ≤ 10<sup>6</sup> → tratamento superficial; até 5 × 10<sup>6</sup> → 5,0 cm; até 10<sup>7</sup> → 7,5 cm; até 5 × 10<sup>7</sup> → 10,0 cm; acima → 12,5 cm (IPR-719).</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Espessura da base pelo DNER",
+     "enunciado": "O gráfico deu H<sub>20</sub> = 30 cm. O revestimento é concreto betuminoso de 5 cm (K = 2,00) e a base é granular (K = 1,00). Qual a espessura mínima da base?",
+     "passos": [
+      "<b>Revestimento em \"brita equivalente\"</b>: 5 cm × 2,00 = 10 cm. O asfalto vale o dobro da brita.",
+      "<b>Inequação</b>: 10 + B × 1,00 ≥ 30.",
+      "<b>Isole B</b>: B ≥ 30 − 10 = 20 cm."
+     ],
+     "resposta": "<b>B = 20 cm</b>. Conferência: 5 × 2 + 20 × 1 = 30 cm = H<sub>20</sub>. Como 20 cm é o máximo por camada, executa-se em uma camada de 20 cm ou em duas de 10 cm."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Pelo método do DNER, para N = 3 × 10<sup>6</sup>, a espessura mínima de revestimento betuminoso é:",
+     "alternativas": [
+      "tratamento superficial",
+      "5,0 cm",
+      "7,5 cm",
+      "10,0 cm"
+     ],
+     "correta": 1,
+     "explicacao": "N = 3 × 10⁶ está na faixa 10⁶ < N ≤ 5 × 10⁶: revestimento betuminoso de 5,0 cm. Tratamento superficial é para N ≤ 10⁶; 7,5 cm começa acima de 5 × 10⁶."
+    }
+   ]
+  },
+  {
+   "id": "ce20-l3",
+   "titulo": "Curva horizontal, estaqueamento e tráfego: as contas da prova",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Por que o carro não sai pela tangente?",
+     "html": "<svg viewBox=\"0 0 320 150\"><polygon points=\"40,110 280,70 280,110\" fill=\"none\" stroke=\"currentColor\"/><text x=\"200\" y=\"128\" font-size=\"12\" fill=\"currentColor\">pista inclinada: superelevação e</text><rect x=\"130\" y=\"62\" width=\"60\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"160\" y1=\"75\" x2=\"60\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"60,70 60,80 50,75\" fill=\"currentColor\"/><text x=\"30\" y=\"62\" font-size=\"12\" fill=\"currentColor\">força centrífuga</text><text x=\"160\" y=\"24\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">segura o carro: inclinação (e) + atrito (f)</text></svg><p>Na curva, a força centrífuga empurra o veículo para fora. Dois aliados seguram: a <b>superelevação</b> (pista inclinada para dentro) e o <b>atrito</b> pneu-pavimento.</p><div class=\"formula\">v² = g · R · (e + f)</div><p>v em m/s, g ≈ 10 m/s², R em metros, e e f em decimal (8% = 0,08).</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Raio mínimo da curva",
+     "enunciado": "Velocidade de projeto 72 km/h, superelevação 8% e atrito 0,12. Adote g = 10 m/s². Qual o raio mínimo?",
+     "passos": [
+      "<b>Converta</b>: 72 ÷ 3,6 = 20 m/s. A fórmula pede m/s.",
+      "<b>Some</b>: e + f = 0,08 + 0,12 = 0,20.",
+      "<b>Isole R</b>: R = v² ÷ [g × (e + f)].",
+      "<b>Calcule</b>: R = 400 ÷ (10 × 0,20) = 400 ÷ 2 = 200 m."
+     ],
+     "resposta": "<b>R = 200 m</b>. Conferência: 10 × 200 × 0,20 = 400 = 20². Erro clássico: usar 72 direto (dá 2.592 m)."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Sem superelevação (e = 0), com atrito 0,16, v = 20 m/s e g = 10 m/s², o raio mínimo da curva é:",
+     "alternativas": [
+      "125 m",
+      "200 m",
+      "250 m",
+      "400 m"
+     ],
+     "correta": 2,
+     "explicacao": "R = v² ÷ (g × f) = 400 ÷ (10 × 0,16) = 400 ÷ 1,6 = 250 m. Sem superelevação, só o atrito segura o veículo, e o raio cresce. 200 m sairia com e + f = 0,20."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Curva circular simples e estaca",
+     "html": "<svg viewBox=\"0 0 320 190\"><line x1=\"20\" y1=\"150\" x2=\"160\" y2=\"40\" stroke=\"currentColor\"/><line x1=\"160\" y1=\"40\" x2=\"300\" y2=\"150\" stroke=\"currentColor\"/><path d=\"M84 100 Q160 50 236 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"84\" cy=\"100\" r=\"3\" fill=\"currentColor\"/><circle cx=\"236\" cy=\"100\" r=\"3\" fill=\"currentColor\"/><circle cx=\"160\" cy=\"40\" r=\"3\" fill=\"currentColor\"/><text x=\"58\" y=\"96\" font-size=\"12\" fill=\"currentColor\">PC</text><text x=\"244\" y=\"96\" font-size=\"12\" fill=\"currentColor\">PT</text><text x=\"160\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">PI</text><text x=\"100\" y=\"62\" font-size=\"12\" fill=\"currentColor\">T</text><text x=\"212\" y=\"62\" font-size=\"12\" fill=\"currentColor\">T</text><text x=\"160\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">D (arco)</text><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"75\" stroke=\"currentColor\" stroke-dasharray=\"3 3\"/><text x=\"166\" y=\"62\" font-size=\"12\" fill=\"currentColor\">E</text><line x1=\"84\" y1=\"100\" x2=\"160\" y2=\"170\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><line x1=\"236\" y1=\"100\" x2=\"160\" y2=\"170\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"104\" y=\"145\" font-size=\"12\" fill=\"currentColor\">R</text><text x=\"206\" y=\"145\" font-size=\"12\" fill=\"currentColor\">R</text><text x=\"160\" y=\"186\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">centro: ângulo central AC</text></svg><ul><li><b>T</b> (tangente) = R · tg(AC/2)</li><li><b>D</b> (desenvolvimento) = π · R · AC / 180°</li><li><b>E</b> (afastamento) = distância do PI à curva</li></ul><p>Estaca = <b>20 m</b>. 157 m = 7 estacas + 17 m.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Curva circular com R = 100 m e ângulo central de 90°. A tangente externa T vale:",
+     "alternativas": [
+      "50 m",
+      "100 m",
+      "141 m",
+      "157 m"
+     ],
+     "correta": 1,
+     "explicacao": "T = R · tg(AC/2) = 100 · tg 45° = 100 × 1 = 100 m. O valor de 157 m é o desenvolvimento D = 3,14 × 100 × 90 / 180. 141 m seria a corda."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Tráfego e classificação das vias (CTB)",
+     "html": "<div class=\"formula\">veículos por hora = 3.600 ÷ intervalo (s)</div><p>Um veículo a cada 4 s → 900 veículos/h. VMD = volume médio diário.</p><table><thead><tr><th>Via urbana</th><th>Sem placa</th></tr></thead><tbody><tr><td>Trânsito rápido (sem interseção em nível)</td><td>80 km/h</td></tr><tr><td>Arterial (semáforo, liga regiões)</td><td>60 km/h</td></tr><tr><td>Coletora (distribui)</td><td>40 km/h</td></tr><tr><td>Local</td><td>30 km/h</td></tr></tbody></table><p>Lei 9.503/1997, arts. 60 e 61 e Anexo I.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Num posto de contagem, passa em média um veículo a cada 3 segundos. O fluxo horário é:",
+     "alternativas": [
+      "180 veículos/h",
+      "600 veículos/h",
+      "1.200 veículos/h",
+      "10.800 veículos/h"
+     ],
+     "correta": 2,
+     "explicacao": "Uma hora tem 3.600 s. 3.600 ÷ 3 = 1.200 veículos por hora. 10.800 vem de multiplicar em vez de dividir; 180 sai de dividir 3.600 por 20."
+    },
+    {
+     "t": "dica",
+     "titulo": "Olho na banca: as armadilhas das contas",
+     "html": "<ul><li>Velocidade em km/h? <b>Divida por 3,6</b> antes de elevar ao quadrado. 36 km/h = 10 m/s; 72 = 20; 108 = 30.</li><li>Superelevação em % vira decimal: 10% = 0,10.</li><li>Com V em km/h, a fórmula vira R = V² ÷ [127 (e + f)]. O 127 é 3,6² × 9,8.</li><li>Via de trânsito rápido não tem interseção em nível nem acesso direto aos lotes; arterial tem semáforo.</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "ce20-l4",
+   "titulo": "Ligantes, revestimentos, defeitos e pavimento de concreto",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Imprimação ou pintura de ligação?",
+     "html": "<p>Um dos erros mais comuns: trocar as duas.</p><table><thead><tr><th></th><th>Imprimação</th><th>Pintura de ligação</th></tr></thead><tbody><tr><td>Onde</td><td>base granular pronta</td><td>base ou asfalto existente</td></tr><tr><td>Para quê</td><td>coesão, impermeabilização e aderência</td><td>só aderência</td></tr><tr><td>Ligante</td><td>CM-30 ou emulsão EAI</td><td>emulsão RR-1C diluída 1:1</td></tr><tr><td>Taxa</td><td>a que a base absorve em 24 h</td><td>0,3 a 0,4 l/m² residual</td></tr></tbody></table><p>Mais de 7 dias entre imprimação e revestimento: faça pintura de ligação (DNIT 144/2014-ES; 145/2012-ES; 031/2006-ES, item 5.4.1).</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "A família dos asfaltos",
+     "html": "<ul><li><b>CAP</b> (cimento asfáltico de petróleo): classificado por <b>penetração</b>, em décimos de mm. CAP 30/45 é mais duro; 85/100, mais mole.</li><li><b>Asfalto diluído</b>: CAP + solvente. <b>CR</b> = cura rápida; <b>CM</b> = cura média.</li><li><b>Emulsão</b>: CAP em água. <b>RR</b>, <b>RM</b>, <b>RL</b> = ruptura rápida, média, lenta; C = catiônica.</li><li><b>Modificado</b>: com polímero ou borracha, mais resistente à deformação e à fadiga.</li></ul>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Sobre uma base de brita graduada recém-concluída, antes do concreto asfáltico, o serviço correto é:",
+     "alternativas": [
+      "pintura de ligação com RR-1C",
+      "imprimação com CM-30",
+      "lama asfáltica",
+      "tratamento superficial duplo"
+     ],
+     "correta": 1,
+     "explicacao": "Base granular recebe imprimação (asfalto diluído CM-30 ou emulsão EAI), que penetra, dá coesão e impermeabiliza. A pintura de ligação com RR-1C serve para colar camada asfáltica em superfície já tratada ou em asfalto existente."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Revestimentos e defeitos em uma tabela",
+     "html": "<table><tbody><tr><td><b>CBUQ</b></td><td>usinado e aplicado a quente</td></tr><tr><td><b>PMF</b></td><td>pré-misturado a frio, com emulsão</td></tr><tr><td><b>TSS, TSD, TST</b></td><td>ligante e brita espalhados em 1, 2 ou 3 camadas</td></tr><tr><td><b>Lama / micro</b></td><td>emulsão + agregado fino, camada fina de selagem</td></tr><tr><td><b>SMA / CPA</b></td><td>esqueleto graúdo / camada porosa drenante</td></tr><tr><td><b>Reperfilamento</b></td><td>camada de nivelamento em CBUQ, antes do novo revestimento no recapeamento</td></tr></tbody></table><p>Defeitos: <b>couro de jacaré</b> (trincas interligadas, fadiga), <b>trilha de roda</b> (afundamento), <b>corrugação</b> (ondas transversais), <b>exsudação</b> (ligante sobe à superfície), <b>panela</b> (buraco).</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Trincas interligadas em polígonos pequenos, na trilha de roda, parecendo couro de jacaré, indicam principalmente:",
+     "alternativas": [
+      "exsudação por excesso de ligante",
+      "fadiga do revestimento por repetição de cargas",
+      "retração térmica em bloco",
+      "corrugação por instabilidade da mistura"
+     ],
+     "correta": 1,
+     "explicacao": "O couro de jacaré é trinca interligada de fadiga: repetição de cargas em revestimento com base deformável. Trinca em bloco forma polígonos grandes por retração térmica. Exsudação é ligante na superfície; corrugação são ondulações."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Pavimento de concreto, intertravado e drenagem",
+     "html": "<ul><li><b>Barra de transferência</b>: aço liso na junta <b>transversal</b>; passa a carga de uma placa à outra.</li><li><b>Barra de ligação</b>: aço corrugado na junta <b>longitudinal</b>; mantém as placas unidas.</li><li>Pavimento urbano de concreto <b>armado</b>: placa mínima de <b>12 cm</b> com armadura dupla e <b>15 cm</b> com armadura simples ou fibras.</li><li>Defeitos do rígido: <b>bombeamento</b> (expulsão de finos pela junta) e <b>escalonamento</b> (degrau entre placas).</li><li>Intertravado: blocos sobre areia de assentamento, com <b>contenção lateral</b> (NBR 9781:2013; NBR 15953:2011).</li><li>Drenagem: sarjeta, valeta de proteção, descida d'água, bueiro; dreno profundo rebaixa o lençol a pelo menos <b>1,50 m</b> do greide (IPR-719).</li></ul>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Num pavimento de concreto simples, as barras lisas posicionadas nas juntas transversais têm a função de:",
+     "alternativas": [
+      "manter as faixas unidas",
+      "transferir carga entre placas",
+      "resistir à tração na flexão da placa",
+      "impedir o bombeamento da sub-base"
+     ],
+     "correta": 1,
+     "explicacao": "Barras de transferência (lisas, nas juntas transversais) transmitem a carga de uma placa para a vizinha sem impedir a movimentação. Manter as faixas unidas é papel das barras de ligação, corrugadas, nas juntas longitudinais."
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar de Estradas e pavimentação",
+     "html": "<ul><li>CBUQ: EA ≥ 55%; ligante ± 0,3 a cada 700 m²; CAP de 107 °C a 177 °C; GC 97% a 101%; espessura ± 5%; réguas de 3,00 m e 1,20 m, folga ≤ 0,5 cm.</li><li>Camadas: 10 cm a 20 cm; reforço controlado a cada 100 m.</li><li>CBR: subleito 2, sub-base 20, base 80 (60).</li><li>Base resiste e distribui; revestimento recebe o rolamento.</li><li>v² = g R (e + f); km/h ÷ 3,6; veículos/h = 3.600 ÷ intervalo.</li><li>Imprimação na base granular; pintura de ligação entre camadas.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "ce20-f1",
+   "frente": "Equivalente de areia mínimo do agregado miúdo do concreto asfáltico (DNIT 031/2006-ES)?",
+   "verso": "≥ 55%."
+  },
+  {
+   "id": "ce20-f2",
+   "frente": "Frequência mínima de extração do teor de ligante no CBUQ (DNIT 031/2006-ES)?",
+   "verso": "Uma determinação a cada 700 m² de pista; tolerância de ± 0,3."
+  },
+  {
+   "id": "ce20-f3",
+   "frente": "Faixa de temperatura do CAP na usinagem do concreto asfáltico (DNIT 031/2006-ES)?",
+   "verso": "Não inferior a 107 °C nem superior a 177 °C."
+  },
+  {
+   "id": "ce20-f4",
+   "frente": "Temperatura dos agregados na usina de concreto asfáltico?",
+   "verso": "10 °C a 15 °C acima da do ligante, sem passar de 177 °C."
+  },
+  {
+   "id": "ce20-f5",
+   "frente": "Grau de compactação aceito no CBUQ (DNIT 031/2006-ES)?",
+   "verso": "97% a 101% da massa específica de projeto."
+  },
+  {
+   "id": "ce20-f6",
+   "frente": "Réguas no controle de acabamento do CBUQ (DNIT 031/2006-ES)?",
+   "verso": "3,00 m (em ângulo reto com o eixo) e 1,20 m (paralela), em cada estaca; folga máxima de 0,5 cm."
+  },
+  {
+   "id": "ce20-f7",
+   "frente": "Tolerância de espessura do concreto asfáltico (DNIT 031/2006-ES)?",
+   "verso": "± 5% em relação à espessura de projeto."
+  },
+  {
+   "id": "ce20-f8",
+   "frente": "Condições climáticas que impedem executar concreto asfáltico?",
+   "verso": "Dia de chuva ou temperatura ambiente de 10 °C ou menos (só se executa acima de 10 °C)."
+  },
+  {
+   "id": "ce20-f9",
+   "frente": "Espessura de camada compactada de reforço, base granular ou solo-cimento (DNIT)?",
+   "verso": "Entre 10 cm e 20 cm; acima de 20 cm, subdividir, com mínimo de 10 cm por camada."
+  },
+  {
+   "id": "ce20-f10",
+   "frente": "Frequência de umidade e massa específica no reforço do subleito (DNIT 138/2010-ES)?",
+   "verso": "A cada 100 m de pista, por camada; umidade em ± 2% da ótima."
+  },
+  {
+   "id": "ce20-f11",
+   "frente": "Base de solo-cimento: grau de compactação e resistência aos 7 dias (especificação do DNIT)?",
+   "verso": "GC ≥ 100%; compressão simples ≥ 2,1 MPa (21 kgf/cm²)."
+  },
+  {
+   "id": "ce20-f12",
+   "frente": "Camada destinada a resistir e distribuir os esforços do tráfego, sobre a qual se constrói o revestimento?",
+   "verso": "Base."
+  },
+  {
+   "id": "ce20-f13",
+   "frente": "Regularização é camada do pavimento?",
+   "verso": "Não: é a operação que conforma o leito transversal e longitudinalmente, com espessura variável."
+  },
+  {
+   "id": "ce20-f14",
+   "frente": "Pavimento semirrígido: o que o caracteriza?",
+   "verso": "Base cimentada (ex.: solo-cimento) sob revestimento asfáltico."
+  },
+  {
+   "id": "ce20-f15",
+   "frente": "Etapas do ensaio CBR (ISC)?",
+   "verso": "Compactação na umidade ótima, imersão com medida da expansão e penetração com pistão, comparando com a brita-padrão."
+  },
+  {
+   "id": "ce20-f16",
+   "frente": "CBR e expansão mínimos da sub-base (IPR-719)?",
+   "verso": "CBR ≥ 20%, IG = 0, expansão ≤ 1%."
+  },
+  {
+   "id": "ce20-f17",
+   "frente": "CBR e expansão da base (IPR-719)?",
+   "verso": "CBR ≥ 80% (≥ 60% se N ≤ 5 × 10<sup>6</sup>), expansão ≤ 0,5%, LL ≤ 25%, IP ≤ 6%."
+  },
+  {
+   "id": "ce20-f18",
+   "frente": "Eixo-padrão do número N (método do DNER)?",
+   "verso": "Eixo simples de 8,2 t (18.000 lb)."
+  },
+  {
+   "id": "ce20-f19",
+   "frente": "Coeficiente estrutural K do concreto betuminoso e da camada granular?",
+   "verso": "Concreto betuminoso: 2,00. Granular: 1,00."
+  },
+  {
+   "id": "ce20-f20",
+   "frente": "Revestimento mínimo para 5 × 10<sup>6</sup> &lt; N ≤ 10<sup>7</sup> (DNER)?",
+   "verso": "Concreto betuminoso com 7,5 cm."
+  },
+  {
+   "id": "ce20-f21",
+   "frente": "Fórmula da curva horizontal com superelevação e atrito?",
+   "verso": "v² = g · R · (e + f), v em m/s."
+  },
+  {
+   "id": "ce20-f22",
+   "frente": "Fluxo horário a partir do intervalo médio entre veículos?",
+   "verso": "Veículos por hora = 3.600 ÷ intervalo em segundos."
+  },
+  {
+   "id": "ce20-f23",
+   "frente": "Imprimação x pintura de ligação: ligantes do DNIT?",
+   "verso": "Imprimação: CM-30 ou emulsão EAI. Pintura de ligação: emulsão RR-1C diluída 1:1."
+  },
+  {
+   "id": "ce20-f24",
+   "frente": "Barra de transferência x barra de ligação no pavimento de concreto?",
+   "verso": "Transferência: lisa, junta transversal, passa carga. Ligação: corrugada, junta longitudinal, mantém placas unidas."
+  },
+  {
+   "id": "ce20-f25",
+   "frente": "Base de solo-cimento: frequência da umidade antes da compactação (DNIT)?",
+   "verso": "A cada 40 m. (Reforço do subleito: a cada 100 m.)"
+  },
+  {
+   "id": "ce20-f26",
+   "frente": "Pavimento urbano de concreto armado: espessura mínima da placa?",
+   "verso": "12 cm com armadura dupla; 15 cm com armadura simples estrutural ou com fibras."
+  },
+  {
+   "id": "ce20-f27",
+   "frente": "Camada de reperfilamento no recapeamento?",
+   "verso": "Camada de nivelamento (CBUQ) que corrige o perfil da pista antes do novo revestimento."
+  },
+  {
+   "id": "ce20-f28",
+   "frente": "Verificação da espessura do concreto asfáltico (DNIT 031/2006-ES)?",
+   "verso": "Por nivelamento do eixo e dos bordos, antes e depois do espalhamento e compactação, a cada 20 m; tolerância de ± 5%."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "ce20-q1",
+   "sub": "classificação viária (CTB)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Segundo o Código de Trânsito Brasileiro (Lei 9.503/1997), a via urbana sem interseções em nível, sem acesso direto aos lotes lindeiros e sem travessia de pedestres em nível é classificada como via",
+   "alternativas": [
+    "arterial.",
+    "coletora.",
+    "local.",
+    "de trânsito rápido.",
+    "rural do tipo rodovia."
+   ],
+   "correta": 3,
+   "explicacao": "O CTB divide as vias urbanas em quatro tipos (art. 60) e define cada um no Anexo I. A via de trânsito rápido é a única com acessos especiais e trânsito livre: não tem interseção em nível, não dá acesso direto aos lotes e não tem travessia de pedestres em nível. Sua velocidade máxima, sem sinalização, é 80 km/h (art. 61). Distratores: a arterial tem interseções em nível, geralmente com semáforo, e acesso aos lotes; ela liga regiões da cidade. A coletora recolhe e distribui o trânsito que entra ou sai das vias rápidas e arteriais. A local tem interseções sem semáforo e serve ao acesso local. Rodovia não é via urbana: é via rural pavimentada (estrada é a rural não pavimentada). Quem lembra só de 'via expressa sem semáforo' acerta: sem cruzamento em nível, não há semáforo.",
+   "fonte": "Lei 9.503/1997 (CTB), art. 60 e Anexo I"
+  },
+  {
+   "id": "ce20-q2",
+   "sub": "controle do concreto asfáltico",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na execução de concreto asfáltico conforme a DNIT 031/2006-ES, o agregado miúdo empregado na mistura deve apresentar equivalente de areia igual ou superior a",
+   "alternativas": [
+    "45%.",
+    "55%.",
+    "50%.",
+    "60%.",
+    "30%."
+   ],
+   "correta": 1,
+   "explicacao": "O equivalente de areia mede a proporção de areia limpa em relação aos finos argilosos do agregado miúdo; argila em excesso prejudica a adesividade do ligante. A DNIT 031/2006-ES (item 5.1.2.2) exige equivalente de areia igual ou superior a 55%. Distratores: 50% é o limite do desgaste Los Angeles do agregado graúdo (no máximo 50%), número vizinho que confunde quem decorou a ficha pela metade; 30% é o equivalente de areia que o Manual de Pavimentação admite para aceitar material de base com LL ou IP acima do limite; 60% lembra o ISC mínimo de base para N até 5 × 10<sup>6</sup>; 45% é apenas um valor próximo, sem amparo na norma. Dica: 'cinquenta e cinco é o equivalente de areia'. Este é o molde mais frequente da banca: o número exato da especificação de serviço.",
+   "fonte": "DNIT 031/2006-ES, item 5.1.2.2"
+  },
+  {
+   "id": "ce20-q3",
+   "sub": "estudo de tráfego: fluxo horário",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em uma contagem de tráfego, observou-se que passa em média um veículo a cada 2,4 segundos pela seção da rodovia. O fluxo horário correspondente é de",
+   "alternativas": [
+    "1.500 veículos por hora.",
+    "150 veículos por hora.",
+    "8.640 veículos por hora.",
+    "25 veículos por hora.",
+    "1.200 veículos por hora."
+   ],
+   "correta": 0,
+   "explicacao": "O fluxo é o inverso do intervalo médio entre veículos. Como uma hora tem 3.600 segundos: 1) veículos por hora = 3.600 ÷ intervalo; 2) 3.600 ÷ 2,4 = 1.500 veículos por hora. Conferência: 1.500 × 2,4 = 3.600 s. Distratores: 150 vem de errar a vírgula (3.600 ÷ 24); 8.640 vem de multiplicar em vez de dividir (3.600 × 2,4); 25 vem de usar 60 em vez de 3.600, o que dá veículos por minuto e não por hora; 1.200 é o que se obtém arredondando o intervalo para 3 s. Atalho de cabeça: 3.600 ÷ 2,4 = 36.000 ÷ 24 = 1.500.",
+   "fonte": "Definição de fluxo de tráfego (DNIT, Manual de Estudos de Tráfego)"
+  },
+  {
+   "id": "ce20-q4",
+   "sub": "estudo de tráfego: VMD",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma contagem contínua durante um ano inteiro (365 dias) registrou 2.190.000 veículos, somados os dois sentidos de uma rodovia. O volume médio diário (VMD) dessa rodovia é de",
+   "alternativas": [
+    "3.000 veículos por dia.",
+    "12.000 veículos por dia.",
+    "6.000 veículos por dia.",
+    "182.500 veículos por dia.",
+    "250 veículos por dia."
+   ],
+   "correta": 2,
+   "explicacao": "O VMD é o total de veículos que passam no período dividido pelo número de dias, considerando os dois sentidos, salvo indicação contrária. 1) VMD = 2.190.000 ÷ 365; 2) 365 × 6.000 = 2.190.000, logo VMD = 6.000 veículos por dia. Distratores: 3.000 resulta de dividir ainda por 2, como se o VMD fosse por sentido; 12.000 resulta de multiplicar por 2, contando duas vezes os sentidos; 182.500 é a média mensal (÷ 12), não diária; 250 é a média por hora (6.000 ÷ 24). O VMD é o dado básico do estudo de tráfego e entra no cálculo do número N do dimensionamento de pavimentos.",
+   "fonte": "DNIT, Manual de Estudos de Tráfego (IPR-723)"
+  },
+  {
+   "id": "ce20-q5",
+   "sub": "raio mínimo com superelevação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma curva horizontal será projetada para 90 km/h, com superelevação de 10% e coeficiente de atrito transversal de 0,15. Adotando g = 10 m/s², o raio mínimo da curva é, aproximadamente,",
+   "alternativas": [
+    "3.240 m.",
+    "2.500 m.",
+    "417 m.",
+    "625 m.",
+    "250 m."
+   ],
+   "correta": 4,
+   "explicacao": "No equilíbrio do veículo na curva, a força centrífuga é resistida pela superelevação e pelo atrito: v² = g·R·(e + f). 1) Converter a velocidade: 90 ÷ 3,6 = 25 m/s; v² = 625. 2) e + f = 0,10 + 0,15 = 0,25. 3) R = 625 ÷ (10 × 0,25) = 625 ÷ 2,5 = 250 m. Conferência pela fórmula em km/h: 8.100 ÷ (127 × 0,25) ≈ 255 m (a diferença vem de usar g = 9,8). Distratores: 3.240 m usa 90 km/h sem converter (8.100 ÷ 2,5); 2.500 m esquece o g (625 ÷ 0,25); 417 m usa só o atrito (625 ÷ 1,5); 625 m usa só a superelevação (625 ÷ 1,0). A pegadinha principal é a conversão de km/h para m/s antes de elevar ao quadrado.",
+   "fonte": "DNER, Manual de Projeto Geométrico de Rodovias Rurais (1999)"
+  },
+  {
+   "id": "ce20-q6",
+   "sub": "velocidade máxima na curva",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma curva horizontal tem raio de 200 m, superelevação de 8% e coeficiente de atrito transversal de 0,12. Adotando g = 10 m/s², a velocidade máxima de segurança na curva, em km/h, é aproximadamente",
+   "alternativas": [
+    "20.",
+    "72.",
+    "5,6.",
+    "56.",
+    "1.440."
+   ],
+   "correta": 1,
+   "explicacao": "Use v² = g·R·(e + f), com v em m/s. 1) e + f = 0,08 + 0,12 = 0,20. 2) v² = 10 × 200 × 0,20 = 400, logo v = 20 m/s. 3) Converter para km/h: 20 × 3,6 = 72 km/h. Distratores: 20 é a resposta certa em m/s, sem a conversão pedida no enunciado; 5,6 vem de dividir por 3,6 em vez de multiplicar; 56 resulta de usar só o atrito (v² = 10 × 200 × 0,12 = 240; v ≈ 15,5 m/s ≈ 56 km/h); 1.440 multiplica v² por 3,6, esquecendo a raiz quadrada. Regra de ouro: de m/s para km/h multiplica por 3,6; de km/h para m/s divide.",
+   "fonte": "DNER, Manual de Projeto Geométrico de Rodovias Rurais (1999)"
+  },
+  {
+   "id": "ce20-q7",
+   "sub": "raio mínimo sem superelevação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma curva de via urbana será executada sem superelevação. Para velocidade de 54 km/h, coeficiente de atrito transversal de 0,15 e g = 10 m/s², o raio mínimo da curva é",
+   "alternativas": [
+    "1.944 m.",
+    "1.500 m.",
+    "10 m.",
+    "150 m.",
+    "75 m."
+   ],
+   "correta": 3,
+   "explicacao": "Sem superelevação, e = 0 e só o atrito segura o veículo: v² = g·R·f. 1) 54 ÷ 3,6 = 15 m/s; v² = 225. 2) R = 225 ÷ (10 × 0,15) = 225 ÷ 1,5 = 150 m. Distratores: 1.944 m usa 54 km/h sem converter (2.916 ÷ 1,5); 1.500 m esquece o g (225 ÷ 0,15); 10 m esquece de elevar a velocidade ao quadrado (15 ÷ 1,5); 75 m soma uma superelevação inexistente igual ao atrito (225 ÷ 3,0). Note que, sem superelevação, o raio mínimo fica maior que numa curva superelevada para a mesma velocidade, porque o denominador (e + f) diminui.",
+   "fonte": "DNER, Manual de Projeto Geométrico de Rodovias Rurais (1999)"
+  },
+  {
+   "id": "ce20-q8",
+   "sub": "curva circular e estaqueamento",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma curva circular simples tem raio de 300 m e ângulo central de 60°. O PC está na estaca 40 + 0,00 m, com estacas de 20 m. Adotando π = 3,14, a estaca do PT é",
+   "alternativas": [
+    "55 + 14,00 m.",
+    "55 + 7,00 m.",
+    "48 + 13,20 m.",
+    "57 + 6,40 m.",
+    "71 + 4,00 m."
+   ],
+   "correta": 0,
+   "explicacao": "O PT é obtido somando ao PC o desenvolvimento da curva (comprimento do arco), e não a tangente. 1) D = π·R·AC/180° = 3,14 × 300 × 60/180 = 3,14 × 100 = 314 m. 2) Em estacas de 20 m: 314 = 15 × 20 + 14, ou seja, 15 estacas + 14,00 m. 3) PT = (40 + 15) + 14,00 = 55 + 14,00 m. Distratores: 55 + 7,00 m lê 15,7 estacas como '15 estacas e 7 m'; 48 + 13,20 m soma ao PC a tangente T = 300 × tg 30° ≈ 173,20 m, que dá a posição do PI, não do PT; 57 + 6,40 m soma duas tangentes (346,40 m), confundindo o caminho pelo PI com o arco; 71 + 4,00 m usa estacas de 10 m. Lembre: PC → PT pelo arco (D); PC → PI pela tangente (T).",
+   "fonte": "DNER, Manual de Projeto Geométrico de Rodovias Rurais (1999)"
+  },
+  {
+   "id": "ce20-q9",
+   "sub": "superlargura",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No projeto geométrico de rodovias, a pista recebe superlargura nos trechos em curva horizontal de raio pequeno. Essa superlargura é necessária porque",
+   "alternativas": [
+    "a força centrífuga precisa ser equilibrada pela inclinação da pista.",
+    "a água da chuva precisa escoar para o bordo interno da curva.",
+    "o veículo em curva ocupa uma largura maior que em tangente.",
+    "o atrito transversal entre pneu e pavimento cresce na curva.",
+    "a faixa de domínio precisa ser ampliada nos trechos curvos."
+   ],
+   "correta": 2,
+   "explicacao": "Superlargura é o acréscimo de largura da pista nas curvas. O motivo é geométrico: em curva, as rodas traseiras de um veículo rígido descrevem uma trajetória mais interna que as dianteiras, e a carroceria ocupa uma faixa mais larga do que em tangente; além disso, é mais difícil para o motorista manter o veículo no centro da faixa. Quanto menor o raio e maior o veículo de projeto, maior a superlargura. Distratores: equilibrar a força centrífuga pela inclinação é a função da superelevação, conceito vizinho que a banca troca com frequência; escoar a água é papel da declividade transversal (abaulamento em tangente, superelevação em curva); o atrito transversal não cresce por causa da curva, ele é mobilizado até um limite de projeto; a faixa de domínio é a área desapropriada para a rodovia e não tem relação com a largura de rolamento.",
+   "fonte": "DNER, Manual de Projeto Geométrico de Rodovias Rurais (1999)"
+  },
+  {
+   "id": "ce20-q10",
+   "sub": "curvas verticais",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No projeto do alinhamento vertical de uma rodovia, o comprimento mínimo das curvas verticais convexas é determinado, em geral, pela necessidade de garantir",
+   "alternativas": [
+    "o alcance dos faróis dos veículos à noite.",
+    "a rampa máxima admitida para caminhões.",
+    "a drenagem da água acumulada no ponto baixo.",
+    "a superelevação da curva horizontal sobreposta.",
+    "a distância de visibilidade de parada."
+   ],
+   "correta": 4,
+   "explicacao": "Na curva vertical convexa (lombada), o próprio greide esconde o que está do outro lado: o motorista precisa enxergar um obstáculo na pista a tempo de parar. Por isso o comprimento mínimo é dimensionado pela distância de visibilidade de parada; quanto maior a diferença entre as rampas e a velocidade, mais longa a curva. Distratores: o alcance dos faróis à noite é o critério típico das curvas côncavas (baixadas), em que de dia a visibilidade é boa, mas o farol ilumina pouco à frente; a drenagem do ponto baixo também é preocupação das côncavas; a rampa máxima é limite das tangentes verticais (greide), não do comprimento da concordância; a superelevação pertence ao alinhamento horizontal. Mnemônico: convexa = 'não vejo o que vem' (visibilidade de parada); côncava = 'farol' e conforto.",
+   "fonte": "DNER, Manual de Projeto Geométrico de Rodovias Rurais (1999)"
+  },
+  {
+   "id": "ce20-q11",
+   "sub": "greide e estaqueamento",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um greide reto em rampa ascendente de 3% parte da estaca 10, na cota 100,00 m. Considerando estacas de 20 m, a cota do greide na estaca 25 é",
+   "alternativas": [
+    "100,45 m.",
+    "109,00 m.",
+    "104,50 m.",
+    "91,00 m.",
+    "115,00 m."
+   ],
+   "correta": 1,
+   "explicacao": "1) Distância horizontal entre as estacas: (25 − 10) = 15 estacas × 20 m = 300 m. 2) Desnível = rampa × distância = 0,03 × 300 = 9,00 m. 3) Como a rampa é ascendente, a cota sobe: 100,00 + 9,00 = 109,00 m. Distratores: 100,45 m trata as 15 estacas como 15 m (0,03 × 15 = 0,45); 104,50 m usa estacas de 10 m (150 m × 0,03); 91,00 m subtrai o desnível, como se a rampa fosse descendente; 115,00 m usa a estaca 25 inteira (500 m) em vez da diferença entre as estacas. Hábito útil: sempre transforme estaca em metros antes de aplicar a declividade.",
+   "fonte": "DNER, Manual de Projeto Geométrico de Rodovias Rurais (1999)"
+  },
+  {
+   "id": "ce20-q12",
+   "sub": "distância de visibilidade de parada",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Em greide plano, considere velocidade de 72 km/h, tempo de percepção e reação de 2,5 s, coeficiente de atrito longitudinal de 0,4 e g = 10 m/s². A distância de visibilidade de parada, soma do percurso durante a reação com a distância de frenagem, é",
+   "alternativas": [
+    "50 m.",
+    "150 m.",
+    "230 m.",
+    "100 m.",
+    "550 m."
+   ],
+   "correta": 3,
+   "explicacao": "1) Converter: 72 km/h ÷ 3,6 = 20 m/s. 2) Percurso na reação (velocidade constante): 20 × 2,5 = 50 m. 3) Frenagem: d = v² ÷ (2·g·f) = 400 ÷ (2 × 10 × 0,4) = 400 ÷ 8 = 50 m. 4) Total: 50 + 50 = 100 m. Distratores: 50 m considera só uma das parcelas; 150 m esquece o 2 da fórmula de frenagem (400 ÷ 4 = 100, mais 50); 230 m usa 72 km/h sem converter na parcela de reação (72 × 2,5 = 180, mais 50); 550 m esquece o g na frenagem (400 ÷ 0,8 = 500, mais 50). Com a fórmula prática em km/h, 0,7·V + V²/(255·f) ≈ 50,4 + 50,8 ≈ 101 m, o que confirma a ordem de grandeza.",
+   "fonte": "DNER, Manual de Projeto Geométrico de Rodovias Rurais (1999)"
+  },
+  {
+   "id": "ce20-q13",
+   "sub": "pavimento rígido x flexível",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Comparado ao pavimento flexível, o pavimento rígido se caracteriza porque",
+   "alternativas": [
+    "a placa de concreto absorve quase toda a tensão.",
+    "todas as camadas se deformam e dividem a carga entre si.",
+    "tem base cimentada sob um revestimento asfáltico.",
+    "transmite ao subleito tensões concentradas em área pequena.",
+    "tem revestimento asfáltico sobre base de brita graduada."
+   ],
+   "correta": 0,
+   "explicacao": "Pelo Manual de Pavimentação do DNIT, no pavimento rígido o revestimento tem rigidez muito maior que as camadas inferiores e absorve praticamente todas as tensões do carregamento; a placa de concreto distribui a carga numa área grande, e o subleito recebe pressões baixas. Distratores: 'todas as camadas se deformam e dividem a carga' é a definição de pavimento flexível; base cimentada (solo-cimento, BGTC) sob revestimento asfáltico define o semirrígido; tensão concentrada em área pequena descreve o flexível, cuja carga se espalha pouco; revestimento asfáltico sobre brita graduada é um flexível típico. Imagem para guardar: flexível = colchão que afunda junto; rígido = tábua que espalha o peso.",
+   "fonte": "DNIT, Manual de Pavimentação (IPR-719), classificação dos pavimentos"
+  },
+  {
+   "id": "ce20-q14",
+   "sub": "camadas do pavimento",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Sobre as camadas de um pavimento flexível, segundo o Manual de Pavimentação do DNIT, assinale a alternativa correta.",
+   "alternativas": [
+    "O reforço do subleito tem espessura variável e material inferior ao do subleito.",
+    "A sub-base é a camada que recebe diretamente o rolamento dos veículos.",
+    "A regularização tem espessura variável e não é propriamente uma camada.",
+    "A base deve ter CBR mínimo de 20% e expansão máxima de 1%.",
+    "O subleito deve ter CBR mínimo de 20% e expansão máxima de 2%."
+   ],
+   "correta": 2,
+   "explicacao": "A regularização é a operação que conforma o leito, transversal e longitudinalmente; tem espessura variável e não constitui propriamente uma camada do pavimento. Distratores: o reforço do subleito tem espessura constante e é feito com material de qualidade superior à do subleito (CBR maior e expansão até 1%), servindo para reduzir a espessura da sub-base; quem recebe o rolamento é o revestimento, e a sub-base é camada complementar à base; CBR mínimo de 20% e expansão de até 1% são exigências da sub-base, não da base, que pede CBR de 80% (60% se N ≤ 5 × 10<sup>6</sup>) e expansão até 0,5%; o subleito precisa de CBR de pelo menos 2%, não 20%, com expansão até 2%. A banca gosta de trocar os números entre camadas vizinhas.",
+   "fonte": "DNIT, Manual de Pavimentação (IPR-719), seção transversal e método do DNER"
+  },
+  {
+   "id": "ce20-q15",
+   "sub": "requisitos do material de base",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Um material granular apresenta CBR de 70%, expansão de 0,3%, limite de liquidez de 22% e índice de plasticidade de 5%. Segundo o Manual de Pavimentação do DNIT, esse material pode ser usado como base",
+   "alternativas": [
+    "para qualquer tráfego, pois atende a todos os limites.",
+    "em nenhum caso, pois o IP supera o limite da base.",
+    "apenas se o N de projeto for superior a 5 × 10<sup>6</sup>.",
+    "em nenhum caso, pois a expansão supera o limite da base.",
+    "apenas se o N de projeto for no máximo 5 × 10<sup>6</sup>."
+   ],
+   "correta": 4,
+   "explicacao": "Requisitos do material de base (IPR-719): CBR ≥ 80%, expansão ≤ 0,5%, LL ≤ 25% e IP ≤ 6%; para N ≤ 5 × 10<sup>6</sup>, admite-se CBR ≥ 60%. Conferindo: 1) expansão 0,3% ≤ 0,5%, atende; 2) LL 22% ≤ 25%, atende; 3) IP 5% ≤ 6%, atende; 4) CBR 70% não chega a 80%, mas supera 60%. Logo, só serve para tráfego com N de até 5 × 10<sup>6</sup>. Distratores: 'qualquer tráfego' esquece o CBR de 80% exigido para tráfego pesado; 'IP supera o limite' confunde o limite de 6%; 'expansão supera o limite' troca 0,5% por um valor menor; 'N superior a 5 × 10<sup>6</sup>' inverte a regra: tráfego mais pesado exige material melhor, não pior.",
+   "fonte": "DNIT, Manual de Pavimentação (IPR-719)"
+  },
+  {
+   "id": "ce20-q16",
+   "sub": "ensaio CBR (ISC)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No ensaio de Índice de Suporte Califórnia (ISC ou CBR) de um solo para pavimentação, a sequência correta das etapas é",
+   "alternativas": [
+    "penetração por pistão, imersão com leitura da expansão e compactação.",
+    "compactação, imersão com leitura da expansão e penetração por pistão.",
+    "imersão do solo solto, compactação e penetração por pistão.",
+    "compactação, penetração por pistão e imersão com leitura da expansão.",
+    "compactação, secagem em estufa e penetração por cone."
+   ],
+   "correta": 1,
+   "explicacao": "O ensaio simula a pior condição de campo. 1) Compactação: o solo é compactado no molde cilíndrico na umidade ótima. 2) Imersão: o corpo de prova fica submerso (usualmente 4 dias), com extensômetro registrando a expansão. 3) Penetração: um pistão penetra a amostra em velocidade constante; o ISC é a relação, em porcentagem, entre a pressão medida e a pressão-padrão de uma brita de referência para a mesma penetração. Distratores: inverter a ordem para penetrar antes de imergir mede o solo seco, condição mais favorável que a real; imergir o solo solto não reproduz a camada compactada; secar em estufa é o oposto do objetivo, que é saturar; penetração por cone é outro ensaio (cone dinâmico), não o CBR. A expansão medida na imersão é a mesma usada nos limites por camada (base até 0,5%, sub-base e reforço até 1%).",
+   "fonte": "DNIT, Manual de Pavimentação (IPR-719); ensaio de ISC (NBR 9895)"
+  },
+  {
+   "id": "ce20-q17",
+   "sub": "dimensionamento pelo método do DNER",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Pelo método do DNER, um pavimento com N = 8 × 10<sup>6</sup> exige espessura total equivalente sobre a sub-base H<sub>20</sub> = 35 cm. O revestimento será de concreto betuminoso (K = 2,0) com a espessura mínima exigida para esse N, e a base será granular (K = 1,0). A espessura mínima da base é",
+   "alternativas": [
+    "27,5 cm.",
+    "25,0 cm.",
+    "15,0 cm.",
+    "20,0 cm.",
+    "10,0 cm."
+   ],
+   "correta": 3,
+   "explicacao": "1) Revestimento mínimo pelo N (tabela do Manual de Pavimentação): para 5 × 10<sup>6</sup> < N ≤ 10<sup>7</sup>, concreto betuminoso de 7,5 cm. 2) Inequação: R·K<sub>R</sub> + B·K<sub>B</sub> ≥ H<sub>20</sub> → 7,5 × 2,0 + B × 1,0 ≥ 35. 3) 15 + B ≥ 35 → B ≥ 20,0 cm. Distratores: 27,5 cm esquece o coeficiente K do revestimento (35 − 7,5); 25,0 cm usa 5,0 cm de revestimento, que vale para N até 5 × 10<sup>6</sup> (35 − 10); 15,0 cm usa 10,0 cm, faixa de N entre 10<sup>7</sup> e 5 × 10<sup>7</sup> (35 − 20); 10,0 cm usa 12,5 cm, exigido só acima de 5 × 10<sup>7</sup> (35 − 25). A base de 20 cm ainda respeita a espessura máxima de compactação de camada granular (20 cm), sem precisar ser subdividida.",
+   "fonte": "DNIT, Manual de Pavimentação (IPR-719), método do DNER, tabela de espessuras mínimas de revestimento"
+  },
+  {
+   "id": "ce20-q18",
+   "sub": "controle do reforço do subleito",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na execução do reforço do subleito conforme a DNIT 138/2010-ES, a umidade antes da compactação e a massa específica aparente seca in situ devem ser determinadas, em cada camada, a cada",
+   "alternativas": [
+    "100 m de pista, com umidade em ± 2% da ótima.",
+    "700 m² de pista, com umidade em ± 2% da ótima.",
+    "100 m de pista, com umidade em ± 1% da ótima.",
+    "20 m de pista, com umidade em ± 0,3% da ótima.",
+    "40 m de pista, com umidade em ± 5% da ótima."
+   ],
+   "correta": 0,
+   "explicacao": "A DNIT 138/2010-ES (item 7.2) manda determinar a umidade imediatamente antes da compactação e a massa específica aparente in situ a cada 100 m de pista, por camada, aceitando umidade dentro de ± 2% da ótima; em áreas de até 4.000 m², pelo menos 5 determinações por camada. As camadas compactadas ficam entre 10 cm e 20 cm. Distratores: 700 m² é a frequência de extração do teor de ligante no concreto asfáltico (DNIT 031/2006-ES); 100 m com ± 1% acerta a frequência, mas aperta a tolerância de umidade, que é ± 2%; ± 0,3 é a tolerância do teor de ligante do concreto asfáltico, e 20 m é o espaçamento das estacas; 40 m é a frequência de umidade da base de solo-cimento, e ± 5% é a tolerância de espessura do concreto asfáltico. A banca monta os distratores com números verdadeiros de outras especificações: associe cada número à sua camada.",
+   "fonte": "DNIT 138/2010-ES, item 7.2"
+  },
+  {
+   "id": "ce20-q19",
+   "sub": "imprimação x pintura de ligação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em obra de pavimentação contratada pela prefeitura, a base de brita graduada foi imprimada e, por atraso da usina, o concreto asfáltico só será aplicado 10 dias depois, sem que tenha havido tráfego sobre a imprimação. Segundo a DNIT 031/2006-ES, o fiscal deve exigir:",
+   "alternativas": [
+    "aplicação direta do concreto asfáltico, pois a imprimação já dá aderência.",
+    "nova imprimação com CM-30, na taxa absorvida pela base em 24 h.",
+    "execução de pintura de ligação antes do lançamento do concreto asfáltico.",
+    "execução de tratamento superficial simples como camada de aderência.",
+    "espera de mais 7 dias, para completar a cura da imprimação."
+   ],
+   "correta": 2,
+   "explicacao": "A DNIT 031/2006-ES (item 5.4.1) torna obrigatória a <b>pintura de ligação</b> quando: (1) passam <b>mais de 7 dias</b> entre a imprimação e o revestimento; (2) houve trânsito sobre a imprimação; ou (3) a imprimação foi recoberta com areia ou pó de pedra. Aqui são 10 dias, então basta a primeira condição, mesmo sem tráfego: é a exceção que derruba quem pensa \"sem tráfego, a imprimação vale\". A pintura de ligação (emulsão RR-1C diluída, taxa residual de 0,3 a 0,4 l/m², DNIT 145/2012-ES) serve só para colar a nova camada. Refazer a imprimação é errado: ela serve para penetrar e impermeabilizar a base, e a base já está imprimada. Tratamento superficial é revestimento, não camada de aderência. Esperar mais tempo só piora a perda de aderência.",
+   "fonte": "DNIT 031/2006-ES, item 5.4.1; DNIT 145/2012-ES"
+  },
+  {
+   "id": "ce20-q20",
+   "sub": "CAP por penetração",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No edital de licitação de recapeamento de uma avenida, a prefeitura especificou cimento asfáltico de petróleo CAP 50/70. Os números 50/70 dessa designação indicam:",
+   "alternativas": [
+    "a faixa de penetração do ligante, em décimos de milímetro.",
+    "a faixa de viscosidade do ligante, em segundos Saybolt-Furol.",
+    "a faixa de temperatura de aplicação do ligante, em graus Celsius.",
+    "o teor mínimo e o máximo de ligante na mistura, em porcentagem.",
+    "a faixa de ponto de amolecimento do ligante, em graus Celsius."
+   ],
+   "correta": 0,
+   "explicacao": "O CAP é classificado pelo <b>ensaio de penetração</b>: uma agulha padronizada, com carga e tempo fixos, penetra na amostra, e a profundidade é medida em <b>décimos de milímetro</b>. No CAP 50/70, a agulha penetra entre 50 e 70 décimos de mm. Quanto menor o número, mais duro o asfalto: o CAP 30/45 é mais consistente que o 50/70, que é mais consistente que o 85/100 (os três tipos admitidos pela DNIT 031/2006-ES, item 5.1.1). Os distratores trazem outros ensaios ou parâmetros reais do ligante e da mistura: a viscosidade Saybolt-Furol define a temperatura de usinagem; o ponto de amolecimento é outro ensaio de consistência; a temperatura de aplicação (107 °C a 177 °C) e o teor de ligante (definido na dosagem Marshall) não fazem parte do nome do CAP.",
+   "fonte": "DNIT 031/2006-ES, item 5.1.1 (CAP 30/45, 50/70 e 85/100)"
+  },
+  {
+   "id": "ce20-q21",
+   "sub": "superelevação (conta inversa)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Ao revisar o projeto de uma estrada municipal, o engenheiro da prefeitura verifica uma curva de raio 450 m, velocidade de projeto 108 km/h e coeficiente de atrito transversal 0,14. Adotando g = 10 m/s², a superelevação necessária é:",
+   "alternativas": [
+    "20%",
+    "14%",
+    "34%",
+    "6%",
+    "0,6%"
+   ],
+   "correta": 3,
+   "explicacao": "Equilíbrio na curva: <b>v² = g · R · (e + f)</b>, com v em m/s.<br>1. Converta: 108 km/h ÷ 3,6 = 30 m/s; v² = 900.<br>2. Isole a soma: e + f = 900 ÷ (10 × 450) = 900 ÷ 4.500 = 0,20.<br>3. Desconte o atrito: e = 0,20 − 0,14 = 0,06 = <b>6%</b>.<br>Conferência: 10 × 450 × 0,20 = 900. Os distratores vêm de erros típicos: 20% é a soma e + f, esquecendo de tirar o atrito; 14% é o próprio atrito tomado como superelevação; 34% soma o atrito em vez de subtraí-lo (0,20 + 0,14); 0,6% é erro de vírgula ao passar 0,06 para porcentagem. Com V em km/h, a fórmula R = V² ÷ [127 (e + f)] dá resultado próximo: 11.664 ÷ (127 × 0,20) ≈ 459 m (a diferença vem de g = 9,8 embutido no 127).",
+   "fonte": "Equilíbrio de forças em curva horizontal (v² = g·R·(e + f))"
+  },
+  {
+   "id": "ce20-q22",
+   "sub": "tipos de revestimento",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "A Secretaria de Obras estuda revestimentos para diferentes vias do município. Considere as afirmações.<br>I. No tratamento superficial duplo, fazem-se duas aplicações alternadas de ligante e agregado, a segunda com agregado de menor dimensão.<br>II. A camada porosa de atrito é mistura a quente com elevado volume de vazios, que drena a água da superfície e reduz a aquaplanagem.<br>III. O microrrevestimento é mistura usinada a quente de CAP e agregado graúdo, usada como camada estrutural.<br>IV. O SMA é mistura de graduação contínua e baixo teor de ligante, que dispensa fibras.<br>Está correto o que se afirma em:",
+   "alternativas": [
+    "I, II e III, apenas.",
+    "I e II, apenas.",
+    "II e IV, apenas.",
+    "I e III, apenas.",
+    "I, II e IV, apenas."
+   ],
+   "correta": 1,
+   "explicacao": "<b>I – correta.</b> O tratamento superficial duplo é feito \"de baixo para cima\": banho de ligante, agregado maior, compressão; depois novo banho de ligante e agregado menor, que trava os vazios do primeiro.<br><b>II – correta.</b> A camada porosa de atrito (CPA) é concreto asfáltico de graduação aberta, com muitos vazios interligados: a água da chuva entra na camada e escoa por dentro dela, o que reduz a lâmina d'água, o spray e a aquaplanagem.<br><b>III – errada.</b> O microrrevestimento é mistura <b>a frio</b>, de emulsão asfáltica modificada por polímero com agregado fino, filler e água, aplicada em camada delgada de selagem e rejuvenescimento; não é camada estrutural nem usinada a quente.<br><b>IV – errada.</b> O SMA (stone matrix asphalt) é o oposto: graduação <b>descontínua</b>, esqueleto de agregado graúdo, <b>alto</b> teor de ligante e uso de fibras para evitar o escorrimento do ligante. Quem marca as opções com III ou IV troca as características de mistura fina a frio e de mistura de esqueleto.",
+   "fonte": "Especificações de serviço do DNIT para tratamentos superficiais, CPA, SMA e microrrevestimento (conceitos)"
+  },
+  {
+   "id": "ce20-q23",
+   "sub": "dosagem Marshall (vazios e RBV)",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "O laboratório municipal dosou cinco misturas de concreto asfáltico para a camada de ligação (binder) de uma avenida. Segundo a DNIT 031/2006-ES, a única mistura que atende simultaneamente aos limites de volume de vazios (Vv) e de relação betume/vazios (RBV) para essa camada é a que apresentou:",
+   "alternativas": [
+    "Vv = 4,0% e RBV = 78%",
+    "Vv = 3,5% e RBV = 68%",
+    "Vv = 6,5% e RBV = 66%",
+    "Vv = 5,5% e RBV = 74%",
+    "Vv = 5,0% e RBV = 70%"
+   ],
+   "correta": 4,
+   "explicacao": "A DNIT 031/2006-ES (item 5.2) fixa limites diferentes para as duas camadas:<br>• camada de <b>rolamento</b>: Vv de 3% a 5% e RBV de 75% a 82%;<br>• camada de <b>ligação (binder)</b>: Vv de 4% a 6% e RBV de 65% a 72%.<br>Testando cada opção para o binder:<br>1. Vv 5,0% e RBV 70%: os dois dentro da faixa. <b>Atende.</b><br>2. Vv 4,0% e RBV 78%: atenderia à camada de rolamento, mas o RBV passa de 72%. É a pegadinha de quem decorou só os valores do rolamento.<br>3. Vv 3,5% e RBV 68%: RBV ok, mas Vv abaixo de 4%.<br>4. Vv 6,5% e RBV 66%: RBV ok, mas Vv acima de 6%.<br>5. Vv 5,5% e RBV 74%: Vv ok, mas RBV acima de 72%.<br>Para lembrar: o binder fica por baixo, precisa de menos ligante preenchendo os vazios, por isso tem mais vazios e menos RBV que a camada de rolamento.",
+   "fonte": "DNIT 031/2006-ES, item 5.2"
+  },
+  {
+   "id": "ce20-q24",
+   "sub": "temperaturas de usinagem",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Na usinagem de concreto asfáltico para o recapeamento de uma via municipal, a curva de viscosidade indicou que o CAP deve ser aquecido a 165 °C. Pela DNIT 031/2006-ES, os agregados devem ser aquecidos na faixa de:",
+   "alternativas": [
+    "175 °C a 177 °C",
+    "175 °C a 180 °C",
+    "150 °C a 155 °C",
+    "170 °C a 175 °C",
+    "165 °C a 177 °C"
+   ],
+   "correta": 0,
+   "explicacao": "Pela DNIT 031/2006-ES (item 5.4.3), os agregados são aquecidos de <b>10 °C a 15 °C acima</b> da temperatura do ligante, <b>sem ultrapassar 177 °C</b>.<br>1. Regra geral: 165 + 10 = 175 °C e 165 + 15 = 180 °C.<br>2. Exceção: o teto de 177 °C corta a faixa; o limite superior passa a ser 177 °C.<br>3. Faixa final: <b>175 °C a 177 °C</b>.<br>Erros que levam aos distratores: 175 °C a 180 °C aplica a regra e esquece o teto; 150 °C a 155 °C subtrai em vez de somar; 170 °C a 175 °C usa 5 °C a 10 °C acima; 165 °C a 177 °C começa na temperatura do ligante, sem o acréscimo mínimo de 10 °C. Lembre também que o próprio CAP deve ficar entre 107 °C e 177 °C (item 5.4.2).",
+   "fonte": "DNIT 031/2006-ES, itens 5.4.2 e 5.4.3"
+  },
+  {
+   "id": "ce20-q25",
+   "sub": "compactação do concreto asfáltico",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em um trecho em curva com superelevação, o fiscal da prefeitura acompanha a compactação do concreto asfáltico. Segundo a DNIT 031/2006-ES, a rolagem nesse trecho deve ser feita:",
+   "alternativas": [
+    "do eixo para os bordos, cobrindo metade da passada anterior.",
+    "do bordo mais alto para o mais baixo, cobrindo metade da anterior.",
+    "do bordo mais baixo para o mais alto, cobrindo metade da anterior.",
+    "do bordo mais baixo para o mais alto, cobrindo um quarto da anterior.",
+    "dos dois bordos para o eixo, sem sobreposição entre passadas."
+   ],
+   "correta": 2,
+   "explicacao": "A DNIT 031/2006-ES (item 5.4.6) traz a regra e a exceção:<br>• <b>em tangente</b>, a rolagem começa pelos <b>bordos</b> e avança em direção ao <b>eixo</b>;<br>• <b>em curva</b>, ela começa sempre do <b>ponto mais baixo para o mais alto</b> da seção superelevada, de modo que o material não escorra para o lado baixo;<br>• cada passada deve recobrir <b>pelo menos metade</b> da faixa compactada na passada anterior.<br>Distratores: \"do eixo para os bordos\" inverte a regra de tangente; \"do mais alto para o mais baixo\" empurra a mistura morro abaixo; \"um quarto\" erra o recobrimento; \"dos bordos para o eixo, sem sobreposição\" aplica a regra da tangente à curva e ainda deixa faixas mal compactadas entre as passadas.",
+   "fonte": "DNIT 031/2006-ES, item 5.4.6"
+  },
+  {
+   "id": "ce20-q26",
+   "sub": "controle do teor de ligante",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O recapeamento de uma avenida terá 2,1 km de extensão e pista com 10 m de largura. Pela DNIT 031/2006-ES, o número mínimo de determinações do teor de ligante por extração que a fiscalização deve exigir na pista é:",
+   "alternativas": [
+    "21",
+    "3",
+    "15",
+    "30",
+    "60"
+   ],
+   "correta": 3,
+   "explicacao": "A DNIT 031/2006-ES (item 7.2.1) exige, no mínimo, <b>uma determinação do teor de ligante a cada 700 m² de pista</b>, com tolerância de ± 0,3 em relação ao teor de projeto; a granulometria é feita sobre o mesmo material extraído.<br>1. Área: 2,1 km = 2.100 m; 2.100 × 10 = 21.000 m².<br>2. Número de ensaios: 21.000 ÷ 700 = <b>30</b>.<br>Distratores: 21 sai de dividir por 1.000 m²; 3 sai de dividir por 7.000; 15 considera só metade da largura (uma faixa de 5 m); 60 divide por 350 m², metade da área de referência. Repare que a VUNESP costuma dar a extensão em km e a largura em m: converta antes de multiplicar.",
+   "fonte": "DNIT 031/2006-ES, item 7.2.1"
+  },
+  {
+   "id": "ce20-q27",
+   "sub": "controle de espessura",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O projeto de recapeamento de uma rua prevê concreto asfáltico com 5,0 cm de espessura. Na medição de controle, segundo a tolerância da DNIT 031/2006-ES, o único valor medido que está fora do admitido é:",
+   "alternativas": [
+    "4,8 cm",
+    "4,7 cm",
+    "5,2 cm",
+    "4,9 cm",
+    "5,1 cm"
+   ],
+   "correta": 1,
+   "explicacao": "A DNIT 031/2006-ES (item 7.3) admite variação de <b>± 5%</b> na espessura de projeto.<br>1. 5% de 5,0 cm = 0,25 cm.<br>2. Faixa aceita: de 5,0 − 0,25 = <b>4,75 cm</b> a 5,0 + 0,25 = <b>5,25 cm</b>.<br>3. Testando: 4,8; 4,9; 5,1 e 5,2 cm estão dentro; <b>4,7 cm</b> fica abaixo de 4,75 cm e é o único fora.<br>Quem marca 4,8 cm ou 5,2 cm costuma usar ± 0,2 cm ou arredondar a tolerância para baixo. Não confunda com os outros números do mesmo item: desvio de alinhamento de ± 5 cm e folga máxima de 0,5 cm sob as réguas de 3,00 m e 1,20 m.",
+   "fonte": "DNIT 031/2006-ES, item 7.3"
+  },
+  {
+   "id": "ce20-q28",
+   "sub": "grau de compactação",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "A massa específica aparente de projeto de um concreto asfáltico é 2,50 g/cm³. A fiscalização extraiu corpos de prova da pista. Entre as massas específicas aparentes obtidas, a única que atende ao grau de compactação exigido pela DNIT 031/2006-ES é:",
+   "alternativas": [
+    "2,40 g/cm³",
+    "2,42 g/cm³",
+    "2,56 g/cm³",
+    "2,54 g/cm³",
+    "2,45 g/cm³"
+   ],
+   "correta": 4,
+   "explicacao": "Grau de compactação (GC) = massa específica aparente do corpo extraído ÷ massa específica de projeto × 100. A DNIT 031/2006-ES (item 7.2.2) exige GC de <b>97% a 101%</b>.<br>Atalho: dividir por 2,50 é o mesmo que multiplicar por 40.<br>1. 2,40 × 40 = 96,0% → abaixo de 97%.<br>2. 2,42 × 40 = 96,8% → abaixo de 97%, por pouco.<br>3. 2,45 × 40 = <b>98,0%</b> → dentro da faixa.<br>4. 2,54 × 40 = 101,6% → acima do teto de 101%.<br>5. 2,56 × 40 = 102,4% → acima do teto.<br>O erro mais comum é achar que \"quanto mais denso, melhor\": compactação acima do teto indica excesso de rolagem ou mistura fora do traço, e também é rejeitada. Outro erro é arredondar 96,8% para 97%.",
+   "fonte": "DNIT 031/2006-ES, item 7.2.2"
+  },
+  {
+   "id": "ce20-q29",
+   "sub": "defeitos do pavimento rígido",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Em vistoria de um corredor de ônibus em pavimento de concreto, o fiscal constata degraus entre placas vizinhas, nas juntas transversais, que provocam solavancos nos veículos. Esse defeito é denominado:",
+   "alternativas": [
+    "escalonamento.",
+    "bombeamento.",
+    "exsudação.",
+    "corrugação.",
+    "esborcinamento."
+   ],
+   "correta": 0,
+   "explicacao": "O <b>escalonamento</b> (ou degrau nas juntas) é o desnível entre placas adjacentes do pavimento rígido, em geral na junta transversal. Costuma ser consequência do <b>bombeamento</b>: com a passagem das cargas, a água acumulada sob a junta expulsa os finos da sub-base, abre-se um vazio sob uma das placas e ela afunda em relação à vizinha. Por isso o bombeamento é o distrator mais forte: é a causa, não o degrau em si (ele se reconhece pela lama ou pelos finos expelidos na junta). O esborcinamento é a quebra das bordas da placa junto à junta. Exsudação (ligante que aflora) e corrugação (ondas transversais) são defeitos de revestimento asfáltico, não de placas de concreto. A ausência de barras de transferência nas juntas transversais favorece o escalonamento.",
+   "fonte": "DNIT, terminologia de defeitos de pavimentos rígidos"
+  },
+  {
+   "id": "ce20-q30",
+   "sub": "defeitos do pavimento flexível",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Junto a um semáforo, em área de frenagem de ônibus, o revestimento asfáltico deslocou-se em relação à camada de baixo, com fendas em forma de meia-lua. O defeito e uma causa provável são:",
+   "alternativas": [
+    "exsudação, por excesso de ligante na mistura.",
+    "couro de jacaré, por fadiga do revestimento.",
+    "trinca em bloco, por retração térmica do ligante.",
+    "escorregamento, por falha da pintura de ligação.",
+    "panela, por desagregação localizada da mistura."
+   ],
+   "correta": 3,
+   "explicacao": "O <b>escorregamento</b> é o deslocamento do revestimento em relação à camada subjacente, com fendas em forma de <b>meia-lua</b>. Aparece onde há esforço horizontal intenso, como frenagem e aceleração em semáforos, pontos de ônibus e rampas. A causa típica é a <b>falta de aderência</b> entre as camadas: pintura de ligação ausente, insuficiente ou contaminada; também contribui mistura com baixa estabilidade. Os outros defeitos têm aparência diferente: exsudação é película brilhante de ligante na superfície; couro de jacaré são trincas interligadas em polígonos pequenos, por fadiga; trinca em bloco forma polígonos grandes, por retração; panela é buraco, sem fendas em meia-lua. A correção envolve remover a área afetada, executar pintura de ligação e recompor o revestimento.",
+   "fonte": "DNIT, terminologia de defeitos de pavimentos flexíveis; IPR-719 (manutenção)"
+  },
+  {
+   "id": "ce20-q31",
+   "sub": "fresagem e recapeamento",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Antes de recapear uma rua do centro, a prefeitura precisa remover parte do revestimento antigo, por corte com cilindro rotativo dentado, para não elevar o greide junto às guias e sarjetas. Esse serviço é a:",
+   "alternativas": [
+    "reciclagem.",
+    "imprimação.",
+    "fresagem.",
+    "selagem de trincas.",
+    "lama asfáltica."
+   ],
+   "correta": 2,
+   "explicacao": "A <b>fresagem</b> é o desbaste do revestimento por uma máquina com cilindro rotativo dotado de dentes (bits). Ela remove a camada deteriorada e permite <b>recapear sem subir o nível</b> da pista, o que é essencial em vias urbanas para manter a altura da guia, o escoamento pela sarjeta e o acesso a garagens. O material fresado pode ser reaproveitado, mas a <b>reciclagem</b> é outro serviço: a reincorporação do material antigo, com ligante ou cimento, numa nova camada; costuma vir depois da fresagem, e por isso é o distrator mais próximo. Selagem de trincas e lama asfáltica são serviços de conservação que <b>acrescentam</b> material à superfície; imprimação é aplicação de ligante sobre base granular, não remoção.",
+   "fonte": "DNIT, Manual de Restauração de Pavimentos Asfálticos"
+  },
+  {
+   "id": "ce20-q32",
+   "sub": "pavimento intertravado",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em praça executada pela prefeitura com blocos de concreto intertravados, após a primeira compactação das peças espalha-se areia fina sobre a superfície e compacta-se de novo. Essa areia tem a função principal de:",
+   "alternativas": [
+    "servir de camada de assentamento e de nivelamento final das peças.",
+    "preencher as juntas entre as peças e garantir o intertravamento.",
+    "impermeabilizar por completo a superfície do pavimento.",
+    "substituir a contenção lateral junto às guias e bordas.",
+    "dispensar a compactação da base granular sob as peças."
+   ],
+   "correta": 1,
+   "explicacao": "No pavimento intertravado (execução na NBR 15953:2011; peças na NBR 9781:2013) há <b>duas areias</b> com papéis diferentes:<br>• <b>areia de assentamento</b>: camada sob as peças, espalhada e sarrafeada antes do assentamento; serve de berço e acerta o nível;<br>• <b>areia de rejuntamento</b>: areia fina espalhada <b>sobre</b> as peças já assentadas e vibrada com placa vibratória; ela penetra e <b>preenche as juntas</b>, o que transmite esforços entre as peças e garante o intertravamento.<br>A pegadinha é trocar as duas areias. A contenção lateral (guias, meios-fios) é elemento à parte e continua obrigatória, porque impede que as peças da borda se desloquem. A areia não impermeabiliza: as juntas continuam permitindo alguma infiltração. E a base granular é compactada antes, de forma independente.",
+   "fonte": "NBR 15953:2011; NBR 9781:2013"
+  },
+  {
+   "id": "ce20-q33",
+   "sub": "pavimento rígido – método PCA",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "No dimensionamento de um pavimento de concreto simples para um corredor de ônibus pelo método da PCA de 1984, a espessura da placa é verificada por dois critérios de ruína. Esses critérios são:",
+   "alternativas": [
+    "deformação permanente e fadiga do revestimento.",
+    "punção da placa e cisalhamento da sub-base.",
+    "retração hidráulica e empenamento térmico.",
+    "expansão do subleito e bombeamento de finos.",
+    "fadiga do concreto e erosão da fundação."
+   ],
+   "correta": 4,
+   "explicacao": "O método da PCA (Portland Cement Association), versão de 1984, verifica a espessura da placa por dois critérios:<br>1. <b>Fadiga</b>: as tensões de tração na flexão causadas pela repetição das cargas consomem a resistência do concreto; o parâmetro do material é a <b>resistência à tração na flexão</b>, e o consumo total de fadiga deve ficar abaixo de 100%.<br>2. <b>Erosão</b>: as deflexões nos cantos e bordas da placa bombeiam e erodem o material de fundação, o que leva ao bombeamento e ao escalonamento; o dano por erosão também deve ficar abaixo de 100%.<br>Distratores: deformação permanente com fadiga é a dupla clássica dos métodos mecanísticos de pavimento <b>flexível</b>; retração e empenamento definem o espaçamento das juntas, não a espessura; bombeamento é consequência que o critério de erosão procura evitar, e expansão é requisito do material do subleito.",
+   "fonte": "PCA (1984), dimensionamento de pavimentos de concreto; DNIT, Manual de Pavimentos Rígidos"
+  },
+  {
+   "id": "ce20-q34",
+   "sub": "controle de deflexão",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para avaliar a capacidade estrutural de uma avenida antes de licitar sua restauração, a prefeitura contratou levantamento deflectométrico. Sobre esse controle, é correto afirmar que:",
+   "alternativas": [
+    "a viga Benkelman mede a deflexão sob eixo simples de rodas duplas de 8,2 t.",
+    "o FWD aplica a carga por um caminhão parado, medindo a deflexão estática.",
+    "quanto maior a deflexão medida, maior a capacidade estrutural do pavimento.",
+    "a viga Benkelman mede a irregularidade longitudinal da pista, expressa pelo IRI.",
+    "a deflexão é medida antes da compactação, para corrigir a umidade da base."
+   ],
+   "correta": 0,
+   "explicacao": "A <b>deflexão</b> é o deslocamento vertical da superfície sob uma carga conhecida; mede a resposta estrutural do conjunto de camadas.<br>• <b>Viga Benkelman</b>: a ponta de prova é colocada entre as rodas duplas do eixo traseiro simples de um caminhão carregado com <b>8,2 t</b> (o eixo-padrão); quando o caminhão se afasta, lê-se a deflexão recuperável. Por isso a opção correta.<br>• <b>FWD</b> (falling weight deflectometer): aplica a carga por <b>impacto</b> de um peso que cai sobre uma placa, e sensores (geofones) medem a bacia de deflexão; não usa caminhão parado.<br>Erros nos outros itens: deflexão alta indica pavimento <b>fraco</b>, não forte; o IRI mede irregularidade (conforto), com perfilômetros, e nada tem a ver com a viga; e a deflexão é medida na camada pronta, não antes da compactação.",
+   "fonte": "DNIT, Manual de Restauração de Pavimentos Asfálticos"
+  },
+  {
+   "id": "ce20-q35",
+   "sub": "fluxo de tráfego (conta inversa)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Numa contagem de tráfego feita pela prefeitura em uma via coletora, passaram 75 veículos em 5 minutos, de forma aproximadamente uniforme. O intervalo médio entre veículos é de:",
+   "alternativas": [
+    "15 s",
+    "0,25 s",
+    "40 s",
+    "4 s",
+    "1,25 s"
+   ],
+   "correta": 3,
+   "explicacao": "O intervalo médio (headway) é o tempo dividido pelo número de veículos.<br>1. Converta o tempo: 5 min = 5 × 60 = 300 s.<br>2. Intervalo: 300 ÷ 75 = <b>4 s</b>.<br>Conferência pelo fluxo horário: 75 veículos em 5 min equivalem a 75 × 12 = 900 veículos/h, e 3.600 ÷ 900 = 4 s. Distratores: 15 s confunde a taxa de 15 veículos por minuto com o intervalo; 0,25 s inverte a divisão (75 ÷ 300); 1,25 s divide 75 por 60, como se a contagem tivesse durado 1 minuto; 40 s é erro de casa decimal. A relação a guardar é: <b>veículos por hora = 3.600 ÷ intervalo em segundos</b>, que funciona nos dois sentidos.",
+   "fonte": "Engenharia de tráfego: fluxo = 3.600 ÷ intervalo médio"
+  },
+  {
+   "id": "ce20-q36",
+   "sub": "drenagem profunda",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na sondagem de uma estrada vicinal a ser pavimentada pelo município, o lençol freático foi encontrado a 0,80 m abaixo do greide de regularização. Para atender à profundidade mínima recomendada pelo Manual de Pavimentação do DNIT, o dreno profundo deve rebaixar o lençol, além do nível atual, em pelo menos:",
+   "alternativas": [
+    "1,50 m",
+    "0,70 m",
+    "2,30 m",
+    "1,00 m",
+    "0,50 m"
+   ],
+   "correta": 1,
+   "explicacao": "O Manual de Pavimentação do DNIT (IPR-719) recomenda que o lençol freático fique a pelo menos <b>1,50 m abaixo do greide de regularização</b>, para que a umidade não reduza a capacidade de suporte do subleito. Quem faz isso é o <b>dreno longitudinal profundo</b>.<br>1. Profundidade exigida: 1,50 m.<br>2. Profundidade atual: 0,80 m.<br>3. Rebaixamento adicional: 1,50 − 0,80 = <b>0,70 m</b>.<br>Distratores: 1,50 m é a profundidade final, não o rebaixamento que falta; 2,30 m soma as duas medidas; 1,00 m vem de outra regra do mesmo manual (substituir em pelo menos 1 m o material com CBR menor que 2%); 0,50 m não corresponde a nenhuma regra. Repare na pergunta deslocada: o enunciado pede quanto falta rebaixar, e não a profundidade mínima.",
+   "fonte": "DNIT, Manual de Pavimentação (IPR-719), drenagem"
+  },
+  {
+   "id": "ce20-q37",
+   "sub": "controle da base de solo-cimento",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A prefeitura executará 1,2 km de base de solo-cimento em camada única. Considerando que a especificação do DNIT manda determinar a umidade da mistura imediatamente antes da compactação a cada 40 m, o número mínimo dessas determinações no trecho é:",
+   "alternativas": [
+    "12",
+    "60",
+    "30",
+    "24",
+    "6"
+   ],
+   "correta": 2,
+   "explicacao": "Na base de solo-cimento, a umidade é determinada imediatamente antes da compactação a cada <b>40 m</b> de pista.<br>1. Converta: 1,2 km = 1.200 m.<br>2. Número de determinações: 1.200 ÷ 40 = <b>30</b>.<br>Conferência: 30 × 40 = 1.200 m. Distratores: 12 usa os 100 m do reforço do subleito, frequência que muita gente generaliza para todas as camadas; 60 usa 20 m, o espaçamento das estacas; 24 usa 50 m; 6 usa 200 m. A banca já cobrou esse número de forma direta: guarde 40 m para o solo-cimento e 100 m para o reforço.",
+   "fonte": "DNIT 143-ES (base de solo-cimento), controle de execução"
+  },
+  {
+   "id": "ce20-q38",
+   "sub": "pavimento urbano de concreto armado",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para um pátio de ônibus, a prefeitura projeta pavimento urbano de concreto armado com placa reforçada por armadura simples estrutural. A espessura mínima dessa placa é:",
+   "alternativas": [
+    "8 cm",
+    "10 cm",
+    "12 cm",
+    "20 cm",
+    "15 cm"
+   ],
+   "correta": 4,
+   "explicacao": "No pavimento urbano de concreto armado, a placa é reforçada por armadura ou por fibras estruturais, e a espessura mínima depende do tipo de reforço:<br>• armadura <b>dupla</b>: no mínimo <b>12 cm</b>;<br>• armadura <b>simples</b> estrutural ou <b>fibras</b>: no mínimo <b>15 cm</b>.<br>Como o enunciado fala em armadura simples, a resposta é 15 cm. O distrator mais forte é 12 cm, que vale para armadura dupla: com duas malhas a placa resiste melhor e pode ser mais fina. 8 cm e 10 cm ficam abaixo dos dois mínimos; 20 cm é espessura possível em projeto, mas não é o mínimo.",
+   "fonte": "Pavimento urbano de concreto armado (ABCP; valores já cobrados pela VUNESP)"
+  }
+ ]
+}

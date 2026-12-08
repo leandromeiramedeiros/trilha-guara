@@ -1,0 +1,1011 @@
+{
+ "id": "ce24",
+ "materia": "ce",
+ "titulo": "Desenho técnico, AutoCAD e normas ABNT",
+ "resumo": [
+  "<b>Molde da VUNESP</b>: uma questão por prova, quase sempre \"o comando do AutoCAD que faz X é\". Já caíram ARRAY (4 vezes), FILLET (2), CHAMFER, STRETCH, EXPLODE, POLYGON, FENCE, VPORTS e LTSCALE.",
+  "<b>ARRAY</b>: cópias ordenadas (retangular, polar ou por caminho). <b>OFFSET</b>: cópia paralela. <b>MIRROR</b>: espelha. <b>COPY</b>: cópia avulsa.",
+  "<b>FILLET</b> concorda com arco de raio dado (raio 0 fecha canto vivo); <b>CHAMFER</b> corta o canto com reta. <b>STRETCH</b> estica com seleção crossing; <b>EXPLODE</b> fragmenta blocos e polilinhas.",
+  "<b>Coordenadas</b>: absoluta <code>x,y</code> (da origem); relativa <code>@dx,dy</code>; polar <code>@distância&lt;ângulo</code>, com 0° à direita e sentido anti-horário.",
+  "<b>Seleção</b>: window (esquerda → direita, só o inteiro), crossing (direita → esquerda, o que toca), fence (o que a linha cruza). <b>Teclas</b>: F3 OSNAP, F7 GRID, F8 ORTHO, F9 SNAP, F10 POLAR, F11 OTRACK.",
+  "<b>LTSCALE</b>: escala global dos tracejados. <b>POLYGON</b>: polígono regular inscrito ou circunscrito. <b>VPORTS</b>: várias janelas de vista. Layers: desligar, congelar (não processa) e bloquear (visível, não editável).",
+  "<b>BIM</b>: objetos paramétricos com informação; mudanças se propagam a todas as vistas; IFC é o formato aberto. Lei 14.133/2021, art. 19, § 3º: BIM preferencial em obras de engenharia e arquitetura.",
+  "<b>Etapas</b> (NBR 16636-2:2017): levantamento → programa de necessidades → viabilidade → estudo preliminar → <b>anteprojeto</b> (partido definido e pré-dimensionado) → projeto legal → projeto básico (opcional; base da licitação de obra pública) → executivo.",
+  "<b>Desenho</b>: A0 = 841 × 1189 mm e cada formato é metade do anterior; cópias dobradas até A4 com carimbo visível no canto inferior direito; plano de corte da planta a cerca de 1,50 m; escala 1:50 → 1 cm = 50 cm."
+ ],
+ "normas": [
+  "ABNT NBR 6492:2021 – Documentação técnica para projetos arquitetônicos e urbanísticos – Requisitos (2ª edição)",
+  "ABNT NBR 16636-1 e 16636-2:2017 – Elaboração e desenvolvimento de serviços técnicos especializados de projetos arquitetônicos e urbanísticos",
+  "ABNT NBR 16752:2020 – Desenho técnico – Requisitos para apresentação em folhas de desenho (substitui as NBR 10068, 10582 e 13142: formatos, leiaute, legenda e dobramento)",
+  "ABNT NBR 16861:2020 – Desenho técnico – Requisitos para representação de linhas e escrita (substitui as NBR 8402 e 8403)",
+  "ABNT NBR 17006:2021 – Desenho técnico – Requisitos para representação dos métodos de projeção (substitui a NBR 10067)",
+  "ABNT NBR 17067:2022 – Desenho técnico – Requisitos para as especificidades das representações ortográficas (substitui a NBR 12298)",
+  "ABNT NBR 17068:2022 – Desenho técnico – Requisitos para representação de dimensões e tolerâncias (substitui a NBR 10126)",
+  "Lei 14.133/2021, art. 6º (anteprojeto, projeto básico e executivo) e art. 19, § 3º (BIM); Decreto 10.306/2020 (BIM em obras federais)"
+ ],
+ "licoes": [
+  {
+   "id": "ce24-l1",
+   "titulo": "AutoCAD: o comando que faz X",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Oito cadeiras em volta da mesa: copiar uma por uma?",
+     "html": "<p>Em toda prova de engenheiro da VUNESP cai uma questão de AutoCAD, quase sempre no molde <b>\"o comando que faz X é\"</b>.</p><svg viewBox=\"0 0 320 170\"><circle cx=\"160\" cy=\"85\" r=\"34\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"209.0\" y=\"76.0\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"192.0\" y=\"117.0\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"151.0\" y=\"134.0\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"117.0\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"93.0\" y=\"76.0\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"35.0\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"151.0\" y=\"18.0\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"192.0\" y=\"35.0\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"89\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">mesa</text><text x=\"160\" y=\"165\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">ARRAY polar: 1 cadeira desenhada, 8 no total</text></svg><p>O campeão é o <b>ARRAY</b>: você desenha um objeto e ele gera as cópias <b>ordenadas</b>, em volta de um centro ou em linhas e colunas.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "ARRAY: três arranjos",
+     "html": "<svg viewBox=\"0 0 320 130\"><rect x=\"70\" y=\"12\" width=\"16\" height=\"16\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"120\" y=\"12\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"170\" y=\"12\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"220\" y=\"12\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"44\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"120\" y=\"44\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"170\" y=\"44\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"220\" y=\"44\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"76\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"120\" y=\"76\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"170\" y=\"76\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"220\" y=\"76\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"122\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">ARRAY retangular: 3 linhas × 4 colunas = 12 pilares</text></svg><table><tbody><tr><td><b>Retangular</b></td><td>linhas × colunas: malha de pilares, luminárias</td></tr><tr><td><b>Polar</b></td><td>em volta de um centro: cadeiras, furos de flange</td></tr><tr><td><b>Caminho</b> (path)</td><td>ao longo de uma linha ou curva: postes numa rua</td></tr></tbody></table><div class=\"callout\">COPY faz cópias avulsas, uma de cada vez. ARRAY faz o lote ordenado de uma vez.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Para desenhar 20 pilares iguais numa malha de 4 linhas por 5 colunas, o comando mais indicado é",
+     "alternativas": [
+      "COPY",
+      "ARRAY",
+      "OFFSET",
+      "MIRROR"
+     ],
+     "correta": 1,
+     "explicacao": "ARRAY retangular gera as 20 cópias ordenadas de uma vez (4 × 5). COPY exigiria posicionar cada cópia à mão; OFFSET faz cópia paralela a uma distância; MIRROR espelha."
+    },
+    {
+     "t": "conceito",
+     "titulo": "FILLET arredonda, CHAMFER corta reto",
+     "html": "<svg viewBox=\"0 0 320 150\"><path d=\"M30 30 L30 90 A30 30 0 0 0 60 120 L130 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><path d=\"M190 30 L190 95 L215 120 L290 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"80\" y=\"22\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">FILLET</text><text x=\"80\" y=\"142\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">arco de raio dado</text><text x=\"240\" y=\"22\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">CHAMFER</text><text x=\"240\" y=\"142\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">corte reto (chanfro)</text></svg><ul><li><b>FILLET</b> (concordância): liga duas linhas por um <b>arco de raio dado</b>. Com raio 0, as linhas se prolongam e fecham um canto vivo.</li><li><b>CHAMFER</b> (chanfro): corta o canto com um <b>segmento reto</b>, definido por duas distâncias ou por distância e ângulo.</li></ul><div class=\"callout\">Chamfer soa como chanfro. O outro, o da curva, é o FILLET.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "No desenho de um meio-fio, você precisa concordar duas linhas que se encontram em ângulo com um arco de raio 50 cm. O comando é",
+     "alternativas": [
+      "CHAMFER",
+      "EXTEND",
+      "FILLET",
+      "OFFSET"
+     ],
+     "correta": 2,
+     "explicacao": "Concordar com arco de raio definido é FILLET. CHAMFER corta o canto com uma reta; EXTEND só prolonga uma linha até uma borda; OFFSET cria cópia paralela."
+    },
+    {
+     "t": "conceito",
+     "titulo": "STRETCH, EXTEND, SCALE e EXPLODE",
+     "html": "<table><tbody><tr><td><b>STRETCH</b></td><td>estica parte do desenho. Seleção por janela <b>crossing</b>: o que está todo dentro anda; o que a janela corta estica.</td></tr><tr><td><b>EXTEND</b></td><td>prolonga uma linha até encontrar uma borda. O oposto é o TRIM (apara).</td></tr><tr><td><b>SCALE</b></td><td>aumenta ou reduz o objeto inteiro por um fator, sem deformar.</td></tr><tr><td><b>EXPLODE</b></td><td>quebra objeto composto (bloco, polilinha, hachura, cota) em partes simples.</td></tr></tbody></table><p>Exemplo de STRETCH: aumentar um cômodo em 1 m sem redesenhar as paredes.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um bloco de porta inserido na planta precisa ter só uma das linhas alterada. Antes, é preciso desmembrá-lo em linhas e arcos independentes. O comando é",
+     "alternativas": [
+      "STRETCH",
+      "BLOCK",
+      "TRIM",
+      "EXPLODE",
+      "JOIN"
+     ],
+     "correta": 3,
+     "explicacao": "EXPLODE fragmenta o objeto composto em seus componentes. BLOCK faz o contrário (agrupa); JOIN une segmentos; TRIM apara; STRETCH estica."
+    },
+    {
+     "t": "dica",
+     "titulo": "Olho na banca: palavra-chave → comando",
+     "html": "<table><tbody><tr><td>cópias ordenadas, matriz, em série</td><td><b>ARRAY</b></td></tr><tr><td>cópia paralela a uma distância</td><td><b>OFFSET</b></td></tr><tr><td>cópia simétrica em relação a um eixo</td><td><b>MIRROR</b></td></tr><tr><td>arredondar, concordar</td><td><b>FILLET</b></td></tr><tr><td>chanfrar</td><td><b>CHAMFER</b></td></tr><tr><td>esticar por janela</td><td><b>STRETCH</b></td></tr><tr><td>fragmentar, desagrupar</td><td><b>EXPLODE</b></td></tr></tbody></table><div class=\"callout\">Os distratores de sempre: OFFSET, COPY, MIRROR, PLINE, SPLINE, BLOCK e OSNAP. A banca troca comandos vizinhos, como FILLET por CHAMFER e STRETCH por EXTEND.</div>"
+    }
+   ]
+  },
+  {
+   "id": "ce24-l2",
+   "titulo": "Coordenadas, seleção e teclas de função",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "A linha que foi parar no lugar errado",
+     "html": "<p>Você está no ponto A (10,10) e quer uma linha de 30 unidades para a direita. Digita <code>30,0</code>.</p><svg viewBox=\"0 0 320 170\"><line x1=\"30\" y1=\"140\" x2=\"300\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"30\" y1=\"140\" x2=\"30\" y2=\"15\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"30\" y=\"158\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">(0,0)</text><circle cx=\"80\" cy=\"90\" r=\"3\" fill=\"currentColor\"/><text x=\"80\" y=\"80\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">A (10,10)</text><line x1=\"80\" y1=\"90\" x2=\"230\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"230\" cy=\"90\" r=\"3\" fill=\"currentColor\"/><text x=\"250\" y=\"80\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">certo: @30,0</text><line x1=\"80\" y1=\"90\" x2=\"180\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><circle cx=\"180\" cy=\"140\" r=\"3\" fill=\"currentColor\"/><text x=\"200\" y=\"130\" text-anchor=\"start\" font-size=\"12\" fill=\"currentColor\">errado: 30,0</text></svg><p>A linha vai até o ponto (30,0) <b>medido da origem</b>. Faltou o <b>@</b>, que manda medir a partir do último ponto: <code>@30,0</code> leva a (40,10).</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Três jeitos de digitar um ponto",
+     "html": "<table><thead><tr><th>Tipo</th><th>Forma</th><th>Mede a partir</th></tr></thead><tbody><tr><td>Absoluta</td><td><code>40,10</code></td><td>da origem (0,0)</td></tr><tr><td>Relativa cartesiana</td><td><code>@30,0</code></td><td>do último ponto (Δx, Δy)</td></tr><tr><td>Relativa polar</td><td><code>@30&lt;0</code></td><td>do último ponto (distância e ângulo)</td></tr></tbody></table><svg viewBox=\"0 0 320 150\"><line x1=\"160\" y1=\"75\" x2=\"250\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"160\" y1=\"75\" x2=\"160\" y2=\"15\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"160\" y1=\"75\" x2=\"70\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"160\" y1=\"75\" x2=\"160\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M200 75 A40 40 0 0 0 160 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"262\" y=\"79\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\">0°</text><text x=\"160\" y=\"11\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">90°</text><text x=\"58\" y=\"79\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\">180°</text><text x=\"160\" y=\"148\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">270°</text><text x=\"214\" y=\"45\" text-anchor=\"start\" font-size=\"12\" fill=\"currentColor\">anti-horário</text></svg><p>O ângulo 0° aponta para a direita e cresce no sentido <b>anti-horário</b>.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Retângulo 40 × 20 com LINE",
+     "enunciado": "Com o comando LINE, desenhe um retângulo de 40 × 20 partindo da origem, usando coordenadas relativas.",
+     "passos": [
+      "<b>Primeiro ponto:</b> <code>0,0</code>. É absoluta: começa na origem.",
+      "<b>Base:</b> <code>@40,0</code>. Anda 40 em x e nada em y.",
+      "<b>Lado direito:</b> <code>@0,20</code>. Sobe 20.",
+      "<b>Topo:</b> <code>@-40,0</code>. Volta 40: para a esquerda o Δx é negativo.",
+      "<b>Fechar:</b> digite <code>C</code> (close), que liga ao ponto inicial."
+     ],
+     "resposta": "Vértices em (0,0), (40,0), (40,20) e (0,20). Em polar seria <code>@40&lt;0</code>, <code>@20&lt;90</code>, <code>@40&lt;180</code>. Checagem: 40 − 40 = 0 em x e 20 − 20 = 0 em y; o contorno fecha."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "A partir do ponto atual, você quer uma linha de 5 m inclinada a 30° com a horizontal. A entrada correta é",
+     "alternativas": [
+      "@5,30",
+      "@5&lt;30",
+      "5&lt;30",
+      "@30&lt;5"
+     ],
+     "correta": 1,
+     "explicacao": "Polar relativa: @distância&lt;ângulo. @5,30 é cartesiana (anda 5 em x e 30 em y). Sem o @, 5&lt;30 mede a partir da origem. @30&lt;5 inverte distância e ângulo."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Selecionar: window, crossing e fence",
+     "html": "<table><tbody><tr><td><b>Window</b></td><td>arraste da esquerda para a direita</td><td>pega só o que está <b>inteiro dentro</b></td></tr><tr><td><b>Crossing</b></td><td>arraste da direita para a esquerda</td><td>pega o que está dentro <b>ou toca</b> a janela</td></tr><tr><td><b>Fence</b></td><td>digite F e trace uma linha</td><td>pega tudo que a linha <b>cruza</b></td></tr></tbody></table><div class=\"callout\">O STRETCH depende do crossing: só estica o que a janela corta.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Para selecionar de uma vez todas as linhas cortadas por um traço desenhado através delas, sem desenhar janela, usa-se a opção",
+     "alternativas": [
+      "Window",
+      "Crossing",
+      "Fence",
+      "All"
+     ],
+     "correta": 2,
+     "explicacao": "Fence (cerca) seleciona tudo que a linha traçada cruza. Window e Crossing usam retângulo; All seleciona o desenho inteiro."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Teclas de função: os interruptores",
+     "html": "<table><tbody><tr><td><b>F3</b></td><td>OSNAP: captura pontos exatos (extremidade, meio, centro, interseção)</td></tr><tr><td><b>F7</b></td><td>GRID: mostra a grade</td></tr><tr><td><b>F8</b></td><td>ORTHO: só horizontal ou vertical</td></tr><tr><td><b>F9</b></td><td>SNAP: cursor anda em passos fixos</td></tr><tr><td><b>F10</b></td><td>POLAR: guia em ângulos definidos</td></tr><tr><td><b>F11</b></td><td>OTRACK: rastreia a partir dos pontos do OSNAP</td></tr></tbody></table><div class=\"callout\">Oito = Orto. F8 e F10 não ficam ligados juntos: ligar um desliga o outro.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Para garantir que uma parede seja desenhada perfeitamente horizontal, o projetista liga",
+     "alternativas": [
+      "OSNAP (F3)",
+      "GRID (F7)",
+      "ORTHO (F8)",
+      "OTRACK (F11)"
+     ],
+     "correta": 2,
+     "explicacao": "ORTHO trava o cursor na horizontal ou na vertical. OSNAP captura pontos de objetos; GRID só mostra a grade; OTRACK rastreia alinhamentos a partir de pontos capturados."
+    }
+   ]
+  },
+  {
+   "id": "ce24-l3",
+   "titulo": "Tracejado, polígono, layers, blocos e BIM",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "O tracejado que virou linha cheia",
+     "html": "<p>A rede de esgoto foi desenhada com linha tracejada, mas aparece contínua na tela. Não é defeito: a <b>escala do tipo de linha</b> está errada.</p><svg viewBox=\"0 0 320 120\"><line x1=\"20\" y1=\"25\" x2=\"200\" y2=\"25\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"2 2\"/><text x=\"210\" y=\"29\" text-anchor=\"start\" font-size=\"12\" fill=\"currentColor\">fator pequeno</text><line x1=\"20\" y1=\"60\" x2=\"200\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"14 7\"/><text x=\"210\" y=\"64\" text-anchor=\"start\" font-size=\"12\" fill=\"currentColor\">fator adequado</text><line x1=\"20\" y1=\"95\" x2=\"200\" y2=\"95\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"400 40\"/><text x=\"210\" y=\"99\" text-anchor=\"start\" font-size=\"12\" fill=\"currentColor\">fator grande</text></svg><p><b>LTSCALE</b> é o fator global que encolhe ou estica traços e espaços de todas as linhas não contínuas do desenho.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "POLYGON e VPORTS: dois que já caíram",
+     "html": "<svg viewBox=\"0 0 320 150\"><circle cx=\"80\" cy=\"70\" r=\"45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><polygon points=\"125.0,70.0 102.5,109.0 57.5,109.0 35.0,70.0 57.5,31.0 102.5,31.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"70\" r=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><polygon points=\"286.2,70.0 263.1,110.0 216.9,110.0 193.8,70.0 216.9,30.0 263.1,30.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"80\" y=\"140\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">inscrito</text><text x=\"240\" y=\"140\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">circunscrito</text></svg><ul><li><b>POLYGON</b>: polígono <b>regular</b> (lados iguais). Pede o número de lados, o centro e se é <b>inscrito</b> (vértices sobre o círculo) ou <b>circunscrito</b> (lados tangentes ao círculo). Retângulo é o RECTANG.</li><li><b>VPORTS</b>: divide a área de desenho em várias janelas de visualização (viewports), cada uma com sua vista e zoom.</li></ul>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Para desenhar um hexágono regular com os vértices sobre um círculo de raio conhecido, usa-se",
+     "alternativas": [
+      "RECTANG",
+      "POLYGON, opção inscrito",
+      "POLYGON, opção circunscrito",
+      "PLINE com seis cliques"
+     ],
+     "correta": 1,
+     "explicacao": "Vértices sobre o círculo = polígono inscrito. No circunscrito, o círculo toca o meio dos lados. RECTANG só faz retângulos; PLINE à mão não garante lados iguais."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Layers: desligar, congelar, bloquear",
+     "html": "<table><tbody><tr><td><b>Desligar</b> (off)</td><td>some da tela e da impressão</td></tr><tr><td><b>Congelar</b> (freeze)</td><td>some e o programa nem processa: arquivo pesado fica leve. A layer corrente não pode ser congelada.</td></tr><tr><td><b>Bloquear</b> (lock)</td><td>continua visível, mas não pode ser editada</td></tr></tbody></table><div class=\"callout\">A layer 0 não pode ser apagada nem renomeada. A layer Defpoints, criada pelas cotas, não sai na impressão.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Ao desenhar a elétrica sobre a planta de arquitetura, você quer ver as paredes sem risco de movê-las sem querer. A opção da layer é",
+     "alternativas": [
+      "desligar",
+      "congelar",
+      "bloquear",
+      "apagar com ERASE"
+     ],
+     "correta": 2,
+     "explicacao": "Bloquear mantém a layer visível e impede a edição. Desligar e congelar escondem as paredes; ERASE apagaria o desenho."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Blocos, XREF e arquivos",
+     "html": "<ul><li><b>BLOCK</b> agrupa objetos num bloco dentro do desenho. <b>WBLOCK</b> grava o bloco como arquivo separado. <b>INSERT</b> insere. Atributos guardam texto variável (número da porta).</li><li><b>XREF</b>: vincula outro arquivo; mudou o original, o desenho atualiza.</li></ul><table><tbody><tr><td>DWG</td><td>arquivo nativo</td><td>DXF</td><td>intercâmbio</td></tr><tr><td>DWT</td><td>modelo (template)</td><td>BAK</td><td>cópia de segurança</td></tr></tbody></table><p>Model space: desenho em tamanho real. Layout: monta a folha, com viewports em escala.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "CAD × BIM",
+     "html": "<table><thead><tr><th>CAD</th><th>BIM</th></tr></thead><tbody><tr><td>parede = duas linhas</td><td>parede = objeto paramétrico, com material, altura e custo</td></tr><tr><td>mudou a planta, refaz o corte à mão</td><td>mudou o modelo, plantas, cortes e quantitativos se atualizam</td></tr></tbody></table><ul><li><b>IFC</b>: formato aberto de troca entre programas BIM.</li><li>4D = tempo (cronograma); 5D = custo.</li><li>Lei 14.133/2021, art. 19, § 3º: o BIM será adotado preferencialmente em obras e serviços de engenharia e arquitetura, quando adequado ao objeto.</li></ul>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "A principal diferença do BIM em relação ao CAD tradicional é",
+     "alternativas": [
+      "permitir desenhar em 3D",
+      "trabalhar com objetos paramétricos com informações, que atualizam todas as vistas",
+      "gravar arquivos no formato DWG",
+      "imprimir em escala"
+     ],
+     "correta": 1,
+     "explicacao": "O CAD também desenha em 3D, grava DWG e imprime em escala. O que define o BIM é o modelo de objetos com informações e parâmetros: uma alteração se propaga para plantas, cortes e quantitativos."
+    }
+   ]
+  },
+  {
+   "id": "ce24-l4",
+   "titulo": "Etapas de projeto e normas de desenho",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Anteprojeto ou estudo preliminar?",
+     "html": "<p>Uma questão da VUNESP deu a definição e pediu o nome da etapa. Quem não sabe a ordem chuta.</p><svg viewBox=\"0 0 320 90\"><rect x=\"6\" y=\"20\" width=\"36\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"24\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">LV</text><line x1=\"42\" y1=\"34\" x2=\"50\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"50\" y=\"20\" width=\"36\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"68\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">PN</text><line x1=\"86\" y1=\"34\" x2=\"94\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"94\" y=\"20\" width=\"36\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"112\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">EV</text><line x1=\"130\" y1=\"34\" x2=\"138\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"138\" y=\"20\" width=\"36\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"156\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">EP</text><line x1=\"174\" y1=\"34\" x2=\"182\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"182\" y=\"20\" width=\"36\" height=\"28\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"218\" y1=\"34\" x2=\"226\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"226\" y=\"20\" width=\"36\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"244\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">PL</text><line x1=\"262\" y1=\"34\" x2=\"270\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"270\" y=\"20\" width=\"36\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"288\" y=\"39\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">PE</text><text x=\"156\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">AP = anteprojeto (o mais cobrado)</text><text x=\"160\" y=\"14\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">levantamento → … → executivo</text></svg><p>Ordem pela NBR 16636-2:2017: <b>levantamento → programa de necessidades → estudo de viabilidade → estudo preliminar → anteprojeto → projeto legal → projeto básico (opcional) → projeto executivo</b>.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "O que cada etapa entrega",
+     "html": "<table><tbody><tr><td><b>Programa de necessidades</b></td><td>ambientes, áreas, usuários, exigências</td></tr><tr><td><b>Estudo preliminar</b></td><td>concepção inicial: funções, formas, dimensões; pode ter várias versões</td></tr><tr><td><b>Anteprojeto</b></td><td>define e desenvolve o partido, pré-dimensiona os elementos e dá as definições gerais dos complementares, para aprovação do cliente</td></tr><tr><td><b>Projeto básico</b></td><td>opcional na norma; é a peça que a Lei 14.133/2021 exige para licitar a obra</td></tr><tr><td><b>Executivo</b></td><td>tudo para construir: detalhes, cotas, especificações</td></tr></tbody></table><p>Fonte: NBR 16636-2:2017.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "A etapa em que o partido arquitetônico é definido e desenvolvido, com pré-dimensionamento dos elementos construtivos, servindo de base para a aprovação pelo cliente, é o",
+     "alternativas": [
+      "estudo de viabilidade",
+      "estudo preliminar",
+      "anteprojeto",
+      "projeto executivo",
+      "levantamento de dados"
+     ],
+     "correta": 2,
+     "explicacao": "É a definição do anteprojeto. O estudo preliminar é a concepção inicial, ainda com versões; o executivo traz o detalhamento para a obra; viabilidade e levantamento vêm antes."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Folhas da série A e escala",
+     "html": "<svg viewBox=\"0 0 320 170\"><rect x=\"40\" y=\"10\" width=\"238\" height=\"150\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"159\" y1=\"10\" x2=\"159\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"159\" y1=\"85\" x2=\"278\" y2=\"85\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"218\" y1=\"85\" x2=\"218\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"218\" y1=\"122\" x2=\"278\" y2=\"122\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"100\" y=\"90\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">A1</text><text x=\"218\" y=\"52\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">A2</text><text x=\"188\" y=\"127\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">A3</text><text x=\"248\" y=\"108\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">A4</text><text x=\"248\" y=\"145\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">A4</text></svg><p><b>A0 = 841 × 1189 mm</b> (cerca de 1 m²). Cada formato é a <b>metade</b> do anterior: A1 594 × 841; A2 420 × 594; A3 297 × 420; A4 210 × 297.</p><p>No uso usual de projetos vão do A0 ao A4 (NBR 16752:2020); a cópia é dobrada até o tamanho A4, com o carimbo visível no canto inferior direito.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Parede de 6 m na escala 1:50",
+     "enunciado": "Uma parede de 6 m será desenhada em planta na escala 1:50. Quanto ela mede no papel?",
+     "passos": [
+      "<b>Leia a escala:</b> 1:50 quer dizer que 1 cm no papel vale 50 cm na obra.",
+      "<b>Mesma unidade:</b> 6 m = 600 cm.",
+      "<b>Divida pelo fator:</b> 600 ÷ 50 = 12 cm."
+     ],
+     "resposta": "<b>12 cm</b> no papel. Checagem: 12 × 50 = 600 cm = 6 m. Na escala 1:100 a mesma parede teria 6 cm."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Numa planta na escala 1:100, um cômodo mede 4 cm × 3 cm no papel. As dimensões reais são",
+     "alternativas": [
+      "40 cm × 30 cm",
+      "4 m × 3 m",
+      "40 m × 30 m",
+      "0,4 m × 0,3 m"
+     ],
+     "correta": 1,
+     "explicacao": "Multiplique por 100: 4 cm × 100 = 400 cm = 4 m; 3 cm × 100 = 300 cm = 3 m. 40 cm × 30 cm e 0,4 m × 0,3 m vêm de multiplicar só por 10; 40 m × 30 m erra a conversão de centímetro para metro."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Linhas e o corte da planta baixa",
+     "html": "<table><tbody><tr><td>contínua larga</td><td>contorno de elemento cortado</td></tr><tr><td>contínua estreita</td><td>cotas, hachuras</td></tr><tr><td>tracejada</td><td>arestas não visíveis</td></tr><tr><td>traço e ponto estreita</td><td>eixos e simetria</td></tr></tbody></table><p>A planta baixa é um corte horizontal; a altura recomendada do plano é de cerca de <b>1,50 m</b> (NBR 6492). Beirais e marquises, acima do plano, aparecem só em projeção, com linha interrompida estreita.</p>"
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar",
+     "html": "<ul><li>Comando pela função: ARRAY (cópias ordenadas), FILLET (arredonda), CHAMFER (chanfra), STRETCH (estica com crossing), EXPLODE (fragmenta), OFFSET (paralela), MIRROR (espelha).</li><li><code>@dx,dy</code> relativa; <code>@d&lt;ângulo</code> polar; 0° à direita, anti-horário.</li><li>FENCE, VPORTS, LTSCALE, POLYGON já caíram.</li><li>Anteprojeto: partido definido e pré-dimensionado.</li><li>A0 = 841 × 1189 mm; planta a 1,50 m.</li></ul><div class=\"callout\">A VUNESP não cita o número da NBR. Normas antigas mudaram: NBR 10068, 10582 e 13142 → 16752 (folhas, legenda e dobramento), 8402 e 8403 → 16861 (escrita e linhas), 10067 → 17006 (projeções), 12298 → 17067 (cortes), 10126 → 17068 (cotas).</div>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "ce24-f1",
+   "frente": "Comando que cria cópias ordenadas, em linhas e colunas ou em volta de um centro?",
+   "verso": "ARRAY: retangular (linhas × colunas), polar (em volta de um centro) ou por caminho (ao longo de uma curva)."
+  },
+  {
+   "id": "ce24-f2",
+   "frente": "O que faz o FILLET?",
+   "verso": "Concorda duas linhas com um arco de raio definido. Com raio 0, fecha um canto vivo."
+  },
+  {
+   "id": "ce24-f3",
+   "frente": "O que faz o CHAMFER?",
+   "verso": "Chanfra o canto: corta com um segmento reto definido por duas distâncias ou por distância e ângulo."
+  },
+  {
+   "id": "ce24-f4",
+   "frente": "O que faz o STRETCH e como se seleciona?",
+   "verso": "Estica parte do desenho. Seleção por crossing: o que está todo dentro se move; o que a janela corta estica."
+  },
+  {
+   "id": "ce24-f5",
+   "frente": "O que faz o EXPLODE?",
+   "verso": "Fragmenta objeto composto (bloco, polilinha, hachura, cota) em objetos simples."
+  },
+  {
+   "id": "ce24-f6",
+   "frente": "OFFSET × COPY × MIRROR?",
+   "verso": "OFFSET: cópia paralela a uma distância. COPY: cópia avulsa. MIRROR: cópia espelhada em relação a um eixo."
+  },
+  {
+   "id": "ce24-f7",
+   "frente": "TRIM × EXTEND?",
+   "verso": "TRIM apara a linha até uma borda; EXTEND prolonga a linha até uma borda."
+  },
+  {
+   "id": "ce24-f8",
+   "frente": "POLYGON: inscrito × circunscrito?",
+   "verso": "Inscrito: vértices sobre o círculo. Circunscrito: lados tangentes ao círculo. POLYGON só faz polígonos regulares."
+  },
+  {
+   "id": "ce24-f9",
+   "frente": "Para que serve o LTSCALE?",
+   "verso": "Fator global de escala dos tipos de linha: ajusta o tamanho de traços e espaços das linhas tracejadas e traço-ponto."
+  },
+  {
+   "id": "ce24-f10",
+   "frente": "Para que serve o VPORTS?",
+   "verso": "Divide a área de desenho em várias janelas de visualização (viewports)."
+  },
+  {
+   "id": "ce24-f11",
+   "frente": "Seleção FENCE?",
+   "verso": "Traça-se uma linha (cerca) e são selecionados os objetos que ela cruza."
+  },
+  {
+   "id": "ce24-f12",
+   "frente": "Window × Crossing?",
+   "verso": "Window (esquerda → direita): só o que está inteiro dentro. Crossing (direita → esquerda): o que está dentro ou toca."
+  },
+  {
+   "id": "ce24-f13",
+   "frente": "Coordenada relativa cartesiana?",
+   "verso": "<code>@dx,dy</code>, medida a partir do último ponto. Sem @ é absoluta, medida da origem."
+  },
+  {
+   "id": "ce24-f14",
+   "frente": "Coordenada relativa polar?",
+   "verso": "<code>@distância&lt;ângulo</code>. Ângulo 0° para a direita, crescendo no sentido anti-horário."
+  },
+  {
+   "id": "ce24-f15",
+   "frente": "F3 e F8 no AutoCAD?",
+   "verso": "F3 liga/desliga OSNAP (captura de pontos). F8 liga/desliga ORTHO (só horizontal e vertical)."
+  },
+  {
+   "id": "ce24-f16",
+   "frente": "F7, F9, F10 e F11?",
+   "verso": "F7 GRID (grade); F9 SNAP (passos fixos); F10 POLAR (ângulos guiados); F11 OTRACK (rastreio a partir do OSNAP). F8 e F10 se excluem."
+  },
+  {
+   "id": "ce24-f17",
+   "frente": "Layer desligada × congelada × bloqueada?",
+   "verso": "Desligada: some. Congelada: some e não é processada. Bloqueada: visível, mas não editável."
+  },
+  {
+   "id": "ce24-f18",
+   "frente": "BLOCK × WBLOCK?",
+   "verso": "BLOCK cria bloco dentro do desenho atual. WBLOCK grava o bloco como arquivo DWG separado."
+  },
+  {
+   "id": "ce24-f19",
+   "frente": "DWG, DXF, DWT e BAK?",
+   "verso": "DWG: nativo. DXF: intercâmbio. DWT: modelo (template). BAK: cópia de segurança."
+  },
+  {
+   "id": "ce24-f20",
+   "frente": "O que distingue o BIM do CAD?",
+   "verso": "Objetos paramétricos com informações (material, custo); a mudança no modelo atualiza plantas, cortes e quantitativos. Troca aberta pelo IFC."
+  },
+  {
+   "id": "ce24-f21",
+   "frente": "Etapa de projeto que define e desenvolve o partido, com pré-dimensionamento?",
+   "verso": "Anteprojeto (NBR 16636-2:2017)."
+  },
+  {
+   "id": "ce24-f22",
+   "frente": "Ordem das etapas do projeto arquitetônico?",
+   "verso": "Levantamento, programa de necessidades, estudo de viabilidade, estudo preliminar, anteprojeto, projeto legal, projeto básico (opcional), projeto executivo (NBR 16636-2:2017)."
+  },
+  {
+   "id": "ce24-f23",
+   "frente": "Altura recomendada do plano de corte da planta baixa?",
+   "verso": "Cerca de 1,50 m (NBR 6492), podendo variar se informado."
+  },
+  {
+   "id": "ce24-f24",
+   "frente": "Escala 1:50: 6 m de parede medem quanto no papel?",
+   "verso": "600 cm ÷ 50 = 12 cm."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "ce24-q1",
+   "sub": "AutoCAD – ARRAY polar",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No projeto de um reservatório circular, o engenheiro já desenhou um furo e precisa obter 12 furos iguais, igualmente espaçados ao longo de uma circunferência. No AutoCAD, o comando mais adequado para essa tarefa é",
+   "alternativas": [
+    "OFFSET, com distância igual ao raio",
+    "MIRROR, com eixo passando pelo centro",
+    "ARRAY, no arranjo polar",
+    "STRETCH, com seleção por janela cruzada",
+    "SCALE, com fator de escala igual a 12"
+   ],
+   "correta": 2,
+   "explicacao": "ARRAY gera cópias ordenadas de um objeto em arranjo retangular (linhas e colunas), polar (em torno de um centro) ou ao longo de um caminho. No arranjo polar basta informar o centro, o número de itens (12) e o ângulo a preencher (360°), e as cópias saem igualmente espaçadas. Os distratores são os comandos que a VUNESP costuma colocar ao lado: OFFSET faz uma cópia paralela a uma distância, o que transformaria o furo num círculo concêntrico maior, e não em 12 furos; MIRROR produz apenas uma cópia espelhada; STRETCH estica objetos cruzados pela seleção; SCALE muda o tamanho do objeto, multiplicando-o por 12, sem copiar nada. ARRAY é o comando mais cobrado do tópico (já apareceu 4 vezes em provas da banca).",
+   "fonte": "Documentação do AutoCAD, comando ARRAY"
+  },
+  {
+   "id": "ce24-q2",
+   "sub": "AutoCAD – FILLET",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na planta de uma cozinha, o canto de uma bancada foi desenhado com duas linhas perpendiculares. O projetista quer arredondá-lo com um arco tangente de raio 5 cm, aparando automaticamente as sobras das linhas. O comando do AutoCAD que realiza essa operação é",
+   "alternativas": [
+    "FILLET",
+    "CHAMFER",
+    "ARC",
+    "OFFSET",
+    "EXTEND"
+   ],
+   "correta": 0,
+   "explicacao": "FILLET (concordância) une dois objetos por um arco de raio definido, tangente a ambos, e apara ou prolonga as linhas até os pontos de tangência. Com raio 0, o mesmo comando fecha um canto vivo. Por que os outros falham: CHAMFER também trata cantos, mas com um segmento reto (chanfro), não com arco; ARC desenha um arco isolado, sem aparar as linhas nem garantir tangência automática; OFFSET cria cópia paralela; EXTEND prolonga um objeto até uma aresta-limite. A confusão FILLET × CHAMFER é a pegadinha clássica: arco = FILLET, reta = CHAMFER.",
+   "fonte": "Documentação do AutoCAD, comandos FILLET e CHAMFER"
+  },
+  {
+   "id": "ce24-q3",
+   "sub": "AutoCAD – CHAMFER",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No detalhe de uma mísula entre viga e pilar, o canto vivo entre duas linhas perpendiculares deve ser substituído por um segmento reto que corta 15 cm em cada linha. No AutoCAD, o comando adequado é",
+   "alternativas": [
+    "FILLET, com raio de 15 cm",
+    "TRIM, com aresta de corte a 15 cm",
+    "EXTEND, com limite a 15 cm do canto",
+    "CHAMFER, com as duas distâncias de 15 cm",
+    "BREAK, com dois pontos a 15 cm do canto"
+   ],
+   "correta": 3,
+   "explicacao": "CHAMFER (chanfro) liga dois objetos não paralelos por um segmento reto, definido por duas distâncias medidas a partir do canto (aqui, 15 cm e 15 cm) ou por uma distância e um ângulo. É exatamente a forma de uma mísula. Os distratores: FILLET com raio 15 cm produziria um arco, não uma reta; TRIM apenas apara as linhas numa aresta de corte já existente, sem criar o segmento inclinado; EXTEND prolonga, e as linhas aqui precisam ser encurtadas; BREAK abre um vão numa linha, também sem desenhar o chanfro. Regra para memorizar: canto arredondado é FILLET, canto cortado em reta é CHAMFER.",
+   "fonte": "Documentação do AutoCAD, comando CHAMFER"
+  },
+  {
+   "id": "ce24-q4",
+   "sub": "AutoCAD – STRETCH e modos de seleção",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Para aumentar em 1 m o comprimento de um cômodo já desenhado, o projetista quer deslocar uma parede inteira e, ao mesmo tempo, alongar as paredes ligadas a ela, sem redesenhar nada. No AutoCAD, deve-se usar",
+   "alternativas": [
+    "MOVE, selecionando por janela cruzada (crossing)",
+    "STRETCH, selecionando por janela cruzada (crossing)",
+    "STRETCH, selecionando por janela comum (window)",
+    "SCALE, selecionando por janela comum (window)",
+    "EXTEND, usando a parede deslocada como limite"
+   ],
+   "correta": 1,
+   "explicacao": "STRETCH estica objetos e exige seleção por janela cruzada (crossing, arrastada da direita para a esquerda) ou polígono cruzado. Os objetos totalmente dentro da janela são deslocados (a parede a mover) e os que são cortados por ela têm só as extremidades internas deslocadas, ou seja, são esticados (as paredes ligadas). Os erros: com STRETCH e janela comum (window), só entram objetos inteiros, que seriam apenas movidos, e nada estica; MOVE desloca tudo o que foi selecionado, sem alongar; SCALE altera o tamanho de todo o conjunto de forma proporcional, não só um comprimento; EXTEND resolveria parte do problema, mas exigiria mover a parede antes e prolongar linha por linha, o que não é uma operação única. O comando e o modo de seleção andam juntos: STRETCH + crossing.",
+   "fonte": "Documentação do AutoCAD, comando STRETCH"
+  },
+  {
+   "id": "ce24-q5",
+   "sub": "AutoCAD – EXPLODE",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "O contorno de um terreno foi desenhado como uma única polilinha. Para editar cada lado separadamente, o projetista precisa transformá-la em segmentos de linha independentes. No AutoCAD, o comando que faz isso é",
+   "alternativas": [
+    "JOIN",
+    "OFFSET",
+    "BLOCK",
+    "PURGE",
+    "EXPLODE"
+   ],
+   "correta": 4,
+   "explicacao": "EXPLODE decompõe um objeto composto nos seus componentes: a polilinha vira linhas e arcos independentes; um bloco vira os objetos que o formam; uma cota ou uma hachura viram linhas, textos e setas soltos. O distrator mais perigoso é JOIN, que faz o caminho inverso: une segmentos separados num só objeto. OFFSET cria uma cópia paralela da polilinha inteira; BLOCK agrupa objetos num bloco, isto é, também faz o contrário do pedido; PURGE remove do arquivo definições não usadas (layers, blocos, estilos), sem tocar nos objetos desenhados. Mnemônico: EXPLODE \"explode\" o objeto em pedaços.",
+   "fonte": "Documentação do AutoCAD, comando EXPLODE"
+  },
+  {
+   "id": "ce24-q6",
+   "sub": "AutoCAD – LTSCALE",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Num desenho de implantação, as linhas de eixo, configuradas com tipo traço e ponto, aparecem na tela como linhas contínuas, porque os traços ficaram minúsculos em relação ao tamanho do desenho. Para ajustar de forma global o tamanho dos traços e espaços, usa-se",
+   "alternativas": [
+    "LWEIGHT, que altera a espessura das linhas",
+    "SCALE, que altera o tamanho dos objetos",
+    "LTSCALE, que altera a escala dos tipos de linha",
+    "DIMSCALE, que altera a escala das cotas",
+    "ZOOM, que altera a escala de visualização"
+   ],
+   "correta": 2,
+   "explicacao": "LTSCALE é o fator global de escala dos tipos de linha (linetypes): aumentando-o, os traços e os espaços de uma linha tracejada ou de traço e ponto ficam maiores e o padrão volta a aparecer. Os distratores trocam a grandeza: LWEIGHT controla a espessura (largura) da linha, não o comprimento dos traços; SCALE muda o tamanho real dos objetos, o que estragaria as medidas do desenho; DIMSCALE ajusta apenas o tamanho de setas, textos e afastamentos das cotas; ZOOM aproxima a vista, mas não altera o padrão em relação ao desenho e não resolve a impressão. LTSCALE já caiu como resposta em prova da VUNESP no molde \"o comando que faz X\".",
+   "fonte": "Documentação do AutoCAD, variável LTSCALE"
+  },
+  {
+   "id": "ce24-q7",
+   "sub": "AutoCAD – coordenadas relativas cartesianas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No AutoCAD, com o comando LINE, o primeiro ponto é digitado como 10,20. Em seguida, digita-se @30,0 e, depois, @0,15. As coordenadas absolutas do último ponto informado são",
+   "alternativas": [
+    "30,15",
+    "55,20",
+    "10,35",
+    "40,35",
+    "40,20"
+   ],
+   "correta": 3,
+   "explicacao": "O símbolo @ indica coordenada relativa: os valores são deslocamentos (Δx, Δy) a partir do último ponto, e não a partir da origem. Passo 1: primeiro ponto, absoluto, (10, 20). Passo 2: @30,0 soma 30 em x e 0 em y, chegando a (40, 20). Passo 3: @0,15 soma 0 em x e 15 em y, chegando a (40, 35). Os distratores: 30,15 ignora o @ e soma só os deslocamentos a partir da origem; 40,20 para no segundo ponto; 10,35 aplica apenas o último deslocamento ao primeiro ponto; 55,20 lê @0,15 com x e y trocados. Lembre: x vem sempre antes de y, e o @ manda contar a partir de onde você está.",
+   "fonte": "Documentação do AutoCAD, entrada de coordenadas"
+  },
+  {
+   "id": "ce24-q8",
+   "sub": "AutoCAD – coordenadas polares relativas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No AutoCAD, com a convenção padrão de ângulos, uma linha parte do ponto 50,50 com a entrada @20<90 e, do fim dela, segue outra com @20<180. As coordenadas absolutas do ponto final são",
+   "alternativas": [
+    "30,70",
+    "70,30",
+    "30,30",
+    "70,70",
+    "50,90"
+   ],
+   "correta": 0,
+   "explicacao": "Na entrada polar relativa @distância<ângulo, o ângulo é medido a partir do sentido positivo do eixo X (0° aponta para a direita) e cresce no sentido anti-horário: 90° aponta para cima e 180° para a esquerda. Passo 1: @20<90 sobe 20, de (50, 50) para (50, 70). Passo 2: @20<180 anda 20 para a esquerda, de (50, 70) para (30, 70). Os distratores: 70,30 mede o ângulo a partir do norte no sentido horário, como numa bússola; 30,30 mede a partir de X, mas no sentido horário (90° para baixo); 70,70 erra o sentido de 180° e anda para a direita; 50,90 soma os dois comprimentos na vertical, ignorando o segundo ângulo.",
+   "fonte": "Documentação do AutoCAD, entrada de coordenadas polares"
+  },
+  {
+   "id": "ce24-q9",
+   "sub": "Formatos da série A",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Na série A de formatos de papel, cada formato é obtido dividindo o anterior ao meio, pelo lado maior. A área de uma folha A1 equivale à área de quantas folhas A4?",
+   "alternativas": [
+    "3",
+    "4",
+    "6",
+    "8",
+    "16"
+   ],
+   "correta": 3,
+   "explicacao": "Cada passo na série A divide a área por 2. Passo 1: A1 = 2 folhas A2. Passo 2: cada A2 = 2 folhas A3, então A1 = 4 folhas A3. Passo 3: cada A3 = 2 folhas A4, então A1 = 8 folhas A4. Em fórmula: são 3 passos, e 2³ = 8. Os distratores: 3 conta os passos sem elevar 2 ao expoente; 6 soma 2 + 2 + 2 em vez de multiplicar; 4 para no A3; 16 parte do A0 (A0 tem 16 folhas A4). Para conferir: o A0 mede 841 mm × 1189 mm, com cerca de 1 m², e o A4 mede 210 mm × 297 mm, cerca de 1/16 de m²; o A1, metade do A0, tem cerca de 0,5 m², ou seja, 8 folhas A4.",
+   "fonte": "ISO 216 e NBR 16752:2020 (formatos da série A)"
+  },
+  {
+   "id": "ce24-q10",
+   "sub": "Dobramento e carimbo",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Segundo as normas da ABNT de desenho técnico, as cópias de desenhos em formatos maiores devem ser dobradas de modo que",
+   "alternativas": [
+    "resultem no formato A3, com o carimbo totalmente visível",
+    "resultem no formato A4, com o carimbo totalmente visível",
+    "resultem no formato A4, com o carimbo dobrado para dentro",
+    "resultem no formato A4, com a aba de fixação à direita",
+    "resultem no formato A5, com o carimbo no canto superior"
+   ],
+   "correta": 1,
+   "explicacao": "As normas de apresentação de folhas (NBR 16752:2020, que substituiu a antiga NBR 13142 de dobramento) e a NBR 6492:2021 mandam dobrar as cópias até obter o formato A4 ao final, deixando uma aba à esquerda para fixação em pastas e mantendo o carimbo (legenda) totalmente visível. O carimbo fica no canto inferior direito da folha, justamente para aparecer na frente da folha dobrada. Os distratores trocam um detalhe de cada vez: A3 e A5 erram o formato final (o A4 é o formato de arquivo); carimbo dobrado para dentro impediria identificar a prancha sem abri-la; aba à direita inverte o lado de fixação, que é o esquerdo.",
+   "fonte": "NBR 16752:2020 (antiga NBR 13142, dobramento); NBR 6492:2021"
+  },
+  {
+   "id": "ce24-q12",
+   "sub": "Planta de situação × implantação – NBR 6492:2021",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "De acordo com a NBR 6492:2021, o desenho que situa a área de intervenção em relação aos terrenos vizinhos, à quadra e aos logradouros é denominado planta de",
+   "alternativas": [
+    "situação",
+    "implantação",
+    "cobertura",
+    "pavimento",
+    "levantamento"
+   ],
+   "correta": 0,
+   "explicacao": "A NBR 6492:2021 define a planta de situação como o desenho que situa a área de intervenção em relação aos terrenos vizinhos, à quadra e aos logradouros: é a visão \"de longe\", do lote dentro do quarteirão. O distrator principal é a planta de implantação, que olha para dentro do lote: localiza e dimensiona a edificação no terreno, com recuos, projeção da cobertura e áreas permeáveis. A planta de cobertura mostra telhados, caimentos e calhas; a planta de pavimento é a vista superior resultante de um plano secante horizontal; levantamento é uma etapa do projeto (coleta de dados do terreno), não um tipo de planta definido para essa finalidade. Mnemônico: situação = situa o lote na cidade; implantação = implanta o prédio no lote.",
+   "fonte": "NBR 6492:2021 (termos e definições)"
+  },
+  {
+   "id": "ce24-q13",
+   "sub": "Escalas – cálculo",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Numa planta de situação, uma rua com 15 m de largura real aparece desenhada com 6 cm. A escala desse desenho é",
+   "alternativas": [
+    "1:25",
+    "1:200",
+    "1:250",
+    "1:500",
+    "1:2.500"
+   ],
+   "correta": 2,
+   "explicacao": "Escala é a relação entre a medida no desenho e a medida real, sempre na mesma unidade. Passo 1: converta a medida real para centímetros: 15 m = 1.500 cm. Passo 2: divida o real pelo desenho: 1.500 ÷ 6 = 250. Passo 3: escala 1:250, usada em plantas de situação. Conferência: em 1:250, 1 cm no papel vale 2,5 m; 6 cm valem 15 m. Os distratores: 1:25 converte metros em decímetros (150 ÷ 6); 1:2.500 converte metros em milímetros e não converte o desenho (15.000 ÷ 6); 1:200 e 1:500 são escalas usuais vizinhas escolhidas por aproximação, sem fazer a conta.",
+   "fonte": "Cálculo de escala (conteúdo consagrado)"
+  },
+  {
+   "id": "ce24-q14",
+   "sub": "Planta baixa – altura do plano de corte",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A NBR 6492 recomenda, para a representação da planta de pavimento (planta baixa), que o plano secante horizontal seja posicionado, em relação ao piso, a uma altura de cerca de",
+   "alternativas": [
+    "0,90 m",
+    "1,00 m",
+    "1,20 m",
+    "1,50 m",
+    "2,10 m"
+   ],
+   "correta": 3,
+   "explicacao": "A NBR 6492 recomenda que o plano secante horizontal da planta fique a cerca de 1,50 m do piso; outra altura pode ser adotada, desde que informada. Nessa altura o corte atravessa portas e a maioria das janelas, mostrando os vãos, enquanto peitoris aparecem abaixo do plano. Os distratores são alturas de outros elementos da obra que o candidato confunde: 0,90 m e 1,00 m lembram altura de peitoril, bancada ou guarda-corpo; 1,20 m é uma altura intermediária sem respaldo na norma; 2,10 m é a altura usual de porta, e um corte nessa altura deixaria de mostrar as janelas como vãos.",
+   "fonte": "NBR 6492 (representação de projetos de arquitetura)"
+  },
+  {
+   "id": "ce24-q15",
+   "sub": "Normas de desenho técnico vigentes",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Na revisão das normas de desenho técnico da ABNT feita a partir de 2020, a antiga NBR 8403, que tratava da aplicação de linhas em desenhos, foi substituída pela",
+   "alternativas": [
+    "NBR 16752:2020",
+    "NBR 16861:2020",
+    "NBR 17006:2021",
+    "NBR 17068:2022",
+    "NBR 6492:2021"
+   ],
+   "correta": 1,
+   "explicacao": "A NBR 16861:2020 reúne as regras de linhas e de escrita em desenho técnico e substituiu a NBR 8403:1984. Os distratores são as outras normas do mesmo pacote de revisão: a NBR 16752:2020 trata das folhas de desenho (formatos, leiaute) e substituiu a NBR 10582; a NBR 17006:2021 trata dos métodos de projeção (vistas) e substituiu a NBR 10067; a NBR 17068:2022 trata da indicação de dimensões e tolerâncias (cotagem) e substituiu a NBR 10126. A NBR 6492:2021 é a norma de documentação técnica de projetos arquitetônicos; ela traz uma tabela de linhas para arquitetura, mas não substituiu a norma geral de linhas. Associação rápida: 16752 folha, 16861 linha, 17006 projeção, 17068 cota.",
+   "fonte": "Boufleur (UFRN), Normas ABNT/NBR de Desenho Técnico: atualização 2020-22"
+  },
+  {
+   "id": "ce24-q16",
+   "sub": "Perspectiva isométrica",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na perspectiva isométrica de um cubo, os três eixos isométricos formam entre si ângulos iguais, e as arestas que no objeto são horizontais aparecem no desenho inclinadas em relação à horizontal. Esses ângulos valem, respectivamente,",
+   "alternativas": [
+    "90° entre os eixos e 45° com a horizontal",
+    "120° entre os eixos e 45° com a horizontal",
+    "90° entre os eixos e 30° com a horizontal",
+    "135° entre os eixos e 45° com a horizontal",
+    "120° entre os eixos e 30° com a horizontal"
+   ],
+   "correta": 4,
+   "explicacao": "Na isometria (\"medidas iguais\"), os três eixos são igualmente inclinados em relação ao plano de projeção, por isso formam entre si três ângulos iguais: 360° ÷ 3 = 120°. Com o eixo da altura na vertical, cada eixo inclinado faz 120° com ele; como a horizontal faz 90° com a vertical, o eixo fica 120° − 90° = 30° acima da horizontal, e é com esse ângulo de 30° que se traçam as arestas horizontais (pelo esquadro de 30°/60°). Os distratores misturam a isometria com a perspectiva cavaleira, em que a face frontal fica em verdadeira grandeza (eixos a 90°) e as fugantes costumam ser traçadas a 45°, com redução de medida: daí as opções com 90° e com 45°. A opção com 135° soma 90° + 45°, ângulo entre a fugante da cavaleira e um eixo, e também não é isométrica.",
+   "fonte": "Desenho técnico – perspectivas axonométricas (conteúdo consagrado)"
+  },
+  {
+   "id": "ce24-q17",
+   "sub": "Etapas do projeto arquitetônico",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Conforme a NBR 16636-2:2017, que trata das etapas do projeto arquitetônico, assinale a alternativa que apresenta, na ordem correta, quatro dessas etapas.",
+   "alternativas": [
+    "anteprojeto, estudo preliminar, projeto legal, projeto executivo",
+    "estudo preliminar, projeto legal, anteprojeto, projeto executivo",
+    "estudo preliminar, anteprojeto, projeto legal, projeto executivo",
+    "estudo preliminar, anteprojeto, projeto executivo, projeto legal",
+    "projeto legal, estudo preliminar, anteprojeto, projeto executivo"
+   ],
+   "correta": 2,
+   "explicacao": "A NBR 16636-2:2017 ordena as etapas: levantamento (LV), programa de necessidades (PN), estudo de viabilidade (EV), estudo preliminar (EP), anteprojeto (AP), projeto legal (PL), projeto básico (PB, opcional) e projeto para execução (PE). A lógica: o estudo preliminar é a concepção inicial; o anteprojeto define e pré-dimensiona o partido e serve de base para a documentação dos órgãos oficiais; o projeto legal é o que vai para aprovação na prefeitura; e o executivo, com todos os detalhes, cotas e especificações, vem por último. Os distratores invertem pares vizinhos: anteprojeto antes do estudo preliminar; projeto legal antes do anteprojeto (sem partido definido, não há o que aprovar); executivo antes do legal; e legal no início, como se a aprovação dispensasse projeto.",
+   "fonte": "NBR 16636-2:2017 (etapas do projeto arquitetônico)"
+  },
+  {
+   "id": "ce24-q18",
+   "sub": "AutoCAD – quadro de comandos",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Considere as afirmações sobre comandos do AutoCAD.<br>I. OFFSET cria uma cópia paralela de um objeto a uma distância especificada.<br>II. MIRROR gira objetos em torno de um ponto-base, segundo um ângulo informado.<br>III. POLYGON desenha polígonos regulares, que podem ser inscritos ou circunscritos a um círculo.<br>IV. TRIM prolonga objetos até que encontrem uma aresta-limite escolhida.<br>Está correto o que se afirma em",
+   "alternativas": [
+    "I e III, apenas.",
+    "I, II e III, apenas.",
+    "II e IV, apenas.",
+    "I, III e IV, apenas.",
+    "III e IV, apenas."
+   ],
+   "correta": 0,
+   "explicacao": "I – correta: OFFSET gera cópia paralela (linha, arco, círculo ou polilinha) à distância informada; é o comando para dar espessura a paredes. II – errada: girar em torno de um ponto-base é ROTATE; MIRROR cria a imagem espelhada em relação a um eixo definido por dois pontos. III – correta: POLYGON desenha polígonos regulares de 3 a 1.024 lados, inscritos (vértices sobre o círculo) ou circunscritos (lados tangentes ao círculo), ou ainda pela aresta. IV – errada: prolongar até uma aresta-limite é EXTEND; TRIM faz o oposto, apara o que passa de uma aresta de corte. Logo, só I e III. As alternativas que incluem II ou IV caem na troca entre pares de comandos (MIRROR × ROTATE, TRIM × EXTEND), molde em que a VUNESP apresenta comandos com descrições trocadas.",
+   "fonte": "Documentação do AutoCAD, comandos OFFSET, MIRROR, POLYGON, TRIM e EXTEND"
+  },
+  {
+   "id": "ce24-q19",
+   "sub": "coordenada polar relativa",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No desenho de uma calçada para a prefeitura, com o comando LINE ativo e 1 unidade igual a 1 m, o projetista quer traçar, a partir do último ponto, uma guia de 8 m na vertical, para cima, usando coordenada polar relativa. Deve digitar",
+   "alternativas": [
+    "@90<8",
+    "8<90",
+    "@8<90",
+    "@8<270",
+    "@8<0"
+   ],
+   "correta": 2,
+   "explicacao": "A coordenada polar relativa tem o formato <code>@distância&lt;ângulo</code>: o @ diz que o ponto é medido a partir do último ponto, o número antes do sinal &lt; é o comprimento e o número depois é o ângulo.<br>No padrão do AutoCAD, 0° aponta para a direita (sentido positivo de X) e o ângulo cresce no sentido anti-horário; logo, para cima é 90°. Resposta: <code>@8&lt;90</code>.<br>Distratores: <code>@90&lt;8</code> inverte distância e ângulo (traçaria 90 m a 8°); <code>8&lt;90</code> sem o @ é polar absoluta, medida a partir da origem 0,0, e não do último ponto; <code>@8&lt;270</code> desenha para baixo; <code>@8&lt;0</code> desenha na horizontal, para a direita.",
+   "fonte": "Ajuda do AutoCAD – entrada de coordenadas polares relativas"
+  },
+  {
+   "id": "ce24-q20",
+   "sub": "coordenadas encadeadas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Ao desenhar o contorno de um canteiro de praça com LINE, com a entrada dinâmica desligada, o projetista digita em sequência: 10,10 → @30,0 → @20<90 → @-15,5. A coordenada absoluta do último ponto é",
+   "alternativas": [
+    "55,35",
+    "45,105",
+    "45,15",
+    "35,25",
+    "25,35"
+   ],
+   "correta": 4,
+   "explicacao": "Resolva ponto a ponto, sempre somando ao ponto anterior quando há @.<br>1) 10,10 é absoluto: ponto inicial (10; 10).<br>2) @30,0: anda 30 em X → (40; 10).<br>3) @20&lt;90: polar relativa, 20 unidades a 90° (para cima) → (40; 30).<br>4) @-15,5: volta 15 em X e sobe 5 em Y → (25; 35).<br>Distratores: 55,35 ignora o sinal negativo e soma 15 em X; 45,105 lê @20&lt;90 como se fosse @20,90 (cartesiana), chegando a (60; 100) antes do último passo; 45,15 manda o segmento de 90° para a direita, como se fosse 0°; 35,25 troca a ordem de X e Y na resposta. Lembre: na cartesiana a vírgula separa X de Y; na polar o sinal &lt; separa distância de ângulo.",
+   "fonte": "Ajuda do AutoCAD – coordenadas absolutas, relativas e polares"
+  },
+  {
+   "id": "ce24-q21",
+   "sub": "escala da viewport no layout",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Na secretaria de obras, o projeto de uma UBS foi desenhado no model space em centímetros (1 unidade = 1 cm), e o layout está configurado em milímetros. Para que a viewport mostre a planta na escala 1:50, o fator de ZOOM a aplicar dentro dela é",
+   "alternativas": [
+    "1/50XP",
+    "1/5XP",
+    "1/500XP",
+    "5XP",
+    "50XP"
+   ],
+   "correta": 1,
+   "explicacao": "No model space desenha-se em verdadeira grandeza; a escala de impressão é dada na viewport do layout, com ZOOM seguido do fator XP (unidades do papel por unidade do modelo).<br>1) Escala 1:50: 50 cm reais viram 1 cm no papel.<br>2) No papel (mm), 1 cm = 10 mm. Então 50 unidades do modelo (cm) correspondem a 10 unidades do papel (mm).<br>3) Fator = 10/50 = 1/5 → <code>1/5XP</code>.<br>Distratores: 1/50XP só vale quando modelo e papel usam a mesma unidade (por exemplo, mm e mm); 1/500XP é o erro de quem converte cm para mm no sentido errado; 5XP e 50XP invertem a relação e ampliariam o desenho em vez de reduzi-lo. Regra prática: fator = (unidades do papel em 1 unidade do modelo) ÷ denominador da escala = 10 ÷ 50.",
+   "fonte": "Ajuda do AutoCAD – comando ZOOM, opção XP (escala relativa ao espaço do papel)"
+  },
+  {
+   "id": "ce24-q22",
+   "sub": "layers: exceções",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Um fiscal de projetos revisa o padrão de layers da prefeitura e analisa as afirmações a seguir.<br>I. Um layer congelado (freeze) não é exibido nem processado na regeneração do desenho.<br>II. O layer corrente pode ser congelado, desde que esteja desbloqueado.<br>III. O layer 0 não pode ser apagado nem renomeado.<br>IV. Objetos colocados no layer Defpoints são impressos normalmente.<br>Está correto o que se afirma em",
+   "alternativas": [
+    "I e III, apenas.",
+    "I, II e III, apenas.",
+    "II e IV, apenas.",
+    "I e IV, apenas.",
+    "III, apenas."
+   ],
+   "correta": 0,
+   "explicacao": "I – correta: congelar oculta o layer e o exclui do processamento (regeneração), o que torna o arquivo mais leve; desligar (off) apenas oculta.<br>II – errada: o layer corrente não pode ser congelado, esteja ou não bloqueado; é preciso tornar outro layer corrente antes. Ele pode ser desligado (com aviso), mas não congelado. Essa é a exceção que derruba quem decorou só \"congelar = ocultar\".<br>III – correta: o layer 0 é permanente; não se apaga nem se renomeia.<br>IV – errada: Defpoints, criado automaticamente quando se cota, não é impresso; por isso alguns desenhistas o usam para linhas auxiliares.<br>Distratores: a opção com I, II e III aceita a exceção falsa do layer corrente; as que trazem IV aceitam a impressão do Defpoints; \"III, apenas\" descarta a definição correta de congelar.",
+   "fonte": "Ajuda do AutoCAD – propriedades de layers (on/off, freeze/thaw, lock)"
+  },
+  {
+   "id": "ce24-q23",
+   "sub": "referência externa (XREF)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Numa obra pública, o escritório de arquitetura ainda altera a planta, e as equipes de elétrica e hidráulica precisam que seus desenhos mostrem sempre a versão mais recente dela, sem copiá-la. No AutoCAD, o recurso adequado é",
+   "alternativas": [
+    "INSERT, inserindo a planta como bloco.",
+    "WBLOCK, gravando a planta como bloco.",
+    "XREF, anexando a planta como referência.",
+    "COPY, copiando a planta para cada arquivo.",
+    "BLOCK, criando um bloco com a planta."
+   ],
+   "correta": 2,
+   "explicacao": "A XREF (referência externa) vincula outro arquivo DWG ao desenho atual sem copiar sua geometria: o arquivo hospedeiro guarda apenas o caminho. Quando a arquitetura salva uma nova versão, a referência é recarregada e os projetos complementares passam a exibir a planta atualizada.<br>Distratores: INSERT e BLOCK criam ou inserem um bloco, cuja definição fica gravada dentro do desenho; se a arquitetura mudar, a cópia interna continua antiga. WBLOCK faz o caminho inverso: grava um bloco ou seleção como arquivo DWG separado, útil para bibliotecas (carimbo, símbolos), mas não cria vínculo. COPY apenas duplica objetos dentro do mesmo desenho. A palavra-chave do enunciado é \"sempre a versão mais recente\": vínculo, e não cópia, aponta para XREF.",
+   "fonte": "Ajuda do AutoCAD – XREF/XATTACH (referências externas)"
+  },
+  {
+   "id": "ce24-q24",
+   "sub": "plotagem: estilo CTB",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na plotagem das pranchas de uma escola municipal, a espessura de cada linha é definida pela cor do objeto no desenho: vermelho sai com 0,35 mm, amarelo com 0,18 mm, e assim por diante. O arquivo de estilo de plotagem que funciona dessa forma tem extensão",
+   "alternativas": [
+    ".stb",
+    ".pc3",
+    ".dwt",
+    ".ctb",
+    ".shx"
+   ],
+   "correta": 3,
+   "explicacao": "O estilo de plotagem dependente de cor (Color-dependent plot style table) usa a extensão .ctb: cada uma das 255 cores do AutoCAD recebe uma espessura de pena, uma cor de saída e outras propriedades. É o padrão mais comum nos escritórios brasileiros, por isso as linhas grossas costumam ser desenhadas em uma cor e as finas em outra.<br>Distratores: .stb é o estilo de plotagem nomeado (Named), em que o estilo é atribuído ao layer ou ao objeto pelo nome, e não pela cor; .pc3 guarda a configuração da plotadora ou impressora; .dwt é o arquivo-modelo (template) do desenho; .shx é arquivo de fonte do AutoCAD. A pista é \"definida pela cor\": C de cor (color), CTB.",
+   "fonte": "Ajuda do AutoCAD – tabelas de estilo de plotagem (CTB e STB)"
+  },
+  {
+   "id": "ce24-q25",
+   "sub": "cotas DIMLINEAR e DIMALIGNED",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No projeto de um muro inclinado num terreno municipal, a face do muro vai do ponto 0,0 ao ponto 4,3 (unidades em metros). O projetista cota essa face com DIMLINEAR, posicionando a cota na horizontal, e depois com DIMALIGNED. Os valores obtidos são, respectivamente,",
+   "alternativas": [
+    "5 m e 4 m.",
+    "4 m e 5 m.",
+    "3 m e 5 m.",
+    "5 m e 5 m.",
+    "4 m e 3 m."
+   ],
+   "correta": 1,
+   "explicacao": "1) DIMLINEAR mede só a projeção horizontal ou vertical entre os dois pontos. Com a cota na horizontal, mede ΔX = 4 − 0 = 4 m.<br>2) DIMALIGNED mede paralelamente ao objeto, ou seja, o comprimento verdadeiro do segmento: √(4² + 3²) = √25 = 5 m (triângulo 3-4-5).<br>Resposta: 4 m e 5 m.<br>Distratores: \"5 m e 4 m\" inverte o papel dos dois comandos; \"3 m e 5 m\" usaria a cota linear na vertical (ΔY), e não na horizontal pedida; \"5 m e 5 m\" supõe que DIMLINEAR também mede o comprimento real; \"4 m e 3 m\" troca DIMALIGNED pela cota linear vertical. Na prática, peça inclinada é cotada com DIMALIGNED.",
+   "fonte": "Ajuda do AutoCAD – DIMLINEAR e DIMALIGNED"
+  },
+  {
+   "id": "ce24-q26",
+   "sub": "medição: AREA",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Ao analisar um processo de aprovação, o engenheiro da prefeitura quer obter a área e o perímetro da parte permeável de um lote clicando, um a um, nos vértices desse contorno no arquivo DWG. O comando indicado é",
+   "alternativas": [
+    "AREA",
+    "DIST",
+    "ID",
+    "MEASURE",
+    "SCALE"
+   ],
+   "correta": 0,
+   "explicacao": "AREA calcula a área e o perímetro de uma região definida por pontos clicados em sequência (ou de um objeto fechado selecionado), permitindo ainda somar e subtrair regiões. É o comando de medição usado para conferir taxa de permeabilidade e área construída.<br>Distratores: DIST mede a distância (e os deltas X, Y e o ângulo) entre apenas dois pontos; ID informa as coordenadas de um único ponto; MEASURE não mede área: ele divide um objeto colocando pontos ou blocos a intervalos de comprimento definidos; SCALE altera o tamanho dos objetos por um fator, sendo comando de modificação, e não de consulta. A pista é \"área e perímetro\" a partir de vértices.",
+   "fonte": "Ajuda do AutoCAD – comandos de consulta (AREA, DIST, ID)"
+  },
+  {
+   "id": "ce24-q27",
+   "sub": "teclas de função: ORTHO e POLAR",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "O desenhista está traçando paredes com o ORTHO ativo (F8) e pressiona F10 para ligar o rastreamento polar, pois precisa de uma parede a 45°. Nessa situação, o AutoCAD",
+   "alternativas": [
+    "mantém ORTHO e POLAR ativos juntos.",
+    "desliga o OSNAP automaticamente.",
+    "faz o SNAP passar ao modo polar.",
+    "desliga o ORTHO automaticamente.",
+    "desliga o GRID automaticamente."
+   ],
+   "correta": 3,
+   "explicacao": "ORTHO (F8) restringe o cursor a horizontal e vertical; POLAR (F10) faz o cursor \"agarrar\" em ângulos incrementais, como 45°. Os dois modos são mutuamente exclusivos: ao ligar um, o outro é desligado automaticamente. Assim, ao pressionar F10, o ORTHO sai e a parede a 45° pode ser traçada.<br>Distratores: ORTHO e POLAR juntos é justamente o que o programa não permite; o OSNAP (F3) e o GRID (F7) são independentes e continuam como estavam; o SNAP (F9) tem um tipo polar (PolarSnap), mas ele não é ativado só por ligar o rastreamento polar.<br>Teclas para decorar: F3 OSNAP, F7 GRID, F8 ORTHO, F9 SNAP, F10 POLAR, F11 OTRACK, F12 entrada dinâmica.",
+   "fonte": "Autodesk, AutoCAD 2026 Help – Function Key Reference"
+  },
+  {
+   "id": "ce24-q29",
+   "sub": "planta de implantação × situação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Num processo de aprovação, o fiscal precisa conferir no projeto os recuos da edificação em relação às divisas, a projeção da cobertura e as áreas permeáveis do lote. Segundo a NBR 6492:2021, o desenho que reúne essas informações é a",
+   "alternativas": [
+    "planta de situação.",
+    "planta de cobertura.",
+    "planta do pavimento.",
+    "fachada principal.",
+    "planta de implantação."
+   ],
+   "correta": 4,
+   "explicacao": "A NBR 6492:2021 define a planta de implantação como o desenho que localiza e dimensiona a edificação dentro do lote: recuos, projeção da cobertura, acessos e áreas permeáveis. É a peça que o fiscal usa para conferir recuos e permeabilidade.<br>Distratores: a planta de situação mostra o terreno em relação aos lotes vizinhos, à quadra e aos logradouros (onde fica o lote na cidade), e não o detalhe da edificação dentro dele; a planta de cobertura trata dos planos do telhado, caimentos e calhas, sem os recuos e as áreas permeáveis; a planta do pavimento é a vista superior resultante do plano secante horizontal, focada nos ambientes internos; a fachada é projeção vertical de um lado externo. Para lembrar: situação = lote na quadra; implantação = prédio no lote.",
+   "fonte": "NBR 6492:2021 (termos e definições)"
+  },
+  {
+   "id": "ce24-q31",
+   "sub": "escala: áreas a partir do desenho",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Na fiscalização da reforma de uma unidade de saúde, o engenheiro mede, numa planta impressa na escala 1:50, três ambientes retangulares: consultório, 8 cm por 6 cm; sala de curativos, 6 cm por 5 cm; e copa, 4 cm por 4 cm. A soma das áreas reais desses ambientes é",
+   "alternativas": [
+    "94 m².",
+    "47 m².",
+    "0,47 m².",
+    "235 m².",
+    "23,5 m²."
+   ],
+   "correta": 4,
+   "explicacao": "Na escala 1:50, 1 cm no papel = 50 cm = 0,5 m reais. Converta cada medida antes de multiplicar:<br>1) Consultório: 8 × 0,5 = 4 m e 6 × 0,5 = 3 m → 12 m².<br>2) Curativos: 6 × 0,5 = 3 m e 5 × 0,5 = 2,5 m → 7,5 m².<br>3) Copa: 4 × 0,5 = 2 m e 4 × 0,5 = 2 m → 4 m².<br>4) Soma: 12 + 7,5 + 4 = 23,5 m².<br>Atalho: área no papel = 48 + 30 + 16 = 94 cm²; a área real é essa vezes 0,5² = 0,25 → 23,5 m².<br>Distratores: 94 m² é o resultado na escala 1:100 (1 cm = 1 m); 47 m² aplica o fator 0,5 à área uma vez só, esquecendo que a escala atua nas duas dimensões; 0,47 m² multiplica 94 cm² por 50 (fator linear) e converte para m²; 235 m² é erro de vírgula.",
+   "fonte": "Cálculo de escala e área (conteúdo consagrado)"
+  },
+  {
+   "id": "ce24-q32",
+   "sub": "anteprojeto na Lei 14.133/2021",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para licitar a construção de uma creche, a prefeitura consulta as definições da Lei 14.133/2021. A peça técnica com todos os subsídios necessários à elaboração do projeto básico é denominada",
+   "alternativas": [
+    "estudo técnico preliminar.",
+    "anteprojeto.",
+    "projeto executivo.",
+    "termo de referência.",
+    "programa de necessidades."
+   ],
+   "correta": 1,
+   "explicacao": "O art. 6º, XXIV, da Lei 14.133/2021 define anteprojeto como a peça técnica com todos os subsídios necessários à elaboração do projeto básico. Na sequência da lei vêm o projeto básico (inciso XXV), que caracteriza a obra com nível de precisão adequado, e o projeto executivo (inciso XXVI), com o detalhamento completo para a execução.<br>Distratores: o estudo técnico preliminar é o documento da primeira etapa do planejamento da contratação, que demonstra a necessidade e a solução, e não subsidia diretamente o projeto básico; o projeto executivo é posterior ao básico; o termo de referência é usado para bens e serviços, não é peça de projeto de obra; o programa de necessidades é a etapa inicial do projeto arquitetônico na NBR 16636-2:2017, e não um termo definido nesse sentido pela lei. Ordem a fixar: anteprojeto → projeto básico → projeto executivo.",
+   "fonte": "Lei 14.133/2021, art. 6º, incisos XXIV a XXVI"
+  },
+  {
+   "id": "ce24-q33",
+   "sub": "BIM: dimensões",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No modelo BIM de uma creche municipal, a equipe vincula a cada elemento construtivo a data prevista de execução, de modo a simular o andamento da obra no tempo. Pela convenção de mercado, isso corresponde à dimensão",
+   "alternativas": [
+    "3D",
+    "5D",
+    "4D",
+    "6D",
+    "7D"
+   ],
+   "correta": 2,
+   "explicacao": "Na convenção usual do mercado, o modelo BIM em 3D (geometria paramétrica com informações) ganha dimensões extras conforme os dados associados: 4D acrescenta o tempo (cronograma, simulação da sequência construtiva) e 5D acrescenta o custo (quantitativos e orçamento). Dimensões além dessas (6D, 7D) não têm uso uniforme na literatura, sendo associadas a sustentabilidade, operação e manutenção.<br>Distratores: 3D é só o modelo geométrico, sem a variável tempo; 5D é custo, o vizinho que mais confunde; 6D e 7D não se referem ao cronograma. Mnemônico: 4D = quando; 5D = quanto custa.",
+   "fonte": "Convenção de mercado para BIM; Decreto 10.306/2020, art. 3º (conceito de BIM)"
+  },
+  {
+   "id": "ce24-q34",
+   "sub": "desenho de armação: quadro de ferros",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na fiscalização de uma escola em concreto armado, a planta de armação de uma laje traz a indicação \"N3 – 12 φ10 c/15 – C = 320\" (comprimento em centímetros). O comprimento total de barras dessa posição a ser conferido na obra é",
+   "alternativas": [
+    "3,2 m.",
+    "48 m.",
+    "38,4 m.",
+    "32 m.",
+    "1,8 m."
+   ],
+   "correta": 2,
+   "explicacao": "Leitura da convenção usual do desenho de armação:<br>• N3 = posição (número que identifica a barra no quadro de ferros);<br>• 12 = quantidade de barras;<br>• φ10 = diâmetro de 10 mm;<br>• c/15 = espaçamento de 15 cm entre barras;<br>• C = 320 = comprimento de cada barra, 320 cm.<br>Conta: 12 × 3,20 m = 38,4 m.<br>Distratores: 3,2 m é o comprimento de uma barra só; 48 m toma o espaçamento (15) como quantidade; 32 m toma o diâmetro (10) como quantidade; 1,8 m multiplica a quantidade pelo espaçamento (12 × 15 cm), que é a largura da faixa armada, e não o comprimento de aço. No quadro de ferros, esse comprimento total por diâmetro é multiplicado pela massa linear para obter o peso de aço.",
+   "fonte": "ABNT NBR 7191 – execução de desenhos para obras de concreto simples ou armado (convenção usual)"
+  },
+  {
+   "id": "ce24-q35",
+   "sub": "desenho de instalações hidrossanitárias",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No projeto hidráulico dos sanitários de um posto de saúde, o desenho que representa em perspectiva as tubulações de cada ambiente, mostrando ramais, sub-ramais, conexões e alturas dos pontos, é o",
+   "alternativas": [
+    "desenho isométrico.",
+    "diagrama unifilar.",
+    "esquema vertical.",
+    "diagrama multifilar.",
+    "planta de situação."
+   ],
+   "correta": 0,
+   "explicacao": "Nos projetos hidrossanitários, o isométrico é a perspectiva das tubulações de um ambiente (banheiro, cozinha, área de serviço): mostra ramais, sub-ramais, conexões, diâmetros e alturas dos pontos de utilização, permitindo enxergar em três dimensões o que a planta só mostra em projeção.<br>Distratores: diagrama unifilar e multifilar são representações de instalações elétricas (circuitos por um traço ou por todos os condutores); o esquema vertical mostra as prumadas e colunas de um edifício ao longo dos pavimentos, de forma esquemática e não em perspectiva de cada ambiente; a planta de situação localiza o lote na quadra e nada tem de tubulação. Associação rápida: hidráulica em perspectiva = isométrico; elétrica em esquema = unifilar.",
+   "fonte": "Prática usual de representação de projetos de instalações prediais"
+  },
+  {
+   "id": "ce24-q37",
+   "sub": "AutoCAD – visualização (VPORTS)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Para revisar ao mesmo tempo a planta geral e um detalhe ampliado de uma creche municipal, o projetista quer dividir a área de desenho do model space em várias janelas, cada uma com sua própria vista e zoom. No AutoCAD, o comando adequado é",
+   "alternativas": [
+    "ZOOM",
+    "PAN",
+    "REGEN",
+    "LAYOUT",
+    "VPORTS"
+   ],
+   "correta": 4,
+   "explicacao": "VPORTS (viewports) divide a área de desenho em várias janelas de visualização; em cada uma se pode ajustar a vista e o zoom de forma independente. Distratores: ZOOM só aproxima ou afasta a vista da janela atual; PAN arrasta a vista sem mudar o zoom; REGEN recalcula a exibição do desenho; LAYOUT gerencia as abas de folha (paper space), não divide a tela do model space.",
+   "fonte": "AutoCAD – comandos de visualização"
+  },
+  {
+   "id": "ce24-q38",
+   "sub": "AutoCAD – seleção (FENCE)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No desenho de uma rede de drenagem, o projetista quer selecionar de uma vez todas as tubulações cortadas por uma linha que ele vai traçar atravessando-as, sem usar janela retangular. Na seleção de objetos do AutoCAD, a opção adequada é",
+   "alternativas": [
+    "Fence (F)",
+    "Window (W)",
+    "Crossing (C)",
+    "WPolygon (WP)",
+    "All"
+   ],
+   "correta": 0,
+   "explicacao": "Fence (cerca) seleciona todos os objetos que a linha traçada cruza. Distratores: Window seleciona só o que está inteiro dentro de um retângulo; Crossing seleciona o que está dentro ou toca um retângulo; WPolygon usa um polígono e pega só o que está inteiro dentro dele; All seleciona o desenho inteiro.",
+   "fonte": "AutoCAD – métodos de seleção de objetos"
+  }
+ ]
+}

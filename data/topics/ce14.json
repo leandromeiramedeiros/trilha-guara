@@ -1,0 +1,1080 @@
+{
+ "id": "ce14",
+ "materia": "ce",
+ "titulo": "Mecânica dos solos e sondagens",
+ "resumo": [
+  "<b>Diagrama de fases</b>: separe a amostra em ar, água e sólidos. Massa de água = massa úmida − massa seca; volume de sólidos = massa seca ÷ massa específica dos sólidos; volume de vazios = volume total − volume de sólidos.",
+  "<b>Porosidade</b> n = Vv ÷ V (sobre o total, sempre menor que 100%); <b>índice de vazios</b> e = Vv ÷ Vs (sobre os sólidos, pode passar de 1). Ligação: n = e ÷ (1 + e). Trocar um pelo outro é o distrator preferido da VUNESP.",
+  "<b>Umidade</b> w = Mw ÷ Ms (massa de água sobre massa seca); <b>grau de saturação</b> S = Vw ÷ Vv (volume de água sobre volume de vazios). Atalho: <b>S · e = w · G<sub>s</sub></b>.",
+  "<b>Pesos específicos</b>: γ<sub>d</sub> = γ ÷ (1 + w); γ<sub>sat</sub> = (G<sub>s</sub> + e)·γ<sub>w</sub> ÷ (1 + e); <b>γ<sub>sub</sub> = γ<sub>sat</sub> − γ<sub>w</sub></b>, com γ<sub>w</sub> ≈ 10 kN/m³.",
+  "<b>Limites de Atterberg</b>: IP = LL − LP; IC = (LL − w) ÷ IP. IC ≥ 1: umidade abaixo do LP, solo duro (semissólido, ou sólido se w &lt; LC); 0 &lt; IC &lt; 1: plástico; IC ≤ 0: líquido. Atividade = IP ÷ (% de fração argila).",
+  "<b>Tensões no solo</b> (Terzaghi): tensão efetiva σ' = σ − u. A tensão total soma γ·h de cada camada (mais a sobrecarga); a pressão neutra abaixo do NA é u = γ<sub>w</sub> · h<sub>w</sub>.",
+  "<b>SPT</b> (NBR 6484:2020): martelo de 65 kg caindo de 75 cm crava o amostrador 45 cm em 3 trechos de 15 cm; <b>N = golpes dos últimos 30 cm</b> (2º + 3º trechos).",
+  "<b>NBR 8036</b> (número mínimo de sondagens): 1 furo a cada 200 m² de projeção até 1.200 m²; de 1.200 a 2.400 m², +1 a cada 400 m² que excederem 1.200; acima de 2.400 m², plano particular. Mínimo de 2 furos até 200 m² e 3 furos de 200 a 400 m².",
+  "<b>Ensaio de placa</b> = prova de carga estática em fundação direta (NBR 6489:2019): placa rígida carregada em estágios, medindo recalques; dá a curva tensão × recalque."
+ ],
+ "normas": [
+  "ABNT NBR 6484:2020 – Solo – Sondagem de simples reconhecimento com SPT – Método de ensaio",
+  "ABNT NBR 8036:1983 – Programação de sondagens de simples reconhecimento dos solos para fundações de edifícios – Procedimento",
+  "ABNT NBR 6489:2019 – Solo – Prova de carga estática em fundação direta",
+  "ABNT NBR 6459:2016 – Solo – Determinação do limite de liquidez",
+  "ABNT NBR 7180:2016 – Solo – Determinação do limite de plasticidade"
+ ],
+ "licoes": [
+  {
+   "id": "ce14-l1",
+   "titulo": "Diagrama de fases: porosidade e índice de vazios",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "A questão que caiu em 7 provas",
+     "html": "<p>A banca dá <b>massa úmida, massa seca, volume e massa específica dos sólidos</b> e pede a <b>porosidade</b>. Quem marca o índice de vazios perde o ponto.</p><svg viewBox=\"0 0 320 200\"><rect x=\"110\" y=\"20\" width=\"100\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"110\" y=\"60\" width=\"100\" height=\"50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"110\" y=\"110\" width=\"100\" height=\"70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n<text x=\"160\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">ar</text><text x=\"160\" y=\"90\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">água</text><text x=\"160\" y=\"150\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">sólidos</text>\n<line x1=\"100\" y1=\"20\" x2=\"100\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"95\" y=\"70\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">Vv (vazios)</text><line x1=\"100\" y1=\"110\" x2=\"100\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"95\" y=\"150\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">Vs</text>\n<line x1=\"220\" y1=\"60\" x2=\"220\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"226\" y=\"90\" font-size=\"13\" fill=\"currentColor\">Mw</text><line x1=\"220\" y1=\"110\" x2=\"220\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"226\" y=\"150\" font-size=\"13\" fill=\"currentColor\">Ms</text>\n<text x=\"160\" y=\"196\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">volume total V = Vv + Vs</text></svg><p>Truque: desenhe sempre esta \"caixa\" de três andares. <b>Volumes à esquerda, massas à direita.</b> Toda questão de índice físico vira preencher a caixa.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Os quatro índices da caixa",
+     "html": "<table><thead><tr><th>Índice</th><th>Conta</th><th>Divide por</th></tr></thead><tbody><tr><td>Porosidade n</td><td>Vv ÷ V</td><td>volume total</td></tr><tr><td>Índice de vazios e</td><td>Vv ÷ Vs</td><td>volume de sólidos</td></tr><tr><td>Umidade w</td><td>Mw ÷ Ms</td><td>massa seca</td></tr><tr><td>Saturação S</td><td>Vw ÷ Vv</td><td>volume de vazios</td></tr></tbody></table><div class=\"formula\">n = e ÷ (1 + e)</div><div class=\"callout\">Só a <b>umidade</b> usa massas. As outras três usam volumes.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Qual índice divide o volume de vazios pelo volume de <b>sólidos</b>?",
+     "alternativas": [
+      "Porosidade",
+      "Índice de vazios",
+      "Grau de saturação",
+      "Umidade"
+     ],
+     "correta": 1,
+     "explicacao": "Índice de vazios e = Vv ÷ Vs. A porosidade divide os mesmos vazios pelo volume total; a saturação divide a água pelos vazios; a umidade compara massas."
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Porosidade a partir das massas",
+     "enunciado": "Uma amostra tem volume de 100 cm³, massa úmida de 180 g, massa seca de 150 g e massa específica dos sólidos de 2,5 g/cm³. Calcule a porosidade e o índice de vazios.",
+     "passos": [
+      "<b>Volume de sólidos.</b> Vs = Ms ÷ ρs = 150 ÷ 2,5 = <b>60 cm³</b>. Por quê: a massa específica dos sólidos só vale para a parte sólida.",
+      "<b>Volume de vazios.</b> Vv = V − Vs = 100 − 60 = <b>40 cm³</b>. Tudo que não é sólido é vazio (água + ar).",
+      "<b>Porosidade.</b> n = Vv ÷ V = 40 ÷ 100 = <b>0,40 = 40%</b>.",
+      "<b>Índice de vazios.</b> e = Vv ÷ Vs = 40 ÷ 60 ≈ <b>0,67</b>."
+     ],
+     "resposta": "n = 40% e e ≈ 0,67. Checagem: e ÷ (1 + e) = 0,67 ÷ 1,67 ≈ 0,40. <svg viewBox=\"0 0 320 200\"><rect x=\"110\" y=\"20\" width=\"100\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"110\" y=\"60\" width=\"100\" height=\"50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"110\" y=\"110\" width=\"100\" height=\"70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n<text x=\"160\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">ar</text><text x=\"160\" y=\"90\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">água</text><text x=\"160\" y=\"150\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">sólidos</text>\n<line x1=\"100\" y1=\"20\" x2=\"100\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"95\" y=\"70\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">Vv = 40</text><line x1=\"100\" y1=\"110\" x2=\"100\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"95\" y=\"150\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">Vs = 60</text>\n<line x1=\"220\" y1=\"60\" x2=\"220\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"226\" y=\"90\" font-size=\"13\" fill=\"currentColor\">Mw = 30 g</text><line x1=\"220\" y1=\"110\" x2=\"220\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"226\" y=\"150\" font-size=\"13\" fill=\"currentColor\">Ms = 150 g</text>\n<text x=\"160\" y=\"196\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">V = 100 cm³ (valores do exemplo)</text></svg>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Amostra com volume de 200 cm³, massa seca de 270 g e massa específica dos sólidos de 2,7 g/cm³. Qual é a <b>porosidade</b>?",
+     "alternativas": [
+      "37%",
+      "50%",
+      "100%",
+      "1,0%",
+      "74%"
+     ],
+     "correta": 1,
+     "explicacao": "Vs = 270 ÷ 2,7 = 100 cm³; Vv = 200 − 100 = 100 cm³; n = 100 ÷ 200 = 50%. O valor 100% vem de dividir os vazios pelos sólidos: isso é o índice de vazios (e = 1,0) disfarçado de porcentagem."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra",
+     "html": "<svg viewBox=\"0 0 320 120\"><rect x=\"20\" y=\"30\" width=\"120\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"140\" y=\"30\" width=\"160\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n<text x=\"80\" y=\"50\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">vazios 40</text><text x=\"220\" y=\"50\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">sólidos 60</text>\n<text x=\"20\" y=\"20\" font-size=\"12\" fill=\"currentColor\">n = 40 ÷ (40 + 60) = 0,40 → divide pelo TOTAL</text>\n<text x=\"20\" y=\"85\" font-size=\"12\" fill=\"currentColor\">e = 40 ÷ 60 ≈ 0,67 → divide pelos SÓLIDOS</text>\n<text x=\"20\" y=\"108\" font-size=\"12\" fill=\"currentColor\">e pode passar de 1; n nunca passa de 100%</text></svg><ul><li>Pediu <b>porosidade</b>? Divida pelo <b>total</b>.</li><li>Uma das alternativas sempre é o índice de vazios. Se o resultado passa de 100%, não é porosidade.</li><li>Massa úmida só serve para achar a água. Para Vs use a <b>massa seca</b>.</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "ce14-l2",
+   "titulo": "Saturação, umidade e pesos específicos",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Saturação ou umidade?",
+     "html": "<p>Na mesma amostra do exemplo anterior, a água tem 30 g. A banca pede o <b>grau de saturação</b> e coloca <b>20%</b> nas alternativas. É a umidade, não a saturação.</p><svg viewBox=\"0 0 320 150\"><rect x=\"40\" y=\"20\" width=\"80\" height=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"40\" y=\"45\" width=\"80\" height=\"75\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"none\"/>\n<text x=\"80\" y=\"138\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">vazios</text><text x=\"80\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">ar</text><text x=\"80\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">água</text>\n<text x=\"140\" y=\"50\" font-size=\"14\" fill=\"currentColor\">S = Vw ÷ Vv</text><text x=\"140\" y=\"72\" font-size=\"12\" fill=\"currentColor\">olha só para os VAZIOS</text>\n<text x=\"140\" y=\"104\" font-size=\"14\" fill=\"currentColor\">w = Mw ÷ Ms</text><text x=\"140\" y=\"126\" font-size=\"12\" fill=\"currentColor\">compara MASSAS (água/sólido)</text></svg><p>Com 30 cm³ de água em 40 cm³ de vazios: <b>S = 75%</b>. Já w = 30 ÷ 150 = 20%.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Num solo, 40 cm³ de vazios contêm 10 cm³ de água. O grau de saturação é:",
+     "alternativas": [
+      "10%",
+      "25%",
+      "40%",
+      "75%"
+     ],
+     "correta": 1,
+     "explicacao": "S = Vw ÷ Vv = 10 ÷ 40 = 25%. O valor 75% é a parte de ar, não de água. 10% e 40% são os números soltos do enunciado."
+    },
+    {
+     "t": "conceito",
+     "titulo": "O atalho que liga tudo",
+     "html": "<div class=\"formula\">S · e = w · G<sub>s</sub></div><p>G<sub>s</sub> é a densidade dos sólidos (massa específica dos sólidos ÷ massa específica da água, sem unidade).</p><ul><li>Use quando a questão <b>não dá volumes</b>, só w, e e G<sub>s</sub>.</li><li>Use w e S em decimal: 20% = 0,20.</li><li>Solo saturado (S = 1): <b>e = w · G<sub>s</sub></b>.</li></ul>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Saturação sem diagrama",
+     "enunciado": "Um solo tem umidade de 20%, índice de vazios de 0,9 e densidade dos sólidos de 2,7. Qual é o grau de saturação?",
+     "passos": [
+      "<b>Fórmula.</b> S · e = w · G<sub>s</sub>, logo S = w · G<sub>s</sub> ÷ e.",
+      "<b>Numerador.</b> 0,20 × 2,7 = <b>0,54</b>.",
+      "<b>Divisão.</b> 0,54 ÷ 0,9 = <b>0,60</b>."
+     ],
+     "resposta": "S = 60%. Checagem: 0,60 × 0,9 = 0,54 = 0,20 × 2,7."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Umidade 15%, índice de vazios 0,78 e densidade dos sólidos 2,6. O grau de saturação vale:",
+     "alternativas": [
+      "15%",
+      "39%",
+      "50%",
+      "78%",
+      "100%"
+     ],
+     "correta": 2,
+     "explicacao": "S = w · Gs ÷ e = 0,15 × 2,6 ÷ 0,78 = 0,39 ÷ 0,78 = 0,50 = 50%. 39% esqueceu de dividir por e; 15% é a umidade; 78% é o índice de vazios."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Os quatro pesos específicos",
+     "html": "<table><thead><tr><th>Nome</th><th>Fórmula</th></tr></thead><tbody><tr><td>natural γ</td><td>peso total ÷ volume total</td></tr><tr><td>seco γ<sub>d</sub></td><td>γ ÷ (1 + w)</td></tr><tr><td>saturado γ<sub>sat</sub></td><td>(G<sub>s</sub> + e)·γ<sub>w</sub> ÷ (1 + e)</td></tr><tr><td>submerso γ<sub>sub</sub></td><td>γ<sub>sat</sub> − γ<sub>w</sub></td></tr></tbody></table><p>γ<sub>w</sub> ≈ 10 kN/m³. Exemplo: G<sub>s</sub> = 2,6 e e = 1,0 → γ<sub>sat</sub> = 3,6 × 10 ÷ 2 = <b>18 kN/m³</b>; γ<sub>sub</sub> = <b>8 kN/m³</b>.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Peso específico seco",
+     "enunciado": "Um solo tem peso específico natural de 18 kN/m³ e umidade de 20%. Qual é o peso específico seco?",
+     "passos": [
+      "<b>Fórmula.</b> γ<sub>d</sub> = γ ÷ (1 + w). Por quê: tirar a água é dividir pelo fator 1 + w.",
+      "<b>Fator.</b> 1 + 0,20 = <b>1,2</b>.",
+      "<b>Divisão.</b> 18 ÷ 1,2 = <b>15 kN/m³</b>."
+     ],
+     "resposta": "γd = 15 kN/m³. Checagem: 15 × 1,2 = 18. Erro comum: fazer 18 × 0,8 = 14,4."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um solo saturado tem γ<sub>sat</sub> = 20 kN/m³. Com γ<sub>w</sub> = 10 kN/m³, o peso específico submerso é:",
+     "alternativas": [
+      "30 kN/m³",
+      "20 kN/m³",
+      "10 kN/m³",
+      "2 kN/m³"
+     ],
+     "correta": 2,
+     "explicacao": "γsub = γsat − γw = 20 − 10 = 10 kN/m³. Somar dá 30; dividir dá 2. Abaixo do NA o empuxo da água \"alivia\" o peso."
+    }
+   ]
+  },
+  {
+   "id": "ce14-l3",
+   "titulo": "Sondagens: SPT e número de furos",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Prédio de 380 m²: quantos furos?",
+     "html": "<p>A VUNESP já perguntou isso. Resposta: <b>3 furos</b>. Quem lembra só de \"1 a cada 200 m²\" faz 380 ÷ 200 ≈ 2 e erra.</p><svg viewBox=\"0 0 320 120\"><line x1=\"10\" y1=\"60\" x2=\"310\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2\"/>\n<line x1=\"60\" y1=\"52\" x2=\"60\" y2=\"68\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"110\" y1=\"52\" x2=\"110\" y2=\"68\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"190\" y1=\"52\" x2=\"190\" y2=\"68\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"270\" y1=\"52\" x2=\"270\" y2=\"68\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n<text x=\"60\" y=\"85\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">200</text><text x=\"110\" y=\"85\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">400</text><text x=\"190\" y=\"85\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">1.200</text><text x=\"270\" y=\"85\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">2.400 m²</text>\n<text x=\"35\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">mín. 2</text><text x=\"85\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">mín. 3</text><text x=\"150\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">1 a cada 200</text><text x=\"230\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">+1 a cada 400</text><text x=\"295\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">plano</text>\n<text x=\"160\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">área de projeção do edifício em planta</text></svg><p>A regra é da <b>NBR 8036</b> e conta a <b>área de projeção do edifício em planta</b>, não a área do terreno.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Como funciona o SPT",
+     "html": "<svg viewBox=\"0 0 320 210\"><rect x=\"150\" y=\"20\" width=\"20\" height=\"170\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n<line x1=\"130\" y1=\"20\" x2=\"190\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"130\" y1=\"76\" x2=\"190\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"130\" y1=\"133\" x2=\"190\" y2=\"133\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"130\" y1=\"190\" x2=\"190\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1\"/>\n<text x=\"120\" y=\"52\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">1º trecho 15 cm</text><text x=\"120\" y=\"109\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">2º trecho 15 cm</text><text x=\"120\" y=\"166\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">3º trecho 15 cm</text>\n<text x=\"198\" y=\"52\" font-size=\"12\" fill=\"currentColor\">4 golpes</text><text x=\"198\" y=\"109\" font-size=\"12\" fill=\"currentColor\">6 golpes</text><text x=\"198\" y=\"166\" font-size=\"12\" fill=\"currentColor\">7 golpes</text>\n<line x1=\"280\" y1=\"78\" x2=\"280\" y2=\"188\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"286\" y=\"137\" font-size=\"14\" fill=\"currentColor\">N</text><text x=\"160\" y=\"206\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">N = 6 + 7 = 13 (últimos 30 cm)</text></svg><ul><li>Martelo de <b>65 kg</b>, queda de <b>75 cm</b> (NBR 6484:2020).</li><li>Amostrador crava <b>45 cm</b>, em 3 trechos de 15 cm.</li><li><b>N = golpes dos últimos 30 cm</b>. O 1º trecho é descartado.</li></ul>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Num SPT, os golpes para os três trechos de 15 cm foram 5, 8 e 9. O índice N é:",
+     "alternativas": [
+      "13",
+      "17",
+      "22",
+      "14"
+     ],
+     "correta": 1,
+     "explicacao": "N soma os dois últimos trechos: 8 + 9 = 17. Somar os três dá 22; somar os dois primeiros dá 13. O primeiro trecho é só de assentamento do amostrador."
+    },
+    {
+     "t": "conceito",
+     "titulo": "A tabela da NBR 8036",
+     "html": "<table><thead><tr><th>Área de projeção</th><th>Mínimo de furos</th></tr></thead><tbody><tr><td>até 200 m²</td><td>2</td></tr><tr><td>200 a 400 m²</td><td>3</td></tr><tr><td>até 1.200 m²</td><td>1 a cada 200 m²</td></tr><tr><td>1.200 a 2.400 m²</td><td>6 + 1 a cada 400 m² acima de 1.200</td></tr><tr><td>acima de 2.400 m²</td><td>plano particular</td></tr></tbody></table><div class=\"callout\">Os mínimos de 2 e 3 furos vencem a conta de \"1 a cada 200\".</div>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Edifício com 2.000 m² de projeção",
+     "enunciado": "Quantas sondagens, no mínimo, a NBR 8036 pede para um edifício com 2.000 m² de projeção em planta?",
+     "passos": [
+      "<b>Até 1.200 m².</b> 1.200 ÷ 200 = <b>6 furos</b>.",
+      "<b>Excedente.</b> 2.000 − 1.200 = <b>800 m²</b>.",
+      "<b>Faixa de 400.</b> 800 ÷ 400 = <b>2 furos</b> a mais.",
+      "<b>Total.</b> 6 + 2 = <b>8 furos</b>."
+     ],
+     "resposta": "8 sondagens. Erro comum: 2.000 ÷ 200 = 10, aplicando a primeira faixa à área toda."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Pela NBR 8036, um edifício com <b>1.000 m²</b> de projeção pede, no mínimo:",
+     "alternativas": [
+      "2 furos",
+      "3 furos",
+      "5 furos",
+      "10 furos"
+     ],
+     "correta": 2,
+     "explicacao": "Até 1.200 m² vale 1 furo a cada 200 m²: 1.000 ÷ 200 = 5. 10 furos viria de dividir por 100; 2 e 3 são os mínimos para áreas pequenas."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Outros ensaios de campo",
+     "html": "<table><thead><tr><th>Ensaio</th><th>Dá o quê</th></tr></thead><tbody><tr><td>Trado</td><td>amostra deformada rasa, acima do NA</td></tr><tr><td>Poço</td><td>vê o solo; permite amostra indeformada em bloco</td></tr><tr><td>Rotativa</td><td>atravessa rocha; recuperação e RQD</td></tr><tr><td>CPT / CPTu</td><td>cone cravado por pressão; resistência de ponta e atrito lateral, sem amostra</td></tr><tr><td>Placa</td><td>prova de carga em fundação direta (NBR 6489:2019)</td></tr></tbody></table>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Qual ensaio aplica carga em estágios a uma placa rígida apoiada no solo e mede os recalques?",
+     "alternativas": [
+      "SPT",
+      "CPT",
+      "Prova de carga em placa",
+      "Sondagem rotativa"
+     ],
+     "correta": 2,
+     "explicacao": "É o ensaio de placa: prova de carga estática em fundação direta (NBR 6489:2019). O SPT conta golpes; o CPT crava um cone por pressão; a rotativa corta rocha e mede recuperação."
+    }
+   ]
+  },
+  {
+   "id": "ce14-l4",
+   "titulo": "Limites de consistência e tensões no solo",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Argila: de pedra a lama só com água",
+     "html": "<p>A mesma argila é dura seca e escorre encharcada. Os <b>limites de Atterberg</b> marcam as umidades das mudanças de estado.</p><svg viewBox=\"0 0 320 110\"><line x1=\"10\" y1=\"50\" x2=\"310\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"2\"/>\n<line x1=\"50\" y1=\"42\" x2=\"50\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"140\" y1=\"42\" x2=\"140\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"230\" y1=\"42\" x2=\"230\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n<text x=\"50\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">LC</text><text x=\"140\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">LP</text><text x=\"230\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">LL</text>\n<text x=\"25\" y=\"35\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">sólido</text><text x=\"95\" y=\"35\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">semissólido</text><text x=\"185\" y=\"35\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">plástico</text><text x=\"272\" y=\"35\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">líquido</text>\n<line x1=\"140\" y1=\"90\" x2=\"230\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"185\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">IP = LL − LP</text><text x=\"10\" y=\"105\" font-size=\"11\" fill=\"currentColor\">umidade cresce →</text></svg><div class=\"formula\">IC = (LL − w) ÷ IP</div><p>IC perto de 1: solo duro. IC perto de 0: quase líquido.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "IP escondido no IC",
+     "enunciado": "Uma argila tem LL = 45%, umidade natural de 33% e índice de consistência 0,6. Calcule o IP e o LP.",
+     "passos": [
+      "<b>Isole o IP.</b> IC = (LL − w) ÷ IP, logo IP = (LL − w) ÷ IC.",
+      "<b>Numerador.</b> 45 − 33 = <b>12</b>.",
+      "<b>IP.</b> 12 ÷ 0,6 = <b>20%</b>.",
+      "<b>LP.</b> LP = LL − IP = 45 − 20 = <b>25%</b>."
+     ],
+     "resposta": "IP = 20% e LP = 25%. Checagem: (45 − 33) ÷ 20 = 0,6."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um solo tem LL = 50% e LP = 30%. Com umidade natural de 40%, o IC vale:",
+     "alternativas": [
+      "0,25",
+      "0,5",
+      "0,8",
+      "2,0"
+     ],
+     "correta": 1,
+     "explicacao": "IP = 50 − 30 = 20. IC = (50 − 40) ÷ 20 = 0,5. O valor 2,0 vem de inverter a fração; 0,25 vem de usar 40 no denominador."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Tensão total, neutra e efetiva",
+     "html": "<div class=\"formula\">σ' = σ − u</div><ul><li><b>Total σ</b>: soma de γ × espessura de cada camada, mais a sobrecarga.</li><li><b>Neutra u</b>: só abaixo do NA, u = 10 × profundidade abaixo do NA.</li><li><b>Efetiva σ'</b>: o que os grãos sentem; é ela que gera recalque e resistência (Terzaghi).</li></ul><svg viewBox=\"0 0 320 200\"><line x1=\"20\" y1=\"30\" x2=\"300\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">sobrecarga q = 10 kPa</text>\n<rect x=\"40\" y=\"30\" width=\"140\" height=\"50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">areia γ = 17, 2 m</text>\n<line x1=\"30\" y1=\"80\" x2=\"190\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"6 3\"/><text x=\"194\" y=\"84\" font-size=\"12\" fill=\"currentColor\">NA</text>\n<rect x=\"40\" y=\"80\" width=\"140\" height=\"75\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">argila γsat = 20, 3 m</text>\n<text x=\"110\" y=\"172\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">ponto P (5 m)</text><circle cx=\"110\" cy=\"155\" r=\"4\" fill=\"currentColor\"/>\n<text x=\"220\" y=\"120\" font-size=\"12\" fill=\"currentColor\">γ em kN/m³</text><text x=\"220\" y=\"140\" font-size=\"12\" fill=\"currentColor\">γw = 10 kN/m³</text></svg>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Tensões no ponto P",
+     "enunciado": "Perfil da figura anterior: sobrecarga de 10 kPa; 2 m de areia (γ = 17 kN/m³) acima do NA; 3 m de argila saturada (γsat = 20 kN/m³). Calcule σ, u e σ' a 5 m.",
+     "passos": [
+      "<b>Sobrecarga.</b> 10 kPa (soma direto em todas as profundidades).",
+      "<b>Areia.</b> 17 × 2 = <b>34 kPa</b>.",
+      "<b>Argila.</b> 20 × 3 = <b>60 kPa</b>. Total σ = 10 + 34 + 60 = <b>104 kPa</b>.",
+      "<b>Neutra.</b> 3 m abaixo do NA: u = 10 × 3 = <b>30 kPa</b>.",
+      "<b>Efetiva.</b> σ' = 104 − 30 = <b>74 kPa</b>."
+     ],
+     "resposta": "σ = 104 kPa, u = 30 kPa e σ' = 74 kPa. Atalho: 10 + 34 + 3 × (20 − 10) = 74."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Solo saturado com γsat = 19 kN/m³ e NA na superfície. A tensão <b>efetiva</b> a 4 m de profundidade é (γw = 10 kN/m³):",
+     "alternativas": [
+      "76 kPa",
+      "40 kPa",
+      "36 kPa",
+      "116 kPa"
+     ],
+     "correta": 2,
+     "explicacao": "σ = 19 × 4 = 76; u = 10 × 4 = 40; σ' = 76 − 40 = 36 kPa. Atalho: γsub × h = 9 × 4. 76 é a tensão total; 40 é a neutra; 116 somou as duas."
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar",
+     "html": "<ul><li>n = Vv ÷ V; e = Vv ÷ Vs; <b>n = e ÷ (1 + e)</b>.</li><li>w = Mw ÷ Ms; S = Vw ÷ Vv; <b>S·e = w·G<sub>s</sub></b>.</li><li>γ<sub>d</sub> = γ ÷ (1 + w); γ<sub>sub</sub> = γ<sub>sat</sub> − 10.</li><li>IP = LL − LP; IC = (LL − w) ÷ IP.</li><li>σ' = σ − u.</li><li>SPT: N = últimos 30 cm.</li><li>NBR 8036: 2 / 3 / 1 a cada 200 / +1 a cada 400.</li></ul><div class=\"callout\">Distratores clássicos: e no lugar de n; w no lugar de S; soma dos 3 trechos do SPT.</div>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "ce14-f1",
+   "frente": "Porosidade n: fórmula?",
+   "verso": "n = Vv ÷ V (volume de vazios sobre volume total). Sempre menor que 100%."
+  },
+  {
+   "id": "ce14-f2",
+   "frente": "Índice de vazios e: fórmula?",
+   "verso": "e = Vv ÷ Vs (vazios sobre sólidos). Pode ser maior que 1."
+  },
+  {
+   "id": "ce14-f3",
+   "frente": "Relação entre n e e?",
+   "verso": "n = e ÷ (1 + e) e e = n ÷ (1 − n)."
+  },
+  {
+   "id": "ce14-f4",
+   "frente": "Umidade w: fórmula?",
+   "verso": "w = Mw ÷ Ms: massa de água sobre massa de sólidos (massa seca)."
+  },
+  {
+   "id": "ce14-f5",
+   "frente": "Grau de saturação S: fórmula?",
+   "verso": "S = Vw ÷ Vv: volume de água sobre volume de vazios."
+  },
+  {
+   "id": "ce14-f6",
+   "frente": "Correlação que liga S, e, w e Gs?",
+   "verso": "S · e = w · Gs."
+  },
+  {
+   "id": "ce14-f7",
+   "frente": "Peso específico seco a partir do natural?",
+   "verso": "γd = γ ÷ (1 + w)."
+  },
+  {
+   "id": "ce14-f8",
+   "frente": "Peso específico submerso?",
+   "verso": "γsub = γsat − γw (γw ≈ 10 kN/m³)."
+  },
+  {
+   "id": "ce14-f9",
+   "frente": "Volume de sólidos a partir da massa seca?",
+   "verso": "Vs = Ms ÷ ρs (massa seca dividida pela massa específica dos sólidos)."
+  },
+  {
+   "id": "ce14-f10",
+   "frente": "Índice de plasticidade?",
+   "verso": "IP = LL − LP."
+  },
+  {
+   "id": "ce14-f11",
+   "frente": "Índice de consistência?",
+   "verso": "IC = (LL − w) ÷ IP. IC ≥ 1: duro (semissólido, ou sólido se w < LC); 0 a 1: plástico; IC ≤ 0: líquido."
+  },
+  {
+   "id": "ce14-f12",
+   "frente": "Atividade da argila?",
+   "verso": "Ia = IP ÷ porcentagem da fração argila. Alta atividade indica argilominerais expansivos."
+  },
+  {
+   "id": "ce14-f13",
+   "frente": "Princípio de Terzaghi?",
+   "verso": "Tensão efetiva σ' = σ − u (total menos pressão neutra)."
+  },
+  {
+   "id": "ce14-f14",
+   "frente": "Pressão neutra hidrostática a 3 m abaixo do NA?",
+   "verso": "u = γw · hw = 10 × 3 = 30 kPa."
+  },
+  {
+   "id": "ce14-f15",
+   "frente": "SPT: massa do martelo e altura de queda?",
+   "verso": "65 kg e 75 cm (NBR 6484:2020)."
+  },
+  {
+   "id": "ce14-f16",
+   "frente": "SPT: como se obtém o índice N?",
+   "verso": "Soma dos golpes para cravar os últimos 30 cm (2º e 3º trechos de 15 cm) dos 45 cm do amostrador."
+  },
+  {
+   "id": "ce14-f17",
+   "frente": "NBR 8036: regra até 1.200 m² de projeção?",
+   "verso": "1 sondagem a cada 200 m² de área de projeção do edifício."
+  },
+  {
+   "id": "ce14-f18",
+   "frente": "NBR 8036: regra de 1.200 a 2.400 m²?",
+   "verso": "6 furos + 1 a cada 400 m² que excederem 1.200 m²."
+  },
+  {
+   "id": "ce14-f19",
+   "frente": "NBR 8036: mínimos para áreas pequenas?",
+   "verso": "2 furos até 200 m²; 3 furos entre 200 e 400 m²."
+  },
+  {
+   "id": "ce14-f20",
+   "frente": "O que é o ensaio de placa?",
+   "verso": "Prova de carga estática em fundação direta (NBR 6489:2019): placa rígida carregada em estágios, medindo recalques."
+  },
+  {
+   "id": "ce14-f21",
+   "frente": "RQD na sondagem rotativa?",
+   "verso": "Soma dos pedaços de testemunho com 10 cm ou mais dividida pelo comprimento da manobra, em %."
+  },
+  {
+   "id": "ce14-f22",
+   "frente": "Solo residual x transportado?",
+   "verso": "Residual fica sobre a rocha que o originou; transportado foi levado por água (aluvião), gravidade (colúvio) ou vento (eólico)."
+  },
+  {
+   "id": "ce14-f23",
+   "frente": "Coeficiente de uniformidade e de curvatura?",
+   "verso": "Cu = D60 ÷ D10; Cc = D30² ÷ (D10 · D60)."
+  },
+  {
+   "id": "ce14-f24",
+   "frente": "Lei de Darcy?",
+   "verso": "Q = k · i · A: vazão = permeabilidade × gradiente hidráulico × área. Areia é muito mais permeável que argila."
+  },
+  {
+   "id": "ce14-f25",
+   "frente": "Frações granulométricas segundo a ABNT (NBR 6502)?",
+   "verso": "Argila < 0,002 mm; silte 0,002 a 0,06 mm; areia 0,06 a 2,0 mm; pedregulho 2,0 a 60 mm."
+  },
+  {
+   "id": "ce14-f26",
+   "frente": "SPT: compacidade de areias pelo índice N?",
+   "verso": "N ≤ 4 fofa; 5 a 8 pouco compacta; 9 a 18 medianamente compacta; 19 a 40 compacta; acima de 40 muito compacta (NBR 6484:2020)."
+  },
+  {
+   "id": "ce14-f27",
+   "frente": "SPT: consistência de argilas pelo índice N (faixas baixas)?",
+   "verso": "N ≤ 2 muito mole; 3 a 5 mole; 6 a 10 média; 11 a 19 rija; acima disso, consistência ainda maior (NBR 6484:2020)."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "ce14-q1",
+   "sub": "índices físicos: porosidade",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma amostra de solo tem volume de 200 cm³ e massa úmida de 380 g. Após secagem em estufa, sua massa passou a 320 g. Sabendo que a massa específica dos sólidos é 2,5 g/cm³, a porosidade da amostra é de",
+   "alternativas": [
+    "56%.",
+    "64%.",
+    "36%.",
+    "19%.",
+    "30%."
+   ],
+   "correta": 2,
+   "explicacao": "Monte o diagrama de fases. 1) Volume de sólidos: Vs = Ms ÷ ρs = 320 ÷ 2,5 = 128 cm³. 2) Volume de vazios: Vv = V − Vs = 200 − 128 = 72 cm³. 3) Porosidade: n = Vv ÷ V = 72 ÷ 200 = 0,36 = 36%. Os distratores: 56% é o índice de vazios (e = Vv ÷ Vs = 72 ÷ 128 ≈ 0,56), erro clássico de dividir pelos sólidos em vez do volume total; 64% é a fração de sólidos (Vs ÷ V); 19% é a umidade (60 ÷ 320 ≈ 0,19); 30% é a razão entre volume de água (60 cm³) e volume total, que não é a porosidade, porque parte dos vazios contém ar. Lembre: porosidade divide pelo total e nunca passa de 100%.",
+   "fonte": "Pinto, C. S. Curso Básico de Mecânica dos Solos (índices físicos)"
+  },
+  {
+   "id": "ce14-q2",
+   "sub": "índices físicos: grau de saturação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um corpo de prova de 500 cm³ tem massa de 960 g; seco em estufa, fica com 810 g. A massa específica dos sólidos é 2,7 g/cm³ e a da água, 1,0 g/cm³. O grau de saturação desse solo é",
+   "alternativas": [
+    "75%.",
+    "18,5%.",
+    "40%.",
+    "50%.",
+    "67%."
+   ],
+   "correta": 0,
+   "explicacao": "Roteiro do diagrama de fases: 1) Massa de água: Mw = 960 − 810 = 150 g, logo Vw = 150 cm³. 2) Volume de sólidos: Vs = 810 ÷ 2,7 = 300 cm³. 3) Volume de vazios: Vv = 500 − 300 = 200 cm³. 4) Grau de saturação: S = Vw ÷ Vv = 150 ÷ 200 = 0,75 = 75%. Os distratores vêm de trocas de índices: 18,5% é a umidade (150 ÷ 810), o erro mais cobrado pela banca, que confunde relação de massas com relação de volumes; 40% é a porosidade (200 ÷ 500); 50% divide o volume de água pelo volume de sólidos (150 ÷ 300); 67% é o índice de vazios (200 ÷ 300). Saturação é sempre volume de água sobre volume de vazios.",
+   "fonte": "Pinto, C. S. Curso Básico de Mecânica dos Solos (índices físicos)"
+  },
+  {
+   "id": "ce14-q3",
+   "sub": "relações entre índices físicos",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um solo apresenta umidade de 20%, índice de vazios igual a 0,9 e densidade relativa dos sólidos (Gs) igual a 2,7. O grau de saturação desse solo é, aproximadamente,",
+   "alternativas": [
+    "20%.",
+    "54%.",
+    "47%.",
+    "60%.",
+    "90%."
+   ],
+   "correta": 3,
+   "explicacao": "Use a correlação que liga os quatro índices: S · e = w · Gs. 1) w · Gs = 0,20 × 2,7 = 0,54. 2) S = 0,54 ÷ e = 0,54 ÷ 0,9 = 0,60 = 60%. Os distratores: 20% repete a umidade, confundindo umidade (massa de água sobre massa seca) com saturação (volume de água sobre volume de vazios); 54% é o produto w · Gs sem dividir pelo índice de vazios; 47% é a porosidade, n = e ÷ (1 + e) = 0,9 ÷ 1,9 ≈ 0,47, que não tem relação com a pergunta; 90% toma o índice de vazios como se fosse a saturação. Para lembrar: no solo saturado S = 1 e a relação vira e = w · Gs.",
+   "fonte": "Pinto, C. S. Curso Básico de Mecânica dos Solos (relação S·e = w·Gs)"
+  },
+  {
+   "id": "ce14-q4",
+   "sub": "porosidade x índice de vazios",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um solo arenoso tem porosidade de 40%. O índice de vazios correspondente é, aproximadamente,",
+   "alternativas": [
+    "0,40.",
+    "0,67.",
+    "0,60.",
+    "0,29.",
+    "1,50."
+   ],
+   "correta": 1,
+   "explicacao": "Relação entre os índices: e = n ÷ (1 − n). Com n = 0,40: e = 0,40 ÷ 0,60 ≈ 0,67. Raciocínio pelo diagrama: tome V = 1; vazios = 0,40 e sólidos = 0,60; índice de vazios = vazios ÷ sólidos = 0,40 ÷ 0,60 ≈ 0,67. Os distratores: 0,40 repete a porosidade, como se os dois índices fossem iguais; 0,60 é o volume de sólidos (1 − n); 0,29 aplica a fórmula ao contrário, n ÷ (1 + n), que serve para obter n a partir de e; 1,50 inverte a razão, sólidos ÷ vazios. Lembre que o índice de vazios é sempre maior que a porosidade e pode passar de 1.",
+   "fonte": "Pinto, C. S. Curso Básico de Mecânica dos Solos (índices físicos)"
+  },
+  {
+   "id": "ce14-q5",
+   "sub": "peso específico seco",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um solo tem peso específico natural de 19,2 kN/m³ e umidade de 20%. O peso específico aparente seco desse solo é",
+   "alternativas": [
+    "15,4 kN/m³.",
+    "23,0 kN/m³.",
+    "24,0 kN/m³.",
+    "9,2 kN/m³.",
+    "16,0 kN/m³."
+   ],
+   "correta": 4,
+   "explicacao": "A umidade é calculada sobre a massa seca, então o peso total vale o peso seco vezes (1 + w). Logo: γd = γ ÷ (1 + w) = 19,2 ÷ 1,20 = 16,0 kN/m³. Os distratores: 15,4 kN/m³ resulta de descontar 20% do peso natural (19,2 × 0,8), erro de aplicar a porcentagem sobre a base errada; 23,0 kN/m³ multiplica por 1,2 em vez de dividir; 24,0 kN/m³ divide por 0,8; 9,2 kN/m³ subtrai o peso específico da água, confundindo peso seco com peso submerso. Conferência: 16,0 × 1,2 = 19,2."
+  },
+  {
+   "id": "ce14-q6",
+   "sub": "peso específico saturado",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Um solo saturado tem umidade de 20% e densidade relativa dos sólidos (Gs) igual a 2,5. Adotando γw = 10 kN/m³, o peso específico saturado desse solo é",
+   "alternativas": [
+    "16,7 kN/m³.",
+    "25,0 kN/m³.",
+    "20,0 kN/m³.",
+    "10,0 kN/m³.",
+    "30,0 kN/m³."
+   ],
+   "correta": 2,
+   "explicacao": "1) Solo saturado (S = 1): e = w · Gs = 0,20 × 2,5 = 0,5. 2) γsat = (Gs + e) · γw ÷ (1 + e) = (2,5 + 0,5) × 10 ÷ 1,5 = 30 ÷ 1,5 = 20,0 kN/m³. Conferência pela outra fórmula: γ = Gs(1 + w)γw ÷ (1 + e) = 2,5 × 1,2 × 10 ÷ 1,5 = 20,0 kN/m³. Os distratores: 16,7 kN/m³ é o peso específico seco (Gs · γw ÷ (1 + e)), que ignora a água nos vazios; 25,0 kN/m³ é o peso específico dos sólidos (Gs · γw), como se não houvesse vazios; 10,0 kN/m³ é o peso submerso (γsat − γw); 30,0 kN/m³ esquece de dividir por (1 + e).",
+   "fonte": "Das, B. M. Fundamentos de Engenharia Geotécnica (relações de peso específico)"
+  },
+  {
+   "id": "ce14-q7",
+   "sub": "limites de consistência: IP",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Ensaios de laboratório em uma argila forneceram limite de liquidez de 48% e limite de plasticidade de 27%. O índice de plasticidade desse solo é",
+   "alternativas": [
+    "21%.",
+    "75%.",
+    "37,5%.",
+    "27%.",
+    "1,78."
+   ],
+   "correta": 0,
+   "explicacao": "O índice de plasticidade mede a faixa de umidade em que o solo se comporta como plástico: IP = LL − LP = 48 − 27 = 21%. Os distratores: 75% soma os limites em vez de subtrair; 37,5% é a média entre eles; 27% repete o limite de plasticidade, confundindo LP com IP; 1,78 divide LL por LP, operação sem significado físico. Ordem dos estados: abaixo do LC o solo é sólido; entre LC e LP, semissólido; entre LP e LL, plástico; acima do LL, líquido. Quanto maior o IP, mais plástico e argiloso tende a ser o solo.",
+   "fonte": "NBR 6459:2016 (LL) e NBR 7180:2016 (LP)"
+  },
+  {
+   "id": "ce14-q8",
+   "sub": "índice de consistência",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma argila tem limite de liquidez de 60% e umidade natural de 45%. Sabendo que seu índice de consistência é 0,5, o índice de plasticidade dessa argila é",
+   "alternativas": [
+    "7,5%.",
+    "15%.",
+    "120%.",
+    "30%.",
+    "45%."
+   ],
+   "correta": 3,
+   "explicacao": "Parta da definição do índice de consistência e isole o IP. 1) IC = (LL − w) ÷ IP. 2) IP = (LL − w) ÷ IC = (60 − 45) ÷ 0,5 = 15 ÷ 0,5 = 30%. 3) Consequência: LP = LL − IP = 60 − 30 = 30%, e a umidade de 45% fica entre LP e LL, coerente com IC entre 0 e 1 (estado plástico). Os distratores: 7,5% multiplica 15 por 0,5 em vez de dividir; 15% para em LL − w e esquece o IC; 120% divide o LL inteiro por 0,5; 45% repete a umidade natural.",
+   "fonte": "Pinto, C. S. Curso Básico de Mecânica dos Solos (limites de consistência)"
+  },
+  {
+   "id": "ce14-q9",
+   "sub": "índice de consistência e estado",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Um solo tem LL = 40%, LP = 20% e LC = 12%. Com umidade natural de 15%, o índice de consistência e o estado do solo são, respectivamente,",
+   "alternativas": [
+    "0,75 e estado plástico.",
+    "1,25 e estado semissólido.",
+    "−0,25 e estado líquido.",
+    "−0,25 e estado semissólido.",
+    "0,25 e estado plástico."
+   ],
+   "correta": 1,
+   "explicacao": "1) IP = LL − LP = 40 − 20 = 20%. 2) IC = (LL − w) ÷ IP = (40 − 15) ÷ 20 = 1,25. 3) IC maior que 1 indica umidade abaixo do LP; como 15% está acima do LC (12%), o solo está no estado semissólido (consistência dura). Os distratores: −0,25 é o índice de liquidez, (w − LP) ÷ IP, confundido com o IC; associá-lo ao estado líquido ainda inverte a leitura, e associá-lo ao semissólido mistura índice errado com estado certo; 0,75 divide w por IP; 0,25 usa (LP − w) ÷ IP. Lembre: IC alto significa solo mais seco e duro; IC igual ou menor que zero é que indica estado líquido, e IC entre 0 e 1, estado plástico.",
+   "fonte": "Pinto, C. S. Curso Básico de Mecânica dos Solos (limites de consistência)"
+  },
+  {
+   "id": "ce14-q10",
+   "sub": "atividade da argila",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um solo tem índice de plasticidade de 45% e 30% de fração argila (partículas menores que 2 µm). Pelo critério de Skempton, a atividade desse solo e sua classificação são",
+   "alternativas": [
+    "0,67; argila inativa.",
+    "1,5; argila normal.",
+    "0,67; argila normal.",
+    "13,5; argila ativa.",
+    "1,5; argila ativa."
+   ],
+   "correta": 4,
+   "explicacao": "A atividade de Skempton é Ia = IP ÷ (% da fração argila) = 45 ÷ 30 = 1,5. Faixas usuais: menor que 0,75, argila inativa; entre 0,75 e 1,25, normal; maior que 1,25, ativa. Com 1,5 a argila é ativa, o que sugere argilominerais expansivos, como a montmorilonita. Os distratores: 0,67 inverte a divisão (30 ÷ 45) e leva a classificar como inativa ou normal; 13,5 multiplica IP pela fração em decimal (45 × 0,30); o par 1,5 e argila normal acerta a conta, mas erra a faixa de classificação.",
+   "fonte": "Skempton (1953), apud Pinto, C. S. Curso Básico de Mecânica dos Solos"
+  },
+  {
+   "id": "ce14-q11",
+   "sub": "origem e formação: solos transportados",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No pé de uma encosta íngreme, encontra-se um depósito de solo heterogêneo, com blocos de rocha misturados a material fino, que desceu pela ação da gravidade. Esse solo é classificado como",
+   "alternativas": [
+    "residual.",
+    "aluvionar.",
+    "coluvionar.",
+    "eólico.",
+    "glacial."
+   ],
+   "correta": 2,
+   "explicacao": "Solos coluvionares (colúvios, ou tálus quando há muitos blocos) são transportados pela gravidade e se acumulam no pé das encostas, em geral heterogêneos e fofos. Os demais: residual é o solo que permanece sobre a rocha que o originou, sem transporte; aluvionar é transportado e depositado pela água dos rios, com camadas bem selecionadas; eólico é levado pelo vento (dunas, loess), com grãos muito uniformes; glacial é transportado pelo gelo, praticamente ausente no Brasil. O erro comum é confundir colúvio (gravidade) com aluvião (água)."
+  },
+  {
+   "id": "ce14-q12",
+   "sub": "solos especiais",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Sobre solos com comportamento especial, encontrados com frequência no Brasil, assinale a alternativa correta.",
+   "alternativas": [
+    "Colapsível: estrutura porosa que perde volume bruscamente ao ser umedecida.",
+    "Expansivo: rico em caulinita, incha quando perde água por secagem.",
+    "Laterítico: típico de clima frio e seco, pobre em óxidos de ferro e alumínio.",
+    "Orgânico: pouco compressível, muito indicado para apoio de fundação direta.",
+    "Residual: levado pelo vento e depositado longe da rocha de origem."
+   ],
+   "correta": 0,
+   "explicacao": "O solo colapsível tem estrutura muito porosa, com grãos ligados por cimentação frágil ou sucção; ao ser umedecido sob carga, essa ligação se desfaz e o solo sofre redução brusca de volume (colapso), causando recalques súbitos. Os erros das demais: o solo expansivo deve-se a argilominerais como a montmorilonita (não a caulinita, pouco ativa) e aumenta de volume ao ganhar água; o laterítico é típico de clima tropical quente e úmido e é rico em óxidos de ferro e alumínio; o orgânico é muito compressível e inadequado para fundação direta; o residual permanece sobre a rocha-mãe, e o transportado pelo vento é o eólico.",
+   "fonte": "Pinto, C. S. Curso Básico de Mecânica dos Solos (origem e natureza dos solos)"
+  },
+  {
+   "id": "ce14-q13",
+   "sub": "granulometria: Cu e Cc",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Da curva granulométrica de uma areia, obtiveram-se D10 = 0,10 mm, D30 = 0,30 mm e D60 = 0,80 mm. Os coeficientes de uniformidade (Cu) e de curvatura (Cc) são, respectivamente,",
+   "alternativas": [
+    "8 e 3,75.",
+    "0,125 e 0,89.",
+    "3 e 1,1.",
+    "8 e 1,1.",
+    "2,7 e 1,1."
+   ],
+   "correta": 3,
+   "explicacao": "1) Cu = D60 ÷ D10 = 0,80 ÷ 0,10 = 8. 2) Cc = D30² ÷ (D10 · D60) = 0,09 ÷ 0,08 ≈ 1,1. Com Cu acima de 6 e Cc entre 1 e 3, a areia é bem graduada pela SUCS. Os distratores: 3,75 esquece de elevar D30 ao quadrado (0,30 ÷ 0,08); 0,125 e 0,89 invertem as frações; Cu = 3 divide D30 por D10; Cu = 2,7 divide D60 por D30. Dica: quanto maior o Cu, mais diâmetros diferentes a areia tem (melhor graduada); Cu próximo de 1 indica grãos quase do mesmo tamanho (areia uniforme).",
+   "fonte": "ASTM D2487 (SUCS); Das, B. M. Fundamentos de Engenharia Geotécnica"
+  },
+  {
+   "id": "ce14-q14",
+   "sub": "granulometria: peneiramento e sedimentação",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Sobre a análise granulométrica conjunta dos solos, é correto afirmar que",
+   "alternativas": [
+    "a argila é separada por peneiramento fino, na última peneira da série.",
+    "silte e argila são analisados por sedimentação, com base na lei de Stokes.",
+    "na sedimentação, os grãos maiores decantam mais devagar que os menores.",
+    "pela lei de Stokes, a velocidade de queda do grão independe do seu diâmetro.",
+    "a curva granulométrica usa os diâmetros em escala aritmética (linear)."
+   ],
+   "correta": 1,
+   "explicacao": "A análise conjunta combina peneiramento, para pedregulhos e areias, e sedimentação, para a fração fina (silte e argila), cujos grãos são pequenos demais para peneiras. Na sedimentação, a lei de Stokes relaciona a velocidade de queda de uma esfera no líquido ao quadrado do seu diâmetro: grãos maiores caem mais depressa. Os erros: a argila não é separável por peneira; os grãos maiores decantam mais rápido, não mais devagar; a velocidade depende, sim, do diâmetro (ao quadrado); e a curva granulométrica usa escala logarítmica nos diâmetros, porque eles variam por várias ordens de grandeza.",
+   "fonte": "NBR 7181:2016 (análise granulométrica)"
+  },
+  {
+   "id": "ce14-q15",
+   "sub": "compacidade relativa",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma areia tem índice de vazios máximo de 0,90 e mínimo de 0,50. No estado natural, seu índice de vazios é 0,60. A compacidade relativa dessa areia é",
+   "alternativas": [
+    "25%.",
+    "67%.",
+    "83%.",
+    "60%.",
+    "75%."
+   ],
+   "correta": 4,
+   "explicacao": "Compacidade relativa: Dr = (emáx − e) ÷ (emáx − emín). 1) Numerador: 0,90 − 0,60 = 0,30. 2) Denominador: 0,90 − 0,50 = 0,40. 3) Dr = 0,30 ÷ 0,40 = 0,75 = 75%. Interpretação: o índice de vazios natural está bem mais perto do mínimo, então a areia está compacta. Os distratores: 25% usa (e − emín) no numerador, invertendo a escala (dá a 'fofura' em vez da compacidade); 67% divide e por emáx; 83% divide emín por e; 60% toma o próprio índice de vazios como se fosse a compacidade. Dr = 100% corresponde ao estado mais compacto (e = emín).",
+   "fonte": "Pinto, C. S. Curso Básico de Mecânica dos Solos (compacidade das areias)"
+  },
+  {
+   "id": "ce14-q16",
+   "sub": "número mínimo de sondagens: faixa de 200 a 400 m²",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Pela NBR 8036, qual é o número mínimo de sondagens de simples reconhecimento para um edifício com 300 m² de área de projeção em planta?",
+   "alternativas": [
+    "2 furos.",
+    "1 furo.",
+    "3 furos.",
+    "4 furos.",
+    "6 furos."
+   ],
+   "correta": 2,
+   "explicacao": "Áreas pequenas têm mínimos fixos na NBR 8036, que prevalecem sobre a proporção de 1 furo a cada 200 m².<br>1) Até 200 m² de projeção: mínimo de 2 furos.<br>2) Entre 200 e 400 m²: mínimo de <b>3 furos</b>.<br>3) Como 300 m² está nessa segunda faixa, a resposta é 3 furos.<br>Distratores: 2 furos arredonda 300 ÷ 200 = 1,5 para cima e ignora o mínimo da faixa (ou aplica o mínimo da faixa até 200 m²); 1 furo arredonda a proporção para baixo ou divide por 400; 4 furos divide 300 por 100, sem base na norma; 6 furos é o número de 1.200 m², confundindo o patamar da regra com o mínimo. A razão dos mínimos: com 1 ou 2 furos não se consegue montar um perfil confiável do subsolo sob o edifício.",
+   "fonte": "NBR 8036:1983 (programação de sondagens de simples reconhecimento)"
+  },
+  {
+   "id": "ce14-q17",
+   "sub": "tensões geostáticas com sobrecarga",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Sobre um terreno atua uma sobrecarga uniforme de grande extensão de 20 kPa. O perfil tem 2 m de areia com γ = 18 kN/m³, acima do nível d'água, seguidos de argila saturada com γsat = 20 kN/m³. Com γw = 10 kN/m³, a tensão vertical efetiva a 5 m de profundidade é",
+   "alternativas": [
+    "86 kPa.",
+    "116 kPa.",
+    "66 kPa.",
+    "146 kPa.",
+    "46 kPa."
+   ],
+   "correta": 0,
+   "explicacao": "1) Tensão total a 5 m: σ = q + γareia · 2 + γsat · 3 = 20 + 36 + 60 = 116 kPa. 2) Pressão neutra: o NA está a 2 m, logo há 3 m de água acima do ponto: u = 10 × 3 = 30 kPa. 3) Tensão efetiva (Terzaghi): σ' = σ − u = 116 − 30 = 86 kPa. Atalho: σ' = 20 + 36 + (20 − 10) × 3 = 86 kPa. Os distratores: 116 kPa é a tensão total; 66 kPa aparece se você esquecer a sobrecarga (96 − 30) ou se medir a coluna d'água desde a superfície (116 − 50); 146 kPa soma a pressão neutra em vez de subtraí-la; 46 kPa comete os dois erros ao mesmo tempo (96 − 50). Sobrecarga de grande extensão soma integralmente à tensão total em qualquer profundidade.",
+   "fonte": "Princípio das tensões efetivas de Terzaghi (Pinto, C. S. Curso Básico de Mecânica dos Solos)"
+  },
+  {
+   "id": "ce14-q18",
+   "sub": "classificação SUCS",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No Sistema Unificado de Classificação dos Solos (SUCS), uma argila inorgânica de alta compressibilidade, com limite de liquidez acima de 50%, recebe o símbolo",
+   "alternativas": [
+    "CL.",
+    "MH.",
+    "OH.",
+    "CH.",
+    "SC."
+   ],
+   "correta": 3,
+   "explicacao": "No SUCS, a primeira letra indica o tipo de solo e a segunda, uma característica. Para solos finos: C (clay) = argila, M (do sueco mo/mjäla) = silte, O = orgânico; L (low) = baixa compressibilidade, LL menor que 50%; H (high) = alta compressibilidade, LL maior que 50%. Argila inorgânica com LL acima de 50% é, portanto, CH. Os distratores: CL é argila de baixa compressibilidade (erra a segunda letra); MH é silte de alta compressibilidade; OH é solo orgânico de alta compressibilidade; SC é areia argilosa (S = sand), um solo grosso. A posição dos solos finos na carta de plasticidade de Casagrande, acima ou abaixo da linha A, separa argilas de siltes.",
+   "fonte": "ASTM D2487 (Sistema Unificado de Classificação dos Solos)"
+  },
+  {
+   "id": "ce14-q19",
+   "sub": "número mínimo de sondagens (NBR 8036)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "A Prefeitura vai licitar uma Unidade Básica de Saúde com área de projeção em planta de 1.600 m². Pelas regras da NBR 8036 para sondagens de simples reconhecimento, o número mínimo de furos a exigir no termo de referência é",
+   "alternativas": [
+    "4.",
+    "5.",
+    "7.",
+    "6.",
+    "8."
+   ],
+   "correta": 2,
+   "explicacao": "Passos pela NBR 8036:<br>1) Até 1.200 m²: 1 furo para cada 200 m² → 1.200 ÷ 200 = 6 furos.<br>2) Entre 1.200 e 2.400 m²: mais 1 furo para cada 400 m² que exceder 1.200 m². Excesso = 1.600 − 1.200 = 400 m² → 400 ÷ 400 = 1 furo.<br>3) Total: 6 + 1 = <b>7 furos</b>.<br>Erros que levam aos distratores: dividir a área toda por 200 (1.600 ÷ 200 = 8), parar no patamar de 1.200 m² e ignorar o excesso (6), dividir a área toda por 400 (4) ou somar 1 a essa divisão (5). Lembre que a regra muda de passo: depois de 1.200 m² a densidade de furos cai pela metade, porque o excesso conta a cada 400 m², não a cada 200 m².",
+   "fonte": "ABNT NBR 8036:1983 – Programação de sondagens de simples reconhecimento dos solos para fundações de edifícios"
+  },
+  {
+   "id": "ce14-q20",
+   "sub": "número mínimo de sondagens (NBR 8036): mínimos",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Num mesmo terreno municipal serão construídos dois edifícios independentes: uma creche com 150 m² de projeção e um ginásio com 2.000 m² de projeção. Aplicando a NBR 8036 a cada edifício, o número mínimo total de sondagens de simples reconhecimento é",
+   "alternativas": [
+    "10.",
+    "9.",
+    "11.",
+    "12.",
+    "13."
+   ],
+   "correta": 0,
+   "explicacao": "Calcule cada edifício separadamente.<br>1) Creche, 150 m²: pela proporção daria 1 furo (150 ÷ 200 &lt; 1), mas a NBR 8036 fixa o <b>mínimo de 2 furos</b> para área de projeção de até 200 m² (e 3 furos entre 200 e 400 m²). Logo, 2 furos.<br>2) Ginásio, 2.000 m²: até 1.200 m² → 1.200 ÷ 200 = 6; excesso de 800 m² → 800 ÷ 400 = 2; total 8 furos.<br>3) Soma: 2 + 8 = <b>10 furos</b>.<br>Distratores: 9 vem de dar só 1 furo à creche (esquece o mínimo); 11 vem de aplicar à creche o mínimo de 3 furos, que vale para a faixa de 200 a 400 m²; 12 vem de dividir 2.000 por 200 (10) e somar os 2 da creche; 13 combina esse erro com 3 furos na creche. A exceção dos mínimos é o ponto que a banca usa para derrubar quem só divide área por 200.",
+   "fonte": "ABNT NBR 8036:1983"
+  },
+  {
+   "id": "ce14-q21",
+   "sub": "SPT: índice N",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Ao conferir um boletim de sondagem SPT entregue pela contratada, o fiscal lê, numa cota, golpes de 3, 7 e 9 para os três trechos sucessivos de 15 cm, e N = 16 anotado. Sobre esse registro, é correto afirmar que",
+   "alternativas": [
+    "está errado: N deveria ser 19, a soma dos três trechos.",
+    "está errado: N deveria ser 10, a soma dos dois primeiros trechos.",
+    "está errado: N deveria ser 9, os golpes dos últimos 15 cm.",
+    "está correto: N soma os golpes do 2º e do 3º trechos.",
+    "está errado: N deveria ser 8, a média dos dois últimos trechos."
+   ],
+   "correta": 3,
+   "explicacao": "No SPT (NBR 6484:2020), o amostrador-padrão é cravado 45 cm em três trechos de 15 cm pelo martelo de 65 kg caindo de 75 cm. O primeiro trecho serve para assentar o amostrador, atravessando o solo amolgado no fundo do furo, e não entra no índice. O índice de resistência à penetração é <b>N = golpes dos últimos 30 cm</b>, isto é, a soma do 2º com o 3º trecho: 7 + 9 = 16. O boletim está certo.<br>Distratores: somar os três trechos (19) inclui o trecho de assentamento; somar os dois primeiros (10) usa os 30 cm errados; usar só o último trecho (9) mede apenas 15 cm; tirar a média (8) não tem previsão na norma, que usa a soma.",
+   "fonte": "ABNT NBR 6484:2020 – Solo – Sondagem de simples reconhecimento com SPT – Método de ensaio"
+  },
+  {
+   "id": "ce14-q22",
+   "sub": "índices físicos: índice de vazios",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "No controle tecnológico de uma obra de drenagem municipal, o laboratório registrou para uma amostra indeformada os seguintes resultados: volume total de 600 cm³; massa úmida de 1.200 g; massa seca em estufa de 1.080 g; massa específica dos sólidos de 2,70 g/cm³. Com base nesses dados, o índice de vazios da amostra é, aproximadamente,",
+   "alternativas": [
+    "0,33.",
+    "0,50.",
+    "0,60.",
+    "0,11.",
+    "2,00."
+   ],
+   "correta": 1,
+   "explicacao": "Monte o diagrama de fases:<br>1) Volume de sólidos: Vs = Ms ÷ ρs = 1.080 ÷ 2,70 = 400 cm³.<br>2) Volume de vazios: Vv = V − Vs = 600 − 400 = 200 cm³.<br>3) Índice de vazios: e = Vv ÷ Vs = 200 ÷ 400 = <b>0,50</b>.<br>Os outros valores são índices corretos da mesma amostra, mas não o pedido:<br>• 0,33 é a porosidade, n = Vv ÷ V = 200 ÷ 600 (divide pelo volume total, não pelos sólidos);<br>• 0,60 é o grau de saturação: massa de água = 1.200 − 1.080 = 120 g → Vw = 120 cm³ → S = 120 ÷ 200;<br>• 0,11 é a umidade, w = 120 ÷ 1.080 ≈ 11%;<br>• 2,00 é a razão invertida, Vs ÷ Vv.<br>Na VUNESP o roteiro é sempre o mesmo; o que muda é o índice pedido no fim, e os distratores são justamente os outros índices."
+  },
+  {
+   "id": "ce14-q23",
+   "sub": "relações entre índices: S·e = w·Gs",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Uma argila totalmente saturada, coletada na fundação de uma galeria pluvial, tem umidade de 30% e densidade relativa dos grãos (Gs) igual a 2,7. O índice de vazios dessa argila é",
+   "alternativas": [
+    "0,30.",
+    "0,45.",
+    "0,11.",
+    "9,0.",
+    "0,81."
+   ],
+   "correta": 4,
+   "explicacao": "Use a relação entre índices: <b>S · e = w · Gs</b>.<br>1) Solo saturado: S = 1 (100%).<br>2) Então e = w · Gs = 0,30 × 2,7 = <b>0,81</b>.<br>Distratores: 0,30 é a própria umidade (confunde w com e); 0,45 é a porosidade correspondente, n = e ÷ (1 + e) = 0,81 ÷ 1,81 ≈ 0,45; 0,11 vem de dividir w por Gs; 9,0 vem de dividir Gs por w. Atalho para memorizar: no solo saturado, o índice de vazios é a umidade vezes a densidade dos grãos."
+  },
+  {
+   "id": "ce14-q24",
+   "sub": "limites de consistência: umidade a partir do IC",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Ensaios de Atterberg numa argila de área de empréstimo deram LL = 60% e LP = 25%. O índice de consistência no estado natural foi de 0,8. A umidade natural do solo é",
+   "alternativas": [
+    "32%.",
+    "28%.",
+    "53%.",
+    "12%.",
+    "35%."
+   ],
+   "correta": 0,
+   "explicacao": "Passos:<br>1) Índice de plasticidade: IP = LL − LP = 60 − 25 = 35%.<br>2) Índice de consistência: IC = (LL − w) ÷ IP → LL − w = IC × IP = 0,8 × 35 = 28.<br>3) Umidade: w = 60 − 28 = <b>32%</b>.<br>Conferência: (60 − 32) ÷ 35 = 0,8.<br>Distratores: 28% é só o produto IC × IP (parou no meio); 53% vem de somar esse produto ao LP, como se o índice dado fosse de liquidez (o IL se mede a partir do LP, o IC a partir do LL); 12% vem de multiplicar IC pelo LL em vez de pelo IP; 35% é o próprio IP. Como IC = 0,8 está entre 0,5 e 1, a umidade fica entre o LP e o LL, mais perto do LP: 32% é coerente."
+  },
+  {
+   "id": "ce14-q25",
+   "sub": "tensões geostáticas com sobrecarga e NA",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Sobre um terreno foi lançado um aterro extenso que aplica 30 kPa à superfície. O subsolo é areia com peso específico de 17 kN/m³ acima do nível d'água, que está a 3 m de profundidade, e de 20 kN/m³ (saturado) abaixo dele. Adote γw = 10 kN/m³. A tensão vertical efetiva a 6 m de profundidade vale",
+   "alternativas": [
+    "141 kPa.",
+    "81 kPa.",
+    "111 kPa.",
+    "171 kPa.",
+    "51 kPa."
+   ],
+   "correta": 2,
+   "explicacao": "Passos:<br>1) Tensão total: σ = sobrecarga + 17 × 3 + 20 × 3 = 30 + 51 + 60 = 141 kPa. Sobrecarga de grande extensão soma integralmente em qualquer profundidade.<br>2) Pressão neutra: a água está 3 m acima do ponto → u = 10 × 3 = 30 kPa.<br>3) Tensão efetiva (Terzaghi): σ' = σ − u = 141 − 30 = <b>111 kPa</b>.<br>Distratores: 141 kPa é a tensão total (esqueceu u); 81 kPa aparece se você esquecer a sobrecarga (111 − 30) ou medir a coluna d'água desde a superfície (141 − 60); 171 kPa soma u em vez de subtrair; 51 kPa comete os dois erros ao mesmo tempo (111 − 30 − 30)."
+  },
+  {
+   "id": "ce14-q26",
+   "sub": "efeito do rebaixamento do NA",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para escavar um reservatório enterrado, a contratada rebaixará o lençol freático por bombeamento. Sob o local e sob casas vizinhas há uma camada de argila mole. Quanto ao efeito do rebaixamento nessa argila, é correto afirmar que",
+   "alternativas": [
+    "a pressão neutra cai e a tensão efetiva também cai.",
+    "nada muda, pois só o solo acima do novo NA é afetado.",
+    "a pressão neutra sobe, pois a água é extraída sob pressão.",
+    "a pressão neutra cai e a tensão efetiva aumenta.",
+    "a tensão efetiva fica igual e só a resistência da argila cai."
+   ],
+   "correta": 3,
+   "explicacao": "Pelo princípio de Terzaghi, σ' = σ − u. Ao baixar o nível d'água, a coluna de água acima da argila diminui e a pressão neutra u cai. A tensão total muda pouco (o solo drenado acima perde o empuxo, mas continua pesando), então a <b>tensão efetiva aumenta</b>. Como recalque depende da tensão efetiva, a argila mole adensa e as casas vizinhas podem recalcar e trincar; por isso o rebaixamento exige monitoramento.<br>Distratores: dizer que a tensão efetiva cai inverte o sinal de σ − u; dizer que nada muda ignora que a pressão neutra da argila depende do NA acima dela; dizer que u sobe confunde bombeamento com pressurização; manter σ' igual contradiz a própria redução de u, e a resistência, que depende de σ', tende a aumentar, não a cair."
+  },
+  {
+   "id": "ce14-q27",
+   "sub": "capilaridade e tensão efetiva",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Num silte, a água sobe por capilaridade e mantém o solo saturado numa faixa de 1,5 m acima do nível d'água. Para um ponto situado dentro dessa franja capilar saturada, é correto afirmar que",
+   "alternativas": [
+    "a pressão neutra é nula, pois o ponto está acima do NA.",
+    "a pressão neutra é negativa e a tensão efetiva supera a total.",
+    "a pressão neutra é positiva e a tensão efetiva é menor que a total.",
+    "a tensão total é nula, pois a água capilar sustenta os grãos.",
+    "a tensão efetiva é nula, o que caracteriza a areia movediça."
+   ],
+   "correta": 1,
+   "explicacao": "Abaixo do NA a água está sob pressão positiva (u = γw · h). Acima do NA, na zona saturada por capilaridade, a água está <b>tracionada</b>, presa pelos meniscos: a pressão neutra é negativa, u = −γw · h, em que h é a altura do ponto acima do NA. Como σ' = σ − u e u &lt; 0, a <b>tensão efetiva fica maior que a total</b>; a sucção aperta os grãos uns contra os outros (é o que dá a coesão aparente da areia úmida do castelo de praia).<br>Distratores: u = 0 vale para solo acima do NA fora da franja saturada, aproximação comum que o enunciado exclui; u positiva só existe abaixo do NA; a tensão total nunca é nula, pois o solo e a água pesam; tensão efetiva nula é a condição de areia movediça, que exige fluxo ascendente, não capilaridade."
+  },
+  {
+   "id": "ce14-q28",
+   "sub": "acréscimo de tensão: espraiamento 2:1",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A sapata quadrada de 2 m × 2 m de um reservatório elevado transmite ao solo uma carga de 400 kN. Pelo método do espraiamento 2:1, o acréscimo médio de tensão vertical a 2 m abaixo da base da sapata é",
+   "alternativas": [
+    "100 kPa.",
+    "50 kPa.",
+    "11,1 kPa.",
+    "44,4 kPa.",
+    "25 kPa."
+   ],
+   "correta": 4,
+   "explicacao": "No espraiamento 2:1 a carga se distribui com inclinação de 2 na vertical para 1 na horizontal, de cada lado. A cada metro de profundidade, a largura cresce 0,5 m de cada lado, isto é, z no total.<br>1) Dimensões a z = 2 m: (B + z) × (L + z) = (2 + 2) × (2 + 2) = 4 m × 4 m = 16 m².<br>2) Acréscimo: Δσ = 400 ÷ 16 = <b>25 kPa</b>.<br>Distratores: 100 kPa é a tensão na própria base, 400 ÷ 4 (não espraiou); 50 kPa espraia só numa direção, 400 ÷ (2 × 4); 11,1 kPa usa B + 2z = 6 m, que corresponde a espraiamento 1:1; 44,4 kPa usa B + z/2 = 3 m. Note que a tensão caiu a um quarto em apenas 2 m: o efeito da sapata isolada se dissipa rápido com a profundidade."
+  },
+  {
+   "id": "ce14-q29",
+   "sub": "bulbo de tensões e ensaio de placa",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Uma prova de carga com placa de 0,80 m de diâmetro, sobre areia compacta, indicou recalques pequenos. As sapatas reais da escola terão 3 m de largura, e há argila mole a partir de 4 m de profundidade. O fiscal deve concluir que",
+   "alternativas": [
+    "a placa garante o desempenho, pois ensaiou o mesmo solo de apoio das sapatas.",
+    "o recalque das sapatas será igual ao da placa, pois a tensão é a mesma.",
+    "o bulbo da placa é raso e não chega à argila mole a 4 m.",
+    "as sapatas recalcarão menos que a placa, pois distribuem mais a carga.",
+    "basta repetir a placa com o dobro da carga para atingir a argila."
+   ],
+   "correta": 2,
+   "explicacao": "O <b>bulbo de tensões</b> (região onde o acréscimo de tensão ainda é significativo, pela solução de Boussinesq) tem profundidade proporcional à largura da área carregada. Com a mesma tensão aplicada, uma placa de 0,80 m solicita apenas uma faixa rasa, que fica dentro da areia compacta; sapatas de 3 m geram um bulbo quase quatro vezes mais profundo, que alcança a argila mole a 4 m. Por isso o resultado da placa (NBR 6489:2019) só pode ser extrapolado quando o solo é homogêneo até a profundidade do bulbo das fundações reais; com camada compressível abaixo, a sondagem e a análise de recalque da argila são indispensáveis.<br>Distratores: dizer que a placa garante o desempenho ignora o efeito de escala; o recalque não é igual sob a mesma tensão, porque cresce com a dimensão da área carregada (efeito de escala) e com as camadas que o bulbo alcança; sapatas maiores sob a mesma tensão recalcam mais, não menos; dobrar a carga aumenta a tensão, mas não aprofunda o bulbo na proporção da largura das sapatas.",
+   "fonte": "ABNT NBR 6489:2019 – Prova de carga estática em fundação direta"
+  },
+  {
+   "id": "ce14-q30",
+   "sub": "adensamento: tempo de recalque e drenagem",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Uma camada de argila entre duas camadas de areia, sob o aterro de um acesso viário, atinge certa porcentagem de adensamento em 2 anos. Se a mesma camada, com o mesmo coeficiente de adensamento, estivesse sobre rocha impermeável, o tempo para atingir a mesma porcentagem seria de",
+   "alternativas": [
+    "8 anos.",
+    "4 anos.",
+    "2 anos.",
+    "1 ano.",
+    "16 anos."
+   ],
+   "correta": 0,
+   "explicacao": "Pela teoria de adensamento de Terzaghi, t = T · Hd² ÷ cv, em que T é o fator tempo (fixo para a mesma porcentagem de adensamento), cv o coeficiente de adensamento e Hd a <b>distância de drenagem</b>, o maior caminho que a água percorre até sair.<br>1) Com areia em cima e embaixo (drenagem dupla), Hd = H ÷ 2.<br>2) Sobre rocha impermeável (drenagem simples), Hd = H: o caminho dobra.<br>3) Como o tempo depende do quadrado de Hd: t = 2 × 2² = <b>8 anos</b>.<br>Distratores: 4 anos supõe tempo proporcional a Hd, e não ao quadrado; 2 anos ignora o efeito da drenagem; 1 ano inverte o raciocínio (drenagem simples é mais lenta); 16 anos eleva ao quadrado duas vezes. Na prática, é por isso que se instalam drenos verticais em argilas moles: encurtar o caminho da água acelera muito o recalque."
+  },
+  {
+   "id": "ce14-q31",
+   "sub": "sondagem rotativa: recuperação e RQD",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Numa sondagem rotativa para a fundação de um viaduto municipal, uma manobra de 1,00 m em rocha recuperou os seguintes pedaços de testemunho, em sequência: 20 cm, 6 cm, 15 cm, 10 cm, 30 cm, 4 cm e 10 cm. A porcentagem de recuperação e o RQD dessa manobra valem, respectivamente,",
+   "alternativas": [
+    "85% e 95%.",
+    "95% e 89%.",
+    "100% e 85%.",
+    "95% e 85%.",
+    "95% e 65%."
+   ],
+   "correta": 3,
+   "explicacao": "Passos:<br>1) Recuperação = comprimento total recuperado ÷ comprimento da manobra. Soma: 20 + 6 + 15 + 10 + 30 + 4 + 10 = 95 cm → 95 ÷ 100 = <b>95%</b>.<br>2) RQD (índice de qualidade da rocha) = soma dos pedaços com comprimento <b>maior ou igual a 10 cm</b> ÷ comprimento da manobra. Entram 20, 15, 10, 30 e 10 = 85 cm → 85 ÷ 100 = <b>85%</b>.<br>Distratores: trocar a ordem dá 85% e 95%; 89% divide o RQD pelo comprimento recuperado (85 ÷ 95), mas a base é a manobra; 100% de recuperação supõe que a manobra inteira voltou; 65% exclui os pedaços de exatamente 10 cm, que entram na conta. Quanto menor o RQD, mais fraturada a rocha."
+  },
+  {
+   "id": "ce14-q32",
+   "sub": "CPT/CPTu",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "O termo de referência de uma obra sobre argila mole pede ensaio de cone com medida de poropressão (CPTu). Sobre esse ensaio, é correto afirmar que",
+   "alternativas": [
+    "é cravado a golpes de martelo, como o SPT.",
+    "é cravado estaticamente e mede também a poropressão.",
+    "fornece amostras deformadas a cada metro de avanço.",
+    "mede só a ponta; o atrito lateral exige outro ensaio.",
+    "é indicado para atravessar matacões e rocha sã."
+   ],
+   "correta": 1,
+   "explicacao": "No CPT, uma ponteira cônica é cravada no solo de forma <b>estática</b>, empurrada por macaco hidráulico a velocidade constante, e registra continuamente a resistência de ponta e o atrito lateral na luva. O CPTu acrescenta um elemento poroso que mede a <b>poropressão</b> gerada na cravação, útil em argilas moles para identificar camadas drenantes e estimar parâmetros de adensamento.<br>Distratores: cravação por golpes é característica do SPT (ensaio dinâmico); o cone não retira amostra, por isso costuma ser associado a sondagens com amostragem; o CPT comum já mede ponta e atrito; matacões e rocha barram a cravação do cone e exigem sondagem rotativa."
+  },
+  {
+   "id": "ce14-q33",
+   "sub": "resistência ao cisalhamento: Mohr-Coulomb",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Num ponto de um aterro arenoso (coesão nula), a tensão normal total no plano de ruptura é de 200 kPa e a pressão neutra é de 50 kPa. Com tg φ' = 0,6, a resistência ao cisalhamento nesse plano é",
+   "alternativas": [
+    "120 kPa.",
+    "30 kPa.",
+    "70 kPa.",
+    "150 kPa.",
+    "90 kPa."
+   ],
+   "correta": 4,
+   "explicacao": "Critério de Mohr-Coulomb em tensões efetivas: <b>τ = c' + σ' · tg φ'</b>.<br>1) Tensão efetiva: σ' = σ − u = 200 − 50 = 150 kPa.<br>2) Areia sem coesão: c' = 0.<br>3) τ = 0 + 150 × 0,6 = <b>90 kPa</b>.<br>Distratores: 120 kPa usa a tensão total (200 × 0,6), erro clássico, pois a água não resiste a cisalhamento; 30 kPa multiplica a pressão neutra pela tangente; 150 kPa é a tensão efetiva sem aplicar o atrito; 70 kPa aplica a tangente à tensão total e só depois desconta u (120 − 50). Consequência prática: quando a pressão neutra sobe (chuva, NA alto), a resistência cai, e é por isso que taludes rompem em período chuvoso."
+  },
+  {
+   "id": "ce14-q34",
+   "sub": "compactação: grau de compactação",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Na fiscalização do aterro de uma praça, o ensaio de campo indicou peso específico natural de 20,9 kN/m³ e umidade de 10%. O ensaio Proctor do mesmo solo deu peso específico seco máximo de 20,0 kN/m³, e a especificação exige grau de compactação mínimo de 95%. Conclui-se que o grau de compactação é de",
+   "alternativas": [
+    "104,5%, e a camada atende.",
+    "94%, e a camada não atende.",
+    "95%, e a camada atende.",
+    "105,3%, e a camada atende.",
+    "86,4%, e a camada não atende."
+   ],
+   "correta": 2,
+   "explicacao": "Passos:<br>1) O grau de compactação compara pesos específicos <b>secos</b>: GC = γd campo ÷ γd,máx.<br>2) γd campo = γ ÷ (1 + w) = 20,9 ÷ 1,10 = 19,0 kN/m³.<br>3) GC = 19,0 ÷ 20,0 = 0,95 = <b>95%</b>, que atende ao mínimo de 95%.<br>Distratores: 104,5% usa o peso específico natural (20,9 ÷ 20,0) sem descontar a água; 94% desconta 10% de 20,9 (20,9 × 0,9 = 18,81) em vez de dividir por 1,10; 105,3% inverte a razão (20,0 ÷ 19,0); 86,4% divide por 1,10 duas vezes. Lembrete do ensaio Proctor: a curva γd × umidade tem um máximo na umidade ótima, e maior energia de compactação eleva o γd,máx e reduz a umidade ótima."
+  },
+  {
+   "id": "ce14-q35",
+   "sub": "permeabilidade: Lei de Darcy",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Num permeâmetro de carga constante, uma amostra de areia com 20 cm de comprimento e 50 cm² de seção é percorrida por água sob diferença de carga de 40 cm, com vazão de 0,1 cm³/s. O coeficiente de permeabilidade da areia é",
+   "alternativas": [
+    "1 × 10<sup>−3</sup> cm/s.",
+    "4 × 10<sup>−3</sup> cm/s.",
+    "2 × 10<sup>−3</sup> cm/s.",
+    "5 × 10<sup>−5</sup> cm/s.",
+    "4 × 10<sup>−2</sup> cm/s."
+   ],
+   "correta": 0,
+   "explicacao": "Lei de Darcy: <b>Q = k · i · A</b>, com gradiente hidráulico i = h ÷ L.<br>1) i = 40 ÷ 20 = 2.<br>2) k = Q ÷ (i · A) = 0,1 ÷ (2 × 50) = 0,1 ÷ 100 = <b>1 × 10<sup>−3</sup> cm/s</b>.<br>Distratores: 4 × 10<sup>−3</sup> inverte o gradiente (L ÷ h = 0,5); 2 × 10<sup>−3</sup> esquece o gradiente (Q ÷ A); 5 × 10<sup>−5</sup> usa a carga de 40 cm no lugar do gradiente; 4 × 10<sup>−2</sup> multiplica pelo comprimento sem dividir pela carga. O permeâmetro de carga constante é o ensaio usual para solos granulares, mais permeáveis; para argilas, de permeabilidade muitas ordens de grandeza menor, usa-se o de carga variável."
+  },
+  {
+   "id": "ce14-q36",
+   "sub": "classificações: SUCS, HRB e MCT",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Para a pavimentação de ruas de um bairro, a equipe da Prefeitura discute sistemas de classificação de solos. Sobre eles, é correto afirmar que",
+   "alternativas": [
+    "o SUCS usa os grupos A-1 a A-7 e o índice de grupo.",
+    "na HRB, os grupos A-1 a A-3 reúnem os solos silto-argilosos.",
+    "no SUCS, a letra H indica solo de baixa compressibilidade.",
+    "a MCT foi criada para solos tropicais, lateríticos ou não.",
+    "a MCT usa apenas a granulometria e os limites de Atterberg."
+   ],
+   "correta": 3,
+   "explicacao": "A <b>MCT</b> (Miniatura, Compactado, Tropical), proposta por Nogami e Villibor, foi desenvolvida para solos tropicais e separa os de comportamento <b>laterítico</b> (L) dos não lateríticos (N), com base em ensaios de compactação em miniatura e de perda de massa por imersão, e não em granulometria e limites.<br>Distratores: os grupos A-1 a A-7 com índice de grupo pertencem à classificação <b>HRB</b> (TRB), usada em rodovias, e não ao SUCS; na HRB, A-1 a A-3 são os solos <b>granulares</b>, e A-4 a A-7 os silto-argilosos; no SUCS, H (high) indica alta compressibilidade, e L (low), baixa, como em CH e ML. A limitação de SUCS e HRB, feitos para solos de clima temperado, é justamente a motivação da MCT."
+  },
+  {
+   "id": "ce14-q37",
+   "sub": "SPT: compacidade por N",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Num boletim de sondagem SPT, uma camada de areia fina apresenta, a 4 m de profundidade, golpes de 4, 6 e 7 nos três trechos sucessivos de 15 cm. Pela classificação da NBR 6484:2020, essa areia é",
+   "alternativas": [
+    "fofa.",
+    "pouco compacta.",
+    "medianamente compacta.",
+    "compacta.",
+    "muito compacta."
+   ],
+   "correta": 2,
+   "explicacao": "1) Índice N = golpes dos últimos 30 cm = 6 + 7 = 13 (o primeiro trecho é só de assentamento).<br>2) Faixas de compacidade das areias e siltes arenosos na NBR 6484:2020: N ≤ 4, fofa; 5 a 8, pouco compacta; 9 a 18, <b>medianamente compacta</b>; 19 a 40, compacta; acima de 40, muito compacta.<br>3) N = 13 cai na faixa de 9 a 18: medianamente compacta.<br>Distratores: pouco compacta vem de classificar só pelo último trecho (7, na faixa de 5 a 8); fofa vem de usar só o primeiro trecho (4); compacta e muito compacta exigiriam N de 19 para cima. Somar os três trechos (17) é erro de cálculo, embora aqui caia na mesma faixa. Note que areia usa o termo compacidade; argila usa consistência (mole, média, rija).",
+   "fonte": "ABNT NBR 6484:2020 – Solo – Sondagem de simples reconhecimento com SPT (tabela de compacidade e consistência)"
+  },
+  {
+   "id": "ce14-q38",
+   "sub": "granulometria: frações segundo a ABNT",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Pela terminologia da ABNT (NBR 6502), um solo cujos grãos têm diâmetros entre 0,002 mm e 0,06 mm é classificado, quanto à fração granulométrica, como",
+   "alternativas": [
+    "argila.",
+    "silte.",
+    "areia fina.",
+    "pedregulho.",
+    "areia grossa."
+   ],
+   "correta": 1,
+   "explicacao": "Frações da NBR 6502, do menor para o maior diâmetro:<br>1) Argila: menor que 0,002 mm (2 µm).<br>2) <b>Silte</b>: de 0,002 mm a 0,06 mm.<br>3) Areia: de 0,06 mm a 2,0 mm (subdividida em fina, média e grossa).<br>4) Pedregulho: de 2,0 mm a 60 mm.<br>Distratores: argila fica abaixo de 0,002 mm; areia fina começa em 0,06 mm, limite superior do silte; areia grossa e pedregulho estão na faixa de milímetros. A pegadinha comum é trocar o limite silte/areia de 0,06 mm (ABNT) pelo de 0,075 mm, que é a abertura da peneira nº 200 usada no SUCS e na HRB.",
+   "fonte": "ABNT NBR 6502 – Rochas e solos (terminologia)"
+  }
+ ]
+}

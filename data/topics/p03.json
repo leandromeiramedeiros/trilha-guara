@@ -1,0 +1,772 @@
+{
+ "id": "p03",
+ "materia": "pt",
+ "titulo": "Pontuação",
+ "resumo": [
+  "<b>Trilho sujeito–verbo–complemento</b>: é erro pôr vírgula entre sujeito e verbo, entre verbo e complemento e entre um nome e seu complemento, mesmo quando o sujeito é longo (Manual de Redação da Presidência, 3ª ed., item 11.9.1).",
+  "<b>Intercalação</b>: o termo encaixado no meio da frase fica entre <b>duas</b> vírgulas: aposto, expressões como \"isto é\" e \"ou seja\", conjunção deslocada como \"porém\". Abrir e não fechar é erro. O vocativo vem sempre isolado por pontuação, quase sempre a vírgula (também pode ser o ponto de exclamação: \"Marta! Confira a planta.\").",
+  "<b>Adjunto adverbial deslocado</b>: longo no início da frase, use vírgula (as gramáticas recomendam e a banca espera); curto (\"Hoje\"), vírgula facultativa; no fim da frase (ordem direta), a vírgula é dispensável.",
+  "<b>Oração adjetiva</b>: sem vírgulas é <b>restritiva</b> (só uma parte); entre vírgulas é <b>explicativa</b> (todos). As duas formas são corretas, mas a vírgula muda o sentido.",
+  "<b>Mas, porém, contudo, portanto</b>: vírgula <b>antes</b> da conjunção. Logo depois de \"mas\" não há vírgula, a não ser que venha uma intercalação.",
+  "<b>Vírgula antes de \"e\"</b>: em regra não se usa com o mesmo sujeito nem antes do último item de uma enumeração; é aceita quando os sujeitos são diferentes e também quando o \"e\" tem valor de \"mas\" (\"Estudou muito, e não passou\") ou se repete (polissíndeto: \"e corre, e grita, e chora\"). <b>Pois</b> antes do verbo vale \"porque\" (vírgula antes); entre vírgulas, depois do verbo, vale \"portanto\".",
+  "<b>Oração adverbial</b> antes da principal: vírgula; depois da principal: facultativa. <b>Elipse do verbo</b>: a vírgula marca o verbo omitido (\"O pedreiro assentou os blocos; o servente, os pisos\").",
+  "<b>Ponto e vírgula</b>: separa orações coordenadas que já têm vírgulas e itens de lista. <b>Dois-pontos</b>: anunciam enumeração, explicação (resumo, consequência) ou citação e fala.",
+  "<b>Travessões duplos e parênteses</b> intercalam como as vírgulas duplas. <b>Aspas</b>: citação, ironia, estrangeirismo. <b>Reticências</b>: interrupção ou hesitação. Pergunta <b>indireta</b> termina com ponto, sem interrogação."
+ ],
+ "normas": [
+  "Manual de Redação da Presidência da República, 3ª edição (2018) – itens 10.1 (aspas), 10.4 (parênteses), 10.5 (travessão) e 11.9 (pontuação)",
+  "Manual de Comunicação da Secom, Senado Federal – verbetes \"vírgula\", \"adjunto adverbial deslocado\", \"vírgula antes da conjunção e\", \"ponto e vírgula\", \"travessão\" e \"aspas\""
+ ],
+ "licoes": [
+  {
+   "id": "p03-l1",
+   "titulo": "O trilho sujeito–verbo–complemento e os encaixes",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "A vírgula que derruba candidato",
+     "html": "<p>Certo ou errado? <i>\"O engenheiro responsável pela obra, aprovou o projeto.\"</i></p><p><b>Errado.</b> A vírgula separou o sujeito do verbo. Na fala você até faz pausa, mas vírgula marca <b>estrutura</b>, não respiração.</p><svg viewBox=\"0 0 320 92\"><rect x=\"4\" y=\"6\" width=\"92\" height=\"32\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"114\" y=\"6\" width=\"92\" height=\"32\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"224\" y=\"6\" width=\"92\" height=\"32\" fill=\"none\" stroke=\"currentColor\"/><line x1=\"96\" y1=\"22\" x2=\"114\" y2=\"22\" stroke=\"currentColor\"/><line x1=\"206\" y1=\"22\" x2=\"224\" y2=\"22\" stroke=\"currentColor\"/><text x=\"50\" y=\"27\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">SUJEITO</text><text x=\"160\" y=\"27\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">VERBO</text><text x=\"270\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">COMPLEMENTO</text><text x=\"50\" y=\"56\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">O engenheiro</text><text x=\"160\" y=\"56\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">aprovou</text><text x=\"270\" y=\"56\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">o projeto</text><line x1=\"105\" y1=\"40\" x2=\"105\" y2=\"70\" stroke=\"currentColor\" stroke-dasharray=\"3 3\"/><line x1=\"215\" y1=\"40\" x2=\"215\" y2=\"70\" stroke=\"currentColor\" stroke-dasharray=\"3 3\"/><text x=\"105\" y=\"84\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">sem vírgula</text><text x=\"215\" y=\"84\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">sem vírgula</text></svg><p>Sujeito, verbo e complemento formam um trilho: <b>nenhuma vírgula solta</b> entre eles, nem entre um nome e seu complemento (\"a execução da laje\"). Vale até para sujeito comprido.</p><p>Fonte: Manual de Redação da Presidência, 3ª ed., item 11.9.1.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Qual frase está de acordo com a norma-padrão de pontuação?",
+     "alternativas": [
+      "Os moradores do bairro, reclamaram do barulho.",
+      "A prefeitura enviou, o laudo ao engenheiro.",
+      "Os moradores do bairro reclamaram do barulho.",
+      "A execução, da laje atrasou uma semana."
+     ],
+     "correta": 2,
+     "explicacao": "A frase sem vírgula respeita o trilho. Nas outras há uma vírgula solta: entre sujeito e verbo (\"moradores do bairro, reclamaram\"), entre verbo e complemento (\"enviou, o laudo\") e entre nome e complemento (\"execução, da laje\")."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Encaixou no meio? Duas vírgulas",
+     "html": "<p>Informação encaixada no meio do trilho fica <b>entre duas vírgulas</b>: uma abre, a outra fecha.</p><svg viewBox=\"0 0 340 88\"><text x=\"170\" y=\"16\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Sem o encaixe: O fiscal liberou a obra.</text><rect x=\"78\" y=\"34\" width=\"154\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"34\" y=\"52\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">O fiscal</text><text x=\"70\" y=\"53\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"currentColor\">,</text><text x=\"155\" y=\"52\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">engenheiro da prefeitura</text><text x=\"239\" y=\"53\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"currentColor\">,</text><text x=\"248\" y=\"52\" font-size=\"12\" fill=\"currentColor\">liberou a obra</text><line x1=\"6\" y1=\"66\" x2=\"334\" y2=\"66\" stroke=\"currentColor\"/><text x=\"70\" y=\"82\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">abre</text><text x=\"239\" y=\"82\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">fecha</text></svg><p><b>Teste:</b> tire o trecho entre as vírgulas. Se a frase continuar inteira, a pontuação está certa.</p><div class=\"callout\">Pegadinha clássica: a vírgula que abre e não fecha. \"O fiscal, engenheiro da prefeitura liberou a obra\" está errado.</div>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Quem fica entre vírgulas",
+     "html": "<table><thead><tr><th>Encaixe</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Aposto</b> (explica o nome)</td><td>Marta, <u>fiscal da obra</u>, embargou o muro.</td></tr><tr><td><b>Vocativo</b> (chamamento)</td><td><u>Marta</u>, confira a planta.</td></tr><tr><td><b>Expressão explicativa</b></td><td>O prazo estourou, <u>ou seja</u>, haverá multa.</td></tr><tr><td><b>Conjunção deslocada</b></td><td>O laudo, <u>porém</u>, não ficou pronto.</td></tr></tbody></table><p>Na ponta da frase basta <b>uma</b> vírgula: o começo ou o ponto final faz o papel da outra.</p><p>Fonte: Manual de Redação da Presidência, 3ª ed., item 11.9.1, alíneas b, c, d, e.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Em qual frase as vírgulas isolam corretamente a palavra intercalada?",
+     "alternativas": [
+      "O mestre de obras, porém não assinou o diário.",
+      "O mestre de obras, porém, não assinou o diário.",
+      "O mestre de obras porém, não assinou o diário.",
+      "O mestre, de obras, porém não assinou o diário."
+     ],
+     "correta": 1,
+     "explicacao": "\"Porém\" está deslocada para o meio da oração e precisa do par de vírgulas. Com uma vírgula só (antes ou depois), a intercalação fica aberta e o sujeito acaba separado do verbo. Em \"O mestre, de obras,\" a vírgula separa o nome do seu complemento."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Adjunto adverbial fora do lugar",
+     "html": "<p>Adjunto adverbial diz <b>quando, onde, como</b>. O lugar natural dele é o <b>fim</b> da frase. Saiu de lá? Vírgula.</p><table><thead><tr><th>Posição</th><th>Vírgula</th></tr></thead><tbody><tr><td>Início, longo: <i>Na manhã de segunda-feira, a equipe concretou a laje.</i></td><td><b>use</b> (recomendada)</td></tr><tr><td>Início, curto: <i>Hoje(,) a equipe concretou a laje.</i></td><td>facultativa</td></tr><tr><td>Meio, longo: <i>A equipe, na manhã de segunda-feira, concretou a laje.</i></td><td>duas vírgulas</td></tr><tr><td>Fim: <i>A equipe concretou a laje(,) na manhã de segunda-feira.</i></td><td>dispensável</td></tr></tbody></table>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Em qual frase a vírgula pode ser retirada sem erro?",
+     "alternativas": [
+      "Marta, confira a planta.",
+      "Falei com Marta, fiscal da obra.",
+      "Chegaram areia, brita e cimento.",
+      "A equipe concretou a laje, na manhã de segunda-feira."
+     ],
+     "correta": 3,
+     "explicacao": "No fim da frase o adjunto adverbial está no lugar natural: a vírgula é dispensável. Nas outras ela é obrigatória: isola o vocativo (\"Marta,\"), o aposto (\"fiscal da obra\") e separa os itens de uma enumeração (\"areia, brita\")."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra",
+     "html": "<p>Três moldes de enunciado da banca:</p><ul><li><b>\"Uma vírgula foi corretamente acrescentada em:\"</b> a certa costuma isolar um adjunto adverbial deslocado.</li><li><b>\"A introdução das vírgulas está de acordo com a norma em:\"</b> a certa traz o <b>par</b> de vírgulas da intercalação.</li><li><b>\"É possível suprimir uma das vírgulas em:\"</b> a certa tem o adjunto adverbial no fim da frase.</li></ul><div class=\"callout\">Método em 2 passos: (1) elimine toda alternativa com vírgula solta no trilho sujeito–verbo–complemento; (2) confira se cada vírgula que abre um encaixe tem outra que fecha.</div>"
+    }
+   ]
+  },
+  {
+   "id": "p03-l2",
+   "titulo": "Vírgula entre orações: que, mas, e, pois",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Uma vírgula muda quem foi advertido",
+     "html": "<p>Compare:</p><p>1. Os operários <b>que estavam sem capacete</b> foram advertidos.<br>2. Os operários<b>, que estavam sem capacete,</b> foram advertidos.</p><svg viewBox=\"0 0 320 112\"><circle cx=\"80\" cy=\"46\" r=\"40\" fill=\"none\" stroke=\"currentColor\"/><circle cx=\"94\" cy=\"56\" r=\"18\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><circle cx=\"240\" cy=\"46\" r=\"40\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><text x=\"80\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">1. sem vírgulas: PARTE</text><text x=\"240\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">2. com vírgulas: TODOS</text></svg><p>Sem vírgulas, a oração <b>restringe</b>: só uma parte dos operários. Com vírgulas, ela <b>explica</b>: todos estavam sem capacete. As duas pontuações são corretas; o que muda é o <b>sentido</b>.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "\"Os moradores, que assinaram o abaixo-assinado, serão ouvidos pela prefeitura.\" Com as vírgulas, entende-se que:",
+     "alternativas": [
+      "todos os moradores assinaram e todos serão ouvidos.",
+      "só os moradores que assinaram serão ouvidos.",
+      "a frase está errada, pois separa sujeito e verbo."
+     ],
+     "correta": 0,
+     "explicacao": "Entre vírgulas, a oração é explicativa: vale para todos os moradores. Sem as vírgulas seria restritiva (só os que assinaram). Não há erro de pontuação: é um encaixe com o par de vírgulas, e não uma vírgula solta entre sujeito e verbo."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Mas: vírgula antes, nunca logo depois",
+     "html": "<p>Oração que começa com <b>mas, porém, contudo, portanto, logo</b> leva vírgula <b>antes</b> da conjunção:</p><p><i>O concreto chegou, mas a bomba quebrou.</i></p><div class=\"callout\">Errado: \"O concreto chegou, mas, a bomba quebrou.\" Depois de <b>mas</b> só cabe vírgula se vier um encaixe: \"mas, segundo o mestre, a bomba quebrou\".</div><p>As outras podem ir para o meio da oração e, aí, ficam entre vírgulas: <i>A bomba, porém, quebrou.</i> O <b>mas</b> fica sempre no começo.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Vírgula antes de \"e\" e de \"pois\"",
+     "html": "<table><thead><tr><th>Conjunção</th><th>Vírgula antes?</th></tr></thead><tbody><tr><td><b>e</b>, mesmo sujeito: <i>A equipe chegou e montou as fôrmas.</i></td><td>não (exceto \"e\" com valor de \"mas\" ou repetido)</td></tr><tr><td><b>e</b>, sujeitos diferentes: <i>A equipe chegou, e o fiscal liberou a laje.</i></td><td>pode (a banca aceita)</td></tr><tr><td><b>pois</b> = porque: <i>Pare a obra, pois vai chover.</i></td><td>sim</td></tr><tr><td><b>pois</b> = portanto: <i>Vai chover; pare, pois, a obra.</i></td><td>entre vírgulas, depois do verbo</td></tr></tbody></table>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Só alguns projetos tinham alvará. Qual pontuação está correta e mantém esse sentido?",
+     "alternativas": [
+      "Os projetos, que tinham alvará, foram aprovados mas, as obras não começaram.",
+      "Os projetos que tinham alvará, foram aprovados, mas as obras não começaram.",
+      "Os projetos que tinham alvará foram aprovados, mas as obras não começaram.",
+      "Os projetos que tinham alvará foram aprovados mas, as obras não começaram."
+     ],
+     "correta": 2,
+     "explicacao": "Oração restritiva sem vírgulas (só os projetos com alvará) e vírgula antes de \"mas\". Os erros das outras: vírgulas que tornam a oração explicativa (todos teriam alvará), vírgula solta entre o sujeito e \"foram aprovados\" e vírgula logo depois de \"mas\"."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Quatro casos rápidos",
+     "html": "<table><thead><tr><th>Caso</th><th>Exemplo</th></tr></thead><tbody><tr><td>Oração adverbial <b>antes</b> da principal: vírgula</td><td><i>Quando a chuva parou, a equipe voltou.</i></td></tr><tr><td>Oração adverbial <b>depois</b>: facultativa</td><td><i>A equipe voltou(,) quando a chuva parou.</i></td></tr><tr><td><b>Enumeração</b>: vírgula entre os itens</td><td><i>Comprei areia, brita e cimento.</i></td></tr><tr><td><b>Elipse</b>: a vírgula marca o verbo omitido</td><td><i>O pedreiro assentou os blocos; o servente, os pisos.</i></td></tr></tbody></table><p>Fonte: Manual de Redação da Presidência, 3ª ed., item 11.9.1, alíneas a (termos justapostos) e f (elipse).</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Em \"O arquiteto assinou a planta; o engenheiro, o memorial.\", a vírgula foi usada pela mesma razão que em:",
+     "alternativas": [
+      "Comprei areia, brita e cimento.",
+      "Pedro, feche o registro.",
+      "Eu pedi café; ela, chá.",
+      "Quando choveu, a obra parou."
+     ],
+     "correta": 2,
+     "explicacao": "Nas duas frases a vírgula marca a elipse do verbo: \"o engenheiro [assinou] o memorial\"; \"ela [pediu] chá\". Nas outras, a vírgula separa itens de enumeração, isola o vocativo \"Pedro\" e separa a oração adverbial que vem antes da principal."
+    },
+    {
+     "t": "dica",
+     "titulo": "Pegadinhas da VUNESP nas orações",
+     "html": "<ul><li><b>Restritiva virando explicativa:</b> a alternativa põe vírgulas na oração com \"que\" e afirma que o sentido não muda. Muda.</li><li><b>\"Mas,\" sem encaixe:</b> vírgula logo depois da conjunção é erro.</li><li><b>Vírgula antes de \"e\":</b> não elimine por reflexo. Com sujeitos diferentes, a banca já deu como correta.</li><li><b>Pois entre vírgulas, depois do verbo:</b> vale \"portanto\" (conclusão), não \"porque\".</li></ul><div class=\"callout\">Quando a mesma frase aparece em 5 pontuações, a certa costuma ter a oração restritiva <b>sem</b> vírgula e a vírgula <b>antes</b> de \"mas\".</div>"
+    }
+   ]
+  },
+  {
+   "id": "p03-l3",
+   "titulo": "Dois-pontos, travessão e os outros sinais",
+   "min": 4,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Dois-pontos: o que vem depois?",
+     "html": "<p>A VUNESP mostra um trecho e pergunta o que o sinal <b>indica</b>. O erro de quem chuta: achar que todo dois-pontos anuncia citação.</p><table><thead><tr><th>Depois vem…</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Enumeração</b></td><td>Faltam três itens: areia, brita e cimento.</td></tr><tr><td><b>Explicação</b> (resumo, consequência)</td><td>A obra parou: faltou cimento.</td></tr><tr><td><b>Citação ou fala</b></td><td>O fiscal avisou: \"Sem alvará, a obra para.\"</td></tr></tbody></table><p>Pergunte: o que vem depois é lista, explicação ou fala de alguém?</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Em \"O orçamento estourou: o aço subiu de preço.\", os dois-pontos introduzem:",
+     "alternativas": [
+      "uma citação.",
+      "uma enumeração.",
+      "uma explicação do que foi dito antes.",
+      "a fala de um personagem."
+     ],
+     "correta": 2,
+     "explicacao": "O trecho depois dos dois-pontos explica por que o orçamento estourou. Não há lista de itens (enumeração) nem palavras de outra pessoa (citação ou fala). Trocar a função do sinal é o distrator típico da banca."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Travessões e parênteses: o mesmo encaixe",
+     "html": "<p>O encaixe que fica entre duas vírgulas também pode vir entre <b>dois travessões</b> ou entre <b>parênteses</b>. A função é a mesma: intercalar explicação ou comentário.</p><svg viewBox=\"0 0 320 84\"><text x=\"8\" y=\"20\" font-size=\"12\" fill=\"currentColor\">A ponte<tspan font-weight=\"bold\">,</tspan> inaugurada em maio<tspan font-weight=\"bold\">,</tspan> foi interditada.</text><text x=\"8\" y=\"46\" font-size=\"12\" fill=\"currentColor\">A ponte <tspan font-weight=\"bold\">—</tspan> inaugurada em maio <tspan font-weight=\"bold\">—</tspan> foi interditada.</text><text x=\"8\" y=\"72\" font-size=\"12\" fill=\"currentColor\">A ponte <tspan font-weight=\"bold\">(</tspan>inaugurada em maio<tspan font-weight=\"bold\">)</tspan> foi interditada.</text></svg><p>O travessão <b>destaca</b> o encaixe; o parêntese traz informação acessória. No fim da frase basta <b>um</b> travessão: <i>Só faltava um documento — o alvará.</i></p><p>Fonte: Manual de Redação da Presidência, 3ª ed., itens 10.4, 10.5.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Em \"O alvará — documento exigido pela prefeitura — ainda não saiu.\", os travessões:",
+     "alternativas": [
+      "introduzem a fala de um personagem.",
+      "isolam uma explicação e poderiam ser trocados por vírgulas.",
+      "indicam uma enumeração.",
+      "estão errados, pois separam sujeito e verbo."
+     ],
+     "correta": 1,
+     "explicacao": "Os dois travessões isolam um aposto explicativo, como fariam duas vírgulas ou os parênteses. Não há erro: sem o encaixe, sobra \"O alvará ainda não saiu\", com sujeito e verbo ligados. Travessão de fala só aparece em diálogo."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Ponto e vírgula: a pausa do meio",
+     "html": "<svg viewBox=\"0 0 320 100\"><rect x=\"30\" y=\"50\" width=\"60\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><rect x=\"130\" y=\"36\" width=\"60\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><rect x=\"230\" y=\"18\" width=\"60\" height=\"46\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><line x1=\"10\" y1=\"64\" x2=\"310\" y2=\"64\" stroke=\"currentColor\"/><text x=\"60\" y=\"80\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">vírgula</text><text x=\"160\" y=\"80\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">ponto e vírgula</text><text x=\"260\" y=\"80\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">ponto</text><text x=\"60\" y=\"95\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">pausa curta</text><text x=\"160\" y=\"95\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">pausa média</text><text x=\"260\" y=\"95\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">pausa longa</text></svg><p>Use ponto e vírgula para:</p><ul><li>separar orações que <b>já têm vírgulas</b>: <i>Na segunda, a equipe montou as fôrmas; na terça, concretou a laje.</i></li><li>separar <b>itens de lista</b>, como os incisos de uma lei;</li><li>marcar pausa maior antes de <b>porém, portanto</b>: <i>Choveu a semana toda; a obra, porém, não parou.</i></li></ul><p>Fonte: Manual de Redação da Presidência, 3ª ed., item 11.9.2.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Aspas, reticências e a pergunta sem interrogação",
+     "html": "<table><thead><tr><th>Sinal e uso</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Aspas</b>: citação literal, ironia, palavra estrangeira ou gíria</td><td>O \"especialista\" errou a conta.</td></tr><tr><td><b>Reticências</b>: fala interrompida, hesitação</td><td>Eu ia assinar, mas...</td></tr><tr><td><b>Interrogação</b>: só em pergunta direta</td><td>Quando a obra termina?</td></tr><tr><td><b>Pergunta indireta</b>: termina com ponto</td><td>Perguntei quando a obra termina.</td></tr></tbody></table><p>Fonte da pergunta indireta: Manual de Redação da Presidência, 3ª ed., item 11.9.4.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Qual frase está pontuada corretamente?",
+     "alternativas": [
+      "O fiscal perguntou quando a obra termina?",
+      "O fiscal perguntou quando a obra termina.",
+      "O fiscal perguntou: quando a obra termina."
+     ],
+     "correta": 1,
+     "explicacao": "A pergunta está dentro de outra oração (\"perguntou quando...\"): é indireta e termina com ponto. A interrogação só cabe na pergunta direta, como em: O fiscal perguntou: \"Quando a obra termina?\". Depois de dois-pontos, a pergunta direta exige o ponto de interrogação."
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar",
+     "html": "<ol><li><b>Trilho</b> sujeito–verbo–complemento: nenhuma vírgula solta.</li><li><b>Encaixe</b> no meio: duas vírgulas (ou dois travessões, ou parênteses).</li><li><b>Adjunto adverbial</b> longo no início: vírgula. No fim: dispensável.</li><li><b>Oração com \"que\"</b>: sem vírgulas, parte; com vírgulas, todos.</li><li><b>Mas</b>: vírgula antes, nunca logo depois.</li><li><b>Dois-pontos</b>: lista, explicação ou fala. <b>Pergunta indireta</b>: sem interrogação.</li></ol><div class=\"callout\">Na prova, comece cortando as alternativas com vírgula no trilho. Essa regra sozinha resolve a maioria das questões de pontuação da VUNESP.</div>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "p03-f1",
+   "frente": "Entre quais termos nunca se põe uma vírgula solta?",
+   "verso": "Entre sujeito e verbo, entre verbo e complemento e entre um nome e seu complemento. Vale mesmo com sujeito longo."
+  },
+  {
+   "id": "p03-f2",
+   "frente": "Termo intercalado no meio da frase: quantas vírgulas?",
+   "verso": "Duas: uma abre, outra fecha. Teste: retire o trecho e a frase tem de continuar inteira. Abrir e não fechar é erro."
+  },
+  {
+   "id": "p03-f3",
+   "frente": "Qual a diferença entre aposto e vocativo?",
+   "verso": "Aposto explica um nome: \"Marta, fiscal da obra, embargou o muro\". Vocativo chama o interlocutor: \"Marta, confira a planta\". Os dois são isolados por vírgula."
+  },
+  {
+   "id": "p03-f4",
+   "frente": "Como pontuar \"isto é\", \"ou seja\" e conjunções deslocadas como \"porém\"?",
+   "verso": "Entre vírgulas: \"O prazo estourou, ou seja, haverá multa\"; \"O laudo, porém, não ficou pronto\"."
+  },
+  {
+   "id": "p03-f5",
+   "frente": "Adjunto adverbial deslocado: quando usar vírgula?",
+   "verso": "Longo no início da frase: use vírgula (recomendada). Curto no início (\"Hoje\"): facultativa. No fim da frase (ordem direta): dispensável."
+  },
+  {
+   "id": "p03-f6",
+   "frente": "Oração adjetiva sem vírgulas × entre vírgulas: o que muda?",
+   "verso": "Sem vírgulas é restritiva: só uma parte (\"os operários que estavam sem capacete\"). Entre vírgulas é explicativa: todos. Muda o sentido, não a correção."
+  },
+  {
+   "id": "p03-f7",
+   "frente": "Onde fica a vírgula com a conjunção \"mas\"?",
+   "verso": "Antes: \"O concreto chegou, mas a bomba quebrou\". Logo depois de \"mas\" é erro, salvo se vier um encaixe: \"mas, segundo o mestre, ...\"."
+  },
+  {
+   "id": "p03-f8",
+   "frente": "Quando a vírgula antes de \"e\" é aceita?",
+   "verso": "Quando o \"e\" liga orações de sujeitos diferentes: \"A equipe chegou, e o fiscal liberou a laje\". Com o mesmo sujeito ou antes do último item de enumeração, em regra sem vírgula. Exceções: \"e\" com valor de \"mas\" (\"Estudou muito, e não passou\") e \"e\" repetido (polissíndeto)."
+  },
+  {
+   "id": "p03-f9",
+   "frente": "\"Pois\" com vírgula antes × \"pois\" entre vírgulas depois do verbo",
+   "verso": "Vírgula antes, no começo da oração: explicação (= porque). Entre vírgulas, depois do verbo: conclusão (= portanto), como em \"Pare, pois, a obra\"."
+  },
+  {
+   "id": "p03-f10",
+   "frente": "Oração adverbial antes ou depois da principal: e a vírgula?",
+   "verso": "Antes da principal: vírgula (\"Quando a chuva parou, a equipe voltou\"). Depois da principal: facultativa."
+  },
+  {
+   "id": "p03-f11",
+   "frente": "O que a vírgula indica em \"O pedreiro assentou os blocos; o servente, os pisos\"?",
+   "verso": "A elipse (omissão) do verbo \"assentou\" na segunda oração."
+  },
+  {
+   "id": "p03-f12",
+   "frente": "Dois usos principais do ponto e vírgula",
+   "verso": "Separar orações coordenadas que já têm vírgulas internas e separar itens de uma enumeração, como os incisos de uma lei."
+  },
+  {
+   "id": "p03-f13",
+   "frente": "O que os dois-pontos podem anunciar?",
+   "verso": "Enumeração, explicação do que foi dito (esclarecimento, resumo, consequência) ou citação e fala. Na prova, veja qual das três vem depois do sinal."
+  },
+  {
+   "id": "p03-f14",
+   "frente": "Dois travessões no meio da frase equivalem a quê?",
+   "verso": "A duas vírgulas ou a parênteses: isolam explicação ou comentário intercalado. No fim da frase usa-se um travessão só."
+  },
+  {
+   "id": "p03-f15",
+   "frente": "Três usos das aspas que caem em prova",
+   "verso": "Citação literal, ironia (palavra com sentido diferente do habitual) e palavra estrangeira ou gíria."
+  },
+  {
+   "id": "p03-f16",
+   "frente": "Pergunta indireta leva ponto de interrogação?",
+   "verso": "Não. \"Perguntei quando a obra termina.\" termina com ponto. A interrogação só marca a pergunta direta: \"Quando a obra termina?\"."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "p03-q1",
+   "sub": "vírgula proibida: sujeito, verbo e complementos",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Assinale a alternativa em que a pontuação está de acordo com a norma-padrão.",
+   "alternativas": [
+    "Os engenheiros responsáveis pela obra, entregaram o laudo ontem.",
+    "Os engenheiros entregaram, o laudo da obra à secretaria ontem.",
+    "Os engenheiros responsáveis pela obra entregaram o laudo ontem.",
+    "Os engenheiros entregaram o laudo, à secretaria de obras ontem.",
+    "A necessidade, de um novo laudo surgiu na vistoria de ontem."
+   ],
+   "correta": 2,
+   "explicacao": "Use o “trilho” sujeito–verbo–complemento: entre esses termos não entra vírgula, por mais longo que seja o sujeito. A frase correta segue o trilho sem interrupção: sujeito (“Os engenheiros responsáveis pela obra”), verbo (“entregaram”), objeto (“o laudo”) e adjunto (“ontem”). Os distratores quebram o trilho em pontos diferentes: (1) “responsáveis pela obra, entregaram” separa o sujeito longo do verbo, a pegadinha mais cobrada, porque o sujeito comprido “parece pedir” uma pausa; (2) “entregaram, o laudo” separa o verbo do objeto direto; (3) “o laudo, à secretaria” separa o objeto direto do objeto indireto, que também é complemento do verbo; (4) “A necessidade, de um novo laudo” separa o nome do seu complemento e, de quebra, isola parte do sujeito. Regra de bolso: se a vírgula cai entre peças que se completam, ela está errada.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), item 11.9.1"
+  },
+  {
+   "id": "p03-q2",
+   "sub": "intercalação: par de vírgulas",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "A introdução das vírgulas está de acordo com a norma-padrão em:",
+   "alternativas": [
+    "O concreto, segundo o laboratório, atingiu a resistência prevista.",
+    "O concreto, segundo o laboratório atingiu a resistência prevista.",
+    "O concreto segundo o laboratório, atingiu a resistência prevista.",
+    "O concreto atingiu, a resistência prevista segundo o laboratório.",
+    "O concreto, atingiu segundo o laboratório a resistência prevista."
+   ],
+   "correta": 0,
+   "explicacao": "“Segundo o laboratório” é uma expressão intercalada: ela corta a ligação entre o sujeito (“O concreto”) e o verbo (“atingiu”). Termo encaixado no meio da frase fica entre DUAS vírgulas, uma que abre e outra que fecha. Por isso está correta a frase com “O concreto, segundo o laboratório, atingiu”. Teste rápido: retire o trecho entre vírgulas; deve sobrar uma frase inteira (“O concreto atingiu a resistência prevista”). Os erros: abrir a intercalação e não fechar (vírgula só antes de “segundo”), o que deixa uma vírgula entre sujeito e verbo pela metade; fechar sem abrir (vírgula só depois de “laboratório”), que na prática separa o sujeito do verbo; vírgula entre o verbo “atingiu” e o objeto “a resistência prevista”; vírgula entre o sujeito “O concreto” e o verbo “atingiu”. A pegadinha da VUNESP é justamente a vírgula única: ela “parece” marcar a pausa, mas a intercalação exige o par.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), item 11.9.1, b"
+  },
+  {
+   "id": "p03-q3",
+   "sub": "adversativas: mas e porém deslocado",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Assinale a alternativa cuja pontuação atende à norma-padrão.",
+   "alternativas": [
+    "A vistoria foi marcada mas, o fiscal não compareceu ao local.",
+    "A vistoria foi marcada, o fiscal porém, não compareceu ao local.",
+    "A vistoria, foi marcada, mas o fiscal não compareceu ao local.",
+    "A vistoria foi marcada; o fiscal, porém não compareceu ao local.",
+    "A vistoria foi marcada; o fiscal, porém, não compareceu ao local."
+   ],
+   "correta": 4,
+   "explicacao": "Duas regras resolvem a questão. (1) “Mas” fica sempre no início da oração adversativa: a vírgula vem ANTES dele, nunca logo depois (salvo se abrir uma intercalação). (2) “Porém”, “contudo”, “entretanto” podem se deslocar para o meio da oração; deslocados, ficam entre duas vírgulas. A frase correta separa as orações com ponto e vírgula e isola “porém” com o par de vírgulas: “o fiscal, porém, não compareceu”. Os distratores: “mas, o fiscal” põe a vírgula do lado errado do “mas”; “o fiscal porém, não” fecha a intercalação sem abri-la; “o fiscal, porém não” abre e não fecha; “A vistoria, foi marcada” separa o sujeito do verbo, ainda que o “mas” esteja bem pontuado. O nível difícil está em comparar duas frases quase iguais: a diferença é uma única vírgula depois de “porém”.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), item 11.9.1, d; Manual de Comunicação da Secom/Senado, verbete “Vírgula”"
+  },
+  {
+   "id": "p03-q4",
+   "sub": "adjunto adverbial deslocado",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Assinale a alternativa em que a vírgula está empregada de acordo com a norma-padrão.",
+   "alternativas": [
+    "Os operários que concretavam a laje, foram dispensados pela chuva.",
+    "Durante a concretagem da laje do terceiro pavimento, choveu forte.",
+    "A chuva adiou, a concretagem da laje do terceiro pavimento.",
+    "A concretagem da laje do terceiro pavimento, foi adiada pela chuva.",
+    "A chuva adiou a concretagem, da laje do terceiro pavimento."
+   ],
+   "correta": 1,
+   "explicacao": "A ordem direta da frase é sujeito + verbo + complementos + adjuntos adverbiais. Quando um adjunto adverbial longo vem para o início, ele se desloca e deve ser isolado por vírgula (recomendação das gramáticas para adjunto longo): “Durante a concretagem da laje do terceiro pavimento, choveu forte”. (Adjunto curto, como “Ontem”, admite vírgula facultativa; no fim da frase, a vírgula é dispensável.) Os distratores trazem vírgulas proibidas: “a laje, foram dispensados” separa o sujeito oracional longo (“Os operários que concretavam a laje”) do verbo, pegadinha típica porque o sujeito termina numa oração; “adiou, a concretagem” separa verbo e objeto direto; “do terceiro pavimento, foi adiada” separa de novo sujeito e verbo; “a concretagem, da laje” separa o nome do seu complemento (“da laje” é complemento nominal: a laje é concretada). Repare que a mesma sequência de palavras pode pedir vírgula ou rejeitá-la: tudo depende de ela ser adjunto adverbial deslocado ou parte do sujeito.",
+   "fonte": "Manual de Comunicação da Secom/Senado, verbete “Vírgula” (adjuntos adverbiais deslocados); Manual de Redação da Presidência, 3ª ed., item 11.9.1"
+  },
+  {
+   "id": "p03-q5",
+   "sub": "oração adjetiva restritiva x explicativa",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na frase “Os servidores que fizeram o curso receberam certificado.”, se a oração “que fizeram o curso” for colocada entre vírgulas, a frase",
+   "alternativas": [
+    "manterá o sentido, porque essas vírgulas são facultativas.",
+    "ficará incorreta, por separar o sujeito do seu verbo.",
+    "passará a indicar que só parte dos servidores fez o curso.",
+    "passará a afirmar que todos os servidores fizeram o curso.",
+    "ficará ambígua, sem indicar quais servidores fizeram o curso."
+   ],
+   "correta": 3,
+   "explicacao": "Sem vírgulas, “que fizeram o curso” é oração adjetiva RESTRITIVA: separa, dentro do grupo de servidores, só os que fizeram o curso; os outros não receberam certificado. Entre vírgulas, ela vira EXPLICATIVA: acrescenta uma informação sobre o grupo inteiro, como um comentário. A frase “Os servidores, que fizeram o curso, receberam certificado” afirma que todos os servidores fizeram o curso e todos receberam o certificado. As duas versões estão corretas; o que muda é o sentido. Distratores: dizer que o sentido se mantém ignora essa diferença (as vírgulas não são facultativas aqui); dizer que a frase fica incorreta confunde o par de vírgulas de intercalação com a vírgula única proibida entre sujeito e verbo; “só parte dos servidores” descreve justamente a versão SEM vírgulas; a ambiguidade não existe, porque cada pontuação tem leitura única. Mnemônico: sem vírgula, seleciona; com vírgula, comenta.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), item 11.9.1, e"
+  },
+  {
+   "id": "p03-q6",
+   "sub": "mesma razão: aposto",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em “Guaratinguetá, cidade do Vale do Paraíba, abriu concurso.”, as vírgulas foram empregadas pela mesma razão que em:",
+   "alternativas": [
+    "Senhores, a obra da escola será entregue em março.",
+    "Na próxima semana, a obra da escola será entregue.",
+    "O prefeito, engenheiro de formação, visitou a obra.",
+    "A obra exige areia, brita, cimento, aço e água.",
+    "A obra atrasou; o pagamento das medições, também."
+   ],
+   "correta": 2,
+   "explicacao": "“Cidade do Vale do Paraíba” é um APOSTO explicativo: um termo que explica o substantivo anterior (“Guaratinguetá”) e fica entre vírgulas. O mesmo ocorre em “O prefeito, engenheiro de formação, visitou a obra”: “engenheiro de formação” explica quem é o prefeito. Teste: o aposto pode ser retirado sem desmontar a frase e equivale a “que é...”. As demais vírgulas têm outros motivos: “Senhores,” é vocativo (chama o interlocutor; não se refere a um termo da frase); “Na próxima semana,” é adjunto adverbial deslocado para o início; “areia, brita, cimento” é enumeração de termos coordenados; e “o pagamento das medições, também” marca a elipse do verbo “atrasou”, que não foi repetido. Na VUNESP, esse molde pede que você nomeie mentalmente o motivo da vírgula do enunciado antes de olhar as alternativas.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), item 11.9.1, e e f"
+  },
+  {
+   "id": "p03-q7",
+   "sub": "vírgula antes de e (sujeitos diferentes) e pois",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "A pontuação está de acordo com a norma-padrão em:",
+   "alternativas": [
+    "O engenheiro revisou o projeto, e o arquiteto aprovou as mudanças.",
+    "O engenheiro, revisou o projeto e o arquiteto aprovou as mudanças.",
+    "O engenheiro revisou o projeto pois, o prazo terminava naquele dia.",
+    "O prazo terminava naquele dia; era preciso pois, revisar o projeto.",
+    "O engenheiro revisou, o projeto e o arquiteto aprovou as mudanças."
+   ],
+   "correta": 0,
+   "explicacao": "Muita gente decorou que “não se põe vírgula antes de e”, e a VUNESP explora isso. A vírgula antes de “e” é aceita quando ele liga orações com SUJEITOS DIFERENTES: “O engenheiro revisou o projeto, e o arquiteto aprovou as mudanças” (sujeitos: engenheiro / arquiteto). A banca já deu esse uso como correto. Nos distratores: “O engenheiro, revisou” separa sujeito e verbo; “revisou, o projeto” separa verbo e objeto direto. Com “pois”, observe a posição: antes do verbo, no início da oração, vale “porque” e a vírgula vem ANTES dele (“revisou o projeto, pois o prazo terminava”), nunca depois, como em “pois, o prazo”. Depois do verbo, “pois” vale “portanto” e fica ENTRE vírgulas (“era preciso, pois, revisar o projeto”); a versão com vírgula só depois de “pois” fecha uma intercalação que não foi aberta.",
+   "fonte": "Manual de Comunicação da Secom/Senado, verbetes “Vírgula” e “Vírgula antes da conjunção e”; Manual de Redação da Presidência, 3ª ed., item 11.9.1, d"
+  },
+  {
+   "id": "p03-q8",
+   "sub": "conclusivas deslocadas; isto é, ou seja",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Assinale a frase pontuada em conformidade com a norma-padrão.",
+   "alternativas": [
+    "O solo é argiloso; convém portanto, rever o tipo de fundação.",
+    "O solo é argiloso, isto é retém muita água e se expande.",
+    "O solo, é argiloso, ou seja, retém muita água e se expande.",
+    "O solo é argiloso; convém, portanto, rever o tipo de fundação.",
+    "O laudo indicou, que o solo é argiloso e se expande."
+   ],
+   "correta": 3,
+   "explicacao": "Conjunção conclusiva deslocada para o meio da oração (“portanto”, “pois”, “logo” depois do verbo) fica entre DUAS vírgulas, como qualquer intercalação: “convém, portanto, rever o tipo de fundação”. O ponto e vírgula antes separa as duas orações coordenadas. Expressões explicativas como “isto é” e “ou seja” também ficam isoladas: vírgula antes e depois. Os distratores: “convém portanto, rever” tem só a vírgula que fecha; “isto é retém” deixa a expressão explicativa sem a vírgula de fechamento; “O solo, é argiloso” separa o sujeito do verbo, embora o “ou seja” esteja bem pontuado (alternativa com um único erro escondido); “indicou, que o solo” separa o verbo da oração que funciona como seu objeto direto, erro do mesmo tipo de separar verbo e complemento. Dica: diante de “portanto”, “porém”, “isto é”, procure sempre o par de vírgulas.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), item 11.9.1, c e d"
+  },
+  {
+   "id": "p03-q9",
+   "sub": "mesma frase em cinco pontuações",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "A mesma frase foi pontuada de cinco maneiras. Assinale a alternativa em que a pontuação está de acordo com a norma-padrão.",
+   "alternativas": [
+    "Os moradores que reclamaram do barulho, foram atendidos pela prefeitura, mas a obra continuou no mesmo horário.",
+    "Os moradores que reclamaram do barulho foram atendidos pela prefeitura, mas a obra continuou no mesmo horário.",
+    "Os moradores, que reclamaram do barulho foram atendidos pela prefeitura, mas a obra continuou no mesmo horário.",
+    "Os moradores que reclamaram do barulho foram atendidos pela prefeitura mas, a obra continuou no mesmo horário.",
+    "Os moradores que reclamaram do barulho foram atendidos pela prefeitura, mas a obra, continuou no mesmo horário."
+   ],
+   "correta": 1,
+   "explicacao": "Nesse molde a frase é a mesma nas cinco opções e só muda a pontuação; compare as diferenças, ponto a ponto. Na correta: (1) “que reclamaram do barulho” é oração restritiva (só os moradores que reclamaram foram atendidos), por isso fica sem vírgulas; (2) a vírgula vem antes de “mas”, que inicia a oração adversativa. Distratores: “do barulho, foram atendidos” põe vírgula entre o sujeito (que termina na oração restritiva) e o verbo; “Os moradores, que reclamaram do barulho foram” abre a intercalação e não fecha; “prefeitura mas, a obra” põe a vírgula depois do “mas”, e não antes; “a obra, continuou” separa o sujeito da segunda oração do seu verbo. Observe que a versão com a oração entre DUAS vírgulas (“Os moradores, que reclamaram do barulho, foram...”) também seria correta, mas com outro sentido (todos os moradores reclamaram); ela não aparece entre as alternativas.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), item 11.9.1; Manual de Comunicação da Secom/Senado, verbete “Vírgula”"
+  },
+  {
+   "id": "p03-q10",
+   "sub": "mesma razão: vocativo",
+   "texto": "p03-t1",
+   "dif": 1,
+   "calc": "papel",
+   "enunciado": "No trecho do 4º parágrafo “Meu filho, já ouvi essa promessa três vezes”, a vírgula foi empregada pela mesma razão que em:",
+   "alternativas": [
+    "A vizinha, dona da padaria, apoiou a reforma da calçada.",
+    "Na esquina da padaria, a reforma começa amanhã cedo.",
+    "A vizinha comprou pão, leite, café e uma dúzia de ovos.",
+    "A vizinha pediu rampas; o padeiro, piso tátil na esquina.",
+    "Vizinha, a reforma da calçada começa amanhã cedo."
+   ],
+   "correta": 4,
+   "explicacao": "Em “Meu filho, já ouvi essa promessa três vezes”, Dona Celina se dirige diretamente ao repórter: “Meu filho” é VOCATIVO, o termo usado para chamar o interlocutor. Vocativo vem sempre isolado por pontuação, em geral a vírgula. O mesmo acontece em “Vizinha, a reforma da calçada começa amanhã cedo”, em que alguém chama a vizinha. Repare que “meu filho”, no texto, é tratamento carinhoso, não parentesco: o repórter não é filho dela. Os distratores trazem outros motivos: “dona da padaria” é aposto (explica quem é a vizinha, que é sujeito da frase); “Na esquina da padaria,” é adjunto adverbial de lugar deslocado; “pão, leite, café” é enumeração; “o padeiro, piso tátil” marca a elipse do verbo “pediu”. Truque: o vocativo não exerce função na oração; se você o apagar, a frase continua completa, e ele sempre aponta para quem ouve.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), item 11.9.1, e"
+  },
+  {
+   "id": "p03-q11",
+   "sub": "vírgula facultativa x obrigatória",
+   "texto": "p03-t1",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Sem prejuízo da norma-padrão, é possível suprimir uma das vírgulas do trecho do texto transcrito em:",
+   "alternativas": [
+    "Dona Celina, aposentada de setenta anos, sai de casa todos os dias às sete da manhã.",
+    "Na prática, porém, é uma corrida de obstáculos.",
+    "Mais adiante, um carro estacionado ocupa metade do passeio.",
+    "Os pedestres que têm pressa descem para o asfalto; os mais velhos, para a beira do meio-fio",
+    "Leva a sacola de pano, o guarda-chuva e a lista do mercado."
+   ],
+   "correta": 2,
+   "explicacao": "“Mais adiante” é um adjunto adverbial CURTO deslocado para o início da frase. Com adjunto curto, a vírgula é facultativa: “Mais adiante um carro estacionado ocupa metade do passeio” também está correto. O próprio texto mostra isso em “Ontem a prefeitura anunciou...”, sem vírgula. Nas demais, a vírgula é obrigatória: em “Dona Celina, aposentada de setenta anos, sai”, o aposto precisa do par de vírgulas; tirar uma delas deixa a intercalação aberta ou separa o sujeito do verbo. Em “Na prática, porém, é”, “porém” está deslocado e exige as duas vírgulas. Em “os mais velhos, para a beira do meio-fio”, a vírgula marca a elipse do verbo “descem”; sem ela, a frase perde a indicação do termo omitido. Em “a sacola de pano, o guarda-chuva e a lista”, a vírgula separa itens de uma enumeração; sem ela, os dois primeiros itens se fundem.",
+   "fonte": "Manual de Comunicação da Secom/Senado, verbetes “Vírgula” e “Adjunto adverbial deslocado”; Manual de Redação da Presidência, 3ª ed., item 11.9.1"
+  },
+  {
+   "id": "p03-q12",
+   "sub": "restritiva sem vírgula: sentido",
+   "texto": "p03-t1",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "No 2º parágrafo, em “Os pedestres que têm pressa descem para o asfalto”, a ausência de vírgulas indica que",
+   "alternativas": [
+    "apenas parte dos pedestres, a que tem pressa, desce para o asfalto.",
+    "todos os pedestres têm pressa e, por isso, descem para o asfalto.",
+    "a frase contraria a norma, pois a oração com “que” exige vírgulas.",
+    "falta vírgula antes de “descem”, exigida pelo sujeito longo.",
+    "a oração “que têm pressa” explica uma característica de todos."
+   ],
+   "correta": 0,
+   "explicacao": "Sem vírgulas, “que têm pressa” é oração adjetiva RESTRITIVA: dentro do grupo “pedestres”, recorta só os apressados. Por isso o texto pode, logo em seguida, falar de outro subgrupo, “os mais velhos”, que vão para a beira do meio-fio. O sentido é: apenas parte dos pedestres desce para o asfalto. Os distratores: “todos os pedestres têm pressa” e “explica uma característica de todos” descrevem a leitura EXPLICATIVA, que só existiria com a oração entre vírgulas (“Os pedestres, que têm pressa, descem...”); dizer que a oração com “que” sempre exige vírgulas é falso, porque a restritiva dispensa vírgula; e pôr vírgula antes de “descem” separaria o sujeito (“Os pedestres que têm pressa”) do verbo, erro clássico de quem acha que sujeito longo pede pausa. Lembre: sem vírgula, seleciona parte; com vírgulas, comenta o todo.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), item 11.9.1, e"
+  },
+  {
+   "id": "p03-q13",
+   "sub": "vírgula acrescentada corretamente",
+   "texto": "p03-t1",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Uma vírgula foi acrescentada a trechos do texto. Ela está de acordo com a norma-padrão em:",
+   "alternativas": [
+    "Os pedestres que têm pressa, descem para o asfalto.",
+    "Logo na primeira esquina, uma raiz de árvore levantou, as placas de concreto.",
+    "Ontem a prefeitura anunciou um programa, de recuperação de calçadas.",
+    "Ontem, a prefeitura anunciou um programa de recuperação de calçadas.",
+    "A notícia animou o bairro, mas, Dona Celina prefere esperar para ver."
+   ],
+   "correta": 3,
+   "explicacao": "“Ontem” é adjunto adverbial de tempo deslocado para o início da frase. Por ser curto, a vírgula é facultativa: o texto escreveu “Ontem a prefeitura anunciou” sem vírgula, e acrescentá-la (“Ontem, a prefeitura anunciou”) também está correto. É o caso típico de vírgula “corretamente acrescentada” na VUNESP: isolar um adjunto adverbial ou uma oração adverbial. Os demais acréscimos criam erros: em “Os pedestres que têm pressa, descem”, a vírgula separa o sujeito (que termina numa oração restritiva) do verbo; em “levantou, as placas”, separa o verbo do objeto direto; em “um programa, de recuperação de calçadas”, separa o substantivo do termo que o especifica; em “mas, Dona Celina”, põe vírgula logo depois do “mas” sem nenhuma intercalação. Os quatro distratores quebram o trilho sujeito–verbo–complemento ou a regra do “mas”.",
+   "fonte": "Manual de Comunicação da Secom/Senado, verbete “Adjunto adverbial deslocado”; Manual de Redação da Presidência, 3ª ed., item 11.9.1"
+  },
+  {
+   "id": "p03-q14",
+   "sub": "elipse do verbo; proibições",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Num memorial da Secretaria de Obras, apenas uma das frases a seguir foi pontuada de acordo com a norma-padrão. Assinale-a.",
+   "alternativas": [
+    "A Secretaria de Obras, cuidará das ruas; a de Saúde, dos postos.",
+    "O pedreiro assentou, os blocos; o servente, a argamassa.",
+    "O muro terá três metros de altura; o portão, dois.",
+    "Os vigias, que trabalham à noite recebem adicional; os demais, não.",
+    "A construção, da escola termina em maio; a da creche, em junho."
+   ],
+   "correta": 2,
+   "explicacao": "Todas as frases têm a mesma estrutura: duas orações separadas por ponto e vírgula, e a segunda omite o verbo já dito (elipse), marcando a omissão com vírgula. A diferença está nas vírgulas da primeira parte. Na frase do muro, \"o portão, dois\" equivale a \"o portão terá dois\": a vírgula marca o verbo omitido, e nada mais foi separado. Nas outras há uma vírgula proibida: (1) \"A Secretaria de Obras, cuidará\" separa sujeito e verbo; (2) \"assentou, os blocos\" separa verbo e objeto direto; (3) \"Os vigias, que trabalham à noite recebem\" abre a intercalação da oração explicativa e não a fecha (faltou a vírgula depois de \"noite\"); (4) \"A construção, da escola\" separa o nome do seu complemento. Quem olha só a segunda parte, que está certa em todas, cai em qualquer distrator.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), item 11.9.1 (alíneas b, e, f e parágrafo final)"
+  },
+  {
+   "id": "p03-q15",
+   "sub": "conjunções adversativas e conclusivas deslocadas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em notas oficiais sobre obras públicas, conjunções como “portanto” e “contudo” costumam vir no meio da oração. Assinale a alternativa em que a pontuação está de acordo com a norma-padrão.",
+   "alternativas": [
+    "A licitação foi anulada; a obra portanto, recomeçará do zero.",
+    "O orçamento foi aprovado; a verba, contudo não chegou.",
+    "O asfalto ficou pronto mas, a sinalização atrasou.",
+    "A ponte, entretanto foi liberada antes do prazo.",
+    "O laudo saiu; a interdição, portanto, foi mantida."
+   ],
+   "correta": 4,
+   "explicacao": "Conjunção coordenativa deslocada para o meio da oração fica entre vírgulas, porque passa a funcionar como intercalação: \"a interdição, portanto, foi mantida\". Teste: retire \"portanto\" e sobra \"a interdição foi mantida\", frase inteira; por isso o par de vírgulas. Os distratores: (1) \"a obra portanto, recomeçará\" tem só a vírgula de fechamento, o que deixa uma vírgula entre o sujeito e o verbo; (2) \"a verba, contudo não chegou\" abre a intercalação e não fecha; (3) \"pronto mas, a sinalização\" faz o contrário do certo: a vírgula vai antes de \"mas\", nunca logo depois (salvo para abrir uma intercalação); (4) \"A ponte, entretanto foi\" abre e não fecha. Regra de bolso: conjunção deslocada pede par de vírgulas; \"mas\" sempre abre a oração e leva vírgula antes.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), item 11.9.1, alíneas b e d"
+  },
+  {
+   "id": "p03-q16",
+   "sub": "vírgula antes de “e” (sujeitos diferentes)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Durante a vistoria de uma escola municipal, o técnico anotou cinco frases. Assinale aquela em que o emprego da vírgula atende à norma-padrão.",
+   "alternativas": [
+    "O engenheiro, e o fiscal vistoriaram a ponte ontem.",
+    "O engenheiro vistoriou a laje, e o mestre conferiu as escoras.",
+    "A Prefeitura comprou areia, e cimento para a reforma da escola.",
+    "Os moradores do bairro, e da vila pediram a obra.",
+    "A equipe que vistoriou a escola e a creche, entregou o laudo."
+   ],
+   "correta": 1,
+   "explicacao": "A vírgula antes de \"e\" se justifica quando a conjunção liga orações com sujeitos diferentes: \"O engenheiro vistoriou a laje\" e \"o mestre conferiu as escoras\". A vírgula avisa o leitor de que \"o mestre\" não é mais um objeto de \"vistoriou\" (sem ela, a leitura poderia ser \"vistoriou a laje e o mestre\"). Nas demais, o \"e\" liga termos de uma mesma oração, e a vírgula quebra o trilho sintático: (1) separa os dois núcleos do sujeito composto do verbo; (2) separa dois objetos do mesmo verbo (\"areia e cimento\"); (3) separa dois termos que especificam o mesmo nome (\"do bairro e da vila\"); (4) põe vírgula entre o sujeito longo (\"A equipe que vistoriou a escola e a creche\") e o verbo \"entregou\", a pegadinha clássica: por mais longo que seja o sujeito, não se separa do verbo.",
+   "fonte": "Manual de Comunicação da Secom/Senado, verbetes \"Vírgula\" e \"Vírgula antes da conjunção e\"; Manual de Redação da Presidência da República, 3ª ed., item 11.9.1"
+  },
+  {
+   "id": "p03-q17",
+   "sub": "ponto e vírgula",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No relatório mensal das obras da Prefeitura, um dos períodos usa o ponto e vírgula conforme a norma-padrão. Assinale-o.",
+   "alternativas": [
+    "O fiscal pediu; que a obra fosse embargada imediatamente.",
+    "Os operários; cansados, encerraram o turno.",
+    "Embora chovesse; a concretagem foi mantida.",
+    "Na zona norte, a obra atrasou; na zona sul, adiantou.",
+    "O engenheiro; e o fiscal assinaram o laudo."
+   ],
+   "correta": 3,
+   "explicacao": "O ponto e vírgula separa orações coordenadas, sobretudo quando elas já têm vírgulas internas. Em \"Na zona norte, a obra atrasou; na zona sul, adiantou\", cada oração tem seu adjunto adverbial deslocado com vírgula; o ponto e vírgula marca a fronteira maior entre as duas partes (e a segunda ainda omite \"a obra\"). Nas outras, o sinal corta o que está sintaticamente ligado, exatamente onde nem vírgula caberia: (1) entre o verbo \"pediu\" e seu objeto, a oração \"que a obra fosse embargada\"; (2) entre o sujeito \"Os operários\" e o resto da oração, e ainda deixa \"cansados\" sem a vírgula que o fecharia; (3) entre a oração adverbial anteposta e a principal, onde o sinal adequado é a vírgula; (4) entre os núcleos do sujeito composto. Dica: o ponto e vírgula fica entre blocos que poderiam ser separados por ponto final.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), item 11.9.2; Manual de Comunicação da Secom/Senado, verbete \"Ponto e vírgula\""
+  },
+  {
+   "id": "p03-q18",
+   "sub": "interrogação em discurso indireto",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "As frases a seguir aparecem na ata de uma audiência pública sobre a nova ponte. Assinale a alternativa em que a pontuação final está de acordo com a norma-padrão.",
+   "alternativas": [
+    "O vereador quis saber quando a ponte será liberada.",
+    "Quero saber se a obra tem alvará?",
+    "Informe ao fiscal por que o muro desabou?",
+    "Quando a creche municipal será inaugurada.",
+    "Pergunte ao engenheiro responsável qual é o prazo da obra?"
+   ],
+   "correta": 0,
+   "explicacao": "O ponto de interrogação marca o fim da pergunta direta. Quando a pergunta vem embutida numa oração declarativa ou imperativa (interrogativa indireta, depois de verbos como saber, perguntar, informar, indagar), a frase termina com ponto. Em \"O vereador quis saber quando a ponte será liberada.\", a pergunta \"quando a ponte será liberada\" é objeto de \"saber\"; a frase é uma declaração, por isso o ponto final está correto. Os distratores: (1) \"Quero saber se...?\" e (2) \"Informe ao fiscal por que...?\" e (4) \"Pergunte ao engenheiro qual...?\" têm interrogativa indireta dentro de uma declaração ou de uma ordem, e o ponto de interrogação sobra; (3) \"Quando a creche municipal será inaugurada.\" é pergunta direta, começa pelo advérbio interrogativo e exige o ponto de interrogação. Teste: se dá para pôr \"Diga-me:\" antes e a frase continua igual, é direta.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), item 11.9.4"
+  },
+  {
+   "id": "p03-q19",
+   "sub": "aspas: ironia",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Leia a frase de uma reportagem: “Depois do ‘reparo’ feito pela empresa, o buraco da avenida dobrou de tamanho.” As aspas simples em ‘reparo’ foram empregadas para",
+   "alternativas": [
+    "indicar a citação literal da fala de um morador.",
+    "destacar um estrangeirismo não aportuguesado.",
+    "sugerir ironia, já que o conserto piorou tudo.",
+    "assinalar um neologismo criado pelo repórter.",
+    "marcar uma gíria própria dos operários da obra."
+   ],
+   "correta": 2,
+   "explicacao": "As aspas podem marcar palavra usada fora do sentido habitual, muitas vezes com efeito irônico. A frase diz que, depois do \"reparo\", o buraco dobrou: o serviço não reparou nada. Logo, as aspas sugerem que a palavra não deve ser lida ao pé da letra (ironia). Os distratores listam outros usos reais das aspas, mas que não cabem aqui: (1) citação literal exigiria a reprodução de uma fala, e não há fala de morador; (2) \"reparo\" é palavra portuguesa, não estrangeirismo; (3) também não é palavra nova (neologismo); (4) nem gíria de obra. Quanto às aspas simples, elas aparecem porque a frase inteira já está entre aspas duplas: aspas dentro de aspas viram simples. A banca costuma pedir o valor das aspas no contexto, e a pista está sempre no restante da frase.",
+   "fonte": "Manual de Comunicação da Secom/Senado, verbete \"Aspas\"; Manual de Redação da Presidência da República, 3ª ed., item 10.1"
+  },
+  {
+   "id": "p03-q20",
+   "sub": "adjetiva restritiva × explicativa (sentido)",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Compare as frases sobre a ponte municipal: (I) “Os fiscais que vistoriaram a ponte assinaram o laudo.” (II) “Os fiscais, que vistoriaram a ponte, assinaram o laudo.” É correto afirmar que",
+   "alternativas": [
+    "as duas são corretas e têm exatamente o mesmo sentido.",
+    "a II é incorreta, pois a vírgula separa o sujeito do verbo.",
+    "em I, todos os fiscais citados vistoriaram a ponte.",
+    "em II, todos os fiscais citados vistoriaram a ponte.",
+    "em I, a oração “que vistoriaram a ponte” é explicativa."
+   ],
+   "correta": 3,
+   "explicacao": "A vírgula muda o sentido da oração adjetiva. Sem vírgulas (I), a oração é restritiva: delimita um subgrupo, ou seja, entre os fiscais, só os que vistoriaram a ponte assinaram; pressupõe que houve fiscais que não a vistoriaram. Entre vírgulas (II), a oração é explicativa: acrescenta uma informação sobre todos os fiscais de que se fala; todos vistoriaram a ponte e todos assinaram. Por isso a afirmação sobre II está certa. Os distratores: (1) as duas estão corretas, mas o sentido muda, e é isso que a banca cobra; (2) em II há um par de vírgulas isolando uma intercalação, o que é permitido, e não uma vírgula solta entre sujeito e verbo; (3) atribui a I o sentido de II (\"todos\"); (4) troca os nomes: sem vírgula, a oração é restritiva.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), item 11.9.1, alínea e"
+  },
+  {
+   "id": "p03-q21",
+   "sub": "“pois” explicativo × conclusivo; “porque”",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Num parecer técnico sobre a rede de esgoto de um bairro, aparecem as frases a seguir. Assinale a única cuja pontuação está de acordo com a norma-padrão.",
+   "alternativas": [
+    "A rede foi reprovada; deve-se pois, refazer o trecho.",
+    "A rede foi reprovada; deve-se, pois, refazer o trecho.",
+    "Suspenda a concretagem, pois, vai chover forte à tarde.",
+    "A vala desmoronou porque, o solo estava encharcado.",
+    "O fiscal, embargou a obra, pois faltava o alvará."
+   ],
+   "correta": 1,
+   "explicacao": "\"Pois\" tem dois valores, e a pontuação acompanha cada um. Conclusivo (= portanto), ele vem depois do verbo e fica entre vírgulas, como conjunção deslocada: \"deve-se, pois, refazer o trecho\". Explicativo (= porque), ele abre a oração e leva vírgula só antes: \"Suspenda a concretagem, pois vai chover\". Os distratores: (1) \"deve-se pois, refazer\" tem apenas a vírgula de fechamento e deixa o \"pois\" conclusivo sem o par; (2) \"pois, vai chover\" põe vírgula logo depois do \"pois\" explicativo, o que separa a conjunção da própria oração que ela introduz; (3) \"porque, o solo\" comete o mesmo erro com \"porque\": a conjunção não se separa da oração que inicia; (4) \"O fiscal, embargou\" separa sujeito e verbo, embora a vírgula antes de \"pois\" explicativo esteja certa. Para distinguir: troque por \"portanto\"; se o sentido se mantém, é conclusivo e vai entre vírgulas.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), item 11.9.1, alínea d; Manual de Comunicação da Secom/Senado, verbete \"Vírgula\""
+  },
+  {
+   "id": "p03-q22",
+   "sub": "vírgula antes de “e”; expressões explicativas (isto é)",
+   "dif": 2,
+   "calc": "papel",
+   "enunciado": "Um técnico da Prefeitura redigiu: “Os moradores reclamaram do barulho e a construtora prometeu reduzir o horário das máquinas.” O chefe pediu duas alterações, nesta ordem: (1) inserir vírgula antes do “e”, porque as orações têm sujeitos diferentes; (2) acrescentar, no fim, a expressão “isto é” seguida de “encerrar os trabalhos às 17 h”, explicando o que se prometeu. Feitas as alterações de acordo com a norma-padrão, o período fica:",
+   "alternativas": [
+    "Os moradores reclamaram do barulho, e a construtora prometeu reduzir o horário das máquinas isto é, encerrar os trabalhos às 17 h.",
+    "Os moradores reclamaram do barulho e, a construtora prometeu reduzir o horário das máquinas, isto é, encerrar os trabalhos às 17 h.",
+    "Os moradores, reclamaram do barulho, e a construtora prometeu reduzir o horário das máquinas, isto é, encerrar os trabalhos às 17 h.",
+    "Os moradores reclamaram do barulho, e a construtora prometeu, reduzir o horário das máquinas, isto é encerrar os trabalhos às 17 h.",
+    "Os moradores reclamaram do barulho, e a construtora prometeu reduzir o horário das máquinas, isto é, encerrar os trabalhos às 17 h."
+   ],
+   "correta": 4,
+   "explicacao": "Faça um passo de cada vez. Passo 1: a vírgula vai antes do \"e\" (\"do barulho, e a construtora\"), porque \"Os moradores\" e \"a construtora\" são sujeitos diferentes; vírgula depois do \"e\" está errada. Passo 2: expressões explicativas como \"isto é\", \"ou seja\" e \"por exemplo\" ficam entre vírgulas: uma antes (\"das máquinas, isto é\") e outra depois (\"isto é, encerrar\"). Só a versão que respeita os dois passos sem acrescentar nada está certa. Os distratores: (1) esquece a vírgula antes de \"isto é\"; (2) põe a vírgula do passo 1 depois do \"e\", e não antes; (3) acrescenta uma vírgula entre o sujeito \"Os moradores\" e o verbo \"reclamaram\"; (4) separa o verbo \"prometeu\" de seu complemento \"reduzir o horário\" e ainda deixa \"isto é\" sem a vírgula seguinte. Em questões de reescrita, confira o período inteiro: o erro pode estar num trecho que o enunciado nem mandou alterar.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), item 11.9.1, alínea c e parágrafo final; Manual de Comunicação da Secom/Senado, verbete \"Vírgula antes da conjunção e\""
+  },
+  {
+   "id": "p03-q23",
+   "texto": "p03-t11",
+   "sub": "dois-pontos e reticências",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No texto, aparecem os dois-pontos em “A maioria das queixas repete o mesmo roteiro: piso quebrado, raiz de árvore exposta, degrau improvisado diante da garagem” e as reticências em “assinado sem nenhuma ressalva... pelo próprio Paulo”. Esses sinais indicam, respectivamente,",
+   "alternativas": [
+    "enumeração que detalha o roteiro; suspense antes de revelação inesperada.",
+    "citação literal de uma queixa; suspense antes de revelação inesperada.",
+    "enumeração que detalha o roteiro; omissão de parte de uma citação.",
+    "consequência do fato anterior; interrupção da fala de uma das personagens.",
+    "citação literal de uma queixa; interrupção da fala de uma personagem."
+   ],
+   "correta": 0,
+   "explicacao": "Resolva cada sinal separadamente e depois procure a combinação. Dois-pontos: depois de \"o mesmo roteiro\" vem uma lista de três itens (piso quebrado, raiz exposta, degrau improvisado) que especifica que roteiro é esse; é uma enumeração. Não há citação, porque ninguém está sendo reproduzido palavra por palavra (não há aspas nem verbo de dizer), e não há consequência. Reticências: o narrador suspende a frase antes de revelar quem assinou o termo, e a revelação surpreende: o próprio Paulo. É o uso de suspense, de criar expectativa. Não há citação com trecho omitido, nem fala de personagem interrompida, já que a frase é do narrador. Os distratores combinam um acerto com um erro (meia verdade) para pegar quem confere só um dos sinais. A troca \"enumeração\" por \"citação\" é a pegadinha mais comum de dois-pontos.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), item 11.9.3; Manual de Comunicação da Secom/Senado, verbete \"Vírgula\" (exemplo de dois-pontos antes de enumeração)"
+  },
+  {
+   "id": "p03-q24",
+   "texto": "p03-t11",
+   "sub": "travessão e parênteses: equivalência com vírgulas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Releia: “Vinha da Rua das Palmeiras — a mesma rua que fora reformada no ano anterior — e não pedia conserto”. Sem prejuízo da norma-padrão e do sentido, os travessões podem ser substituídos por",
+   "alternativas": [
+    "uma única vírgula, colocada antes de “a mesma rua”.",
+    "uma única vírgula, colocada depois de “no ano anterior”.",
+    "ponto e vírgula antes de “a mesma” e depois de “anterior”.",
+    "vírgulas antes de “a mesma” e depois de “anterior”.",
+    "aspas envolvendo “a mesma rua que fora reformada”."
+   ],
+   "correta": 3,
+   "explicacao": "O par de travessões isola um aposto intercalado (\"a mesma rua que fora reformada no ano anterior\" explica qual é a Rua das Palmeiras). Travessões duplos equivalem a vírgulas duplas ou a parênteses: \"Vinha da Rua das Palmeiras, a mesma rua que fora reformada no ano anterior, e não pedia conserto\". A vírgula que fecha o aposto, antes do \"e\", é obrigatória para encerrar a intercalação. Os distratores: (1) só a vírgula de abertura deixa a intercalação aberta e cola o aposto ao verbo \"pedia\"; (2) só a vírgula de fechamento separa o aposto sem tê-lo aberto; (3) o ponto e vírgula separa orações coordenadas, não isola aposto, e aqui quebraria o período; (4) aspas indicariam citação ou ironia, mudando o sentido e deixando a intercalação sem marca. Regra de bolso: sinal duplo troca por sinal duplo; nunca por um só.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), itens 10.4, 10.5 e 11.9.1, alíneas b e e; Manual de Comunicação da Secom/Senado, verbete \"Travessão\""
+  },
+  {
+   "id": "p03-q25",
+   "texto": "p03-t11",
+   "sub": "vírgula acrescentada: adjunto deslocado × proibições",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Uma vírgula foi acrescentada a trechos do texto. Assinale a alternativa em que esse acréscimo está de acordo com a norma-padrão.",
+   "alternativas": [
+    "A maioria das queixas, repete o mesmo roteiro…",
+    "Constatou, que a base de areia tinha sido mal compactada…",
+    "Na mesma tarde, Paulo foi ao local.",
+    "… encontrou o termo, de recebimento definitivo…",
+    "… o setor de fiscalização da Prefeitura recebe, dezenas de reclamações…"
+   ],
+   "correta": 2,
+   "explicacao": "No texto, \"Na mesma tarde Paulo foi ao local\" traz um adjunto adverbial de tempo deslocado para o início, sem vírgula. Por ser curto, a vírgula é facultativa; acrescentá-la (\"Na mesma tarde, Paulo foi ao local\") é correto, e é o caso que a VUNESP costuma dar como resposta nesse molde. Nos demais, a vírgula cai num ponto proibido, entre termos de ligação estreita: (1) entre o sujeito \"A maioria das queixas\" e o verbo \"repete\"; o sujeito ser longo não autoriza a vírgula; (2) entre o verbo \"Constatou\" e seu objeto, a oração \"que a base de areia...\"; (3) entre o nome \"termo\" e o adjunto adnominal \"de recebimento definitivo\", que o especifica; (4) entre o verbo \"recebe\" e o objeto direto \"dezenas de reclamações\". Teste rápido: a vírgula correta cai na fronteira de um termo deslocado; as erradas cortam o trilho sujeito–verbo–complemento.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), item 11.9.1, parágrafo final; Manual de Comunicação da Secom/Senado, verbete \"Adjunto adverbial deslocado\""
+  },
+  {
+   "id": "p03-q26",
+   "texto": "p03-t11",
+   "sub": "mesmo motivo: expressão explicativa (isto é, ou seja)",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Em “Constatou que a base de areia tinha sido mal compactada, isto é, o piso fora assentado sobre um apoio que cedia a cada chuva”, as vírgulas isolam uma expressão explicativa. As vírgulas foram empregadas pelo mesmo motivo em:",
+   "alternativas": [
+    "Senhor secretário, a calçada será refeita amanhã.",
+    "O piso cedeu em março, ou seja, três meses após a entrega.",
+    "Dona Ercília, moradora antiga da rua, reclamou do piso solto.",
+    "O engenheiro, que coordena a equipe, foi ao local.",
+    "Foram usados areia, brita, cimento e cal na base."
+   ],
+   "correta": 1,
+   "explicacao": "\"Isto é\" pertence ao grupo das expressões explicativas ou corretivas (isto é, ou seja, ou melhor, por exemplo, quer dizer), que ficam entre vírgulas por se intercalarem no período. A frase com \"ou seja\" repete exatamente esse caso: a expressão vem isolada por vírgulas e introduz o esclarecimento \"três meses após a entrega\". Os distratores trazem vírgulas corretas, mas por outros motivos: (1) \"Senhor secretário\" é vocativo; (2) \"moradora antiga\" é aposto explicativo do sujeito \"Dona Ercília\"; (3) \"que coordena a equipe\" é oração adjetiva explicativa; (4) a vírgula entre \"areia, brita, cimento\" separa itens de uma enumeração. No molde \"pelo mesmo motivo\", identifique primeiro a função do trecho do enunciado e só depois classifique cada alternativa; todas costumam estar corretas, e só uma tem a mesma razão.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), item 11.9.1, alíneas a, c e e"
+  }
+ ],
+ "textos": [
+  {
+   "id": "p03-t1",
+   "titulo": "Dois quarteirões",
+   "autoria": "Texto original, escrito para este material",
+   "html": "<p>Dona Celina, aposentada de setenta anos, sai de casa todos os dias às sete da manhã. Leva a sacola de pano, o guarda-chuva e a lista do mercado. O trajeto, que tem apenas dois quarteirões, parece curto no mapa. Na prática, porém, é uma corrida de obstáculos.</p><p>Logo na primeira esquina, uma raiz de árvore levantou as placas de concreto. Mais adiante, um carro estacionado ocupa metade do passeio. Os pedestres que têm pressa descem para o asfalto; os mais velhos, para a beira do meio-fio, onde se equilibram como podem.</p><p>Ontem a prefeitura anunciou um programa de recuperação de calçadas. O plano prevê rampas nas esquinas, piso tátil e faixas elevadas em frente às escolas. A notícia animou o bairro, mas Dona Celina prefere esperar para ver.</p><p>— Meu filho, já ouvi essa promessa três vezes — disse ela ao repórter que a entrevistava na porta da padaria.</p><p>A desconfiança tem fundamento. Calçada, no Brasil, costuma ser tratada como problema do dono do lote, e não da cidade. Enquanto essa ideia prevalecer, o pedestre continuará pagando a conta com os joelhos.</p>"
+  },
+  {
+   "id": "p03-t11",
+   "titulo": "A calçada da Rua das Palmeiras",
+   "autoria": "Texto original, escrito para este material",
+   "html": "<p>Toda segunda-feira, o setor de fiscalização da Prefeitura recebe dezenas de reclamações sobre calçadas. A maioria das queixas repete o mesmo roteiro: piso quebrado, raiz de árvore exposta, degrau improvisado diante da garagem. O engenheiro Paulo, que coordena a equipe há seis anos, costuma dizer que a calçada é a parte da cidade que todos usam e ninguém assume.</p><p>Na semana passada, chegou uma reclamação diferente. Vinha da Rua das Palmeiras — a mesma rua que fora reformada no ano anterior — e não pedia conserto; pedia explicação. Dona Ercília, moradora do número 40, queria saber por que um piso novo já se soltava em placas.</p><p>Na mesma tarde Paulo foi ao local. Constatou que a base de areia tinha sido mal compactada, isto é, o piso fora assentado sobre um apoio que cedia a cada chuva. De volta ao escritório, abriu o processo da obra e encontrou o termo de recebimento definitivo, assinado sem nenhuma ressalva... pelo próprio Paulo.</p><p>Fechou a pasta, respirou fundo e foi ele mesmo responder à moradora.</p>"
+  }
+ ]
+}

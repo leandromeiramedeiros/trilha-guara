@@ -1,0 +1,648 @@
+{
+ "id": "i01",
+ "materia": "info",
+ "titulo": "Windows 11",
+ "resumo": [
+  "<b>Nomes de arquivo e pasta</b>: proibidos os 9 caracteres <code>\\ / : * ? \" &lt; &gt; |</code>. São <b>permitidos</b> espaço, acento, ç, <code>@</code>, <code>#</code>, <code>[ ]</code>, <code>( )</code>, <code>-</code>, <code>_</code>, <code>&amp;</code>. O nome não pode terminar em ponto ou espaço. O Windows não diferencia maiúsculas de minúsculas: <code>OBRA.docx</code> e <code>obra.docx</code> são o mesmo nome na mesma pasta.",
+  "<b>Caminho</b>: unidade, pastas e arquivo separados por barra invertida, ex.: <code>C:\\Obras\\2027\\Planta.pdf</code>. <b>Extensão</b> (o que vem depois do último ponto) indica o tipo e o programa associado: <code>.docx</code> Word, <code>.xlsx</code> Excel, <code>.pptx</code> PowerPoint, <code>.txt</code> Bloco de Notas, <code>.pdf</code>. Por padrão o Explorador oculta as extensões.",
+  "<b>Atalho</b> (ícone com seta, extensão <code>.lnk</code>) guarda só o <b>caminho</b> do original, não o conteúdo. Apagar o atalho não apaga o arquivo; apagar o original quebra o atalho; mover o original também pode quebrá-lo (às vezes o Windows encontra o novo local, mas em prova considere que o atalho deixa de funcionar); levar o atalho para outro computador não leva o arquivo.",
+  "<b>Arrastar com o mouse</b>: na <b>mesma unidade</b> move; para <b>outra unidade</b> (pen drive, outro disco) copia. <code>Ctrl</code> força copiar, <code>Shift</code> força mover, <code>Alt</code> (ou <code>Ctrl+Shift</code>) cria atalho. Arrastar com o botão direito abre menu: copiar, mover ou criar atalho.",
+  "<b>Área de transferência</b>: <code>Ctrl+C</code> copia, <code>Ctrl+X</code> recorta, <code>Ctrl+V</code> cola. No Explorador, o item recortado só sai do lugar quando é colado. <code>Win+V</code> abre o histórico (precisa ser ativado): até 25 itens, apagado ao reiniciar, exceto os fixados.",
+  "<b>Lixeira</b>: <code>Delete</code> envia para a Lixeira (dá para <b>Restaurar</b>); <code>Shift+Delete</code> exclui permanentemente, sem passar pela Lixeira. Arquivo apagado de <b>pen drive</b> ou cartão de memória não vai para a Lixeira do computador.",
+  "<b>Atalhos de teclado</b>: <code>Alt+Tab</code> alterna janelas; <code>Alt+F4</code> fecha a janela ativa; <code>F2</code> renomeia; <code>Win+E</code> Explorador; <code>Win+D</code> mostra a área de trabalho; <code>Win+L</code> bloqueia; <code>Win+I</code> Configurações; <code>Win+R</code> Executar; <code>Ctrl+Shift+Esc</code> Gerenciador de Tarefas; <code>Ctrl+Z</code> desfaz; <code>Ctrl+A</code> seleciona tudo.",
+  "<b>Explorador</b>: <code>Ctrl</code>+clique seleciona itens soltos; <code>Shift</code>+clique seleciona um intervalo; <b>Inverter seleção</b> marca o que estava desmarcado (total menos selecionados). Na pesquisa, <code>?</code> vale exatamente um caractere e <code>*</code> vale qualquer quantidade. <code>Alt+↑</code> sobe um nível; <code>Ctrl+T</code> abre nova guia. Ordenado por nome, o Explorador compara números pelo valor: <code>planta2</code> vem antes de <code>planta10</code>.",
+  "<b>Novidades do Windows 11</b>: barra de tarefas centralizada; menu de contexto enxuto com \"Mostrar mais opções\" (ou <code>Shift+F10</code>) para o menu completo; <code>Win+Z</code> Snap Layouts; <code>Win+Tab</code> Visão de Tarefas e áreas de trabalho virtuais (<code>Win+Ctrl+D</code> cria nova); <code>Win+A</code> Configurações rápidas; <code>Win+N</code> notificações e calendário; <code>Win+W</code> Widgets.",
+  "<b>Captura de tela</b>: <code>Win+Shift+S</code> abre a seleção da Ferramenta de Captura e copia o recorte para a área de transferência (nas versões recentes, a Ferramenta de Captura também pode salvá-lo automaticamente em Capturas de Tela); <code>PrtScn</code> no Windows 11 atual faz o mesmo (pode ser desativado em Acessibilidade &gt; Teclado; então volta a copiar a tela inteira); <code>Win+PrtScn</code> captura a tela inteira, sem escolher região, e salva um arquivo na pasta Capturas de Tela. Outros nativos: <b>Conexão de Área de Trabalho Remota</b> usa outro PC a distância; <b>Assistência Rápida</b> deixa alguém ajudar com um código; <b>Mapa de Caracteres</b> insere símbolos."
+ ],
+ "normas": [],
+ "licoes": [
+  {
+   "id": "i01-l1",
+   "titulo": "Arquivos, pastas, atalhos e Lixeira",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Cinco nomes quase iguais. Só um é aceito",
+     "html": "<p>Esta é a questão de Windows que a VUNESP mais repete: cinco nomes de pasta, cada um com um símbolo diferente, e só um é válido.</p><table><thead><tr><th>Proibidos (9)</th></tr></thead><tbody><tr><td><code>\\ / : * ? \" &lt; &gt; |</code></td></tr></tbody></table><p><b>Permitidos</b> (mesmo parecendo errado): espaço, acento, <code>@ # [ ] ( ) - _ &amp;</code>.</p><div class=\"callout\">Mnemônico: os proibidos são os que o sistema já usa para outra coisa: barras (caminho), dois-pontos (unidade), <code>* ?</code> (curingas), aspas, <code>&lt; &gt; |</code> (redirecionamento).</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Um engenheiro vai criar uma pasta no Windows 11, em sua configuração padrão. Qual nome será aceito?",
+     "alternativas": [
+      "<code>Medição: bloco B</code>",
+      "<code>Medição [bloco B] @2027</code>",
+      "<code>Medição &lt;bloco B&gt;</code>",
+      "<code>Medição bloco B?</code>",
+      "<code>Medição \"bloco B\"</code>"
+     ],
+     "correta": 1,
+     "explicacao": "Colchetes, arroba, espaço e acento são permitidos. Os outros usam caracteres proibidos: dois-pontos, sinais de menor e maior, interrogação e aspas. A lista completa de proibidos tem 9: barra, barra invertida, dois-pontos, asterisco, interrogação, aspas, menor, maior e barra vertical."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Atalho é endereço, não é o arquivo",
+     "html": "<svg viewBox=\"0 0 320 130\"><rect x=\"10\" y=\"20\" width=\"90\" height=\"80\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"55\" y=\"50\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Planta.lnk</text><text x=\"55\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">ícone com seta</text><text x=\"55\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">poucos KB</text><line x1=\"104\" y1=\"60\" x2=\"206\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"206,54 218,60 206,66\" fill=\"currentColor\"/><text x=\"160\" y=\"52\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">guarda o caminho</text><rect x=\"222\" y=\"20\" width=\"90\" height=\"80\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"267\" y=\"50\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Planta.dwg</text><text x=\"267\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">o conteúdo</text><text x=\"267\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">fica aqui</text><text x=\"160\" y=\"122\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">apagar o atalho não apaga o original</text></svg><ul><li>O atalho (extensão <code>.lnk</code>) guarda só o <b>caminho</b> do original.</li><li>Apagar o atalho: o original fica intacto.</li><li>Apagar o original: o atalho quebra. Mover o original também pode quebrá-lo; em prova, considere que deixa de funcionar.</li><li>Copiar o atalho para um pen drive e abrir em outro PC: não abre, porque o arquivo não foi junto.</li></ul>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Na área de trabalho há um atalho para a planilha de custos, que está em <code>C:\\Obras</code>. O usuário exclui o atalho. O que acontece com a planilha?",
+     "alternativas": [
+      "Vai para a Lixeira junto com o atalho",
+      "Continua em <code>C:\\Obras</code>, intacta",
+      "É excluída permanentemente",
+      "Fica oculta até o atalho ser restaurado"
+     ],
+     "correta": 1,
+     "explicacao": "O atalho é só um apontador para o caminho do arquivo. Excluí-lo não mexe no original, que continua na pasta. As outras opções tratam o atalho como se fosse o próprio arquivo, o erro que a banca explora."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Arrastar: move ou copia?",
+     "html": "<table><thead><tr><th>Ação</th><th>Resultado</th></tr></thead><tbody><tr><td>arrastar na <b>mesma unidade</b> (C: para C:)</td><td>move</td></tr><tr><td>arrastar para <b>outra unidade</b> (C: para pen drive)</td><td>copia</td></tr><tr><td>arrastar com <code>Ctrl</code></td><td>copia</td></tr><tr><td>arrastar com <code>Shift</code></td><td>move</td></tr><tr><td>arrastar com <code>Alt</code> ou <code>Ctrl+Shift</code></td><td>cria atalho</td></tr></tbody></table><p>Pelo teclado: <code>Ctrl+C</code> copia, <code>Ctrl+X</code> recorta, <code>Ctrl+V</code> cola. O recortado só sai do lugar quando é colado.</p><div class=\"callout\">Ctrl = Cópia. Shift = mudança (move).</div>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Lixeira: Delete x Shift+Delete",
+     "html": "<table><thead><tr><th>Ação</th><th>Vai para a Lixeira?</th></tr></thead><tbody><tr><td><code>Delete</code> em arquivo do disco local</td><td>sim, dá para <b>Restaurar</b></td></tr><tr><td><code>Shift+Delete</code></td><td>não, exclusão permanente</td></tr><tr><td>apagar do <b>pen drive</b> ou cartão</td><td>não</td></tr></tbody></table><p><b>Restaurar</b> devolve o item à pasta de onde ele saiu. <b>Esvaziar a Lixeira</b> apaga de vez.</p><div class=\"callout\">Salvar Como cria uma cópia com outro nome ou local; o arquivo original continua lá, sem alteração.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "No Windows 11, um arquivo é selecionado num pen drive e o usuário pressiona <code>Delete</code>, confirmando a exclusão. Onde ele pode recuperar o arquivo pelo próprio Windows?",
+     "alternativas": [
+      "Na Lixeira do computador",
+      "Na pasta Documentos",
+      "Em lugar nenhum: não passa pela Lixeira",
+      "No histórico da área de transferência (<code>Win+V</code>)"
+     ],
+     "correta": 2,
+     "explicacao": "Unidades removíveis, como pen drive e cartão de memória, não usam a Lixeira do computador: a exclusão é definitiva. A Lixeira só recebe o que é excluído do disco local (com Delete, pelo comando Excluir ou arrastando o item até ela); pen drive, cartão e Shift+Delete apagam de vez. O histórico do Win+V guarda textos e imagens copiados, não arquivos excluídos."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra arquivos",
+     "html": "<ul><li><b>Nome válido</b>: decore os 9 proibidos. Colchete, arroba, espaço e acento são a resposta certa \"que parece errada\".</li><li><b>Estado final</b>: a banca narra ações e pergunta o que existe. Atalho não leva o arquivo; Salvar Como não apaga o original.</li><li><b>Ctrl+X e depois Esc</b>: a banca considera que o recorte foi cancelado e \"Colar\" fica indisponível.</li><li><b>Arrastar</b>: mesma unidade move, outra unidade copia.</li></ul><div class=\"callout\">Distrator preferido: tratar o atalho como se fosse o próprio arquivo.</div>"
+    }
+   ]
+  },
+  {
+   "id": "i01-l2",
+   "titulo": "Atalhos de teclado, Explorador e o novo Windows 11",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Alt+Tab, Ctrl+Tab ou Shift+Tab?",
+     "html": "<p>A banca põe quatro teclas vizinhas lado a lado. Só uma alterna entre janelas abertas.</p><table><thead><tr><th>Tecla</th><th>Faz</th></tr></thead><tbody><tr><td><code>Alt+Tab</code></td><td>alterna janelas abertas</td></tr><tr><td><code>Ctrl+Tab</code></td><td>avança entre guias</td></tr><tr><td><code>Shift+Tab</code></td><td>volta entre opções</td></tr><tr><td><code>Ctrl+Esc</code></td><td>abre o menu Iniciar</td></tr><tr><td><code>Alt+F4</code></td><td>fecha a janela ativa</td></tr><tr><td><code>F2</code></td><td>renomeia o item</td></tr><tr><td><code>Ctrl+Shift+Esc</code></td><td>Gerenciador de Tarefas</td></tr></tbody></table>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "No Windows 11, em sua configuração padrão, qual combinação, mantendo a primeira tecla pressionada, permite percorrer as janelas abertas e escolher uma?",
+     "alternativas": [
+      "<code>Ctrl+Tab</code>",
+      "<code>Shift+Tab</code>",
+      "<code>Alt+Tab</code>",
+      "<code>Ctrl+Esc</code>",
+      "<code>Alt+F4</code>"
+     ],
+     "correta": 2,
+     "explicacao": "Alt+Tab alterna entre janelas abertas; segurando Alt e tocando Tab várias vezes você percorre todas. Ctrl+Tab avança entre guias dentro de um programa, Shift+Tab volta entre opções, Ctrl+Esc abre o menu Iniciar e Alt+F4 fecha a janela ativa."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Tecla Windows: uma letra, um destino",
+     "html": "<table><thead><tr><th>Win +</th><th>Abre</th><th>Pista</th></tr></thead><tbody><tr><td><code>E</code></td><td>Explorador de Arquivos</td><td>Explorar</td></tr><tr><td><code>D</code></td><td>mostra a área de trabalho</td><td>Desktop</td></tr><tr><td><code>L</code></td><td>bloqueia o PC</td><td>Lock</td></tr><tr><td><code>I</code></td><td>Configurações</td><td>engrenagem</td></tr><tr><td><code>R</code></td><td>Executar</td><td>Run</td></tr><tr><td><code>V</code></td><td>histórico da área de transferência</td><td>colar (Ctrl+V)</td></tr><tr><td><code>M</code></td><td>minimiza todas</td><td>Minimizar</td></tr><tr><td><code>X</code></td><td>menu Link Rápido</td><td>botão direito no Iniciar</td></tr></tbody></table>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Explorador: selecionar e pesquisar",
+     "html": "<ul><li><code>Ctrl</code>+clique: itens soltos. <code>Shift</code>+clique: intervalo. <code>Ctrl+A</code>: todos.</li><li><b>Inverter seleção</b>: o que estava marcado desmarca e vice-versa. 12 arquivos, 5 marcados: depois de inverter, ficam <b>7</b>.</li><li>Curingas na pesquisa: <code>?</code> = exatamente 1 caractere; <code>*</code> = qualquer quantidade.</li></ul><table><thead><tr><th>Busca</th><th>Acha</th></tr></thead><tbody><tr><td><code>laje??.pdf</code></td><td>laje01.pdf (2 letras)</td></tr><tr><td><code>laje*.pdf</code></td><td>laje1, laje01, laje-final</td></tr></tbody></table>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma pasta tem 20 arquivos. O usuário seleciona 8 com Ctrl+clique e usa \"Inverter seleção\". Quantos ficam selecionados?",
+     "alternativas": [
+      "8",
+      "12",
+      "20",
+      "28",
+      "Nenhum"
+     ],
+     "correta": 1,
+     "explicacao": "Inverter seleção troca o estado de cada item: os 8 marcados ficam desmarcados e os 20 − 8 = 12 restantes ficam marcados. 8 seria não inverter; 20 seria selecionar tudo; 28 soma em vez de subtrair."
+    },
+    {
+     "t": "conceito",
+     "titulo": "O que o Windows 11 trouxe de novo",
+     "html": "<svg viewBox=\"0 0 320 170\"><rect x=\"4\" y=\"4\" width=\"312\" height=\"162\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"14\" y=\"14\" width=\"140\" height=\"110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><rect x=\"160\" y=\"14\" width=\"146\" height=\"52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><rect x=\"160\" y=\"72\" width=\"146\" height=\"52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"84\" y=\"64\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Snap Layouts</text><text x=\"84\" y=\"82\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Win+Z</text><text x=\"233\" y=\"44\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Win+seta: meia tela</text><text x=\"233\" y=\"102\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Win+Tab: Visão de Tarefas</text><line x1=\"4\" y1=\"134\" x2=\"316\" y2=\"134\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"30\" y=\"155\" font-size=\"11\" fill=\"currentColor\">Widgets</text><rect x=\"120\" y=\"140\" width=\"80\" height=\"20\" rx=\"3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"160\" y=\"155\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Iniciar · ícones</text><text x=\"250\" y=\"155\" font-size=\"11\" fill=\"currentColor\">relógio</text></svg><ul><li>Barra de tarefas e Iniciar <b>centralizados</b>.</li><li><code>Win+←/→</code> encaixa a janela na metade da tela; <code>Win+↑</code> maximiza; <code>Win+↓</code> restaura ou minimiza.</li><li><code>Win+Ctrl+D</code> cria uma área de trabalho virtual; <code>Win+Ctrl+←/→</code> alterna entre elas.</li><li><code>Win+A</code> Configurações rápidas (Wi-Fi, volume); <code>Win+N</code> notificações e calendário; <code>Win+W</code> Widgets.</li><li>Menu de contexto enxuto: \"Mostrar mais opções\" ou <code>Shift+F10</code> abre o completo.</li></ul>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "No Windows 11, qual atalho captura uma <b>região</b> da tela e a coloca na área de transferência, pronta para colar com Ctrl+V?",
+     "alternativas": [
+      "<code>Win+Shift+S</code>",
+      "<code>Win+PrtScn</code>",
+      "<code>Win+V</code>",
+      "<code>Ctrl+Shift+Esc</code>"
+     ],
+     "correta": 0,
+     "explicacao": "Win+Shift+S abre a seleção da Ferramenta de Captura e copia o recorte para a área de transferência (nas versões recentes, a ferramenta também pode salvá-lo em Capturas de Tela). Win+PrtScn salva a tela inteira como arquivo na pasta Capturas de Tela. Win+V mostra o histórico do que já foi copiado. Ctrl+Shift+Esc abre o Gerenciador de Tarefas."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Qual aplicativo nativo faz isso?",
+     "html": "<table><thead><tr><th>Tarefa</th><th>Aplicativo</th></tr></thead><tbody><tr><td>recortar a tela, com atraso e anotações</td><td>Ferramenta de Captura</td></tr><tr><td>usar o PC do escritório a partir de casa</td><td>Conexão de Área de Trabalho Remota</td></tr><tr><td>um técnico ajudar vendo sua tela, com código</td><td>Assistência Rápida</td></tr><tr><td>inserir símbolo que não está no teclado</td><td>Mapa de Caracteres</td></tr></tbody></table><div class=\"callout\">A banca descreve a tarefa e põe os outros acessórios como distratores.</div>"
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar para a questão de Windows",
+     "html": "<ul><li>Proibidos em nome: <code>\\ / : * ? \" &lt; &gt; |</code></li><li><code>Alt+Tab</code> alterna; <code>F2</code> renomeia; <code>Alt+F4</code> fecha.</li><li>Atalho guarda caminho; apagar atalho não apaga o original.</li><li>Arrastar: mesma unidade move, outra copia; <code>Ctrl</code> copia, <code>Shift</code> move.</li><li><code>Shift+Delete</code> e pen drive: sem Lixeira.</li><li><code>?</code> = 1 caractere; <code>*</code> = vários. Inverter = total − marcados.</li></ul><div class=\"callout\">PrtScn: no Windows 11 atual abre a seleção de recorte. Se o enunciado disser que o recurso foi desativado, PrtScn copia a tela inteira para a área de transferência, sem criar arquivo.</div>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "i01-f1",
+   "frente": "Quais são os 9 caracteres proibidos em nomes de arquivo e pasta no Windows?",
+   "verso": "<code>\\ / : * ? \" &lt; &gt; |</code> (barra invertida, barra, dois-pontos, asterisco, interrogação, aspas, menor, maior, barra vertical)."
+  },
+  {
+   "id": "i01-f2",
+   "frente": "Colchetes, arroba e acento podem ser usados em nome de arquivo?",
+   "verso": "Sim. Espaço, acento, <code>@ # [ ] ( ) - _ &amp;</code> são permitidos."
+  },
+  {
+   "id": "i01-f3",
+   "frente": "O Windows diferencia <code>Obra.docx</code> de <code>OBRA.docx</code> na mesma pasta?",
+   "verso": "Não. Por padrão, maiúsculas e minúsculas são o mesmo nome."
+  },
+  {
+   "id": "i01-f4",
+   "frente": "O que um atalho (.lnk) guarda?",
+   "verso": "Só o caminho do arquivo original, não o conteúdo."
+  },
+  {
+   "id": "i01-f5",
+   "frente": "Excluir um atalho apaga o arquivo original?",
+   "verso": "Não. O original continua intacto no seu local."
+  },
+  {
+   "id": "i01-f6",
+   "frente": "Arrastar arquivo entre pastas da mesma unidade, sem tecla nenhuma: move ou copia?",
+   "verso": "Move."
+  },
+  {
+   "id": "i01-f7",
+   "frente": "Arrastar arquivo do C: para um pen drive, sem tecla nenhuma: move ou copia?",
+   "verso": "Copia. O original fica no C:."
+  },
+  {
+   "id": "i01-f8",
+   "frente": "Que tecla segurar ao arrastar para forçar cópia? E para forçar mover?",
+   "verso": "<code>Ctrl</code> copia; <code>Shift</code> move."
+  },
+  {
+   "id": "i01-f9",
+   "frente": "Delete x Shift+Delete?",
+   "verso": "<code>Delete</code> envia para a Lixeira (pode restaurar). <code>Shift+Delete</code> exclui permanentemente, sem Lixeira."
+  },
+  {
+   "id": "i01-f10",
+   "frente": "Arquivo apagado de pen drive vai para a Lixeira?",
+   "verso": "Não. Unidades removíveis não usam a Lixeira do computador."
+  },
+  {
+   "id": "i01-f11",
+   "frente": "Atalho para alternar entre janelas abertas?",
+   "verso": "<code>Alt+Tab</code>."
+  },
+  {
+   "id": "i01-f12",
+   "frente": "Atalho para renomear o item selecionado?",
+   "verso": "<code>F2</code>."
+  },
+  {
+   "id": "i01-f13",
+   "frente": "Atalho que abre o Gerenciador de Tarefas direto?",
+   "verso": "<code>Ctrl+Shift+Esc</code>."
+  },
+  {
+   "id": "i01-f14",
+   "frente": "Win+E, Win+D, Win+L?",
+   "verso": "Win+E abre o Explorador; Win+D mostra a área de trabalho; Win+L bloqueia o computador."
+  },
+  {
+   "id": "i01-f15",
+   "frente": "Win+I e Win+R?",
+   "verso": "Win+I abre as Configurações; Win+R abre a caixa Executar."
+  },
+  {
+   "id": "i01-f16",
+   "frente": "O que faz Win+V e quantos itens guarda?",
+   "verso": "Abre o histórico da área de transferência (precisa ser ativado): até 25 itens; some ao reiniciar, exceto os fixados."
+  },
+  {
+   "id": "i01-f17",
+   "frente": "Win+Shift+S x Win+PrtScn?",
+   "verso": "Win+Shift+S abre a seleção para recortar uma região e copia para a área de transferência (nas versões recentes também pode salvar). Win+PrtScn captura a tela inteira e salva em Capturas de Tela."
+  },
+  {
+   "id": "i01-f18",
+   "frente": "Na pesquisa do Explorador, <code>?</code> x <code>*</code>?",
+   "verso": "<code>?</code> substitui exatamente 1 caractere; <code>*</code> substitui qualquer quantidade."
+  },
+  {
+   "id": "i01-f19",
+   "frente": "15 arquivos, 6 selecionados, \"Inverter seleção\": quantos ficam marcados?",
+   "verso": "9 (15 − 6)."
+  },
+  {
+   "id": "i01-f20",
+   "frente": "Atalhos das áreas de trabalho virtuais e do Snap Layouts?",
+   "verso": "Win+Tab: Visão de Tarefas; Win+Ctrl+D: nova área virtual; Win+Ctrl+←/→: alterna; Win+Z: Snap Layouts."
+  },
+  {
+   "id": "i01-f21",
+   "frente": "Aplicativo nativo para recortar a tela com atraso e fazer anotações?",
+   "verso": "Ferramenta de Captura (modos retângulo, forma livre, janela e tela inteira; atraso de alguns segundos)."
+  },
+  {
+   "id": "i01-f22",
+   "frente": "Conexão de Área de Trabalho Remota x Assistência Rápida?",
+   "verso": "Área de Trabalho Remota: você usa outro PC a distância (o PC remoto precisa do Windows Pro ou superior com o recurso ativado). Assistência Rápida: alguém ajuda vendo ou controlando sua tela, com um código."
+  },
+  {
+   "id": "i01-f23",
+   "frente": "Ordenando por nome no Explorador: planta10 ou planta2 vem primeiro?",
+   "verso": "planta2. O Explorador compara os números pelo valor (ordem natural): 1, 2, 3, 10, 25."
+  },
+  {
+   "id": "i01-f24",
+   "frente": "Configurações x Painel de Controle no Windows 11?",
+   "verso": "Configurações (Win+I) é o painel principal: Sistema, Contas, Aplicativos. O Painel de Controle ainda existe para opções antigas."
+  },
+  {
+   "id": "i01-f25",
+   "frente": "O que é o OneDrive no Windows 11?",
+   "verso": "Armazenamento em nuvem da Microsoft, integrado ao Explorador. Ícone de nuvem: arquivo só online; marca verde: disponível no computador."
+  },
+  {
+   "id": "i01-f26",
+   "frente": ".docx x .doc (e .xlsx x .xls, .pptx x .ppt)?",
+   "verso": "Com x: formatos atuais do Office (2007 em diante, inclusive o 2016). Sem x: formatos antigos (97-2003), que o Office 2016 também abre."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "i01-q1",
+   "sub": "nomes válidos de arquivos e pastas",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Um engenheiro vai salvar um relatório no Windows 11, em sua configuração padrão. Assinale o nome de arquivo que será aceito pelo sistema.",
+   "alternativas": [
+    "Vistoria: ponte (03).docx",
+    "Vistoria \"ponte\" (03).docx",
+    "Vistoria @ponte (03).docx",
+    "Vistoria ponte|(03).docx",
+    "Vistoria ponte*(03).docx"
+   ],
+   "correta": 2,
+   "explicacao": "O Windows proíbe nove caracteres em nomes de arquivos e pastas: <code>\\ / : * ? \" &lt; &gt; |</code>. Todos os outros são aceitos, inclusive espaço, acentos, arroba e parênteses. Por isso, \"Vistoria @ponte (03).docx\" é válido. Cada distrator usa um caractere reservado: os dois-pontos separam a letra da unidade no caminho (C:); as aspas delimitam caminhos com espaço na linha de comando; a barra vertical é o operador de \"pipe\"; o asterisco é curinga de pesquisa. A pegadinha da banca é apresentar o nome correto com símbolos que \"parecem errados\" (arroba, colchetes, parênteses), levando o candidato a descartá-lo. Dica para decorar: os proibidos são os sinais de caminho (\\ / :), de curinga (* ?) e de comando (\" &lt; &gt; |).",
+   "fonte": "Microsoft Learn, Naming Files, Paths, and Namespaces (reserved characters)"
+  },
+  {
+   "id": "i01-q2",
+   "sub": "atalhos: relação com o arquivo original",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No Windows 11, um usuário tem na área de trabalho um atalho para a planilha orcamento.xlsx. Ele exclui a planilha original e depois esvazia a Lixeira. Ao dar duplo clique no atalho, é correto afirmar que",
+   "alternativas": [
+    "a planilha é recriada vazia, no mesmo local de antes.",
+    "o atalho permanece, mas não consegue abrir a planilha.",
+    "a planilha abre normalmente, pois o atalho guarda uma cópia.",
+    "o atalho restaura a planilha automaticamente da Lixeira.",
+    "o atalho abre a última versão salva no OneDrive."
+   ],
+   "correta": 1,
+   "explicacao": "O atalho (arquivo com ícone de seta no canto) guarda apenas o caminho até o item original, não o conteúdo. Excluir o original não apaga o atalho, que continua na área de trabalho, mas, sem destino, ele não abre nada: o Windows avisa que o item referenciado não foi encontrado. Erros que geram os distratores: achar que o atalho contém uma cópia (abriria normalmente); achar que o Windows recria o arquivo vazio; supor que o atalho consulta a Lixeira, que, além disso, já foi esvaziada; e imaginar um vínculo automático com o OneDrive, que não foi mencionado. Mover o original também pode quebrar o atalho. O inverso também vale e cai em prova: excluir o atalho não apaga o arquivo original."
+  },
+  {
+   "id": "i01-q3",
+   "sub": "atalhos copiados para outro computador",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "No Windows 11, em sua configuração padrão, um engenheiro copia para um pen drive o atalho que está na sua área de trabalho e aponta para C:\\Projetos\\ponte.dwg. Em casa, conecta o pen drive a outro computador, que não tem esse arquivo, e dá duplo clique no atalho. O resultado será:",
+   "alternativas": [
+    "o desenho abre, pois o atalho foi copiado junto com ele.",
+    "o desenho abre vazio, pronto para ser preenchido.",
+    "o Windows cria a pasta Projetos e copia o desenho nela.",
+    "o desenho abre a partir do pen drive, em modo somente leitura.",
+    "o Windows não encontra o destino e o desenho não abre."
+   ],
+   "correta": 4,
+   "explicacao": "Um atalho (.lnk) é um arquivo pequeno que só armazena o caminho do alvo, aqui C:\\Projetos\\ponte.dwg. Ao copiar o atalho, copia-se apenas esse \"endereço\". No computador de casa não existe o arquivo nesse caminho, então o Windows informa que não encontra o item e nada abre. Os distratores exploram erros comuns: (1) achar que o atalho carrega o conteúdo do arquivo; (2) achar que o programa abre um arquivo vazio no lugar; (3) supor que o Windows recria pastas e busca o arquivo sozinho; (4) supor que o desenho estaria no pen drive, quando só o atalho foi copiado. Para levar o trabalho para casa, é preciso copiar o próprio arquivo ponte.dwg, não o atalho."
+  },
+  {
+   "id": "i01-q4",
+   "sub": "copiar x mover ao arrastar",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No Explorador de Arquivos do Windows 11, um usuário arrasta, com o botão esquerdo, um arquivo da pasta C:\\Obras para um pen drive (unidade E:). Por padrão, ocorre ____; para que o arquivo seja movido, ele deve arrastar mantendo pressionada a tecla ____. Completam as lacunas, respectivamente:",
+   "alternativas": [
+    "a movimentação … Ctrl",
+    "a criação de um atalho … Shift",
+    "a movimentação … Alt",
+    "a cópia … Shift",
+    "a cópia … Ctrl"
+   ],
+   "correta": 3,
+   "explicacao": "Regra do arrastar no Explorador: dentro da mesma unidade (de C: para C:), o padrão é mover; entre unidades diferentes (de C: para o pen drive E:), o padrão é copiar, e o original fica em C:\\Obras. Para forçar o comportamento: Ctrl copia, Shift move e Alt cria atalho. Arrastando com o botão direito, o Windows pergunta o que fazer (copiar, mover ou criar atalho). Os distratores trocam essas peças: \"movimentação\" é o padrão só na mesma unidade; Ctrl força a cópia, que já é o padrão aqui, então não resolve; Alt cria atalho; e \"criação de atalho\" não é o padrão de nenhum arraste simples. Mnemônico: <b>S</b>hift = de<b>S</b>locar (mover); <b>C</b>trl = <b>C</b>opiar.",
+   "fonte": "Dell KB 000147309 (copiar e mover arrastando no Windows)"
+  },
+  {
+   "id": "i01-q5",
+   "sub": "área de transferência: recortar e colar",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No Explorador de Arquivos do Windows 11, um usuário seleciona um arquivo, pressiona Ctrl+X e, em seguida, Esc. Depois abre outra pasta e clica com o botão direito numa área vazia: a opção Colar aparece desabilitada. Isso ocorre porque",
+   "alternativas": [
+    "o Esc cancelou o recorte e não há item a colar.",
+    "o recorte só pode ser colado na pasta de origem.",
+    "o Ctrl+X envia o arquivo direto para a Lixeira.",
+    "a colagem exige o histórico do Win+V ativado.",
+    "o arquivo recortado só pode ser colado com Ctrl+Y."
+   ],
+   "correta": 0,
+   "explicacao": "Ctrl+X marca o arquivo para ser recortado (o ícone fica esmaecido) e a operação só termina quando se cola (Ctrl+V) no destino. Pressionar Esc logo depois cancela o recorte (esse é o entendimento cobrado pela VUNESP; a lista oficial de atalhos da Microsoft não detalha esse caso): o ícone volta ao normal e não há o que colar, por isso a opção Colar fica cinza no menu. Distratores: o recorte pode ser colado em qualquer pasta, não só na de origem; Ctrl+X não exclui nada (quem manda para a Lixeira é Delete); o histórico Win+V é opcional e não é necessário para colar o último item; e Ctrl+Y é refazer, não colar. Resumo: Ctrl+C copia, Ctrl+X recorta, Ctrl+V cola, Esc cancela o recorte.",
+   "fonte": "Microsoft Suporte, Atalhos de teclado no Windows"
+  },
+  {
+   "id": "i01-q6",
+   "sub": "Salvar Como e Bloco de Notas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No Windows 11, um usuário abre no Bloco de Notas o arquivo notas.txt, da pasta Documentos, acrescenta duas linhas e, sem salvar antes, usa Salvar Como para gravar com o nome notas2.txt na Área de Trabalho. Após fechar o programa, é correto afirmar que",
+   "alternativas": [
+    "notas.txt foi excluído e só existe notas2.txt.",
+    "notas.txt passou a ter as duas linhas novas.",
+    "notas.txt segue sem as linhas e notas2.txt as contém.",
+    "notas.txt foi movido para a Área de Trabalho.",
+    "notas.txt e notas2.txt passaram a conter as duas linhas."
+   ],
+   "correta": 2,
+   "explicacao": "Salvar Como grava o conteúdo atual da janela em um novo arquivo (outro nome e/ou outro local) e não toca no original. Como as duas linhas não foram salvas antes, notas.txt continua em Documentos com o conteúdo antigo, e notas2.txt, na Área de Trabalho, tem o texto com as linhas novas. A partir do Salvar Como, a janela passa a editar notas2.txt. Erros que geram os distratores: achar que Salvar Como apaga ou move o original; achar que ele também salva as alterações no arquivo de origem; e confundir Salvar Como com Salvar, que regravaria notas.txt. A banca gosta de repetir: Salvar Como não apaga, não substitui e não bloqueia o original."
+  },
+  {
+   "id": "i01-q7",
+   "sub": "Lixeira: Delete, Shift+Delete e unidade removível",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "No Windows 11, com a Lixeira inicialmente vazia, um usuário: exclui com Delete três arquivos da unidade C:; exclui com Shift+Delete um arquivo da unidade C:; exclui com Delete dois arquivos de um pen drive (unidade removível); abre a Lixeira e restaura um dos itens. Quantos itens restam na Lixeira?",
+   "alternativas": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "correta": 1,
+   "explicacao": "Passo a passo: 1) Delete em arquivos do disco local envia para a Lixeira: 3 itens. 2) Shift+Delete exclui permanentemente, sem passar pela Lixeira: continua 3. 3) Arquivos excluídos de unidade removível (pen drive) não vão para a Lixeira do computador; são apagados de vez: continua 3. 4) Restaurar devolve um item ao local original: 3 − 1 = 2. Distratores: 3 é de quem esqueceu a restauração ou contou o Shift+Delete; 4 é de quem contou os arquivos do pen drive (3 + 2 − 1); 5 é de quem contou todas as seis exclusões e restaurou uma; 1 é de quem descontou um item a mais. A pegadinha é dupla: Shift+Delete e pen drive apagam sem Lixeira.",
+   "fonte": "Microsoft Suporte, Atalhos de teclado no Windows (Shift+Delete)"
+  },
+  {
+   "id": "i01-q8",
+   "sub": "seleção e Inverter seleção",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No Explorador de Arquivos do Windows 11, uma pasta contém 12 desenhos .dwg, 6 arquivos .pdf e 2 planilhas .xlsx. O usuário seleciona, com Ctrl+clique, os 6 arquivos .pdf e 2 dos desenhos e, em seguida, usa o comando Inverter seleção. Quantos arquivos ficam selecionados?",
+   "alternativas": [
+    "8",
+    "10",
+    "14",
+    "18",
+    "12"
+   ],
+   "correta": 4,
+   "explicacao": "Inverter seleção desmarca o que estava selecionado e marca todo o resto. Logo: 1) total de arquivos = 12 + 6 + 2 = 20; 2) selecionados = 6 + 2 = 8; 3) após inverter = 20 − 8 = 12 (os 10 desenhos não escolhidos e as 2 planilhas). Distratores: 8 é a seleção original, sem inverter; 10 conta só os desenhos restantes e esquece as planilhas, que o enunciado cita para distrair; 14 desconta apenas os .pdf; 18 desconta apenas os 2 desenhos. Lembre também: Ctrl+clique seleciona itens soltos (não adjacentes) e Shift+clique seleciona um intervalo contínuo. No Windows 11, Inverter seleção fica no menu \"Ver mais\" (…) da barra de comandos do Explorador."
+  },
+  {
+   "id": "i01-q9",
+   "sub": "pesquisa com curingas",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Uma pasta do Windows 11 contém medicao01.xlsx a medicao12.xlsx, além de medicao_final.xlsx e medicao2026.xlsx. Na caixa de pesquisa do Explorador, usando os curingas ? e *, qual termo encontra somente as 12 medições mensais?",
+   "alternativas": [
+    "medicao*.xlsx",
+    "medicao?.xlsx",
+    "medicao????.xlsx",
+    "medicao??.xlsx",
+    "*medicao.xlsx"
+   ],
+   "correta": 3,
+   "explicacao": "Nos curingas de pesquisa, o ponto de interrogação vale exatamente um caractere e o asterisco vale qualquer quantidade (inclusive nenhum). As medições mensais têm exatamente dois caracteres depois de \"medicao\" (01 a 12), então \"medicao??.xlsx\" acha só elas: medicao_final tem 6 caracteres nessa posição e medicao2026 tem 4. Distratores: \"medicao*.xlsx\" acha as 14, incluindo final e 2026; \"medicao?.xlsx\" exige um único caractere e não acha nenhuma; \"medicao????.xlsx\" exige quatro e acha só medicao2026; \"*medicao.xlsx\" exige que o nome termine em \"medicao\" e não acha nenhuma. Regra de prova: conte quantas letras faltam e use exatamente esse número de pontos de interrogação."
+  },
+  {
+   "id": "i01-q10",
+   "sub": "alternar janelas (Alt+Tab)",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No Windows 11, em sua configuração padrão, um engenheiro está com o Word, o Excel e o navegador abertos. Para alternar entre essas janelas pelo teclado, ele mantém pressionada a tecla ____ e toca repetidas vezes a tecla ____. Completam as lacunas, respectivamente:",
+   "alternativas": [
+    "Alt … Tab",
+    "Ctrl … Tab",
+    "Shift … Tab",
+    "Ctrl … Esc",
+    "Alt … F4"
+   ],
+   "correta": 0,
+   "explicacao": "Alt+Tab mostra as miniaturas das janelas abertas; mantendo Alt e tocando Tab, a seleção percorre as janelas, e ao soltar Alt a escolhida vem para a frente. Os distratores são as trocas vizinhas que a VUNESP usa: Ctrl+Tab avança entre guias dentro de um mesmo programa (por exemplo, guias do navegador ou do Explorador); Shift+Tab volta entre os campos e opções de uma janela; Ctrl+Esc abre o menu Iniciar. Alt+F4 fecha a janela ativa, então manter Alt e tocar F4 iria fechando as janelas, em vez de alternar entre elas. Uma variante útil: Ctrl+Alt+Tab mostra o seletor fixo, que não some ao soltar as teclas.",
+   "fonte": "Microsoft Suporte, Atalhos de teclado no Windows"
+  },
+  {
+   "id": "i01-q11",
+   "sub": "renomear (F2) e teclas de função",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No Explorador de Arquivos do Windows 11, em sua configuração padrão, um usuário seleciona o arquivo planta.pdf e quer trocar o nome dele sem usar o mouse. Ele deve pressionar a tecla",
+   "alternativas": [
+    "F3",
+    "F4",
+    "F2",
+    "F5",
+    "F6"
+   ],
+   "correta": 2,
+   "explicacao": "F2 coloca o nome do item selecionado em modo de edição, para renomear. As outras teclas de função vizinhas têm funções diferentes no Explorador, e é nessa troca que a banca aposta: F3 vai para a pesquisa de arquivos e pastas; F4 abre a lista da barra de endereços; F5 atualiza o conteúdo da janela; F6 percorre os elementos da janela (painel de navegação, lista de arquivos, barra de endereços). Para não errar: \"F2 = 2º nome\", ou seja, dar um novo nome ao arquivo. Depois de digitar o nome, Enter confirma e Esc cancela. Cuidado ao renomear com extensões visíveis: trocar \".pdf\" por outra extensão não converte o arquivo.",
+   "fonte": "Microsoft Suporte, Atalhos de teclado no Windows"
+  },
+  {
+   "id": "i01-q12",
+   "sub": "histórico da área de transferência (Win+V)",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "No Windows 11, um usuário ativa o histórico da área de transferência, copia três trechos de texto, abre o Win+V e fixa um deles. Em seguida, reinicia o computador. Ao abrir o Win+V novamente, ele encontrará",
+   "alternativas": [
+    "os três trechos, pois o histórico é permanente.",
+    "nenhum trecho, pois a reinicialização apaga tudo.",
+    "só o último trecho copiado antes de reiniciar.",
+    "só os dois trechos que não foram fixados.",
+    "apenas o trecho que foi fixado no histórico."
+   ],
+   "correta": 4,
+   "explicacao": "O histórico da área de transferência (Win+V) precisa ser ativado em Configurações > Sistema > Área de transferência. Ele guarda até 25 itens recentes (texto, HTML e imagens de até 4 MB). Ao reiniciar o computador, o histórico é limpo, exceto os itens fixados, que permanecem. Por isso só o trecho fixado aparece. Distratores: \"permanente\" ignora a limpeza na reinicialização; \"nenhum\" ignora o efeito de fixar; \"só o último\" confunde o histórico com a área de transferência simples (sem histórico, o Ctrl+V cola apenas o último item); \"os não fixados\" inverte a regra. Com a sincronização ativada, os itens podem ainda ser usados em outros dispositivos com a mesma conta.",
+   "fonte": "Microsoft Suporte, Histórico da área de transferência no Windows"
+  },
+  {
+   "id": "i01-q13",
+   "sub": "captura de tela",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No Windows 11, em sua configuração padrão, um engenheiro quer capturar a tela inteira de uma vez, sem escolher região, gerando direto um arquivo de imagem na pasta Imagens > Capturas de Tela. Ele deve pressionar",
+   "alternativas": [
+    "Win + Shift + S",
+    "Win + PrtScn",
+    "PrtScn, apenas",
+    "Win + V",
+    "Ctrl + Shift + Esc"
+   ],
+   "correta": 1,
+   "explicacao": "Win+PrtScn captura a tela inteira na hora e salva o arquivo de imagem na pasta Capturas de Tela (dentro de Imagens); a tela escurece por um instante para confirmar. Distratores: Win+Shift+S abre a barra da Ferramenta de Captura para escolher região ou modo e copia o recorte para a área de transferência (mesmo que a ferramenta também o salve, exige escolher a região); PrtScn sozinho, no Windows 11 atual, também abre o recorte de tela para seleção (se essa opção for desligada em Configurações > Acessibilidade > Teclado, ele apenas copia a tela inteira para a área de transferência, sem gerar arquivo); Win+V abre o histórico da área de transferência; Ctrl+Shift+Esc abre o Gerenciador de Tarefas. Para recortes elaborados, com atraso ou anotações, o aplicativo nativo é a Ferramenta de Captura.",
+   "fonte": "Microsoft Suporte, Atalhos de teclado no Windows"
+  },
+  {
+   "id": "i01-q14",
+   "sub": "áreas de trabalho virtuais e Snap",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No Windows 11, em sua configuração padrão, um engenheiro quer separar as janelas de uma obra das de outra criando, diretamente pelo teclado, uma nova área de trabalho virtual. O atalho que faz isso é",
+   "alternativas": [
+    "Win + D",
+    "Win + Z",
+    "Win + Ctrl + F4",
+    "Win + Ctrl + D",
+    "Ctrl + Shift + N"
+   ],
+   "correta": 3,
+   "explicacao": "Win+Ctrl+D cria e abre uma nova área de trabalho virtual. Para trocar entre elas, use Win+Ctrl+seta para a esquerda ou para a direita; Win+Tab abre a Visão de Tarefas, onde as áreas aparecem e também se pode criar uma clicando no botão correspondente. Distratores: Win+D apenas mostra ou oculta a área de trabalho atual (minimiza e restaura as janelas); Win+Z abre os Snap Layouts, que dividem a tela entre janelas, mas não criam nova área; Win+Ctrl+F4 faz o contrário do pedido, fechando a área virtual em uso; Ctrl+Shift+N cria uma nova pasta no Explorador de Arquivos. A troca entre D com e sem Ctrl é a pegadinha mais provável.",
+   "fonte": "Microsoft Suporte, Atalhos de teclado no Windows"
+  },
+  {
+   "id": "i01-q15",
+   "sub": "menu de contexto do Windows 11",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "No Explorador de Arquivos do Windows 11, o menu do botão direito é reduzido e esconde opções que existiam no Windows 10. Com um arquivo selecionado, a combinação de teclas que abre diretamente o menu de contexto completo é",
+   "alternativas": [
+    "Shift + F10",
+    "Alt + Enter",
+    "Win + X",
+    "Ctrl + F10",
+    "Shift + F2"
+   ],
+   "correta": 0,
+   "explicacao": "No Windows 11, o clique direito mostra um menu compacto, com ícones de recortar, copiar, renomear, compartilhar e excluir no topo. As opções antigas, como as adicionadas por outros programas, ficam em \"Mostrar mais opções\", no fim do menu. Pelo teclado, Shift+F10 abre direto esse menu completo; Shift+clique direito faz o mesmo com o mouse. Distratores: Alt+Enter abre as Propriedades do item; Win+X abre o menu Link Rápido do botão Iniciar (Gerenciador de Dispositivos, Terminal etc.), que não é o menu do arquivo; Ctrl+F10 e Shift+F2 não abrem o menu de contexto do arquivo no Explorador; são iscas montadas com a tecla F10 e com o F2 de renomear.",
+   "fonte": "Microsoft Suporte, Finding items in the File Explorer context menu; Atalhos de teclado no Windows"
+  },
+  {
+   "id": "i01-q16",
+   "sub": "atalhos essenciais e Gerenciador de Tarefas",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No Windows 11, em sua configuração padrão, assinale a alternativa que associa corretamente o atalho de teclado à sua função.",
+   "alternativas": [
+    "Win + D: bloqueia a tela e a sessão do usuário atual",
+    "Win + L: abre o aplicativo Configurações do sistema",
+    "Ctrl + Shift + Esc: abre o Gerenciador de Tarefas",
+    "Win + I: abre a janela Executar para digitar comandos",
+    "Win + E: minimiza as janelas e mostra a área de trabalho"
+   ],
+   "correta": 2,
+   "explicacao": "Ctrl+Shift+Esc abre direto o Gerenciador de Tarefas, onde se vê o uso de CPU e memória e se encerra um aplicativo travado (Finalizar tarefa). Os distratores embaralham as funções de outros atalhos com a tecla Windows: Win+L (de \"lock\") é que bloqueia a sessão; Win+I abre as Configurações; Win+R abre a janela Executar; Win+D mostra ou oculta a área de trabalho; Win+E (de \"explorer\") abre o Explorador de Arquivos. Esse molde de \"associação correta\" exige saber a função exata de cada tecla, porque todas as funções citadas existem, só que ligadas ao atalho errado. Mnemônicos: L = lock, I = interface de configurações, R = run, D = desktop, E = explorer.",
+   "fonte": "Microsoft Suporte, Atalhos de teclado no Windows"
+  },
+  {
+   "id": "i01-q17",
+   "sub": "Configurações rápidas, notificações e Widgets",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No Windows 11, em sua configuração padrão, um usuário quer ligar o Bluetooth e ajustar o volume pelo painel de Configurações rápidas, junto ao relógio da barra de tarefas, sem abrir o aplicativo Configurações. O atalho que abre esse painel é",
+   "alternativas": [
+    "Win + N",
+    "Win + W",
+    "Win + I",
+    "Win + A",
+    "Win + X"
+   ],
+   "correta": 3,
+   "explicacao": "Win+A abre as Configurações rápidas (a antiga Central de Ações), com botões de Wi-Fi, Bluetooth, modo avião, economia de energia e controles de volume e brilho. No Windows 11, esse painel foi separado das notificações. Distratores: Win+N abre a central de notificações com o calendário; Win+W abre os Widgets (clima, notícias, agenda); Win+I abre o aplicativo Configurações completo, que o enunciado quis evitar; Win+X abre o menu Link Rápido do botão Iniciar. A banca pode explorar justamente essa divisão do Windows 11: o que no Windows 10 era um painel único (Central de Ações) agora são dois, um para ajustes rápidos e outro para notificações.",
+   "fonte": "Microsoft Suporte, Atalhos de teclado no Windows"
+  },
+  {
+   "id": "i01-q18",
+   "sub": "associação de arquivos e extensões",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "No Windows 11, os arquivos .pdf de um engenheiro abrem no Microsoft Edge, mas ele quer que todos passem a abrir sempre em outro leitor de PDF já instalado. Uma forma correta de fazer isso é",
+   "alternativas": [
+    "renomear os arquivos trocando a extensão .pdf pela extensão .docx.",
+    "definir o leitor em Configurações > Aplicativos > Aplicativos padrão.",
+    "ativar Mostrar > Extensões de nomes de arquivos no Explorador de Arquivos.",
+    "alterar o tipo de conta em Painel de Controle > Contas de Usuário.",
+    "desafixar o Microsoft Edge da barra de tarefas centralizada."
+   ],
+   "correta": 1,
+   "explicacao": "Cada extensão (.pdf, .docx, .xlsx, .pptx) é associada a um programa padrão, que abre o arquivo no duplo clique. Para trocar essa associação, use Configurações > Aplicativos > Aplicativos padrão, escolhendo o programa para o tipo .pdf, ou clique com o botão direito no arquivo > Abrir com > Escolher outro aplicativo, marcando a opção de usar sempre. Distratores: renomear para .docx não converte o conteúdo e só faz o Word tentar abrir um arquivo que não é de texto; exibir as extensões apenas mostra o final do nome, sem mudar o programa; o tipo de conta de usuário trata de permissões, não de programas padrão; desafixar o Edge da barra de tarefas só tira o ícone, e ele continua como programa padrão."
+  },
+  {
+   "id": "i01-q19",
+   "sub": "aplicativos nativos: Ferramenta de Captura",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "No Windows 11, um engenheiro precisa registrar em imagem um menu que só aparece depois de um clique. Quer um aplicativo nativo que espere alguns segundos antes de capturar e permita anotar sobre a imagem. Ele deve usar",
+   "alternativas": [
+    "o Mapa de Caracteres.",
+    "a Assistência Rápida.",
+    "a Ferramenta de Captura.",
+    "o Bloco de Notas.",
+    "o Gerenciador de Tarefas."
+   ],
+   "correta": 2,
+   "explicacao": "A Ferramenta de Captura é o aplicativo nativo de captura de tela do Windows 11. Ela recorta um retângulo, uma forma livre, uma janela ou a tela inteira, tem a opção de atraso (alguns segundos antes de capturar, tempo para abrir o menu) e permite fazer anotações com caneta e marca-texto. Também é aberta pelo atalho Win+Shift+S. Distratores, todos aplicativos reais do Windows: o Mapa de Caracteres insere símbolos que não estão no teclado; a Assistência Rápida permite que outra pessoa ajude a distância, vendo ou controlando a tela; o Bloco de Notas edita texto simples, sem imagens; o Gerenciador de Tarefas mostra e encerra programas em execução. O molde da banca é este: descreve a tarefa e mistura acessórios verdadeiros nas alternativas.",
+   "fonte": "Microsoft Suporte, Usar a Ferramenta de Captura para capturar telas"
+  },
+  {
+   "id": "i01-q20",
+   "sub": "aplicativos nativos: acesso remoto",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Um engenheiro quer, de casa, usar o computador do escritório (Windows 11 Pro, com o acesso remoto já habilitado) como se estivesse sentado diante dele, sem que ninguém precise estar lá para aceitar a conexão. O recurso nativo indicado é",
+   "alternativas": [
+    "a Assistência Rápida.",
+    "a Conexão de Área de Trabalho Remota.",
+    "a Ferramenta de Captura.",
+    "o Mapa de Caracteres.",
+    "o Explorador de Arquivos."
+   ],
+   "correta": 1,
+   "explicacao": "A Conexão de Área de Trabalho Remota permite entrar, pela rede, em outro computador e usá-lo com a própria conta, como se estivesse diante dele. O computador remoto precisa ter edição Pro (ou superior) e o recurso habilitado em Configurações > Sistema > Área de Trabalho Remota; ninguém precisa estar lá. O distrator mais forte é a Assistência Rápida: ela também dá acesso a distância, mas foi feita para suporte, e a pessoa do outro lado precisa informar um código e permitir o compartilhamento da tela, o que o enunciado exclui. Os outros são aplicativos reais sem essa função: a Ferramenta de Captura tira imagens da tela; o Mapa de Caracteres insere símbolos; o Explorador de Arquivos gerencia arquivos e pastas.",
+   "fonte": "Microsoft Suporte, Como usar a Área de Trabalho Remota; Assistência Rápida"
+  },
+  {
+   "id": "i01-q21",
+   "sub": "ordenação por nome no Explorador",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma pasta do Windows 11, em sua configuração padrão, contém planta3.pdf, planta10.pdf, planta1.pdf, planta25.pdf e planta2.pdf. No Explorador, o usuário classifica os arquivos por Nome, em ordem crescente. O arquivo que aparece em quarto lugar é",
+   "alternativas": [
+    "planta2.pdf",
+    "planta25.pdf",
+    "planta3.pdf",
+    "planta10.pdf",
+    "planta1.pdf"
+   ],
+   "correta": 3,
+   "explicacao": "O Explorador do Windows usa ordem natural: quando o nome tem números, compara o valor do número, e não caractere por caractere. Passo a passo: 1) valores: 3, 10, 1, 25 e 2; 2) em ordem crescente: 1, 2, 3, 10, 25; 3) o quarto é planta10.pdf. Distratores: planta25.pdf é o quarto de quem ordena caractere por caractere, como num dicionário (planta1, planta10, planta2, planta25, planta3); planta2.pdf é o quarto em ordem decrescente (25, 10, 3, 2, 1); planta3.pdf é o terceiro, de quem errou a contagem; planta1.pdf é o primeiro. Lembre: no Explorador, planta2 vem antes de planta10."
+  }
+ ]
+}

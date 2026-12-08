@@ -1,0 +1,733 @@
+{
+ "id": "ce05",
+ "materia": "ce",
+ "titulo": "Segurança do trabalho e NR-18",
+ "resumo": [
+  "<b>Escada fixa de uso coletivo</b> (NR-18, item 18.8.6.1): largura mínima de <b>0,80 m</b>, altura entre degraus de no máximo <b>0,20 m</b> e patamar intermediário, no máximo, a cada <b>2,90 m de altura</b>, com a mesma largura da escada. O patamar é o número mais cobrado do tópico.",
+  "<b>Desnível maior que 0,40 m</b> entre pisos exige escada ou rampa (18.8.1). <b>Rampa</b>: ângulo inferior a 15° (18.8.2); com inclinação acima de <b>6°</b>, peças transversais a cada <b>0,40 m</b>, no máximo (18.8.7.2). Rampa e passarela têm largura mínima de 0,80 m (18.8.7.1).",
+  "<b>Escadas portáteis</b>: a de mão tem no máximo <b>7 m</b> e passa <b>1 m</b> do piso superior (18.8.6.13); a dupla tem no máximo 6 m fechada (18.8.6.16); a <b>extensível</b> é fixada em estrutura resistente e estável e tem a base afastada entre <b>1/5 e 1/3</b> da altura (18.8.6.18).",
+  "<b>Andaime</b>: torre não estaiada nem fixada à estrutura sobe, no máximo, <b>4 vezes a menor dimensão da base</b> (18.12.3). <b>Guarda-corpo</b> (18.9.4.2): travessão superior a <b>1,20 m</b>, intermediário a <b>0,70 m</b> e rodapé de no mínimo <b>0,15 m</b>. A proteção de periferia começa nos serviços de concretagem da primeira laje (18.9.4).",
+  "<b>Grua</b> (18.10.1.34): vento acima de <b>42 km/h</b> só com análise de risco específica e permissão de trabalho; acima de <b>72 km/h</b> a operação é proibida em qualquer condição. Grua de pequeno porte e guincho de coluna: comando de no máximo <b>24 V</b> e carga de até <b>500 kg</b> (18.10.1.42 a 18.10.1.45).",
+  "<b>Elevador de passageiros</b>: obrigatório em construção com altura igual ou superior a <b>24 m</b> (18.11.21) e instalado, no máximo, a partir de <b>15 m</b> de deslocamento vertical (18.11.21.1). <b>Cabo de aço</b> (Anexo II): carga de ruptura de no mínimo <b>5 vezes</b> a carga de trabalho e fios com no mínimo <b>160 kgf/mm²</b>.",
+  "<b>Acidente fatal</b> (18.16.23): comunicar de imediato e por escrito ao órgão regional de segurança e saúde no trabalho, isolar o local e aguardar a liberação, concedida em até <b>72 horas</b> do protocolo da comunicação. A CAT vai à Previdência até o primeiro dia útil seguinte ao acidente (Lei 8.213/1991, art. 22).",
+  "<b>PGR</b> substituiu o PCMAT (NR-18, 18.4): obrigatório no canteiro e elaborado por profissional legalmente habilitado em segurança do trabalho. Ordem das medidas (NR-1, 1.4.1): eliminar o risco, proteção coletiva, medidas administrativas e, por último, <b>EPI</b>, que é gratuito e precisa de CA (NR-6, 6.4.1 e 6.5.1).",
+  "<b>NR-35</b>: vale para atividade com diferença de nível acima de <b>2,0 m</b> e risco de queda (35.2.1); treinamento inicial de 8 horas e periódico a cada 2 anos (35.4.2.1 e 35.4.2.2). <b>Adicionais</b>: insalubridade de 10%, 20% ou 40% do salário mínimo (NR-15, 15.2); periculosidade de 30% do salário (NR-16, 16.2).",
+  "<b>Perigo</b> é a fonte capaz de causar lesão; <b>risco</b> combina a probabilidade com a severidade da lesão (NR-1, glossário). <b>Mapa de riscos</b>: verde para físicos, vermelho para químicos, marrom para biológicos, amarelo para ergonômicos e azul para acidentes. <b>Incêndio</b>: classe A sólidos, B líquidos inflamáveis, C equipamentos elétricos energizados."
+ ],
+ "normas": [
+  "NR-18 – Segurança e Saúde no Trabalho na Indústria da Construção (redação da Portaria SEPRT 3.733/2020; texto consolidado de 2026)",
+  "NR-1 – Disposições Gerais e Gerenciamento de Riscos Ocupacionais (GRO e PGR)",
+  "NR-6 – Equipamento de Proteção Individual (EPI)",
+  "NR-35 – Trabalho em Altura",
+  "NR-4 (SESMT), NR-5 (CIPA), NR-7 (PCMSO), NR-9 (agentes físicos, químicos e biológicos) e NR-33 (espaços confinados)",
+  "NR-15 (insalubridade) e NR-16 (periculosidade)",
+  "Lei 8.213/1991, arts. 19 a 22 (acidente do trabalho e CAT)",
+  "Portaria SSST 25/1994 (cores do mapa de riscos)"
+ ],
+ "licoes": [
+  {
+   "id": "ce05-l1",
+   "titulo": "Escadas e rampas: os números que mais caem",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "O número que caiu duas vezes",
+     "html": "<p>A VUNESP já fez <b>duas vezes</b> a mesma pergunta: na escada de uso coletivo do canteiro, de quanto em quanto de altura precisa haver um patamar?</p><p>NR-18, item 18.8.6.1: patamar intermediário, no máximo, a cada <b>2,90 m de altura</b>.</p><svg viewBox=\"0 0 320 170\"><polyline points=\"15,150 40,150 40,135 65,135 65,120 90,120 90,105 115,105 115,90 190,90 190,75 215,75 215,60 240,60 240,45 265,45 265,30 305,30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"40\" y1=\"150\" x2=\"180\" y2=\"150\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><line x1=\"165\" y1=\"150\" x2=\"165\" y2=\"90\" stroke=\"currentColor\"/><line x1=\"159\" y1=\"150\" x2=\"171\" y2=\"150\" stroke=\"currentColor\"/><line x1=\"159\" y1=\"91\" x2=\"171\" y2=\"91\" stroke=\"currentColor\"/><text x=\"173\" y=\"126\" font-size=\"13\" fill=\"currentColor\">máx. 2,90 m</text><text x=\"152\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">patamar</text><text x=\"45\" y=\"165\" font-size=\"11\" fill=\"currentColor\">piso inferior</text></svg><p>É altura vertical, não comprimento da escada. O patamar tem a mesma largura da escada.</p>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Escada coletiva: três medidas",
+     "html": "<p>Escada fixa de uso coletivo é a que todo mundo usa para mudar de pavimento na obra. Três números (NR-18, 18.8.6.1):</p><table><thead><tr><th>Medida</th><th>Valor</th><th>Sentido</th></tr></thead><tbody><tr><td>Largura</td><td><b>0,80 m</b></td><td>mínima</td></tr><tr><td>Altura entre degraus</td><td><b>0,20 m</b></td><td>máxima</td></tr><tr><td>Patamar</td><td>a cada <b>2,90 m</b></td><td>máximo</td></tr></tbody></table><p>Além disso: piso antiderrapante, guarda-corpo e fixação firme nas extremidades.</p><div class=\"callout\">Mnemônico: <b>8 – 2 – 29</b>.</div>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Segundo a NR-18, a escada fixa de uso coletivo deve ter patamar intermediário, no máximo, a cada",
+     "alternativas": [
+      "2,10 m de altura.",
+      "2,50 m de altura.",
+      "2,90 m de altura.",
+      "3,20 m de altura."
+     ],
+     "correta": 2,
+     "explicacao": "Item 18.8.6.1 da NR-18: patamar intermediário, no máximo, a cada 2,90 m de altura, com a mesma largura da escada e comprimento mínimo igual a essa largura. Os outros valores são vizinhos plausíveis, colocados para quem lembra só que é \"dois e pouco\"."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Rampa: travessas a cada 0,40 m",
+     "html": "<p>Outra âncora da banca. Regras da NR-18:</p><ul><li>Desnível entre pisos <b>maior que 0,40 m</b>: escada ou rampa obrigatória (18.8.1).</li><li>Rampa com ângulo <b>inferior a 15°</b> (18.8.2).</li><li>Inclinação <b>acima de 6°</b>: peças transversais a cada <b>0,40 m</b>, no máximo, para apoiar os pés (18.8.7.2).</li><li>Largura mínima de rampa e passarela: <b>0,80 m</b> (18.8.7.1).</li></ul><svg viewBox=\"0 0 320 130\"><line x1=\"20\" y1=\"105\" x2=\"300\" y2=\"105\" stroke=\"currentColor\"/><line x1=\"30\" y1=\"105\" x2=\"290\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"290\" y1=\"45\" x2=\"290\" y2=\"105\" stroke=\"currentColor\"/><line x1=\"88\" y1=\"91\" x2=\"86\" y2=\"84\" stroke=\"currentColor\" stroke-width=\"4\"/><line x1=\"127\" y1=\"82\" x2=\"125\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"4\"/><line x1=\"166\" y1=\"73\" x2=\"164\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"4\"/><line x1=\"205\" y1=\"64\" x2=\"203\" y2=\"57\" stroke=\"currentColor\" stroke-width=\"4\"/><line x1=\"244\" y1=\"55\" x2=\"242\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"4\"/><line x1=\"123\" y1=\"64\" x2=\"162\" y2=\"55\" stroke=\"currentColor\"/><line x1=\"123\" y1=\"59\" x2=\"123\" y2=\"69\" stroke=\"currentColor\"/><line x1=\"162\" y1=\"50\" x2=\"162\" y2=\"60\" stroke=\"currentColor\"/><text x=\"88\" y=\"46\" font-size=\"13\" fill=\"currentColor\">máx. 0,40 m</text><text x=\"212\" y=\"36\" font-size=\"11\" fill=\"currentColor\">travessas</text><text x=\"160\" y=\"123\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">inclinação acima de 6°</text></svg>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Numa rampa provisória com inclinação superior a 6°, a NR-18 exige peças transversais para apoio dos pés espaçadas em, no máximo,",
+     "alternativas": [
+      "0,20 m.",
+      "0,30 m.",
+      "0,40 m.",
+      "0,80 m."
+     ],
+     "correta": 2,
+     "explicacao": "Item 18.8.7.2: peças transversais espaçadas em, no máximo, 0,40 m. Os distratores são valores vizinhos da mesma norma: 0,20 m é a altura máxima entre degraus da escada coletiva, 0,30 m é o limite do espaçamento de degraus da escada portátil e 0,80 m é a largura mínima da rampa."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Escadas portáteis",
+     "html": "<p>A banca já cobrou a <b>extensível</b>. Compare os três tipos (NR-18, 18.8.6.13 a 18.8.6.18):</p><table><thead><tr><th>Tipo</th><th>Regra-chave</th></tr></thead><tbody><tr><td>De mão</td><td>máximo <b>7 m</b>; passa <b>1 m</b> do piso superior</td></tr><tr><td>Dupla (cavalete)</td><td>máximo <b>6 m</b> fechada; proibida para mudar de nível</td></tr><tr><td>Extensível</td><td><b>fixada em estrutura resistente e estável</b>; base entre <b>1/5 e 1/3</b> da altura; passa 1 m do nível superior</td></tr></tbody></table><p>A fixação é em pelo menos um ponto, de preferência no nível superior.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Onde apoiar o pé da escada extensível",
+     "enunciado": "Uma escada extensível vai apoiar num ponto a 6 m de altura. Pela NR-18, a que distância da parede deve ficar a base?",
+     "passos": [
+      "Regra do item 18.8.6.18: a base fica a uma distância entre <b>1/5</b> e <b>1/3</b> da altura. Por quê: nem em pé demais, nem deitada demais.",
+      "Limite menor: 6 ÷ 5 = <b>1,2 m</b>. Mais perto que isso, a escada fica quase vertical e pode tombar para trás.",
+      "Limite maior: 6 ÷ 3 = <b>2,0 m</b>. Mais longe que isso, a base tende a escorregar."
+     ],
+     "resposta": "A base deve ficar entre <b>1,2 m e 2,0 m</b> da parede. Checagem: 1,2 × 5 = 6 e 2,0 × 3 = 6."
+    },
+    {
+     "t": "dica",
+     "titulo": "Como a VUNESP cobra",
+     "html": "<ul><li><b>Molde</b>: \"Segundo a NR-18, ... deve ser, no máximo, de\". Um número por questão, sem conta.</li><li><b>Mínimo × máximo</b>: largura de 0,80 m é mínima; degrau de 0,20 m e patamar a cada 2,90 m são máximos.</li><li><b>Valores vizinhos</b>: 0,20 m, 0,40 m e 0,80 m aparecem juntos nas alternativas e respondem perguntas diferentes.</li><li><b>0,40 m</b> serve para o desnível que exige escada ou rampa e para as travessas da rampa.</li></ul><div class=\"callout\">A NR-18 é nomeada no enunciado. Leu \"NR-18\" e \"escada\", pense em 2,90 m.</div>"
+    }
+   ]
+  },
+  {
+   "id": "ce05-l2",
+   "titulo": "Andaimes, guarda-corpo, gruas e elevadores",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Até onde a torre sobe sem amarrar?",
+     "html": "<p>Caso de obra: torre de andaime com base de 1,5 m × 2,0 m, sem estaio (cabo de amarração) e sem fixação no prédio. Até que altura pode ir?</p><div class=\"formula\">altura máxima = 4 × menor dimensão da base</div><svg viewBox=\"0 0 320 185\"><line x1=\"60\" y1=\"150\" x2=\"260\" y2=\"150\" stroke=\"currentColor\"/><rect x=\"130\" y=\"22\" width=\"40\" height=\"128\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"130\" y1=\"54\" x2=\"170\" y2=\"54\" stroke=\"currentColor\"/><line x1=\"130\" y1=\"86\" x2=\"170\" y2=\"86\" stroke=\"currentColor\"/><line x1=\"130\" y1=\"118\" x2=\"170\" y2=\"118\" stroke=\"currentColor\"/><line x1=\"130\" y1=\"22\" x2=\"170\" y2=\"54\" stroke=\"currentColor\"/><line x1=\"170\" y1=\"54\" x2=\"130\" y2=\"86\" stroke=\"currentColor\"/><line x1=\"130\" y1=\"86\" x2=\"170\" y2=\"118\" stroke=\"currentColor\"/><line x1=\"170\" y1=\"118\" x2=\"130\" y2=\"150\" stroke=\"currentColor\"/><line x1=\"190\" y1=\"22\" x2=\"190\" y2=\"150\" stroke=\"currentColor\"/><line x1=\"184\" y1=\"22\" x2=\"196\" y2=\"22\" stroke=\"currentColor\"/><line x1=\"184\" y1=\"150\" x2=\"196\" y2=\"150\" stroke=\"currentColor\"/><text x=\"198\" y=\"90\" font-size=\"13\" fill=\"currentColor\">h máx. = 4 × b</text><line x1=\"130\" y1=\"162\" x2=\"170\" y2=\"162\" stroke=\"currentColor\"/><line x1=\"130\" y1=\"157\" x2=\"130\" y2=\"167\" stroke=\"currentColor\"/><line x1=\"170\" y1=\"157\" x2=\"170\" y2=\"167\" stroke=\"currentColor\"/><text x=\"150\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">b = menor lado da base</text></svg><p>NR-18, item 18.12.3. Aqui: 4 × 1,5 = <b>6,0 m</b>. Passou disso, tem de estaiar ou fixar na estrutura.</p>"
+    },
+    {
+     "t": "exemplo",
+     "titulo": "Torre com base de 1,2 m × 2,5 m",
+     "enunciado": "Uma torre de andaime não estaiada e não fixada à estrutura tem base de 1,2 m × 2,5 m. Qual a altura máxima pela NR-18?",
+     "passos": [
+      "Ache a <b>menor</b> dimensão da base: entre 1,2 m e 2,5 m, é 1,2 m. Por quê: a torre tomba primeiro para o lado estreito.",
+      "Multiplique por 4 (item 18.12.3): 4 × 1,2 = <b>4,8 m</b>.",
+      "Armadilha: usar o lado maior dá 4 × 2,5 = 10 m. Esse valor errado costuma estar entre as alternativas."
+     ],
+     "resposta": "Altura máxima de <b>4,8 m</b>. Acima disso, a torre precisa ser estaiada ou fixada à estrutura."
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Uma torre de andaime não estaiada tem base de 1,0 m × 3,0 m. Segundo a NR-18, sua altura não pode exceder",
+     "alternativas": [
+      "3,0 m.",
+      "4,0 m.",
+      "8,0 m.",
+      "12,0 m."
+     ],
+     "correta": 1,
+     "explicacao": "Item 18.12.3: a altura não pode exceder 4 vezes a menor dimensão da base. Menor lado = 1,0 m, então 4 × 1,0 = 4,0 m. Quem usa o lado maior chega a 12,0 m; quem soma os lados e dobra chega a 8,0 m; 3,0 m é apenas o lado maior."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Guarda-corpo: 1,20 – 0,70 – 0,15",
+     "html": "<p>A proteção na periferia da edificação é obrigatória desde os serviços de concretagem da <b>primeira laje</b> (NR-18, 18.9.4). No sistema de guarda-corpo e rodapé (18.9.4.2):</p><svg viewBox=\"0 0 320 150\"><line x1=\"15\" y1=\"130\" x2=\"300\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"35\" y1=\"130\" x2=\"35\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"150\" y1=\"130\" x2=\"150\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"35\" y1=\"34\" x2=\"150\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"4\"/><line x1=\"35\" y1=\"74\" x2=\"150\" y2=\"74\" stroke=\"currentColor\" stroke-width=\"3\"/><rect x=\"35\" y=\"118\" width=\"115\" height=\"12\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><text x=\"160\" y=\"38\" font-size=\"13\" fill=\"currentColor\">1,20 m superior</text><text x=\"160\" y=\"78\" font-size=\"13\" fill=\"currentColor\">0,70 m intermediário</text><text x=\"160\" y=\"126\" font-size=\"13\" fill=\"currentColor\">0,15 m rodapé</text></svg><ul><li>travessão superior a <b>1,20 m</b>;</li><li>travessão intermediário a <b>0,70 m</b>;</li><li>rodapé com no mínimo <b>0,15 m</b>;</li><li>vãos fechados com tela.</li></ul>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "Grua e vento: 42 e 72",
+     "html": "<svg viewBox=\"0 0 320 86\"><rect x=\"10\" y=\"12\" width=\"110\" height=\"34\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"120\" y=\"12\" width=\"100\" height=\"34\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"220\" y=\"12\" width=\"90\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"65\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">opera</text><text x=\"170\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">só com AR e PT</text><text x=\"265\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">proibido</text><text x=\"120\" y=\"63\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">42 km/h</text><text x=\"220\" y=\"63\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">72 km/h</text><text x=\"160\" y=\"81\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">velocidade do vento</text></svg><p>NR-18, itens 18.10.1.33 e 18.10.1.34:</p><ul><li>Alarme sonoro automático para vento acima de <b>42 km/h</b>.</li><li>De 42 a 72 km/h: só com análise de risco específica (AR) e permissão de trabalho (PT).</li><li>Acima de <b>72 km/h</b>: proibido operar, sem exceção.</li></ul><p>Grua de pequeno porte e guincho de coluna: comando de no máximo <b>24 V</b> e carga de até <b>500 kg</b>.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Segundo a NR-18, sob nenhuma condição é permitida a operação com gruas quando houver ventos com velocidade superior a",
+     "alternativas": [
+      "24 km/h.",
+      "42 km/h.",
+      "60 km/h.",
+      "72 km/h."
+     ],
+     "correta": 3,
+     "explicacao": "Item 18.10.1.34: acima de 72 km/h a operação é proibida em qualquer condição. Os 42 km/h são o limite do alarme e a partir do qual o trabalho exige análise de risco específica e permissão de trabalho. O 24 é a tensão máxima, em volts, do comando da grua de pequeno porte e do guincho de coluna."
+    },
+    {
+     "t": "conceito",
+     "titulo": "Elevador e cabo de aço",
+     "html": "<p>Dois valores desta tabela já caíram: os <b>15 m</b> e os <b>160 kgf/mm²</b>.</p><table><thead><tr><th>Exigência da NR-18</th><th>Valor</th></tr></thead><tbody><tr><td>Transporte vertical motorizado de materiais</td><td>obra com <b>10 m</b> ou mais</td></tr><tr><td>Elevador de passageiros obrigatório</td><td>construção com <b>24 m</b> ou mais</td></tr><tr><td>Instalação do elevador de passageiros</td><td>no máximo a partir de <b>15 m</b> de deslocamento vertical</td></tr><tr><td>Cabo de aço: carga de ruptura</td><td>mínimo <b>5 vezes</b> a carga de trabalho</td></tr><tr><td>Cabo de aço: resistência dos fios</td><td>mínimo <b>160 kgf/mm²</b></td></tr></tbody></table><p>Itens 18.10.1.4, 18.11.21, 18.11.21.1 e Anexo II.</p>"
+    },
+    {
+     "t": "dica",
+     "titulo": "Pegadinhas: números gêmeos",
+     "html": "<ul><li><b>72</b> aparece duas vezes: 72 km/h na grua e 72 horas no acidente fatal (próxima aula).</li><li><b>42 × 72</b>: 42 km/h liga o alarme; 72 km/h proíbe.</li><li><b>15 × 24</b>: elevador de passageiros obrigatório com 24 m; instalado a partir de 15 m. E 24 também é a tensão do comando, em volts.</li><li>Torre: <b>menor</b> lado da base, nunca o maior.</li></ul><div class=\"callout\"><b>Versão da norma</b>: prova de 2021 cobrou calha de entulho a 45°. O texto vigente não traz esse ângulo: pede Plano de Demolição (18.7.1.1) e remoção de entulho por equipamentos ou <b>calhas fechadas</b> (18.16.16).</div>"
+    }
+   ]
+  },
+  {
+   "id": "ce05-l3",
+   "titulo": "Acidente fatal, PGR, NR-35 e o resto do edital",
+   "min": 5,
+   "telas": [
+    {
+     "t": "conceito",
+     "titulo": "Morreu um trabalhador na obra. E agora?",
+     "html": "<p>É cenário de questão real. A NR-18, item 18.16.23, manda:</p><ol><li><b>Comunicar</b> de imediato e por escrito ao órgão regional de segurança e saúde no trabalho.</li><li><b>Isolar</b> o local, mantendo suas características, até a liberação pela autoridade policial e por esse órgão.</li><li>Aguardar a <b>liberação</b>, concedida em até <b>72 horas</b> do protocolo da comunicação.</li></ol><svg viewBox=\"0 0 320 76\"><line x1=\"20\" y1=\"40\" x2=\"300\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"40\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"120\" cy=\"40\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"296\" cy=\"40\" r=\"5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"18\" y=\"24\" font-size=\"12\" fill=\"currentColor\">acidente</text><text x=\"120\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">comunicação</text><text x=\"302\" y=\"24\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">liberação</text><text x=\"120\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">imediata e por escrito</text><text x=\"245\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">até 72 horas</text></svg>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Em caso de acidente fatal, a NR-18 estabelece que a liberação do local pelo órgão regional competente será concedida em até",
+     "alternativas": [
+      "24 horas.",
+      "48 horas.",
+      "72 horas.",
+      "5 dias úteis."
+     ],
+     "correta": 2,
+     "explicacao": "Item 18.16.23: a liberação é concedida em até 72 horas, contadas do protocolo de recebimento da comunicação escrita. Não confunda com a CAT, que vai à Previdência Social até o primeiro dia útil seguinte ao acidente e, em caso de morte, de imediato à autoridade competente (Lei 8.213/1991, art. 22)."
+    },
+    {
+     "t": "conceito",
+     "titulo": "PGR no lugar do PCMAT",
+     "html": "<p>A NR-18 atual trocou o antigo PCMAT pelo <b>PGR</b>, Programa de Gerenciamento de Riscos (item 18.4).</p><table><thead><tr><th>Pergunta</th><th>Resposta</th></tr></thead><tbody><tr><td>Quem elabora?</td><td>profissional <b>legalmente habilitado</b> em segurança do trabalho</td></tr><tr><td>E na obra pequena?</td><td>até <b>7 m</b> de altura e até <b>10</b> trabalhadores: profissional <b>qualificado</b></td></tr><tr><td>Conteúdo mínimo?</td><td>inventário de riscos + plano de ação (NR-1, 1.5.7.1)</td></tr></tbody></table><div class=\"callout\">Alternativa que trata o PCMAT como programa atual está desatualizada.</div>"
+    },
+    {
+     "t": "conceito",
+     "titulo": "EPI é o último da fila",
+     "html": "<p>Ordem de prioridade das medidas de prevenção (NR-1, item 1.4.1), adotada pela NR-18 (18.16.1):</p><svg viewBox=\"0 0 320 130\"><rect x=\"20\" y=\"4\" width=\"280\" height=\"26\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"45\" y=\"35\" width=\"230\" height=\"26\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"70\" y=\"66\" width=\"180\" height=\"26\" fill=\"none\" stroke=\"currentColor\"/><rect x=\"95\" y=\"97\" width=\"130\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"160\" y=\"22\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">1. Eliminar o risco</text><text x=\"160\" y=\"53\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">2. Proteção coletiva (EPC)</text><text x=\"160\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3. Medidas administrativas</text><text x=\"160\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">4. EPI</text></svg><p><b>EPI</b> (NR-6): fornecido <b>gratuitamente</b>, com <b>CA</b>, o Certificado de Aprovação. A empresa treina e <b>exige o uso</b>; o trabalhador cuida da limpeza, guarda e conservação.</p>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "Pela ordem de prioridade da NR-1, o equipamento de proteção individual deve ser adotado",
+     "alternativas": [
+      "antes de qualquer outra medida.",
+      "no lugar da proteção coletiva, por ser mais barato.",
+      "depois da eliminação do risco, da proteção coletiva e das medidas administrativas.",
+      "apenas quando o trabalhador solicitar."
+     ],
+     "correta": 2,
+     "explicacao": "NR-1, item 1.4.1: primeiro eliminar o fator de risco; depois proteção coletiva; depois medidas administrativas ou de organização do trabalho; por último, proteção individual. EPI não substitui guarda-corpo nem depende de pedido do trabalhador: a empresa fornece de graça e exige o uso (NR-6, 6.5.1)."
+    },
+    {
+     "t": "conceito",
+     "titulo": "NR-35 e as outras NRs em uma linha",
+     "html": "<table><thead><tr><th>NR</th><th>Guarde</th></tr></thead><tbody><tr><td>NR-35</td><td>altura: diferença de nível acima de <b>2,0 m</b>; treino de <b>8 horas</b> a cada <b>2 anos</b>; análise de risco sempre; permissão de trabalho no serviço não rotineiro</td></tr><tr><td>NR-5</td><td>CIPA: mandato de 1 ano, uma reeleição</td></tr><tr><td>NR-4</td><td>SESMT: depende do grau de risco e do número de empregados</td></tr><tr><td>NR-7</td><td>PCMSO: exames admissional, periódico e demissional, entre outros</td></tr><tr><td>NR-15 e NR-16</td><td>insalubridade: 10%, 20% ou 40% do salário mínimo; periculosidade: 30% do salário</td></tr></tbody></table>"
+    },
+    {
+     "t": "quiz",
+     "pergunta": "A NR-35, de trabalho em altura, aplica-se a toda atividade com risco de queda e diferença de nível acima de",
+     "alternativas": [
+      "1,25 m.",
+      "1,50 m.",
+      "2,0 m.",
+      "2,90 m."
+     ],
+     "correta": 2,
+     "explicacao": "NR-35, item 35.2.1: diferença de nível acima de 2,0 m do nível inferior, com risco de queda. Os outros valores são da NR-18: 1,25 m é a profundidade de escavação que exige liberação do profissional habilitado (18.7.2.3); 1,50 m é a altura máxima da plataforma sobre cavaletes (18.12.11); 2,90 m é o patamar da escada coletiva."
+    },
+    {
+     "t": "dica",
+     "titulo": "O que decorar",
+     "html": "<table><thead><tr><th>Tema da NR-18</th><th>Número</th></tr></thead><tbody><tr><td>Patamar da escada coletiva</td><td>2,90 m</td></tr><tr><td>Travessas da rampa</td><td>0,40 m</td></tr><tr><td>Torre de andaime</td><td>4 × menor lado da base</td></tr><tr><td>Guarda-corpo</td><td>1,20 – 0,70 – 0,15 m</td></tr><tr><td>Grua e vento</td><td>42 e 72 km/h</td></tr><tr><td>Elevador de passageiros</td><td>24 m e 15 m</td></tr><tr><td>Cabo de aço</td><td>5 vezes e 160 kgf/mm²</td></tr><tr><td>Acidente fatal</td><td>72 horas</td></tr></tbody></table><div class=\"callout\">Neste tópico a banca só cobrou números da NR-18, um por questão. Comece por esta tabela; EPI, CIPA e as outras NRs vêm depois.</div>"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "ce05-f1",
+   "frente": "NR-18: de quanto em quanto de altura a escada fixa de uso coletivo precisa de patamar?",
+   "verso": "No máximo a cada <b>2,90 m de altura</b>, com a mesma largura da escada (item 18.8.6.1). Caiu duas vezes na VUNESP."
+  },
+  {
+   "id": "ce05-f2",
+   "frente": "Escada fixa de uso coletivo: largura mínima e altura máxima entre degraus?",
+   "verso": "Largura mínima de <b>0,80 m</b>; altura entre degraus de no máximo <b>0,20 m</b> (NR-18, 18.8.6.1)."
+  },
+  {
+   "id": "ce05-f3",
+   "frente": "A partir de que diferença de nível entre pisos a NR-18 exige escada ou rampa?",
+   "verso": "Diferença de nível <b>superior a 0,40 m</b> (item 18.8.1)."
+  },
+  {
+   "id": "ce05-f4",
+   "frente": "Rampa de obra: quando precisa de travessas e com que espaçamento?",
+   "verso": "Com inclinação <b>superior a 6°</b>: peças transversais a cada <b>0,40 m</b>, no máximo (NR-18, 18.8.7.2). O ângulo da rampa deve ser inferior a 15°."
+  },
+  {
+   "id": "ce05-f5",
+   "frente": "Escada de mão: comprimento máximo e quanto deve passar do piso superior?",
+   "verso": "No máximo <b>7 m</b> de extensão; ultrapassa o piso superior em pelo menos <b>1 m</b> (NR-18, 18.8.6.13). Montante único é proibido."
+  },
+  {
+   "id": "ce05-f6",
+   "frente": "Escada extensível: como é fixada e onde fica a base?",
+   "verso": "Fixada em <b>estrutura resistente e estável</b>, em pelo menos um ponto, de preferência no nível superior; base afastada entre <b>1/5 e 1/3</b> da altura (NR-18, 18.8.6.18)."
+  },
+  {
+   "id": "ce05-f7",
+   "frente": "Torre de andaime não estaiada nem fixada: altura máxima?",
+   "verso": "<b>4 vezes a menor dimensão da base</b> de apoio (NR-18, 18.12.3). Base de 1,5 m × 2,0 m: 4 × 1,5 = 6,0 m."
+  },
+  {
+   "id": "ce05-f8",
+   "frente": "Guarda-corpo da NR-18: alturas do travessão superior, do intermediário e do rodapé?",
+   "verso": "Superior a <b>1,20 m</b>; intermediário a <b>0,70 m</b>; rodapé com no mínimo <b>0,15 m</b> (item 18.9.4.2)."
+  },
+  {
+   "id": "ce05-f9",
+   "frente": "Grua: quais são os dois limites de vento da NR-18?",
+   "verso": "Acima de <b>42 km/h</b>: só com análise de risco específica e permissão de trabalho. Acima de <b>72 km/h</b>: operação proibida em qualquer condição (18.10.1.34)."
+  },
+  {
+   "id": "ce05-f10",
+   "frente": "Grua de pequeno porte e guincho de coluna: tensão máxima do comando e carga máxima?",
+   "verso": "Comando elétrico de no máximo <b>24 V</b>; capacidade de carga não superior a <b>500 kg</b> (NR-18, 18.10.1.42 a 18.10.1.45)."
+  },
+  {
+   "id": "ce05-f11",
+   "frente": "Elevador de passageiros na obra: quando é obrigatório e a partir de quando é instalado?",
+   "verso": "Obrigatório em construção com altura igual ou superior a <b>24 m</b>; instalado, no máximo, a partir de <b>15 m</b> de deslocamento vertical (NR-18, 18.11.21 e 18.11.21.1)."
+  },
+  {
+   "id": "ce05-f12",
+   "frente": "Cabo de aço na NR-18: carga de ruptura e resistência mínima dos fios?",
+   "verso": "Carga de ruptura de no mínimo <b>5 vezes</b> a carga máxima de trabalho; fios com resistência à tração de no mínimo <b>160 kgf/mm²</b> (Anexo II, item 3)."
+  },
+  {
+   "id": "ce05-f13",
+   "frente": "Acidente fatal na obra: em quanto tempo o órgão regional libera o local?",
+   "verso": "Em até <b>72 horas</b>, contadas do protocolo da comunicação escrita. Antes disso: comunicar de imediato e por escrito e isolar o local (NR-18, 18.16.23)."
+  },
+  {
+   "id": "ce05-f14",
+   "frente": "Remoção de entulho: o que a NR-18 vigente exige?",
+   "verso": "Remoção por equipamentos ou <b>calhas fechadas</b> (18.16.16) e, na demolição, Plano de Demolição sob responsabilidade de profissional legalmente habilitado (18.7.1.1). O ângulo de 45° cobrado em 2021 não está no texto atual."
+  },
+  {
+   "id": "ce05-f15",
+   "frente": "Quem elabora o PGR do canteiro de obras?",
+   "verso": "Profissional <b>legalmente habilitado</b> em segurança do trabalho. Em canteiro com até 7 m de altura e até 10 trabalhadores, pode ser profissional <b>qualificado</b> (NR-18, 18.4.2 e 18.4.2.1). O PGR substituiu o PCMAT."
+  },
+  {
+   "id": "ce05-f16",
+   "frente": "Qual a ordem de prioridade das medidas de prevenção na NR-1?",
+   "verso": "1) eliminar o fator de risco; 2) proteção coletiva; 3) medidas administrativas ou de organização do trabalho; 4) proteção individual, o EPI (NR-1, 1.4.1)."
+  },
+  {
+   "id": "ce05-f17",
+   "frente": "NR-35: o que é trabalho em altura e qual a carga horária do treinamento?",
+   "verso": "Atividade com diferença de nível acima de <b>2,0 m</b> e risco de queda (35.2.1). Treinamento inicial de no mínimo <b>8 horas</b>; periódico a cada <b>2 anos</b> (35.4.2.1 e 35.4.2.2)."
+  },
+  {
+   "id": "ce05-f18",
+   "frente": "Adicionais de insalubridade e de periculosidade: percentuais e base?",
+   "verso": "Insalubridade: <b>10%, 20% ou 40%</b> do salário mínimo, conforme o grau (NR-15, 15.2). Periculosidade: <b>30%</b> do salário, sem gratificações e prêmios (NR-16, 16.2). Não se acumulam."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "ce05-q1",
+   "sub": "escada de uso coletivo: patamar",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Segundo a NR-18, a escada fixa de uso coletivo do canteiro de obras deve ter patamar intermediário, com a mesma largura da escada, instalado a cada, no máximo,",
+   "alternativas": [
+    "2,00 m de altura.",
+    "2,50 m de altura.",
+    "2,90 m de altura.",
+    "3,20 m de altura.",
+    "3,60 m de altura."
+   ],
+   "correta": 2,
+   "explicacao": "O item 18.8.6.1 da NR-18 fixa, para escadas de uso coletivo, patamar intermediário no máximo a cada 2,90 m de altura, com a mesma largura da escada e comprimento no mínimo igual a essa largura. É o número do tópico que a VUNESP mais repetiu. Os distratores trocam o valor por números redondos (2,00 m, 2,50 m) ou por alturas típicas de pé-direito (3,20 m, 3,60 m): quem decorou só que o patamar existe, sem o número, acaba escolhendo um pé-direito comum. Guarde o trio da escada coletiva: largura mínima de 0,80 m, degrau de no máximo 0,20 m e patamar a cada 2,90 m.",
+   "fonte": "NR-18, item 18.8.6.1"
+  },
+  {
+   "id": "ce05-q2",
+   "sub": "escada de uso coletivo: dimensões",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Sobre a escada fixa de uso coletivo em canteiro de obras, segundo a NR-18, considere as afirmações.<br>I. A largura mínima é de 0,80 m.<br>II. A altura entre degraus deve ser uniforme e de, no máximo, 0,25 m.<br>III. O patamar intermediário deve ter a mesma largura da escada.<br>Está correto o que se afirma em",
+   "alternativas": [
+    "I, apenas.",
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "correta": 2,
+   "explicacao": "Pelo item 18.8.6.1 da NR-18, a escada de uso coletivo tem largura mínima de 0,80 m (afirmação I correta), altura uniforme entre degraus de no máximo 0,20 m (afirmação II errada, pois cita 0,25 m) e patamar intermediário a cada 2,90 m de altura, com a mesma largura da escada e comprimento mínimo igual a essa largura (afirmação III correta). O valor 0,25 m é uma armadilha real: é o limite inferior do espaçamento entre degraus das escadas portáteis (0,25 m a 0,30 m, item 18.8.6.7), número vizinho que o candidato confunde. Quem aceita a afirmação II por achar 0,25 m razoável marca as três; quem esquece que o patamar acompanha a largura da escada fica só com a afirmação I.",
+   "fonte": "NR-18, itens 18.8.6.1 e 18.8.6.7"
+  },
+  {
+   "id": "ce05-q3",
+   "sub": "desnível que exige escada ou rampa",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Segundo a NR-18, a circulação entre dois pisos do canteiro deve ser feita por escada ou rampa sempre que a diferença de nível entre eles for superior a",
+   "alternativas": [
+    "0,20 m.",
+    "0,40 m.",
+    "0,60 m.",
+    "1,00 m.",
+    "2,00 m."
+   ],
+   "correta": 1,
+   "explicacao": "O item 18.8.1 da NR-18 exige escada ou rampa como meio de circulação quando a diferença de nível entre pisos superior e inferior passa de 0,40 m. Os distratores saem de números vizinhos do mesmo tópico: 0,20 m é a altura máxima entre degraus da escada coletiva; 1,00 m é quanto a escada de mão deve ultrapassar o piso superior; 2,00 m é o desnível que caracteriza trabalho em altura pela NR-35. Uma forma de lembrar: o mesmo 0,40 m aparece como espaçamento máximo das peças transversais das rampas com inclinação acima de 6°.",
+   "fonte": "NR-18, item 18.8.1"
+  },
+  {
+   "id": "ce05-q4",
+   "sub": "rampas: peças transversais",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma rampa provisória de um canteiro tem inclinação de 10°. Segundo a NR-18, ela deve ter peças transversais, ou outro apoio para os pés, espaçadas de, no máximo,",
+   "alternativas": [
+    "0,20 m.",
+    "0,25 m.",
+    "0,30 m.",
+    "0,40 m.",
+    "0,50 m."
+   ],
+   "correta": 3,
+   "explicacao": "1) A rampa é admitida, pois o item 18.8.2 exige ângulo inferior a 15°. 2) Como a inclinação (10°) supera 6°, o item 18.8.7.2 manda instalar peças transversais espaçadas, no máximo, 0,40 m entre si, ou outro meio de apoio para os pés. Os distratores 0,25 m e 0,30 m vêm da faixa de espaçamento entre degraus das escadas portáteis (0,25 m a 0,30 m); 0,20 m é o degrau máximo da escada coletiva. Quem mistura os números das escadas com os das rampas cai nessas opções.",
+   "fonte": "NR-18, itens 18.8.2 e 18.8.7.2"
+  },
+  {
+   "id": "ce05-q5",
+   "sub": "escada de mão",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Segundo a NR-18, a escada de mão pode ter, no máximo, certa extensão e deve ultrapassar o piso superior em, no mínimo, certo comprimento. Esses valores são, respectivamente,",
+   "alternativas": [
+    "5 m e 0,50 m.",
+    "6 m e 1,00 m.",
+    "7 m e 0,50 m.",
+    "7 m e 1,00 m.",
+    "9 m e 1,20 m."
+   ],
+   "correta": 3,
+   "explicacao": "O item 18.8.6.13 da NR-18 limita a escada de mão a 7 m de extensão e exige que ela ultrapasse o piso superior em pelo menos 1 m, para dar apoio às mãos na transposição. A opção com 6 m confunde a escada de mão com a escada dupla (de abrir), que tem no máximo 6 m fechada (item 18.8.6.16). As opções com 0,50 m reduzem o trespasse pela metade, erro comum de quem lembra apenas que a escada deve passar um pouco do piso. Vale lembrar também que é proibida escada de mão com montante único (item 18.8.6.14).",
+   "fonte": "NR-18, itens 18.8.6.13 e 18.8.6.16"
+  },
+  {
+   "id": "ce05-q6",
+   "sub": "escada extensível: posição da base",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Uma escada extensível será apoiada em uma estrutura resistente, num ponto a 6,0 m de altura. Segundo a NR-18, atende à norma o afastamento horizontal da base da escada de",
+   "alternativas": [
+    "0,60 m.",
+    "1,00 m.",
+    "1,50 m.",
+    "2,40 m.",
+    "3,00 m."
+   ],
+   "correta": 2,
+   "explicacao": "O item 18.8.6.18 da NR-18 exige que a base da escada extensível fique a uma distância entre 1/5 e 1/3 da altura. 1) Limite inferior: 6,0 ÷ 5 = 1,20 m. 2) Limite superior: 6,0 ÷ 3 = 2,00 m. 3) Das opções, só 1,50 m está na faixa de 1,20 m a 2,00 m. A opção de 1,00 m corresponde a 1/6 da altura (escada quase vertical, risco de tombar para trás); 2,40 m é 2/5 e 3,00 m é metade da altura (base muito aberta, risco de escorregar); 0,60 m é 1/10. O mesmo item pede a escada fixada em pelo menos um ponto, de preferência no nível superior, e ultrapassando 1 m o nível superior quando usada para acesso.",
+   "fonte": "NR-18, item 18.8.6.18"
+  },
+  {
+   "id": "ce05-q7",
+   "sub": "andaime: torre não estaiada",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Uma torre de andaime, não estaiada e não fixada à estrutura, tem base de apoio de 1,5 m × 2,0 m. Segundo a NR-18, sua altura máxima é de",
+   "alternativas": [
+    "4,5 m.",
+    "6,0 m.",
+    "7,0 m.",
+    "8,0 m.",
+    "14,0 m."
+   ],
+   "correta": 1,
+   "explicacao": "O item 18.12.3 da NR-18 limita a torre de andaime não estaiada nem fixada à estrutura a 4 vezes a menor dimensão da base de apoio. 1) Menor dimensão: 1,5 m. 2) Altura máxima: 4 × 1,5 = 6,0 m. Os distratores mostram os erros típicos: 8,0 m usa a maior dimensão (4 × 2,0); 7,0 m usa a média das dimensões (4 × 1,75); 14,0 m soma as duas dimensões antes de multiplicar; 4,5 m aplica fator 3. A lógica física ajuda a lembrar: a estabilidade contra tombamento depende do lado mais estreito da base.",
+   "fonte": "NR-18, item 18.12.3"
+  },
+  {
+   "id": "ce05-q8",
+   "sub": "guarda-corpo e rodapé",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Segundo a NR-18 vigente, o sistema de guarda-corpo e rodapé rígido deve ter travessão superior, travessão intermediário e rodapé com alturas, respectivamente, de",
+   "alternativas": [
+    "1,20 m, 0,70 m e no mínimo 0,15 m.",
+    "1,20 m, 0,70 m e no mínimo 0,20 m.",
+    "1,10 m, 0,70 m e no mínimo 0,10 m.",
+    "1,00 m, 0,50 m e no mínimo 0,15 m.",
+    "1,50 m, 0,80 m e no mínimo 0,20 m."
+   ],
+   "correta": 0,
+   "explicacao": "O item 18.9.4.2 da NR-18 (redação da Portaria SEPRT 3.733/2020) fixa: travessão superior a 1,20 m, dimensionado para 90 kgf/m; travessão intermediário a 0,70 m, para 66 kgf/m; e rodapé com altura mínima de 0,15 m, para 22 kgf/m. A opção com rodapé de 0,20 m é a pegadinha mais perigosa: era o valor do texto antigo da NR-18, ainda repetido em apostilas desatualizadas. As opções com 1,00 m e 1,10 m trazem alturas de guarda-corpo de edificações acabadas, que não valem para a proteção provisória do canteiro. Sequência para decorar: 1,20 – 0,70 – 0,15.",
+   "fonte": "NR-18, item 18.9.4.2"
+  },
+  {
+   "id": "ce05-q9",
+   "sub": "proteção de periferia",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Segundo a NR-18, a instalação de proteção contra quedas na periferia da edificação em construção é obrigatória a partir",
+   "alternativas": [
+    "dos serviços para a concretagem da primeira laje.",
+    "da conclusão da estrutura do segundo pavimento.",
+    "do momento em que a obra atinge 10 m de altura.",
+    "da desforma completa da primeira laje já concretada.",
+    "do início da alvenaria do pavimento térreo."
+   ],
+   "correta": 0,
+   "explicacao": "O item 18.9.4 da NR-18 exige proteção contra quedas na periferia da edificação desde o início dos serviços necessários à concretagem da primeira laje: é nessa fase que o trabalhador passa a circular sobre fôrmas, com desnível em relação ao terreno. Esperar a desforma ou o segundo pavimento deixaria sem proteção justamente as etapas de montagem de fôrma, armação e lançamento do concreto. A opção de 10 m mistura esse item com outro número da norma: a altura a partir da qual é obrigatório equipamento motorizado de transporte vertical de materiais (item 18.10.1.4). A alvenaria do térreo não envolve trabalho na borda de laje.",
+   "fonte": "NR-18, item 18.9.4"
+  },
+  {
+   "id": "ce05-q10",
+   "sub": "escavações",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Segundo a NR-18, a escavação só pode ser iniciada com a liberação e a autorização de profissional legalmente habilitado quando sua profundidade for superior a",
+   "alternativas": [
+    "0,60 m.",
+    "0,80 m.",
+    "1,00 m.",
+    "1,20 m.",
+    "1,25 m."
+   ],
+   "correta": 4,
+   "explicacao": "O item 18.7.2.3 da NR-18 condiciona o início de escavações com profundidade superior a 1,25 m à liberação e autorização de profissional legalmente habilitado. O mesmo limite aparece no item 18.7.2.8: acima de 1,25 m, os taludes ou o escoramento devem ser objeto de projeto de profissional legalmente habilitado, e deve haver escadas ou rampas próximas aos postos de trabalho para saída rápida. O distrator 1,20 m testa a memória exata do número; 0,80 m e 0,60 m são larguras e alturas de outros itens da norma. Fixe: 1,25 m é o marco das escavações.",
+   "fonte": "NR-18, itens 18.7.2.3 e 18.7.2.8"
+  },
+  {
+   "id": "ce05-q11",
+   "sub": "demolição e remoção de entulho",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Sobre demolições e remoção de entulho, segundo o texto vigente da NR-18, considere as afirmações.<br>I. A demolição deve seguir Plano de Demolição sob responsabilidade de profissional legalmente habilitado.<br>II. A remoção de entulho deve ser feita por meio de equipamentos ou de calhas fechadas.<br>III. A calha de entulho deve ter inclinação máxima de 45° em relação à horizontal, valor fixado pelo texto vigente.<br>Está correto o que se afirma em",
+   "alternativas": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e II, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "correta": 2,
+   "explicacao": "Afirmação I correta: o item 18.7.1.1 da NR-18 exige Plano de Demolição sob responsabilidade de profissional legalmente habilitado. Afirmação II correta: a remoção de entulho deve ser feita por equipamentos ou por calhas fechadas (item 18.16.16), para evitar queda de material sobre pessoas e a poeira. Afirmação III errada: a inclinação máxima de 45° para a calha constava do texto antigo da NR-18 e chegou a ser cobrada em prova de 2021, mas não figura na redação dada pela Portaria SEPRT 3.733/2020. Quem estudou por material anterior a 2020 tende a aceitar a afirmação III e marcar as três. Atenção ao comando: a questão pede o texto vigente.",
+   "fonte": "NR-18, itens 18.7.1.1 e 18.16.16"
+  },
+  {
+   "id": "ce05-q12",
+   "sub": "gruas: vento",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Segundo a NR-18, a operação de gruas é proibida, sob qualquer condição, quando a velocidade do vento for superior a",
+   "alternativas": [
+    "42 km/h.",
+    "50 km/h.",
+    "60 km/h.",
+    "72 km/h.",
+    "90 km/h."
+   ],
+   "correta": 3,
+   "explicacao": "O item 18.10.1.34 da NR-18 estabelece dois patamares de vento para gruas. Acima de 42 km/h, a operação só pode ocorrer com análise de risco específica e permissão de trabalho, e a grua deve ter alarme sonoro automático que indique essa velocidade (item 18.10.1.33). Acima de 72 km/h, a operação é proibida sob qualquer condição. O distrator de 42 km/h é o erro clássico: é um limite real da norma, mas não é o de proibição absoluta. Os valores de 50, 60 e 90 km/h não constam do item. Memorize o par 42 (alerta) e 72 (proibição).",
+   "fonte": "NR-18, itens 18.10.1.33 e 18.10.1.34"
+  },
+  {
+   "id": "ce05-q13",
+   "sub": "gruas: segurança na operação",
+   "dif": 3,
+   "calc": "papel",
+   "enunciado": "Sobre a operação de gruas em canteiros, segundo a NR-18, considere as afirmações.<br>I. A grua deve ter dispositivo automático com alarme sonoro que indique vento acima de 42 km/h.<br>II. Com vento acima de 42 km/h e até 72 km/h, a operação depende de análise de risco específica e de permissão de trabalho.<br>III. A ponta da lança e o cabo de aço de levantamento devem ficar a, no mínimo, 1,5 m de qualquer obstáculo.<br>Está correto o que se afirma em",
+   "alternativas": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I e II, apenas."
+   ],
+   "correta": 4,
+   "explicacao": "Afirmação I correta: o item 18.10.1.33 exige dispositivo automático com alarme sonoro para vento acima de 42 km/h. Afirmação II correta: o item 18.10.1.34 admite a operação com vento acima de 42 km/h somente com análise de risco específica e permissão de trabalho; acima de 72 km/h, a operação é proibida sob qualquer condição. Afirmação III errada: o mesmo item 18.10.1.34 exige que a ponta da lança e o cabo de aço fiquem a, no mínimo, 3 m de qualquer obstáculo, e não 1,5 m. O erro da afirmação III é reduzir a distância pela metade, distrator típico da banca. Quem lembra apenas do 72 km/h como proibição tende a julgar a afirmação II errada, achando que acima de 42 km/h tudo é vedado.",
+   "fonte": "NR-18, itens 18.10.1.33 e 18.10.1.34"
+  },
+  {
+   "id": "ce05-q14",
+   "sub": "transporte vertical de materiais",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Segundo a NR-18, é obrigatória a instalação de máquina ou equipamento motorizado de transporte vertical de materiais nas obras com altura igual ou superior a",
+   "alternativas": [
+    "6 m.",
+    "10 m.",
+    "15 m.",
+    "24 m.",
+    "30 m."
+   ],
+   "correta": 1,
+   "explicacao": "O item 18.10.1.4 da NR-18 torna obrigatória máquina ou equipamento de transporte vertical motorizado de materiais em obras com altura igual ou superior a 10 m. Os distratores são números do mesmo capítulo de movimentação: 24 m é a altura que obriga elevador de passageiros (item 18.11.21); 15 m é o deslocamento vertical a partir do qual esse elevador já deve estar instalado (item 18.11.21.1); 6 m é limite da grua de pequeno porte (raio da lança e altura da torre acima da laje). Separe materiais (10 m) de pessoas (24 m e 15 m).",
+   "fonte": "NR-18, item 18.10.1.4"
+  },
+  {
+   "id": "ce05-q15",
+   "sub": "elevador de passageiros",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Um edifício em construção terá 33 m de altura. Segundo a NR-18, quanto ao elevador de passageiros dessa obra, é correto afirmar que ele",
+   "alternativas": [
+    "é dispensável, pois a exigência vale apenas para obras com 40 m ou mais.",
+    "é obrigatório, mas só precisa ser instalado quando a obra atingir 24 m.",
+    "é facultativo se houver escada coletiva com patamares a cada 2,90 m.",
+    "é obrigatório e deve estar instalado, no máximo, a partir de 15 m.",
+    "é obrigatório e deve estar instalado a partir de 10 m, com o guincho."
+   ],
+   "correta": 3,
+   "explicacao": "1) Obrigatoriedade: o item 18.11.21 da NR-18 exige pelo menos um elevador de passageiros em construção com altura igual ou superior a 24 m; como a obra terá 33 m, o elevador é obrigatório, o que elimina as opções que falam em dispensa ou faculdade. 2) Momento da instalação: o item 18.11.21.1 manda instalar o elevador, no máximo, a partir de 15 m de deslocamento vertical. A opção que adia a instalação para os 24 m confunde o critério de obrigatoriedade (altura final da obra) com o de instalação (deslocamento atual). A opção de 10 m mistura o limite que obriga transporte vertical motorizado de materiais (item 18.10.1.4). A escada coletiva não substitui o elevador.",
+   "fonte": "NR-18, itens 18.11.21 e 18.11.21.1"
+  },
+  {
+   "id": "ce05-q16",
+   "sub": "cabos de aço",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "O cabo de aço de um equipamento de transporte vertical trabalhará com carga máxima de 1.200 kgf. Segundo o Anexo II da NR-18, sua carga de ruptura deve ser de, no mínimo,",
+   "alternativas": [
+    "1.800 kgf.",
+    "2.400 kgf.",
+    "3.600 kgf.",
+    "6.000 kgf.",
+    "12.000 kgf."
+   ],
+   "correta": 3,
+   "explicacao": "O Anexo II da NR-18 (item 3) exige cabo de aço com carga de ruptura equivalente a, no mínimo, 5 vezes a carga máxima de trabalho. 1) Carga de ruptura mínima = 5 × 1.200 = 6.000 kgf. Os distratores aplicam fatores errados: 1,5 (1.800 kgf), 2 (2.400 kgf), 3 (3.600 kgf) ou 10 (12.000 kgf). O mesmo item exige fios com resistência à tração de, no mínimo, 160 kgf/mm², número que a VUNESP já cobrou isoladamente. O item 2 do anexo proíbe emendas e pernas quebradas em cabos de tração.",
+   "fonte": "NR-18, Anexo II, itens 2 e 3"
+  },
+  {
+   "id": "ce05-q17",
+   "sub": "acidente fatal",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Ocorrido um acidente fatal no canteiro, a NR-18 determina comunicar o fato ao órgão regional e isolar o local. A liberação do local pelo órgão regional deve ocorrer em até",
+   "alternativas": [
+    "12 horas do protocolo da comunicação.",
+    "24 horas do protocolo da comunicação.",
+    "48 horas do protocolo da comunicação.",
+    "60 horas do protocolo da comunicação.",
+    "72 horas do protocolo da comunicação."
+   ],
+   "correta": 4,
+   "explicacao": "O item 18.16.23 da NR-18 manda, em caso de acidente fatal: comunicar de imediato e por escrito ao órgão regional de segurança e saúde no trabalho; isolar o local, preservando suas características até a liberação; e aguardar essa liberação, que deve ocorrer em até 72 horas contadas do protocolo da comunicação. Os distratores de 24 e 48 horas são prazos comuns em outras regras e induzem quem só lembra que o prazo é curto. Não confunda com a CAT à Previdência, que vai até o primeiro dia útil seguinte (Lei 8.213/1991, art. 22).",
+   "fonte": "NR-18, item 18.16.23"
+  },
+  {
+   "id": "ce05-q18",
+   "sub": "PGR da obra",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Sobre o Programa de Gerenciamento de Riscos (PGR) na indústria da construção, segundo a NR-18 vigente, é correto afirmar que ele",
+   "alternativas": [
+    "é exigido apenas em obras com 20 ou mais trabalhadores, como o PCMAT.",
+    "complementa o PCMAT, que segue obrigatório em obras com mais de 7 m.",
+    "substituiu o PCMAT e, em regra, cabe a profissional habilitado em SST.",
+    "pode ser feito por profissional qualificado em qualquer porte de obra.",
+    "dispensa o inventário de riscos, bastando o plano de ação da obra."
+   ],
+   "correta": 2,
+   "explicacao": "Pela NR-18 vigente (item 18.4), o PGR é obrigatório no canteiro e substituiu o antigo PCMAT. O item 18.4.2 exige que seja elaborado por profissional legalmente habilitado em segurança do trabalho (SST); o item 18.4.2.1 abre exceção apenas para canteiros de até 7 m de altura e com até 10 trabalhadores, em que basta profissional qualificado. Por isso a opção que admite profissional qualificado em qualquer porte está errada. O corte de 20 trabalhadores era regra do PCMAT, extinto. O PCMAT não é mais exigido; só o elaborado antes da vigência da nova NR-18 vale até o fim daquela obra (item 18.17.1). Pela NR-1 (item 1.5.7.1), o PGR contém, no mínimo, inventário de riscos e plano de ação, o que derruba a última opção.",
+   "fonte": "NR-18, itens 18.4.2 e 18.4.2.1; NR-1, item 1.5.7.1"
+  },
+  {
+   "id": "ce05-q19",
+   "sub": "hierarquia das medidas de prevenção",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Pela ordem de prioridade das medidas de prevenção da NR-1, adotada nos canteiros por remissão da NR-18, a primeira medida a ser buscada é",
+   "alternativas": [
+    "o fornecimento de EPI com Certificado de Aprovação.",
+    "a eliminação dos fatores de risco.",
+    "a instalação de proteção coletiva.",
+    "a adoção de medidas administrativas.",
+    "a sinalização das áreas de risco."
+   ],
+   "correta": 1,
+   "explicacao": "O item 18.16.1 da NR-18 remete à hierarquia da NR-1, cujo item 1.4.1, alínea g, fixa a ordem: 1) eliminação dos fatores de risco; 2) medidas de proteção coletiva; 3) medidas administrativas ou de organização do trabalho; 4) medidas de proteção individual. O EPI é a última linha de defesa, usado quando as anteriores não bastam ou enquanto são implantadas; marcá-lo primeiro é o erro de quem associa segurança a capacete e cinto. A proteção coletiva e as medidas administrativas são etapas reais, mas vêm depois da eliminação. A sinalização é uma medida administrativa, não a prioridade.",
+   "fonte": "NR-1, item 1.4.1, g; NR-18, item 18.16.1"
+  },
+  {
+   "id": "ce05-q20",
+   "sub": "NR-35 trabalho em altura",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Segundo a NR-35, é trabalho em altura a atividade com risco de queda executada acima de certa altura do nível inferior, e o treinamento periódico dos trabalhadores deve ocorrer a cada certo intervalo. Esses valores são, respectivamente,",
+   "alternativas": [
+    "1,5 m e 3 anos.",
+    "1,8 m e 1 ano.",
+    "2,0 m e 1 ano.",
+    "2,0 m e 2 anos.",
+    "3,0 m e 2 anos."
+   ],
+   "correta": 3,
+   "explicacao": "O item 35.2.1 da NR-35 considera trabalho em altura toda atividade executada acima de 2,0 m do nível inferior, onde haja risco de queda. Os itens 35.4.2.1 e 35.4.2.2 fixam treinamento inicial com carga mínima de 8 horas e treinamento periódico bienal (a cada 2 anos), também com 8 horas no mínimo. A opção com 2,0 m e 1 ano acerta a altura e erra a periodicidade, confusão comum com treinamentos anuais de outras normas. Alturas de 1,5 m e 1,8 m são invenções plausíveis. Lembre ainda que o trabalho em altura não rotineiro exige permissão de trabalho, válida no máximo pela jornada.",
+   "fonte": "NR-35, itens 35.2.1, 35.4.2.1 e 35.4.2.2"
+  },
+  {
+   "id": "ce05-q21",
+   "sub": "perigo x risco",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "A NR-1 distingue perigo de risco ocupacional. Sobre esses conceitos, é correto afirmar que",
+   "alternativas": [
+    "risco é a fonte que pode causar a lesão; perigo é a chance de a lesão ocorrer.",
+    "perigo e risco são sinônimos e diferem só pelo tempo de exposição.",
+    "risco é a lesão já ocorrida; perigo é a lesão que ainda pode ocorrer.",
+    "perigo mede a severidade da lesão; risco mede só a frequência da exposição.",
+    "perigo é a fonte que pode causar lesão; risco une probabilidade e severidade."
+   ],
+   "correta": 4,
+   "explicacao": "Pelo glossário da NR-1, perigo (ou fator de risco) é a fonte, situação ou ato com potencial de causar lesões ou agravos à saúde; risco ocupacional é a combinação da probabilidade de ocorrer a lesão ou agravo com a severidade dessa lesão. Exemplo de obra: a borda de laje sem proteção é o perigo; o risco depende de quantas pessoas circulam ali e da altura da queda. A opção que troca as definições é o erro mais frequente. Tratar os termos como sinônimos ignora a base do gerenciamento de riscos do PGR. Risco não é lesão ocorrida (isso é acidente), e risco considera a severidade, não só a frequência.",
+   "fonte": "NR-1, Anexo I (glossário)"
+  },
+  {
+   "id": "ce05-q22",
+   "sub": "mapa de riscos: cores",
+   "dif": 2,
+   "calc": "mental",
+   "enunciado": "Na convenção de cores tradicionalmente usada nos mapas de riscos, os riscos ergonômicos e os riscos químicos são representados, respectivamente, pelas cores",
+   "alternativas": [
+    "amarela e vermelha.",
+    "vermelha e amarela.",
+    "azul e verde.",
+    "marrom e amarela.",
+    "verde e vermelha."
+   ],
+   "correta": 0,
+   "explicacao": "A convenção da Portaria SSST 25/1994 (Anexo IV, Tabela I) associa: verde aos riscos físicos (ruído, calor, vibração), vermelho aos químicos (poeiras, fumos, vapores), marrom aos biológicos, amarelo aos ergonômicos e azul aos de acidentes (máquinas sem proteção, arranjo físico, eletricidade). Portanto: ergonômicos em amarelo e químicos em vermelho. A opção vermelha e amarela inverte a ordem pedida pelo termo respectivamente. Azul e verde troca por acidentes e físicos; marrom é dos biológicos. O tamanho do círculo indica a intensidade do risco. A NR-5 atual não exige mais o mapa como atribuição obrigatória da CIPA, mas a convenção segue em uso.",
+   "fonte": "Portaria SSST 25/1994, Anexo IV, Tabela I"
+  },
+  {
+   "id": "ce05-q23",
+   "sub": "NR-6 EPI",
+   "dif": 1,
+   "calc": "mental",
+   "enunciado": "Segundo a NR-6, quanto ao equipamento de proteção individual (EPI), cabe à organização",
+   "alternativas": [
+    "fornecê-lo gratuitamente, adequado ao risco e com CA.",
+    "descontar do salário o EPI entregue na admissão.",
+    "adotá-lo antes da proteção coletiva, por ser mais barato.",
+    "dispensar o CA do EPI fabricado no próprio canteiro.",
+    "responder pela limpeza diária de cada EPI em uso."
+   ],
+   "correta": 0,
+   "explicacao": "O item 6.5.1 da NR-6 obriga a organização a fornecer ao trabalhador, gratuitamente, EPI adequado ao risco, em perfeito estado, além de orientar, treinar e exigir o uso. O item 6.4.1 só permite vender ou usar EPI com Certificado de Aprovação (CA), sem exceção para peças improvisadas na obra. Descontar o EPI do salário contraria a gratuidade. Adotar EPI antes da proteção coletiva inverte a hierarquia da NR-1. A limpeza, guarda e conservação são responsabilidade do trabalhador (item 6.6.1), que também deve usar o EPI apenas para a finalidade a que se destina e comunicar dano ou extravio.",
+   "fonte": "NR-6, itens 6.4.1, 6.5.1 e 6.6.1"
+  },
+  {
+   "id": "ce05-q24",
+   "sub": "insalubridade e periculosidade",
+   "dif": 3,
+   "calc": "mental",
+   "enunciado": "Um operário ganha R$ 4.000,00 e está exposto, ao mesmo tempo, a agente insalubre de grau máximo e a atividade perigosa. Considere salário mínimo de R$ 1.500,00. Pelas NR-15 e NR-16, o adicional mais vantajoso que ele pode receber vale",
+   "alternativas": [
+    "R$ 450,00.",
+    "R$ 600,00.",
+    "R$ 1.200,00.",
+    "R$ 1.600,00.",
+    "R$ 1.800,00."
+   ],
+   "correta": 2,
+   "explicacao": "1) Insalubridade de grau máximo: 40% do salário mínimo (NR-15, item 15.2) = 0,40 × 1.500 = R$ 600,00. 2) Periculosidade: 30% do salário, sem gratificações, prêmios ou participação nos lucros (NR-16, item 16.2) = 0,30 × 4.000 = R$ 1.200,00. 3) Os adicionais não se acumulam: o empregado opta por um deles (item 16.2.1). O mais vantajoso é o de periculosidade, R$ 1.200,00. Distratores: R$ 1.800,00 soma os dois adicionais; R$ 1.600,00 aplica os 40% sobre o salário do operário, base errada; R$ 450,00 aplica os 30% sobre o salário mínimo; R$ 600,00 é a insalubridade, que é o adicional menor.",
+   "fonte": "NR-15, item 15.2; NR-16, itens 16.2 e 16.2.1"
+  }
+ ]
+}

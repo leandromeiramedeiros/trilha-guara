@@ -1,0 +1,1033 @@
+{
+  "id": "ce15",
+  "materia": "ce",
+  "titulo": "Fundações rasas e profundas",
+  "resumo": [
+    "<b>Rasa x profunda</b> (NBR 6122:2022, itens 3.28 e 3.27): fundação <b>rasa</b> (direta ou superficial) tem a base a uma profundidade <b>menor que 2 vezes</b> a sua menor dimensão; fundação <b>profunda</b> tem a ponta a mais de <b>8 vezes</b> a menor dimensão em planta e <b>no mínimo 3,0 m</b>.",
+    "<b>Números da sapata</b> (NBR 6122:2022): menor dimensão <b>≥ 60 cm</b> (7.7.1); <b>lastro</b> de concreto magro <b>≥ 5 cm</b> (7.7.3); sapata de divisa a <b>≥ 1,5 m</b> de profundidade, salvo rocha (7.7.2); peso próprio de sapata ou bloco de coroamento de no mínimo <b>5%</b> da carga vertical permanente (5.6).",
+    "<b>Carga excêntrica</b> (7.6.2): a área comprimida da sapata deve ser de no mínimo <b>2/3</b> da área total com solicitações <b>características</b>, ou <b>50%</b> com solicitações <b>de cálculo</b>.",
+    "<b>Viga alavanca</b> (5.7): o alívio que ela causa no pilar vizinho entra no projeto com <b>só 50%</b>. <b>Vento</b> como ação variável principal (6.3.2): a tensão ou carga admissível pode ser majorada em <b>até 30%</b>.",
+    "<b>Identifique a estaca pelo processo</b>: Strauss = sonda ou piteira + tubo de revestimento; Franki = pilão + base alargada; raiz = perfuração rotativa revestida + argamassa + armada em todo o comprimento; hélice contínua = trado contínuo + concreto bombeado pela haste + armadura depois; mega (prensada) = macaco hidráulico; broca = trado manual, ≥ 3,0 m e até 100 kN.",
+    "<b>Área da sapata</b> = carga ÷ tensão admissível (lembre: 1 kPa = 1 kN/m²; 0,2 MPa = 200 kN/m²). Nº de estacas = carga ÷ carga admissível de uma estaca, <b>arredondado para cima</b>.",
+    "<b>Bielas</b> (bloco sobre 2 estacas, P no pilar): cada estaca recebe R = P/2; biela comprimida C = R ÷ sen α; tirante T = R ÷ tg α (α = ângulo da biela com a horizontal). Sobre 3 estacas: R = P/3.",
+    "<b>Fatores de segurança globais</b> (NBR 6122:2022, 6.2.1): fundação rasa <b>3,0</b> (cai para 2,0 com duas ou mais provas de carga); fundação profunda por método semiempírico <b>2,0</b> (1,6 com provas de carga). Capacidade da estaca = ponta + atrito lateral.",
+    "<b>Controle</b>: <b>nega</b> = penetração permanente por golpe (medida em série de 10 golpes); <b>repique</b> = parcela elástica da penetração. <b>Atrito negativo</b>: o solo recalca mais que a estaca e passa a puxá-la para baixo. <b>Cota de arrasamento</b>: nível em que fica o topo da estaca."
+  ],
+  "normas": [
+    "ABNT NBR 6122:2022 – Projeto e execução de fundações (edição de 2019 com a Emenda 1 de 2022; itens citados conferidos no texto de 2019)"
+  ],
+  "licoes": [
+    {
+      "id": "ce15-l1",
+      "titulo": "Sapatas: os números da NBR 6122 que a VUNESP cobra",
+      "min": 5,
+      "telas": [
+        {
+          "t": "conceito",
+          "titulo": "Sapata de 50 cm sobre lastro de 3 cm. Passa?",
+          "html": "<p>O projeto mostra uma sapata de <b>50 cm × 120 cm</b> sobre <b>3 cm</b> de concreto magro. Dois erros de norma.</p><svg viewBox=\"0 0 320 200\"><line x1=\"10\" y1=\"40\" x2=\"310\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"14\" y=\"34\" font-size=\"12\" fill=\"currentColor\">terreno</text><rect x=\"147\" y=\"10\" width=\"26\" height=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"180\" y=\"22\" font-size=\"12\" fill=\"currentColor\">pilar</text><polygon points=\"60,120 147,92 173,92 260,120\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><rect x=\"60\" y=\"120\" width=\"200\" height=\"22\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"160\" y=\"135\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">sapata</text><rect x=\"54\" y=\"142\" width=\"212\" height=\"8\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\" stroke-dasharray=\"3 2\"/><text x=\"272\" y=\"150\" font-size=\"12\" fill=\"currentColor\">lastro</text><text x=\"272\" y=\"164\" font-size=\"12\" fill=\"currentColor\">≥ 5 cm</text><line x1=\"60\" y1=\"172\" x2=\"260\" y2=\"172\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"60\" y1=\"166\" x2=\"60\" y2=\"178\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"260\" y1=\"166\" x2=\"260\" y2=\"178\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"160\" y=\"192\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">menor lado ≥ 60 cm</text></svg><ul><li>Menor dimensão: <b>no mínimo 60 cm</b> (NBR 6122:2022, 7.7.1).</li><li>Lastro: <b>no mínimo 5 cm</b> (7.7.3).</li></ul><p>A VUNESP cobra esses números do jeito que estão na norma.</p>"
+        },
+        {
+          "t": "conceito",
+          "titulo": "A tabela dos números de sapata",
+          "html": "<table><thead><tr><th>Regra</th><th>Valor</th><th>Item</th></tr></thead><tbody><tr><td>Menor dimensão</td><td>≥ 60 cm</td><td>7.7.1</td></tr><tr><td>Lastro de concreto magro</td><td>≥ 5 cm</td><td>7.7.3</td></tr><tr><td>Profundidade na divisa</td><td>≥ 1,5 m (salvo rocha)</td><td>7.7.2</td></tr><tr><td>Peso próprio da sapata ou bloco</td><td>≥ 5% da carga vertical permanente</td><td>5.6</td></tr></tbody></table><div class=\"callout\">Mnemônico: <b>60, 5, 1,5 e 5%</b>. \"Sessenta de lado, cinco de lastro, um e meio na divisa, cinco por cento de peso.\"</div>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Pela NBR 6122:2022, qual é a espessura mínima do lastro de concreto magro sob uma sapata?",
+          "alternativas": [
+            "3 cm",
+            "5 cm",
+            "10 cm",
+            "15 cm"
+          ],
+          "correta": 1,
+          "explicacao": "O item 7.7.3 pede lastro de no mínimo 5 cm. Quem marca 10 cm costuma confundir com outras espessuras de obra; 3 cm é o valor do caso errado que abriu a aula."
+        },
+        {
+          "t": "conceito",
+          "titulo": "Carga fora do centro: quanto da sapata pode \"descolar\"?",
+          "html": "<p>Com momento ou carga excêntrica, parte da base deixa de apertar o solo. A norma limita esse \"descolamento\" (7.6.2):</p><svg viewBox=\"0 0 320 190\"><line x1=\"160\" y1=\"10\" x2=\"160\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"154,38 166,38 160,48\" fill=\"currentColor\"/><text x=\"170\" y=\"24\" font-size=\"12\" fill=\"currentColor\">carga fora do centro</text><rect x=\"40\" y=\"50\" width=\"240\" height=\"16\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><polygon points=\"40,70 200,70 40,130\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"200\" y1=\"70\" x2=\"280\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"60\" y=\"150\" font-size=\"13\" fill=\"currentColor\">zona comprimida</text><text x=\"205\" y=\"90\" font-size=\"12\" fill=\"currentColor\">zona sem contato</text><text x=\"160\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">característica: ≥ 2/3 da área</text><text x=\"160\" y=\"188\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">de cálculo: ≥ 1/2 da área</text></svg><p>Mnemônico: <b>Característica = 2/3</b>; <b>Cálculo = metade</b>. A solicitação de cálculo já vem majorada, por isso a norma aceita uma área comprimida menor.</p>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Uma sapata sob carga excêntrica é verificada com as <b>solicitações de cálculo</b>. Pela NBR 6122:2022, a área comprimida deve ser de no mínimo:",
+          "alternativas": [
+            "50% da área total",
+            "2/3 da área total",
+            "1/3 da área total",
+            "100% da área total",
+            "75% da área total"
+          ],
+          "correta": 0,
+          "explicacao": "Item 7.6.2: 2/3 da área total para solicitações características e 50% para solicitações de cálculo. A banca troca um pelo outro: 2/3 é o distrator de quem não leu \"de cálculo\"."
+        },
+        {
+          "t": "conceito",
+          "titulo": "Pilar na divisa: viga alavanca",
+          "html": "<p>Na divisa, a sapata não pode avançar sobre o vizinho. O pilar P1 fica fora do centro da sapata. A <b>viga alavanca</b> liga P1 ao pilar interno P2 e equilibra o giro.</p><svg viewBox=\"0 0 320 190\"><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"36\" y=\"22\" font-size=\"12\" fill=\"currentColor\">divisa</text><rect x=\"44\" y=\"40\" width=\"14\" height=\"70\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"46\" y=\"34\" font-size=\"12\" fill=\"currentColor\">P1</text><rect x=\"32\" y=\"110\" width=\"66\" height=\"18\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><rect x=\"51\" y=\"66\" width=\"214\" height=\"14\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"150\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">viga alavanca</text><rect x=\"250\" y=\"40\" width=\"14\" height=\"70\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"250\" y=\"34\" font-size=\"12\" fill=\"currentColor\">P2</text><rect x=\"222\" y=\"110\" width=\"70\" height=\"18\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M257 150 L257 132\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"251,138 263,138 257,128\" fill=\"currentColor\"/><text x=\"160\" y=\"160\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">P2 fica aliviado em ΔP</text><text x=\"160\" y=\"180\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">projete com só 50% de ΔP</text></svg><p>Efeito colateral: a viga <b>alivia</b> a carga de P2. A norma só deixa usar <b>50% desse alívio</b> no projeto da fundação de P2 (NBR 6122:2022, 5.7).</p>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "O pilar P2 tem 1.000 kN. A viga alavanca da divisa alivia P2 em 200 kN. Com que carga se projeta a fundação de P2?",
+          "alternativas": [
+            "800 kN",
+            "900 kN",
+            "1.000 kN",
+            "1.100 kN",
+            "1.200 kN"
+          ],
+          "correta": 1,
+          "explicacao": "Só 50% do alívio vale (5.7): 50% de 200 = 100 kN. Carga de projeto = 1.000 − 100 = 900 kN. 800 kN usa o alívio inteiro, que é justamente o erro que a norma evita; 1.000 kN despreza o alívio; 1.100 e 1.200 somam em vez de subtrair."
+        },
+        {
+          "t": "dica",
+          "titulo": "Como a VUNESP cobra os números da sapata",
+          "html": "<ul><li>Pergunta direta: \"segundo a NBR 6122, a dimensão mínima / o lastro / o peso próprio é...\". Distratores são valores vizinhos (50 cm, 3 cm, 10%).</li><li>Peso próprio com conta: carga permanente × 1,05. Ex.: 2.000 kN → considerar pelo menos 100 kN de peso próprio.</li><li><b>Vento</b> como ação variável principal: a tensão ou carga admissível pode ser <b>majorada em até 30%</b> (6.3.2). Não é 20%, nem 50%.</li></ul><div class=\"callout\">Viga alavanca: <b>50% do alívio</b>. Área comprimida: <b>2/3</b> (característica) ou <b>1/2</b> (cálculo).</div>"
+        }
+      ]
+    },
+    {
+      "id": "ce15-l2",
+      "titulo": "Qual é a estaca? Reconheça pelo processo executivo",
+      "min": 5,
+      "telas": [
+        {
+          "t": "conceito",
+          "titulo": "Tripé, piteira e tubo que sobe. Que estaca é?",
+          "html": "<p>Um tripé com guincho solta a <b>piteira</b> (sonda) dentro de um <b>tubo de revestimento</b>. Ela tira o solo. Depois, o concreto é lançado e <b>apiloado</b> enquanto o tubo é puxado.</p><svg viewBox=\"0 0 320 190\"><line x1=\"70\" y1=\"20\" x2=\"30\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"20\" x2=\"110\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"20\" x2=\"70\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"20\" y=\"186\" font-size=\"12\" fill=\"currentColor\">tripé com guincho</text><line x1=\"150\" y1=\"70\" x2=\"310\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"256\" y=\"64\" font-size=\"12\" fill=\"currentColor\">terreno</text><rect x=\"200\" y=\"50\" width=\"30\" height=\"130\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"240\" y=\"100\" font-size=\"12\" fill=\"currentColor\">tubo de</text><text x=\"240\" y=\"114\" font-size=\"12\" fill=\"currentColor\">revestimento</text><rect x=\"207\" y=\"150\" width=\"16\" height=\"24\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\"/><text x=\"240\" y=\"160\" font-size=\"12\" fill=\"currentColor\">piteira</text><text x=\"240\" y=\"174\" font-size=\"12\" fill=\"currentColor\">(sonda)</text><line x1=\"215\" y1=\"20\" x2=\"215\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"160\" y=\"30\" font-size=\"12\" fill=\"currentColor\">cabo</text></svg><p>É a <b>estaca Strauss</b> (NBR 6122:2022, 3.24). Este é o molde mais repetido do tópico: a banca descreve o processo e você escolhe o nome.</p>"
+        },
+        {
+          "t": "conceito",
+          "titulo": "Duas famílias: cravadas e escavadas",
+          "html": "<table><thead><tr><th>Deslocamento (cravadas)</th><th>Escavadas (tiram solo)</th></tr></thead><tbody><tr><td>Pré-moldada de concreto</td><td>Broca (trado manual)</td></tr><tr><td>Metálica</td><td>Strauss</td></tr><tr><td>Madeira</td><td>Escavada com ou sem fluido</td></tr><tr><td>Franki</td><td>Hélice contínua</td></tr><tr><td>Mega (prensada)</td><td>Raiz e microestaca</td></tr></tbody></table><p>Cravar empurra o solo para o lado: pode <b>vibrar</b> e levantar estacas vizinhas. Escavar retira solo: vibra pouco, mas pode desmoronar abaixo do nível d’água.</p>"
+        },
+        {
+          "t": "conceito",
+          "titulo": "Palavra-chave → estaca",
+          "html": "<table><thead><tr><th>Se o texto diz...</th><th>É a...</th></tr></thead><tbody><tr><td>sonda ou piteira, tubo de revestimento</td><td><b>Strauss</b></td></tr><tr><td>golpes de pilão, base alargada</td><td><b>Franki</b></td></tr><tr><td>trado contínuo, concreto pela haste, armadura depois</td><td><b>hélice contínua</b></td></tr><tr><td>perfuração rotativa revestida, argamassa, armada inteira</td><td><b>raiz</b></td></tr><tr><td>macaco hidráulico contra uma estrutura</td><td><b>mega (prensada)</b></td></tr><tr><td>trado manual, mín. 3,0 m, até 100 kN</td><td><b>broca</b></td></tr></tbody></table><p>Fonte: NBR 6122:2022, itens 3.5, 3.13, 3.16, 3.17, 3.23 e 3.24.</p>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Estaca moldada no local, perfurada por rotação com tubo de revestimento recuperado, preenchida com argamassa de cimento e areia e armada em todo o comprimento. É a estaca:",
+          "alternativas": [
+            "Strauss",
+            "Franki",
+            "raiz",
+            "hélice contínua",
+            "mega"
+          ],
+          "correta": 2,
+          "explicacao": "Argamassa (e não concreto) + perfuração rotativa revestida + armada em todo o comprimento = raiz (NBR 6122:2022, 3.23 e Anexo K). A Strauss usa piteira e concreto; a Franki, pilão; a hélice, trado contínuo com concreto bombeado; a mega é prensada por macaco."
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Sobre a estaca <b>broca</b>, segundo a NBR 6122:2022, é correto dizer que ela:",
+          "alternativas": [
+            "é escavada com trado mecânico e chega a 30 m",
+            "é perfurada com trado manual, tem no mínimo 3,0 m e carga de até 100 kN",
+            "é cravada com pilão e tem base alargada",
+            "é introduzida no solo por macaco hidráulico"
+          ],
+          "correta": 1,
+          "explicacao": "Item 3.5: broca é perfurada com trado manual, preenchida com concreto, com comprimento mínimo de 3,0 m, para obras pequenas e cargas de até 100 kN. Pilão e base alargada são da Franki; macaco hidráulico é da mega."
+        },
+        {
+          "t": "conceito",
+          "titulo": "Vantagens e limites de cada uma",
+          "html": "<ul><li><b>Franki</b>: alta capacidade pela base alargada, mas <b>vibra</b>; a norma pede cuidado com estacas e prédios vizinhos (Anexo H).</li><li><b>Strauss</b>: equipamento leve, vibra pouco; <b>não é recomendada</b> em areia submersa nem em argila muito mole saturada (Anexo G).</li><li><b>Hélice contínua</b>: rápida, sem vibração, monitorada eletronicamente; a armadura entra <b>depois</b> da concretagem (Anexo N).</li><li><b>Raiz</b> e <b>mega</b>: vibram pouco e entram em lugares apertados; por isso são as preferidas no <b>reforço</b> de fundações.</li></ul>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Ao lado da obra há um sobrado antigo, já trincado. Qual estaca você evitaria por causa da vibração?",
+          "alternativas": [
+            "Franki",
+            "hélice contínua",
+            "raiz",
+            "mega (prensada)"
+          ],
+          "correta": 0,
+          "explicacao": "A Franki é cravada por golpes de pilão e é a que mais vibra. Hélice contínua e raiz são escavadas por rotação; a mega é prensada por macaco, sem impacto. Por isso raiz e mega são as escolhidas para reforçar prédios existentes."
+        },
+        {
+          "t": "dica",
+          "titulo": "Olho na banca: estacas",
+          "html": "<ul><li>As alternativas quase sempre são <b>Strauss, Franki, raiz, hélice contínua e mega</b>. Procure a palavra-chave do processo.</li><li><b>Argamassa</b> → raiz. <b>Pilão</b> → Franki. <b>Piteira</b> → Strauss. <b>Macaco</b> → mega.</li><li>Concreto da Strauss (NBR 6122:2022, Anexo G): fck ≥ 20 MPa, consumo de cimento ≥ 300 kg/m³, abatimento de 8 a 12 cm (sem armadura); armada só com diâmetro ≥ 32 cm.</li></ul><div class=\"callout\">Broca: trado <b>manual</b>, <b>3,0 m</b> no mínimo, <b>100 kN</b> no máximo.</div>"
+        }
+      ]
+    },
+    {
+      "id": "ce15-l3",
+      "titulo": "Contas de fundação: área da sapata, estacas e bielas",
+      "min": 6,
+      "telas": [
+        {
+          "t": "conceito",
+          "titulo": "Pilar de 600 kN, solo de 0,2 MPa: quanto mede a sapata?",
+          "html": "<div class=\"formula\">A = N ÷ σ<sub>adm</sub></div><p>Área da base = carga ÷ tensão admissível do solo. O segredo é a unidade:</p><ul><li><b>1 kPa = 1 kN/m²</b></li><li>0,2 MPa = 200 kPa = <b>200 kN/m²</b></li></ul><svg viewBox=\"0 0 320 180\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"140\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><rect x=\"130\" y=\"75\" width=\"60\" height=\"30\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"currentColor\"/><text x=\"160\" y=\"70\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">pilar a × b</text><text x=\"160\" y=\"152\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">L (lado maior)</text><text x=\"60\" y=\"95\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">B</text><line x1=\"70\" y1=\"90\" x2=\"130\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"100\" y=\"86\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">aba</text><line x1=\"190\" y1=\"90\" x2=\"250\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"220\" y=\"86\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">aba</text></svg><p><b>Abas iguais</b>: a sapata \"acompanha\" o pilar. Então L − B = a − b.</p>"
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Sapata de abas iguais",
+          "enunciado": "Pilar de 20 cm × 70 cm, carga total (já com peso próprio) de 600 kN. Tensão admissível do solo: 0,2 MPa. Dimensione B e L com abas iguais.",
+          "passos": [
+            "<b>Unidade.</b> 0,2 MPa = 200 kPa = 200 kN/m².",
+            "<b>Área.</b> A = 600 ÷ 200 = <b>3,0 m²</b>.",
+            "<b>Abas iguais.</b> L − B = 70 − 20 = 50 cm = 0,5 m. Então L = B + 0,5.",
+            "<b>Teste de cabeça.</b> B × (B + 0,5) = 3,0. Com B = 1,5: 1,5 × 2,0 = 3,0. Fecha."
+          ],
+          "resposta": "<b>B = 1,5 m e L = 2,0 m</b>. Checagem: 1,5 × 2,0 = 3,0 m², e os dois lados passam de 60 cm (7.7.1)."
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Pilar com carga vertical permanente de 1.000 kN. Solo com tensão admissível de 0,3 MPa. Considerando o peso próprio mínimo da NBR 6122:2022, a área da sapata é:",
+          "alternativas": [
+            "3,33 m²",
+            "3,50 m²",
+            "3,67 m²",
+            "5,25 m²"
+          ],
+          "correta": 1,
+          "explicacao": "Peso próprio mínimo de 5% (5.6): 1.000 × 1,05 = 1.050 kN. 0,3 MPa = 300 kN/m². A = 1.050 ÷ 300 = 3,5 m². 3,33 esquece o peso próprio; 3,67 usa 10%; 5,25 divide por 200 em vez de 300."
+        },
+        {
+          "t": "conceito",
+          "titulo": "Bloco sobre estacas: o triângulo de forças",
+          "html": "<p>No bloco rígido, a carga desce do pilar em <b>bielas</b> de concreto comprimido até cada estaca. Embaixo, um <b>tirante</b> de aço segura a \"abertura\" das bielas.</p><svg viewBox=\"0 0 320 210\"><rect x=\"145\" y=\"10\" width=\"30\" height=\"30\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"182\" y=\"26\" font-size=\"12\" fill=\"currentColor\">pilar: P</text><rect x=\"50\" y=\"40\" width=\"220\" height=\"100\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"56\" y=\"56\" font-size=\"12\" fill=\"currentColor\">bloco</text><rect x=\"85\" y=\"140\" width=\"30\" height=\"55\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><rect x=\"205\" y=\"140\" width=\"30\" height=\"55\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"100\" y=\"206\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">R = P/2</text><text x=\"220\" y=\"206\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">R = P/2</text><line x1=\"160\" y1=\"45\" x2=\"100\" y2=\"125\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-dasharray=\"6 3\"/><line x1=\"160\" y1=\"45\" x2=\"220\" y2=\"125\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-dasharray=\"6 3\"/><line x1=\"100\" y1=\"125\" x2=\"220\" y2=\"125\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"108\" y=\"80\" font-size=\"12\" fill=\"currentColor\">biela C</text><text x=\"160\" y=\"120\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">tirante T</text><path d=\"M125 125 A25 25 0 0 0 115 105\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"126\" y=\"112\" font-size=\"12\" fill=\"currentColor\">α</text></svg><div class=\"formula\">C = R ÷ sen α   T = R ÷ tg α</div><p>R = carga em cada estaca (P/2 com 2 estacas; P/3 com 3). α = ângulo da biela com a horizontal.</p>"
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Bloco de 2 estacas com triângulo 3-4-5",
+          "enunciado": "Pilar com P = 1.600 kN sobre bloco de 2 estacas. A biela sobe 0,8 m e anda 0,6 m na horizontal até cada estaca. Calcule a força na biela e no tirante.",
+          "passos": [
+            "<b>Carga por estaca.</b> R = 1.600 ÷ 2 = 800 kN.",
+            "<b>Triângulo.</b> Catetos 0,6 e 0,8 → hipotenusa 1,0 m (o 3-4-5). sen α = 0,8 ÷ 1,0 = 0,8; tg α = 0,8 ÷ 0,6 = 4/3.",
+            "<b>Biela.</b> C = R ÷ sen α = 800 ÷ 0,8 = <b>1.000 kN</b> (compressão).",
+            "<b>Tirante.</b> T = R ÷ tg α = 800 × 3/4 = <b>600 kN</b> (tração)."
+          ],
+          "resposta": "<b>C = 1.000 kN e T = 600 kN</b>. Checagem: 1.000² = 800² + 600², como no triângulo 3-4-5."
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Bloco sobre <b>3 estacas</b> recebe P = 900 kN. Cada biela tem sen α = 0,75. Qual é a força em cada biela?",
+          "alternativas": [
+            "225 kN",
+            "300 kN",
+            "450 kN",
+            "400 kN",
+            "600 kN"
+          ],
+          "correta": 3,
+          "explicacao": "R = 900 ÷ 3 = 300 kN. C = R ÷ sen α = 300 ÷ 0,75 = 400 kN. 300 kN é só a reação da estaca; 225 multiplicou por 0,75 em vez de dividir; 450 e 600 dividiram a carga por 2 estacas."
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Pilar com 1.800 kN de carga vertical permanente. Estacas com carga admissível de 600 kN cada. Com o peso próprio mínimo do bloco (5%), quantas estacas?",
+          "alternativas": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "correta": 1,
+          "explicacao": "1.800 × 1,05 = 1.890 kN. 1.890 ÷ 600 = 3,15. Número de estacas se arredonda sempre para cima: 4. Quem marca 3 esqueceu o peso próprio ou arredondou para baixo."
+        },
+        {
+          "t": "dica",
+          "titulo": "Olho na banca: contas de fundação",
+          "html": "<ul><li>Converta antes: <b>MPa × 1.000 = kN/m²</b>.</li><li>Some os <b>5%</b> de peso próprio só quando o enunciado pede ou cita a norma.</li><li>Número de estacas: <b>sempre para cima</b>.</li><li>Bielas: divida por <b>sen α</b> (biela) e por <b>tg α</b> (tirante). Quem usa cosseno cai no distrator.</li></ul><div class=\"callout\">Números que fecham: triângulo <b>3-4-5</b> (sen 0,8 e 0,6), α = 45° (sen ≈ 0,7, tg = 1), α = 30° (sen = 0,5).</div>"
+        }
+      ]
+    },
+    {
+      "id": "ce15-l4",
+      "titulo": "Rasa ou profunda, segurança e controle na obra",
+      "min": 6,
+      "telas": [
+        {
+          "t": "conceito",
+          "titulo": "Sapata a 3 m de profundidade é fundação profunda?",
+          "html": "<p>Não necessariamente. A NBR 6122:2022 classifica pela relação entre profundidade <b>D</b> e menor dimensão <b>B</b>:</p><svg viewBox=\"0 0 320 210\"><line x1=\"10\" y1=\"30\" x2=\"310\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"14\" y=\"24\" font-size=\"12\" fill=\"currentColor\">terreno</text><rect x=\"50\" y=\"70\" width=\"70\" height=\"16\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><rect x=\"78\" y=\"30\" width=\"14\" height=\"40\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"36\" y1=\"30\" x2=\"36\" y2=\"86\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"30\" y=\"62\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">D</text><text x=\"85\" y=\"104\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">B</text><text x=\"85\" y=\"130\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">RASA</text><text x=\"85\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">D < 2 × B</text><rect x=\"226\" y=\"30\" width=\"14\" height=\"150\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"214\" y1=\"30\" x2=\"214\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"208\" y=\"110\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">D</text><text x=\"233\" y=\"196\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">B</text><text x=\"250\" y=\"110\" font-size=\"13\" fill=\"currentColor\">PROFUNDA</text><text x=\"250\" y=\"128\" font-size=\"13\" fill=\"currentColor\">D > 8 × B</text><text x=\"250\" y=\"146\" font-size=\"13\" fill=\"currentColor\">e D ≥ 3 m</text></svg><p>Sapata de B = 2 m a 3 m de profundidade: 3 < 2 × 2 = 4 → <b>rasa</b>. Rasas: sapata, bloco (sem armadura), radier (recebe mais de 70% das cargas). Profundas: estaca e tubulão (base alargada de até 1,8 m de altura).</p>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Uma broca de 25 cm de diâmetro e 3,0 m de comprimento é, pela NBR 6122:2022, fundação:",
+          "alternativas": [
+            "rasa, porque tem menos de 5 m",
+            "profunda, porque 3,0 m passa de 8 × 0,25 = 2,0 m e atinge o mínimo de 3,0 m",
+            "rasa, porque 3,0 m é menos de 2 × 3,0 m",
+            "profunda, porque toda estaca é profunda, qualquer que seja o comprimento"
+          ],
+          "correta": 1,
+          "explicacao": "Item 3.27: profunda tem a ponta a mais de 8 vezes a menor dimensão e no mínimo 3,0 m. 8 × 0,25 = 2,0 m < 3,0 m, e 3,0 m atinge o mínimo. Não existe limite de 5 m; e o critério das 2 vezes usa a menor dimensão (0,25 m), não o comprimento."
+        },
+        {
+          "t": "conceito",
+          "titulo": "Capacidade de carga e fator de segurança",
+          "html": "<p>A estaca resiste pela <b>ponta</b> e pelo <b>atrito lateral</b>: Q<sub>u</sub> = Q<sub>p</sub> + Q<sub>l</sub>.</p><svg viewBox=\"0 0 320 200\"><line x1=\"40\" y1=\"30\" x2=\"280\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><rect x=\"145\" y=\"10\" width=\"30\" height=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><polygon points=\"160,0 152,10 168,10\" fill=\"currentColor\"/><text x=\"184\" y=\"14\" font-size=\"12\" fill=\"currentColor\">carga Q</text><line x1=\"135\" y1=\"70\" x2=\"135\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"131,56 139,56 135,48\" fill=\"currentColor\"/><line x1=\"185\" y1=\"70\" x2=\"185\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"181,56 189,56 185,48\" fill=\"currentColor\"/><line x1=\"135\" y1=\"105\" x2=\"135\" y2=\"87\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"131,91 139,91 135,83\" fill=\"currentColor\"/><line x1=\"185\" y1=\"105\" x2=\"185\" y2=\"87\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"181,91 189,91 185,83\" fill=\"currentColor\"/><line x1=\"135\" y1=\"140\" x2=\"135\" y2=\"122\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"131,126 139,126 135,118\" fill=\"currentColor\"/><line x1=\"185\" y1=\"140\" x2=\"185\" y2=\"122\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"181,126 189,126 185,118\" fill=\"currentColor\"/><text x=\"195\" y=\"90\" font-size=\"12\" fill=\"currentColor\">atrito lateral Ql</text><text x=\"80\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">fuste</text><line x1=\"160\" y1=\"196\" x2=\"160\" y2=\"178\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"154,184 166,184 160,174\" fill=\"currentColor\"/><text x=\"172\" y=\"192\" font-size=\"12\" fill=\"currentColor\">ponta Qp</text></svg><table><thead><tr><th>Fundação</th><th>FS global</th><th>Com provas de carga</th></tr></thead><tbody><tr><td>Rasa</td><td>3,0</td><td>2,0</td></tr><tr><td>Profunda</td><td>2,0</td><td>1,6</td></tr></tbody></table><p>NBR 6122:2022, 6.2.1. Admissível = ruptura ÷ FS. Q<sub>p</sub> e Q<sub>l</sub> vêm do SPT por métodos semiempíricos (Aoki-Velloso, Décourt-Quaresma).</p>"
+        },
+        {
+          "t": "exemplo",
+          "titulo": "Carga admissível de uma estaca",
+          "enunciado": "Por um método semiempírico, uma estaca tem 400 kN de ponta e 800 kN de atrito lateral. Qual é a carga admissível?",
+          "passos": [
+            "<b>Ruptura.</b> Q<sub>u</sub> = 400 + 800 = 1.200 kN.",
+            "<b>Fator de segurança.</b> Fundação profunda, método semiempírico: FS = 2,0 (NBR 6122:2022, 6.2.1.2.1).",
+            "<b>Admissível.</b> 1.200 ÷ 2,0 = <b>600 kN</b>."
+          ],
+          "resposta": "<b>600 kN</b>. Se a capacidade viesse de provas de carga, FS = 1,6: 1.200 ÷ 1,6 = 750 kN. Numa sapata, o FS seria 3,0."
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Estacas atravessam uma argila mole sobre a qual acabou de ser lançado um aterro. A argila recalca mais que as estacas. O que acontece?",
+          "alternativas": [
+            "Surge atrito negativo, que acrescenta carga às estacas",
+            "O atrito lateral aumenta a favor da segurança",
+            "As estacas passam a trabalhar só à tração",
+            "Nada muda, porque a ponta está em solo firme"
+          ],
+          "correta": 0,
+          "explicacao": "Atrito negativo (NBR 6122:2022, 3.2 e 5.8): quando o solo em volta recalca mais que a estaca, ele \"pendura\" peso nela, em vez de ajudar. Deve ser considerado no projeto. Aterro recente sobre argila mole é o caso clássico."
+        },
+        {
+          "t": "conceito",
+          "titulo": "Controle na obra e problemas de projeto",
+          "html": "<table><tbody><tr><td><b>Nega</b></td><td>penetração permanente por golpe (série de 10 golpes)</td></tr><tr><td><b>Repique</b></td><td>parcela elástica da penetração (a estaca \"volta\")</td></tr><tr><td><b>Carregamento dinâmico</b> (PDA)</td><td>golpes instrumentados estimam a carga mobilizada</td></tr><tr><td><b>Integridade</b> (PIT)</td><td>golpe leve de martelo procura falhas no fuste</td></tr><tr><td><b>Prova de carga estática</b></td><td>carrega a estaca de verdade e mede o recalque</td></tr><tr><td><b>Efeito de grupo</b></td><td>estacas próximas interagem; o grupo não rende a soma das isoladas</td></tr></tbody></table><p>Recalque diferencial entre dois pilares ÷ distância = <b>distorção angular</b>.</p>"
+        },
+        {
+          "t": "quiz",
+          "pergunta": "Na cravação de uma estaca pré-moldada, a parcela <b>elástica</b> da penetração máxima causada por um golpe chama-se:",
+          "alternativas": [
+            "nega",
+            "cota de arrasamento",
+            "repique",
+            "atrito negativo"
+          ],
+          "correta": 2,
+          "explicacao": "Repique é a parcela elástica (NBR 6122:2022, 3.36); nega é a parcela permanente (3.34). Pela norma, nega e repique devem ser medidos em todas as estacas pré-moldadas (Anexo E). Cota de arrasamento é o nível onde fica o topo da estaca."
+        },
+        {
+          "t": "dica",
+          "titulo": "O que decorar de fundações",
+          "html": "<ul><li><b>Rasa</b>: D < 2B. <b>Profunda</b>: D > 8B e ≥ 3,0 m. Radier: > 70% das cargas.</li><li>Sapata: lado ≥ <b>60 cm</b>; lastro ≥ <b>5 cm</b>; peso próprio ≥ <b>5%</b>; área comprimida <b>2/3</b> (característica) ou <b>1/2</b> (cálculo); alavanca: <b>50%</b> do alívio; vento: <b>+30%</b>.</li><li>FS: rasa <b>3,0</b>; profunda <b>2,0</b>.</li><li>Broca: trado manual, ≥ 3,0 m, ≤ 100 kN.</li><li><b>Reforço</b>: estaca mega ou raiz, alargamento da sapata, injeções, jet grouting.</li><li>Cabeça da estaca: corte plano e perpendicular ao eixo, sobre lastro ≥ 5 cm, na cota de arrasamento.</li></ul>"
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "ce15-f1",
+      "frente": "Qual é o critério da NBR 6122:2022 para fundação rasa?",
+      "verso": "Base assentada a uma profundidade menor que 2 vezes a menor dimensão da fundação (item 3.28)."
+    },
+    {
+      "id": "ce15-f2",
+      "frente": "Qual é o critério da NBR 6122:2022 para fundação profunda?",
+      "verso": "Ponta ou base a mais de 8 vezes a menor dimensão em planta e no mínimo 3,0 m de profundidade (item 3.27)."
+    },
+    {
+      "id": "ce15-f3",
+      "frente": "Dimensão mínima de uma sapata (NBR 6122:2022)?",
+      "verso": "60 cm (item 7.7.1)."
+    },
+    {
+      "id": "ce15-f4",
+      "frente": "Espessura mínima do lastro de concreto magro sob sapata?",
+      "verso": "5 cm (NBR 6122:2022, item 7.7.3)."
+    },
+    {
+      "id": "ce15-f5",
+      "frente": "Peso próprio mínimo de sapata ou bloco de coroamento a considerar?",
+      "verso": "5% da carga vertical permanente (NBR 6122:2022, item 5.6)."
+    },
+    {
+      "id": "ce15-f6",
+      "frente": "Área comprimida mínima de sapata com carga excêntrica?",
+      "verso": "2/3 da área total com solicitações características; 50% com solicitações de cálculo (NBR 6122:2022, item 7.6.2)."
+    },
+    {
+      "id": "ce15-f7",
+      "frente": "Quanto do alívio causado pela viga alavanca entra no projeto da fundação?",
+      "verso": "Só 50% do alívio (NBR 6122:2022, item 5.7)."
+    },
+    {
+      "id": "ce15-f8",
+      "frente": "Vento como ação variável principal: quanto a tensão ou carga admissível pode subir?",
+      "verso": "Até 30% (NBR 6122:2022, item 6.3.2)."
+    },
+    {
+      "id": "ce15-f9",
+      "frente": "Profundidade mínima de sapata na divisa?",
+      "verso": "1,5 m, salvo apoio em rocha (NBR 6122:2022, item 7.7.2)."
+    },
+    {
+      "id": "ce15-f10",
+      "frente": "O que é radier?",
+      "verso": "Fundação rasa com rigidez para receber e distribuir mais de 70% das cargas da estrutura (NBR 6122:2022, item 3.35)."
+    },
+    {
+      "id": "ce15-f11",
+      "frente": "Qual a diferença entre bloco e sapata?",
+      "verso": "Bloco: rasa, de concreto (ou alvenaria, pedra) sem armadura, com a tração resistida pelo próprio material. Sapata: rasa, de concreto armado."
+    },
+    {
+      "id": "ce15-f12",
+      "frente": "Estaca broca: como é e qual o limite?",
+      "verso": "Perfurada com trado manual e cheia de concreto; comprimento mínimo de 3,0 m; cargas de até 100 kN (NBR 6122:2022, item 3.5)."
+    },
+    {
+      "id": "ce15-f13",
+      "frente": "Palavras-chave da estaca Strauss?",
+      "verso": "Sonda ou piteira dentro de tubo de revestimento; concreto lançado e apiloado enquanto o tubo é retirado (item 3.24)."
+    },
+    {
+      "id": "ce15-f14",
+      "frente": "Palavras-chave da estaca Franki?",
+      "verso": "Cravação de um tubo por golpes de pilão e base alargada; vibra bastante (item 3.16)."
+    },
+    {
+      "id": "ce15-f15",
+      "frente": "Palavras-chave da estaca hélice contínua monitorada?",
+      "verso": "Trado helicoidal contínuo introduzido por rotação; concreto bombeado pela haste ao subir; armadura colocada depois da concretagem (item 3.17)."
+    },
+    {
+      "id": "ce15-f16",
+      "frente": "Palavras-chave da estaca raiz?",
+      "verso": "Perfuração rotativa ou rotopercussiva com revestimento recuperado; preenchida com argamassa; armada em todo o comprimento (item 3.23)."
+    },
+    {
+      "id": "ce15-f17",
+      "frente": "Estaca mega (prensada, de reação): como entra no solo?",
+      "verso": "Por macaco hidráulico reagindo contra uma estrutura existente ou montada para isso (item 3.13). Muito usada em reforço."
+    },
+    {
+      "id": "ce15-f18",
+      "frente": "Requisitos do concreto da estaca Strauss?",
+      "verso": "fck ≥ 20 MPa; consumo de cimento ≥ 300 kg/m³; abatimento de 8 a 12 cm; armada só com diâmetro ≥ 32 cm (NBR 6122:2022, Anexo G)."
+    },
+    {
+      "id": "ce15-f19",
+      "frente": "Fator de segurança global de fundação rasa?",
+      "verso": "3,0; cai para 2,0 com duas ou mais provas de carga (NBR 6122:2022, Tabela 1)."
+    },
+    {
+      "id": "ce15-f20",
+      "frente": "Fator de segurança global de estaca por método semiempírico?",
+      "verso": "2,0 (NBR 6122:2022, 6.2.1.2.1); com provas de carga, 1,6."
+    },
+    {
+      "id": "ce15-f21",
+      "frente": "Nega x repique?",
+      "verso": "Nega: penetração permanente por golpe. Repique: parcela elástica da penetração (NBR 6122:2022, itens 3.34 e 3.36)."
+    },
+    {
+      "id": "ce15-f22",
+      "frente": "O que é atrito negativo?",
+      "verso": "Atrito lateral que carrega a estaca para baixo quando o solo em volta recalca mais que ela (ex.: aterro sobre argila mole). NBR 6122:2022, item 3.2."
+    },
+    {
+      "id": "ce15-f23",
+      "frente": "Bloco sobre 2 estacas: força na biela e no tirante?",
+      "verso": "R = P/2. Biela: C = R ÷ sen α. Tirante: T = R ÷ tg α (α = ângulo da biela com a horizontal)."
+    },
+    {
+      "id": "ce15-f24",
+      "frente": "O que é cota de arrasamento?",
+      "verso": "Nível em que deve ficar o topo da estaca ou tubulão, depois de cortado o excesso (NBR 6122:2022, item 3.9)."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "ce15-q1",
+      "sub": "estaca Strauss: processo executivo",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Em uma obra, a estaca é executada com tripé e sonda (piteira), que escava o solo dentro de um tubo metálico de revestimento cravado em toda a profundidade. Em seguida, o concreto é lançado e apiloado enquanto o tubo é retirado. Trata-se da estaca",
+      "alternativas": [
+        "Franki.",
+        "hélice contínua monitorada.",
+        "Strauss.",
+        "raiz.",
+        "broca."
+      ],
+      "correta": 2,
+      "explicacao": "As palavras-chave do enunciado são <b>tripé, sonda (piteira) e revestimento metálico</b> retirado durante a concretagem com apiloamento: isso define a <b>estaca Strauss</b> (NBR 6122:2022, item 3.24). Por que as outras não servem: a <b>Franki</b> também usa tubo, mas é cravada por golpes de pilão sobre uma bucha e tem base alargada; a <b>hélice contínua</b> usa trado helicoidal introduzido por rotação, com concreto bombeado pela haste; a <b>raiz</b> é perfurada por equipamento rotativo e preenchida com argamassa, armada em todo o comprimento; a <b>broca</b> é feita com trado manual, sem revestimento. O erro mais comum é confundir Strauss com Franki porque as duas usam tubo: lembre que a Franki tem pilão e base alargada, e a Strauss tem piteira.",
+      "fonte": "NBR 6122:2022, item 3.24 e Anexo G"
+    },
+    {
+      "id": "ce15-q2",
+      "sub": "estaca raiz: processo executivo",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Para reforçar a fundação de um prédio antigo, com pé-direito baixo e sem poder gerar vibração, foi especificada uma estaca perfurada por rotação com revestimento recuperado, armada em todo o comprimento e preenchida com argamassa de cimento e areia. Essa estaca é a",
+      "alternativas": [
+        "Franki.",
+        "microestaca injetada.",
+        "Strauss.",
+        "pré-moldada cravada.",
+        "raiz."
+      ],
+      "correta": 4,
+      "explicacao": "A NBR 6122:2022 (item 3.23 e Anexo K) define a <b>estaca raiz</b> como estaca moldada in loco, executada por perfuração rotativa ou rotopercussiva, com revestimento recuperado, <b>armada em todo o comprimento</b> e preenchida com <b>argamassa de cimento e areia</b>. O equipamento é pequeno e não gera vibração, por isso é clássica em reforço. Os distratores: a <b>microestaca</b> também é perfurada e armada, mas é injetada com <b>calda de cimento</b> por tubo com válvulas (item 3.32), não preenchida com argamassa; a <b>Franki</b> e a <b>pré-moldada cravada</b> geram vibração por golpes, o oposto do pedido; a <b>Strauss</b> usa piteira e concreto apiloado, não argamassa. A dupla \"argamassa + armada em todo o comprimento\" é a assinatura da raiz.",
+      "fonte": "NBR 6122:2022, item 3.23 e Anexo K"
+    },
+    {
+      "id": "ce15-q3",
+      "sub": "hélice contínua monitorada",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Sobre a estaca hélice contínua monitorada, assinale a alternativa correta.",
+      "alternativas": [
+        "A armadura é colocada depois da concretagem.",
+        "O concreto é lançado e apiloado com soquete.",
+        "A base é alargada por golpes de pilão.",
+        "A perfuração usa sonda e tubo metálico de revestimento.",
+        "O fuste é preenchido com argamassa injetada."
+      ],
+      "correta": 0,
+      "explicacao": "Na hélice contínua (NBR 6122:2022, item 3.17 e Anexo N), um trado helicoidal contínuo é introduzido no solo por <b>rotação</b>; ao ser retirado, o <b>concreto é bombeado pela haste central</b>, ocupando o furo sem que ele fique aberto. Como o furo é preenchido simultaneamente, a <b>armadura só pode ser introduzida depois da concretagem</b>, empurrada no concreto fresco. Todas as fases são monitoradas eletronicamente. Os distratores descrevem outras estacas: concreto apiloado e sonda com tubo metálico são da <b>Strauss</b>; base alargada por pilão é da <b>Franki</b>; preenchimento com argamassa é da <b>raiz</b>. O erro típico é imaginar que a armadura vai antes, como numa estaca escavada comum.",
+      "fonte": "NBR 6122:2022, item 3.17 e Anexo N"
+    },
+    {
+      "id": "ce15-q4",
+      "sub": "estaca broca",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Segundo a NBR 6122, a estaca tipo broca é uma fundação profunda",
+      "alternativas": [
+        "cravada com martelo, para cargas de até 300 kN.",
+        "escavada com trado mecânico e concreto bombeado.",
+        "com revestimento metálico recuperado e argamassa.",
+        "feita com trado manual, de no mínimo 3,0 m e até 100 kN.",
+        "com comprimento mínimo de 6,0 m e base alargada."
+      ],
+      "correta": 3,
+      "explicacao": "A NBR 6122:2022 (item 3.5) define a <b>broca</b> como fundação profunda executada por perfuração com <b>trado manual</b> e preenchida com concreto, com comprimento mínimo de <b>3,0 m</b> e para cargas de até <b>100 kN</b>. É solução de obra pequena, de baixa carga. Os distratores trocam a estaca: trado mecânico com concreto bombeado lembra a <b>hélice contínua</b>; revestimento recuperado e argamassa descrevem a <b>raiz</b>; cravação com martelo é de estaca <b>pré-moldada</b>; base alargada é da <b>Franki</b> ou do tubulão. Os valores 300 kN e 6,0 m não existem para a broca: a VUNESP costuma trocar o limite de 100 kN por outro número redondo.",
+      "fonte": "NBR 6122:2022, item 3.5"
+    },
+    {
+      "id": "ce15-q5",
+      "sub": "rasa x profunda: definição",
+      "dif": 3,
+      "calc": "mental",
+      "enunciado": "De acordo com os critérios da NBR 6122 para classificar fundações em rasas ou profundas, assinale a alternativa correta.",
+      "alternativas": [
+        "Sapata de 1,0 m de largura com base a 2,5 m é rasa.",
+        "Sapata de 2,0 m de largura com base a 3,5 m é rasa.",
+        "Estaca de 30 cm com ponta a 2,7 m é profunda.",
+        "Profunda exige ponta a mais de 5 vezes a menor dimensão.",
+        "Toda fundação com base abaixo de 3,0 m é profunda."
+      ],
+      "correta": 1,
+      "explicacao": "Critérios da NBR 6122:2022: <b>rasa</b> tem a base a profundidade <b>menor que 2 vezes</b> a menor dimensão (item 3.28); <b>profunda</b> tem a ponta a mais de <b>8 vezes</b> a menor dimensão em planta e <b>no mínimo 3,0 m</b> (item 3.27). Teste cada caso:<br>1. Sapata de 2,0 m: 2 × 2,0 = 4,0 m; 3,5 m &lt; 4,0 m, logo é <b>rasa</b> (correta), mesmo estando abaixo de 3 m.<br>2. Sapata de 1,0 m: 2 × 1,0 = 2,0 m; 2,5 m &gt; 2,0 m, então não é rasa.<br>3. Estaca de 0,30 m: 8 × 0,30 = 2,4 m é atendido, mas a ponta a 2,7 m não chega aos 3,0 m mínimos; não se enquadra como profunda.<br>4. O fator da profunda é 8, não 5.<br>5. Profundidade absoluta sozinha não classifica: a sapata de 2,0 m a 3,5 m prova isso.",
+      "fonte": "NBR 6122:2022, itens 3.27 e 3.28"
+    },
+    {
+      "id": "ce15-q6",
+      "sub": "peso próprio de sapata (5%) e área da base",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Um pilar transmite carga vertical permanente de 1.000 kN a uma sapata, em solo com tensão admissível de 0,25 MPa. Considerando o peso próprio mínimo da sapata exigido pela NBR 6122 e desprezando outras ações, a área mínima da base é",
+      "alternativas": [
+        "4,0 m².",
+        "4,4 m².",
+        "4,2 m².",
+        "42 m².",
+        "0,42 m²."
+      ],
+      "correta": 2,
+      "explicacao": "1. A NBR 6122:2022 (item 5.6) manda considerar o peso próprio de sapatas e blocos de coroamento com no mínimo <b>5% da carga vertical permanente</b>: 0,05 × 1.000 = 50 kN.<br>2. Carga total: 1.000 + 50 = 1.050 kN.<br>3. Unidade: 0,25 MPa = 250 kPa = 250 kN/m².<br>4. Área = 1.050 ÷ 250 = <b>4,2 m²</b>.<br>Distratores: 4,0 m² vem de esquecer o peso próprio (1.000 ÷ 250); 4,4 m² usa 10% em vez de 5% (1.100 ÷ 250); 42 m² e 0,42 m² são erros de conversão de MPa para kN/m² (dividir por 25 ou por 2.500).",
+      "fonte": "NBR 6122:2022, item 5.6"
+    },
+    {
+      "id": "ce15-q7",
+      "sub": "sapata com carga excêntrica: área comprimida",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Uma sapata de 2,0 m × 3,0 m recebe carga excêntrica. Verificando com solicitações características, a NBR 6122 exige que a área comprimida da base seja de, no mínimo,",
+      "alternativas": [
+        "4,0 m².",
+        "3,0 m².",
+        "4,5 m².",
+        "2,0 m².",
+        "6,0 m²."
+      ],
+      "correta": 0,
+      "explicacao": "1. Área total: 2,0 × 3,0 = 6,0 m².<br>2. A NBR 6122:2022 (item 7.6.2) exige área comprimida de no mínimo <b>2/3 da área total</b> quando se usam solicitações <b>características</b>, e de no mínimo <b>50%</b> com solicitações <b>de cálculo</b>.<br>3. 2/3 × 6,0 = <b>4,0 m²</b>.<br>Distratores: 3,0 m² é a regra dos 50%, que vale para solicitações de cálculo (a troca entre as duas é a pegadinha preferida da banca); 4,5 m² usa 75%, valor que não está na norma; 2,0 m² é 1/3, confundindo a área comprimida com a que pode \"descolar\"; 6,0 m² exigiria base inteira comprimida, o que a norma não impõe.",
+      "fonte": "NBR 6122:2022, item 7.6.2"
+    },
+    {
+      "id": "ce15-q8",
+      "sub": "valores da NBR 6122 para sapatas",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Quanto às prescrições da NBR 6122 para sapatas, assinale a alternativa correta.",
+      "alternativas": [
+        "A menor dimensão em planta deve ser de no mínimo 50 cm.",
+        "O lastro de concreto magro deve ter no mínimo 3 cm.",
+        "Sapata de divisa deve ficar a no mínimo 1,0 m de profundidade.",
+        "O peso próprio deve ser de no mínimo 10% da carga permanente.",
+        "O lastro de concreto magro deve ter no mínimo 5 cm."
+      ],
+      "correta": 4,
+      "explicacao": "Os números da NBR 6122:2022 para sapatas: dimensão mínima em planta de <b>60 cm</b> (item 7.7.1); <b>lastro</b> de concreto magro de no mínimo <b>5 cm</b> (item 7.7.3); em divisa com vizinhos, profundidade não inferior a <b>1,5 m</b>, salvo sobre rocha (item 7.7.2); peso próprio de sapata ou bloco de no mínimo <b>5%</b> da carga vertical permanente (item 5.6). Assim, só a opção do lastro de 5 cm está correta. Os distratores trocam cada número por um vizinho plausível (50 cm, 3 cm, 1,0 m, 10%), exatamente como a VUNESP faz. Dica para decorar: \"5, 60, 1,5 e 5%\" — lastro, sapata, divisa e peso próprio.",
+      "fonte": "NBR 6122:2022, itens 5.6, 7.7.1, 7.7.2 e 7.7.3"
+    },
+    {
+      "id": "ce15-q9",
+      "sub": "viga alavanca: alívio de 50%",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Um pilar interno, com carga de 1.000 kN, está ligado por viga alavanca a um pilar de divisa. O cálculo, feito só com as cargas permanentes, indica alívio de 160 kN no pilar interno. Pela NBR 6122, a fundação do pilar interno deve ser dimensionada para",
+      "alternativas": [
+        "840 kN.",
+        "920 kN.",
+        "1.000 kN.",
+        "1.080 kN.",
+        "500 kN."
+      ],
+      "correta": 1,
+      "explicacao": "1. A viga alavanca leva a carga do pilar de divisa até o centro da sapata e, por equilíbrio, \"puxa para cima\" o pilar interno, gerando um alívio.<br>2. A NBR 6122:2022 (item 5.7) manda considerar apenas <b>50% desse alívio</b> no dimensionamento da fundação, por segurança.<br>3. 50% de 160 = 80 kN; 1.000 − 80 = <b>920 kN</b>.<br>Distratores: 840 kN desconta o alívio inteiro (o erro mais comum); 1.000 kN ignora o alívio, o que é seguro mas não é o que a norma prescreve; 1.080 kN soma o alívio em vez de subtrair; 500 kN aplica os 50% sobre a carga do pilar, e não sobre o alívio.",
+      "fonte": "NBR 6122:2022, item 5.7"
+    },
+    {
+      "id": "ce15-q10",
+      "sub": "vento como ação principal: majoração de 30%",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Em um galpão, a sapata está em solo de tensão admissível 0,30 MPa. Em uma combinação em que o vento é a ação variável principal, a NBR 6122 permite adotar tensão admissível de até",
+      "alternativas": [
+        "0,30 MPa.",
+        "0,33 MPa.",
+        "0,36 MPa.",
+        "0,39 MPa.",
+        "0,45 MPa."
+      ],
+      "correta": 3,
+      "explicacao": "1. A NBR 6122:2022 (item 6.3.2) permite <b>majorar em até 30%</b> as tensões ou cargas admissíveis quando o <b>vento</b> é a ação variável principal, caso típico de galpões, torres, reservatórios elevados e silos. A ideia é que o vento máximo é raro e de curta duração.<br>2. 0,30 × 1,30 = <b>0,39 MPa</b>.<br>Distratores: 0,30 MPa ignora a permissão da norma; 0,33 MPa aplica 10%; 0,36 MPa aplica 20%; 0,45 MPa aplica 50%, valor que lembra a regra da viga alavanca e não a do vento.",
+      "fonte": "NBR 6122:2022, item 6.3.2"
+    },
+    {
+      "id": "ce15-q11",
+      "sub": "sapata associada, corrida e bloco",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Considere as afirmações sobre fundações rasas. I. Sapata associada é comum a dois pilares. II. Bloco é de concreto armado, com armadura para resistir à tração. III. Sapata corrida recebe carga distribuída linearmente. Está correto o que se afirma em",
+      "alternativas": [
+        "I e III, apenas.",
+        "I, apenas.",
+        "II e III, apenas.",
+        "I e II, apenas.",
+        "I, II e III."
+      ],
+      "correta": 0,
+      "explicacao": "Definições da NBR 6122:2022:<br>I. <b>Correta</b>: sapata associada é a sapata comum a dois pilares (item 3.39), usada quando as sapatas isoladas se sobrepõem.<br>II. <b>Errada</b>: o <b>bloco</b> é dimensionado para que as tensões de tração sejam resistidas <b>pelo próprio material</b> (concreto simples, alvenaria ou pedras), <b>sem armadura</b> (item 3.3). Por isso ele é alto, com ângulo β ≥ 60° (item 7.8.2). Quem leva armadura para resistir à flexão é a <b>sapata</b>.<br>III. <b>Correta</b>: sapata corrida é sujeita a carga distribuída linearmente, como a de uma parede (item 3.40).<br>A pegadinha é a II: confundir bloco de fundação (rasa, sem armadura) com bloco de coroamento de estacas.",
+      "fonte": "NBR 6122:2022, itens 3.3, 3.39 e 3.40"
+    },
+    {
+      "id": "ce15-q12",
+      "sub": "radier",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "O elemento de fundação rasa com rigidez suficiente para receber e distribuir mais de 70% das cargas da estrutura é denominado",
+      "alternativas": [
+        "sapata associada.",
+        "bloco de coroamento.",
+        "radier.",
+        "sapata corrida.",
+        "tubulão."
+      ],
+      "correta": 2,
+      "explicacao": "Pela NBR 6122:2022 (item 3.35), <b>radier</b> é a fundação rasa dotada de rigidez para receber e distribuir <b>mais de 70% das cargas</b> da estrutura: é uma grande laje apoiada no solo, usada quando as sapatas ocupariam quase toda a área de projeção ou quando se quer reduzir recalques diferenciais. Distratores: a <b>sapata associada</b> recebe apenas dois pilares; a <b>sapata corrida</b> recebe carga linear, como a de uma parede; o <b>bloco de coroamento</b> liga a cabeça das estacas ao pilar e não distribui carga diretamente ao solo; o <b>tubulão</b> é fundação profunda. O número 70% é o que a banca costuma trocar.",
+      "fonte": "NBR 6122:2022, item 3.35"
+    },
+    {
+      "id": "ce15-q13",
+      "sub": "tubulão",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Sobre tubulões, segundo a NBR 6122, assinale a alternativa correta.",
+      "alternativas": [
+        "São fundações rasas com base alargada.",
+        "A base pode ter até 2,5 m de altura.",
+        "A base alargada deve ter ângulo β de no mínimo 45°.",
+        "Dispensam a descida de pessoas na escavação.",
+        "Há descida de pessoas ao menos na etapa final."
+      ],
+      "correta": 4,
+      "explicacao": "O tubulão é <b>fundação profunda</b> em que, ao menos na etapa final da escavação, <b>há descida de pessoas</b>, para alargar a base ou limpar o fundo (NBR 6122:2022, item 3.49). É essa descida que o diferencia de uma estaca escavada de grande diâmetro. A base alargada deve ter <b>altura não superior a 1,8 m</b> e ângulo <b>β ≥ 60°</b> (item 8.2.3.6.1). Distratores: tubulão não é fundação rasa; 2,5 m e 45° trocam os limites da norma por valores vizinhos; dizer que dispensa a descida de pessoas contradiz a própria definição. Atenção: a NR-18 revisada em 2020 passou a proibir a execução de tubulão a ar comprimido; abaixo do nível d’água, hoje se usam estaca escavada com fluido, hélice contínua ou rebaixamento do lençol.",
+      "fonte": "NBR 6122:2022, itens 3.49 e 8.2.3.6.1"
+    },
+    {
+      "id": "ce15-q14",
+      "sub": "estaca Franki: processo e limitações",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Sobre a estaca Franki, é correto afirmar que",
+      "alternativas": [
+        "é feita com trado contínuo e concreto bombeado.",
+        "é cravada por golpes de pilão e tem base alargada.",
+        "não gera vibração, servindo junto a prédios frágeis.",
+        "é preenchida com argamassa e armada no comprimento.",
+        "é introduzida por macaco reagindo na estrutura."
+      ],
+      "correta": 1,
+      "explicacao": "A <b>Franki</b> (NBR 6122:2022, item 3.16 e Anexo H) é estaca moldada in loco, executada pela cravação de um tubo com <b>golpes de pilão</b> sobre uma bucha de material seco, com <b>base alargada</b> e fuste armado. Por ser cravada com impacto, gera <b>vibração</b> e pode levantar estacas vizinhas; a norma pede cuidados, como pré-furo (Anexo H). Por isso a opção que diz que ela não gera vibração está errada: é justamente a sua principal limitação perto de construções sensíveis. Demais distratores: trado contínuo e concreto bombeado são da <b>hélice contínua</b>; argamassa e armadura em todo o comprimento, da <b>raiz</b>; macaco hidráulico reagindo contra a estrutura, da estaca <b>mega</b> (de reação).",
+      "fonte": "NBR 6122:2022, item 3.16 e Anexo H"
+    },
+    {
+      "id": "ce15-q15",
+      "sub": "escolha do tipo de estaca conforme o solo",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Uma sondagem indica camada espessa de areia fina submersa, com nível d'água a 1,5 m. Segundo a NBR 6122, entre as estacas a seguir, a que não é recomendada nessa condição é a",
+      "alternativas": [
+        "hélice contínua monitorada.",
+        "escavada com fluido estabilizante.",
+        "pré-moldada de concreto cravada.",
+        "Strauss.",
+        "raiz."
+      ],
+      "correta": 3,
+      "explicacao": "A NBR 6122:2022 (Anexo G, G.2) não recomenda a <b>estaca Strauss</b> em <b>areias submersas</b> e em argilas muito moles saturadas. O motivo: a sonda retira o solo de dentro do revestimento, e abaixo do nível d'água a areia fina tende a fluir para dentro do tubo, e o concreto apiloado pode ficar contaminado ou com seção estrangulada. As demais lidam com água: a <b>hélice contínua</b> nunca deixa o furo aberto, pois o concreto é bombeado enquanto o trado sobe; a <b>escavada com fluido</b> estabiliza o furo com lama bentonítica ou polímero mantido acima do lençol; a <b>pré-moldada cravada</b> desloca o solo, sem escavação; a <b>raiz</b> é revestida durante a perfuração. Quem marca a Strauss como adequada ignora o nível d'água no perfil.",
+      "fonte": "NBR 6122:2022, Anexo G, G.2"
+    },
+    {
+      "id": "ce15-q16",
+      "sub": "dimensionamento geométrico de sapata (abas iguais)",
+      "dif": 3,
+      "calc": "papel",
+      "enunciado": "Um pilar de seção 20 cm × 50 cm transmite 1.150 kN, já incluído o peso próprio da sapata, a um solo com tensão admissível de 0,25 MPa. Para uma sapata retangular com área mínima e abas (balanços) iguais nas duas direções, as dimensões em planta devem ser, aproximadamente,",
+      "alternativas": [
+        "2,0 m × 2,3 m.",
+        "1,5 m × 3,0 m.",
+        "2,3 m × 2,3 m.",
+        "2,0 m × 2,0 m.",
+        "2,15 m × 2,15 m."
+      ],
+      "correta": 0,
+      "explicacao": "1. Área: 0,25 MPa = 250 kN/m²; A = 1.150 ÷ 250 = <b>4,6 m²</b>.<br>2. Abas iguais: o balanço em cada direção é o mesmo, então a diferença entre os lados da sapata é igual à diferença entre os lados do pilar: L − B = 0,50 − 0,20 = <b>0,30 m</b>.<br>3. B × (B + 0,30) = 4,6. Testando B = 2,0: 2,0 × 2,3 = 4,6 m². Logo <b>2,0 m × 2,3 m</b>, com abas de (2,0 − 0,2)/2 = 0,9 m e (2,3 − 0,5)/2 = 0,9 m.<br>Distratores: 2,0 × 2,0 = 4,0 m² não tem área suficiente; 1,5 × 3,0 = 4,5 m² também é insuficiente e tem abas desiguais; 2,15 × 2,15 ≈ 4,62 m² atende à área, mas a sapata quadrada sob pilar retangular dá abas diferentes (0,975 m e 0,825 m); 2,3 × 2,3 atende à área com folga, mas não é a mínima e também tem abas desiguais.",
+      "fonte": "Dimensionamento geométrico usual de sapatas; tensão admissível conforme NBR 6122:2022"
+    },
+    {
+      "id": "ce15-q17",
+      "sub": "bloco sobre 2 estacas: método das bielas",
+      "dif": 3,
+      "calc": "mental",
+      "enunciado": "Um bloco rígido sobre duas estacas recebe do pilar a carga centrada de 1.200 kN (peso do bloco incluído). Cada biela forma com a horizontal ângulo α com sen α = 0,8 e cos α = 0,6. Pelo método das bielas, a força de compressão em cada biela vale",
+      "alternativas": [
+        "450 kN.",
+        "600 kN.",
+        "750 kN.",
+        "1.000 kN.",
+        "1.500 kN."
+      ],
+      "correta": 2,
+      "explicacao": "Modelo de bielas e tirantes (equilíbrio do nó sobre a estaca):<br>1. Cada estaca recebe R = P/2 = 1.200 ÷ 2 = 600 kN.<br>2. A componente vertical da biela equilibra a reação da estaca: C × sen α = R, então C = 600 ÷ 0,8 = <b>750 kN</b>.<br>3. A componente horizontal é a força no tirante: T = C × cos α = 750 × 0,6 = 450 kN (ou T = R/tg α = 600 ÷ 4/3).<br>Distratores: 450 kN é a força no <b>tirante</b>, não na biela; 600 kN é a reação da estaca; 1.000 kN vem de dividir 600 por cos α em vez de sen α; 1.500 kN divide a carga total do pilar por 0,8, esquecendo que ela se reparte entre as duas estacas.",
+      "fonte": "Método das bielas (Blévot) para blocos rígidos sobre estacas"
+    },
+    {
+      "id": "ce15-q18",
+      "sub": "número de estacas com peso próprio do bloco",
+      "dif": 3,
+      "calc": "mental",
+      "enunciado": "Um pilar transmite carga vertical permanente de 2.000 kN a um bloco de coroamento. Cada estaca tem carga admissível de 500 kN. Considerando o peso próprio mínimo do bloco exigido pela NBR 6122, o número mínimo de estacas é",
+      "alternativas": [
+        "3.",
+        "4.",
+        "6.",
+        "9.",
+        "5."
+      ],
+      "correta": 4,
+      "explicacao": "1. A NBR 6122:2022 (item 5.6) exige considerar o peso próprio do bloco de coroamento com no mínimo <b>5% da carga vertical permanente</b>: 0,05 × 2.000 = 100 kN.<br>2. Carga total: 2.000 + 100 = 2.100 kN.<br>3. Número de estacas: 2.100 ÷ 500 = 4,2, arredondado <b>para cima</b>: <b>5 estacas</b>.<br>Distratores: 4 estacas é a armadilha principal, de quem esquece o peso próprio (2.000 ÷ 500 = 4 exato) ou arredonda 4,2 para baixo; 6 estacas vem de aplicar 30% sobre a carga (2.600 ÷ 500 = 5,2), confundindo com a regra do vento; 9 estacas vem de dividir de novo a carga admissível por um fator de segurança 2,0 (2.100 ÷ 250 = 8,4), sendo que a carga admissível já incorpora o FS; 3 estacas não atende à carga.",
+      "fonte": "NBR 6122:2022, item 5.6"
+    },
+    {
+      "id": "ce15-q19",
+      "sub": "hélice contínua monitorada",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "O fiscal da prefeitura acompanha a execução de estacas hélice contínua monitorada nas fundações de uma nova unidade básica de saúde. Segundo a NBR 6122:2022, é correto afirmar que, nesse tipo de estaca,",
+      "alternativas": [
+        "a armadura é posicionada no furo antes de começar a concretagem.",
+        "a perfuração é sustentada por lama bentonítica até o fim da escavação.",
+        "a armadura é introduzida no concreto fresco, após a concretagem.",
+        "o fuste é revestido por camisa metálica recuperada ao final.",
+        "o concreto é lançado pelo topo do furo e apiloado com soquete."
+      ],
+      "correta": 2,
+      "explicacao": "Na hélice contínua monitorada, um trado helicoidal contínuo é introduzido no terreno por rotação. Ao atingir a cota, o concreto é bombeado pela haste central enquanto o trado é retirado, e o próprio solo nas hélices sustenta o furo. Como o furo nunca fica aberto e vazio, a armadura só pode ser colocada depois da concretagem, introduzida no concreto ainda fresco (NBR 6122:2022, item 3.17 e Anexo N). Todas as fases são monitoradas eletronicamente.\n\nErros que levam aos distratores:\n- armadura antes da concretagem: é o que se faz em estacas escavadas com furo aberto, como a Strauss ou a escavada com fluido;\n- lama bentonítica: é da estaca escavada com fluido estabilizante, não da hélice;\n- camisa metálica recuperada: descreve a Strauss e a raiz;\n- concreto lançado pelo topo e apiloado: é o processo da Strauss.",
+      "fonte": "NBR 6122:2022, item 3.17 e Anexo N"
+    },
+    {
+      "id": "ce15-q21",
+      "sub": "cota de arrasamento e preparo da cabeça",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Numa estaca escavada com concretagem submersa, a cota de arrasamento está 1,20 m abaixo da plataforma de trabalho. Segundo a NBR 6122:2022, a concretagem deve subir, no mínimo, até que profundidade abaixo da plataforma?",
+      "alternativas": [
+        "1,70 m",
+        "1,20 m",
+        "1,10 m",
+        "0,70 m",
+        "0,20 m"
+      ],
+      "correta": 3,
+      "explicacao": "Na concretagem submersa, o concreto que sobe por último fica misturado com lama e é de má qualidade. Por isso a NBR 6122:2022 (Anexo J) manda concretar até no mínimo 50 cm acima da cota de arrasamento; depois esse excesso é removido no preparo da cabeça.\n\nPassos:\n1. Cota de arrasamento: 1,20 m abaixo da plataforma.\n2. Subir 0,50 m acima dela: 1,20 − 0,50 = 0,70 m abaixo da plataforma.\n\nNo preparo da cabeça (item 8.5.5), a estaca é cortada na cota de arrasamento com seção plana e perpendicular ao eixo, e sob o bloco vai lastro de no mínimo 5 cm.\n\nErros que levam aos distratores:\n- 1,70 m: somou os 50 cm, ficando abaixo do arrasamento;\n- 1,20 m: parou exatamente na cota de arrasamento, deixando concreto contaminado no topo útil;\n- 1,10 m: usou 10 cm de sobra;\n- 0,20 m: usou 1,0 m de sobra, mais do que a norma pede como mínimo.",
+      "fonte": "NBR 6122:2022, Anexo J e item 8.5.5"
+    },
+    {
+      "id": "ce15-q22",
+      "sub": "reforço: estaca mega (prensada)",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Uma escola municipal apresenta recalques. O reforço usará segmentos de estaca cravados um a um por macaco hidráulico, que reage contra a própria estrutura existente, sem vibração e em pé-direito baixo. Trata-se da estaca:",
+      "alternativas": [
+        "Franki.",
+        "mega (prensada).",
+        "hélice contínua.",
+        "Strauss.",
+        "pré-moldada cravada por martelo."
+      ],
+      "correta": 1,
+      "explicacao": "A palavra-chave é macaco hidráulico reagindo contra uma estrutura. A NBR 6122:2022 (item 3.13) define a estaca de reação, chamada mega ou prensada: de concreto ou metálica, introduzida por macaco hidráulico que reage contra estrutura existente ou criada para isso. Por não vibrar e usar equipamento pequeno, é clássica em reforço de fundações de prédios já construídos e com trincas.\n\nPor que as outras não servem:\n- Franki: cravada por golpes de pilão, vibra muito, exatamente o que se quer evitar;\n- hélice contínua: exige perfuratriz grande, inviável sob a estrutura em pé-direito baixo;\n- Strauss: usa tripé, piteira e tubo de revestimento, não macaco;\n- pré-moldada cravada por martelo: golpes geram vibração e precisam de bate-estaca alto.",
+      "fonte": "NBR 6122:2022, item 3.13"
+    },
+    {
+      "id": "ce15-q23",
+      "sub": "microestaca x estaca raiz",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "No reforço de um muro de contenção da prefeitura, a estaca é moldada no local, armada, perfurada por rotação ou rotopercussão e preenchida com calda de cimento injetada por um tubo com válvulas. Pela NBR 6122:2022, essa descrição corresponde à:",
+      "alternativas": [
+        "estaca raiz.",
+        "estaca Strauss.",
+        "estaca hélice contínua.",
+        "estaca escavada com fluido.",
+        "microestaca."
+      ],
+      "correta": 4,
+      "explicacao": "Raiz e microestaca são parecidas: ambas são moldadas no local, armadas e perfuradas por rotação ou rotopercussão. O que separa uma da outra é o material e a forma de preencher o furo.\n- Estaca raiz (item 3.23): preenchida com argamassa de cimento e areia, com revestimento recuperado.\n- Microestaca (item 3.32): injetada com calda de cimento por meio de um tubo com válvulas, o que permite injeções em estágios.\n\nO enunciado cita calda de cimento e tubo com válvulas, então é microestaca.\n\nErros que levam aos distratores:\n- estaca raiz: candidato associa perfuração rotativa e armadura à raiz e não repara no tubo com válvulas;\n- Strauss: perfura com sonda (piteira), sem rotação, e usa concreto apiloado;\n- hélice contínua: concreto bombeado pela haste do trado;\n- escavada com fluido: usa lama ou polímero e concreto submerso.",
+      "fonte": "NBR 6122:2022, itens 3.23 e 3.32"
+    },
+    {
+      "id": "ce15-q24",
+      "sub": "estaca barrete",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "No projeto de uma passagem subterrânea, aparecem estacas de seção retangular, escavadas com clamshell e com fluido estabilizante, concretadas de forma submersa. Esse tipo de estaca é chamado de:",
+      "alternativas": [
+        "estaca Franki.",
+        "estaca raiz.",
+        "estaca barrete.",
+        "estaca Strauss.",
+        "tubulão a céu aberto."
+      ],
+      "correta": 2,
+      "explicacao": "A estaca barrete é uma estaca escavada com fluido estabilizante (lama bentonítica ou polímero), de seção retangular ou composta por retângulos, aberta com clamshell ou hidrofresa e concretada de baixo para cima com tubo tremonha. A seção alongada dá grande área lateral e permite cargas elevadas; é a mesma técnica das paredes-diafragma.\n\nComo descartar as outras:\n- Franki: cravada por pilão, seção circular e base alargada;\n- raiz: perfuração rotativa de pequeno diâmetro, preenchida com argamassa;\n- Strauss: sonda (piteira) e tubo de revestimento, sem fluido, e não serve abaixo do nível d'água em areia;\n- tubulão a céu aberto: exige descida de pessoas para alargar a base, o que é incompatível com escavação sob lama.",
+      "fonte": "NBR 6122:2022 (estacas escavadas com fluido estabilizante)"
+    },
+    {
+      "id": "ce15-q26",
+      "sub": "capacidade de carga de estaca (Décourt-Quaresma)",
+      "dif": 3,
+      "calc": "papel",
+      "enunciado": "Para a ponte de uma estrada vicinal, adotou-se estaca pré-moldada quadrada de 30 cm de lado e 10 m de comprimento. Pelo método de Décourt-Quaresma: atrito lateral unitário q<sub>l</sub> = 10 × (N/3 + 1), em kPa, com N médio ao longo do fuste igual a 12; resistência de ponta q<sub>p</sub> = C × N<sub>p</sub>, com C = 400 kPa (areia) e N<sub>p</sub> = 20. Adotando o fator de segurança global da NBR 6122:2022 para métodos semiempíricos, a carga admissível da estaca é:",
+      "alternativas": [
+        "660 kN.",
+        "1.320 kN.",
+        "440 kN.",
+        "360 kN.",
+        "300 kN."
+      ],
+      "correta": 0,
+      "explicacao": "Capacidade de carga = ponta + atrito lateral; admissível = ruptura ÷ FS.\n\nPassos:\n1. Geometria: perímetro = 4 × 0,30 = 1,20 m; área da ponta = 0,30 × 0,30 = 0,09 m².\n2. Atrito unitário: q<sub>l</sub> = 10 × (12/3 + 1) = 10 × 5 = 50 kPa.\n3. Atrito total: Q<sub>l</sub> = 50 × 1,20 × 10 = 600 kN.\n4. Ponta unitária: q<sub>p</sub> = 400 × 20 = 8.000 kPa.\n5. Ponta total: Q<sub>p</sub> = 8.000 × 0,09 = 720 kN.\n6. Ruptura: 600 + 720 = 1.320 kN.\n7. FS global para método semiempírico em fundação profunda = 2,0 (NBR 6122:2022, 6.2.1.2.1): 1.320 ÷ 2 = 660 kN.\n\nErros que levam aos distratores:\n- 1.320 kN: esqueceu o fator de segurança;\n- 440 kN: usou FS 3,0, que é o de fundação rasa;\n- 360 kN: considerou só a ponta (720 ÷ 2);\n- 300 kN: considerou só o atrito lateral (600 ÷ 2).",
+      "fonte": "NBR 6122:2022, item 6.2.1.2.1; método de Décourt-Quaresma (1978)"
+    },
+    {
+      "id": "ce15-q27",
+      "sub": "número de estacas com peso próprio e FS",
+      "dif": 3,
+      "calc": "mental",
+      "enunciado": "Um pilar da nova sede da prefeitura tem 2.000 kN de carga vertical permanente. Cada estaca tem carga de ruptura de 1.000 kN, estimada por método semiempírico. Considerando o peso próprio mínimo do bloco e o fator de segurança global da NBR 6122:2022, o número mínimo de estacas é:",
+      "alternativas": [
+        "3.",
+        "4.",
+        "5.",
+        "7.",
+        "2."
+      ],
+      "correta": 2,
+      "explicacao": "São três passos encadeados, todos da NBR 6122:2022.\n\n1. Peso próprio do bloco: no mínimo 5% da carga vertical permanente (item 5.6). Carga total = 2.000 × 1,05 = 2.100 kN.\n2. Carga admissível da estaca: método semiempírico em fundação profunda usa FS = 2,0 (item 6.2.1.2.1). 1.000 ÷ 2 = 500 kN.\n3. Número de estacas: 2.100 ÷ 500 = 4,2, arredondado sempre para cima = 5 estacas.\n\nErros que levam aos distratores:\n- 4: esqueceu os 5% de peso próprio (2.000 ÷ 500 = 4);\n- 3: usou a carga de ruptura sem FS (2.100 ÷ 1.000 = 2,1, arredondado para 3);\n- 2: mesmo erro anterior, arredondando para baixo;\n- 7: usou FS 3,0 de fundação rasa (2.100 ÷ 333 ≈ 6,3, arredondado para 7).",
+      "fonte": "NBR 6122:2022, itens 5.6 e 6.2.1.2.1"
+    },
+    {
+      "id": "ce15-q28",
+      "sub": "sapata rígida x flexível",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Uma sapata quadrada de 2,20 m de lado recebe um pilar quadrado de 40 cm de lado. Para que ela seja classificada como rígida pelo critério da NBR 6118:2023, sua altura deve ser de no mínimo:",
+      "alternativas": [
+        "45 cm.",
+        "60 cm.",
+        "73 cm.",
+        "90 cm.",
+        "30 cm."
+      ],
+      "correta": 1,
+      "explicacao": "A NBR 6118:2023 (item 22.6.1) considera rígida a sapata que atende, nas duas direções, h ≥ (a − a<sub>p</sub>) / 3, em que a é a dimensão da sapata e a<sub>p</sub> a do pilar na mesma direção. Sapata rígida tem comportamento de bielas e tensão no solo admitida como uniforme no cálculo simplificado; a flexível trabalha à flexão e exige verificar a punção.\n\nPassos:\n1. a − a<sub>p</sub> = 2,20 − 0,40 = 1,80 m.\n2. h ≥ 1,80 ÷ 3 = 0,60 m = 60 cm.\n\nErros que levam aos distratores:\n- 73 cm: dividiu o lado inteiro da sapata por 3 (2,20 ÷ 3), esquecendo de descontar o pilar;\n- 90 cm: dividiu por 2 em vez de 3;\n- 30 cm: usou só uma aba (0,90 m) dividida por 3;\n- 45 cm: dividiu 1,80 por 4.",
+      "fonte": "NBR 6118:2023, item 22.6.1"
+    },
+    {
+      "id": "ce15-q29",
+      "sub": "recalque diferencial e distorção angular",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Na vistoria de um galpão municipal, dois pilares vizinhos distantes 6 m apresentam recalques de 25 mm e 13 mm. A distorção angular entre eles é:",
+      "alternativas": [
+        "1/240.",
+        "1/462.",
+        "1/158.",
+        "1/50.",
+        "1/500."
+      ],
+      "correta": 4,
+      "explicacao": "Distorção angular é o recalque diferencial entre dois pontos dividido pela distância entre eles (NBR 6122:2022, item 3.33 e Figura 1). É ela, e não o recalque total, que causa trincas na estrutura.\n\nPassos:\n1. Recalque diferencial: 25 − 13 = 12 mm.\n2. Distância na mesma unidade: 6 m = 6.000 mm.\n3. Distorção: 12 ÷ 6.000 = 1/500.\n\nErros que levam aos distratores:\n- 1/240: usou o recalque total do pilar mais recalcado (25 ÷ 6.000);\n- 1/462: usou o recalque do pilar menos recalcado (13 ÷ 6.000);\n- 1/158: somou os recalques (38 ÷ 6.000);\n- 1/50: trocou a unidade da distância, usando 600 em vez de 6.000 mm.",
+      "fonte": "NBR 6122:2022, item 3.33"
+    },
+    {
+      "id": "ce15-q30",
+      "sub": "recalque por adensamento",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Uma creche foi construída sobre camada espessa de argila mole saturada. Anos depois da conclusão, os recalques continuam aumentando lentamente, à medida que a água sai dos poros do solo. Esse recalque é chamado de recalque:",
+      "alternativas": [
+        "por adensamento.",
+        "imediato.",
+        "por colapso.",
+        "por expansão.",
+        "por liquefação."
+      ],
+      "correta": 0,
+      "explicacao": "Em argila saturada, a carga é inicialmente suportada pela água dos poros (excesso de poropressão). Como a argila tem baixa permeabilidade, a água sai devagar e o solo vai se comprimindo ao longo de meses ou anos: é o recalque por adensamento, que caracteriza argilas moles saturadas.\n\nPor que as outras não servem:\n- imediato: ocorre logo na aplicação da carga, sem expulsão significativa de água; predomina em areias e solos não saturados;\n- colapso: queda brusca de volume em solo não saturado e poroso quando é molhado;\n- expansão: aumento de volume de argilas expansivas ao absorver água, o contrário de recalque;\n- liquefação: perda súbita de resistência de areia fofa saturada sob vibração ou sismo.\n\nNa prova, as pistas argila saturada, lentamente e saída de água apontam sempre para adensamento."
+    },
+    {
+      "id": "ce15-q31",
+      "sub": "controle: ensaio de integridade (PIT)",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Para verificar rapidamente se várias estacas de uma obra pública têm falhas no fuste, como estrangulamentos, o fiscal pede um ensaio com golpes leves de martelo de mão no topo e sensor de aceleração. Esse ensaio é o de:",
+      "alternativas": [
+        "prova de carga estática.",
+        "carregamento dinâmico.",
+        "medição de nega e repique.",
+        "integridade (PIT).",
+        "sondagem SPT."
+      ],
+      "correta": 3,
+      "explicacao": "O ensaio de integridade de baixa deformação (PIT) usa um martelo de mão e um acelerômetro no topo da estaca. A onda refletida revela mudanças de seção, trincas ou estrangulamentos no fuste. É rápido e barato, por isso aplicável a muitas estacas, mas não mede capacidade de carga.\n\nComo separar os outros controles:\n- carregamento dinâmico (PDA): golpes do próprio bate-estaca ou de um martelo pesado, com sensores, estimam a carga mobilizada na interface solo-estaca (NBR 6122:2022, 8.2.1.3);\n- prova de carga estática: aplica carga real em estágios e mede o recalque; é demorada e cara;\n- nega e repique: medidos na cravação de pré-moldadas (penetração permanente e parcela elástica por golpe);\n- SPT: é investigação do subsolo, feita antes do projeto, não controle da estaca pronta.\n\nPegadinha: golpe leve e falha no fuste é PIT; golpe pesado e carga é PDA."
+    },
+    {
+      "id": "ce15-q32",
+      "sub": "atrito negativo",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Sobre atrito negativo em estacas de uma obra de drenagem urbana, considere:\nI. Pode surgir quando um aterro recente é lançado sobre argila mole atravessada pelas estacas.\nII. Pode surgir quando o rebaixamento do lençol freático provoca adensamento de argila ao redor das estacas.\nIII. Aumenta a capacidade de carga da estaca, pois o solo passa a ajudá-la.\nEstá correto o que se afirma em:",
+      "alternativas": [
+        "I, apenas.",
+        "I e II, apenas.",
+        "II e III, apenas.",
+        "I e III, apenas.",
+        "I, II e III."
+      ],
+      "correta": 1,
+      "explicacao": "Atrito negativo é o atrito lateral que solicita a estaca quando o solo em volta recalca mais que ela (NBR 6122:2022, item 3.2). O solo passa a puxar a estaca para baixo.\n\nAnálise:\nI. Correta. O aterro carrega a argila mole, que adensa e desce em relação à estaca.\nII. Correta. Rebaixar o lençol aumenta a tensão efetiva na argila, que adensa e recalca; o efeito sobre a estaca é o mesmo do aterro.\nIII. Errada. O atrito negativo é uma carga adicional para baixo e, no trecho em que atua, deixa de existir atrito positivo resistente. Ele piora a situação da estaca e deve ser considerado no projeto geotécnico e estrutural (itens 5.8 e 8.4.3).\n\nErros que levam aos distratores: quem marca I apenas não reconhece o rebaixamento como causa de adensamento; quem inclui III confunde o sentido do atrito, achando que todo atrito ajuda a estaca.",
+      "fonte": "NBR 6122:2022, itens 3.2, 5.8 e 8.4.3"
+    },
+    {
+      "id": "ce15-q33",
+      "sub": "efeito de grupo",
+      "dif": 3,
+      "calc": "mental",
+      "enunciado": "Num bloco com nove estacas pouco espaçadas, o projetista somou a capacidade de nove estacas isoladas e adotou o recalque medido na prova de carga de uma estaca. Sobre o efeito de grupo, segundo a NBR 6122:2022, é correto afirmar que",
+      "alternativas": [
+        "o grupo sempre resiste à soma das estacas isoladas, qualquer que seja o espaçamento.",
+        "o recalque do grupo tende a ser igual ao de uma estaca isolada com a mesma carga.",
+        "a capacidade do grupo não pode superar a de uma sapata hipotética que o envolva.",
+        "o efeito de grupo só existe em estacas que trabalham apenas pela ponta.",
+        "reduzir o espaçamento entre estacas aumenta a eficiência do grupo."
+      ],
+      "correta": 2,
+      "explicacao": "Efeito de grupo é a interação entre estacas ou tubulões de uma mesma fundação ao transmitirem carga ao solo (NBR 6122:2022, item 3.10). Os bulbos de tensão das estacas se sobrepõem e atingem camadas mais profundas. Por isso a norma (item 8.3) exige que a capacidade do grupo não supere a de uma sapata hipotética (bloco equivalente) que envolva o conjunto.\n\nPor que as outras estão erradas:\n- soma das isoladas sempre: ignora a sobreposição de tensões; com estacas próximas, a eficiência pode ser menor que 1;\n- recalque igual ao da isolada: o grupo carrega um volume de solo maior e mais profundo, então em geral recalca mais que uma estaca isolada com a mesma carga por estaca; usar a prova de carga de uma estaca subestima o recalque;\n- só em estacas de ponta: o efeito é marcante justamente nas que trabalham por atrito;\n- reduzir o espaçamento: aumenta a sobreposição e piora a eficiência.",
+      "fonte": "NBR 6122:2022, itens 3.10 e 8.3"
+    },
+    {
+      "id": "ce15-q34",
+      "sub": "capacidade de carga de fundação direta (Terzaghi)",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Na fórmula de capacidade de carga de Terzaghi para sapatas, há parcelas da coesão, da sobrecarga e do peso do solo abaixo da base. Aprofundar a sapata, mantendo o mesmo solo, aumenta diretamente a parcela:",
+      "alternativas": [
+        "da coesão, pois c cresce com a profundidade.",
+        "do peso do solo, pois depende de γ e de B.",
+        "de forma, pois muda a relação entre os lados.",
+        "da sobrecarga, pois q = γ × D cresce com D.",
+        "de inclinação, pois muda a direção da carga."
+      ],
+      "correta": 3,
+      "explicacao": "Na formulação de Terzaghi, a capacidade de carga da fundação direta é a soma de três parcelas:\n- coesão: c × N<sub>c</sub>;\n- sobrecarga: q × N<sub>q</sub>, com q = γ × D (peso do solo acima da cota da base);\n- peso do solo sob a base: ½ × γ × B × N<sub>γ</sub>.\nOs fatores N<sub>c</sub>, N<sub>q</sub> e N<sub>γ</sub> dependem do ângulo de atrito do solo.\n\nAo aprofundar a sapata no mesmo solo, a única grandeza da fórmula que muda é D, e ela aparece na sobrecarga. Logo, cresce a parcela q × N<sub>q</sub>.\n\nErros que levam aos distratores:\n- coesão: c é propriedade do solo; mantido o solo, não muda;\n- peso do solo: depende da largura B, não da profundidade;\n- forma e inclinação: são fatores de correção ligados à geometria em planta e à direção da carga, não à profundidade.\n\nNa prova, Terzaghi aparece em nível conceitual; a tensão admissível vem da ruptura dividida por FS 3,0 (NBR 6122:2022, Tabela 1).",
+      "fonte": "Terzaghi (1943); NBR 6122:2022, item 6.2.1.1"
+    },
+    {
+      "id": "ce15-q35",
+      "sub": "reforço: alargamento de sapata",
+      "dif": 3,
+      "calc": "papel",
+      "enunciado": "A prefeitura vai ampliar o prédio de sua secretaria de obras. Um pilar apoiado em sapata quadrada de 1,80 m de lado tem hoje carga total de 640 kN, já incluído o peso próprio. Com a ampliação, essa carga crescerá 25%. A tensão admissível do solo é de 0,2 MPa. Despreze o acréscimo de peso próprio da parte alargada. Para reforçar a fundação por alargamento, mantendo a forma quadrada, o novo lado da sapata deve ser de no mínimo:",
+      "alternativas": [
+        "2,00 m.",
+        "2,25 m.",
+        "1,80 m.",
+        "4,00 m.",
+        "2,20 m."
+      ],
+      "correta": 0,
+      "explicacao": "O alargamento da sapata é uma das técnicas de reforço de fundação: aumenta-se a área de contato para reduzir a tensão no solo.\n\nPassos:\n1. Nova carga: 640 × 1,25 = 800 kN.\n2. Tensão admissível: 0,2 MPa = 200 kPa = 200 kN/m².\n3. Área necessária: 800 ÷ 200 = 4,0 m².\n4. Lado do quadrado: √4,0 = 2,00 m.\n5. Conferência: a área atual é 1,80² = 3,24 m², que já não basta para 800 kN, mas basta para 640 kN (640 ÷ 200 = 3,2 m²). O reforço é necessário: o lado passa de 1,80 m para 2,00 m (+20 cm, ou seja, 10 cm a mais em cada face).\n\nErros que levam aos distratores:\n- 2,25 m: aplicou os 25% ao lado (1,80 × 1,25), mas a carga é proporcional à área, não ao lado;\n- 1,80 m: esqueceu o acréscimo de carga e concluiu que a sapata atual atende;\n- 4,00 m: confundiu a área (4,0 m²) com o lado;\n- 2,20 m: achou o aumento de 0,20 m no lado e o somou nas duas faces (1,80 + 0,20 + 0,20), dobrando o acréscimo.",
+      "fonte": "NBR 6122:2022 (tensão admissível); 1 kPa = 1 kN/m²"
+    },
+    {
+      "id": "ce15-q36",
+      "sub": "reforço: jet grouting",
+      "dif": 2,
+      "calc": "mental",
+      "enunciado": "Para reforçar o solo sob a fundação de um mercado municipal, um jato de calda de cimento em altíssima pressão desagrega o solo no fundo de um furo e o mistura com a calda, enquanto a haste sobe girando, formando colunas de solo-cimento. A técnica é:",
+      "alternativas": [
+        "estaca raiz.",
+        "injeção de impregnação.",
+        "estaca Strauss.",
+        "jet grouting.",
+        "estaca mega."
+      ],
+      "correta": 3,
+      "explicacao": "No jet grouting, uma haste é perfurada até a cota prevista e, ao ser retirada girando, lança jatos de calda de cimento em altíssima pressão por bicos laterais. O jato desagrega a estrutura do solo e o mistura com a calda, formando colunas de solo-cimento. É usado em reforço de fundações, contenções e tratamento de solos moles, inclusive sob estruturas existentes.\n\nComo separar das outras técnicas de reforço:\n- injeção de impregnação: a calda penetra nos vazios do solo sem desagregá-lo e em pressão bem menor; serve para solos granulares permeáveis;\n- estaca raiz: furo revestido preenchido com argamassa e armado em todo o comprimento; não mistura o solo com a calda;\n- estaca mega: segmentos cravados por macaco hidráulico contra a estrutura;\n- estaca Strauss: sonda (piteira) e tubo de revestimento, concreto apiloado.\n\nPalavra-chave da banca: desagregar o solo e misturar com a calda é jet grouting."
+    },
+    {
+      "id": "ce15-q37",
+      "sub": "controle: nega e repique",
+      "dif": 1,
+      "calc": "mental",
+      "enunciado": "Na cravação de estacas pré-moldadas de uma creche municipal, o fiscal mede a penetração permanente da estaca em uma série de 10 golpes do martelo e obtém 30 mm. Assinale a alternativa correta.",
+      "alternativas": [
+        "A nega é 3 mm por golpe e serve ao controle da cravação.",
+        "A nega é 30 mm por golpe e mede o deslocamento elástico.",
+        "O repique é 3 mm por golpe, pois mede a penetração permanente.",
+        "A nega é 0,3 mm por golpe e dispensa a prova de carga.",
+        "A nega é 3 mm por golpe e mede a parcela elástica."
+      ],
+      "correta": 0,
+      "explicacao": "Nega é a penetração permanente da estaca por golpe do martelo, medida numa série de 10 golpes (NBR 6122:2022, item 3.34). Repique é a parcela elástica do deslocamento: a estaca desce e volta (item 3.36).\n\nPassos:\n1. Penetração permanente na série: 30 mm.\n2. Número de golpes: 10.\n3. Nega: 30 ÷ 10 = 3 mm por golpe.\n4. Uso: comparar com a nega especificada para decidir quando parar a cravação.\n\nErros que levam aos distratores:\n- 30 mm por golpe: esqueceu de dividir pelos 10 golpes e trocou nega por repique;\n- repique de 3 mm: o repique é a parcela elástica, não a permanente;\n- 0,3 mm por golpe: dividiu por 100; além disso, nega não dispensa prova de carga;\n- nega como parcela elástica: inverteu os conceitos de nega e repique.",
+      "fonte": "NBR 6122:2022, itens 3.34 e 3.36"
+    }
+  ]
+}
